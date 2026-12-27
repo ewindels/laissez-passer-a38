@@ -4331,10 +4331,7 @@ L'ensemble de la dépense bureautique est pris en compte y compris l'équipement
 
 - d’un coût moyen par catégorie arrondi du RAP n-1. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base du nombre de PC fixes et portables ou, si le nombre de postes est supérieur au nombre d’ETPT, sur la base des ETPT. Source des données : DAFIIS-SDSI. Le champ de l’indicateur est étendu depuis le PAP 2011 aux dépenses bureautiques des ARS. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base des ETP, le nombre de poste bureautiques (PC fixes ou portables) étant en effet supérieur au nombre d’ETPT. Cet indicateur sera supprimé à partir de 2014 pour les ARS, n’étant pas repris dans les prochains contrats pluriannuels d’objectifs et de moyens (CPOM) conclus avec les agences. En effet, d’autres indicateurs plus transversaux et plus significatifs sont retenus pour mesurer l’efficience de gestion des ARS. Source des données : DAFIIS-SDAF-ARS.
 
-<!-- tableau id=p139-t338 pages=139 -->
-| INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières)
 
 <!-- tableau id=p139-t374 pages=139 -->
 (du point de vue du contribuable)

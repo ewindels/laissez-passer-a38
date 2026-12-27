@@ -366,17 +366,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,3 | -0,5 | 0,6 | 0,2 | -0,4 | 0,6 |
@@ -435,16 +431,11 @@ Au regard de la situation en France hexagonale les mesures d’exonérations de 
 
 ### Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
-<!-- tableau id=p020-t164 pages=20 -->
-Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p020-t245 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des volontaires stagiaires du SMA en fin de contrat | % | 77 | 77 | 78 | 78 | 82 | 78 |
@@ -2386,17 +2377,13 @@ Le ministère a également poursuivi son action en faveur des collectivités sur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p076-t308 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandeurs en attente d’un logement pour un logement attribué | Ratio | 4,8 | 4,9 | 5,5 | 5 | 4,6 | 5 |
@@ -2444,16 +2431,11 @@ Les départements d’outre-mer connaissent une situation contrastée de leur ta
 
 ### Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
 
-<!-- tableau id=p077-t665 pages=77 -->
-Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p077-t746 pages=77 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions d'investissement | € | 2 | 2 | 2,1 | 2,1 | 2,1 | 2,2 |

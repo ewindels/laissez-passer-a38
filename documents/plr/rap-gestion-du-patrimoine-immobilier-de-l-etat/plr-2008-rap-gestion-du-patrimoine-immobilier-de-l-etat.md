@@ -974,17 +974,13 @@ ACTION n° 01 : Dépenses immobilières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État |
-| INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine
 
 <!-- tableau id=p039-t274 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine | Nombre | 310 | 346 | 250 | ND | 362 | 200 |

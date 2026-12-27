@@ -981,10 +981,7 @@ Mieux se préparer et mieux répondre aux urgences sanitaires était l’un des 
 
 De plus, afin de renforcer le système de défense sanitaire, un nouvel établissement public a été créé par la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur : l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS). Cet établissement a pour mission la gestion administrative et financière de la réserve sanitaire et la distribution des produits et services nécessaires à la protection de la population face aux menaces sanitaires graves. L’indicateur proposé vise à maîtriser la montée en puissance de l’établissement en assurant une progression harmonieuse de ses moyens en fonction de l’activité déployée.
 
-<!-- tableau id=p049-t249 pages=49 -->
-| INDICATEUR 7.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
 <!-- tableau id=p049-t291 pages=49 -->
 (du point de vue de l’usager)
@@ -3470,11 +3467,7 @@ Précisions méthodologiques Chacun des sous–indicateurs ci-dessous est affect
 
 Sous-indicateur n°5 : Développer le dialogue social en région : 10. Mettre en place un système d’informations sociales : disposer du tableau de bord social établi par la DHOS dans l’ensemble des établissements publics à 2 ans et à 3 ans dans les établissements privés pour certains indicateurs. Modalités : Les valeurs propres à chaque sous-indicateur seront fournies annuellement par les ARH selon ce qui est prévu dans les contrats et la synthèse sera opérée par l’administration centrale. La composition de l’indicateur peut varier au cours du temps : si l’un des objectifs est atteint plus rapidement que prévu, il pourra être remplacé par un autre en cours de période triennale.
 
-<!-- tableau id=p120-t211 pages=120 -->
-| INDICATEUR 1.2 : Taux d’évolution des délais compris entre le recueil des données du dernier |
-| --- |
-| établissement et la production de l’échelle nationale des coûts par l’Agence technique de l’information sur l’hospitalisation (ATIH) |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’évolution des délais compris entre le recueil des données du dernier établissement et la production de l’échelle nationale des coûts par l’Agence technique de l’information sur l’hospitalisation (ATIH)
 
 <!-- tableau id=p120-t265 pages=120 -->
 (du point de vue de l’usager)
@@ -3528,11 +3521,7 @@ La formation pratique des étudiants de troisième cycle de médecine et de phar
 
 - stages de sensibilisation à la médecine générale des externes de deuxième cycle. Dans un contexte de besoins en matière d’offre de soins, il est apparu nécessaire d’adapter la formation des étudiants de médecine, pharmacie et odontologie au regard des besoins de santé.
 
-<!-- tableau id=p121-t601 pages=121 -->
-| INDICATEUR 4.1 : Taux de satisfaction, mesuré à huit mois et à cinq ans après la fin des études, relatif aux |
-| --- |
-| stages extrahospitaliers des étudiants en troisième cycle des études médicales (stages extrahospitaliers et stages chez le praticien) |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Taux de satisfaction, mesuré à huit mois et à cinq ans après la fin des études, relatif aux stages extrahospitaliers des étudiants en troisième cycle des études médicales (stages extrahospitaliers et stages chez le praticien)
 
 <!-- tableau id=p121-t656 pages=121 -->
 (du point de vue de l’usager)
@@ -4498,17 +4487,15 @@ Le financement du FIVA est assuré par :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p154-t127 pages=154 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources |
-| La loi a prévu des dispositifs pour favoriser l’accès aux soins des personnes dont les ressources sont les plus modestes qui reposent à la fois sur les caisses d’assurance maladie et les organismes complémentaires. Dès lors, il convient de s’assurer que ces personnes ne rencontrent pas de difficultés pour bénéficier de ces dispositifs : il s’agit de veiller à la bonne effectivité du droit à la CMUc et à l’aide à l’acquisition d’une assurance santé complémentaire. Les caisses contractualisant régulièrement autour d’objectifs, les indicateurs ci-dessous complètent les objectifs fixés aux caisses dans le cadre des conventions d’objectifs et de gestion (COG). INDICATEUR 1.1 : Indices de satisfaction |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+La loi a prévu des dispositifs pour favoriser l’accès aux soins des personnes dont les ressources sont les plus modestes qui reposent à la fois sur les caisses d’assurance maladie et les organismes complémentaires. Dès lors, il convient de s’assurer que ces personnes ne rencontrent pas de difficultés pour bénéficier de ces dispositifs : il s’agit de veiller à la bonne effectivité du droit à la CMUc et à l’aide à l’acquisition d’une assurance santé complémentaire. Les caisses contractualisant régulièrement autour d’objectifs, les indicateurs ci-dessous complètent les objectifs fixés aux caisses dans le cadre des conventions d’objectifs et de gestion (COG).
+
+### INDICATEUR 1.1 : Indices de satisfaction
 
 <!-- tableau id=p154-t336 pages=154 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction administrative | /10 | 7,9 | 7,6 | 8 | 8 | 8 | 8 |
@@ -4656,10 +4643,7 @@ Le calcul correspond au total du nombre de dossiers de demandes ayant fait l’o
 
 La volonté du législateur est d’assurer une indemnisation rapide, juste et équitable des victimes d’une maladie liée à l’amiante. Il a ainsi prévu que le Fonds d’indemnisation des victimes de l’amiante (FIVA) doit présenter une offre d’indemnisation dans un délai maximum de 6 mois à compter de la demande. Il est légitime que parmi toutes les victimes de l’amiante, un traitement privilégié soit réservé à celles d’entre elles qui présentent les pathologies les plus lourdes et dont, malheureusement, l'espérance de vie est réduite. Un délai maximum de 4 mois peut raisonnablement être envisagé pour les pathologies malignes. De même, le délai de paiement des offres acceptées ne devrait pas, dans ces situations, excéder un mois.
 
-<!-- tableau id=p157-t324 pages=157 -->
-| INDICATEUR 4.1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes
 
 <!-- tableau id=p157-t367 pages=157 -->
 (du point de vue de l’usager)

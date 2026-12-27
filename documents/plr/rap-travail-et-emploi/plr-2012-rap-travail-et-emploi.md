@@ -5621,10 +5621,7 @@ Mode de calcul : Sur la totalité des contrôles opérés par l’inspection du 
 
 Comme en 2011, la donnée affichée souffre de la non exhaustivité de la restitution de l’activité réelle des agents dans l’outil dédié SITERE, à la suite d’un mouvement collectif de contestation et de boycott de cet outil. En conséquence, le résultat de l’indicateur ne peut donner lieu à une analyse pertinente. OBJECTIF n° 2 : Contribuer à la prévention et à la réduction des risques professionnels
 
-<!-- tableau id=p148-t657 pages=148 -->
-| INDICATEUR 2.1 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme
 
 <!-- tableau id=p148-t694 pages=148 -->
 (du point de vue du contribuable)
@@ -5644,10 +5641,7 @@ Source des données : DGT / ANACT
 
 Mode de calcul : Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensemble du réseau ANACT / ARACT consacrée à chaque thématique, au regard du temps opérationnel total. Le premier sous-indicateur prend en compte les interventions qui traitent de la gestion des âges et des conditions de travail à mettre en place pour accompagner l’allongement de la vie professionnelle. Cela comprend en particulier les démarches de prévention de la pénibilité. Le second sous-indicateur recouvre les démarches de prévention des risques professionnels, en particulier celles traitant des troubles musculo-squelettiques et des risques psychosociaux.
 
-<!-- tableau id=p149-t204 pages=149 -->
-| INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides
 
 <!-- tableau id=p149-t240 pages=149 -->
 (du point de vue du citoyen)

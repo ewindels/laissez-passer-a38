@@ -658,17 +658,13 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible |
-| INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives
 
 <!-- tableau id=p025-t274 pages=25 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Millions de licences | Million | 15,77 | 15,91 | 15,89 | 16,07 | 16,25 | 16,05 |
@@ -937,12 +933,7 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 
 #### OBJECTIF n° 6 : Adapter l’offre de formation aux évolutions des métiers et contribuer à l’insertion professionnelle des sportif(ve)s de haut niveau.
 
-<!-- tableau id=p035-t190 pages=35 -->
-OBJECTIF n° 6 : Adapter l’offre de formation aux évolutions des métiers et contribuer à l’insertion professionnelle des sportif(ve)s de haut niveau.
-
-| INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p035-t233 pages=35 -->
 (du point de vue de l’usager)
@@ -2522,17 +2513,13 @@ ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t127 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Favoriser un accès simple et équitable des usagers institutionnels et des jeunes à une information de haute qualité.
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser un accès simple et équitable des usagers institutionnels et des jeunes à une information de haute qualité. |
-| INDICATEUR 1.1 : Qualité de service rendu. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Qualité de service rendu.
 
 <!-- tableau id=p082-t274 pages=82 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des usagers institutionnels très satisfaits des informations délivrées relatives à la vie associative. | % |  |  |  | 56 | 45 |  |
@@ -2614,10 +2601,7 @@ Le pourcentage réalisé pour 2007 est inférieur aux prévisions car comme pré
 
 Le résultat du sous-indicateur de l’OFAJ  pour 2007, meilleur qu’escompté en prévisionnel est le signe d'un rythme de réalisation très satisfaisant. L’OFQJ pâtit de la forte augmentation des prix du pétrole. L’indicateur, inférieur tout de même à celui de 2006, est supérieur aux prévisions. Alors que l’OFAJ subventionne majoritairement, de façon forfaitaire, des séjours de groupes en Allemagne, l’OFQJ soutient individuellement des jeunes, notamment par l’octroi d’un billet d’avion dont le coût est de plus en plus élevé et peu maîtrisable. Cette question est à l'étude au sein de l'OFQJ et ne manquera pas d'avoir un impact sur la cible.
 
-<!-- tableau id=p084-t420 pages=84 -->
-| OBJECTIF n° 3 : Soutenir les collectivités locales dans la réalisation de leurs projets éducatifs locaux en dehors de l’école |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 3 : Soutenir les collectivités locales dans la réalisation de leurs projets éducatifs locaux en dehors de l’école
 
 #### INDICATEUR 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale
 
@@ -3822,17 +3806,13 @@ ACTION n° 06 : Contribution aux exonérations de charges sociales sur la rémun
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines |
-| INDICATEUR 1.1 : Ratio : nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ratio : nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois.
 
 <!-- tableau id=p126-t274 pages=126 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio : nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois. | % | 20 | 22 | 27 | 25 | 22,6 | 33 |

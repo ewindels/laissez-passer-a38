@@ -348,17 +348,13 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français |
-| INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t332 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature (mesuré l'année de l'imputation) | % | 100 | 100 | 100 | 100 | 100 | 80 |
@@ -667,17 +663,13 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'ini
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement |
-| INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- tableau id=p029-t332 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pays ayant franchi le point d'achèvement de l'initiative PPTE, où la France faisait partie des cinq plus importants créanciers, et respectant le critère de soutenabilité de la dette à la date considérée, par rapport au nombre total de pays ayant franchi le point d'achèvement | % | 77 | 81 | 79 | 79 | 81 | 80 |
@@ -1247,17 +1239,13 @@ Le compte est désormais en sommeil. À l’exception d’une annulation d’eng
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mettre en oeuvre par une action coordonnée le mécanisme contribuant à la stabilité financière de la zone euro
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mettre en oeuvre par une action coordonnée le mécanisme contribuant à la stabilité financière de la zone euro |
-| INDICATEUR 1.1 Taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro
 
 <!-- tableau id=p051-t332 pages=51 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation de la France, dans le cadre d'une action coordonnée, au versement des tranches acceptées par les Etats membres de la zone euro | % | Sans objet | Sans objet | Sans objet | Sans objet | Sans objet | Sans objet |

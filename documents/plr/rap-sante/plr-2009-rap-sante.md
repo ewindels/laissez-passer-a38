@@ -880,17 +880,13 @@ ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du cor
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mettre en oeuvre la politique de santé en l’adaptant aux spécificités des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre en oeuvre la politique de santé en l’adaptant aux spécificités des territoires |
-| INDICATEUR 1.1 : Taux d’actions de santé évaluées |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’actions de santé évaluées
 
 <!-- tableau id=p035-t262 pages=35 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’actions de santé évaluées | % | nc | nc | 25 | 33,9 | 35,1 | 60 |
@@ -3618,17 +3614,13 @@ ACTION n° 03 : Modernisation du système de soins
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p117-t127 pages=117 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins |
-| INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
 
 <!-- tableau id=p117-t274 pages=117 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) | % | 41,9 | 76,4 | 75 | 75 | 79,7 | 100 |
@@ -4854,17 +4846,13 @@ ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p153-t127 pages=153 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources |
-| INDICATEUR 1.1 : Indices de satisfaction |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indices de satisfaction
 
 <!-- tableau id=p153-t262 pages=153 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction administrative | /10 | 7,6 | 7,1 | 8 |  |  | 8 |

@@ -597,17 +597,13 @@ INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la prévention des risques
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la prévention des risques |
-| INDICATEUR    mission 1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 <!-- tableau id=p021-t286 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI | % | 81,8 | 78,7 | 80 | 80 | 78,5 | 80 |
@@ -3286,17 +3282,13 @@ Dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, le ministère
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p081-t128 pages=81 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF 1 – Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p081-t274 pages=81 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 - Municipales 2020 | €/électeur inscrit |  |  | 3,31 | 3,82 | Non disponible | Sans objet |
@@ -4218,17 +4210,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t128 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la fonction juridique du ministère |
-| INDICATEUR    mission 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p106-t286 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires | % | 79,06 | 76,32 | 80 | 80 | 77,80 | 80 |

@@ -2692,10 +2692,7 @@ La prise en charge sanitaire des personnes détenues est organisée autour du pr
 
 Le développement des aménagements de peine est une des actions majeures menées par l’administration pénitentiaire pour favoriser la réinsertion des personnes condamnées et prévenir la récidive. La poursuite de cet objectif prend différentes formes. Les services pénitentiaires d’insertion et de probation (SPIP) entretiennent et élargissent un réseau partenarial sur l’ensemble du territoire national pour augmenter et diversifier les structures d’accueil de placements à l’extérieur. Des moyens importants sont également mis en œuvre pour développer le placement sous surveillance électronique et augmenter le nombre de places de semi-liberté. Il s’agit soit d’éviter l’incarcération (aménagement de peine ab initio), soit de lutter contre les « sorties sèches » de prison dans une optique de prévention de la récidive et de réinsertion sociale et d’adapter la réponse pénale à la gravité de la délinquance. Il convient de préciser que la libération conditionnelle n’est pas comptabilisée dans l’indicateur 3.1 puisqu’elle concerne des personnes qui ne sont pas sous écrou, mais qu’elle n’en reste pas moins une mesure d’aménagement de peine importante avec 7 980 mesures prononcées en 2012 (soit une augmentation de 6,7 % en un an).
 
-<!-- tableau id=p087-t365 pages=87 -->
-| INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 (du point de vue du citoyen)
 
@@ -4074,10 +4071,7 @@ L’indicateur 1.1 mesure dans le champ de l’exécution des mesures éducative
 <!-- p. 134 -->
 <!-- entete-page: 134 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
-<!-- tableau id=p134-t124 pages=134 -->
-| INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p134-t160 pages=134 -->
 (du point de vue de l’usager)
@@ -5261,10 +5255,7 @@ Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions re
 
 La prévision 2014 et la cible 2015, qui varient peu par rapport à la prévision actualisée pour 2013, sont justifiées par la circonstance que les variations annuelles du nombre de dossiers traités, qui découlent du nombre de demandes d’aide juridictionnelle déposées, sont difficilement prévisibles puisque, sur les 7 dernières années, les évolutions annuelles s’inscrivent entre - 3,3 % et + 4 %.
 
-<!-- tableau id=p170-t604 pages=170 -->
-| OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 Pour s’assurer de l’atteinte de l’objectif, l’indicateur mesure le taux des dépenses mises en recouvrement contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie. Les dépenses d’aide juridictionnelle recouvrables contre la partie condamnée aux dépens correspondent à la rétribution des auxiliaires de justice prêtant leur concours au titre de l’aide juridictionnelle ou aux frais de procédure avancés par l’État en matières civile et administrative et d’assistance de parties civiles. Ne sont pas recouvrables : -les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
 

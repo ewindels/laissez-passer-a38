@@ -573,14 +573,9 @@ ACTION n° 02 : Promotion de l’emploi
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’insertion professionnelle et le maintien dans l’emploi des travailleurs les moins qualifiés (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’insertion professionnelle et le maintien dans l’emploi des travailleurs les moins qualifiés (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Croissance de l’emploi dans le secteur de la restauration |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Croissance de l’emploi dans le secteur de la restauration
 
 <!-- tableau id=p028-t274 pages=28 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -649,12 +644,11 @@ INDICATEUR 3.1 : Part des aides aux chômeurs créateurs et repreneurs d’entre
 
 Commentaires techniques : Source des données : DARES Composantes de l’indicateur : numérateur : nombre des aides aux chômeurs créateurs ou repreneurs d’entreprises attribuées par décision explicite d’attribution / dénominateur : nombre des aides aux chômeurs créateurs et repreneurs d’entreprises Date de production des données ; période de référence : les données relatives à cet indicateur construit grâce aux informations figurant dans les CERFA  ACCRE utilisés par les DDTEFP depuis le 1er janvier 2006, seront disponibles pour le PLF 2008. L’indicateur portera sur les données 2006. Données France entière (France métropolitaine et DOM TOM). Cet indicateur a été maintenu en 2007. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p030-t474 pages=30 -->
-|  |
-| --- |
-| L’indicateur ci-dessus défini, maintenu en 2007, s’est révélé difficile d’utilisation. En effet, les DDTEFP font état d’un taux de décision explicite d’attribution supérieur à 98%, le résultat est donc très satisfaisant. Les marges d’amélioration de l’efficience étant nulles, et l’attribution de la mesure devenant automatique à partir de 2007, la suppression de cet indicateur, maintenu en 2007, sera proposée en 2008. OBJECTIF n° 4 : Accélérer le développement des emplois dans les services à la personne (du point de vue du citoyen) |
-| INDICATEUR 4.1 : Croissance de l’emploi dans le secteur des services à la personne |
-<!-- /tableau -->
+L’indicateur ci-dessus défini, maintenu en 2007, s’est révélé difficile d’utilisation. En effet, les DDTEFP font état d’un taux de décision explicite d’attribution supérieur à 98%, le résultat est donc très satisfaisant. Les marges d’amélioration de l’efficience étant nulles, et l’attribution de la mesure devenant automatique à partir de 2007, la suppression de cet indicateur, maintenu en 2007, sera proposée en 2008.
+
+### OBJECTIF n° 4 : Accélérer le développement des emplois dans les services à la personne (du point de vue du citoyen)
+
+### INDICATEUR 4.1 : Croissance de l’emploi dans le secteur des services à la personne
 
 <!-- tableau id=p030-t647 pages=30 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -1565,14 +1559,9 @@ ACTION n° 02 : Mise en situation d’emploi des publics fragiles
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t127 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Pourcentage de maisons de l’emploi (au sens du cahier des charges des maisons de l’emploi) comprenant moins de 2, entre 2 et 6, et plus de 6 partenaires associés |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de maisons de l’emploi (au sens du cahier des charges des maisons de l’emploi) comprenant moins de 2, entre 2 et 6, et plus de 6 partenaires associés
 
 <!-- tableau id=p067-t274 pages=67 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -1870,10 +1859,7 @@ INDICATEUR 4.3 : Taux d’insertion dans l’emploi durable 18 mois après la so
 
 Commentaires techniques : Source des données : DARES Motifs de non disponibilité des données : l’enquête portant sur la situation 18 mois après la sortie des contrats aidés ne pourra pas avoir lieu avant 2008 (premières sorties en 2006). Compte tenu des délais d’exploitation, les résultats ne seront pas disponibles avant 2009.
 
-<!-- tableau id=p077-t420 pages=77 -->
-| INDICATEUR 4.4 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie du contrat d’avenir et du CI-RMA, pour les bénéficiaires de l’ASS et du RMI |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.4 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie du contrat d’avenir et du CI-RMA, pour les bénéficiaires de l’ASS et du RMI
 
 <!-- tableau id=p077-t462 pages=77 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -4008,14 +3994,9 @@ ACTION n° 02 : Amélioration de l’accès des actifs à la qualification
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la transparence, l’utilisation conforme des fonds consacrés à la formation professionnelle et l’effectivité du droit la régissant (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la transparence, l’utilisation conforme des fonds consacrés à la formation professionnelle et l’effectivité du droit la régissant (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle
 
 <!-- tableau id=p149-t274 pages=149 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -5721,14 +5702,9 @@ ACTION n° 04 : Lutte contre le travail illégal
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p211-t127 pages=211 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Cibler l’intervention des services d’inspection sur les priorités de la politique du travail (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Cibler l’intervention des services d’inspection sur les priorités de la politique du travail (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Part des contrôles portant sur la prévention des risques différés |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des contrôles portant sur la prévention des risques différés
 
 <!-- tableau id=p211-t274 pages=211 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -5786,12 +5762,11 @@ INDICATEUR 2.1 : Taux de fréquence des accidents du travail avec incapacité pr
 
 Commentaires techniques : L’indicateur donnait une mesure synthétique du risque d’accidents sérieux auquel sont exposés les salariés au travail. Il était calculé à partir d’un ensemble de données fournies par la caisse nationale d’assurance maladie. Cet ensemble de données s’étant révélé trop hétérogènes, l’indicateur a été jugé inadapté et abandonné dans le PAP 2007 au profit d’un  indicateur plus précis mesurant l’indice de fréquence des accidents du travail dans les secteurs à plus forts risques. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p213-t335 pages=213 -->
-|  |
-| --- |
-| Les objectifs n°2 et n°3 du PAP 2006 ont été fusionnés dans le PAP 2007 en un seul objectif n°2 intitulé « contribuer à la prévention et à la réduction des risques professionnels (du point de vue du citoyen)». OBJECTIF n° 3 : Prévenir les risques professionnels (du point de vue du citoyen) |
-| INDICATEUR 3.1 : Part des actions coordonnées dans l’ensemble des actions d’information sur la santé et la sécurité au travail menées auprès des entreprises |
-<!-- /tableau -->
+Les objectifs n°2 et n°3 du PAP 2006 ont été fusionnés dans le PAP 2007 en un seul objectif n°2 intitulé « contribuer à la prévention et à la réduction des risques professionnels (du point de vue du citoyen)».
+
+### OBJECTIF n° 3 : Prévenir les risques professionnels (du point de vue du citoyen)
+
+### INDICATEUR 3.1 : Part des actions coordonnées dans l’ensemble des actions d’information sur la santé et la sécurité au travail menées auprès des entreprises
 
 <!-- tableau id=p213-t484 pages=213 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -5908,12 +5883,11 @@ INDICATEUR 5.2 : Taux de satisfaction des usagers des sections d’inspection du
 
 Commentaires techniques : Indicateur issu d’une enquête annuelle générale de satisfaction menée par le ministère auprès d’un échantillon d’usagers de ses services. Les données sont obtenues via un sondage annuel réalisé par l’IFOP dans le cadre du baromètre de la communication gouvernementale. L’indicateur de satisfaction est calculé sur la base de questions spécifiques au MECSL qui permettent de mesurer la satisfaction des usagers contactant ou consultant les services du ministère sur les axes définis par la charte Marianne. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p216-t300 pages=216 -->
-|  |
-| --- |
-| Bonne évolution des indicateurs de l’objectif qui traduisent l’implication des services de centrale et des services déconcentrés dans l’élaboration, la diffusion et l’explication du droit du travail. Cet effort a été souligné et reconnu par le Sénat dans son « Bilan annuel sur la qualité de la réglementation ». OBJECTIF n° 6 : Renforcer l’effectivité du droit du travail (du point de vue du citoyen) |
-| INDICATEUR 6.1 : Nombre moyen de jours de formation suivis par  conseiller prud’homal |
-<!-- /tableau -->
+Bonne évolution des indicateurs de l’objectif qui traduisent l’implication des services de centrale et des services déconcentrés dans l’élaboration, la diffusion et l’explication du droit du travail. Cet effort a été souligné et reconnu par le Sénat dans son « Bilan annuel sur la qualité de la réglementation ».
+
+### OBJECTIF n° 6 : Renforcer l’effectivité du droit du travail (du point de vue du citoyen)
+
+### INDICATEUR 6.1 : Nombre moyen de jours de formation suivis par  conseiller prud’homal
 
 <!-- tableau id=p216-t451 pages=216 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -5985,12 +5959,11 @@ INDICATEUR 8.1 : Impact des visites d’inspection sur l’implantation des dél
 
 Commentaires techniques : L’indicateur mesure l’impact des actions entreprises pour améliorer l’implantation des représentants élus (délégués du personnel) dans les petites entreprises. L’indicateur tel qu’il est calculé par Cap Sitere est un pourcentage, issu d’un rapport entre Contre-visites sans observations/contre-visites sur la présence et fonctionnement des délégués du personnel Interprétation : Les visites sont suivies à 92.12% de la mise en conformité au droit de l’entreprise visitée une première fois (près de 8% donnent encore lieu à des observations lors de la seconde visite de contrôle faite dans l’entreprise). Son résultat, qui montre un impact très satisfaisant de l’inspection est à relativiser, compte tenu de la faiblesse de l’échantillon statistique qui permet son calcul Pas de cible étant donné l’absence de recul suffisant et d’historique sur l’indicateur. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p218-t408 pages=218 -->
-|  |
-| --- |
-| Dans le PAP 2007, les objectifs 7 et 8 ont été fusionnés dans un objectif unique « Dynamiser la négociation collective et améliorer les conditions du dialogue social». OBJECTIF n° 9 : Renforcer et coordonner les actions de contrôle du travail illégal (du point de vue du citoyen) |
-| INDICATEUR 9.1 : Part des contrôles en entreprise pour travail illégal donnant lieu à procès-verbal |
-<!-- /tableau -->
+Dans le PAP 2007, les objectifs 7 et 8 ont été fusionnés dans un objectif unique « Dynamiser la négociation collective et améliorer les conditions du dialogue social».
+
+### OBJECTIF n° 9 : Renforcer et coordonner les actions de contrôle du travail illégal (du point de vue du citoyen)
+
+### INDICATEUR 9.1 : Part des contrôles en entreprise pour travail illégal donnant lieu à procès-verbal
 
 <!-- tableau id=p218-t557 pages=218 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -6889,12 +6862,7 @@ ACTION n° 06 : Études, statistiques, évaluation et recherche
 
 ### OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs (du point de vue de l’usager)
 
-<!-- tableau id=p246-t244 pages=246 -->
-OBJECTIF n° 1 :  Accroître la qualité du pilotage du niveau régional et des opérateurs (du point de vue de l’usager)
-
-| INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année
 
 <!-- tableau id=p246-t286 pages=246 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -6982,12 +6950,11 @@ INDICATEUR 2.3 : Taux de satisfaction des demandes de formation lors d’un chan
 
 Commentaires techniques : Sources des données : enquête spécifique L’indicateur mesure le nombre d’agents de chaque catégorie ayant suivi une formation d’accompagnement dans les douze mois suivant la date de la mobilité sur le nombre d’agents de chaque catégorie A, B et C ayant connu une mobilité métiers dans l’année civile considérée, en pourcentage. Il sera apprécié en 2006 sur la population des directeurs-adjoint du travail et emplois fonctionnels des services déconcentrés. Pour des raisons techniques, l’indicateur 2.3. ne peut être étendu à l’ensemble des agents de la mission ministérielle ; les procédures prévues pour fournir les données n’ont pu être mises en place que sur un panel réduit. Il sera remplacé dans le PAP 2008 par un nouvel indicateur en relation avec le schéma stratégique de gestion des ressources humaines de la mission ministérielle, et adossé à son système d’information. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p248-t579 pages=248 -->
-|  |
-| --- |
-| En raison des difficultés rencontrées, ces indicateurs sont abandonnés et seront remplacés dans le PAP 2008 par de nouveaux indicateurs en relation avec le schéma stratégique de gestion des ressources humaines de la mission ministérielle, et adossé à son système d’information. OBJECTIF n° 3 : Réduire les déséquilibres dans la répartition  territoriale des agents du ministère (du point de vue du contribuable) |
-| INDICATEUR 3.1 : Nombre de régions dont le taux de vacances est supérieur au double de la moyenne nationale |
-<!-- /tableau -->
+En raison des difficultés rencontrées, ces indicateurs sont abandonnés et seront remplacés dans le PAP 2008 par de nouveaux indicateurs en relation avec le schéma stratégique de gestion des ressources humaines de la mission ministérielle, et adossé à son système d’information.
+
+### OBJECTIF n° 3 : Réduire les déséquilibres dans la répartition  territoriale des agents du ministère (du point de vue du contribuable)
+
+### INDICATEUR 3.1 : Nombre de régions dont le taux de vacances est supérieur au double de la moyenne nationale
 
 <!-- tableau id=p248-t746 pages=248 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -7051,12 +7018,11 @@ INDICATEUR 5.2 : Taux de satisfaction des usagers suite à contact avec les serv
 
 Commentaires techniques : Sources des données : Baromètre de la communication gouvernementale élaboré par le Service d’information du gouvernement à partir d’enquête auprès de la population active. Réponse à la question : «Pour chacun des organismes que vous avez contacté ou consulté, diriez-vous que vous êtes très satisfait ou assez satisfait?». L’indicateur permet de suivre les principaux axes de progrès fixés par la charte Marianne d’amélioration de l’accueil du public. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p250-t546 pages=250 -->
-|  |
-| --- |
-| Les efforts soutenus de la communication gouvernementale ont ainsi pu permettre pour 2006 une meilleure information de la population sur la mise en place du plan de cohésion sociale et notamment pour ce qui concerne l’emploi des jeunes, le retour à l’emploi et les services à la personne. OBJECTIF n° 6 : Accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluations (du point de vue du citoyen et de l’usager) |
-| INDICATEUR 6.1 : Taux de satisfaction concernant les travaux nationaux d’études, statistiques et de recherche |
-<!-- /tableau -->
+Les efforts soutenus de la communication gouvernementale ont ainsi pu permettre pour 2006 une meilleure information de la population sur la mise en place du plan de cohésion sociale et notamment pour ce qui concerne l’emploi des jeunes, le retour à l’emploi et les services à la personne.
+
+### OBJECTIF n° 6 : Accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluations (du point de vue du citoyen et de l’usager)
+
+### INDICATEUR 6.1 : Taux de satisfaction concernant les travaux nationaux d’études, statistiques et de recherche
 
 <!-- tableau id=p250-t719 pages=250 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

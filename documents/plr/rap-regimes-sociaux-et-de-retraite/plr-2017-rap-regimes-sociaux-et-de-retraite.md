@@ -330,17 +330,13 @@ Enfin, en dernier lieu, des besoins complémentaires de la CPRPSNCF, dus à une 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi |
-| INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p016-t320 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs en CFA sur la période (a) | Nombre | 1 135 | 1 844 | ND | Sans objet | 2578 | Sans objet |
@@ -378,16 +374,11 @@ La nette augmentation des embauches effectuées par contrepartie en 2017 est à 
 
 ### Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d'efficacité de gestion
 
-<!-- tableau id=p017-t212 pages=17 -->
-Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d'efficacité de gestion
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses de gestion pour 1 € de prestations servies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p017-t292 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion (a) | M€ | 22,9 | 22,6 | 22,7 | 27,4 | 24.7 | <23,8 |
@@ -455,16 +446,11 @@ Le taux de récupération des indus mesuré à fin 2017 correspond aux indus dé
 
 ### Contribuer à l'équilibre du régime de retraite de la RATP, avec un objectif d'efficacité de gestion
 
-<!-- tableau id=p018-t580 pages=18 -->
-Contribuer à l'équilibre du régime de retraite de la RATP, avec un objectif d'efficacité de gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépenses de gestion pour 1 € de prestations servies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p018-t660 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion (a) | M€ | 5,790 | 6,05 | 6,453 | 5,93 | 4.64 | <6,453 |
@@ -1028,17 +1014,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le régime de protection sociale des marins
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le régime de protection sociale des marins |
-| INDICATEUR 1.1 Coût unitaire d’une primo liquidation de pension retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p035-t308 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo liquidation de pension retraite | € | 797 | 783 | 761 | 818 | 734 | 790 |
@@ -1757,17 +1739,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t127 pages=55 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la gestion des régimes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la gestion des régimes |
-| INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p055-t308 pages=55 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de retraite des mines | € | 177 | 180 | 180 | 180 | 180 | 180 |
@@ -1834,16 +1812,11 @@ Le coût moyen d’une primo-liquidation continue d’augmenter pour le régime 
 
 ### Optimiser le taux de recouvrement
 
-<!-- tableau id=p057-t158 pages=57 -->
-Optimiser le taux de recouvrement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de récupération des indus et trop versés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- tableau id=p057-t238 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de retraite des mines | % | 99,1 | 99 | 95 | 98 | 98 | 99 |

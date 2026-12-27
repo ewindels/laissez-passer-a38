@@ -875,17 +875,13 @@ Au niveau européen, la capacité des États à assurer des contrôles efficaces
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t128 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 Intérêt socio-économique des opérations |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Intérêt socio-économique des opérations
 
 <!-- tableau id=p029-t289 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intérêt socio-économique des opérations ferroviaires, fluviales et portuaires | €/€ public investi | 0,5 | 1,9 | 0,9 | 0,6 | 0,5 | >1,5 |
@@ -4318,17 +4314,13 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p115-t128 pages=115 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Renforcer la sécurité maritime et la protection de l'environnement
 
-|  |
-| --- |
-| OBJECTIF 1 Renforcer la sécurité maritime et la protection de l'environnement |
-| INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p115-t289 pages=115 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98,7 | 98,6 | >98 | >98 | > 98,3 | >98 |
@@ -5931,17 +5923,13 @@ Interviennent également d'autres organismes dont le Centre de documentation, de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p157-t128 pages=157 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer la gestion intégrée de la ressource en eau
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer la gestion intégrée de la ressource en eau |
-| INDICATEUR 1.1 Masses d'eau en bon État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Masses d'eau en bon État
 
 <!-- tableau id=p157-t272 pages=157 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bon État sur le paramètre biologique invertébré | % | 81 | 81 | 83 | 81 | 82 | 84 |
@@ -9916,17 +9904,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p262-t128 pages=262 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Veiller aux retombées collectives des activités techniques, scientifiques et économiques
 
-|  |
-| --- |
-| OBJECTIF 1 Veiller aux retombées collectives des activités techniques, scientifiques et économiques |
-| INDICATEUR 1.1 Production et diffusion des connaissances scientifiques et techniques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production et diffusion des connaissances scientifiques et techniques
 
 <!-- tableau id=p262-t272 pages=262 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de publications destinées aux collectivités publiques par agent du Cérema | Nb | 0,46 | 0,53 | 0,54 | 0,54 | 0,58 | 0,58 |
@@ -12464,17 +12448,13 @@ L’Agence de l’environnement et de la maîtrise de l'énergie (ADEME) est un 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p323-t128 pages=323 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement
 
-|  |
-| --- |
-| OBJECTIF 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement |
-| INDICATEUR 1.1     mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p323-t289 pages=323 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l'inspection (en ETPT) | ratio | 20,4 | 20 | 20.7 | 15 | 21.8 | 21 |
@@ -15732,17 +15712,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p403-t128 pages=403 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables |
-| INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME
 
 <!-- tableau id=p403-t284 pages=403 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière biomasse industrie euros/Tep | €/tep | 747 | 741 | 800 | 800 | 470 | 700 |
@@ -17713,17 +17689,13 @@ Certaines dépenses telles que le budget du Médiateur national de l’énergie,
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p455-t128 pages=455 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
 
-|  |
-| --- |
-| OBJECTIF 1 Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie |
-| INDICATEUR 1.1 Taux d'usage du chèque énergie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'usage du chèque énergie
 
 <!-- tableau id=p455-t284 pages=455 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'usage du chèque énergie | % | 82,5 | 78,4 | 95 | 86 |  | >95 |
@@ -18393,17 +18365,13 @@ Le résultat 2019 du ratio d’efficience de la gestion des ressources humaines 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p474-t128 pages=474 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Être une administration exemplaire, au regard du développement durable, dans la maîtrise des moyens de fonctionnement
 
-|  |
-| --- |
-| OBJECTIF 1 Être une administration exemplaire, au regard du développement durable, dans la maîtrise des moyens de fonctionnement |
-| INDICATEUR 1.1 Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p474-t284 pages=474 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 1105 | 1089 | 1079 | 1079 | 1302 | 1069 |

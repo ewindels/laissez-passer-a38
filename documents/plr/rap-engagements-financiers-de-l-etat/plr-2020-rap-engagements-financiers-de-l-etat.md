@@ -459,17 +459,13 @@ La notation du système de contrôle, réalisée par un auditeur externe, sera d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 – Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité |
-| INDICATEUR 1.1 – Adjudications non couvertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Adjudications non couvertes
 
 <!-- tableau id=p016-t274 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Adjudications non couvertes | Nb | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1429,17 +1425,13 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t128 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'équilibre à moyen terme des procédures publiques d'assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'équilibre à moyen terme des procédures publiques d'assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 – Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays)
 
 <!-- tableau id=p044-t290 pages=44 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 2,76 | 2,74 | 2,9 | 2,90 | 2,67 | 2-4,5 |
@@ -2293,17 +2285,13 @@ Le prélèvement forfaitaire unique (PFU), entré en vigueur  au 1er janvier 20
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t128 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne |
-| INDICATEUR    mission 1.1 – Efficience du fléchage de l'épargne réglementée vers le financement du logement social |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p069-t286 pages=69 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDDS | M€ | 842 | 709 | 746 | 739 | 739 | 529 |
@@ -3494,17 +3482,13 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p109-t128 pages=109 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque |
-| INDICATEUR 1.1 – Part (en nombre) des rejets de virement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part (en nombre) des rejets de virement
 
 <!-- tableau id=p109-t302 pages=109 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des rejets de virement lors de la mise en paiement par l’Agence de Services et de Paiement de l’ensemble des aides | % | 0 | 0 | 0 | 0 | 0 | 0 |

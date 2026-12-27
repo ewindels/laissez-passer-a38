@@ -334,17 +334,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer l’innovation pédagogique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer l’innovation pédagogique |
-| INDICATEUR 1.1 Evolution des connaissances sur l’impact du numérique éducatif |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Evolution des connaissances sur l’impact du numérique éducatif
 
 <!-- tableau id=p016-t290 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution annuelle du nombre d’articles publiés dans revue à comité de lecture sur la thématique du numérique éducatif en France | % |  |  |  |  | sans objet | \+10 % |
@@ -380,16 +376,11 @@ Source des données : ministère (DEPP et DNE)
 
 ### Intégrer et soutenir l’excellence de la recherche et enseignement supérieur
 
-<!-- tableau id=p017-t152 pages=17 -->
-Intégrer et soutenir l’excellence de la recherche et enseignement supérieur
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français dans les classements internationaux par rapport à l’Allemagne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français dans les classements internationaux par rapport à l’Allemagne
 
 <!-- tableau id=p017-t244 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l’écart entre le nombre d’établissements français et allemand apparaissant dans le top 100 des principaux classements internationaux | Nombre |  |  |  |  | sans objet | inférieur à 14 |
@@ -423,16 +414,11 @@ Source des données : plateformes de revues scientifiques
 
 ### Ouvrir les établissements à de nouveaux modes de gestion
 
-<!-- tableau id=p018-t138 pages=18 -->
-Ouvrir les établissements à de nouveaux modes de gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p018-t220 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des cofinancements dans le financement total | % |  |  |  |  | sans objet | 50 % |
@@ -965,17 +951,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faciliter l’appropriation de l’innovation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faciliter l’appropriation de l’innovation |
-| INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA
 
 <!-- tableau id=p034-t290 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des brevets déposés par les entreprises soutenues par le PIA dans l’ensemble des brevets déposés par les entreprises en France | % |  |  |  |  | sans objet | sans objet |
@@ -1033,16 +1015,11 @@ Source des données : SISE
 
 ### Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-<!-- tableau id=p035-t362 pages=35 -->
-Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Progression de l’investissement privé dans les investissements “verts” des entreprises soutenues |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Progression de l’investissement privé dans les investissements “verts” des entreprises soutenues
 
 <!-- tableau id=p035-t443 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution annuelle du ratio relatif au montant de l’investissement privé dans le montant des investissements “verts” des entreprises soutenues | % |  |  |  |  | sans objet | sans objet |
@@ -1580,17 +1557,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p052-t127 pages=52 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 Taux de pérennité des entreprises soutenues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p052-t290 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de pérennité à 3 ans des entreprises soutenues et le taux de pérennité à 3 ans des entreprises créées en France | % |  |  |  |  | sans objet | supérieur ou égal à 15 % |
@@ -1667,16 +1640,11 @@ Travaux en cours pour déterminer une valeur chiffrée
 
 ### Soutenir la modernisation des entreprises françaises
 
-<!-- tableau id=p053-t631 pages=53 -->
-Soutenir la modernisation des entreprises françaises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises
 
 <!-- tableau id=p053-t724 pages=53 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises recensées comme “numérisées” dans le total des entreprises françaises | % |  |  |  |  | sans objet | \+ 25 % |

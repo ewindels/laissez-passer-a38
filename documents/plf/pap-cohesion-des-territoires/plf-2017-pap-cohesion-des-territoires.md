@@ -529,16 +529,11 @@ Le développement des CPOM constitue en effet un levier pour accompagner la tran
 
 ### Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p024-t335 pages=24 -->
-Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p024-t429 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | % | 16 | 14 | 24 | 15 | 17 | 28 |
@@ -633,16 +628,11 @@ La proportion de places en logement adapté par rapport au nombre de places d’
 
 ### Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p027-t138 pages=27 -->
-Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p027-t220 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrats pluriannuels d'objectifs et de moyens signés entre les opérateurs locaux et l'État | % | 4 | 5 |  | 6 | 7 | 7 |

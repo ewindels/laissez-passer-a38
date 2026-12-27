@@ -1553,10 +1553,7 @@ Cette action comporte des dotations au profit des collectivités territoriales d
 
 La qualité du travail normatif conduit par la DGCL dépend notamment de sa capacité à réaliser, dans des délais raisonnables, les textes d'application rendus nécessaires par les dispositions législatives concernant les collectivités territoriales. En ce qui concerne les textes réglementaires dont elle est responsable en propre, l'objectif est de parvenir à réduire le délai de parution de ces dispositions à compter de la publication de la loi. Ce délai ne devra pas excéder 6 mois à compter de la publication de la loi.
 
-<!-- tableau id=p075-t346 pages=75 -->
-| INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- tableau id=p075-t382 pages=75 -->
 (du point de vue du citoyen)
@@ -2239,10 +2236,7 @@ Précisions méthodologiques
 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution. Ces dotations étant les plus efficaces pour réduire les inégalités, l'augmentation de son poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Explications sur la construction de l’indicateur : Sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions. Cet indicateur est renseigné annuellement. En 2010, l’indicateur a dépassé sa cible (3,25 % pour une cible fixée à 3,2 %). Ce résultat correspond au choix du Comité des Finances Locales de retenir, depuis 2008, le taux de 84 % du taux de progression de la DGF pour la dotation forfaitaire des régions (contre 88 % avant 2008). Cette orientation a confirmé la tendance à une augmentation du poids de la péréquation au sein de la DGF des régions. Cette tendance devrait encore se confirmer en 2011.
 
-<!-- tableau id=p100-t659 pages=100 -->
-| INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 <!-- tableau id=p100-t701 pages=100 -->
 (du point de vue du citoyen)

@@ -636,12 +636,7 @@ ACTION n° 04 : Information et formation
 
 #### OBJECTIF n° 1 : Améliorer la préparation et la qualité de la gestion des alertes sanitaires
 
-<!-- tableau id=p024-t232 pages=24 -->
-OBJECTIF n° 1 : Améliorer la préparation et la qualité de la gestion des alertes sanitaires
-
-| INDICATEUR 1.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
 <!-- tableau id=p024-t274 pages=24 -->
 (du point de vue du citoyen)
@@ -755,15 +750,15 @@ Le résultat obtenu pour l’AMM nationale en 2007 est resté significativement 
 
 Commentaires techniques : Les données de l’activité de greffe en France sont enregistrées dans la base de données nationale CRISTAL, gérée par l’Agence de la biomédecine. Cette base de données fait l’objet d’un suivi et d’un contrôle de qualité réguliers et permet de disposer d’une vision nationale en temps réel. L’indicateur correspond au nombre total de greffes d’organes à partir de donneurs décédés en état de mort encéphalique et à cœur arrêté, ainsi que de donneurs vivants. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p028-t204 pages=28 -->
-|  |
-| --- |
-| L’année 2007 enregistre  238 greffes de plus que 2006, soit +5,3%. Cette progression est imputable principalement à l’évolution favorable du prélèvement sur mort encéphalique (4367 prélèvements en 2007) ainsi qu’à la montée en charge du programme de prélèvement sur donneur décédé par arrêt cardiaque (45 prélèvements en 2007), le nombre de donneurs vivants continuant pour sa part à diminuer (252 dons en 2007). OBJECTIF n° 6 : Améliorer la qualité de l’eau distribuée par les réseaux de service public |
-| INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+L’année 2007 enregistre  238 greffes de plus que 2006, soit +5,3%. Cette progression est imputable principalement à l’évolution favorable du prélèvement sur mort encéphalique (4367 prélèvements en 2007) ainsi qu’à la montée en charge du programme de prélèvement sur donneur décédé par arrêt cardiaque (45 prélèvements en 2007), le nombre de donneurs vivants continuant pour sa part à diminuer (252 dons en 2007).
+
+#### OBJECTIF n° 6 : Améliorer la qualité de l’eau distribuée par les réseaux de service public
+
+#### INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides
 
 <!-- tableau id=p028-t385 pages=28 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Paramètres micro-biologiques | % | 4,4 | 4,3 | 3,1 | 3,1 | 4,2 | 2,6 |
@@ -2317,17 +2312,13 @@ ACTION n° 07 : Mise en oeuvre des politiques pour le compte du ministère de l�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement |
-| INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires.
 
 <!-- tableau id=p076-t286 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires. | % | 19,96 | 19,2 | 19,5 | 19 | 18,7 | 15,0 |

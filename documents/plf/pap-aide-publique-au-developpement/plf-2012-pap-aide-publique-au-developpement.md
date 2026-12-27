@@ -3781,10 +3781,7 @@ Pour ce faire, le ministère lance des appels à projets et engage des partenari
 
 Cet objectif consiste à s’assurer que 20 accords relatifs à la gestion concertée des flux migratoires et de développement solidaire soient conclus d’ici à 2013 et que les actions financées dans le cadre des projets solidaires impliquent les migrants installés en France.
 
-<!-- tableau id=p121-t294 pages=121 -->
-| INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
 (du point de vue du citoyen)
 

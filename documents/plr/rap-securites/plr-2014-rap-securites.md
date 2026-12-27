@@ -697,17 +697,13 @@ Par-delà la mise en œuvre de nouveaux tableaux de bords opérationnels, le col
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Évaluer objectivement la délinquance
 
-|  |
-| --- |
-| OBJECTIF N° 1 Évaluer objectivement la délinquance |
-| INDICATEUR 1.1 mission Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) des personnes constatés en zone police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) des personnes constatés en zone police
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses | Nombre | 116 759 | 118 266 | en baisse | en baisse | 107 948 | en baisse |
@@ -758,16 +754,11 @@ Indicateur n° 1.2 Tant la présence sur le terrain et le contact avec la popula
 
 ### OBJECTIF N° 2 Renforcer l'activité des services pour mieux combattre la délinquance
 
-<!-- tableau id=p025-t538 pages=25 -->
-OBJECTIF N° 2 Renforcer l'activité des services pour mieux combattre la délinquance
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'élucidation ciblés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux d'élucidation ciblés
 
 <!-- tableau id=p025-t620 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élucidation des vols avec violence | % | 12,46 | 12,41 | en hausse | en hausse | 12,28 | en hausse |
@@ -938,16 +929,11 @@ Si les résultats en 2014 sont en deçà des cibles fixées, ils démontrent cep
 
 ### OBJECTIF N° 3 Optimiser l'emploi des forces mobiles
 
-<!-- tableau id=p029-t368 pages=29 -->
-OBJECTIF N° 3 Optimiser l'emploi des forces mobiles
-
-|  |
-| --- |
-| INDICATEUR 3.1 Indice d'efficacité de l'emploi des CRS en sécurité générale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Indice d'efficacité de l'emploi des CRS en sécurité générale
 
 <!-- tableau id=p029-t448 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d'efficacité de l'emploi des CRS en sécurité générale | ratio | 80 | 88,48 | stable | stable | 93 | stable |
@@ -1002,16 +988,11 @@ Indicateur n°3.3 L’année 2014 a nécessité un emploi des forces mobiles lor
 
 ### OBJECTIF N° 4 Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
-<!-- tableau id=p030-t598 pages=30 -->
-OBJECTIF N° 4 Renforcer l'efficacité dans la lutte contre l'insécurité routière
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Nombre d'accidents, des tués et des blessés (ATB) en zone Police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Nombre d'accidents, des tués et des blessés (ATB) en zone Police
 
 <!-- tableau id=p030-t679 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution du nombre d'accidents | % | -7,25 | -6 | en baisse | en baisse | 2,2 | en baisse |
@@ -1095,16 +1076,11 @@ Indicateur n°4.4 Même si l’indice hors systèmes embarqués n’atteint pas 
 
 ### OBJECTIF N° 5 Optimiser l’emploi des ressources
 
-<!-- tableau id=p032-t558 pages=32 -->
-OBJECTIF N° 5 Optimiser l’emploi des ressources
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de disponibilité technique des véhicules |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p032-t640 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité technique des véhicules | % | 97 | 95,64 | >95 | >96 | 96,21 | >95 |
@@ -3239,17 +3215,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p083-t127 pages=83 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Evaluer objectivement la délinquance
 
-|  |
-| --- |
-| OBJECTIF N° 1 Evaluer objectivement la délinquance |
-| INDICATEUR 1.1 mission Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p083-t320 pages=83 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses | Nombre | 12 739 | 13 151 | en baisse | en baisse | 13 251 | en baisse |
@@ -3313,16 +3285,11 @@ L'augmentation est essentiellement due à celles des vols simples contre les par
 
 ### OBJECTIF N° 2 Renforcer l'activité des services pour mieux combattre la délinquance
 
-<!-- tableau id=p085-t182 pages=85 -->
-OBJECTIF N° 2 Renforcer l'activité des services pour mieux combattre la délinquance
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'élucidation ciblés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux d'élucidation ciblés
 
 <!-- tableau id=p085-t262 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élucidation des vols avec violence | % | 25,6 | 25,2 | en hausse | en hausse | 25,1 | en hausse |
@@ -3541,16 +3508,11 @@ Le délai moyen des interventions effectuées de nuit par les unités de gendarm
 
 ### OBJECTIF N° 3 Optimiser l'emploi des forces mobiles
 
-<!-- tableau id=p090-t494 pages=90 -->
-OBJECTIF N° 3 Optimiser l'emploi des forces mobiles
-
-|  |
-| --- |
-| INDICATEUR 3.1 Indice d'engagement de l'emploi de la gendarmerie mobile en prévention de proximité au profit de la gendarmerie départementale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Indice d'engagement de l'emploi de la gendarmerie mobile en prévention de proximité au profit de la gendarmerie départementale
 
 <!-- tableau id=p090-t588 pages=90 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d'engagement de l'emploi de la gendarmerie mobile en prévention de proximité au profit de la gendarmerie départementale | % | 1,10 | 1,11 | >1 | >1 | 1,20 | >1 |
@@ -3622,16 +3584,11 @@ Cette année, les EGM ont effectué 18 725  jours de déplacement de longue dist
 
 ### OBJECTIF N° 4 Renforcer l’efficacité dans la lutte contre l’insécurité routière
 
-<!-- tableau id=p092-t334 pages=92 -->
-OBJECTIF N° 4 Renforcer l’efficacité dans la lutte contre l’insécurité routière
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
 <!-- tableau id=p092-t414 pages=92 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution du nombre d'accidents | % | -9,4 | -5,1 | en baisse | sans objet | \+3,4 | en baisse |
@@ -3730,16 +3687,11 @@ L’évolution des indicateurs s’explique notamment par un recul plus importan
 
 ### OBJECTIF N° 5 Optimiser l’emploi des ressources
 
-<!-- tableau id=p095-t218 pages=95 -->
-OBJECTIF N° 5 Optimiser l’emploi des ressources
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de disponibilité technique des véhicules |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p095-t300 pages=95 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité technique des véhicules | % | 90,1 | 88,0 | >75 | >75 | 88,6 | >75 |
@@ -3807,16 +3759,11 @@ Le coût global des loyers hors caserne est bien orienté (-2,3 %) mais reste in
 
 ### OBJECTIF N° 6 Garantir les conditions d'exécution des missions militaires de protection et de contrôle gouvernemental
 
-<!-- tableau id=p097-t150 pages=97 -->
-OBJECTIF N° 6 Garantir les conditions d'exécution des missions militaires de protection et de contrôle gouvernemental
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux d'engagement des unités dans les missions militaires de protection et de contrôle gouvernemental |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux d'engagement des unités dans les missions militaires de protection et de contrôle gouvernemental
 
 <!-- tableau id=p097-t244 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'engagement des unités dans les missions militaires de protection et de contrôle gouvernemental | % | 2,11 | 2,2 | 1,5<x<2,5 | sans objet | 2,4 | 1,5<x<2,5 |
@@ -3849,16 +3796,11 @@ En 2014, le résultat obtenu par cet indicateur progresse très légèrement (+0
 
 ### OBJECTIF N° 7 Renforcer l'efficacité de l’action civile et militaire de la France à l’étranger
 
-<!-- tableau id=p098-t138 pages=98 -->
-OBJECTIF N° 7 Renforcer l'efficacité de l’action civile et militaire de la France à l’étranger
-
-|  |
-| --- |
-| INDICATEUR 7.1 Nombre de jours OPEX |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Nombre de jours OPEX
 
 <!-- tableau id=p098-t220 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours OPEX | jours-gendarme | 138 887 | 87 864 | suivi | suivi | 90 946 | suivi |
@@ -5379,17 +5321,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes |
-| INDICATEUR 1.1 Nombre annuel des tués à trente jours (France métropolitaine et départements d'outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre annuel des tués à trente jours (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p136-t320 pages=136 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués à trente jours (France métropolitaine) | Nombre | 3 653 | 3 268 | <3 200 | 3 200 | 3 388* | <3 000 |
@@ -5451,16 +5389,11 @@ Les premières estimations de la mortalité routière pour l'année 2014 font é
 
 ### OBJECTIF N° 2 Améliorer le service du permis de conduire dans le cadre du développement de l’éducation routière tout au long de la vie
 
-<!-- tableau id=p138-t216 pages=138 -->
-OBJECTIF N° 2 Améliorer le service du permis de conduire dans le cadre du développement de l’éducation routière tout au long de la vie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B (du point de vue de l’usager) (nouvel indicateur) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B (du point de vue de l’usager) (nouvel indicateur)
 
 <!-- tableau id=p138-t308 pages=138 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B | jours calendaires | 85,7 | 98 | 86 | 93 | 96 | 80 |
@@ -6948,17 +6881,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p174-t127 pages=174 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la coordination de la mise en oeuvre des opérations de maîtrise des feux de forêts
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la coordination de la mise en oeuvre des opérations de maîtrise des feux de forêts |
-| INDICATEUR 1.1 mission Efficacité du dispositif de protection des forêts pendant la campagne "saison feux" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p174-t308 pages=174 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'hectares brûlés en fonction de l'intensité de l'aléa climatique pendant la campagne "saison feux" | ratio | 7,6 | 17,6 | 10 |  | 30,6 | 10 |
@@ -7002,16 +6931,11 @@ Le début d’été frais et pluvieux explique le danger météorologique limit�
 
 ### OBJECTIF N° 2 Assurer l’efficacité des moyens aériens nationaux de lutte contre les feux de forêt en maîtrisant leur coût
 
-<!-- tableau id=p175-t452 pages=175 -->
-OBJECTIF N° 2 Assurer l’efficacité des moyens aériens nationaux de lutte contre les feux de forêt en maîtrisant leur coût
-
-|  |
-| --- |
-| INDICATEUR 2.1 Rapport entre les dépenses de maintenance non programmées et les dépenses totales programmées du marché de maintenance |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Rapport entre les dépenses de maintenance non programmées et les dépenses totales programmées du marché de maintenance
 
 <!-- tableau id=p175-t546 pages=175 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | « Canadair » | % | 25,08 | 14,51 | 35,00 | nd | 15 | 20,00 |
@@ -7043,16 +6967,11 @@ Pour la flotte Dash8-Q402MR La mission sur la Réunion (77 jours), l’exécutio
 
 ### OBJECTIF N° 3 Obtenir un potentiel d'activités et d'engagement opérationnels maximal des Unités d'Instruction et d'Intervention de la Sécurité Civile (UIISC)
 
-<!-- tableau id=p176-t430 pages=176 -->
-OBJECTIF N° 3 Obtenir un potentiel d'activités et d'engagement opérationnels maximal des Unités d'Instruction et d'Intervention de la Sécurité Civile (UIISC)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d'activités opérationnelles des Unités d'Instruction et d'Intervention de la Sécurité Civile (UIISC) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d'activités opérationnelles des Unités d'Instruction et d'Intervention de la Sécurité Civile (UIISC)
 
 <!-- tableau id=p176-t512 pages=176 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'activités opérationnelles des Unités d'Instruction et d'Intervention de la Sécurité Civile (UIISC) | % | 66,5 | 65,6 | 85,0 | SO | 84 | 85,0 |
@@ -7079,16 +6998,11 @@ La modification du calcul de l’indicateur entre 2013 et 2014, afin de suivre l
 
 ### OBJECTIF N° 4 Assurer l'efficacité en milieux difficiles des opérations de secours aux personnes en hélicoptères en maîtrisant leur coût
 
-<!-- tableau id=p177-t232 pages=177 -->
-OBJECTIF N° 4 Assurer l'efficacité en milieux difficiles des opérations de secours aux personnes en hélicoptères en maîtrisant leur coût
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Durée moyenne de la visite programmée pour hélicoptères de type 600 h (ou 24 mois) et 800 h (ou 24 mois) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Durée moyenne de la visite programmée pour hélicoptères de type 600 h (ou 24 mois) et 800 h (ou 24 mois)
 
 <!-- tableau id=p177-t324 pages=177 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de la visite programmée pour hélicoptères de type 600 h (ou 24 mois) et 800 h (ou 24 mois) | jours calendaires | 89,7 | 108 | 95,0 | SO | 101.4 | 95,0 |
@@ -7139,16 +7053,11 @@ L’indicateur 4,1 est supprimé dans la maquette performance 2015 pour être re
 
 ### OBJECTIF N° 5 Réduire les stocks de munitions explosives et chimiques
 
-<!-- tableau id=p178-t492 pages=178 -->
-OBJECTIF N° 5 Réduire les stocks de munitions explosives et chimiques
-
-|  |
-| --- |
-| INDICATEUR 5.1 mission Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 mission Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p178-t586 pages=178 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) | % | - 28,8 | 27,0 | -5,0 % | -10,0 | 9,0 | -5,0 % |
@@ -7187,16 +7096,11 @@ Au 31 décembre 2014, les 5 centres détenant les stocks les plus importants (Ar
 
 ### OBJECTIF N° 6 Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
 
-<!-- tableau id=p179-t414 pages=179 -->
-OBJECTIF N° 6 Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
-
-|  |
-| --- |
-| INDICATEUR 6.1 Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p179-t496 pages=179 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Interventions sur objets suspects dans les délais des équipes prépositionnées (<15') | % | 94,0 | 98,80 | 98,0 | 98,0 | 98 | 98,0 |
@@ -7232,16 +7136,11 @@ Le nombre d’interventions sur engins explosifs improvisés reste globalement s
 
 ### OBJECTIF N° 7 Assurer la solidarité nationale à travers le maintien de la réserve nationale
 
-<!-- tableau id=p180-t290 pages=180 -->
-OBJECTIF N° 7 Assurer la solidarité nationale à travers le maintien de la réserve nationale
-
-|  |
-| --- |
-| INDICATEUR 7.1 Taux de renouvellement de la réserve nationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Taux de renouvellement de la réserve nationale
 
 <!-- tableau id=p180-t370 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de renouvellement de la réserve nationale | % | nd | 8,63 | 9,0 | SO | 2,6 | 10,0 |
@@ -7270,16 +7169,11 @@ L’indicateur choisi repose sur le budget annuel accordé à la réserve nation
 
 ### OBJECTIF N° 8 Obtenir une capacité opérationnelle maximale des moyens nationaux
 
-<!-- tableau id=p181-t138 pages=181 -->
-OBJECTIF N° 8 Obtenir une capacité opérationnelle maximale des moyens nationaux
-
-|  |
-| --- |
-| INDICATEUR 8.1 mission Capacité opérationnelle des moyens nationaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 mission Capacité opérationnelle des moyens nationaux
 
 <!-- tableau id=p181-t220 pages=181 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité opérationnelle des moyens nationaux | notation sur 20 | 13,3 | 14,1 | 15,0 | SO | SO | 15,0 |
@@ -7329,16 +7223,11 @@ L’objectif et l’indicateur disparaissent dans la maquette performance 2015.
 
 ### OBJECTIF N° 9 Harmoniser les moyens des services départementaux d'incendie et de secours
 
-<!-- tableau id=p182-t138 pages=182 -->
-OBJECTIF N° 9 Harmoniser les moyens des services départementaux d'incendie et de secours
-
-|  |
-| --- |
-| INDICATEUR 9.1 Coût de la journée stagiaire officier de sapeur pompier à l'ENSOSP en budget de fonctionnement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Coût de la journée stagiaire officier de sapeur pompier à l'ENSOSP en budget de fonctionnement
 
 <!-- tableau id=p182-t220 pages=182 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de la journée stagiaire officier de sapeur pompier à l'ENSOSP en budget de fonctionnement | € | nd | nd | 331,0 | 330 | 307 | 300,0 |

@@ -466,10 +466,7 @@ Avertissement : Cet indicateur subit très vraisemblablement lui aussi le biais 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 21 -->
 
-<!-- tableau id=p021-t124 pages=21 -->
-| INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des dispositifs de contrôle des vitesses |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des dispositifs de contrôle des vitesses
 
 <!-- tableau id=p021-t160 pages=21 -->
 (du point de vue du citoyen)
@@ -1884,12 +1881,7 @@ Le déploiement du procès verbal électronique devrait se développer en 2013 e
 
 ### OBJECTIF n° 1 : Assurer le déploiement de la généralisation du procès-verbal électronique
 
-<!-- tableau id=p061-t232 pages=61 -->
-OBJECTIF n° 1 : Assurer le déploiement de la généralisation du procès-verbal électronique
-
-| INDICATEUR 1.1 : Part des procès-verbaux électroniques dans les contraventions de police de la circulation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des procès-verbaux électroniques dans les contraventions de police de la circulation
 
 <!-- tableau id=p061-t268 pages=61 -->
 (du point de vue du contribuable)

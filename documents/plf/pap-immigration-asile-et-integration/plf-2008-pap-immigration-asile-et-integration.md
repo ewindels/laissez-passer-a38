@@ -467,10 +467,7 @@ Précisions méthodologiques : Le taux est apprécié sur la population présent
 <!-- p. 26 -->
 <!-- entete-page: 26 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
-<!-- tableau id=p026-t363 pages=26 -->
-| INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p026-t406 pages=26 -->
 (du point de vue du contribuable)

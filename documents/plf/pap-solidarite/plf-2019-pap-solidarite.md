@@ -517,16 +517,11 @@ Dans l’objectif n°2, il a été décidé de recentrer les indicateurs sur ceu
 
 ### Inciter à l’activité et au maintien dans l’emploi
 
-<!-- tableau id=p024-t387 pages=24 -->
-Inciter à l’activité et au maintien dans l’emploi
-
-|  |
-| --- |
-| INDICATEUR 1.1 mission Part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi
 
 <!-- tableau id=p024-t480 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 8,5 | 8,5 | 9,5 | 9,5 | 9,5 | 10,5 |
@@ -624,16 +619,13 @@ Pour ces raisons, la prévision est portée à 4 % en 2018 et 4,5 % en 2020.
 
 ### Améliorer le repérage des enfants en danger ou en risque de danger
 
-<!-- tableau id=p027-t152 pages=27 -->
-Améliorer le repérage des enfants en danger ou en risque de danger
+L’objectif vise à développer le dispositif national d’alerte sur les situations de danger ou de risque de danger (SNATED) auxquelles peuvent être exposés les enfants. Ce dispositif vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations.
 
-|  |
-| --- |
-| L’objectif vise à développer le dispositif national d’alerte sur les situations de danger ou de risque de danger (SNATED) auxquelles peuvent être exposés les enfants. Ce dispositif vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations. INDICATEUR 2.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED)
 
 <!-- tableau id=p027-t283 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels traités par un écoutant du SNATED (pour 100 appels décrochés par le pré-accueil) | % | 15,6 | 14,5 | 15,6 | 15 | 15 | 15,6 |

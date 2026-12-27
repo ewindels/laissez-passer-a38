@@ -4902,10 +4902,7 @@ Le recensement des marins (titulaire d’un titre professionnel maritime) navigu
 <!-- p. 156 -->
 <!-- entete-page: 156 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue du contribuable)

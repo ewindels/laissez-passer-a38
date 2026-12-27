@@ -3960,17 +3960,13 @@ Le programme 131 a par ailleurs été retenu comme programme expérimentateur po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p116-t128 pages=116 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création |
-| Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p116-t340 pages=116 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la programmation de créations dans les fauteuils mis en vente | % | 45 | 43 | >43 | >43 | >44 | >45 |

@@ -910,10 +910,7 @@ L'indicateur mesure le délai moyen de traitement des demandes d'agrément préa
 
 La diplomatie de défense est définie comme la participation des forces armées aux actions de la diplomatie française, qui cherche à prévenir tout risque de crise et à contribuer à la réalisation des objectifs de la France à l'étranger. La diplomatie de défense s'appuie notamment sur la veille et le dialogue stratégiques. A ce titre, elle est conduite localement par l'attaché de Défense (AD) qui représente le ministère de la défense auprès de la mission diplomatique et conseille l'ambassadeur de France en matière de défense. Il anime les relations et la coopération bilatérale entre les ministères de la défense des deux pays. La rationalisation du dispositif d’attachés de défense engagée en 2008 se poursuivra sur les trois années à venir. Elle conduit à supprimer la dualité antérieure entre attachés de défense relevant du CEMA et attachés d’armement relevant du DGA qui sont désormais remplacés par un attaché de défense unique représentant l’ensemble des services du ministère. Cette fusion est complétée par une révision du dispositif d’attachés de défense conduisant à réduire le nombre de postes à l’étranger. Deux indicateurs sont retenus pour contrôler la réalisation de cet objectif : d'une part le degré de mise en œuvre du plan de rationalisation de la représentation diplomatique de défense et d'autre part, le pourcentage de réalisation des plans de coopération.
 
-<!-- tableau id=p036-t609 pages=36 -->
-| INDICATEUR 5.1 : Taux de réalisation du plan de rationalisation de la représentation diplomatique de défense |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Taux de réalisation du plan de rationalisation de la représentation diplomatique de défense
 
 <!-- tableau id=p036-t652 pages=36 -->
 (du point de vue du contribuable)
@@ -4073,12 +4070,9 @@ L’un des objectifs opérationnels définis dans le Livre blanc est la contribu
 <!-- p. 122 -->
 <!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
-<!-- tableau id=p122-t159 pages=122 -->
 Enfin, la performance sur cet objectif est conditionnée par la satisfaction préalable de la fonction stratégique de prévention et par la qualité de la planification opérationnelle.
 
-| INDICATEUR 5.1 : Taux de satisfaction des contrats opérationnels permettant de faire face à la lutte contre l’instabilité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Taux de satisfaction des contrats opérationnels permettant de faire face à la lutte contre l’instabilité
 
 <!-- tableau id=p122-t202 pages=122 -->
 (du point de vue du citoyen)
@@ -14202,10 +14196,7 @@ Les programmes ou opérations d’armement concernés sont :
 
 - le sous-marin nucléaire lanceur d'engins de nouvelle génération SNLE NG, - le missile mer-sol balistique stratégique M51, - l’adaptation au M51 des SNLE, - la version K3 du Mirage 2000 N, - le missile air-sol moyenne portée amélioré, ASMP A. NB : comme pour les tableaux suivants, les données ne prennent pas en compte à ce stade les conséquences des décisions prises dans le cadre de la future LPM. Les précisions méthodologiques sont regroupées infra à la fin de l'objectif 1.
 
-<!-- tableau id=p384-t671 pages=384 -->
-| INDICATEUR 1.2 : Taux de réalisation des équipements du système de forces commandement et maîtrise de l’information |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux de réalisation des équipements du système de forces commandement et maîtrise de l’information
 
 <!-- tableau id=p384-t713 pages=384 -->
 (du point de vue du citoyen)
@@ -14440,10 +14431,7 @@ Précisions méthodologiques : Les données ne prennent pas en compte à ce stad
 
 Précisions méthodologiques : Sous-indicateur 3.1.1 : Montants des intérêts moratoires versés. Explications sur la construction de l'indicateur : Montant cumulé des intérêts moratoires versés sur l’année considérée au titre des dépenses pour l’équipement des forces (hors transferts CEA) par les ordonnateurs DGA. NB : La valeur du sous-indicateur dépend du niveau de paiement autorisé. Source des données : Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces". Sous-indicateur 3.1.2 : Montants des intérêts moratoires versés/montant des paiements. Explications sur la construction de l'indicateur : Montant cumulé des intérêts moratoires versés sur l’année considérée au titre des dépenses pour l’équipement des forces (hors transferts CEA) par les des ordonnateurs DGA rapporté au montant des paiements effectués. NB : La valeur du sous-indicateur dépend du niveau de paiement autorisé. Source des données : Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces".
 
-<!-- tableau id=p388-t563 pages=388 -->
-| INDICATEUR 3.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces
 
 <!-- tableau id=p388-t606 pages=388-389 -->
 (du point de vue du contribuable)

@@ -310,16 +310,13 @@ Accompagner les mutations économiques et renforcer la cohésion sociale et terr
 
 ### Concilier activités économiques et préservation des milieux
 
-<!-- tableau id=p015-t312 pages=15 -->
-Concilier activités économiques et préservation des milieux
+Programme 162 : Interventions territoriales de l'État
 
-|  |
-| --- |
-| Programme 162 : Interventions territoriales de l'État INDICATEUR 1.1 Qualité des équipements structurants de la Corse  [Programme 162] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Qualité des équipements structurants de la Corse  [Programme 162]
 
 <!-- tableau id=p015-t421 pages=15 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gain de temps de parcours sur les grands axes routiers de Corse | Unité de temps | 2h45 | 2h40 | 2h50 | 2h45 | 2h50 | 2h55 |
@@ -342,16 +339,13 @@ Le gain de temps de parcours est calculé en additionnant les gains réels en te
 
 ### Soutenir la compétitivité et l'attractivité des territoires
 
-<!-- tableau id=p016-t198 pages=16 -->
-Soutenir la compétitivité et l'attractivité des territoires
+Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire
 
-|  |
-| --- |
-| Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire INDICATEUR 2.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire  [Programme 112] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire  [Programme 112]
 
 <!-- tableau id=p016-t319 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés ou maintenus par les entreprises bénéficiaires de la PAT pour 100 000€ de PAT attribués | nombre | 10,7 | 26 | 33 | 33 | 20 | 17 |
@@ -432,16 +426,13 @@ En raison de ces éléments, l’écart du taux de création d’entreprises en 
 
 ### Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
-<!-- tableau id=p018-t411 pages=18 -->
-Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
+Programme 159 : Expertise, information géographique et météorologie
 
-|  |
-| --- |
-| Programme 159 : Expertise, information géographique et météorologie INDICATEUR 3.1 Nombre d'emplois dans les éco-activités  [Programme 159] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d'emplois dans les éco-activités  [Programme 159]
 
 <!-- tableau id=p018-t520 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois dans les éco-activités | ETP | 456 050 | 468 000 (résultat provisoire) | 481 900 | 483800 | 498300 | 511 200 |
@@ -474,16 +465,13 @@ La prévision pour 2018 est ainsi révisée à 483 800 emplois. La prévision in
 
 ### Développer et promouvoir la production agricole sous signes officiels de qualité
 
-<!-- tableau id=p019-t139 pages=19 -->
-Développer et promouvoir la production agricole sous signes officiels de qualité
+Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
 
-|  |
-| --- |
-| Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture INDICATEUR 4.1 Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) [Programme 149] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) [Programme 149]
 
 <!-- tableau id=p019-t262 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) | % | 5,8 | 6,6 | 7,5 | 8 | 8,8 | 10,4 |
@@ -518,16 +506,13 @@ Au regard de ces éléments, une nouvelle cible pour 2020 est fixée à 10.4 %, 
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p020-t312 pages=20 -->
-Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
+Programme 224 : Transmission des savoirs et démocratisation de la culture Programme 103 : Accompagnement des mutations économiques et développement de l'emploi
 
-|  |
-| --- |
-| Programme 224 : Transmission des savoirs et démocratisation de la culture Programme 103 : Accompagnement des mutations économiques et développement de l'emploi INDICATEUR 5.1 Taux d’appropriation de la revitalisation par les entreprises  [Programme 103] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux d’appropriation de la revitalisation par les entreprises  [Programme 103]
 
 <!-- tableau id=p020-t436 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de recouvrement par le Trésor Public des titres de perception relatifs à la revitalisation | % | nd | nd | 3 | nd | 3 | 2 |
@@ -604,16 +589,13 @@ Les crédits consacrés à l’EAC permettent d’envisager une prévision pour 
 
 ### Favoriser l'accès aux services publics
 
-<!-- tableau id=p022-t177 pages=22 -->
-Favoriser l'accès aux services publics
+Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire
 
-|  |
-| --- |
-| Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire INDICATEUR 6.1 Réduction du temps d'accès des usagers à une maison de services au public  [Programme 112] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Réduction du temps d'accès des usagers à une maison de services au public  [Programme 112]
 
 <!-- tableau id=p022-t286 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de population dans les communes de moins de 30 000 habitants à moins de 20 min d'une MSAP | % | 52 | 68 | 90 | 75 | 90 | 100 |
@@ -648,16 +630,13 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 
 ### Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur le territoire national et promouvoir la réalisation d'équipements structurants
 
-<!-- tableau id=p023-t230 pages=23 -->
-Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur le territoire national et promouvoir la réalisation d'équipements structurants
+Programme 219 : Sport
 
-|  |
-| --- |
-| Programme 219 : Sport INDICATEUR 7.1 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires  [Programme 219] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires  [Programme 219]
 
 <!-- tableau id=p023-t351 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 8,1 | 8,9 | 8,6 | 8,6 | 8,7 | 8,8 |
@@ -715,16 +694,13 @@ Des mesures correctrices ont été prises en 2018, le seuil de 1 000 euros (en Z
 
 ### Promouvoir la planification , la connaissance et le développement des territoires
 
-<!-- tableau id=p025-t152 pages=25 -->
-Promouvoir la planification , la connaissance et le développement des territoires
+Programme 135 : Urbanisme, territoires et amélioration de l'habitat
 
-|  |
-| --- |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat INDICATEUR 8.1 Taux de pénétration de la planification urbaine intercommunale  [Programme 135] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Taux de pénétration de la planification urbaine intercommunale  [Programme 135]
 
 <!-- tableau id=p025-t261 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux global de pénétration de la planification stratégique à l'échelle du SCOT | % | 82,5 | 86,9 | 90 | 88 | 93 | 95 |
@@ -766,16 +742,13 @@ Concernant les prévisions pour les SCOT : en 2018 et plus encore en 2019 (fin d
 
 ### Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand
 
-<!-- tableau id=p026-t139 pages=26 -->
-Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand
+Programme 138 : Emploi outre-mer
 
-|  |
-| --- |
-| Programme 138 : Emploi outre-mer INDICATEUR 9.1 Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM  [Programme 138] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM  [Programme 138]
 
 <!-- tableau id=p026-t260 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,3 | -0,5 | 0,6 | 0,2 | 0,4 | 0,6 |
@@ -823,16 +796,13 @@ S'agissant du second indicateur, on observe une diminution de l'écart entre le 
 
 ### Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports.
 
-<!-- tableau id=p027-t326 pages=27 -->
-Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports.
+Programme 203 : Infrastructures et services de transports
 
-|  |
-| --- |
-| Programme 203 : Infrastructures et services de transports INDICATEUR 10.1 Intérêt socio-économique des opérations  [Programme 203] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 10.1 Intérêt socio-économique des opérations  [Programme 203]
 
 <!-- tableau id=p027-t435 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intérêt socio-économique des opérations ferroviaires, fluviales et portuaires | € / € public investi | 1,8 | 0,5 | ND | 2,2 | 0,9 | >1,5 |
@@ -964,16 +934,13 @@ La prévision 2019 est fixée à 2. Celle-ci est inférieure à la cible. Elle t
 
 ### Promouvoir les projets de développement local
 
-<!-- tableau id=p030-t152 pages=30 -->
-Promouvoir les projets de développement local
+Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
-|  |
-| --- |
-| Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements INDICATEUR 11.1 Pourcentage de projets bénéficiant d'un effet de levier optimisé  [Programme 119] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Pourcentage de projets bénéficiant d'un effet de levier optimisé  [Programme 119]
 
 <!-- tableau id=p030-t261 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25% et 35% | % | 50,17 | 49,92 | 55 | 55 | 55 | 55 |
@@ -1000,16 +967,13 @@ La fixation de la cible à 55 % laisse néanmoins l'opportunité aux préfets d'
 
 ### Limiter l'exposition aux risques technologiques et naturels majeurs
 
-<!-- tableau id=p031-t152 pages=31 -->
-Limiter l'exposition aux risques technologiques et naturels majeurs
+Programme 181 : Prévention des risques
 
-|  |
-| --- |
-| Programme 181 : Prévention des risques INDICATEUR 12.1 Nombre de communes couvertes par un PPR  [Programme 181] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Nombre de communes couvertes par un PPR  [Programme 181]
 
 <!-- tableau id=p031-t261 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux cumulé d'approbation des PPRN par rapport aux PPRN prévus. | % | 87,7 | 92 | 93 | 93 | 94 | 94 |

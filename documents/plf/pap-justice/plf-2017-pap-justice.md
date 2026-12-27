@@ -617,13 +617,7 @@ LA MODERNISATION DE L’ADMINISTRATION JUDICIAIRE VISE À CONFORTER LA PLACE DES
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
-|  |
-| --- |
-| ÉVOLUTION DE LA MAQUETTE DE PERFORMANCE La maquette de performance est inchangée par rapport au PAP 2016. OBJECTIF N° 1 Améliorer la qualité et l’efficacité de la justice |
-<!-- /tableau -->
+ÉVOLUTION DE LA MAQUETTE DE PERFORMANCE La maquette de performance est inchangée par rapport au PAP 2016. OBJECTIF N° 1 Améliorer la qualité et l’efficacité de la justice
 
 La qualité et l’efficacité de la justice sont notamment appréciées à l’aune des délais de traitement, qu’il s’agisse de procédures civiles ou de procédures pénales. Les délais de traitement des affaires doivent pouvoir être réduits sans nuire à la qualité des décisions rendues. Ces délais doivent également être les plus homogènes possibles, afin de garantir au justiciable une égalité de traitement sur l’ensemble du territoire. La mesure des délais est complétée par des ratios de traitement d’affaires par fonctionnaire et magistrat, afin de rendre compte de l’implication constante des personnels de l’institution judiciaire quant à l’atteinte de cet objectif. Enfin, le taux de cassation des affaires est un indicateur éclairant la qualité des décisions rendues.
 
@@ -7568,16 +7562,11 @@ La maquette de performance est inchangée par rapport au PAP 2016.
 
 ### Optimiser la qualité et l’efficience des fonctions de soutien
 
-<!-- tableau id=p212-t249 pages=212 -->
-Optimiser la qualité et l’efficience des fonctions de soutien
-
-|  |
-| --- |
-| INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p212-t330 pages=212 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’écart budgétaire agrégé (immobilier judiciaire) | % | 1,76 |  | 4,07 | 2.64 | 2.09 | 1,95 |

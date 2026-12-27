@@ -472,17 +472,13 @@ Ces axes prioritaires s’inscrivent dans une trajectoire budgétaire pluriannue
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 – Part des dépenses de programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p019-t286 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les dépenses totales | % | 81,3 | 81,4 | Non déterminé | 80,5 | 80,3 | Non déterminé |
@@ -1204,17 +1200,13 @@ La dotation publique allouée à ARTE France en 2020 s’élève à 275,3 M€ H
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p040-t128 pages=40 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits
 
-|  |
-| --- |
-| OBJECTIF 1 – Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits |
-| INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p040-t286 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des investissements programmes dans les dépenses totales | % | 81 | 80 | 79 | 79 | 80 | 79 |
@@ -1674,17 +1666,13 @@ Note : les éléments présentés ci-après sont issus du budget rectificatif 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t128 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global |
-| INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p058-t290 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Inter : part de nouveautés parmi les titres diffusés | % | 54,9 | 54,3 | >=50 | Non déterminé | 53,1 | Non déterminé |
@@ -2298,17 +2286,13 @@ L’exercice 2020 est marqué par la diminution de la dotation publique (255,2 M
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t128 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p076-t286 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les charges d'exploitation | % | 68,7 | 66,7 | 69,7 | 68,1 | 66,3 | Non déterminé |
@@ -3211,17 +3195,13 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p100-t128 pages=100 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p100-t278 pages=100 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 86,61 | 93,68 | 100 | 99,5 | 96,47 | Non déterminé |
@@ -3838,17 +3818,13 @@ En 2019, dans le cadre de la contribution à l’effort de redressement des fina
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t128 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p119-t290 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 67,6 | 67,1 | 66,9 | Non déterminé | 66,0 | Non déterminé |

@@ -449,17 +449,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la prévention dans le domaine de la sécurité nationale
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la prévention dans le domaine de la sécurité nationale |
-| INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élaboration des plans communaux de sauvegarde dans les communes soumises à obligation légale | % | 51,6 | 60 | 62 | 63 | 64,7 | 65 |
@@ -540,16 +536,11 @@ S’agissant du taux de préfectures ayant activé leur centre opérationnel dé
 
 ### OBJECTIF N° 2 Optimiser les conditions de délivrance de titres fiables et l'efficience des services de délivrance de titres
 
-<!-- tableau id=p020-t354 pages=20 -->
-OBJECTIF N° 2 Optimiser les conditions de délivrance de titres fiables et l'efficience des services de délivrance de titres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures
 
 <!-- tableau id=p020-t436 pages=20 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les préfectures | 0/00 | SO | 0,37 | 0,47 | 0,47 | 0,50 | 0,50 |
@@ -603,16 +594,11 @@ S’agissant du délai de traitement de délivrance des cartes grises par l’AN
 
 ### OBJECTIF N° 3 Moderniser et rationaliser le contrôle de légalité
 
-<!-- tableau id=p021-t522 pages=21 -->
-OBJECTIF N° 3 Moderniser et rationaliser le contrôle de légalité
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de contrôle des actes prioritaires reçus en préfecture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de contrôle des actes prioritaires reçus en préfecture
 
 <!-- tableau id=p021-t602 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrôle des actes prioritaires reçus en préfecture | % | 91,7 | 93 | 100 | 95 | 89,6 | 100 |
@@ -668,16 +654,11 @@ Le résultat obtenu en 2014 pour cet indicateur (40 %) est supérieur à l’obj
 
 ### OBJECTIF N° 4 Améliorer la coordination des actions interministérielles
 
-<!-- tableau id=p023-t138 pages=23 -->
-OBJECTIF N° 4 Améliorer la coordination des actions interministérielles
-
-|  |
-| --- |
-| INDICATEUR 4.1 Délai d'instruction des dossiers ICPE et loi sur l'eau |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Délai d'instruction des dossiers ICPE et loi sur l'eau
 
 <!-- tableau id=p023-t220 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d'instruction des dossiers ICPE et loi sur l'eau | jours | 263 | 313 | 310 | 320 | 285 | 305 |
@@ -701,16 +682,11 @@ Globalement, les délais d’instruction se sont nettement améliorés en raison
 
 ### OBJECTIF N° 5 Développer les actions de modernisation et de qualité
 
-<!-- tableau id=p023-t568 pages=23 -->
-OBJECTIF N° 5 Développer les actions de modernisation et de qualité
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées
 
 <!-- tableau id=p023-t649 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de préfectures certifiées ou labellisées | % | 63 | 100 | 100 | SO | 98,09 | 100 |
@@ -2362,17 +2338,13 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF N° 1 Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p064-t308 pages=64 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 - Municipales 2014 | €/électeur inscrit | - | - | 2,86 | - | 3,10 |  |
@@ -2449,16 +2421,11 @@ La baisse du coût de ces élections par rapport à la budgétisation initiale p
 
 ### OBJECTIF N° 2 Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
 
-<!-- tableau id=p066-t329 pages=66 -->
-OBJECTIF N° 2 Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai de traitement des comptes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai de traitement des comptes
 
 <!-- tableau id=p066-t410 pages=66 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai séparant la date limite de remise des comptes (30 juin) et la date de transmission des documents à la direction des journaux officiels pour publication | mois | 5 | 5 | 5 | 5 | 5 | 5 |
@@ -3619,17 +3586,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la fonction juridique du ministère |
-| INDICATEUR 1.1 transversal Délai moyen de publication des textes d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Délai moyen de publication des textes d'application des lois
 
 <!-- tableau id=p099-t308 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de publication des textes d'application des lois | Mois | 11,95 | 1,99 | 6 | SO | 6,15 | 6 |
@@ -3668,16 +3631,11 @@ Le périmètre pris en compte est celui des lois promulguées entre le 1 er janv
 
 ### OBJECTIF N° 2 Rendre la gestion efficiente
 
-<!-- tableau id=p100-t170 pages=100 -->
-OBJECTIF N° 2 Rendre la gestion efficiente
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p100-t250 pages=100 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 77,36 | 76 | 78 | 77,50 | 77,50 | 80 |

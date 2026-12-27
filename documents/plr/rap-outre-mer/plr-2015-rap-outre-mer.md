@@ -490,17 +490,13 @@ En 2015, LADOM a maintenu la performance de ses interventions, puisque ce sont p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p022-t320 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | - 0,2 | - 0,9 | 0,6 | 0,6 | -0,4 | 0,6 |
@@ -557,16 +553,11 @@ Au regard de la situation en métropole, les mesures d’exonérations de cotisa
 
 ### Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
-<!-- tableau id=p024-t164 pages=24 -->
-Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p024-t244 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des volontaires stagiaires du SMA en fin de contrat | % | 76,3 | 77,4 | 76 | 76 | 76,3 | 78 |
@@ -2480,17 +2471,13 @@ En 2015, près de 18 500 jeunes ressortissants d’outre-mer ont bénéficié du
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p076-t308 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio du nombre de demandeurs de logements sociaux (hors demande de mutations internes) en fin d'année N rapporté au nombre de relogements de demandeurs au cours de l'année N (hors mutations internes) en outre-mer | Ratio | 9 | 5,5 | 9 | 9 | 5,8 | 7 |
@@ -2553,16 +2540,11 @@ L’indicateur n° 1.2 sur la « Durée moyenne de réalisation des opérations 
 
 ### Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
 
-<!-- tableau id=p078-t466 pages=78 -->
-Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p078-t548 pages=78 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions d'investissement | € | 2,1 | 2,6 | 2,1 | 2,1 | 2,4 | 2,1 |

@@ -855,17 +855,13 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) au niveau c
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR    mission 1.1 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement
 
 <!-- tableau id=p030-t290 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse positive du SIAO aux demandeurs d'hébergement | % | 34 | 45.2 | 33 | 46,9 | 42,1 | 53 |
@@ -1965,17 +1961,13 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t128 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF 1 – Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR    mission 1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p065-t286 pages=65 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes seules sans enfant | % | 25 | 24,5 | 25 | 25,4 | Non déterminé | 25 |
@@ -2684,17 +2676,13 @@ INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locati
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t128 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles
 
-|  |
-| --- |
-| OBJECTIF 1 – Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues et pour les demandeurs aux ressources les plus faibles |
-| INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p086-t286 pages=86 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2018 Réalisation › Sans objet | 2019 Réalisation › Sans objet | 2020 Prévision PAP 2020 › Sans objet | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 8.64 | 9,29 | 8,64 | 9.29 | 10.68 | 8,64 |
@@ -5422,17 +5410,13 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p160-t128 pages=160 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF 1 – Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p160-t286 pages=160 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale | écart | -2,5 | -2,5 | -1,9 | -2,0 | 1,6 | -1,0 |
@@ -7112,17 +7096,13 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p210-t128 pages=210 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Reconquérir la qualité de l'eau en Bretagne
 
-|  |
-| --- |
-| OBJECTIF 1 – Reconquérir la qualité de l'eau en Bretagne |
-| INDICATEUR 1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p210-t274 pages=210 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes | mg/L | 39,2 | 36,1 | 34,1 | 34,4 | 36,1 | 34,99 |
@@ -8464,17 +8444,13 @@ INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activit�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p245-t128 pages=245 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p245-t290 pages=245 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart toutes catégories confondues | Nombre étab./1000h | -32,3 | -33,7 | -27 | -28 | -29,1 | -27 |

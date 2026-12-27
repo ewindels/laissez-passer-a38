@@ -377,17 +377,13 @@ Au bilan, malgré les difficultés particulières de l’année 2020, les crédi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF 1 – Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand |
-| INDICATEUR    mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p016-t290 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,4 | 0,6 | 0,6 |  | 1,2 | 0,6 |
@@ -2504,17 +2500,13 @@ La mobilisation optimale des moyens du programme 123 aura ainsi contribué, en 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p070-t128 pages=70 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF 1 – Mieux répondre au besoin de logement social |
-| INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p070-t274 pages=70 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandeurs en attente d’un logement pour un logement attribué | ratio | 4,6 | 4,3 | 5 | 5 | 5,3 | 5 |

@@ -278,17 +278,13 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcement des réseaux basse tension
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcement des réseaux basse tension |
-| INDICATEUR 1.1 Coût moyen du km de fil |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen du km de fil
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen du km de câble souterrain posé | € | 12 910 | 23 240 | 12 677 | 94 000 | 93 503 | 12 500 |
@@ -328,16 +324,11 @@ S’agissant de l’indicateur 1.2, la baisse importante constatée des départs
 
 ### Sécurisation des réseaux basse tension en fils nus
 
-<!-- tableau id=p018-t256 pages=18 -->
-Sécurisation des réseaux basse tension en fils nus
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de km de fil nu |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de km de fil nu
 
 <!-- tableau id=p018-t338 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de km de fil nu | nombre | 37 244 | 27 636 | 36 000 | 27 636 | ND | 35 000 |
@@ -924,17 +915,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t128 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à l’électrification des sites isolés dans les zones non desservies par les réseaux d’électricité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à l’électrification des sites isolés dans les zones non desservies par les réseaux d’électricité |
-| INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole
 
 <!-- tableau id=p035-t320 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sites isolés en métropole ayant bénéficié d'une desserte en électricité par le biais d'un financement du CAS Facé | nombre | 10 | 23 | NS | 20 | 5 | NS |

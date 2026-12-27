@@ -1150,10 +1150,7 @@ Précisions méthodologiques
 
 Les dépenses de programmes sont comparées au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget du GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes. Prévisions 2013 et 2015 : malgré une baisse de la ressource publique la société s’efforcera de maintenir ses investissements dans la création au même niveau que 2012, la part du  total du budget  programmes devrait néanmoins diminuer à partir de 2012. Sources des données : ARTE France, et modifications de la trajectoire financière à partir de 2013, suite à la participation au redressement des finances publiques.
 
-<!-- tableau id=p038-t460 pages=38 -->
-| INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription
 
 <!-- tableau id=p038-t497 pages=38 -->
 (du point de vue de l’usager)

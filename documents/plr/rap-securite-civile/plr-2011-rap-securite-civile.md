@@ -759,10 +759,7 @@ Nombre d’heures de vol effectuées par l’ensemble de la flotte d’avions :
 | Total HDV | h | 8 172 | 5 738 | 7 746 | 6 650 | 6 517 |
 <!-- /tableau -->
 
-<!-- tableau id=p028-t369 pages=28 -->
-| INDICATEUR 1.3 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p028-t405 pages=28 -->
 (du point de vue du contribuable)
@@ -2450,15 +2447,11 @@ Si les colonnes curatives sont à la hausse, cela peut signifier une erreur d’
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-<!-- tableau id=p073-t548 pages=73 -->
-INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p073-t570 pages=73 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne "saison feux" | ratio | 14,4 | 22,2 | 10 | 10 | 12 | 10 |

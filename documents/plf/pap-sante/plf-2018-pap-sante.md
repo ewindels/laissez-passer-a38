@@ -2402,16 +2402,13 @@ Les deux objectifs « Assurer la délivrance de l'aide médicale de l’État da
 
 ### Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
 
-<!-- tableau id=p075-t323 pages=75 -->
-Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
+Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l’AME dans des délais raisonnables afin d’éviter une éventuelle dégradation de leur état de santé ou des refus de soins. Il vise également à assurer une bonne gestion du dispositif en promouvant la mise en place de contrôles approfondis pour éviter les fraudes.
 
-|  |
-| --- |
-| Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l’AME dans des délais raisonnables afin d’éviter une éventuelle dégradation de leur état de santé ou des refus de soins. Il vise également à assurer une bonne gestion du dispositif en promouvant la mise en place de contrôles approfondis pour éviter les fraudes. INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p075-t454 pages=75 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 39 | 25 | 25 | 25 | 25 | 20 |

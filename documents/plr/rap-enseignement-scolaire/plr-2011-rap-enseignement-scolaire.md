@@ -901,10 +901,7 @@ Pour la compétence 3 « compétences sociales et civiques », on se reposera à
 <!-- p. 36 -->
 <!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
-<!-- tableau id=p036-t124 pages=36 -->
-| INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 <!-- tableau id=p036-t160 pages=36 -->
 (du point de vue du citoyen)
@@ -1116,10 +1113,7 @@ Cet indicateur compare la « fluidité » des parcours scolaires en élémentair
 <!-- p. 41 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 41 -->
 
-<!-- tableau id=p041-t124 pages=41 -->
-| INDICATEUR 2.5 : Écarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.5 : Écarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
 <!-- tableau id=p041-t160 pages=41 -->
 (du point de vue du citoyen)
@@ -1185,10 +1179,7 @@ Source : MENJVA – DGRH
 
 Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet indicateur est obtenu par exploitation nationale des bases de gestion académiques. Il est calculé comme suit : nombre d’enseignants en activité ayant fait l’objet d’au moins une inspection pédagogique au cours des cinq dernières années scolaires rapporté au nombre d'enseignants en activité. Cet indicateur a été supprimé au PAP 2012.
 
-<!-- tableau id=p043-t510 pages=43 -->
-| INDICATEUR 3.2 : Part du volume de formation destinée à la spécialisation des personnels se consacrant à la grande difficulté scolaire ou au handicap |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Part du volume de formation destinée à la spécialisation des personnels se consacrant à la grande difficulté scolaire ou au handicap
 
 <!-- tableau id=p043-t550 pages=43 -->
 (du point de vue du contribuable)
@@ -1250,10 +1241,7 @@ Disposer d’un potentiel enseignant qualitativement adapté est l’une des con
 
 Une augmentation du taux d’absence, à moyens réels de remplacement constants, explique la légère dégradation du taux de couverture des absences pour congés de maladie et de maternité pour l’année scolaire 2010-2011 (mesuré par l’indicateur 3.3) et la progression du taux de rendement du remplacement (mesuré par l’indicateur 3.4). OBJECTIF n° 4 : Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p045-t237 pages=45 -->
-| INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p045-t273 pages=45 -->
 (du point de vue du contribuable)
@@ -3186,10 +3174,7 @@ Source : MENJVA –DEPP
 
 Champ : Enseignements public et privé, France métropolitaine + DOM hors académie de la Réunion Mode de calcul : La France participe au PISA (Programme International pour le Suivi des Acquis des élèves), piloté par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est fondée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans 45 langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1993) scolarisés dans les établissements sous tutelle du ministère de l’éducation nationale (sauf EREA) et du ministère de l’agriculture. La population visée couvre ainsi 96 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 177 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L'indicateur de l'Union européenne est calculé en faisant la moyenne des indicateurs des 25 pays (parmi les 27 états membres de l'Union européenne, y compris la Bulgarie et la Roumanie qui sont devenus membres en 2007) qui ont participé à PISA en 2006 et en 2009 (les deux pays manquants sont Chypre et Malte). L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de la dernière enquête publiée (2009) ont été reportés pour les exercices 2010 et 2011.
 
-<!-- tableau id=p093-t543 pages=93 -->
-| INDICATEUR 1.8 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.8 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT)
 
 <!-- tableau id=p093-t579 pages=93 -->
 (du point de vue du citoyen)
@@ -7802,10 +7787,7 @@ Mode de calcul :
 
 - compétences 2, 4, 5, 6 et 7 : les valeurs restent en 2011 calculées à partir d’un protocole expérimental, sur la base des attestations de maîtrise des compétences du socle, telles que déclarées par les enseignants des élèves dans le livret personnel de compétences (LPC), d’un échantillon représentatif de 277 écoles visées au départ (8 073 élèves) ; les valeurs sont donc assorties d’intervalles de confiance, parfois très larges du fait de grandes différences observées entre écoles concernant les attestations et d’un taux de non-réponse élevé. L’interprétation des éventuelles évolutions devra en tenir compte. Le travail de fiabilisation des indicateurs se poursuit en 2012 pour la compétence 2 (pratique d’une langue vivante étrangère) et la compétence 5 (culture humaniste) à partir des évaluations CEDRE (cycle d’évaluations disciplinaires réalisées sur échantillons).
 
-<!-- tableau id=p211-t238 pages=211 -->
-| INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 (du point de vue du citoyen)
 
@@ -8260,12 +8242,9 @@ Commentaires techniques
 
 Sources : MENJVA – DEPP, MESR – SIES Champ : enseignements public + privé, France métropolitaine + DOM Mode de calcul : Ce taux est calculé comme suit : (bacheliers professionnels de la session N inscrits en STS public et privé l’année N / N+1) x 100 / (bacheliers professionnels session N).
 
-<!-- tableau id=p222-t314 pages=222 -->
 L’exploitation des différentes sources comporte des risques de doubles comptes.
 
-| INDICATEUR 4.4 : Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d’emploi |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.4 : Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p222-t350 pages=222 -->
 (du point de vue du citoyen)
@@ -10280,12 +10259,7 @@ ACTION n° 10 : Transports scolaires
 
 #### OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
 
-<!-- tableau id=p270-t232 pages=270 -->
-OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
-
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p270-t268 pages=270 -->
 (du point de vue de l’usager)

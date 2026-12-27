@@ -822,17 +822,13 @@ D’importantes avancées ont été menées concernant le véhicule automatisé 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service
 
 <!-- tableau id=p029-t320 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des coûts de construction des opérations routières, ferroviaires, fluviales et portuaires par rapport aux prévisions | % | -1,1 | 0,8 | 2,5 | ND | 7,6 | <0,0 |
@@ -985,16 +981,11 @@ Comme pour les prévisions 2018 actualisées du PAP 2019, une opération (RN171-
 
 ### Améliorer la qualité des infrastructures de transports
 
-<!-- tableau id=p033-t152 pages=33 -->
-Améliorer la qualité des infrastructures de transports
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré
 
 <!-- tableau id=p033-t233 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût kilométrique moyen des opérations de régénération | k€ courants par km | 1307 | 1334 | 1300 | 1429 | 1548 | <1305 |
@@ -1105,16 +1096,11 @@ Concernant la remise en route des écluses et des biefs il a été nécessaire d
 
 ### Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
 
-<!-- tableau id=p036-t557 pages=36 -->
-Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Part modale des transports non routiers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Part modale des transports non routiers
 
 <!-- tableau id=p036-t638 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part modale des transports collectifs terrestres dans l'ensemble des transports intérieurs de voyageurs | % | 17,8 | 18,2 | 19,7 | 18,3 | 17,9 (provisoire) | >19,8 |
@@ -4262,17 +4248,13 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t127 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement |
-| INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p106-t320 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98,5 | 98,7 | >98 | >98 | 98,6 | >98 |
@@ -4360,16 +4342,11 @@ Les contrôles au titre de l’État du port ont permis d’atteindre les object
 
 ### Promouvoir la flotte de commerce et l'emploi maritime
 
-<!-- tableau id=p108-t152 pages=108 -->
-Promouvoir la flotte de commerce et l'emploi maritime
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale
 
 <!-- tableau id=p108-t257 pages=108 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'actifs maritimes parmi les élèves sortis de l'ENSM | % | 79,9 | 77,1 | 90 | 85 | 82 | 90 |
@@ -4425,16 +4402,11 @@ La flotte de transport a gagné 5 unités tandis que 6 sorties ont eu lieu dans 
 
 ### Mieux contrôler les activités maritimes et en particulier la pêche
 
-<!-- tableau id=p109-t515 pages=109 -->
-Mieux contrôler les activités maritimes et en particulier la pêche
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d’infractions constatées à la pêche |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- tableau id=p109-t596 pages=109 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'infractions constatées dans le contrôle des pêches | % | 7,2 | 7,4 | 7,5 | 7,5 | 5,9 | 7,5 |
@@ -5753,17 +5725,13 @@ Enfin la stratégie nationale pour la biodiversité a pour but de préserver, re
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau |
-| INDICATEUR 1.1 Masses d'eau en bon état |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Masses d'eau en bon état
 
 <!-- tableau id=p147-t308 pages=147 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bon état sur le paramètre biologique invertébré | % | 80 | 81 | 82 | 82 | 81 | 84 |
@@ -5833,16 +5801,11 @@ Une très légère augmentation du degré de réalisation de cet indicateur est 
 
 ### Préserver et restaurer la biodiversité
 
-<!-- tableau id=p149-t152 pages=149 -->
-Préserver et restaurer la biodiversité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Préservation de la biodiversité ordinaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Préservation de la biodiversité ordinaire
 
 <!-- tableau id=p149-t233 pages=149 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'abondance des oiseaux communs, catégorie des oiseaux inféodés à certains milieux | % | 70 | 71 | 77 | 71,5 | nd | 77 |
@@ -9305,17 +9268,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p239-t127 pages=239 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Veiller aux retombées collectives des activités techniques, scientifiques et économiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Veiller aux retombées collectives des activités techniques, scientifiques et économiques |
-| INDICATEUR 1.1 Production et diffusion des connaissances scientifiques et techniques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production et diffusion des connaissances scientifiques et techniques
 
 <!-- tableau id=p239-t308 pages=239 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de publications destinées aux collectivités publiques par agent du Cérema | Nombre | 0,50 | 0,46 | 0,54 | 0,52 | 0,53 | 0,58 |
@@ -9434,16 +9393,11 @@ Ce résultat doit en outre être relativisé. Cet indicateur est en effet fortem
 
 ### Cérema : devenir le centre de ressources et d'expertises partagé entre l'État et les collectivités territoriales, en appui aux politiques publiques d'aménagement durable des territoires
 
-<!-- tableau id=p242-t357 pages=242 -->
-Cérema : devenir le centre de ressources et d'expertises partagé entre l'État et les collectivités territoriales, en appui aux politiques publiques d'aménagement durable des territoires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales
 
 <!-- tableau id=p242-t438 pages=242 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de l'activité du Cérema réalisée dans le cadre d'actions de partenariat et d'innovation (API) en relation avec les collectivités territoriales | % | 5,0 | 6,0 | 7,0 | 7,0 | 7 | 9,0 |
@@ -9468,16 +9422,11 @@ Le résultat 2018 (7 %) est en hausse par rapport à 2017 (6 %) et conforme aux 
 
 ### IGN : élaborer une description du territoire faisant autorité
 
-<!-- tableau id=p243-t152 pages=243 -->
-IGN : élaborer une description du territoire faisant autorité
-
-|  |
-| --- |
-| INDICATEUR 3.1 Appétence pour les données de l'IGN |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Appétence pour les données de l'IGN
 
 <!-- tableau id=p243-t233 pages=243 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de données consultées en ligne ou téléchargées via l'écosystème du Géoportail | % | 556,7 | 737,6 | 700 | 816 | 1025,7 | 850 |
@@ -9518,16 +9467,11 @@ La cible 2018 est largement dépassée car la fixation de l’objectif anticipai
 
 ### Météo-France : disposer d'un système performant de prévision météorologique et d'avertissement des risques météorologiques
 
-<!-- tableau id=p244-t164 pages=244 -->
-Météo-France : disposer d'un système performant de prévision météorologique et d'avertissement des risques météorologiques
-
-|  |
-| --- |
-| INDICATEUR 4.1 Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique
 
 <!-- tableau id=p244-t257 pages=244 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'évènements détectés avec une anticipation supérieure à 3 heures | % | 82 | 89 | >86 | >86 | 90 | >86 |
@@ -9557,16 +9501,11 @@ Sous-indicateur 4.1.2 En 2018, le sous-indicateur conserve la valeur record atte
 
 ### Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique vers un développement durable
 
-<!-- tableau id=p245-t164 pages=245 -->
-Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique vers un développement durable
-
-|  |
-| --- |
-| INDICATEUR 5.1 Nombre d'emplois dans les éco-activités |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Nombre d'emplois dans les éco-activités
 
 <!-- tableau id=p245-t245 pages=245 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois dans les éco-activités | ETP | 456 050 | 468 000 (résultat provisoire) | 481 900 | 483800 | ND | 511 200 |
@@ -11630,17 +11569,13 @@ Une composante importante de cette dotation budgétaire s’inscrit dans le cadr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p299-t127 pages=299 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement |
-| INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p299-t320 pages=299 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l'inspection (en ETPT) | ratio | 20,5 | 20,4 | 21 | 20.5 | 20 | 21 |
@@ -11687,16 +11622,11 @@ Ces mesures vont s’amplifier dans le cadre des nouvelles orientations stratég
 
 ### Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
 
-<!-- tableau id=p300-t470 pages=300 -->
-Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité du fonds déchets |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité du fonds déchets
 
 <!-- tableau id=p300-t551 pages=300 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficacité du fonds déchets | kt/an | 2294 | 2792 | 2000 | 2000 | 3830 | 2000 |
@@ -11727,16 +11657,11 @@ Par ailleurs, l’ADEME se mobilise afin de soutenir financièrement la créatio
 
 ### Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
 
-<!-- tableau id=p301-t360 pages=301 -->
-Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de communes couvertes par un PPR |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de communes couvertes par un PPR
 
 <!-- tableau id=p301-t441 pages=301 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux cumulé d'approbation des PPRN par rapport aux PPRN prévus. | % | 87,7 | 92 | 93 | 93 | 95 | 94 |
@@ -11795,16 +11720,11 @@ En ce qui concerne la fiabilité de la carte de vigilance « crues », la valeur
 
 ### Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
 
-<!-- tableau id=p302-t604 pages=302 -->
-Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
-
-|  |
-| --- |
-| INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- tableau id=p302-t685 pages=302 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décisions de l'ASN de l'année N prises dans les délais prévus | % | 91 | 91 | 91 | 90 | 91 | 92 |
@@ -14661,17 +14581,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p371-t127 pages=371 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables |
-| INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME
 
 <!-- tableau id=p371-t320 pages=371 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière biomasse industrie euros/Tep | €/tep | 599 | 747 | 700 | 700 | 741 | 700 |
@@ -14732,16 +14648,11 @@ Le fonds, géré par l’ADEME, a permis au cours de la période 2009-2018 la cr
 
 ### Réduire les émissions de gaz à effet de serre
 
-<!-- tableau id=p373-t152 pages=373 -->
-Réduire les émissions de gaz à effet de serre
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Emissions de gaz à effet de serre par habitant |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Emissions de gaz à effet de serre par habitant
 
 <!-- tableau id=p373-t233 pages=373 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions de gaz à effet de serre par habitant | MtCO2eq/hab | 6,34 | 6,33 | 5,72 | 6,10 | 6,03 | 5,47 |
@@ -16396,17 +16307,13 @@ Certaines dépenses telles que le budget du Médiateur national de l’énergie,
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p420-t127 pages=420 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
 
-|  |
-| --- |
-| OBJECTIF N° 1 Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie |
-| INDICATEUR 1.1 Nombre de ménages bénéficiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de ménages bénéficiaires
 
 <!-- tableau id=p420-t320 pages=420 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de ménages bénéficiaires | Nombre | 3 373 000 | nd | 4000000 |  | 3603776 | 4000000 |

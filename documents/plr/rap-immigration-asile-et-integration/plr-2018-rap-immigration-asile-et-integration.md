@@ -427,17 +427,13 @@ Concernant le programme frontières sécurisées et fluides (PFSF), ex programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile |
-| INDICATEUR 1.1 Part des demandeurs d'asile hébergés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile hébergés | % | 46 | 47 | 64 | 50 | 48 | 82 |
@@ -499,16 +495,11 @@ Dans le contexte d’une augmentation continue de la demande d’asile, la prév
 
 ### Réduire les délais de traitement de la demande d'asile
 
-<!-- tableau id=p024-t152 pages=24 -->
-Réduire les délais de traitement de la demande d'asile
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p024-t233 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de décisions rendues dans l'année par équivalent temps plein d'agent instructeur | Dossier | 407 | 409 | 404-412 | 404-412 | 410 | 404-412 |
@@ -527,16 +518,11 @@ En 2018, l’OFPRA a pu être en mesure de traiter la quasi-totalité du flux (1
 
 ### Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
-<!-- tableau id=p024-t571 pages=24 -->
-Améliorer l'efficacité de la lutte contre l'immigration irrégulière
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Nombre de retours forcés exécutés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Nombre de retours forcés exécutés
 
 <!-- tableau id=p024-t652 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours forcés exécutés | Nombre | 12 961 | 14 270 | * | * | 15 677 | * |
@@ -2170,17 +2156,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t127 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR 1.1 mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p065-t320 pages=65 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte du niveau A1 | % | ND | 60 | 65 | 65 | 62 | 75 |
@@ -2210,16 +2192,11 @@ S’agissant du taux moyen d’atteinte du niveau A1, il est légèrement infér
 
 ### Améliorer l'efficacité du traitement des dossiers de naturalisation
 
-<!-- tableau id=p066-t152 pages=66 -->
-Améliorer l'efficacité du traitement des dossiers de naturalisation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p066-t233 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des décisions positives | Jours | 365 | 296 | 355 | 325 | 281 | 345 |

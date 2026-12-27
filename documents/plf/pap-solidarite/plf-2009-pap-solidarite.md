@@ -592,10 +592,7 @@ Précision méthodologique : Différentiel entre le taux d’emploi à temps ple
 
 Choix de l’objectif : Le rapport de la commission « famille, vulnérabilité, pauvreté » de 2005, a proposé une nouvelle combinaison entre les sources de revenus, plus favorable que celle d’aujourd’hui, pour répondre au constat que, pour une part de plus en plus importante de la population, les minima sociaux sont devenus des maxima indépassables et que, pour une proportion également plus importante des ménages, le travail ne permet pas de franchir le seuil de pauvreté. Dans cet esprit, la réforme des minima sociaux qu’esquissent les expérimentations du revenu de solidarité active, vise à les mettre tant au service de l’emploi que de la réduction de la pauvreté. L’efficacité du RSA dans la lutte contre la pauvreté des bénéficiaires est un objectif satisfaisant tant le citoyen, l’usager que le contribuable : il satisfait le citoyen en garantissant une meilleure cohésion sociale associée au recul de l’exclusion sociale que représente la relégation durable sous le seuil de pauvreté d’une part importante de la population. Il bénéficie à l’usager de ces politiques auquel il assure que ses ressources globales, même pour une activité partielle ou intermittente, lui permettent de franchir le seuil de pauvreté. Choix de l’indicateur 2.1 : L’indicateur, décliné en deux sous-indicateurs selon le public visé (allocataires du RMI ou de l’API), doit permettre de comparer le taux de sortie des dispositifs RMI et API des allocataires en territoire expérimental à celui des zones témoins.
 
-<!-- tableau id=p030-t579 pages=30 -->
-| INDICATEUR 2.1 : Différentiel entre le taux de sortie du dispositif des allocataires en territoire expérimental et de ceux hors territoire expérimental |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Différentiel entre le taux de sortie du dispositif des allocataires en territoire expérimental et de ceux hors territoire expérimental
 
 <!-- tableau id=p030-t622 pages=30 -->
 (du point de vue du citoyen)
@@ -1495,17 +1492,15 @@ Le dispositif de l’aide sociale à l’enfance est défini par des lois et dé
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants |
-| L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement développées dans le cadre des Réseaux d’écoute, d’appui et d’accompagnement des parents (présentation de l’action 1).  Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions. INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement développées dans le cadre des Réseaux d’écoute, d’appui et d’accompagnement des parents (présentation de l’action 1).  Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions.
+
+#### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans
 
 <!-- tableau id=p062-t348 pages=62 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. | % |  | 74 | 80 | 80 | 85 | 100 |

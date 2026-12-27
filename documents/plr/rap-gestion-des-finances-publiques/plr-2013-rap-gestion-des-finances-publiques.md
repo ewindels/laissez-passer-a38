@@ -7112,12 +7112,7 @@ Le programme « Facilitation et sécurisation des échanges » regroupe les cré
 
 #### OBJECTIF n° 1 : Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
 
-<!-- tableau id=p201-t244 pages=201 -->
-OBJECTIF n° 1 : Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
-
-| INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande
 
 <!-- tableau id=p201-t280 pages=201 -->
 (du point de vue du citoyen)
@@ -10692,12 +10687,9 @@ Commentaires techniques
 
 Mode de calcul : La méthodologie de cet indicateur a été profondément renouvelée en PAP 2011, afin d’approfondir son volet qualitatif. La contractualisation porte sur un nombre d’engagements moins important mais est axée  sur des enjeux plus complexes. L’indicateur global est calculé à partir de trois ratios « engagements réalisés / engagements réciproques validés » dans les trois domaines suivants : - la réforme de l’état et la rénovation du dialogue social ; - favoriser la fluidité des parcours professionnels par un cadre statutaire mieux adapté et rémunérer la performance ; - les politiques prioritaires de GRH (conditions de recrutement et d’emploi des agents non titulaires, promotion de l’égalité, conditions de travail et environnement professionnel.
 
-<!-- tableau id=p289-t487 pages=289 -->
 Source des données : DGAFP, bureau de l’animation interministérielle, de l’évaluation des politiques de RH et de l’égalité professionnelle
 
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
 (du point de vue du contribuable)
 

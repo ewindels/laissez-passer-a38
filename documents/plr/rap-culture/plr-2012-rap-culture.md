@@ -7736,10 +7736,7 @@ NB2 : l’augmentation d’1/2 point du résultat de l’indicateur revient à f
 
 Sources des données : l’outil de collecte et d’analyse ministériel OPUS permet de centraliser les informations des DRAC. Les données des années 2010, 2011 et 2012 portent sur 23 DRAC ; pour 2012, trois DRAC  n’ont pas été en mesure de renseigner les indicateurs relatifs à l’éducation artistique et culturelle (Guyane, Haute-Normandie, Réunion). Les données relatives au nombre d’enfants scolarisés dans les différentes régions sont issues des informations fournies aux DRAC par le ministère de l’Éducation nationale.
 
-<!-- tableau id=p218-t181 pages=218 -->
-| INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p218-t218 pages=218 -->
 (du point de vue de l’usager)

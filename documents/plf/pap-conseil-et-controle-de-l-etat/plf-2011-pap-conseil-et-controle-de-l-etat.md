@@ -2028,15 +2028,11 @@ Le nombre de réunions de sections et de plénières est déduit de l’indicate
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
-<!-- tableau id=p068-t684 pages=68 -->
-INDICATEUR 1.3 : Relations avec le Parlement
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p068-t702 pages=68 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre | 12 | 14 | 12 | ND | ND |

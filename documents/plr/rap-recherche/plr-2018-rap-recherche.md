@@ -989,17 +989,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Répondre aux besoins de qualification supérieure par la formation tout au long de la vie
 
-|  |
-| --- |
-| OBJECTIF N° 1 Répondre aux besoins de qualification supérieure par la formation tout au long de la vie |
-| INDICATEUR 1.1 mission Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p037-t320 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale | % | 50,4 | 51,3 | 49,9 | 49,9 | ND | 50 |
@@ -1198,16 +1194,11 @@ Cette politique s'inscrit dans le cadre communautaire stratégique et de coopér
 
 ### Améliorer la réussite des étudiants
 
-<!-- tableau id=p043-t152 pages=43 -->
-Améliorer la réussite des étudiants
-
-|  |
-| --- |
-| INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p043-t233 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des sortants du supérieur sans diplôme post-bac | % | ND | ND | 16,8 | 16,8 | ND | 16 |
@@ -1372,16 +1363,11 @@ Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.4) a connu une 
 
 ### Produire des connaissances scientifiques au meilleur niveau international
 
-<!-- tableau id=p048-t515 pages=48 -->
-Produire des connaissances scientifiques au meilleur niveau international
-
-|  |
-| --- |
-| INDICATEUR 3.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p048-t596 pages=48 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l'Union européenne | % | 8,3 | 8,2 (p) | 8,1 | 8 | 8,1 (p) | 8 |
@@ -1455,16 +1441,11 @@ Quant au quatrième sous-indicateur, il est nécessaire de rappeler qu’une ana
 
 ### Améliorer le transfert et la valorisation des résultats de la recherche
 
-<!-- tableau id=p051-t152 pages=51 -->
-Améliorer le transfert et la valorisation des résultats de la recherche
-
-|  |
-| --- |
-| INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p051-t233 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle | k€ | 23 275 | ND | 21 000 | 23 275 | ND | 21 000 |
@@ -1540,16 +1521,11 @@ Le montant de recette nette générée par les redevances sur titre de propriét
 
 ### Renforcer l'ouverture européenne et internationale des établissements
 
-<!-- tableau id=p052-t640 pages=52 -->
-Renforcer l'ouverture européenne et internationale des établissements
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations
 
 <!-- tableau id=p052-t733 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inscrits en master | % | 14,4 | 14,5 | 14,2 | 14 | 14,6 | 15,3 |
@@ -1725,16 +1701,11 @@ Par ailleurs, le Ministère a initié une réflexion sur sa stratégie d’attra
 
 ### Améliorer l'efficience des opérateurs
 
-<!-- tableau id=p057-t500 pages=57 -->
-Améliorer l'efficience des opérateurs
-
-|  |
-| --- |
-| INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p057-t581 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des mentions à faibles effectifs (L): inférieur à 50 | % | 33,9 | 31,5 | 35,2 | 32,8 | 30,8 | 30 |
@@ -5754,17 +5725,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p154-t127 pages=154 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales |
-| INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p154-t320 pages=154 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employeurs, cadres, professions intermédiaires | % | 78 | 79 | 82 | 80 | N.D | 82 |
@@ -5864,16 +5831,11 @@ Par ailleurs, la politique conduite par le ministère vise à renforcer la pours
 
 ### Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
 
-<!-- tableau id=p158-t152 pages=158 -->
-Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
-
-|  |
-| --- |
-| INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p158-t233 pages=158 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de places pour 100 étudiants boursiers | Nombre | 25,4 | 25,3 | 25,5 | 25,4 | 24,6 | 25,6 |
@@ -5935,16 +5897,11 @@ Le taux de couverture des dépenses par les ressources propres passe à 56,5 % e
 
 ### Développer le suivi de la santé des étudiants
 
-<!-- tableau id=p160-t152 pages=160 -->
-Développer le suivi de la santé des étudiants
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- tableau id=p160-t233 pages=160 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel | % | 21,5 | 21,5 | 21,5 | 21,5 | 21,5 | 22 |
@@ -7306,17 +7263,13 @@ L’effort pour mener ces priorités scientifiques et technologiques se concrét
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p197-t127 pages=197 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Produire des connaissances scientifiques au meilleur niveau international
 
-|  |
-| --- |
-| OBJECTIF N° 1 Produire des connaissances scientifiques au meilleur niveau international |
-| INDICATEUR 1.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p197-t308 pages=197 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique mondiale | % | 1,77 | 1,71 | 1,74 | 1,67 | 1,64 (valeur provisoire) | 1,70 |
@@ -7393,16 +7346,11 @@ Enfin, si on examine l'évolution de la position des opérateurs du programmes 1
 
 ### Promouvoir le transfert et l'innovation
 
-<!-- tableau id=p200-t152 pages=200 -->
-Promouvoir le transfert et l'innovation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p200-t233 pages=200 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des redevances sur titre de propriété intellectuelle | M€ | 43,31 | 54,79 | 43 | 47 | 49 | 46 |
@@ -7472,16 +7420,11 @@ Les organismes de recherche du programme 172 produisent des connaissances qui pe
 
 ### Participer activement à la construction de l'Europe de la recherche
 
-<!-- tableau id=p203-t152 pages=203 -->
-Participer activement à la construction de l'Europe de la recherche
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p203-t245 pages=203 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne | % | 2,4 | 2,4 | H2020 : 2,1 | 2,0 | H2020 : 2,5 | 2,5 |
@@ -7557,16 +7500,11 @@ S’agissant de la part des co-publications avec les pays de l'Union européenne
 
 ### Développer le rayonnement international de la recherche française
 
-<!-- tableau id=p206-t206 pages=206 -->
-Développer le rayonnement international de la recherche française
-
-|  |
-| --- |
-| INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p206-t287 pages=206 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de chercheurs étrangers dans les recrutements | % | 32,5 | 31,6 | 33,5 | 33,5 | 31 | 35 |
@@ -12912,17 +12850,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p335-t127 pages=335 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises |
-| INDICATEUR 1.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p335-t308 pages=335 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part française des publications de référence internationale liées à la recherche spatiale dans la production mondiale | % | 4,2 | 3,9 | 4,0 | 3,9 | 3,9 | 3,8 |
@@ -12971,16 +12905,11 @@ Sur le marché des lancements, Arianespace a pu de nouveau réaliser une excelle
 
 ### Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable
 
-<!-- tableau id=p337-t290 pages=337 -->
-Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p337-t371 pages=337 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du marché « ouvert » des lancements de satellites prise par Arianespace. | % | 65 | 47 | * | * | 72 | >= 50 |
@@ -13019,16 +12948,11 @@ Le résultat 2018 de la part du marché ouvert des lancements de satellites (ind
 
 ### Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p338-t396 pages=338 -->
-Maîtriser les technologies et les coûts dans le domaine spatial
-
-|  |
-| --- |
-| INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p338-t477 pages=338 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen des coûts | % | 0,9 | 2,5 | 3,0 | * | 2,1 | 3 |
@@ -13068,16 +12992,11 @@ Les retours d’expérience des différentes missions, qui ont eu lieu cette ann
 
 ### Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p340-t164 pages=340 -->
-Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p340-t257 pages=340 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites de communication ou de navigation | Nombre | 246 | 288 | 250 | 250 | 320 | 250 |
@@ -13103,16 +13022,11 @@ S’agissant d’observation et de sécurité / défense, le nombre de satellite
 
 ### Parfaire l’intégration européenne de la recherche spatiale française
 
-<!-- tableau id=p341-t152 pages=341 -->
-Parfaire l’intégration européenne de la recherche spatiale française
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p341-t233 pages=341 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 71 | 73 | 70,5 | 70,5 | 75 | 70 |
@@ -14125,17 +14039,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p366-t127 pages=366 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international |
-| INDICATEUR 1.1 Production scientifique des instituts de recherche du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p366-t308 pages=366 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de publications dans des revues scientifiques internationales par chercheur | Nb | 0,84 | 0,98 | 0,84 | 0,93 | 1,06 | 0,87 |
@@ -14265,16 +14175,11 @@ Centre Scientifique et Technique du Bâtiment (CSTB) La part des contrats europ�
 
 ### Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
 
-<!-- tableau id=p369-t480 pages=369 -->
-Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p369-t573 pages=369-370 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 19,2 | 21,28 | 20,14 | 20,93 | 20,25 | 20,88 |
@@ -14404,16 +14309,11 @@ La légère progression du ratio en 2018 est portée principalement par la crois
 
 ### Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle
 
-<!-- tableau id=p373-t259 pages=373 -->
-Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle
-
-|  |
-| --- |
-| INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p373-t340 pages=373 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de grands projets d’investissement n’ayant pas dépassé de plus de 10 % le coût à terminaison incluant la marge pour aléas sur responsabilité CEA | % | 78 | 62 | 85 | 70 | 53 | > 85 |
@@ -14444,16 +14344,11 @@ Des mesures correctrices sont prévues en 2019 et 2020 : gels de certains projet
 
 ### Soutenir par la recherche, le développement des nouvelles technologies de l’énergie (NTE) et de l’efficacité énergétique
 
-<!-- tableau id=p374-t194 pages=374 -->
-Soutenir par la recherche, le développement des nouvelles technologies de l’énergie (NTE) et de l’efficacité énergétique
-
-|  |
-| --- |
-| INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- tableau id=p374-t287 pages=374 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de brevets CEA déposés dans l'année dans le domaine des NTE | Nombre | 266 | 259 | 230 | 230 | 200 | 230 |
@@ -14491,16 +14386,11 @@ Sous-indicateur 4.1.4 Les ressources propres tirées par IFPEN de la valorisatio
 
 ### Produire les connaissances scientifiques et l'expertise nécessaires au maintien d'un très haut niveau de protection contre les risques nucléaires et radiologiques
 
-<!-- tableau id=p375-t320 pages=375 -->
-Produire les connaissances scientifiques et l'expertise nécessaires au maintien d'un très haut niveau de protection contre les risques nucléaires et radiologiques
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p375-t413 pages=375 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des bénéficiaires de l’expertise de l’IRSN (services de l’État et autorités de sûreté) | % | 95,5 | 96,7 | > 90 | >90 | 96,8 | > 90 |
@@ -16571,17 +16461,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p431-t127 pages=431 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité |
-| INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p431-t320 pages=431 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance depuis 2009 de la valeur ajoutée des entreprises de moins de 250 personnes membres d'un pôle de compétitivité et celui des entreprises des mêmes secteurs | % | 37 | >=37 | 28 | >=34 | Nd | >=28 |
@@ -16612,16 +16498,11 @@ L’efficacité du dispositif est mesurée par l’indicateur 1.1. Cet indicateu
 
 ### Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche
 
-<!-- tableau id=p432-t152 pages=432 -->
-Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p432-t245 pages=432 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Part du montant des contrats de recherche et des partenariats rapporté à l’ensemble des ressources consacrées à la recherche | % | 42 | 40,4 | 44 | 40,5 | 38,8 | 46 |
@@ -16658,16 +16539,11 @@ Le volume des ressources propres en recherche a continué de s’éroder en 2018
 
 ### Contribuer au développement des entreprises technologiquement innovantes
 
-<!-- tableau id=p433-t336 pages=433 -->
-Contribuer au développement des entreprises technologiquement innovantes
-
-|  |
-| --- |
-| INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
 <!-- tableau id=p433-t429 pages=433 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance à 3 ans du CA des entreprises soutenues par les aides à l'innovation de Bpifrance Financement et celui des entreprises similaires | Points | 8,0 | 8,6 | >0 | >0 | 9,4 | >0 |
@@ -16716,16 +16592,11 @@ Indicateur 3.2 : Les pourcentages sont à prendre avec circonspection s’agissa
 
 ### Développer l'efficience et l'attractivité des formations des écoles du programme
 
-<!-- tableau id=p434-t501 pages=434 -->
-Développer l'efficience et l'attractivité des formations des écoles du programme
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût unitaire de formation par étudiant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût unitaire de formation par étudiant
 
 <!-- tableau id=p434-t582 pages=434 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par étudiant | indice | 90 | 90,5 | 88 | 88 | 86,5 | 86 |
@@ -18605,17 +18476,13 @@ Les versements de crédits en 2018 s’élèvent à 174,7 M€, en retrait de 4,
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p480-t127 pages=480 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'orientation des programmes de recherche civile répondant à des besoins de la défense
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'orientation des programmes de recherche civile répondant à des besoins de la défense |
-| INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p480-t332 pages=480 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. | % | 82,6 | 77 | 87 | 86 | 83 | 87 |
@@ -19330,17 +19197,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p500-t127 pages=500 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique |
-| INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p500-t332 pages=500 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fréquentation physique | Nombre de millions | 2,45 | 2,5 | 2,63 | 2,63 | 2,69 | 2,67 |
@@ -19377,16 +19240,11 @@ Le taux de satisfaction des visiteurs (77,1 %), bien qu’en légère baisse par
 
 ### Renforcer l'autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l'amélioration de la part de leurs ressources propres
 
-<!-- tableau id=p501-t287 pages=501 -->
-Renforcer l'autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l'amélioration de la part de leurs ressources propres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p501-t368 pages=501 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de ressources propres d'Universcience | % | 18,45 | 19,88 | 21,37 | 21,37 | 21,82 | 23 |
@@ -20250,17 +20108,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p530-t127 pages=530 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international
 
-|  |
-| --- |
-| OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international |
-| INDICATEUR 1.1 Taux d’insertion des diplômés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p530-t320 pages=530 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des diplômés dans les 24 mois suivant l'obtention du diplôme | % | 89,9 | 95 | 90,5 | 95 | 95 | 90,5 |
@@ -20290,16 +20144,11 @@ Le stage de fin d’études est en tête des moyens d’accès au 1er emploi, de
 
 ### Organiser les formations dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p531-t194 pages=531 -->
-Organiser les formations dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'État (cursus de référence) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'État (cursus de référence)
 
 <!-- tableau id=p531-t275 pages=531 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par étudiant pour l'État (cursus de référence) | € | 14 689 | 15 038 | 14 900 | 15 100 | 14 041 | 15 300 |
@@ -20324,16 +20173,11 @@ Le cas de la filière paysagiste est spécifique : du fait des faibles effectifs
 
 ### Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
-<!-- tableau id=p532-t164 pages=532 -->
-Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p532-t245 pages=532 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques | % | 21,4 | 20,5 | 22.5 | 22,5 | ND | 22.5 |

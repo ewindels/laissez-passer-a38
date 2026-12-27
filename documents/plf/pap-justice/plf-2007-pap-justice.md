@@ -5349,14 +5349,11 @@ Cette action regroupe les crédits en faveur du budget de l’Ordre de la Libér
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p197-t127 pages=197 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société (du point de vue du citoyen) |
-| L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal. INDICATEUR 1.1 : Taux de publication des décrets d’application des lois. |
-<!-- /tableau -->
+L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal.
+
+## INDICATEUR 1.1 : Taux de publication des décrets d’application des lois.
 
 <!-- tableau id=p197-t312 pages=197 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
@@ -5422,10 +5419,7 @@ Précisions méthodologiques : Sources des données : Informations centralisées
 
 Dans une perspective d'amélioration de la maîtrise des coûts de gestion des personnels, l'objectif est de permettre une analyse de l'évolution de la dépense moyenne de gestion par agent pour les personnels de l'administration centrale. L’indicateur choisi permet d’adosser l’objectif à la dépense budgétaire réelle.
 
-<!-- tableau id=p198-t418 pages=198 -->
-| INDICATEUR 3.1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
 
 <!-- tableau id=p198-t460 pages=198 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |

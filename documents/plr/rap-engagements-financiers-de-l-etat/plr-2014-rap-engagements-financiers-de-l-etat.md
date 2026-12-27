@@ -392,17 +392,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir le programme d’émission en toute sécurité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir le programme d’émission en toute sécurité |
-| INDICATEUR 1.1 Adjudications non couvertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Adjudications non couvertes
 
 <!-- tableau id=p016-t308 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Adjudications non couvertes | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -442,16 +438,11 @@ Sur 30 adjudications d’OAT et BTAN opérées en 2014 (une de moins qu’en 201
 
 ### OBJECTIF N° 2 Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire
 
-<!-- tableau id=p017-t242 pages=17 -->
-OBJECTIF N° 2 Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Indicateur temps |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Indicateur temps
 
 <!-- tableau id=p017-t322 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart de performance entre le programme réel d’émission et un programme d'émission linéaire (mesuré en valeur de marché et exprimé en points de base équivalent 10 ans) | Points de base | \+8,8 | -1,3 | \+10 à -10 | \+10 à -10 | \+7,95 | \+10 à -10 |
@@ -494,16 +485,11 @@ Au-delà des écarts liés aux facteurs techniques évoqués, la performance pou
 
 ### OBJECTIF N° 3 Piloter la réduction de la durée de vie moyenne de la dette à travers un programme de swaps de taux d'intérêt
 
-<!-- tableau id=p018-t522 pages=18 -->
-OBJECTIF N° 3 Piloter la réduction de la durée de vie moyenne de la dette à travers un programme de swaps de taux d'intérêt
-
-|  |
-| --- |
-| INDICATEUR 3.1 Impact des swaps de taux d'intérêt sur la durée de vie moyenne de la dette |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Impact des swaps de taux d'intérêt sur la durée de vie moyenne de la dette
 
 <!-- tableau id=p018-t602 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduction de la durée de vie moyenne de la dette négociable de l'Etat induite par les swaps de taux d'intérêt | Jour | 3 | 3 | – | – | 1 | – |
@@ -522,16 +508,11 @@ La mise en œuvre d’opérations de swaps et ainsi, de réduction de la durée 
 
 ### OBJECTIF N° 4 Optimiser le solde du compte de l’Etat à la Banque de France en fin de journée en fonction des conditions de marché
 
-<!-- tableau id=p019-t286 pages=19 -->
-OBJECTIF N° 4 Optimiser le solde du compte de l’Etat à la Banque de France en fin de journée en fonction des conditions de marché
-
-|  |
-| --- |
-| INDICATEUR 4.1 Solde du compte de l’Etat à la Banque de France en fin de journée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p019-t368 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de journées où la cible fixée au départ pour le solde a été atteinte | % | n. s. | 91 | 85 | 85 | 90 | 85 |
@@ -550,16 +531,11 @@ En 2014, les conditions monétaires dans la zone euro ont été exceptionnelles 
 
 ### OBJECTIF N° 5 Placer les excédents ponctuels de trésorerie de l’Etat au meilleur prix
 
-<!-- tableau id=p020-t138 pages=20 -->
-OBJECTIF N° 5 Placer les excédents ponctuels de trésorerie de l’Etat au meilleur prix
-
-|  |
-| --- |
-| INDICATEUR 5.1 Rémunération des opérations de dépôts |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Rémunération des opérations de dépôts
 
 <!-- tableau id=p020-t220 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT) | % | EONIA + 0,085 | EONIA - 0,043 | EONIA | EONIA | EONIA - 0,025 | EONIA |
@@ -592,16 +568,11 @@ En 2014, dans un environnement de liquidité toujours élevée, la rémunératio
 
 ### OBJECTIF N° 6 Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
-<!-- tableau id=p021-t150 pages=21 -->
-OBJECTIF N° 6 Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux d’annonce des collectivités territoriales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux d’annonce des collectivités territoriales
 
 <!-- tableau id=p021-t232 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annonce par les collectivités territoriales et par leurs établissements publics de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor | % | 98 | 98 | 95 | 95 | 98 | 96 |
@@ -646,16 +617,11 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
 ### OBJECTIF N° 7 Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
-<!-- tableau id=p022-t380 pages=22 -->
-OBJECTIF N° 7 Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
-
-|  |
-| --- |
-| INDICATEUR 7.1 Qualité du système de contrôle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Qualité du système de contrôle
 
 <!-- tableau id=p022-t460 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cahier interne de procédures | Nombre d'occurrences | 2 | 0 | 0 | 1 | 1 | 0 |
@@ -1641,17 +1607,13 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p051-t320 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 2,80 | 2,83 | 2-4,5 | 2-4,5 | 2,71 | 2-4,5 |
@@ -1691,16 +1653,11 @@ L’objectif d’équilibre à moyen terme de la procédure publique d’assuran
 
 ### OBJECTIF N° 2 Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
 
-<!-- tableau id=p052-t446 pages=52 -->
-OBJECTIF N° 2 Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
-
-|  |
-| --- |
-| INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p052-t526 pages=52 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année). | M€ | 8,14 | 8,87 | >0 | >0 | 10,19 | >0 |
@@ -1755,16 +1712,11 @@ L’objectif de satisfaction de la demande des entreprises en couverture de chan
 
 ### OBJECTIF N° 3 Encourager les PME à prospecter les marchés extérieurs
 
-<!-- tableau id=p054-t138 pages=54 -->
-OBJECTIF N° 3 Encourager les PME à prospecter les marchés extérieurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de l’assurance-prospection |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p054-t220 pages=54 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l’assurance-prospection. | Ratio (*) | 11,83 | 13,46 | 20 | 20 | 12,59 | 20 |
@@ -1815,16 +1767,11 @@ Le nombre d’entreprises bénéficiaires de l’assurance prospection a augment
 
 ### OBJECTIF N° 4 Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques
 
-<!-- tableau id=p055-t504 pages=55 -->
-OBJECTIF N° 4 Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p055-t596 pages=55 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bons risques en nombre d’entreprises (cautions) | % | 3,19 | 2,38 | 3 | 2 | 2,15 | 3 |
@@ -2693,17 +2640,13 @@ En conséquence, la stratégie du programme Épargne ne se limite pas aux dispos
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t127 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’investissement dans le logement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’investissement dans le logement |
-| INDICATEUR 1.1 mission Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
 <!-- tableau id=p082-t320 pages=82 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des ressources centralisées au fonds d'épargne et employées au financement du logement social et de la politique de la ville | % | 58,7 | 62 | 60 | Sans objet (1) | 60 | >=65 et <=80 |
@@ -2784,16 +2727,11 @@ Le troisième sous-indicateur de l’indicateur 1.2 relatif à la part des dép�
 
 ### OBJECTIF N° 2 Veiller à l’équilibre financier des dispositifs d’épargne réglementée
 
-<!-- tableau id=p084-t408 pages=84 -->
-OBJECTIF N° 2 Veiller à l’équilibre financier des dispositifs d’épargne réglementée
-
-|  |
-| --- |
-| INDICATEUR 2.1 Résultat net du fonds d’épargne |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Résultat net du fonds d’épargne
 
 <!-- tableau id=p084-t488 pages=84 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat net du fonds d’épargne | M€ | 350 | 443 | => 700 | Sans objet (1) | 820 | =>500 |
@@ -2818,16 +2756,11 @@ Le résultat 2014 du fonds d’épargne s’élève à 1 259 M€ avant dotation
 
 ### OBJECTIF N° 3 Stimuler le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
-<!-- tableau id=p085-t150 pages=85 -->
-OBJECTIF N° 3 Stimuler le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
-
-|  |
-| --- |
-| INDICATEUR 3.1 Ratio de l'encours des contrats d'assurance vie rapporté à l'encours total des placements financiers des ménages |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Ratio de l'encours des contrats d'assurance vie rapporté à l'encours total des placements financiers des ménages
 
 <!-- tableau id=p085-t244 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de l'assurance vie dans l'épargne financière | % | 38,5 | 38,9 | 40,0 | Sans objet | 36,9 | 40,0 |
@@ -3865,17 +3798,13 @@ Les données d’exécution budgétaire suggèrent l’atteinte en 2014 d’un s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p122-t127 pages=122 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées |
-| INDICATEUR 1.1 Taux de revues positives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de revues positives
 
 <!-- tableau id=p122-t320 pages=122 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de revues positives | % | 100 | 100 | 100 | 100 | 100 | 100 |

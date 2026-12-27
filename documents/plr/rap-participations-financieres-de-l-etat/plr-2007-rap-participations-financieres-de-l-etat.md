@@ -531,17 +531,13 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Veiller à l’augmentation de la valeur des participations financières de l’État
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Veiller à l’augmentation de la valeur des participations financières de l’État |
-| INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
 <!-- tableau id=p026-t262 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat d’exploitation / capitaux employés (Exercice comptable ; cf. indicateur 1.4) | % | 10,8 | 11,6 (10,8 en pro forma) | > 11,6 (10,8 en pro forma) | 11,5 | 11,5 | > 11,6 |
@@ -1073,17 +1069,13 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au désendettement de l’État et d’administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au désendettement de l’État et d’administrations publiques (APU) |
-| INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p043-t274 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2014 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette résultant des dotations | M€ | - 1 899 | - 3 300 | - 513 | - 3 100 | - 3 426 | 0 |

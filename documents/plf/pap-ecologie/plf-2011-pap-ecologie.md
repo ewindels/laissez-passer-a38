@@ -4600,10 +4600,7 @@ Le recensement des marins (titulaire d’un titre professionnel maritime) navigu
 <!-- p. 156 -->
 <!-- entete-page: 156 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue du contribuable)
@@ -10405,10 +10402,7 @@ Précisions méthodologiques
 
 Les Plans de Prévention des Risques Technologiques (PPRT) sont prescrits puis approuvés par arrêté préfectoral. L’objectif final est d’approuver 420 PPRT prévus par la réglementation autour des établissements classés Seveso avec servitudes. L’indicateur est donc obtenu en divisant le nombre de PPRT approuvés depuis la publication du décret du 7 septembre 2005 par 420. Une circulaire du ministre d’Etat à la fin du mois de janvier 2009 a demandé aux préfets une accélération du calendrier de réalisation des PPRT. Il est anticipé en conséquence une progression substantielle du nombre de PPRT approuvés fin 2011. Une mobilisation des services régionaux (DREAL) et départementaux (préfectures, DDT(M)) est indispensable pour parvenir à atteindre de tels objectifs. Un consensus rapide avec les collectivités, associées à l’élaboration des PPRT, est également nécessaire.
 
-<!-- tableau id=p353-t607 pages=353 -->
-| INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée. |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 <!-- tableau id=p353-t643 pages=353 -->
 (du point de vue du citoyen)

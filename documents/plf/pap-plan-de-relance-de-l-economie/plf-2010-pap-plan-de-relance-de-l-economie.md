@@ -1567,10 +1567,7 @@ Il sera rendu compte de cet indicateur dans le RAP 2009.
 
 Il sera rendu compte de cet indicateur dans le RAP 2009. Au 30 septembre, 13 128 entreprises (12 725 PME et 403 ETI) ont bénéficié des dispositifs conjoncturels d'Oséo, qui ont permis 2,765 milliards d'euros de prêts (les garanties portant sur 1,674 milliards).
 
-<!-- tableau id=p061-t553 pages=61 -->
-| INDICATEUR 3.1 : Nombre d’entreprises bénéficiaires du dispositif et montant global des garanties accordées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Nombre d’entreprises bénéficiaires du dispositif et montant global des garanties accordées
 
 <!-- tableau id=p061-t589 pages=61 -->
 (du point de vue du citoyen)

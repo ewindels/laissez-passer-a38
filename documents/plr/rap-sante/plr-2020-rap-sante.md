@@ -529,17 +529,13 @@ La crise sanitaire liée à la pandémie de la Covid-19 a fortement mobilisé l�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t128 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'État de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'État de santé de la population et réduire les inégalités territoriales et sociales de santé |
-| INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p020-t286 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus | % | 51 | 51 | 60 | 52 | 54 (p) | 60 |
@@ -2318,17 +2314,13 @@ Parallèlement, le délai moyen de présentation des décisions s’est situé, 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles |
-| INDICATEUR 1.1 – Délai moyen d'instruction des demandes d'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p064-t290 pages=64 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 25 | 24 | 20 | 33 | 30 | 20 |

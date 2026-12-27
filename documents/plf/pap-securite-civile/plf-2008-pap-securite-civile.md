@@ -437,17 +437,15 @@ Service à compétence nationale depuis l’intégration des artificiers de la p
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts |
-| Cet objectif répond à l’action 1, « Participation à la lutte contre les feux de forêts », du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance. INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Cet objectif répond à l’action 1, « Participation à la lutte contre les feux de forêts », du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance.
+
+## INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p023-t337 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flottille bombardiers d’eau amphibies | % | 91,50 | 89,9 | 95 |  | 95 | 95 |

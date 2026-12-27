@@ -1113,16 +1113,13 @@ Le nouvel indicateur permet de mesurer la performance de la sous-direction des p
 
 ### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p039-t280 pages=39 -->
-Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
+Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS).
 
-|  |
-| --- |
-| Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS). INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p039-t400 pages=39 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 18 065 | 18 509 | 18500 | 18 500 | 19 000 | 19 500 |

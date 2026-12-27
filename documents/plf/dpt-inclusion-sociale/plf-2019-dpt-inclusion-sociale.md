@@ -420,16 +420,13 @@ Afin de mieux orienter et accompagner les publics qui font face à des difficult
 
 ### Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-<!-- tableau id=p018-t488 pages=18 -->
-Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
+Programme 135 : Urbanisme, territoires et amélioration de l'habitat Programme 123 : Conditions de vie outre-mer
 
-|  |
-| --- |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat Programme 123 : Conditions de vie outre-mer INDICATEUR 1.1 Fluidité du parc de logements sociaux  [Programme 135] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fluidité du parc de logements sociaux  [Programme 135]
 
 <!-- tableau id=p018-t616 pages=18 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 7,2 | 6,8 |
@@ -623,16 +620,13 @@ La poursuite de la mobilisation des contingents réservés de l’État et des a
 
 ### Améliorer et adapter la qualité du parc privé
 
-<!-- tableau id=p022-t286 pages=22 -->
-Améliorer et adapter la qualité du parc privé
+Programme 135 : Urbanisme, territoires et amélioration de l'habitat
 
-|  |
-| --- |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat INDICATEUR 2.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé [Programme 135] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé [Programme 135]
 
 <!-- tableau id=p022-t410 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements financés au titre d’opérations programmées OPAH-RU, PIG, OPAH-CD, PDS et ORCOD-IN dans le cadre de la lutte contre l’habitat indigne (LHI) ou très dégradé (TD) | % | SO | SO | 73 | 73 | 73 | 73 |
@@ -687,16 +681,13 @@ Les interventions de l’Anah se font très majoritairement en habitat individue
 
 ### Aider les ménages modestes à faire face à leurs dépenses de logement
 
-<!-- tableau id=p023-t530 pages=23 -->
-Aider les ménages modestes à faire face à leurs dépenses de logement
+Programme 109 : Aide à l'accès au logement
 
-|  |
-| --- |
-| Programme 109 : Aide à l'accès au logement INDICATEUR 3.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc  [Programme 109] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc  [Programme 109]
 
 <!-- tableau id=p023-t654 pages=23-24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes seules sans enfant | % | 24,8 | 25,2 | 24,6 | 25,3 | 25,3 | 25,3 |
@@ -759,16 +750,13 @@ La réforme de « contemporanéisation » des ressources présente un fort impac
 
 ### Améliorer la qualité et l'efficience de l’offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p025-t153 pages=25 -->
-Améliorer la qualité et l'efficience de l’offre de services pour les personnes les plus vulnérables
+Programme 177 : Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
-|  |
-| --- |
-| Programme 177 : Hébergement, parcours vers le logement et insertion des personnes vulnérables INDICATEUR 4.1 Part des personnes sortant de CHRS qui accèdent à un logement  [Programme 177] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des personnes sortant de CHRS qui accèdent à un logement  [Programme 177]
 
 <!-- tableau id=p025-t265 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | % | 14 | 12 | 16 | 14 | 16 | 18 |
@@ -935,16 +923,13 @@ Les valeurs cibles des sous-indicateurs ont été calculées en fonction de la r
 
 ### Mieux répartir les logements sociaux au sein des agglomérations
 
-<!-- tableau id=p029-t316 pages=29 -->
-Mieux répartir les logements sociaux au sein des agglomérations
+Programme 135 : Urbanisme, territoires et amélioration de l'habitat
 
-|  |
-| --- |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat INDICATEUR 5.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)  [Programme 135] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)  [Programme 135]
 
 <!-- tableau id=p029-t452 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de communes soumises au taux de 20% | Nombre | 497 | 474 | 311 | 441 | 266 | 222 |
@@ -982,16 +967,13 @@ Les prévisions du tableau intègrent les effets du décret n° 2017-1810 du 28 
 
 ### Maintenir l'offre de logements sociaux et améliorer le cadre de vie des zones urbaines sensibles
 
-<!-- tableau id=p030-t414 pages=30 -->
-Maintenir l'offre de logements sociaux et améliorer le cadre de vie des zones urbaines sensibles
+Programme 147 : Politique de la ville
 
-|  |
-| --- |
-| Programme 147 : Politique de la ville INDICATEUR 6.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine  [Programme 147] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine  [Programme 147]
 
 <!-- tableau id=p030-t538 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions (en flux cumulé et dans les zones de tension A et Abis) dans le cadre du PNRU | % | 121 | 121 | 121 |  | 121 | 121 |
@@ -1024,16 +1006,13 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 
 ### Soutenir l’accession sociale à la propriété
 
-<!-- tableau id=p031-t441 pages=31 -->
-Soutenir l’accession sociale à la propriété
+Programme 135 : Urbanisme, territoires et amélioration de l'habitat
 
-|  |
-| --- |
-| Programme 135 : Urbanisme, territoires et amélioration de l'habitat INDICATEUR 7.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus  [Programme 135] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus  [Programme 135]
 
 <!-- tableau id=p031-t553 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bénéficiaires du PTZ+ à revenus modestes (tranche 1) | % | 45 | 43 | 45 | 45 | 45 | 45 |
@@ -1064,16 +1043,13 @@ Gouvernement a souhaité accompagner cette transition : le PTZ neuf est ainsi co
 
 ### Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
-<!-- tableau id=p032-t277 pages=32 -->
-Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
+Programme 145 : Épargne
 
-|  |
-| --- |
-| Programme 145 : Épargne INDICATEUR 8.1 Efficience du fléchage de l'épargne réglementée vers le financement du logement social [Programme 145] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Efficience du fléchage de l'épargne réglementée vers le financement du logement social [Programme 145]
 
 <!-- tableau id=p032-t401 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDDS | M€ | 914 | 951 | 1390 | 952 | 969 | 2201 |
@@ -1113,16 +1089,13 @@ S’agissant du sous-indicateur relatif à l’avantage de taux consenti par le 
 
 ### Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d'accueil et d'information
 
-<!-- tableau id=p033-t428 pages=33 -->
-Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d'accueil et d'information
+Programme 137 : Égalité entre les femmes et les hommes
 
-|  |
-| --- |
-| Programme 137 : Égalité entre les femmes et les hommes INDICATEUR 9.1 Taux d'appels traités par la permanence téléphonique nationale de référence  [Programme 137] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Taux d'appels traités par la permanence téléphonique nationale de référence  [Programme 137]
 
 <!-- tableau id=p033-t540 pages=33 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FNSF (Fédération nationale solidarité femmes) | % | 78,6 | 75,8 | 80 | 80 | 80 | 82 |
@@ -1240,16 +1213,13 @@ La valeur de 78 % retenue comme cible pluriannuelle constitue une cible élevée
 
 ### Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice
 
-<!-- tableau id=p036-t289 pages=36 -->
-Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice
+Programme 101 : Accès au droit et à la justice
 
-|  |
-| --- |
-| Programme 101 : Accès au droit et à la justice INDICATEUR 11.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours  [Programme 101] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours  [Programme 101]
 
 <!-- tableau id=p036-t413 pages=36 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours | % | 10,4 | 9,1 | <10 | <10 | <10 | <10 |
@@ -1282,16 +1252,13 @@ Le développement du système d’information pour l’aide juridique (SIAJ) per
 
 ### Améliorer les conditions de détention
 
-<!-- tableau id=p037-t196 pages=37 -->
-Améliorer les conditions de détention
+Programme 107 : Administration pénitentiaire
 
-|  |
-| --- |
-| Programme 107 : Administration pénitentiaire INDICATEUR 12.1 Taux d'occupation des structures dédiées au maintien des liens familiaux  [Programme 107] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Taux d'occupation des structures dédiées au maintien des liens familiaux  [Programme 107]
 
 <!-- tableau id=p037-t308 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’occupation des UVF | % | 60 | 56 | 65 | 60 | 62 | 67 |
@@ -2145,16 +2112,13 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pro
 
 ### Contribuer à l’amélioration de la qualité de vie des élèves
 
-<!-- tableau id=p059-t564 pages=59 -->
-Contribuer à l’amélioration de la qualité de vie des élèves
+Programme 230 : Vie de l'élève
 
-|  |
-| --- |
-| Programme 230 : Vie de l'élève INDICATEUR 15.1 Qualité de vie perçue des élèves de troisième  [Programme 230] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 15.1 Qualité de vie perçue des élèves de troisième  [Programme 230]
 
 <!-- tableau id=p059-t676 pages=59-60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
@@ -2264,16 +2228,13 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 
 ### Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
 
-<!-- tableau id=p063-t153 pages=63 -->
-Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
+Programme 231 : Vie étudiante
 
-|  |
-| --- |
-| Programme 231 : Vie étudiante INDICATEUR 16.1 Couverture des besoins en logements pour les étudiants boursiers  [Programme 231] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 16.1 Couverture des besoins en logements pour les étudiants boursiers  [Programme 231]
 
 <!-- tableau id=p063-t265 pages=63 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de places pour 100 étudiants boursiers | Nombre | 25,4 | 25,3 | 25,5 | 25,4 | 25,8 | 26,2 |
@@ -2441,17 +2402,15 @@ Au niveau des recettes : une progression des recettes de restauration a été en
 
 ### Promouvoir l’offre touristique de qualité et le tourisme social en favorisant les partenaires financiers
 
-<!-- tableau id=p067-t245 pages=67 -->
-Promouvoir l’offre touristique de qualité et le tourisme social en favorisant les partenaires financiers
+### OBJECTIF N° 18 Favoriser un accès équitable à la culture grâce au développement de l'éducation artistique et culturelle
 
-|  |
-| --- |
-| OBJECTIF N° 18 Favoriser un accès équitable à la culture grâce au développement de l'éducation artistique et culturelle |
-| Programme 224 : Transmission des savoirs et démocratisation de la culture INDICATEUR 18.1 Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle [Programme 224] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+Programme 224 : Transmission des savoirs et démocratisation de la culture
+
+### INDICATEUR 18.1 Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle [Programme 224]
 
 <!-- tableau id=p067-t463 pages=67 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des enfants et des jeunes en âge scolaire ayant bénéficié d’une action éducative d'une structure subventionnée par le ministère de la Culture | % | 45,17 | 52,73 | 80 | 80 | 88 | 100 |
@@ -2521,16 +2480,13 @@ Les crédits consacrés à l’EAC permettent d’envisager une prévision pour 
 
 ### Corriger les inégalités d'accès à la pratique sportive
 
-<!-- tableau id=p069-t183 pages=69 -->
-Corriger les inégalités d'accès à la pratique sportive
+Programme 219 : Sport
 
-|  |
-| --- |
-| Programme 219 : Sport INDICATEUR 19.1 Pratique sportive des publics prioritaires  [Programme 219] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 19.1 Pratique sportive des publics prioritaires  [Programme 219]
 
 <!-- tableau id=p069-t295 pages=69 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de licences des jeunes de 14 à 20 ans | % | 54,7 | 56,1 | 55,1 | 56,5 | 57,0 | 57,5 |
@@ -2642,14 +2598,9 @@ Des mesures correctrices ont été prises en 2018, le seuil de 1 000 euros (en Z
 
 ### MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION
 
-<!-- tableau id=p072-t198 pages=72 -->
-MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION
+CRÉER UNE PRIME D'ACTIVITÉ
 
-|  |
-| --- |
-| CRÉER UNE PRIME D'ACTIVITÉ |
-| OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE |
-<!-- /tableau -->
+### OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 ### OBJECTIF N° 20
 
@@ -2887,16 +2838,13 @@ La cible 2019 est de réduire l’écart à 15,2 points.
 
 ### Favoriser l'accès et le retour à l'emploi
 
-<!-- tableau id=p077-t366 pages=77 -->
-Favoriser l'accès et le retour à l'emploi
+Programme 102 : Accès et retour à l'emploi
 
-|  |
-| --- |
-| Programme 102 : Accès et retour à l'emploi INDICATEUR 21.1 Taux de retour à l'emploi de tous les publics  [Programme 102] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 21.1 Taux de retour à l'emploi de tous les publics  [Programme 102]
 
 <!-- tableau id=p077-t478 pages=77 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous publics | % | 4,2 | 4,5 | 3,9 | 3,9 | 4,5 | 5 |
@@ -2950,16 +2898,13 @@ Les prévisions 2019 et les cibles 2020, qui sont transversales à l’ensemble 
 
 ### Accompagner vers l'emploi les personnes les plus éloignées du marché du travail
 
-<!-- tableau id=p078-t424 pages=78 -->
-Accompagner vers l'emploi les personnes les plus éloignées du marché du travail
+Programme 102 : Accès et retour à l'emploi
 
-|  |
-| --- |
-| Programme 102 : Accès et retour à l'emploi INDICATEUR 22.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé  [Programme 102] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 22.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé  [Programme 102]
 
 <!-- tableau id=p078-t536 pages=78 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion dans l'emploi à l'issue d'un CAE (CUI non marchand) | % | 41,9 | 48,7 | 44 | 52 | 55 | 58 |
@@ -3145,16 +3090,13 @@ Enfin, concernant le sous-indicateur « Part des travailleurs handicapés (en ES
 
 ### Favoriser les conditions d’insertion professionnelle des détenus
 
-<!-- tableau id=p082-t443 pages=82 -->
-Favoriser les conditions d’insertion professionnelle des détenus
+Programme 107 : Administration pénitentiaire
 
-|  |
-| --- |
-| Programme 107 : Administration pénitentiaire INDICATEUR 24.1 Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte  [Programme 107] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 24.1 Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte  [Programme 107]
 
 <!-- tableau id=p082-t567 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte(Placements sous surveillance électronique/Placements extérieurs/Semi-liberté) | % | 20,7 | 21 | 24 | 22 | 25 | 26 |
@@ -3268,16 +3210,13 @@ La convention nationale entre l’administration pénitentiaire et la direction 
 
 ### Faciliter l’insertion dans l’emploi par le développement de l’alternance
 
-<!-- tableau id=p085-t409 pages=85 -->
-Faciliter l’insertion dans l’emploi par le développement de l’alternance
+Programme 103 : Accompagnement des mutations économiques et développement de l'emploi
 
-|  |
-| --- |
-| Programme 103 : Accompagnement des mutations économiques et développement de l'emploi INDICATEUR 25.1 Taux d’insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage [Programme 103] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 25.1 Taux d’insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage [Programme 103]
 
 <!-- tableau id=p085-t533 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’insertion dans l'emploi des salariés ayant bénéficié d’un contrat d'apprentissage | % | 68,3 | 71,4 | 68 | 71 | 72 | 72 |
@@ -3525,16 +3464,13 @@ Les prévisions tiennent compte de ces résultats déjà très satisfaisants.
 
 ### Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales
 
-<!-- tableau id=p091-t165 pages=91 -->
-Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales
+Programme 231 : Vie étudiante
 
-|  |
-| --- |
-| Programme 231 : Vie étudiante INDICATEUR 27.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale [Programme 231] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 27.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale [Programme 231]
 
 <!-- tableau id=p091-t289 pages=91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employeurs, cadres, professions intermédiaires | % | 78 | N.D | 82 | 80 | 81 | 82 |
@@ -3782,16 +3718,13 @@ Les universités continuent d’être confrontées à de sérieuses difficultés
 
 ### Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-<!-- tableau id=p097-t153 pages=97 -->
-Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
+Programme 204 : Prévention, sécurité sanitaire et offre de soins
 
-|  |
-| --- |
-| Programme 204 : Prévention, sécurité sanitaire et offre de soins INDICATEUR 29.1 Prévalence du tabagisme quotidien en population de 15 ans à 75 ans  [Programme 204] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 29.1 Prévalence du tabagisme quotidien en population de 15 ans à 75 ans  [Programme 204]
 
 <!-- tableau id=p097-t265 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévalence du tabagisme quotidien en population de 15 ans à 75 ans | % | 28,7 | ND | 26.6 | 26.9 | 25.9 | 25 |
@@ -3883,16 +3816,13 @@ Un arrêté modificatif au programme a été publié le 19 mars 2018 afin de fac
 
 ### Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles
 
-<!-- tableau id=p099-t246 pages=99 -->
-Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles
+Programme 183 : Protection maladie
 
-|  |
-| --- |
-| Programme 183 : Protection maladie INDICATEUR 30.1 Délai moyen d'instruction des demandes d'AME  [Programme 183] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 30.1 Délai moyen d'instruction des demandes d'AME  [Programme 183]
 
 <!-- tableau id=p099-t358 pages=99 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 25 | 25 | 25 | 25 | 25 | 20 |
@@ -3941,16 +3871,13 @@ Cet indicateur mesure l’échantillon de dossiers d’AME contrôlés par les s
 
 ### Développer les bonnes pratiques alimentaires et la pratique d'une activité physique
 
-<!-- tableau id=p100-t368 pages=100 -->
-Développer les bonnes pratiques alimentaires et la pratique d'une activité physique
+Programme 206 : Sécurité et qualité sanitaires de l'alimentation
 
-|  |
-| --- |
-| Programme 206 : Sécurité et qualité sanitaires de l'alimentation INDICATEUR 31.1 Promotion de l'ancrage territorial de l'alimentation  [Programme 206] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 31.1 Promotion de l'ancrage territorial de l'alimentation  [Programme 206]
 
 <!-- tableau id=p100-t480 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets alimentaires territoriaux reconnus par le ministère en charge de l'agriculture entre 2017 et 2020 | Nombre | SO | 11 | 100 | 40 | 200 | 500 |
@@ -3985,16 +3912,13 @@ Toutefois, compte tenu du contexte favorable à l'émergence de nouveaux projets
 
 ### Accompagner vers l'emploi les jeunes les plus éloignés du marché du travail
 
-<!-- tableau id=p101-t364 pages=101 -->
-Accompagner vers l'emploi les jeunes les plus éloignés du marché du travail
+Programme 138 : Emploi outre-mer
 
-|  |
-| --- |
-| Programme 138 : Emploi outre-mer INDICATEUR 32.1 Taux d'insertion des volontaires du SMA en fin de contrat  [Programme 138] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 32.1 Taux d'insertion des volontaires du SMA en fin de contrat  [Programme 138]
 
 <!-- tableau id=p101-t476 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des volontaires stagiaires du SMA en fin de contrat | % | 77 | 77 | 78 | 78 | 78 | 78 |
@@ -4089,16 +4013,13 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 
 ### Consolider l’amélioration de la qualité de la prise en charge des mineurs délinquants
 
-<!-- tableau id=p103-t513 pages=103 -->
-Consolider l’amélioration de la qualité de la prise en charge des mineurs délinquants
+Programme 182 : Protection judiciaire de la jeunesse
 
-|  |
-| --- |
-| Programme 182 : Protection judiciaire de la jeunesse INDICATEUR 33.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) [Programme 182] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 33.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) [Programme 182]
 
 <!-- tableau id=p103-t637 pages=103 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de milieu ouvert et MJIE | jours | 13 | 14,8 | 10 | 13,8 | 13 | <9 |
@@ -4213,29 +4134,21 @@ L’absence d’interfaçage entre CASSIOPEE et PARCOURS ainsi qu’entre PARCOU
 
 ### AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES
 
-<!-- tableau id=p107-t186 pages=107 -->
-AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES
+AGIR AU PLUS PRÈS DES TERRITOIRES
 
-|  |
-| --- |
-| AGIR AU PLUS PRÈS DES TERRITOIRES |
-| OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE |
-<!-- /tableau -->
+### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 ### OBJECTIF N° 34
 
 ### Contribuer à la revalorisation des territoires et au reclassement des salariés licenciés pour motif économique
 
-<!-- tableau id=p107-t403 pages=107 -->
-Contribuer à la revalorisation des territoires et au reclassement des salariés licenciés pour motif économique
+Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire Programme 103 : Accompagnement des mutations économiques et développement de l'emploi
 
-|  |
-| --- |
-| Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire Programme 103 : Accompagnement des mutations économiques et développement de l'emploi INDICATEUR 34.1 Taux d’appropriation de la revitalisation par les entreprises  [Programme 103] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 34.1 Taux d’appropriation de la revitalisation par les entreprises  [Programme 103]
 
 <!-- tableau id=p107-t531 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de recouvrement par le Trésor Public des titres de perception relatifs à la revitalisation | % | nd | nd | 3 | nd | 3 | 2 |
@@ -4361,16 +4274,13 @@ En raison de ces éléments, l’écart du taux de création d’entreprises en 
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p110-t261 pages=110 -->
-Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
+Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire
 
-|  |
-| --- |
-| Programme 112 : Impulsion et coordination de la politique d'aménagement du territoire INDICATEUR 35.1 Réduction du temps d'accès des usagers à une maison de services au public  [Programme 112] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 35.1 Réduction du temps d'accès des usagers à une maison de services au public  [Programme 112]
 
 <!-- tableau id=p110-t373 pages=110 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de population dans les communes de moins de 30 000 habitants à moins de 20 min d'une MSAP | % | 52 | 68 | 90 | 75 | 90 | 100 |
@@ -4407,16 +4317,13 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 
 ### Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-<!-- tableau id=p111-t327 pages=111 -->
-Renforcer la mixité fonctionnelle des territoires urbains prioritaires
+Programme 147 : Politique de la ville
 
-|  |
-| --- |
-| Programme 147 : Politique de la ville INDICATEUR 36.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes [Programme 147] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 36.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes [Programme 147]
 
 <!-- tableau id=p111-t463 pages=111 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 59 | ND | 60,6 |  | 62 | 64,8 |
@@ -4467,16 +4374,13 @@ La cible retenue pour 2019 est une réduction de l'écart de la densité d’ét
 
 ### Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
 
-<!-- tableau id=p113-t245 pages=113 -->
-Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
+Programme 163 : Jeunesse et vie associative
 
-|  |
-| --- |
-| Programme 163 : Jeunesse et vie associative INDICATEUR 37.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA  [Programme 163] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 37.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA  [Programme 163]
 
 <!-- tableau id=p113-t369 pages=113 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) | % | 22 | 21 | 23 | 22 | 23 | 25 |
@@ -4526,16 +4430,13 @@ La prévision 2019 (43 %) est en légère progression par rapport à la prévisi
 
 ### Favoriser l'engagement et la mobilité des jeunes
 
-<!-- tableau id=p114-t347 pages=114 -->
-Favoriser l'engagement et la mobilité des jeunes
+Programme 163 : Jeunesse et vie associative
 
-|  |
-| --- |
-| Programme 163 : Jeunesse et vie associative INDICATEUR 38.1 Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique  [Programme 163] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 38.1 Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique  [Programme 163]
 
 <!-- tableau id=p114-t471 pages=114 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes en mission de service civique au cours d'une année n étant sorti du système scolaire sans aucun diplôme | % | 17,5 | 17 | 18 | 18 | 19 | 20 |

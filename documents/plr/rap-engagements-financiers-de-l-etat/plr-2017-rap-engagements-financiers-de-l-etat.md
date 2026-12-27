@@ -540,17 +540,13 @@ La notation du système de contrôle, réalisée par un auditeur externe, reste 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir le programme d’émission dans les meilleures conditions d'efficience et de sécurité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir le programme d’émission dans les meilleures conditions d'efficience et de sécurité |
-| INDICATEUR 1.1 Adjudications non couvertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Adjudications non couvertes
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Adjudications non couvertes | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -598,16 +594,11 @@ Sur 32 adjudications d’OAT en 2017, le taux de couverture moyen s’établit �
 
 ### Optimiser la gestion de la trésorerie en fonction des conditions de marché
 
-<!-- tableau id=p023-t226 pages=23 -->
-Optimiser la gestion de la trésorerie en fonction des conditions de marché
-
-|  |
-| --- |
-| INDICATEUR 2.1 Solde du compte de l’État à la Banque de France en fin de journée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Solde du compte de l’État à la Banque de France en fin de journée
 
 <!-- tableau id=p023-t308 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de journées où la cible fixée au départ pour le solde a été atteinte | % | 86 | n.s | 85 | n.s | n.s | 85 |
@@ -655,16 +646,11 @@ Concernant la rémunération des placements, l’abaissement de l’EONIA par ra
 
 ### Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
-<!-- tableau id=p024-t218 pages=24 -->
-Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d’annonce des correspondants du Trésor |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d’annonce des correspondants du Trésor
 
 <!-- tableau id=p024-t298 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annonce par les correspondants du Trésor de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor | % | 98 | 98 | 96 | 96 | 99 | 96 |
@@ -693,16 +679,11 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
 ### Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
-<!-- tableau id=p025-t164 pages=25 -->
-Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
-
-|  |
-| --- |
-| INDICATEUR 4.1 Qualité du système de contrôle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Qualité du système de contrôle
 
 <!-- tableau id=p025-t244 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cadre général d'activité | Nombre d'occurrences | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1370,17 +1351,13 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p048-t127 pages=48 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p048-t320 pages=48 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 3,05 | 3,43 | 3,4 | 3,5 | 2,87 | 2-4,5 |
@@ -1418,16 +1395,11 @@ L’objectif d’équilibre à moyen terme de la procédure publique d’assuran
 
 ### Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
 
-<!-- tableau id=p049-t248 pages=49 -->
-Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
-
-|  |
-| --- |
-| INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p049-t330 pages=49 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année). | M€ | 7,57 | 11,6 | >0 | >0 | 9,51 | >0 |
@@ -1475,16 +1447,11 @@ L’objectif de satisfaction de la demande des entreprises en couverture de chan
 
 ### Encourager les PME à prospecter les marchés extérieurs
 
-<!-- tableau id=p050-t452 pages=50 -->
-Encourager les PME à prospecter les marchés extérieurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de l’assurance-prospection |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p050-t534 pages=50 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l’assurance-prospection. | Ratio (*) | 10,11 | 10,93 | 13,5 | 13 | 8,07 | 20 |
@@ -1532,16 +1499,11 @@ L’effet de levier s’est affaibli en 2017. Il traduit d’abord la performanc
 
 ### Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’État sur les moins bons risques
 
-<!-- tableau id=p052-t164 pages=52 -->
-Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’État sur les moins bons risques
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p052-t256 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bons risques en montant (cautions) | % | 6,59 | 7,27 | 7 | 7 | 6,93 | 15 |
@@ -2233,17 +2195,13 @@ Au regard de ces objectifs, l’année 2017 se caractérise par une augmentation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne |
-| INDICATEUR 1.1 mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p074-t308 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDD | M€ | 1189 | 914 | 1223 | 1110 | 951 | 1622 |
@@ -2308,16 +2266,11 @@ Pour évaluer la performance de la dépense budgétaire proprement dite, on peut
 
 ### Encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
 
-<!-- tableau id=p076-t292 pages=76 -->
-Encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p076-t386 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des placements des assureurs finançant les sociétés non financières | % | 15,9 | 21,8 | > 15,5 | >20 | nd | > 16,0 |
@@ -3181,17 +3134,13 @@ Après deux années de récession (-0,3 % en 2015 puis -0,2 % en 2016),  l’act
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées |
-| INDICATEUR 1.1 Taux de revues positives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de revues positives
 
 <!-- tableau id=p108-t320 pages=108 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de revues positives | % | 100 | 100 | 100 | SO | 100 | 100 |
@@ -3697,16 +3646,11 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 
 ### Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque
 
-<!-- tableau id=p128-t251 pages=128 -->
-Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part (en nombre) des rejets de virement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- tableau id=p128-t332 pages=128 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des rejets de virement lors de la mise en paiement par l’Agence de Services et de Paiement de l’ensemble des aides | % | 0 | 0 | 0 | 0 | 0 | 0 |

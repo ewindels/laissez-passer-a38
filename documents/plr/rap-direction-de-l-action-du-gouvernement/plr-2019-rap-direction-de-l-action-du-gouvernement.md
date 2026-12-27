@@ -470,17 +470,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes |
-| INDICATEUR 1.1     mission Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux d'application des lois
 
 <!-- tableau id=p018-t284 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 95 | 94 | Non rempli | Non rempli | 95 | Non rempli |
@@ -4787,17 +4783,13 @@ L'optimisation des fonctions support demeure également une préoccupation const
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t128 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF 1 Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p114-t272 pages=114 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nb | 473 | 475 | 475 | 475 | 477 | 475 |
@@ -7025,17 +7017,13 @@ Dans le contexte de transformation que connaissent les services de l'Etat, la st
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p170-t128 pages=170 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer l'efficience de la gestion des services déconcentrés de l'Etat
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer l'efficience de la gestion des services déconcentrés de l'Etat |
-| INDICATEUR 1.1 Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p170-t272 pages=170 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 445 | 431 | 405 | 465 | 514 | 441 |

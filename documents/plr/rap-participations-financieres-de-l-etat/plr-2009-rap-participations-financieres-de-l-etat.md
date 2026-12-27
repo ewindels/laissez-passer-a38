@@ -543,17 +543,13 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Veiller à l’augmentation de la valeur des participations financières de l’État
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Veiller à l’augmentation de la valeur des participations financières de l’État |
-| INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
 <!-- tableau id=p025-t262 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat opérationnel / capitaux employés (Exercice comptable ; cf. indicateur 1.5) | % | 11,5 | 11 | > 8 | 14,6 | 14,6 | > 8 |
@@ -1109,17 +1105,13 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p045-t127 pages=45 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au désendettement de l’État et d’administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au désendettement de l’État et d’administrations publiques (APU) |
-| INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p045-t274 pages=45 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2014 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette résultant des dotations | M€ | - 3 426 | - 141 | - 1 500 | 0 | 0 | 0 |

@@ -1844,10 +1844,7 @@ Avertissement : Les conventions d’action foncières (CAFO) sont prévues par �
 <!-- p. 70 -->
 <!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p070-t124 pages=70 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p070-t160 pages=70 -->
 (du point de vue de l’usager)
@@ -1973,10 +1970,7 @@ Précisions méthodologiques
 
 - Sous-indicateur 3 : Rapport entre le montant en AE des opérations du fonds exceptionnel d’investissement de l’action n°08 consacré au financement d’investissements en faveur de l’environnement et les dépenses totales en AE de l’action n°08 au titre de l’année N.
 
-<!-- tableau id=p072-t519 pages=72 -->
-| INDICATEUR 2.3 : Part des crédits de la dotation globale de développement économique (DGDE) dans les investissements financés par la Polynésie française |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Part des crédits de la dotation globale de développement économique (DGDE) dans les investissements financés par la Polynésie française
 
 <!-- tableau id=p072-t555 pages=72 -->
 (du point de vue du contribuable)

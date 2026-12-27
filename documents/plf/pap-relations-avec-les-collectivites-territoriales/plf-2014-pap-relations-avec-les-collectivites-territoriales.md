@@ -1809,10 +1809,7 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
 - les dates de communication des dotations sur Internet.
 
-<!-- tableau id=p071-t350 pages=71 -->
-| INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p071-t397 pages=71 -->
 (du point de vue de l’usager)

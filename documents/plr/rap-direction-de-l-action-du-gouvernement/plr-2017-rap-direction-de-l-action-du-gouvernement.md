@@ -604,17 +604,13 @@ INDICATEUR 7.3 Pourcentage des personnels d'encadrement partenaires du SGMAP est
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes |
-| INDICATEUR 1.1 mission Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'application des lois
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 87 | 91 | NR | NR | 95 | NR |
@@ -750,16 +746,11 @@ Plusieurs facteurs peuvent concourir aux retards de transposition constatés : l
 
 ### Améliorer l’information du citoyen sur les actions du Gouvernement
 
-<!-- tableau id=p027-t500 pages=27 -->
-Améliorer l’information du citoyen sur les actions du Gouvernement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p027-t580 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sentiment d'information sur l'action du gouvernement | % | 45 | 46 | 44 | 46 | 46 | 40 |
@@ -1163,16 +1154,11 @@ Les actions relatives à la politique du handicap dans les services du Premier m
 
 ### Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-<!-- tableau id=p037-t164 pages=37 -->
-Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
-
-|  |
-| --- |
-| INDICATEUR 4.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p037-t244 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | % | 65 | 70,5 | 69 | 70 | 69 | 70 |
@@ -1205,16 +1191,11 @@ La trajectoire qui se dessine depuis plusieurs année est donc particulièrement
 
 ### Eclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p038-t152 pages=38 -->
-Eclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 5.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p038-t244 pages=38 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes associés à son réseau | nb | 474 348 | 461 912 | 285 000 | SO | 521 215 | 285 000 |
@@ -1250,16 +1231,11 @@ Enfin, la mission de France Stratégie a parallèlement évolué, à la demande 
 
 ### Améliorer la sécurité et la performance des systèmes d'information de l'État
 
-<!-- tableau id=p039-t244 pages=39 -->
-Améliorer la sécurité et la performance des systèmes d'information de l'État
-
-|  |
-| --- |
-| INDICATEUR 6.1 mission Niveau de sécurité des systèmes d’information de l’État |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 mission Niveau de sécurité des systèmes d’information de l’État
 
 <!-- tableau id=p039-t324 pages=39 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maturité globale en sécurité des systèmes d'information de l'État | note de 0 à 5 | 2,3 | 2,5 | 3,1 | 2,7 | 2,7 | 2,7 |
@@ -1407,16 +1383,11 @@ L’attribution du bonus (Bm) vise à valoriser les travaux de mutualisation :
 
 ### Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
 
-<!-- tableau id=p042-t412 pages=42 -->
-Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
-
-|  |
-| --- |
-| INDICATEUR 7.1 Taux de déploiement effectif des mesures de simplifications |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Taux de déploiement effectif des mesures de simplifications
 
 <!-- tableau id=p042-t492 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de simplification en phase d'expérimentation, en cours de mises en oeuvre ou déployées sur l'année | % | 91 | 85 | 88 | 88 | 91 | 88 |
@@ -5078,17 +5049,13 @@ Pour ce programme, l’élaboration d’une stratégie d’ensemble consiste à 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p123-t127 pages=123 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
 <!-- tableau id=p123-t308 pages=123 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nbre | 450 | 462,5 | 455 | 475 | 473 | 435 |
@@ -5373,16 +5340,11 @@ L’indicateur 1.5 n’est en outre pas reconduit, à compter de l’année 2018
 
 ### Éclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p130-t522 pages=130 -->
-Éclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai moyen de transmission d'un avis |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai moyen de transmission d'un avis
 
 <!-- tableau id=p130-t602 pages=130 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai de transmission d'un avis à l'autorité administrative après saisine de la CCSDN | jours | 20 | 22 | 30 | 30 | 16 | 30 |
@@ -7184,17 +7146,13 @@ L’année 2017 a été marquée, d’une part, par la poursuite du renforcement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t127 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'État |
-| INDICATEUR 1.1 transversal Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p172-t308 pages=172 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 298 | 450 | 438 | 448 | 445 | 447 |
@@ -7317,16 +7275,11 @@ Compte-tenu de l’actualisation de l’exécuté 2016, la tendance d’évoluti
 
 ### Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
 
-<!-- tableau id=p174-t601 pages=174 -->
-Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de féminisation des postes de direction |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de féminisation des postes de direction
 
 <!-- tableau id=p174-t682 pages=174 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de féminisation des postes de direction | % | 33 | 42 | 40 | 40 | 45 | 35 |

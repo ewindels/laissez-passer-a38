@@ -551,17 +551,15 @@ En ce qui concerne l’indicateur 2.1, un écart de +4,1 points de base obtenu e
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p024-t312 pages=24 -->
-ANALYSE DES RÉSULTATS
+La prévision pour 2008 prévoyait une réduction de 6 mois de la durée de vie moyenne de la dette dans le cas où les conditions de marché auraient permis une reprise du programme de swaps. Sur 2008, les conditions de marché (niveau des taux, pente de la courbe, volatilité) n’ont pas permis la reprise du programme.
 
-|  |
-| --- |
-| La prévision pour 2008 prévoyait une réduction de 6 mois de la durée de vie moyenne de la dette dans le cas où les conditions de marché auraient permis une reprise du programme de swaps. Sur 2008, les conditions de marché (niveau des taux, pente de la courbe, volatilité) n’ont pas permis la reprise du programme. OBJECTIF n° 4 : Gérer de manière satisfaisante l’extinction progressive de la dette financière non négociable |
-| INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### OBJECTIF n° 4 : Gérer de manière satisfaisante l’extinction progressive de la dette financière non négociable
+
+#### INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable
 
 <!-- tableau id=p024-t487 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’anomalie sur les opérations de remboursement de la dette non négociable. | % | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -569,17 +567,15 @@ ANALYSE DES RÉSULTATS
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p024-t598 pages=24 -->
-ANALYSE DES RÉSULTATS
+Aucune anomalie n’a été constatée sur les opérations exécutées.
 
-|  |
-| --- |
-| Aucune anomalie n’a été constatée sur les opérations exécutées. OBJECTIF n° 5 : Limiter le solde du compte de l’Etat à la Banque de France en fin de journée |
-| INDICATEUR 5.1 : Solde du compte de l’Etat à la Banque de France en fin de journée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### OBJECTIF n° 5 : Limiter le solde du compte de l’Etat à la Banque de France en fin de journée
+
+#### INDICATEUR 5.1 : Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p024-t737 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde du compte de l’Etat à la Banque de France en fin de journée. | M€ | 96 | 92 | 100 | 100 | 85 | 100 |
@@ -1845,17 +1841,13 @@ ACTION n° 05 : Autres garanties
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p063-t127 pages=63 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p063-t274 pages=63 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 3,083 | 2,93 | 2-4,5 | 2-4,5 | 2,95 | 2 - 4,5 |
@@ -2862,17 +2854,13 @@ ACTION n° 02 : Instruments de financement du logement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive |
-| INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année)
 
 <!-- tableau id=p098-t274 pages=98 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année). | % | 55 | 58,5 | 55 | 55 | 53,2 | ≥60 |

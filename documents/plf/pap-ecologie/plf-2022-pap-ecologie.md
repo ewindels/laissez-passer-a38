@@ -14404,17 +14404,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p407-t128 pages=407 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à porter à 40% la part des énergies renouvelables dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à porter à 40% la part des énergies renouvelables dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 – Part des énergies renouvelables dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des énergies renouvelables dans la production d'électricité (%)
 
 <!-- tableau id=p407-t298 pages=407 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des énergies renouvelables dans la production d'électricité | % | 20,3 | 24,1 | 23,7 | 24,1 | 24,5 | 27 |

@@ -655,17 +655,13 @@ Enfin, en matière d’actions de modernisation et de qualité, l’indicateur m
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la prévention des risques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la prévention des risques |
-| INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élaboration des plans communaux de sauvegarde dans les communes soumises à obligation légale | % | 71,8 | 76 | 77 | SO | 79 | 70 |
@@ -778,16 +774,11 @@ Indicateur 1.3 : Niveau de préparation aux crises
 
 ### Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
 
-<!-- tableau id=p026-t540 pages=26 -->
-Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures
 
 <!-- tableau id=p026-t622 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les préfectures | ‰ | 0,48 | 0,57 | 0,50 | SO | 0,72 | 0,50 |
@@ -864,16 +855,11 @@ Le résultat de l’indicateur est de 88,3 %, dépassant la prévision actualis�
 
 ### Moderniser et rationaliser le contrôle de légalité
 
-<!-- tableau id=p028-t505 pages=28 -->
-Moderniser et rationaliser le contrôle de légalité
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de contrôle des actes des collectivités locales et établissements publics |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p028-t586 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrôle des actes prioritaires reçus en préfecture | % | 89,6 | 90,6 | 100 | 92 | 90 | 100 |
@@ -962,16 +948,11 @@ La cible est donc atteinte et les résultats sont satisfaisants, bien que la pro
 
 ### Développer les actions de modernisation et de qualité
 
-<!-- tableau id=p030-t442 pages=30 -->
-Développer les actions de modernisation et de qualité
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- tableau id=p030-t523 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 | % | 95 | 98 | SO | SO | SO | 100 |
@@ -2679,17 +2660,13 @@ Enfin, le programme 232 supporte les dépenses liées à la lutte contre le terr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF N° 1 Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p072-t308 pages=72 -->
+(du point de vue du contribuable)
+
 | 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée PAP 2018 s.o. | 2017 Réalisation s.o. | 2017 Cible PAP 2017 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales 2015 | €/électeur inscrit | 3,55 | 3,42 | s.o. | s.o. | s.o. | s.o. |
@@ -3757,17 +3734,13 @@ L’ensemble des indicateurs transversaux immobiliers respectent les cibles rete
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p100-t127 pages=100 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la fonction juridique du ministère |
-| INDICATEUR 1.1 mission Taux de réussite de l’état (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de réussite de l’état (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p100-t308 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour le contentieux des étrangers devant les juridictions administratives et judiciaires | % | 81 | 80 | 81 | 81 | 78,11 | 81 |
@@ -3807,16 +3780,11 @@ Par ailleurs, dans le cadre de la mise en œuvre du plan PPNG, l’installation,
 
 ### Rendre la gestion efficiente
 
-<!-- tableau id=p101-t230 pages=101 -->
-Rendre la gestion efficiente
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p101-t310 pages=101 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 77,8 | 82,32 | 85 | 85 | 85,8 | 85 |

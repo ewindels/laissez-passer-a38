@@ -2531,12 +2531,7 @@ Enfin, en matière d’assurance-vie, l’année 2012 a été marquée par un no
 
 ### OBJECTIF n° 1 : Favoriser l’investissement dans le logement
 
-<!-- tableau id=p078-t232 pages=78 -->
-OBJECTIF n° 1 : Favoriser l’investissement dans le logement
-
-| INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
 (du point de vue de l’usager)
 

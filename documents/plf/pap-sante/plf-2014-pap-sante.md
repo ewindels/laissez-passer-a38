@@ -798,10 +798,7 @@ Le nombre de postes offerts aux ECN pour la médecine générale est au final to
 
 Le but visé est de s'assurer, conformément à l’objectif précité du ministère chargé de la santé de garantir une offre de soins ambulatoires de premier recours, qu'un minimum de 50 % des étudiants en médecine se dirige vers la médecine générale de premier recours à l’issue des ECN.
 
-<!-- tableau id=p032-t673 pages=32 -->
-| INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p032-t710 pages=32 -->
 (du point de vue du citoyen)

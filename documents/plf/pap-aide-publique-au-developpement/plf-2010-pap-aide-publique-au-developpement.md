@@ -4422,10 +4422,7 @@ Cette action s’inscrit dans une dimension bilatérale et concerne des programm
 
 S’assurer que l'objectif de 20 accords relatifs à la gestion concertée des flux migratoires et de développement solidaire soit atteint en 2012 et que les actions financées dans le cadre des projets solidaires impliquent les migrants installés en France.
 
-<!-- tableau id=p152-t294 pages=152 -->
-| INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
 (du point de vue du citoyen)
 

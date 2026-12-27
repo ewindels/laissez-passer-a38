@@ -530,17 +530,13 @@ L’ARCEP a poursuivi des chantiers structurants visant notamment à faciliter l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises |
-| INDICATEUR 1.1 mission Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance de la valeur ajoutée des entreprises aidées par Bpifrance financement et le taux de croissance de la valeur ajoutée des entreprises comparables | points | 3,7 (génération 2013) | 3,0 (génération 2014) | >=10 | >=10 | 5,2 | >=10 |
@@ -585,16 +581,11 @@ Indicateur 1.2 : Le résultat 2018 indique que le taux de survie à trois ans de
 
 ### Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
-<!-- tableau id=p025-t476 pages=25 -->
-Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution de l'efficience du financement public de Business France en matière d'internationalisation des entreprises |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution de l'efficience du financement public de Business France en matière d'internationalisation des entreprises
 
 <!-- tableau id=p025-t569 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'efficience du financement public de Business France en matière d'internationalisation des entreprises | % | \+0,6 | -16,3 | -2,5 | 0 | \+9 | -10 |
@@ -621,16 +612,11 @@ Il s’obtient en établissant un ratio entre, d’une part le montant des subve
 
 ### Assurer le fonctionnement loyal et sécurisé des marchés
 
-<!-- tableau id=p026-t329 pages=26 -->
-Assurer le fonctionnement loyal et sécurisé des marchés
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC)
 
 <!-- tableau id=p026-t422 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) | % | 42,4 | 42,25 | 42,4 |  | 43,3 | 43 |
@@ -665,16 +651,11 @@ Indicateur 3.1 : Sur la base de 385 indices transmis par les services territoria
 
 ### Promouvoir l'offre touristique de qualité et le tourisme social
 
-<!-- tableau id=p027-t314 pages=27 -->
-Promouvoir l'offre touristique de qualité et le tourisme social
-
-|  |
-| --- |
-| INDICATEUR 4.1 Impact des politiques sociales de l'ANCV |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Impact des politiques sociales de l'ANCV
 
 <!-- tableau id=p027-t394 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre cumulé de bénéficiaires de l'action sociale | nombre | 252 816 | 244 282 | 250 000 |  | 258 309 | 250 000 |
@@ -3746,17 +3727,13 @@ Lors de la conférence annuelle des territoires du 14 décembre 2017, le Gouvern
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p104-t127 pages=104 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022 |
-| INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- tableau id=p104-t320 pages=104 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 | % | 66 | 75 | 81 | 81 | 81 | 85 |
@@ -4151,17 +4128,13 @@ Enfin, la quatrième orientation, « Faire preuve d'agilité collective et de so
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t127 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p119-t332 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des comptes trimestriels | Jours | 0 | 0 | 0 | 0 | 0 pour 46 tableaux, 22 pour 2 tableaux (soit 0,9 en moyenne) | 0 |
@@ -4195,16 +4168,11 @@ Les indices économiques conjoncturels ont été envoyés à Eurostat aux dates 
 
 ### Développer la dématérialisation des enquêtes, dans le but d'alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts
 
-<!-- tableau id=p120-t206 pages=120 -->
-Développer la dématérialisation des enquêtes, dans le but d'alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dématérialisation des enquêtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dématérialisation des enquêtes
 
 <!-- tableau id=p120-t287 pages=120 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse par Internet au recensement de la population | % | 39 | 46 | 48 | 48 | 48 | 50 |
@@ -4241,16 +4209,11 @@ Dans le domaine des enquêtes auprès des ménages, les phases d’expérimentat
 
 ### Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
 
-<!-- tableau id=p121-t170 pages=121 -->
-Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- tableau id=p121-t251 pages=121 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr | % | seuil de 86 % dépassé | seuil de 86 % dépassé | seuil de 86 % dépassé | seuil de 86 % dépassé | seuil de 86 % dépassé | seuil de 86 % dépassé |
@@ -5494,17 +5457,13 @@ OBJECTIF 1 Assurer la qualité de l’analyse et des prévisions présentées da
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p153-t127 pages=153 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p153-t332 pages=153 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du PIB |  |  |  |  |  |  |  |
@@ -5616,16 +5575,11 @@ Année 2018 : Le montant des dépenses fiscales réalisé en 2018 n'est pas disp
 
 ### Contribuer à l'accessibilité et à la clarté de la norme fiscale
 
-<!-- tableau id=p156-t152 pages=156 -->
-Contribuer à l'accessibilité et à la clarté de la norme fiscale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p156-t233 pages=156 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | 85,6 | 66,7 | 75 | 75 | 67,4 | 80 |
@@ -5654,16 +5608,11 @@ La cible de 80% d’instructions publiées dans un délai de 6 mois est maintenu
 
 ### Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
-<!-- tableau id=p157-t152 pages=157 -->
-Assurer l'efficacité du réseau international de la Direction générale du Trésor
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
 <!-- tableau id=p157-t245 pages=157 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des services économiques (SE) mettant à disposition du public, notamment les entreprises, via le site internet de la DG Trésor, une information économique actualisée de leur pays de résidence | % | 82 | 92 | 92 | 94 | 95 | 97 |
@@ -5685,16 +5634,11 @@ La rénovation du site internet de la DG Trésor qui a eu lieu en 2018 a égalem
 
 ### Assurer un traitement efficace du surendettement
 
-<!-- tableau id=p157-t654 pages=157 -->
-Assurer un traitement efficace du surendettement
-
-|  |
-| --- |
-| INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p157-t735 pages=157 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier sur l'ensemble de la procédure | mois | 3,88 | 4,11 | 3,53 | 3,5 | 3,8 | 3,15 |

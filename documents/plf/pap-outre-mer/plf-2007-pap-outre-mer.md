@@ -1583,10 +1583,7 @@ INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans l
 
 Précisions méthodologiques Source de données : Directions départementales de l’équipement (DDE) Explications sur la construction de l’indicateur : L’indicateur rapporte le montant des crédits de l’action 1 « Logement » du programme 123 « Conditions de vie outre-mer » en autorisations d’engagement (AE) consommées dans le cadre d’une convention de programmation urbaine (CPU) au total des crédits de la LFI sur l’action 1 « Logement » du programme 123 « Conditions de vie outre-mer » en autorisations d’engagement (AE).
 
-<!-- tableau id=p061-t632 pages=61 -->
-| INDICATEUR 1.2 : Pourcentage de ménages logés dans le parc social locatif existant dont les revenus sont inférieurs au plafond de revenu LLTS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Pourcentage de ménages logés dans le parc social locatif existant dont les revenus sont inférieurs au plafond de revenu LLTS
 
 <!-- tableau id=p061-t674 pages=61 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |

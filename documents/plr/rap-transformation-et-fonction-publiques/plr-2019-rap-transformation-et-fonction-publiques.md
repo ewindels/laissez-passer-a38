@@ -408,17 +408,13 @@ La gestion 2020 sera notamment caractérisée par la validation définitive de l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser le parc immobilier
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser le parc immobilier |
-| INDICATEUR 1.1 Performance énergétique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Performance énergétique
 
 <!-- tableau id=p019-t272 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Performance énergétique | kWh/m² | Sans objet | Non déterminé | Non déterminé |  | Non déterminé | Non déterminé |
@@ -1060,17 +1056,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t128 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p038-t272 pages=38 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | Sans objet | 18 | 25 | 60 | 58 | 25 |
@@ -1624,17 +1616,13 @@ En 2019, 8,9 M€, dont 7,4 M€ de dépenses de personnel, ont été mobilisés
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p057-t128 pages=57 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines »
 
-|  |
-| --- |
-| OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines » |
-| INDICATEUR 1.1 Efficience du fonds d'accompagnement interministériel « Ressources Humaines » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p057-t284 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’instruction des projets à compter de l’accusé de réception des dossiers complets par le comité de sélection | jours | Sans objet |  | 60 | 60 | 10,3 | 50 |

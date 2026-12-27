@@ -753,17 +753,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p029-t290 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | SO | SO | 33 | 20 | 25 | 25 |
@@ -789,16 +785,11 @@ Le délai entre la fin de l’appel à projet et l’annonce officielle des rés
 
 ### S'assurer de l'efficacité des projets financés
 
-<!-- tableau id=p030-t152 pages=30 -->
-S'assurer de l'efficacité des projets financés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p030-t245 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents | % | SO | SO | SO | 50 | 50 | 50 |
@@ -1105,17 +1096,13 @@ Le secrétariat du fonds sera assuré par la direction générale de l’adminis
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer d’un fonctionnement efficient du fonds d’accompagnement interministériel « Ressources Humaines »
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer d’un fonctionnement efficient du fonds d’accompagnement interministériel « Ressources Humaines » |
-| INDICATEUR 1.1 Efficience du fonds d’accompagnement interministériel « Ressources Humaines » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds d’accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p041-t302 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’instruction des projets à compter de l’accusé de réception des dossiers complets par le comité de sélection | Jours | SO | SO | SO | SO | 60 | 50 |

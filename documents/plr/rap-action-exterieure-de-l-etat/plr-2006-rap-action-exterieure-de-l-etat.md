@@ -602,14 +602,9 @@ ACTION n° 06 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
 
 <!-- tableau id=p024-t262 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2224,14 +2219,9 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Promouvoir la langue française (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir la langue française (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre d’élèves inscrits dans les sections scolaires bilingues |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
 
 <!-- tableau id=p074-t262 pages=74 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -3813,14 +3803,9 @@ ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p123-t127 pages=123 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs" |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
 <!-- tableau id=p123-t262 pages=123 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5060,14 +5045,9 @@ ACTION n° 01 : Audiovisuel extérieur
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p167-t127 pages=167 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Promouvoir les idées, expressions artistiques et productions audiovisuelles françaises (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les idées, expressions artistiques et productions audiovisuelles françaises (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Nombre de retombées médiatiques des activités du réseau de coopération et d’action culturelle |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de retombées médiatiques des activités du réseau de coopération et d’action culturelle
 
 Unité 2004 Réalisation
 

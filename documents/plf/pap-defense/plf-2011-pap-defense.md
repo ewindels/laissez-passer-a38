@@ -787,10 +787,7 @@ S’inscrivant dans le double contexte de la mise en œuvre du Livre blanc sur l
 <!-- p. 35 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 35 -->
 
-<!-- tableau id=p035-t124 pages=35 -->
-| INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés) |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés)
 
 <!-- tableau id=p035-t160 pages=35 -->
 (du point de vue du citoyen)
@@ -14953,10 +14950,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées depuis le premier janvier des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux identifiés dans les tableaux des fiches JPE.
 
-<!-- tableau id=p423-t532 pages=423 -->
-| INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p423-t568 pages=423 -->
 (du point de vue du citoyen)

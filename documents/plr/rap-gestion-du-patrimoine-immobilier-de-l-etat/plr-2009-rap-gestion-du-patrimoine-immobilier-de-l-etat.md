@@ -991,17 +991,13 @@ ACTION n° 01 : Dépenses immobilières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p040-t127 pages=40 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le parc immobilier de l’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le parc immobilier de l’Etat |
-| INDICATEUR 1.1 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente sur le programme national des cessions de l’année |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente sur le programme national des cessions de l’année
 
 <!-- tableau id=p040-t274 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente | % | 44 | 30 | 60 | 40 | 37 | 60 |

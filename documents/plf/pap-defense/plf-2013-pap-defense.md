@@ -14450,10 +14450,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : l’indicateur compare le ratio des engagements réalisés au profit des opérations autres que principales sur les engagements totaux réalisés, d’une part, au ratio des engagements prévus dans les JPE au profit des opérations autres que principales sur les engagements totaux prévus dans les JPE, d’autre part. La prévision et la cible reflètent l’importance accordée par le programme aux opérations autres que principales qui constituent les éléments nécessaires au maintien de la cohérence des équipements des forces. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA.
 
-<!-- tableau id=p379-t353 pages=379 -->
-| INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales
 
 <!-- tableau id=p379-t389 pages=379 -->
 (du point de vue du citoyen)

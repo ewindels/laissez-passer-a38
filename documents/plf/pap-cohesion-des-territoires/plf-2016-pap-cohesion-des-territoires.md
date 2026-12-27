@@ -555,16 +555,11 @@ Deux évolutions ont été apportées à la maquette du PAP 2016 par rapport au 
 
 ### OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p024-t386 pages=24 -->
-OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p024-t467 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement accompagné | % | 15 | 16 | 21 | 20 | 24 | 28 |
@@ -657,16 +652,11 @@ La proportion de places en logement accompagné par rapport au nombre de places 
 
 ### OBJECTIF N° 2 Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p027-t152 pages=27 -->
-OBJECTIF N° 2 Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p027-t232 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conventions pluriannuelles d'objectifs signées entre les opérateurs locaux et l'Etat | % | 14 | ND | 20 | 21 | 22 | 23 |

@@ -589,14 +589,9 @@ ACTION n° 04 : Promotion des métiers du sport
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Accroître la pratique sportive locale, départementale, régionale et nationale notamment au sein des clubs (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la pratique sportive locale, départementale, régionale et nationale notamment au sein des clubs (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives.
 
 <!-- tableau id=p025-t274 pages=25 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -784,12 +779,7 @@ Les données « réalisé » en 2005 et 2006 sont inférieurs aux prévisions. I
 
 ## OBJECTIF n° 7 : Améliorer la protection des sportifs contre les risques liés aux activités physiques et sportives et assurer la sécurité des usagers et pratiquants sportifs (du point de vue du citoyen)
 
-<!-- tableau id=p032-t170 pages=32 -->
-OBJECTIF n° 7 : Améliorer la protection des sportifs contre les risques liés aux activités physiques et sportives et assurer la sécurité des usagers et pratiquants sportifs (du point de vue du citoyen)
-
-| INDICATEUR 7.1 : Nombre de sportif(ve)s déclaré(e)s positif(ve)s aux contrôles antidopage / nombre de sportif(ve)s contrôlé(e)s |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 7.1 : Nombre de sportif(ve)s déclaré(e)s positif(ve)s aux contrôles antidopage / nombre de sportif(ve)s contrôlé(e)s
 
 <!-- tableau id=p032-t211 pages=32 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2161,14 +2151,11 @@ ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p081-t127 pages=81 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Favoriser un accès simple et équitable des usagers institutionnels à une information de haute qualité sur les associations et les autres formes de groupement de l’économie sociale et solidaire. (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Favoriser un accès simple et équitable des usagers institutionnels à une information de haute qualité sur les associations et les autres formes de groupement de l’économie sociale et solidaire. (du point de vue de l’usager) |
-| Objectif rattaché à l’action n° 01 : Développement de la vie associative. INDICATEUR 1.1 : qualité de service rendu. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Développement de la vie associative.
+
+## INDICATEUR 1.1 : qualité de service rendu.
 
 <!-- tableau id=p081-t296 pages=81 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -2339,12 +2326,13 @@ Commentaires techniques : Les données renseignées pour l’année 2004 sont is
 
 Il est rappelé ici les difficultés pour le ministère d’apprécier les résultats de cette enquête, qui sert de base à l’indicateur. Il n’est possible de savoir si le niveau observé en 2004 est élevé, moyen ou faible. C’est en effet la première fois que cette observation était effectuée. Pour 2005 et 2006 un système de recueil annuel de données auprès des services déconcentrés du MJSVA a été mis en place sur la base de questionnaires postaux et non sur des entretiens qui est le système retenu pour l’enquête CEREQ. Il faut prendre en compte cette différence de méthode ainsi que la difficulté rencontrée en 2005 pour obtenir des résultats complets et utilisables auprès des services. Cela amène à relativiser les différences et les évolutions constatées. La mise en œuvre d’une nouvelle enquête CEREQ, ainsi que l’amélioration de la fiabilité du recueil des données auprès des services, devraient permettre dans les années à venir d’obtenir des résultats plus sûrs et d’apprécier des évolutions qui, en tout état de cause, n’ont vraiment de sens qu’à moyen terme. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p086-t239 pages=86 -->
-|  |
-| --- |
-| Les résultats mesurés en 2006 montrent un taux d'insertion de nos diplômés en progression, et supérieur aux objectifs. Il convient toutefois de prendre en compte ce résultat en prenant en considération les questions de méthodes évoquées ci-dessus. On peut néanmoins considérer que l'insertion des diplômés "jeunesse et vie associative" continue à être satisfaisante et traduit une bonne adaptation de l'offre de formation aux besoins du secteur. OBJECTIF n° 8 : Assurer la pérennisation des emplois associatifs (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 05 : Promotion de l’animation et de l’encadrement associatif. INDICATEUR 8.1 : Proportion d’emplois pérennisés ayant fait l’objet d’un accompagnement par un service déconcentré du MJSVA ou une structure partenaire |
-<!-- /tableau -->
+Les résultats mesurés en 2006 montrent un taux d'insertion de nos diplômés en progression, et supérieur aux objectifs. Il convient toutefois de prendre en compte ce résultat en prenant en considération les questions de méthodes évoquées ci-dessus. On peut néanmoins considérer que l'insertion des diplômés "jeunesse et vie associative" continue à être satisfaisante et traduit une bonne adaptation de l'offre de formation aux besoins du secteur.
+
+## OBJECTIF n° 8 : Assurer la pérennisation des emplois associatifs (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 05 : Promotion de l’animation et de l’encadrement associatif.
+
+## INDICATEUR 8.1 : Proportion d’emplois pérennisés ayant fait l’objet d’un accompagnement par un service déconcentré du MJSVA ou une structure partenaire
 
 <!-- tableau id=p086-t436 pages=86 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -3539,14 +3527,9 @@ ACTION n° 05 : Logistique, investissements et moyens généraux de l’administ
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p128-t127 pages=128 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer une gestion optimale des carrières (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion optimale des carrières (du point de vue de l’usager et du contribuable) |
-| INDICATEUR 1.1 : Ratio : part des services déconcentrés déficitaires en personnels au regard des effectifs cibles / la totalité des services déconcentrés. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Ratio : part des services déconcentrés déficitaires en personnels au regard des effectifs cibles / la totalité des services déconcentrés.
 
 <!-- tableau id=p128-t274 pages=128 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

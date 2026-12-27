@@ -657,17 +657,13 @@ INDICATEUR 7.3 Pourcentage des personnels d'encadrement partenaires du SGMAP est
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes |
-| INDICATEUR 1.1 mission Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'application des lois
 
 <!-- tableau id=p026-t320 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 81,57 | 59,40 | NR | NR | 87 | NR |
@@ -793,16 +789,11 @@ En 2015, la France maintient un déficit de transposition des directives de 0,7 
 
 ### Améliorer l’information du citoyen sur les actions du Gouvernement
 
-<!-- tableau id=p028-t642 pages=28 -->
-Améliorer l’information du citoyen sur les actions du Gouvernement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p028-t724 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sentiment d'information sur l'action du gouvernement | % | 48 | 44 | 40 | 40 | 45 | 40 |
@@ -1048,16 +1039,11 @@ Les gains achats tels que définis dans les modalités de calcul ci-dessus ont d
 
 ### Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-<!-- tableau id=p034-t320 pages=34 -->
-Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
-
-|  |
-| --- |
-| INDICATEUR 4.1 Niveau de connaissance des citoyens sur le danger des drogues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p034-t400 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de connaissance des citoyens sur le danger des drogues | % | 64,20 | 68 | 72 | 72 | 70,2 | 78 |
@@ -1109,16 +1095,11 @@ Afin de garantir les niveaux de performance indiqués dans cet indicateur 4.2, l
 
 ### Eclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p036-t268 pages=36 -->
-Eclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 5.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p036-t360 pages=36 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes associés à son réseau | nb | 299 511 | 272 619 | 310 000 | 275 000 | 474 348 | 320 000 |
@@ -1155,16 +1136,11 @@ Pour ce qui concerne le second sous-indicateur, il convient de souligner les con
 
 ### Améliorer la sécurité et la performance des systèmes d'information de l'Etat
 
-<!-- tableau id=p037-t402 pages=37 -->
-Améliorer la sécurité et la performance des systèmes d'information de l'Etat
-
-|  |
-| --- |
-| INDICATEUR 6.1 mission Niveau de sécurité des systèmes d’information de l’Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 mission Niveau de sécurité des systèmes d’information de l’Etat
 
 <!-- tableau id=p037-t482 pages=37 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maturité globale en sécurité des systèmes d'information de l'Etat | note de 0 à 5 | 3,10 | 3,3 | 3,5 | 2,2 | 2,3 | 3,6 |
@@ -1296,16 +1272,11 @@ La généralisation de la méthode d’analyse de la valeur (MAREVA) L’analyse
 
 ### Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
 
-<!-- tableau id=p040-t444 pages=40 -->
-Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
-
-|  |
-| --- |
-| INDICATEUR 7.1 Taux de déploiement effectif des mesures de simplifications |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Taux de déploiement effectif des mesures de simplifications
 
 <!-- tableau id=p040-t524 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de simplification en phase d'expérimentation, en cours de mises en oeuvre ou déployées sur l'année | % | SO | SO | 80 | 80 | 91 | 84 |
@@ -4514,17 +4485,13 @@ Du point de vue du contribuable, le Défenseur des droits, la CNIL et le CSA ont
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t127 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
 <!-- tableau id=p114-t308 pages=114 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nombre | 477 | 440 | 435 | 435 | 450 | 435 |
@@ -4791,16 +4758,11 @@ La réalisation 2015 du taux de résolution amiable des réclamations et du taux
 
 ### Éclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p120-t638 pages=120 -->
-Éclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai moyen de transmission d'un avis |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai moyen de transmission d'un avis
 
 <!-- tableau id=p120-t720 pages=120 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai de transmission d'un avis à l'autorité administrative après saisine de la CCSDN | jours | 31 | 30 | 30 | 30 | 20 | 30 |
@@ -4944,16 +4906,11 @@ La réalisation 2015 est légèrement supérieure à la prévision. Si elle est 
 
 ### Renforcer l'efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
-<!-- tableau id=p124-t164 pages=124 -->
-Renforcer l'efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
 <!-- tableau id=p124-t256 pages=124 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de fréquences nouvelles autorisées et de nouveaux services conventionnés | Nbre | 1388 | 2059 | 928 | 385 | 171 | 776 |
@@ -5079,16 +5036,11 @@ Enfin, les modifications apportées peuvent être d’importances inégales et d
 
 ### Accompagner les professionnels dans leur démarche de conformité à la loi
 
-<!-- tableau id=p126-t454 pages=126 -->
-Accompagner les professionnels dans leur démarche de conformité à la loi
-
-|  |
-| --- |
-| INDICATEUR 4.1 Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL
 
 <!-- tableau id=p126-t546 pages=126 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL | % | SO | 95 | 80 | 95 | 96 | 90 |
@@ -6679,17 +6631,13 @@ Dans ce contexte, la stratégie du programme a été adaptée aux nouveaux enjeu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p163-t127 pages=163 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'Etat |
-| INDICATEUR 1.1 transversal Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p163-t308 pages=163 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 344 | 277 | 260 | 240 | 298 | 261 |
@@ -6788,16 +6736,11 @@ INDICATEUR 1.3 Optimisation de l’occupation de l’immobilier de bureau Les do
 
 ### Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
 
-<!-- tableau id=p165-t276 pages=165 -->
-Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de féminisation des postes de direction |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de féminisation des postes de direction
 
 <!-- tableau id=p165-t356 pages=165 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de féminisation des postes de direction | % | 28 | 36 | 33 | 34 | 33 | 35 |

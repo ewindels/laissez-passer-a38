@@ -653,10 +653,7 @@ Commentaires techniques
 
 Méthode de calcul : L’indicateur rapporte le nombre de jours total de l’année N écoulés entre le constat des dommages causés par un aléa climatique et les premières indemnisations versées aux sinistrés dans le cadre du régime de calamités agricoles au nombre d’aléas climatiques de l’année N. L’extraction des données relatives aux calamités agricoles ayant été améliorée en 2011, les données de cet indicateur ont été entièrement révisées depuis 2008. Construction de l’indicateur : Le numérateur correspond à la durée moyenne en jours, pour les sinistres dont les premiers paiements sont intervenus dans l’année considérée, entre la réunion du comité départemental d’expertise (CDE), réuni en vue de demander la reconnaissance du caractère de calamité agricole et le premier ordre de paiement à des agriculteurs sinistrés donné par la direction départementale des territoires (DDT) à la trésorerie générale du département. Le dénominateur correspond au nombre de sinistres reconnus comme tel dans l’année. Cet indicateur rend compte du délai écoulé entre le constat de dommages causés par un aléa climatique (CDE réuni à cet effet) et les premières indemnisations versées aux sinistrés via le FNGRA. Source des données : DGPAAT
 
-<!-- tableau id=p026-t565 pages=26 -->
-| INDICATEUR 5.3 : Taux de pénalité financière (refus d’apurement) au titre de la politique agricole commune (PAC) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.3 : Taux de pénalité financière (refus d’apurement) au titre de la politique agricole commune (PAC)
 
 <!-- tableau id=p026-t602 pages=26 -->
 (du point de vue du contribuable)

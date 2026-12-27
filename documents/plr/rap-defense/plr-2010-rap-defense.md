@@ -14816,10 +14816,7 @@ Commentaires techniques
 
 Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées depuis le premier janvier des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux identifiés dans les tableaux des fiches JPE.
 
-<!-- tableau id=p354-t538 pages=354 -->
-| INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p354-t574 pages=354 -->
 (du point de vue du citoyen)

@@ -1732,10 +1732,7 @@ On remarque que l'effet crise s'est nettement accéléré en 2010 puisque le nom
 
 L'indicateur retenu en matière de soutien à la création est l'évolution du rapport entre le nombre de productions aidées et le nombre total de productions nouvelles commercialisées. La valeur cible pour 2013 maintenue à un taux constant par rapport à 2010 témoigne à la fois de l'augmentation du nombre de productions aidées, en réponse au besoin d'un soutien au renouvellement des talents, mais aussi de la hausse du nombre total de productions nouvelles grâce à l'efficacité des mesures.
 
-<!-- tableau id=p068-t198 pages=68 -->
-| INDICATEUR 3.1 : Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- tableau id=p068-t234 pages=68 -->
 (du point de vue du citoyen)

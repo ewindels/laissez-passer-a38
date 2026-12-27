@@ -1149,10 +1149,7 @@ Les mesures agro-environnementales (MAE) donnent lieu à un contrat de cinq ans 
 <!-- p. 42 -->
 <!-- entete-page: 42 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p042-t124 pages=42 -->
-| INDICATEUR 3.1 : Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000 |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000
 
 <!-- tableau id=p042-t160 pages=42 -->
 (du point de vue du citoyen)
@@ -7554,10 +7551,7 @@ Source de données : bureau du patrimoine immobilier du ministère. Mode de calc
 
 Explication des prévisions : Dans l’attente de l’achèvement du projet Picpus, fixé à fin 2015, l’objectif du ministère, toutes choses égales par ailleurs, est de rechercher une gestion optimale de la transition et une maîtrise de la dépense.
 
-<!-- tableau id=p227-t153 pages=227 -->
-| INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
 <!-- tableau id=p227-t189 pages=227 -->
 (du point de vue du contribuable)

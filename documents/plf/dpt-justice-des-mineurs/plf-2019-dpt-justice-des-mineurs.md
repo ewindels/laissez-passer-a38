@@ -313,16 +313,13 @@ Il est à noter enfin qu’une note du 5 juin 2018, relative à la mesure judici
 
 ### Améliorer le repérage des enfants en danger ou en risque de danger
 
-<!-- tableau id=p016-t495 pages=16 -->
-Améliorer le repérage des enfants en danger ou en risque de danger
+Programme 304 : Inclusion sociale et protection des personnes
 
-|  |
-| --- |
-| Programme 304 : Inclusion sociale et protection des personnes INDICATEUR 1.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304]
 
 <!-- tableau id=p016-t603 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels traités par un écoutant du SNATED (pour 100 appels décrochés par le pré-accueil) | % | 15,6 | 14,5 | 15,6 | 15 | 15 | 15,6 |
@@ -409,16 +406,13 @@ Dans la même optique, l’article 17 de la loi n° 2016-297 du 14 mars 2016 rel
 
 ### Amplifier et diversifier la réponse pénale
 
-<!-- tableau id=p020-t540 pages=20 -->
-Amplifier et diversifier la réponse pénale
+Programme 166 : Justice judiciaire
 
-|  |
-| --- |
-| Programme 166 : Justice judiciaire INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)  [Programme 166] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)  [Programme 166]
 
 <!-- tableau id=p020-t649 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avec les mesures de rappel à la loi | % | 42 | 41 | 43,5 | 42 | 43 | 45 |
@@ -480,16 +474,13 @@ Pour la trajectoire 2018-2020, la cible fixée pour 2020 reste cohérente, dans 
 
 ### Optimiser la prise en charge des mineurs délinquants
 
-<!-- tableau id=p022-t260 pages=22 -->
-Optimiser la prise en charge des mineurs délinquants
+Programme 182 : Protection judiciaire de la jeunesse
 
-|  |
-| --- |
-| Programme 182 : Protection judiciaire de la jeunesse INDICATEUR 3.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) [Programme 182] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) [Programme 182]
 
 <!-- tableau id=p022-t380 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de milieu ouvert et MJIE | jours | 13 | 14,8 | 10 | 13,8 | 13 | <9 |
@@ -606,16 +597,13 @@ L’optimisation des moyens dévolus à la justice des mineurs concerne les moye
 
 ### Améliorer la qualité et l'efficacité de la justice
 
-<!-- tableau id=p026-t412 pages=26 -->
-Améliorer la qualité et l'efficacité de la justice
+Programme 166 : Justice judiciaire
 
-|  |
-| --- |
-| Programme 166 : Justice judiciaire INDICATEUR 4.1 Délai moyen de traitement des procédures civiles, hors procédures courtes  [Programme 166] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Délai moyen de traitement des procédures civiles, hors procédures courtes  [Programme 166]
 
 <!-- tableau id=p026-t521 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 16,4 | 15,9 | 15,5 | 16 | 16 | 15,5 |
@@ -1088,16 +1076,13 @@ Les modalités de poursuite les plus lourdes ou complexes à gérer (comparution
 
 ### Optimiser l'emploi des moyens humains, financiers et matériels
 
-<!-- tableau id=p039-t344 pages=39 -->
-Optimiser l'emploi des moyens humains, financiers et matériels
+Programme 182 : Protection judiciaire de la jeunesse
 
-|  |
-| --- |
-| Programme 182 : Protection judiciaire de la jeunesse INDICATEUR 5.1 Taux d’occupation et de prescription des établissements  [Programme 182] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux d’occupation et de prescription des établissements  [Programme 182]
 
 <!-- tableau id=p039-t452 pages=39 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’occupation des Etablissements de placement éducatif EPE-UEHC secteurs public et associatif | % | 68 | 69 | 68 | 69 | 69 | 80 |

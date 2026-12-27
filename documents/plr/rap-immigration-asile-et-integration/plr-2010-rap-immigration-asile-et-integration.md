@@ -743,10 +743,7 @@ Le nombre de dossiers en instance à la CNDA est désormais fourni par l'outil S
 
 Cet indicateur est largement tributaire de la variation du flux de la demande d'asile. Ainsi, la cible de 70 % en 2011 inscrite dans le PAP 2010 est passée à 40 % dans le PAP 2011 pour tenir compte des effets de la hausse de la demande d'asile (+13,5 % des premières demandes en 2010).
 
-<!-- tableau id=p028-t486 pages=28 -->
-| INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p028-t523 pages=28 -->
 (du point de vue du contribuable)

@@ -423,17 +423,13 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Orienter les choix des consommateurs vers des véhicules peu polluants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter les choix des consommateurs vers des véhicules peu polluants |
-| INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales
 
 <!-- tableau id=p024-t262 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des véhicules soumis au malus dans les ventes totales | % | 24 | 14 | 17 | 11,1 | 8,8 | n.d. |
@@ -758,17 +754,13 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Retirer du marché les véhicules les plus polluants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Retirer du marché les véhicules les plus polluants |
-| INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- tableau id=p037-t262 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de voitures ayant bénéficié du « superbonus » | nombre | n.d. | 36 841 | 16 667 | 0 | 7 521 | n.d. |

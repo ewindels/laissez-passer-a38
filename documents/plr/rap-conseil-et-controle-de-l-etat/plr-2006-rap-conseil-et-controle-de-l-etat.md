@@ -562,14 +562,9 @@ ACTION n° 06 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Réduire les délais de jugement (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Réduire les délais de jugement (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock.
 
 <!-- tableau id=p024-t262 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1684,14 +1679,9 @@ ACTION n° 01 : Conseil économique et social
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Avis rendus au gouvernement. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Avis rendus au gouvernement.
 
 <!-- tableau id=p059-t274 pages=59 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -2296,14 +2286,9 @@ ACTION n° 04 : Soutien aux activités des juridictions financières
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p079-t127 pages=79 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
 
 <!-- tableau id=p079-t274 pages=79 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

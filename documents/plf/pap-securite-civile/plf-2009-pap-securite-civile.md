@@ -471,17 +471,15 @@ Service à compétence nationale depuis l’intégration des artificiers de la p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts |
-| Cet objectif répond à l’action 1, “ Participation à la lutte contre les feux de forêts ”, du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance. INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Cet objectif répond à l’action 1, “ Participation à la lutte contre les feux de forêts ”, du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance.
+
+#### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p024-t337 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flottille bombardiers d’eau amphibies | % | 89,9 | 94,8 | 95 |  | 95 | 95 |
@@ -543,10 +541,7 @@ Sources des données : groupement des moyens aériens (GMA) de la sous-direction
 
 Cet objectif répond à l’action 1 du programme, “ Participation à la lutte contre les feux de forêts ”. Dans le cadre de déploiements préventifs et d’intervention sur feux de forêts, les moyens terrestres de la sécurité civile sont spécialisés dans la protection rapprochée des objectifs stratégiques. Leur capacité d’intervention est avant tout conditionnée par la disponibilité des matériels. Ici encore, la difficulté est liée à une activité et une intensité d’utilisation difficilement prévisibles à moyen terme.
 
-<!-- tableau id=p025-t638 pages=25 -->
-| INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux" |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p025-t680 pages=25 -->
 (du point de vue du contribuable)

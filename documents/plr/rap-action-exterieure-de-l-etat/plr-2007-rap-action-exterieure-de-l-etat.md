@@ -714,17 +714,13 @@ ACTION n° 07 : Réseau diplomatique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France |
-| INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
 
 <!-- tableau id=p026-t262 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de connexions au site de France Diplomatie | Nombre | 8 774 522 | 14 193 309 | 15 000 000 | 18 000 000 | 18 453 359 | 15 000 000 |
@@ -3049,17 +3045,13 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t127 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir la langue française
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir la langue française |
-| INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
 <!-- tableau id=p097-t274 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sections scolaires bilingues | Nombre |  | 545 | 400 |  | Indicateur non reconduit dans le PAP 2008 | 400 |
@@ -4854,17 +4846,13 @@ ACTION n° 04 : Garantie de l’exercice du droit d’asile
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p154-t127 pages=154 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger |
-| INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
 <!-- tableau id=p154-t262 pages=154 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visites méthode 2005 | Milliers | 4 521 |  | 4 600 |  |  | 4 600 |

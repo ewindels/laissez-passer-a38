@@ -652,17 +652,13 @@ ACTION n° 05 : Systèmes d’information financière de l’Etat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
 <!-- tableau id=p025-t286 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart prévision de croissance du Gouvernement / réalisation | Points | 0,8 | 0-0,5 | ND | ND | 0,1-0,6 | ND |
@@ -775,17 +771,19 @@ Nombre de directives nécessitant des
 
 mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée
 
-<!-- tableau id=p027-t454 pages=27 -->
-Pourcentage 0 ANALYSE DES RÉSULTATS
+Pourcentage 0
 
-|  |
-| --- |
-| Les résultats constatés fin 2007 correspondent aux prévisions actualisées à l’occasion de l’élaboration du projet annuel de performances 2008. OBJECTIF n° 4 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat |
-| INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Les résultats constatés fin 2007 correspondent aux prévisions actualisées à l’occasion de l’élaboration du projet annuel de performances 2008.
+
+#### OBJECTIF n° 4 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat
+
+#### INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions.
 
 <!-- tableau id=p027-t616 pages=27 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions. | % | 58 | 82 | 52 | 80 | 85 | 54 |
@@ -2317,17 +2315,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p073-t127 pages=73 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 : Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion.
 
 <!-- tableau id=p073-t286 pages=73 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion. | jours | > 0 | >0 | > 0 | >0 | >0 | > 0 |

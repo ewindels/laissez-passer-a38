@@ -1669,10 +1669,7 @@ Les normes européennes contribuent à renforcer l’harmonisation des condition
 <!-- p. 65 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Politique économique et de l’emploi 65 -->
 
-<!-- tableau id=p065-t199 pages=65 -->
-| INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition
 
 <!-- tableau id=p065-t241 pages=65 -->
 (du point de vue du citoyen)

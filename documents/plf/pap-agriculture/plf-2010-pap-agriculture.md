@@ -4558,10 +4558,7 @@ Les pratiques agricoles mises en œuvre par les agriculteurs font largement appe
 <!-- p. 156 -->
 <!-- entete-page: 156 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 1.1 : Taux des non conformités au regard de l’application de la réglementation en matière d’utilisation des produits phytosanitaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux des non conformités au regard de l’application de la réglementation en matière d’utilisation des produits phytosanitaires
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue du citoyen)

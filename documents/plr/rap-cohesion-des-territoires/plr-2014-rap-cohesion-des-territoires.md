@@ -508,17 +508,13 @@ Le programme 177 comprend un BOP pour la DGCS (actions 11,12 et 14) au niveau ce
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Améliorer la qualité et l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'efficience de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement ou à un emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement ou à un emploi
 
 <!-- tableau id=p024-t308 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement accompagné | % | 16 | 15 | 22 | 18 | 16 | 25 |
@@ -1674,17 +1670,13 @@ INDICATEUR 1.1 Taux d'effort net moyen des ménages en locatif (avec charges) su
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t127 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 mission Taux d'effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Taux d'effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p065-t320 pages=65 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires de minima sociaux : | % | 22,1 | 22,1 | 22,6 | nd | 22,2 | 22,6 |
@@ -1742,16 +1734,11 @@ En 2014, les taux d’effort type sont conformes aux prévisions : un seul taux 
 
 #### OBJECTIF N° 2 Favoriser l’insertion par le logement des personnes en grande difficulté
 
-<!-- tableau id=p066-t485 pages=66 -->
-OBJECTIF N° 2 Favoriser l’insertion par le logement des personnes en grande difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des personnes logées dans l'année dans le parc social et provenant d'un centre d'hébergement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Part des personnes logées dans l'année dans le parc social et provenant d'un centre d'hébergement
 
 <!-- tableau id=p066-t566 pages=66 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes logées dans l'année dans le parc social et provenant d'un centre d'hébergement | % | 2 | 3,2 | 4,5 | nd | 3,2 | 4,5 |
@@ -1782,16 +1769,11 @@ Si une personne sur trois sortant de centres d'hébergement CHRS accède au loge
 
 #### OBJECTIF N° 3 Veiller à une bonne information du public dans le domaine du logement
 
-<!-- tableau id=p067-t290 pages=67 -->
-OBJECTIF N° 3 Veiller à une bonne information du public dans le domaine du logement
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de satisfaction des usagers ayant consulté une association départementale pour l'information sur le logement (ADIL) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Taux de satisfaction des usagers ayant consulté une association départementale pour l'information sur le logement (ADIL)
 
 <!-- tableau id=p067-t382 pages=67 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des usagers ayant consulté une association départementale pour l'information sur le logement (ADIL) | % | 98,2 | 98,9 | 98 | nd | 99 | 98 |
@@ -2519,17 +2501,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p091-t127 pages=91 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p091-t320 pages=91 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation s. o. | 2013 Réalisation s. o. | 2014 Prévision PAP 2014 s. o. | 2014 Prévision actualisée PAP 2015 s. o. | 2014 Réalisation s.o. | 2015 Cible PAP 2014 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 12,1 | 7,3 | 8 | 8 | 7,5 | 7 |
@@ -2610,16 +2588,11 @@ Concernant l’indicateur relatif à la mise en œuvre du DALO (indicateur 1.3),
 
 #### OBJECTIF N° 2 Mieux répartir les logements sociaux au sein des agglomérations
 
-<!-- tableau id=p094-t292 pages=94 -->
-OBJECTIF N° 2 Mieux répartir les logements sociaux au sein des agglomérations
-
-|  |
-| --- |
-| INDICATEUR 2.1 Atteinte des objectifs de production de logements sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Atteinte des objectifs de production de logements sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU)
 
 <!-- tableau id=p094-t396 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.1.1 - Pourcentage de logements locatifs sociaux financés dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |  | 65 |  | >=100 | >=100 | 85,3 | >=100 |
@@ -2661,16 +2634,11 @@ Les niveaux moyens d’atteinte des objectifs sont en forte baisse en 2014 et ce
 
 #### OBJECTIF N° 3 Améliorer et adapter la qualité du parc privé
 
-<!-- tableau id=p096-t138 pages=96 -->
-OBJECTIF N° 3 Améliorer et adapter la qualité du parc privé
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités
 
 <!-- tableau id=p096-t220 pages=96 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de logements aidés par l'Anah |  | 60 772 | 65 136 | 76 350 | 72 800 | 74812 | nd |
@@ -2715,16 +2683,11 @@ Les décisions de financement complémentaires prises par le Premier ministre da
 
 #### OBJECTIF N° 4 Développer l’accession à la propriété
 
-<!-- tableau id=p098-t556 pages=98 -->
-OBJECTIF N° 4 Développer l’accession à la propriété
-
-|  |
-| --- |
-| INDICATEUR 4.1 Part des ménages primo-accédants sur le total des accédants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Part des ménages primo-accédants sur le total des accédants
 
 <!-- tableau id=p098-t636 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ménages primo-accédants sur le total des accédants | % | 64 | 64 | 72 | so | nd | 75 |
@@ -2773,16 +2736,11 @@ La répartition, par tranche de ressources, des bénéficiaires du PTZ est relat
 
 #### OBJECTIF N° 5 Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
-<!-- tableau id=p100-t138 pages=100 -->
-OBJECTIF N° 5 Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p100-t232 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation énergétique globale des logements, corrigée des variations climatiques | TWh | 508 | 504 | 504 | 504 | 500 | 499 |
@@ -2804,16 +2762,11 @@ Les résultats observés pour les années 2012, 2013 et 2014 sont proches de la 
 
 #### OBJECTIF N° 6 Promouvoir la planification, la connaissance et le développement des territoires
 
-<!-- tableau id=p101-t138 pages=101 -->
-OBJECTIF N° 6 Promouvoir la planification, la connaissance et le développement des territoires
-
-|  |
-| --- |
-| INDICATEUR 6.1 Indice de maîtrise spatiale du développement urbain |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 6.1 Indice de maîtrise spatiale du développement urbain
 
 <!-- tableau id=p101-t220 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de maîtrise spatiale du développement urbain | % | 91 | 93 | 94 | nd | 93,44 | 96 |
@@ -2937,16 +2890,11 @@ Les projections pour 2014 avaient anticipé cette évolution en proposant un ré
 
 #### OBJECTIF N° 7 Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l'assistance à maîtrise d'ouvrage et l'aide aux petites communes
 
-<!-- tableau id=p105-t150 pages=105 -->
-OBJECTIF N° 7 Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l'assistance à maîtrise d'ouvrage et l'aide aux petites communes
-
-|  |
-| --- |
-| INDICATEUR 7.1 Qualité du travail des services de l'Etat dans la mise en oeuvre du droit des sols |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 7.1 Qualité du travail des services de l'Etat dans la mise en oeuvre du droit des sols
 
 <!-- tableau id=p105-t232 pages=105 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur de respect des délais | % | 92 | 92 | 92 | 92 | 92 | 92 |
@@ -5058,17 +5006,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t127 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les ZFU et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p168-t320 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 42,6 | 44,0 | Sans objet | Sans objet | Non disponible | Sans objet |
@@ -5106,16 +5050,11 @@ Les résultats 2013 sont inférieurs aux cibles envisagées initialement mais so
 
 #### OBJECTIF N° 2 Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-<!-- tableau id=p169-t242 pages=169 -->
-OBJECTIF N° 2 Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en ZUS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en ZUS
 
 <!-- tableau id=p169-t322 pages=169 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE (a') | % | 75,4 | nd | Sans objet |  | Non disponible | Sans objet |
@@ -5164,16 +5103,11 @@ Ce programme repose sur un accompagnement individuel de chaque enfant ou adolesc
 
 #### OBJECTIF N° 3 Optimiser l'utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l'information.
 
-<!-- tableau id=p170-t538 pages=170 -->
-OBJECTIF N° 3 Optimiser l'utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l'information.
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales). |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 mission Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
 
 <!-- tableau id=p170-t632 pages=170 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits dans les CUCS pour les quartiers de catégorie 1 | % | 81 | 82 | 83 |  | 83 | Sans objet |
@@ -5203,16 +5137,11 @@ L’ACSé et l’ANRU, opérateurs du programme, ont pour mission de traiter les
 
 #### OBJECTIF N° 4 Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
 
-<!-- tableau id=p172-t138 pages=172 -->
-OBJECTIF N° 4 Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p172-t220 pages=172 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions en flux cumulé en zone A | % | 112 | 111 | 114 | 114 | 113 | 115 |

@@ -694,17 +694,13 @@ Un indicateur mesure l'atteinte de cet objectif. Trois sous-indicateurs sont att
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude |
-| INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme)
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'usagers particuliers respectant leurs obligations déclaratives | % | 98,42 | 98,47 | >=98 | >=98 | 98,40 | >=98 |
@@ -828,16 +824,11 @@ Enfin, le taux d’abandon contentieux des rappels suite à contrôle fiscal ext
 
 ### OBJECTIF N° 2 Payer rapidement et contrôler efficacement les dépenses publiques
 
-<!-- tableau id=p031-t138 pages=31 -->
-OBJECTIF N° 2 Payer rapidement et contrôler efficacement les dépenses publiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai de paiement des dépenses publiques |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai de paiement des dépenses publiques
 
 <!-- tableau id=p031-t220 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai global de paiement des dépenses de l'Etat | Jours | 22,9 | 19,4 | 22 | 21,5 | 18,27 | 21 |
@@ -896,16 +887,11 @@ Dans le cadre de l’extension du traitement de la dépense de l’État en mode
 
 ### OBJECTIF N° 3 Développer la qualité de service
 
-<!-- tableau id=p033-t138 pages=33 -->
-OBJECTIF N° 3 Développer la qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 Qualité des comptes publics |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Qualité des comptes publics
 
 <!-- tableau id=p033-t220 pages=33 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de qualité des comptes de l'Etat | % | 98,16 | 99,87 | 96 | 96 | 100 | 97 |
@@ -1081,16 +1067,11 @@ Enfin, le taux de retraites calculées à partir des comptes individuels retrait
 
 ### OBJECTIF N° 4 Améliorer l'efficience de la DGFiP
 
-<!-- tableau id=p038-t380 pages=38 -->
-OBJECTIF N° 4 Améliorer l'efficience de la DGFiP
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p038-t460 pages=38 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur l'impôt | % | 0,94 | 0,88 | 0,90 | 0,87 | 0,86 | 0,87 |
@@ -3600,17 +3581,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité du volet performance du budget de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité du volet performance du budget de l'Etat |
-| INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat
 
 <!-- tableau id=p098-t308 pages=98 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de documentation des indicateurs | % | 96 | 99 | 96 | 99 | 99 | 96 |
@@ -3644,16 +3621,11 @@ Cette démarche sera poursuivie et amplifiée par la direction du budget, notamm
 
 ### OBJECTIF N° 2 Améliorer la qualité de service aux administrations dans le domaine des systèmes d'information financière de l'Etat
 
-<!-- tableau id=p099-t164 pages=99 -->
-OBJECTIF N° 2 Améliorer la qualité de service aux administrations dans le domaine des systèmes d'information financière de l'Etat
-
-|  |
-| --- |
-| INDICATEUR 2.1 Indice de satisfaction des bénéficiaires des prestations de l'AIFE |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
 <!-- tableau id=p099-t244 pages=99 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des bénéficiaires des prestations de l'AIFE | Point | 79 | 87 | 72 | 80 | 79 | 74 |
@@ -3692,16 +3664,11 @@ Au final, les résultats 2014, quoique inférieurs à ceux de l’année précé
 
 ### OBJECTIF N° 3 Améliorer et fiabiliser le processus de paye des agents de l'Etat
 
-<!-- tableau id=p100-t138 pages=100 -->
-OBJECTIF N° 3 Améliorer et fiabiliser le processus de paye des agents de l'Etat
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de ministères raccordés au SI-Paye |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de ministères raccordés au SI-Paye
 
 <!-- tableau id=p100-t220 pages=100 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de ministères raccordés au SI-Paye |  | Sans objet | Sans objet | 1 | Sans objet | Sans objet | 3 |
@@ -3721,16 +3688,11 @@ Cet indicateur a été abandonné suite à la décision de réorienter le SI Pay
 
 ### OBJECTIF N° 4 Maîtriser le coût d'investissement et de gestion des systèmes d'information interministériels
 
-<!-- tableau id=p100-t456 pages=100 -->
-OBJECTIF N° 4 Maîtriser le coût d'investissement et de gestion des systèmes d'information interministériels
-
-|  |
-| --- |
-| INDICATEUR 4.1 Respect des délais et des coûts des grands projets d'investissement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Respect des délais et des coûts des grands projets d'investissement
 
 <!-- tableau id=p100-t537 pages=100 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets (coût initial > 5 M€) | Nb | 5 | 2 | 6 | Sans objet | 4 | 6 |
@@ -5124,17 +5086,13 @@ La présentation du programme, telle qu’elle figure dans le présent rapport a
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'information des publics
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'information des publics |
-| INDICATEUR 1.1 Taux de reconnaissance des projets ou actions ministériels par les publics externes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reconnaissance des projets ou actions ministériels par les publics externes
 
 <!-- tableau id=p136-t308 pages=136 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de reconnaissance des projets ou actions ministériels par le grand public | % | 56,0 | 66,5 | >= 56 | >= 56 | 57,4 | >= 56 |
@@ -5175,16 +5133,11 @@ Les actions qui ont été prises en compte pour son calcul sont le crédit d’i
 
 ### OBJECTIF N° 2 Améliorer la qualité des prestations de conseil et d'audit
 
-<!-- tableau id=p138-t138 pages=138 -->
-OBJECTIF N° 2 Améliorer la qualité des prestations de conseil et d'audit
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de satisfaction des commanditaires/clients |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p138-t220 pages=138 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des commanditaires des missions de l'IGF (1) | % | 90 | 92,2 | 91 | 91 | 87,2 | 91 |
@@ -5219,16 +5172,11 @@ Il valide la pertinence de la politique de contractualisation, développée par 
 
 ### OBJECTIF N° 3 Mettre en oeuvre une gestion personnalisée des ressources humaines
 
-<!-- tableau id=p139-t278 pages=139 -->
-OBJECTIF N° 3 Mettre en oeuvre une gestion personnalisée des ressources humaines
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des agents de catégorie C ayant suivi au moins une formation dans l'année |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des agents de catégorie C ayant suivi au moins une formation dans l'année
 
 <!-- tableau id=p139-t358 pages=139 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents de catégorie C ayant suivi au moins une formation dans l'année. | % | 66,9 | 78,9 | 70 | 70 | 74,5 | 70 |
@@ -5277,16 +5225,11 @@ Les ministères économiques et financiers poursuivent par ailleurs, depuis plus
 
 ### OBJECTIF N° 4 Améliorer les conditions d'emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d'action sociale adaptées.
 
-<!-- tableau id=p140-t420 pages=140 -->
-OBJECTIF N° 4 Améliorer les conditions d'emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d'action sociale adaptées.
-
-|  |
-| --- |
-| INDICATEUR 4.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p140-t512 pages=140 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 76,7 | 77,04 | >= 76,7 | >= 77 | 77,4 | >= 76,7 |
@@ -5333,16 +5276,11 @@ Enfin, la prévision fixée pour le troisième indicateur, relatif aux familles 
 
 ### OBJECTIF N° 5 Maîtriser le coût des fonctions support
 
-<!-- tableau id=p141-t602 pages=141 -->
-OBJECTIF N° 5 Maîtriser le coût des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 5.1 transversal Gains relatifs aux actions achat interministérielles animées par le SAE |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 transversal Gains relatifs aux actions achat interministérielles animées par le SAE
 
 <!-- tableau id=p141-t683 pages=141 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gains relatifs aux actions achat interministérielles animées par le SAE | Millions d'€ | 76 | 104,3 | 100 | 100 | 102 | 150 |
@@ -7353,17 +7291,13 @@ La mise en œuvre de ces évolutions permettra aux services douaniers d’être 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p191-t127 pages=191 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
 
-|  |
-| --- |
-| OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens |
-| INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande
 
 <!-- tableau id=p191-t320 pages=191 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 8 559 | 9 522 | 6 800 | 8 200 | 10 175 | 7 100 |
@@ -7423,16 +7357,11 @@ La protection du consommateur mobilise les services douaniers pour empêcher l�
 
 ### OBJECTIF N° 2 Faciliter et accélérer le passage en douane des marchandises
 
-<!-- tableau id=p194-t138 pages=194 -->
-OBJECTIF N° 2 Faciliter et accélérer le passage en douane des marchandises
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Délai moyen d’immobilisation des marchandises dédouanées dans la journée |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
 <!-- tableau id=p194-t220 pages=194 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’immobilisation des marchandises dédouanées dans la journée | Minute, seconde | 4 mn 46 s | 4 mn 30 s | 4 mn 45 s | 4 mn 45 s | 4 mn 7 s | 4 mn 30 s |
@@ -7471,16 +7400,11 @@ Engagée aux côtés des entreprises afin de faciliter leurs opérations à l’
 
 ### OBJECTIF N° 3 Renforcer la présence des agents sur le terrain
 
-<!-- tableau id=p195-t504 pages=195 -->
-OBJECTIF N° 3 Renforcer la présence des agents sur le terrain
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de disponibilité opérationnelle des unités de surveillance |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de disponibilité opérationnelle des unités de surveillance
 
 <!-- tableau id=p195-t586 pages=195 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité opérationnelle des unités de surveillance | % | 80,8 | 85 | 79,5 | S.O. | 80,3 | 79,5 |
@@ -7524,16 +7448,11 @@ Cet indicateur a été introduit dans le PAP 2014, en remplacement de l’indice
 
 ### OBJECTIF N° 4 Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
 
-<!-- tableau id=p197-t138 pages=197 -->
-OBJECTIF N° 4 Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’intervention sur les recettes douanières |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’intervention sur les recettes douanières
 
 <!-- tableau id=p197-t220 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur les recettes douanières | % | 0,47 | 0,45 | 0,47 | 0,45 | 0,45 | 0,47 |
@@ -9543,17 +9462,13 @@ Le chef de service de France Domaine, en tant que responsable de programme, a fi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p246-t127 pages=246 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le coût de l'entretien relevant du propriétaire par la mise en place d'une maintenance préventive et la réalisation des contrôles réglementaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le coût de l'entretien relevant du propriétaire par la mise en place d'une maintenance préventive et la réalisation des contrôles réglementaires |
-| INDICATEUR 1.1 Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif
 
 <!-- tableau id=p246-t320 pages=246 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif | % | 44 | 48 | 65 | 55 | 44 | 75 |
@@ -10491,17 +10406,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p281-t127 pages=281 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| INDICATEUR 1.1 Suites données aux conférences de gestion prévisionnelle des ressources humaines |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Suites données aux conférences de gestion prévisionnelle des ressources humaines
 
 <!-- tableau id=p281-t320 pages=281 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Degré de réalisation des engagements réciproques pris par la DGAFP et les DRH ministérielles lors des conférences de gestion prévisionnelle des ressources humaines | % | 45 | ND | 56 | S.O. | 58 | 58 |
@@ -10594,16 +10505,11 @@ A l’issue de la négociation en cours, qui a notamment pour objectif, afin de 
 
 ### OBJECTIF N° 2 Optimiser la formation initiale et continue des fonctionnaires
 
-<!-- tableau id=p283-t633 pages=283 -->
-OBJECTIF N° 2 Optimiser la formation initiale et continue des fonctionnaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p283-t714 pages=283 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût complet annuel d'un élève IRA | € | 58 772 | 60 090 | 59 843 | 60 194 | 59 802 | 60 071 |
@@ -10685,16 +10591,11 @@ Cet indicateur est supprimé dans le PAP 2015.
 
 ### OBJECTIF N° 3 Optimiser la réponse aux besoins des agents en matière d’action sociale
 
-<!-- tableau id=p286-t162 pages=286 -->
-OBJECTIF N° 3 Optimiser la réponse aux besoins des agents en matière d’action sociale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pourcentage des restaurants inter administratifs dont l'environnement sanitaire est considéré conforme aux normes d'hygiène et de sécurité en vigueur en matière de restauration collective |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage des restaurants inter administratifs dont l'environnement sanitaire est considéré conforme aux normes d'hygiène et de sécurité en vigueur en matière de restauration collective
 
 <!-- tableau id=p286-t254 pages=286 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des restaurants inter administratifs dont l'environnement sanitaire est considéré conforme aux normes d'hygiène et de sécurité en vigueur en matière de restauration collective | % | 76 | 86 | 91 | SO | 91 | 100 |

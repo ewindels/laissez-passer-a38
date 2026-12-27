@@ -818,10 +818,7 @@ Précisions méthodologiques : Les PARADS se sont mis  en place à partir de 200
 
 Précisions méthodologiques : L'objectif porte sur les trois prestations (RMI, CMU et AME) délivrées dans les CCAS-CIAS-CHRS, et non sur chacune des catégories prise séparément. Source des données : Système unique d’information des CHRS et enquête DDASS pour les autres services Dispositions nouvelles relatives à la domiciliation suite au vote de la loi du 5 mars 2007 relative au droit au logement opposable au logement. Périodicité : annuelle
 
-<!-- tableau id=p039-t720 pages=39 -->
-| OBJECTIF n° 8 : Accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 8 : Accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement
 
 Choix de l’objectif : Être inséré socialement et professionnellement et disposer d’un logement constituent les meilleurs remparts contre la pauvreté et l’exclusion. Les personnes qui sont durablement éloignées ou privées d’emploi ou de logement nécessitent la mobilisation de dispositifs d’intervention spécifiques.
 
@@ -843,10 +840,7 @@ Choix de l’indicateur 8.1: Cet indicateur a pour objet de mesurer l’efficaci
 
 Précisions méthodologiques sous-indicateur n°1.1: Pourcentage de personnes ayant bénéficié d’une prise en charge (ASI, accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) et ayant accédé au cours de l’année n à un emploi dont emploi aidé (pour tous) et IAE (pour bénéficiaires d’une mesure ASI) ou à une formation. A compter de l’année 2007, compte-tenu du recentrage sur les publics les plus en difficulté (cf. circulaire ASI du 15 mai 2007), bien qu’assorti d’un objectif affirmé d’insertion professionnelle, l’indicateur a été revu à la baisse. Source des données : Enquête annuelle de la DGAS. Périodicité : annuelle Précisions méthodologiques sous-indicateur n°1.2 : Pourcentage de personnes ayant bénéficié d’une prise en charge d’accompagnement renforcé (ASI et accompagnement social dans SIAE), sorties au cours de l’année n et ayant bénéficié d’une amélioration de leur insertion sociale. A compter de l’année 2007, compte-tenu du recentrage sur les publics les plus en difficulté (cf. circulaire ASI du 15 mai 2007), bien qu’assorti d’un objectif affirmé d’insertion professionnelle, l’indicateur a été revu à la baisse. Source des données : Enquête annuelle de la DGAS. Périodicité : annuelle
 
-<!-- tableau id=p040-t589 pages=40 -->
-| INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi
 
 <!-- tableau id=p040-t631 pages=40 -->
 (du point de vue du citoyen)
@@ -2438,17 +2432,15 @@ Le dispositif de l’aide sociale à l’enfance est défini par des lois et dé
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p104-t127 pages=104 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants |
-| L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement développées dans le cadre des Réseaux d’écoute, d’appui et d’accompagnement des parents (présentation de l’action 1). Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions. INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement développées dans le cadre des Réseaux d’écoute, d’appui et d’accompagnement des parents (présentation de l’action 1). Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions.
+
+#### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans
 
 <!-- tableau id=p104-t349 pages=104 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. | % | 71 |  | 90 | 80 | 80 | 80 |
@@ -2506,11 +2498,7 @@ Pour l’adoption nationale, l’objectif est d’augmenter le nombre et la prop
 
 Précisions méthodologiques : Ces données ne sont pas disponibles avant mars 2008 compte tenu de la mise en place de l’Agence française de l’adoption, intervenue au cours du premier semestre 2006. Ainsi, l’agence n’a pu être opérationnelle en tant qu’intermédiaire pour l’adoption seulement sur quelques pays qu’au second semestre 2006 et en principe ne devrait être pleinement opérationnelle qu’au cours de l’année 2007. Par ailleurs une procédure d’adoption internationale s’étale sur une période de 12 à 18 mois. Dès lors, les résultats concernant les premiers dossiers envoyés par l’agence n’interviendront au mieux qu’à compter de septembre 2007. Mode de calcul : Nombre de visas délivrés pour des procédures d’adoption prises en charge par l’AFA par rapport au nombre total de visas suite à une adoption. Source des données :  statistiques annuelles sur l’adoption internationale - ministère des affaires étrangères. Périodicité de l’indicateur : annuelle.
 
-<!-- tableau id=p106-t528 pages=106 -->
-| OBJECTIF n° 4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants |
-| --- |
-| relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux |
-<!-- /tableau -->
+#### OBJECTIF n° 4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux
 
 L’objectif vise à développer la prévention et le repérage des risques en direction des enfants et des adultes vulnérables.
 
@@ -4511,17 +4499,15 @@ Le financement du FIVA est assuré par :
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p179-t127 pages=179 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources |
-| La loi a prévu des dispositifs pour favoriser l’accès aux soins des personnes dont les ressources sont les plus modestes qui reposent à la fois sur les caisses d’assurance maladie et les organismes complémentaires. Dès lors, il convient de s’assurer que ces personnes ne rencontrent pas de difficultés pour bénéficier de ces dispositifs : il s’agit de veiller à la bonne effectivité du droit à la CMUc et à l’aide à l’acquisition d’une assurance santé complémentaire. Les caisses contractualisant régulièrement autour d’objectifs, les indicateurs ci-dessous complètent les objectifs fixés aux caisses dans le cadre des conventions d’objectifs et de gestion (COG). INDICATEUR 1.1 : Indice de satisfaction ou de renoncement aux soins des bénéficiaires de la CMUc |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+La loi a prévu des dispositifs pour favoriser l’accès aux soins des personnes dont les ressources sont les plus modestes qui reposent à la fois sur les caisses d’assurance maladie et les organismes complémentaires. Dès lors, il convient de s’assurer que ces personnes ne rencontrent pas de difficultés pour bénéficier de ces dispositifs : il s’agit de veiller à la bonne effectivité du droit à la CMUc et à l’aide à l’acquisition d’une assurance santé complémentaire. Les caisses contractualisant régulièrement autour d’objectifs, les indicateurs ci-dessous complètent les objectifs fixés aux caisses dans le cadre des conventions d’objectifs et de gestion (COG).
+
+#### INDICATEUR 1.1 : Indice de satisfaction ou de renoncement aux soins des bénéficiaires de la CMUc
 
 <!-- tableau id=p179-t336 pages=179 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des bénéficiaires de la CMUc | /10 | 7,9 | 7,9 | 8 | 8 | 8 | 8 |

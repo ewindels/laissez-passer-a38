@@ -312,17 +312,13 @@ La loi de finances pour 2017 supprime, à partir des encaissements du 4e trimest
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t127 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité des évaluations domaniales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité des évaluations domaniales |
-| INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- tableau id=p019-t308 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de vente d'un bien immobilier | mois | 16,47 | 16,78 | 16,2 | SO | 16,4 | 16 |

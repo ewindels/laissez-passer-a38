@@ -258,17 +258,13 @@ Le présent programme est la traduction financière du soutien aux actions de re
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Sécurisation des réseaux basse tension en fils nus
 
-|  |
-| --- |
-| OBJECTIF N° 1 Sécurisation des réseaux basse tension en fils nus |
-| INDICATEUR 1.1 Coût moyen du remplacement des lignes en fils nus au sein des réseaux basse tension |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen du remplacement des lignes en fils nus au sein des réseaux basse tension
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Coût moyen du km de ligne en fils nus hors faible section remplacé par du fil torsadé | € | s.o. | 46 000 | 46 000 | SO | 39166 | 46 000 |
@@ -312,16 +308,11 @@ Indicateur 1.2 : Cet indicateur, tel qu’il est construit,ne pourra indiquer qu
 
 ### OBJECTIF N° 2 Favoriser le regroupement au niveau départemental des maîtres d'ouvrage bénéficiaires des aides à l'électrification rurale
 
-<!-- tableau id=p018-t448 pages=18 -->
-OBJECTIF N° 2 Favoriser le regroupement au niveau départemental des maîtres d'ouvrage bénéficiaires des aides à l'électrification rurale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de départements en zone d'électrification rurale ne disposant pas d'un maître d'ouvrage unique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de départements en zone d'électrification rurale ne disposant pas d'un maître d'ouvrage unique
 
 <!-- tableau id=p018-t540 pages=18 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de départements en zone d'électrification rurale ne disposant pas d'un maître d'ouvrage unique | nombre | s.o. | 6 | 8 | SO | 5 | 5 |
@@ -873,17 +864,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t128 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à l'alimentation des sites isolés en Outre-Mer dans les zones non desservies par les réseaux d'électricité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à l'alimentation des sites isolés en Outre-Mer dans les zones non desservies par les réseaux d'électricité |
-| INDICATEUR 1.1 Coût moyen de l'alimentation électrique des villages d'Outre-Mer situés en zones non desservies par les réseaux |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l'alimentation électrique des villages d'Outre-Mer situés en zones non desservies par les réseaux
 
 <!-- tableau id=p035-t332 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen de l'alimentation électrique des villages d'Outre-Mer non desservis par les réseaux électriques | € | 1 084 000 | 0 | 750 000 | SO | 0 | 714 285 |

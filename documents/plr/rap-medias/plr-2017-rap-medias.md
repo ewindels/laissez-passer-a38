@@ -520,17 +520,13 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chiffre d'affaires vidéo | M€ | 12,2 | 13,6 | 16,8 | SO | 16,4 | 15,6 |
@@ -582,16 +578,11 @@ Concernant l’indicateur 1.2, comme chaque année paire, les charges ont été 
 
 ### Veiller au maintien du pluralisme de la presse
 
-<!-- tableau id=p026-t520 pages=26 -->
-Veiller au maintien du pluralisme de la presse
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Diffusion de la presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p026-t600 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion de l'ensemble de la presse "Editeurs" | base 100 en 2007 | 76,8 | 68,9 | 69 | 73,7 | 72,8 | 73,7 |
@@ -664,16 +655,11 @@ Depuis 2017, les avantages consentis aux SPEL d’IPG au sens de l’article 2 d
 
 ### Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-<!-- tableau id=p029-t170 pages=29 -->
-Améliorer le ciblage et l'efficacité des dispositifs d'aide
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p029-t250 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l'aide à l'investissement du fonds stratégique pour le développement de la presse | % | 4,1 | 3,8 | 3,8 | 3,7 | 3,4 | 3,5 |
@@ -756,16 +742,11 @@ Le troisième indicateur (3.3) mesure la part des exemplaires portés parmi l’
 
 ### Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-<!-- tableau id=p031-t374 pages=31 -->
-Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
-
-|  |
-| --- |
-| INDICATEUR 4.1 Contribution des subventions sélectives à l'expression radiophonique locale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Contribution des subventions sélectives à l'expression radiophonique locale
 
 <!-- tableau id=p031-t454 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d'une subvention sélective | % | 56,4 | 60,5 | 60 | 60 | 58,7 | 60 |
@@ -814,16 +795,11 @@ Le montant consacré aux subventions sélectives correspond au solde des crédit
 
 ### Diversifier les ressources des radios locales associatives
 
-<!-- tableau id=p033-t152 pages=33 -->
-Diversifier les ressources des radios locales associatives
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part moyenne des ressources des radios locales associatives au sein de leur chiffre d'affaires, hors fonds de soutien à l'expression radiophonique locale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part moyenne des ressources des radios locales associatives au sein de leur chiffre d'affaires, hors fonds de soutien à l'expression radiophonique locale
 
 <!-- tableau id=p033-t244 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part moyenne des ressources des radios locales associatives au sein de leur chiffre d'affaires, hors fonds de soutien à l'expression radiophonique locale | % | 60,1 | 60,2 | 60 | 60 | 60 | 60 |
@@ -1972,17 +1948,13 @@ Enfin, une nouvelle aide à l’emploi dans l’édition phonographique, instaur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p066-t127 pages=66 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR 1.1 mission Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fréquentation des bibliothèques
 
 <!-- tableau id=p066-t308 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nombre | 813 354 | 807 259 | 820 000 | 880 000 | 921 938 | 970 000 |
@@ -2053,16 +2025,11 @@ Le délai médian de catalogage des monographies entrées par dépôt légal est
 
 ### Soutenir la création et la diffusion du livre
 
-<!-- tableau id=p068-t546 pages=68 -->
-Soutenir la création et la diffusion du livre
-
-|  |
-| --- |
-| INDICATEUR 2.1 Renouvellement de la création éditoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p068-t626 pages=68 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des auteurs et des traducteurs bénéficiant pour la 1ère fois des aides à la création (CNL) | % | 43,5 | 39,6 | 48 | 37 | 45,4 | 50 |

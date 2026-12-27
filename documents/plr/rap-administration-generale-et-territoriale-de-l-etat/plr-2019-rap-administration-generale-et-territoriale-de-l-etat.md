@@ -471,17 +471,13 @@ INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer la prévention des risques
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer la prévention des risques |
-| INDICATEUR 1.1     mission Niveau de préparation aux crises |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Niveau de préparation aux crises
 
 <!-- tableau id=p019-t272 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI | % | 80,4 | 81,8 | 80 | 80 | 78,7 | 80 |
@@ -2604,17 +2600,13 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t128 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF 1 Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 Coût moyen de l'élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p067-t272 pages=67 -->
+(du point de vue du contribuable)
+
 | 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales › 1.1.2 - Départementales 2015 › Part du coût de la propagande par électeur - Élections départementales | Unité › €/électeur inscrit | 2017 Réalisation › Sans objet | 2018 Réalisation | 2019 Prévision PAP 2019 › Sans objet | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.3 - Sénatoriales 2014 / 2017 | €/électeur inscrit | 0,18 | 0,15 | Sans objet |  |  | Sans objet |
@@ -3610,17 +3602,13 @@ Comme les années antérieures, le ministère poursuit ses efforts de rationalis
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t128 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la fonction juridique du ministère |
-| INDICATEUR 1.1     mission Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p094-t289 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires | % | 79 | 79,06 | 80 | 80 | 76,32 | 80 |

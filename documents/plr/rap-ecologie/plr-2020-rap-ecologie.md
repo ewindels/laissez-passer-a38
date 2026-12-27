@@ -999,17 +999,13 @@ L’impact de la crise sanitaire a pu être maîtrisé à la fois en matière de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF 1 – Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 – Intérêt socio-économique des opérations |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Intérêt socio-économique des opérations
 
 <!-- tableau id=p030-t290 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intérêt socio-économique des opérations ferroviaires, fluviales et portuaires | €/€ public investi | 1,9 | 0,5 | Non connu | Non connu | 1,0 | >1,5 |
@@ -4634,17 +4630,13 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t128 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer la sécurité maritime et la protection de l'environnement
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer la sécurité maritime et la protection de l'environnement |
-| INDICATEUR 1.1 – Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p114-t290 pages=114 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98,6 | > 98,3 | >98 | >98,7 | 98,6 | >98 |
@@ -6116,17 +6108,13 @@ La cible des indicateurs sur les retours à la conformité suite à des contrôl
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p153-t128 pages=153 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la gestion intégrée de la ressource en eau
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la gestion intégrée de la ressource en eau |
-| INDICATEUR 1.1 – Masses d'eau en bon État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Masses d'eau en bon État
 
 <!-- tableau id=p153-t274 pages=153 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bon État sur le paramètre biologique invertébré | % | 81 | 82 | 84 | 79 | 79,4 | 84 |
@@ -9894,17 +9882,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p256-t128 pages=256 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Veiller aux retombées collectives des activités techniques, scientifiques et économiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Veiller aux retombées collectives des activités techniques, scientifiques et économiques |
-| INDICATEUR 1.1 – Production et diffusion des connaissances scientifiques et techniques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Production et diffusion des connaissances scientifiques et techniques
 
 <!-- tableau id=p256-t274 pages=256 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de publications destinées aux collectivités publiques par agent du Cérema | Nb | 0,53 | 0,58 | 0,58 | 0,58 | 0,58 | 0,58 |
@@ -12356,17 +12340,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p319-t128 pages=319 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement
 
-|  |
-| --- |
-| OBJECTIF 1 – Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement |
-| INDICATEUR    mission 1.1 – Nombre total de contrôles des installations classées sur effectif de l'inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Nombre total de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p319-t286 pages=319 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contrôles des installations classées (IC) sur effectif de l'inspection (en ETPT) | ratio | 14,1 | 15,9 | 17 | 17 | 15,7 | 21 |
@@ -15253,17 +15233,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p390-t128 pages=390 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réduction des Émissions moyennes de CO2 des véhicules neufs
 
-|  |
-| --- |
-| OBJECTIF 1 – Réduction des Émissions moyennes de CO2 des véhicules neufs |
-| INDICATEUR 1.1 – Émissions moyennes de CO2 des véhicules neufs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p390-t274 pages=390 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Émissions moyennes de CO2 des véhicules neufs | gCO2/km | 111,7 | 111,5 | 95 | 95 | 92,1 | 95 |
@@ -18166,17 +18142,13 @@ Quant à l’objectif n° 2, il maintient une bonne performance par rapport à l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p470-t128 pages=470 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Être une administration exemplaire, au regard du développement durable, dans la maîtrise des moyens de fonctionnement
 
-|  |
-| --- |
-| OBJECTIF 1 – Être une administration exemplaire, au regard du développement durable, dans la maîtrise des moyens de fonctionnement |
-| INDICATEUR 1.1 – Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Ratio d'efficience bureautique
 
 <!-- tableau id=p470-t286 pages=470 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 1089 | 1302 | 1069 | 1392 | 1375 | 1069 |

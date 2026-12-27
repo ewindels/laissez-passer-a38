@@ -583,17 +583,13 @@ Ce programme, dont le directeur général des finances publiques est responsable
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine |
-| INDICATEUR 1.1 Taux de versement des avances aux collectivités sur contributions directes locales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- tableau id=p030-t320 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de versement des avances aux collectivités sur contributions directes locales | % | 97,08 | 97,67 | 100 | 94,75 | 97,33 | 100 |
@@ -609,14 +605,9 @@ Cet objectif vise à mettre les fonds à disposition des collectivités territor
 
 ### OBJECTIF N° 2 Mettre les avances sur TICPE à disposition des départements à une date certaine
 
-<!-- tableau id=p030-t638 pages=30 -->
-OBJECTIF N° 2 Mettre les avances sur TICPE à disposition des départements à une date certaine
+### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+(du point de vue de l'usager)
 
 Unité 2012 Réalisation
 

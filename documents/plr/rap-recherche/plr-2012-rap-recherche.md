@@ -10508,10 +10508,7 @@ Cette évaluation globale a été retenue par le Premier ministre parmi les suje
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p208-t188 pages=208 -->
-| OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales
 
 ### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
@@ -10533,12 +10530,9 @@ Données tirées d’une enquête trimestrielle auprès des ménages, l’enquê
 
 Champ : ensemble des ménages ordinaires de France métropolitaine.
 
-<!-- tableau id=p208-t470 pages=208 -->
 Les valeurs définitives ne sont disponibles pour une année n qu’à partir du mois de juin n+4 puisqu’elles résultent de données pondérées qui sont provisoires pendant quatre ans.
 
-| INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p208-t507 pages=208 -->
 (du point de vue du citoyen)
@@ -12136,10 +12130,7 @@ Commentaires techniques
 
 Mode de calcul : l'impact immédiat des opérateurs du programme se calcule en divisant la « part mondiale de citations à deux ans des publications de référence internationale des opérateurs du programme » par « la part mondiale de publications de référence internationale des opérateurs du programme ». Ce calcul est en compte fractionnaire : il tient compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, on adopte l’usage habituel en bibliométrie de calcul de l’indicateur en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Sources des données : Thomson Reuters, indicateurs OST Observations méthodologiques : cet indicateur permet de mesurer l’influence internationale des publications des opérateurs du programme. Les citations qui sont faites aux publications de ces opérateurs par d'autres publications sont en effet considérées comme une indication fiable de l’impact qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' « utilité scientifique », au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production (cf. indicateur précédent) doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important. Limites et biais connus : toutes les citations n'ont pas la même valeur. Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France métropolitaine sont pris en compte. La base de données bibliographiques utilisée recense les publications parues dans une sélection de journaux scientifiques d'audience internationale. Le calcul est limité pour l'instant aux sciences de la matière et de la vie, incluant les mathématiques. Pour pallier les problèmes du mauvais adressage des articles dans la base, chacun des établissements du programme identifie chacune de ses publications dans une base de données maintenue par l’OST. Une fois ce repérage terminé, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer l'ensemble des publications du « méta-établissement » constitué par l'ensemble des opérateurs du programme. La mesure de la part de la production scientifique des établissements du programme dans les disciplines relevant du domaine des sciences humaines et sociales (SHS) nécessite un travail structurel. En effet, l’absence à ce jour d’univers de référence international comparable à celui qui existe pour les sciences de la matière et de la vie ne permet pas de renseigner dans l’immédiat un indicateur de performance global. La Fondation européenne de la science (ESF), à l’initiative de la France, a lancé un plan d’action pour la création d’une base de données européenne des SHS, sur lequel l'OST s'appuiera pour proposer des indicateurs complémentaires. Disponibilité : il convient de noter que la mesure de cet indicateur impose un délai de deux années supplémentaires par rapport au précédent (indicateur de production). D'une manière générale la mesure d'un impact, quel qu'il soit, nécessite un délai minimal d'observation. Ici, par construction (citations recueillies à 2 ans), la valeur définitive de l'indicateur n'est disponible pour l'année n qu'au RAP de l'année n+2.
 
-<!-- tableau id=p251-t604 pages=251 -->
-| INDICATEUR 1.3 : Efficience de la production scientifique : indice de coût d’une publication à bonne visibilité internationale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Efficience de la production scientifique : indice de coût d’une publication à bonne visibilité internationale
 
 <!-- tableau id=p251-t640 pages=251 -->
 (du point de vue du contribuable)
@@ -16264,10 +16255,7 @@ Commentaires techniques
 
 Mode de calcul : le pourcentage du sous-indicateur 2.1.2 « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est obtenu en divisant le produit de ces redevances par le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le calcul est ensuite pondéré sous forme de moyenne triennale glissante : la réalisation 2012 est la moyenne des années 2010 à 2012. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes. Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
-<!-- tableau id=p361-t446 pages=361 -->
-| INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p361-t482 pages=361 -->
 (du point de vue du contribuable)
@@ -20109,12 +20097,9 @@ Sous indicateur 1.3.2 :
 
 Numérateur : le chiffre d’affaires réalisé par IFPEN au titre de l’ensemble des redevances qu’il perçoit.
 
-<!-- tableau id=p465-t430 pages=465 -->
 Dénominateur : les charges directes retenues sont constituées par le budget total des activités de recherche et développement IFPEN valorisées à leur coût complet.
 
-| INDICATEUR 1.4 : Part des financements européens dans les ressources totales de recherche des instituts de recherche |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p465-t466 pages=465 -->
 (du point de vue du citoyen)
@@ -20154,10 +20139,7 @@ Sources des données : les programmes de recherche concernés relèvent du MEDDE
 <!-- p. 467 -->
 <!-- entete-page: PLR 2012 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 467 -->
 
-<!-- tableau id=p467-t124 pages=467 -->
-| INDICATEUR 2.2 : Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p467-t160 pages=467 -->
 (du point de vue du contribuable)
@@ -22830,12 +22812,7 @@ Indicateur 2.3 : Le nombre de publications de rang A a sensiblement augmenté et
 
 ### OBJECTIF n° 3 : Contribuer au développement des entreprises technologiquement innovantes
 
-<!-- tableau id=p540-t584 pages=540 -->
-OBJECTIF n° 3 : Contribuer au développement des entreprises technologiquement innovantes
-
-| INDICATEUR 3.1 : Ecart entre le taux de croissance sur trois ans du CA des entreprises soutenues par les aides à l’innovation d’OSEO et celui des entreprises similaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Ecart entre le taux de croissance sur trois ans du CA des entreprises soutenues par les aides à l’innovation d’OSEO et celui des entreprises similaires
 
 <!-- tableau id=p540-t620 pages=540 -->
 (du point de vue du citoyen)
@@ -22947,10 +22924,7 @@ Commentaires techniques
 
 Ces indicateurs sont calculés sur la base de réponses obtenues aux enquêtes « premier emploi » des écoles en année N, auprès des diplômés des années N-1 et N-2. Pour l'indicateur 5.2.a, l’enquête est réalisée en moyenne 6 mois après l'obtention du diplôme. Pour l'indicateur 5.2.b l’enquête est réalisée en moyenne 18 mois après l’obtention du diplôme. Limites et biais connus Les taux de réponse aux différentes enquêtes emploi sont variables selon les écoles. En 2012, les taux de réponse à un et deux ans des ingénieurs et managers formés ont été légèrement inférieurs à 60 %, alors que le taux de réponse des docteurs était de 53 % après un an, et de 47 % après deux ans. Par ailleurs, il faut souligner que les dates de diplômation et de collecte des informations varient d’une école à l’autre, ce qui peut influencer le taux d'insertion mesuré, le mode de mesure restant cependant le même d'une année sur l'autre.
 
-<!-- tableau id=p543-t450 pages=543 -->
-| INDICATEUR 5.3 : Ratio ressources propres sur ressources totales des Ecoles des Mines, de l’Institut Télécom et de Supélec |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.3 : Ratio ressources propres sur ressources totales des Ecoles des Mines, de l’Institut Télécom et de Supélec
 
 <!-- tableau id=p543-t486 pages=543 -->
 (du point de vue du contribuable)

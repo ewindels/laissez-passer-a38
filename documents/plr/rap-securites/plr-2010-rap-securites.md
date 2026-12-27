@@ -1376,12 +1376,9 @@ indicateur de la mission
 | Atteintes aux biens | % | 13,87 | 14,25 | Non renseigné | 14,5 | 14,72 | Non renseigné |
 <!-- /tableau -->
 
-<!-- tableau id=p041-t339 pages=41 -->
 Commentaires techniques : voir supra
 
-| INDICATEUR 4.3 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p041-t375 pages=41 -->
 (du point de vue du citoyen)
@@ -1399,10 +1396,7 @@ Mode de calcul : nombre de traces identifiées au Fichier automatisé des emprei
 
 Le taux d'identification des traces papillaires exploitables recueillies sur les scènes d'infraction correspond au rapport entre le nombre d'identifications de traces réalisées par le FAED et le nombre de traces papillaires exploitées au FAED sur les différents sites existants, parmi les traces exploitables recueillies par les services sur les scènes d'infraction couvertes par l'investigation technique. Il renseigne sur un résultat opérationnel ayant un réel impact sur l’élucidation des crimes et délits. Il est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’actions police technique et scientifique interviennent conjointement sur tous ces maillons (capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du FAED, performances techniques du FAED et de ses spécialistes).
 
-<!-- tableau id=p041-t565 pages=41 -->
-| INDICATEUR 4.4 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.4 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
 <!-- tableau id=p041-t601 pages=41 -->
 (du point de vue du citoyen)

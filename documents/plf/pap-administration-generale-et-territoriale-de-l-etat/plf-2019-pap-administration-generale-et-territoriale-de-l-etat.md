@@ -1816,14 +1816,11 @@ Enfin, les dépenses du plan de lutte contre la radicalisation supportées par l
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t139 pages=55 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF 1 Organiser les élections au meilleur coût INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales OBJECTIFS ET INDICATEURS DE PERFORMANCE |
-| OBJECTIF N° 1 Organiser les élections au meilleur coût |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF N° 1 Organiser les élections au meilleur coût
 
 Pour chaque élection politique, l’État prend en charge les frais relatifs à l’organisation matérielle du scrutin mais également le remboursement forfaitaire des dépenses électorales des candidats, ainsi que de la propagande officielle (affiches, bulletins et professions de foi) à partir d’un certain pourcentage de suffrages exprimés et, le cas échéant, le coût de la campagne audiovisuelle sur les antennes publiques.
 
@@ -2645,16 +2642,11 @@ L’objectif est de maintenir pour 2018 le taux de réussite à son niveau moyen
 
 ### Améliorer la performance des fonctions supports
 
-<!-- tableau id=p077-t374 pages=77 -->
-Améliorer la performance des fonctions supports
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p077-t455 pages=77 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 82,32 | 85,8 | 85 | 86 | 87 | 90 |

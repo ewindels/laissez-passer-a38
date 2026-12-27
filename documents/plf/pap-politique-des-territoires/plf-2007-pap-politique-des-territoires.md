@@ -612,10 +612,7 @@ Précisions méthodologiques : Mode de calcul : La valeur de l’indicateur est 
 
 La constitution de pôles de développement urbain sur des sites stratégiques (grandes opérations d’urbanisme) est un enjeu économique et social pour le rayonnement national et européen des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement de caractère national, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, a un effet de levier important. En particulier, la production de logements et la création d’emplois, facteurs clefs de développement des territoires concernés, constituent pour l’État des objectifs ciblés à atteindre sur chacun des sites, en les modulant selon les enjeux qui s’y rattachent.
 
-<!-- tableau id=p027-t643 pages=27 -->
-| INDICATEUR 3.1 : Effet de levier de l’investissement public au sein de ces pôles : montant de l’investissement privé généré par euro public investi par l’Etat |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Effet de levier de l’investissement public au sein de ces pôles : montant de l’investissement privé généré par euro public investi par l’Etat
 
 <!-- tableau id=p027-t684 pages=27 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |

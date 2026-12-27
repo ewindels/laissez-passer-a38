@@ -813,17 +813,13 @@ ACTION n° 07 : Personnels en situations diverses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p029-t286 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | en français | % |  |  |  |  | 85,2 ( ± 2,2 ) |  |
@@ -2398,17 +2394,13 @@ ACTION n° 14 : Subventions globalisées aux EPLE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 : Taux d’accès au baccalauréat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
 <!-- tableau id=p076-t274 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | % | 62,1 | 64,2 | 63 | 63 | 64 | 65 |
@@ -2417,12 +2409,9 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Bac professionnel | % | 11,5 | 12,3 | - |  | 12,8 | - |
 <!-- /tableau -->
 
-<!-- tableau id=p076-t416 pages=76 -->
 Commentaires techniques : Les valeurs indiquées sont provisoires, le calcul des valeurs définitives étant encore en cours.
 
-| INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 <!-- tableau id=p076-t458 pages=76 -->
 (du point de vue du citoyen)
@@ -4538,17 +4527,13 @@ ACTION n° 05 : Accueil et service aux élèves
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Faire respecter l’école et ses obligations
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire respecter l’école et ses obligations |
-| INDICATEUR 1.1 : Taux d’absentéisme des élèves. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’absentéisme des élèves.
 
 <!-- tableau id=p136-t262 pages=136 -->
+(du point de vue du citoyen)
+
 | a : à l’école élémentaire | Unité › % | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 (*) | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | b : au collège | % | 2,6 | 3,4 | 2,5 | 2,5 | 2,4 | < 2 |
@@ -5995,17 +5980,13 @@ ACTION n° 12 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p181-t127 pages=181 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques.
 
 <!-- tableau id=p181-t286 pages=181 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | en français | % |  |  |  |  | 92,1 (+/-2,0) |  |
@@ -7600,12 +7581,7 @@ ACTION n° 10 : Transports scolaires
 
 ### OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
 
-<!-- tableau id=p226-t232 pages=226 -->
-OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
-
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p226-t274 pages=226 -->
 (du point de vue de l’usager)
@@ -10068,17 +10044,13 @@ ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p290-t127 pages=290 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 : Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réussite aux examens
 
 <!-- tableau id=p290-t274 pages=290 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 71.3 | 72.2 | - |  | 70.2 | - |

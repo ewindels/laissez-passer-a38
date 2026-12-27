@@ -8780,10 +8780,7 @@ Au regard de la nécessité de conduire un pilotage stratégique des politiques 
 
 La prévision du PAP 2014 devrait se situer à un niveau comparable aux prévisions précédentes, soit 56 %, du fait de la poursuite des chantiers répondant aux objectifs de convergence ou d’harmonisation interministérielle. Les conclusions des travaux de l’agenda social de la fonction publique qui interviendront en 2014 ainsi que la mise en œuvre des plans de chaque programme ministériel de modernisation et de simplification permettront de définir de nouveaux engagements réciproques et d’affiner la cible à partir de 2015.
 
-<!-- tableau id=p242-t312 pages=242 -->
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p242-t348 pages=242 -->
 (du point de vue du contribuable)

@@ -1072,17 +1072,13 @@ La nouvelle application devrait être opérationnelle à partir de 2012.
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p047-t127 pages=47 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire |
-| INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p047-t262 pages=47 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation du programme de modernisation du système informatique du FNPC | % | N.D | N.D | 40 | 5 | 20 | 95 |

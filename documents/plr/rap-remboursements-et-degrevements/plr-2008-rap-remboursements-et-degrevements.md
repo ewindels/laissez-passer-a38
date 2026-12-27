@@ -513,17 +513,13 @@ ACTION n° 05 : Autres produits directs indirects et divers
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS* | % | 89,5 | 90,7 | 80 | ND | 89,5 | 80 |
@@ -1032,17 +1028,13 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p043-t274 pages=43 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois. | % | 96,3* | 96,4* | 94,7 | ND | 96,8* | 94,7* |

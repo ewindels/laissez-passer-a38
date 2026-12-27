@@ -623,17 +623,13 @@ Les finalités de cette action recoupent intégralement l’objet du programme 8
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t127 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Retirer du marché les véhicules les plus polluants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Retirer du marché les véhicules les plus polluants |
-| INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- tableau id=p036-t262 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de voitures ayant bénéficié du « superbonus » | nombre | n.d. | n.d. |  | 20 000 | 16 667 | n.d. |

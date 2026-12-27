@@ -787,10 +787,7 @@ Précisions méthodologiques
 
 Sources des données : Les données sont collectées auprès des circonscriptions et directions départementales de la sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (PAF, DCCRS et PP). Les données sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie). La justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). La délinquance de proximité regroupe des infractions diverses (en particulier cambriolages, vols d'automobiles, vols à la roulotte, destructions et dégradations de biens) qui affectent le plus directement nos concitoyens dans leur vie quotidienne. La diminution de cette délinquance reflète très directement la mobilisation des services de police pour garantir à nos concitoyens une meilleure sécurité dans leur cadre de vie. Entre 2004 et 2008, le taux de délinquance de proximité a reculé de plus de 11 points, conséquence logique de la baisse de plus de 15% de la délinquance de proximité. Pour l'indicateur "taux de délinquance de proximité (1000 habitants)" : les données sur les populations proviennent des enquêtes de recensement de la population menées par l'INSEE au 31 décembre 2008 sur la base de la population de 32 743 401 habitants en zone police (Paris compris).
 
-<!-- tableau id=p034-t438 pages=34 -->
-| INDICATEUR 1.3 : Indice d’évolution de l’efficacité de la surveillance générale sur la délinquance de proximité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Indice d’évolution de l’efficacité de la surveillance générale sur la délinquance de proximité
 
 <!-- tableau id=p034-t474 pages=34 -->
 (du point de vue du citoyen)
@@ -3149,10 +3146,7 @@ L’indicateur retenu concerne notamment le nombre d’heures consacrées par la
 <!-- p. 103 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 103 -->
 
-<!-- tableau id=p103-t124 pages=103 -->
-| INDICATEUR 6.1 : Engagement des unités dans les missions militaires de protection et de contrôle gouvernemental |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Engagement des unités dans les missions militaires de protection et de contrôle gouvernemental
 
 <!-- tableau id=p103-t160 pages=103 -->
 (du point de vue du citoyen)

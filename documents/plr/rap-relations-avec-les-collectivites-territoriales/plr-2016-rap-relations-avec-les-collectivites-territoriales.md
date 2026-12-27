@@ -419,17 +419,13 @@ Dans la mesure où la péréquation s’opère par financement sur les PSR, le p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF N° 1 Promouvoir les projets de développement local |
-| INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35% |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p020-t308 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25% et 35% | % | 48,32 | 51,34 | 55 | 55 | 50,17 | 60 |
@@ -1374,17 +1370,13 @@ INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p047-t127 pages=47 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle |
-| INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p047-t332 pages=47 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 7,19 | 10,26 | 6 | 6 | 7,03 | 6 |

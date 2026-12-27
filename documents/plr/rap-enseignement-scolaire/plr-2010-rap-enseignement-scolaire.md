@@ -1012,10 +1012,7 @@ Source : MEN – DGESCO – DEPP Champ : Enseignement public, France métropolit
 <!-- p. 38 -->
 <!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
-<!-- tableau id=p038-t124 pages=38 -->
-| INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 <!-- tableau id=p038-t160 pages=38 -->
 (du point de vue du citoyen)
@@ -1185,10 +1182,7 @@ Il est construit à partir du flux d’élèves venant des écoles publiques de 
 <!-- p. 43 -->
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 43 -->
 
-<!-- tableau id=p043-t124 pages=43 -->
-| INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
 <!-- tableau id=p043-t160 pages=43 -->
 (du point de vue du citoyen)
@@ -1206,10 +1200,7 @@ Commentaires techniques
 
 N.B. : E/C désigne le nombre d’élèves par classe. Source : MEN – DGESCO Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet indicateur vise à rendre compte de l’effort de compensation fait en direction des élèves des écoles des réseaux « ambition réussite », d’une part, et des réseaux de réussite scolaire, d’autre part, afin que ceux-ci bénéficient de conditions d’enseignement améliorées. En 2010-2011, les écarts sont calculés par les inspecteurs d'académie et remontés à la DGESCO sur le site web de la DEPP. A terme, les données seront extraites d'une application informatisée dans les inspections d’académie sur la Base élèves 1er degré.
 
-<!-- tableau id=p043-t432 pages=43 -->
-| INDICATEUR 2.6 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du premier degré |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.6 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du premier degré
 
 <!-- tableau id=p043-t469 pages=43 -->
 (du point de vue du citoyen)
@@ -3054,10 +3045,7 @@ Commentaires techniques
 
 Source : MEN -DEPP Champ : Enseignements public et privé, France métropolitaine + DOM hors académie de la Réunion La France participe au PISA (Programme International pour le Suivi des Acquis des élèves), piloté par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est basée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans 45 langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1993) scolarisés dans les établissements sous tutelle du ministère de l’éducation nationale (sauf EREA) et du ministère de l’agriculture. La population visée couvre ainsi 96 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 177 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L'indicateur de l'Union européenne est calculé en faisant la moyenne des indicateurs des 25 pays (parmi les 27 états membres de l'Union européenne, y compris la Bulgarie et la Roumanie qui sont devenus membres en 2007) qui ont participé à PISA en 2006 et en 2009 (les deux pays manquants sont Chypre et Malte). L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de la dernière enquête publiée (2009) ont été reportés pour l’exercice 2010. Celle de 2006 alimente les résultats 2007 à 2009. La cible 2012 a été établie à partir de l’enquête sur la proportion d’élèves maîtrisant en fin de collège les compétences de base en français (cf. indicateur 1.5).
 
-<!-- tableau id=p094-t531 pages=94 -->
-| INDICATEUR 1.8 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.8 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT)
 
 <!-- tableau id=p094-t567 pages=94 -->
 (du point de vue du citoyen)
@@ -3178,11 +3166,9 @@ La compétence 5 du socle commun (culture humaniste) présente le plus faible ta
 
 Devant ce constat, l’accompagnement personnalisé, qui a été introduit à la rentrée 2010 en classe de 2nde générale et technologique et sera progressivement étendu au cycle terminal de toutes les séries, est un dispositif réellement novateur : articulé, dans le cadre de la liaison collège-lycée, avec les apports du livret personnel de compétences, il est à même de contribuer au développement de la personnalisation des parcours des lycéens, insuffisamment pratiquée jusqu’alors. Parallèlement, l’instauration d’un tronc commun aux classes de 1ère des séries générales ainsi que la mise en place de stages de remise à niveau et de stages-passerelles sont autant d’innovations de nature à éviter, pour les élèves, le risque d’« orientation-couperet » et à faciliter les « corrections de trajectoire » d’une orientation choisie. Enfin, dans ce paysage en pleine recomposition, la nouvelle série « Sciences et technologies de l’industrie et du développement durable » (STI2D) a été conçue pour donner aux jeunes une qualification à la fois plus élevée et plus polyvalente, gage d’une meilleure réussite professionnelle future. Moins professionnalisante qu’auparavant, cette série se veut également plus ouverte au public féminin que ne l’étaient, jusqu’à maintenant, les nombreuses spécialités et options de la série STI, dominées par un enseignement industriel « classique » jugé peu attractif par les jeunes filles. OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
-<!-- tableau id=p098-t348 pages=98 -->
-| INDICATEUR 2.1 : Rapports des proportions d’élèves maîtrisant en fin de troisième le socle commun, en |
-| --- |
-| Réseaux Ambition Réussite / hors Education Prioritaire et en Réseaux Réussite Scolaire / hors Education prioritaire |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Rapports des proportions d’élèves maîtrisant en fin de troisième le socle commun, en
+
+Réseaux Ambition Réussite / hors Education Prioritaire et en Réseaux Réussite Scolaire / hors Education prioritaire
 
 <!-- tableau id=p098-t397 pages=98 -->
 (du point de vue du citoyen)
@@ -7344,10 +7330,7 @@ Commentaires techniques
 <!-- p. 212 -->
 <!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
-<!-- tableau id=p212-t134 pages=212 -->
-| INDICATEUR 2.9 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.9 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
 <!-- tableau id=p212-t170 pages=212 -->
 (du point de vue du citoyen)
@@ -13904,10 +13887,7 @@ Commentaires techniques
 
 Source : MENJVA-DGESCO Champ : second degré public. France métropolitaine et DOM. L’indicateur doit être exprimé en écart de pourcentages, conformément aux évolutions retenues dans le programme 141 au PAP 2011. Il sera calculé pour l’ensemble des internes d’excellence, y compris sur places labellisées. Le système d’information qui permettra de le renseigner est en cours de développement. Sur l’ensemble des élèves ayant intégré l’internat d’excellence de Sourdun en classe de 2nde générale et technologique à la rentrée scolaire 2009, aucun n’a redoublé.
 
-<!-- tableau id=p391-t469 pages=391 -->
-| INDICATEUR 2.2 : Rapport des taux de réussite au baccalauréat en internat d’excellence / hors internat d’excellence |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Rapport des taux de réussite au baccalauréat en internat d’excellence / hors internat d’excellence
 
 <!-- tableau id=p391-t506 pages=391 -->
 (du point de vue du citoyen)

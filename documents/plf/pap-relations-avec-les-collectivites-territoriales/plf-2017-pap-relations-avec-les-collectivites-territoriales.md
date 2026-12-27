@@ -948,17 +948,13 @@ INDICATEUR 1.1 Délai moyen de versement de l’aide aux collectivités locales 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir un traitement rapide des demandes d’indemnisation pour les collectivités touchées par une catastrophe naturelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir un traitement rapide des demandes d’indemnisation pour les collectivités touchées par une catastrophe naturelle |
-| INDICATEUR 1.1 Délai moyen de versement de l’aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d’indemnisation pour les dommages causés par les intempéries |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de versement de l’aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d’indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p035-t314 pages=35 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l’aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d’indemnisation pour les dommages causés par les intempéries | mois | 7,19 | 10,26 | 6 | 6 | 6 | 6 |

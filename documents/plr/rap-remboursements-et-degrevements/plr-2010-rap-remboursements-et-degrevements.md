@@ -457,10 +457,7 @@ Commentaires techniques
 
 Exprimé en taux, cet indicateur mesure le pourcentage des remboursements de crédit de TVA et des restitutions d’impôt sur les sociétés intervenus dans les trente jours qui suivent le dépôt de la demande auprès du service des impôts, hors délai bancaire. Il comprend au numérateur le nombre de demandes déposées dans l’année ayant donné lieu à admission totale ou partielle remboursées dans un délai inférieur ou égal à 30 jours, et au dénominateur le nombre total de demandes déposées dans l’année ayant donné lieu à une admission totale ou partielle et remboursées. Enfin, il est précisé que les demandes admises totalement ou partiellement représentent environ 95 % du total des demandes, quel que soit le délai de traitement. Le délai de traitement des 5 % de cas qui se concluent par un rejet ne peut répondre au même objectif en raison des anomalies et des complexités que ces cas présentent. Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP.
 
-<!-- tableau id=p022-t448 pages=22 -->
-| INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p022-t485 pages=22 -->
 (du point de vue du contribuable)

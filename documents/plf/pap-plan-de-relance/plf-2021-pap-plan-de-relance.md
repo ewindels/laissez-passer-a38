@@ -397,17 +397,13 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Écologie du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Écologie du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p018-t306 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |
@@ -1518,17 +1514,13 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t128 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Compétitivité du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Compétitivité du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p050-t306 pages=50 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |
@@ -2751,17 +2743,13 @@ Enfin, des efforts sont également consentis en faveur de la recherche et de la 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t128 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Cohésion du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Cohésion du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p084-t302 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |

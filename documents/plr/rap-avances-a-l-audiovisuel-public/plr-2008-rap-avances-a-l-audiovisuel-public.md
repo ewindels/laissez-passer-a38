@@ -513,17 +513,13 @@ ACTION n° 01 : France Télévisions
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne |
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour le groupe France Télévisions |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour le groupe France Télévisions
 
 <!-- tableau id=p024-t286 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression des investissements dans la création rapportée à la progression de la ressource publique, pour le groupe FTV | % | 343 | 101 | ≥ 100 | 98 | 142 | ≥ 100 |
@@ -1236,17 +1232,13 @@ ACTION n° 01 : ARTE-France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p048-t127 pages=48 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne |
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France
 
 <!-- tableau id=p048-t286 pages=48 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France | % | 140 | 371 | 176 | 100 | 120 | 83 |
@@ -1938,17 +1930,13 @@ ACTION n° 01 : Radio France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p070-t127 pages=70 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité |
-| INDICATEUR 1.1 : Audience des antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Audience des antennes de Radio France
 
 <!-- tableau id=p070-t262 pages=70 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radio France | % | 24,4 | 26,0 | > 24,4 | >= 25,3 | 25,7 | > 24,4 |
@@ -2615,17 +2603,13 @@ ACTION n° 01 : Radio France Internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p091-t127 pages=91 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité |
-| INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI)
 
 <!-- tableau id=p091-t262 pages=91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs uniques du site Internet de RFI | Million | 24,0 | 31,9 | 26,5 | 33,5 | 31,5 | > 26,5 |
@@ -3098,17 +3082,13 @@ ACTION n° 01 : Institut national de l’audiovisuel
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t127 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p107-t262 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2015 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 37 | 45 | 47 | 47 | 54 | 100 |
@@ -3120,10 +3100,7 @@ Nombre d’heures sauvegardées sur support numérique rapporté au nombre d’h
 
 Sources des données : INA, COM 2005-2009 et rapport d’exécution 2007 du COM 2005-2009.
 
-<!-- tableau id=p107-t407 pages=107 -->
-| INDICATEUR 1.2 : Part du chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant des cessions de droits, au sein de son chiffre d’affaires total |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part du chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant des cessions de droits, au sein de son chiffre d’affaires total
 
 <!-- tableau id=p107-t449 pages=107 -->
 (du point de vue du contribuable)

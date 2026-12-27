@@ -435,17 +435,13 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p021-t272 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du chiffre d'affaires vidéo | % | 16,4 | 10,6 | Non connu | 10,8 | 9,1 | Non connu |
@@ -1863,17 +1859,13 @@ Sur le plan de la structuration de la filière musicale, la mission de préfigur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t128 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR 1.1     mission Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Fréquentation des bibliothèques
 
 <!-- tableau id=p062-t272 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nb | 921 938 | 926231 | 910000 | 910 000 | 920818 | 920000 |

@@ -6604,10 +6604,7 @@ Il convient de noter que la globalité de l’intervention éducative en détent
 <!-- p. 190 -->
 <!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
-<!-- tableau id=p190-t124 pages=190 -->
-| INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation
 
 <!-- tableau id=p190-t160 pages=190 -->
 (du point de vue de l’usager)

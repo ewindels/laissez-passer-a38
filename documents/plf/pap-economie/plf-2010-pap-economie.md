@@ -1514,10 +1514,7 @@ Précisions méthodologiques
 
 - Sous-indicateur c) : taux de pérennité à 3 ans des entreprises aidées dans le cadre des mutations industrielles. Le sous-indicateur porte sur les entreprises concernées par le dispositif d’anticipation et d’accompagnement des mutations industrielles. Mode de calcul : le sous indicateur comporte, au dénominateur, le nombre d’entreprises soutenues par le dispositif d’anticipation et d’accompagnement des mutations industrielles au cours de l’année n-3 et, au numérateur, le nombre des mêmes entreprises toujours en activité au cours de l’année n. Source des données : la liste des entreprises accompagnées sera dressée par les délégataires de service public de la DSP de revitalisation territoriale, notamment en fonction des tableaux de bord d’activité sur les opérations en cours.
 
-<!-- tableau id=p056-t640 pages=56 -->
-| INDICATEUR 1.3 : Suivi des engagements du "contrat d’avenir pour la restauration" dans le cadre de la baisse de la TVA |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Suivi des engagements du "contrat d’avenir pour la restauration" dans le cadre de la baisse de la TVA
 
 <!-- tableau id=p056-t677 pages=56 -->
 (du point de vue du contribuable)
@@ -1636,10 +1633,7 @@ Précisions méthodologiques
 
 L’indicateur est le taux de suite opérationnelle des indices transmis par les unités départementales aux services spécialisés que sont les brigades interrégionales de concurrence. Par suite opérationnelle, on entend notamment les indices donnant lieu à une enquête conduite par l’Autorité de la concurrence ou la DGCCRF, rattachés à un dossier en cours, traités dans le cadre des pratiques commerciales restrictives (PCR), donnant lieu à un rappel de réglementation, transmis au parquet ou donnant lieu à toute autre suite. La prévision pour 2009 a été actualisée pour tenir compte des nouvelles modalités de lancement des investigations en relation avec l’Autorité de la concurrence. Source des données : système d'information de la DGCCRF.
 
-<!-- tableau id=p061-t314 pages=61 -->
-| INDICATEUR 4.3 : Taux de respect de la programmation des contrôles des établissements responsables de la première mise sur le marché |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Taux de respect de la programmation des contrôles des établissements responsables de la première mise sur le marché
 
 <!-- tableau id=p061-t350 pages=61 -->
 (du point de vue de l’usager)
@@ -1667,10 +1661,7 @@ Précisions méthodologiques
 
 Pour les dossiers d’enquête, de type « enquête sur plainte », le délai est déterminé par la date du premier courrier rattaché au dossier et par la date d’apurement du dossier. Le dossier est apuré lors de l’envoi de la réponse définitive au plaignant. La prévision pour 2009 a été actualisée pour tenir compte de l’augmentation des sollicitations, dans un contexte de baisse des effectifs, constatée en 2008. Source des données : système d’information de la DGCCRF.
 
-<!-- tableau id=p061-t662 pages=61 -->
-| INDICATEUR 4.5 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.5 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
 
 <!-- tableau id=p061-t698 pages=61 -->
 (du point de vue du contribuable)
@@ -6411,10 +6402,7 @@ L’objectif est de rendre plus efficient le réseau national et international d
 
 - la promotion de l’offre territoriale française auprès des sociétés étrangères souhaitant s’implanter en France, en synergie avec l’Agence française pour les investissements internationaux (AFII). Cet objectif est évalué à travers un indicateur qualitatif mesurant le taux de satisfaction des administrations clientes sur les veilles et études comparatives internationales réalisées par le réseau international de la Direction générale du Trésor et de la politique économique sur la base d’un retour de questionnaires.
 
-<!-- tableau id=p215-t404 pages=215 -->
-| INDICATEUR 4.1 : Taux de satisfaction sur les demandes de veilles sectorielles et d’analyses comparatives internationales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Taux de satisfaction sur les demandes de veilles sectorielles et d’analyses comparatives internationales
 
 <!-- tableau id=p215-t441 pages=215 -->
 (du point de vue de l’usager)

@@ -812,17 +812,13 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) |
-| INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
 <!-- tableau id=p030-t262 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo-liquidation | € | 646 | 625 | 665 | 615 | 648 | 665 |

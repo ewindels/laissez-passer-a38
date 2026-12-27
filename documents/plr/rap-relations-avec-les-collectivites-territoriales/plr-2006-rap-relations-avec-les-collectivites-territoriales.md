@@ -478,14 +478,11 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Promouvoir les projets de développement local (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les projets de développement local (du point de vue du citoyen et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Soutien aux projets des communes et groupements de communes. INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Soutien aux projets des communes et groupements de communes.
+
+## INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p024-t296 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -1031,14 +1028,11 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p045-t127 pages=45 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Promouvoir les investissements des départements (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les investissements des départements (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Aides à l’équipement des départements. INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la seconde part de la DGE comparée à l’évolution de la FBCF. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Aides à l’équipement des départements.
+
+## INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la seconde part de la DGE comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p045-t284 pages=45 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -2069,14 +2063,11 @@ ACTION n° 02 : Administration des relations avec les collectivités territorial
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t127 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Aides exceptionnelles aux collectivités territoriales. INDICATEUR 1.1 : Délai de réalisation des opérations engagées. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Aides exceptionnelles aux collectivités territoriales.
+
+## INDICATEUR 1.1 : Délai de réalisation des opérations engagées.
 
 <!-- tableau id=p084-t284 pages=84 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2735,14 +2726,9 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 # CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENT DE COMMUNES
 
-<!-- tableau id=p109-t154 pages=109 -->
-CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENT DE COMMUNES
+## OBJECTIF n° 1 : Accroître le degré d’intégration des groupements (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître le degré d’intégration des groupements (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle) |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p109-t290 pages=109 -->
 | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -2852,14 +2838,9 @@ La méthodologie appliquée est celle retenue par le Commissariat Général du P
 
 # CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
-<!-- tableau id=p112-t140 pages=112 -->
-CONCOURS FINANCIERS AUX DÉPARTEMENTS
+## OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p112-t264 pages=112 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible |

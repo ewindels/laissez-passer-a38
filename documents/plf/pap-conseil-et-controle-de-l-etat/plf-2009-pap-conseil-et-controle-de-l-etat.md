@@ -568,17 +568,15 @@ La Cour nationale du droit d’asile sera rattachée au Conseil d’État le 1er
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de jugement |
-| La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock. INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock.
+
+### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p028-t313 pages=28 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d’Etat. | année | 9 mois et 19 jours | 10 mois | 1 an | 10 mois | 10 mois | 10 mois |
@@ -628,11 +626,7 @@ Le délai moyen constaté pour les affaires ordinaires correspond à la somme de
 
 Les bons résultats enregistrés en matière de délai prévisible moyen de jugement (nombre de dossiers en stock divisé par capacité annuelle de jugement), indicateur qui mêle des affaires dont le jugement est enserré dans des délais particuliers (référés, contentieux des reconduites à la frontière, contentieux des refus de titre de séjour accompagnés d'une obligation de quitter le territoire français...) et des affaires dont le jugement n'est pas limité dans le temps, masquent une situation bien plus préoccupante. En effet, un délai moyen de jugement bas peut masquer des délais en réalité très élevés dans certaines matières (contentieux fiscal, marchés...). C'est, d’ailleurs, aujourd'hui le cas de certaines juridictions d'Île-de-France qui doivent répondre à un afflux de requêtes d'étrangers et sont contraintes, de ce fait, de repousser le jugement des affaires "ordinaires". Aussi, afin d’améliorer l’information des citoyens et des parlementaires, le Conseil d’État a souhaité créer un nouvel indicateur, permettant de mesurer les délais de jugement des affaires « ordinaires », dont la réduction est recherchée. Les cibles indiquées pour 2011 sont à la fois ambitieuses et réalistes. Elles prennent en compte les exigences tant de l’instruction contradictoire que d’un examen approfondi de ces affaires.
 
-<!-- tableau id=p029-t549 pages=29 -->
-| INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans |
-| --- |
-| les Cours administratives d’appel et dans les Tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les Cours administratives d’appel et dans les Tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
 <!-- tableau id=p029-t603 pages=29 -->
 (du point de vue de l’usager)
@@ -2437,17 +2431,15 @@ Cette action regroupe les activités d’état major assurées par le Premier pr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t127 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics |
-| Le contrôle de la régularité est essentiel pour garantir la qualité du service comptable rendu par l’Etat et « l’image fidèle » que les comptes publics doivent donner de la gestion publique. Cet objectif doit couvrir tant l’activité de la Cour que celle des chambres régionales des comptes. Il se réalise sous deux formes principales : le contrôle juridictionnel des comptes publics réalisé, suivant les organismes, par la Cour ou par les chambres régionales et territoriales des comptes, et la certification des comptes de l’Etat et du régime de la sécurité sociale confiée à la Cour. INDICATEUR 1.1 : Proportion de la masse financière jugée ou certifiée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Le contrôle de la régularité est essentiel pour garantir la qualité du service comptable rendu par l’Etat et « l’image fidèle » que les comptes publics doivent donner de la gestion publique. Cet objectif doit couvrir tant l’activité de la Cour que celle des chambres régionales des comptes. Il se réalise sous deux formes principales : le contrôle juridictionnel des comptes publics réalisé, suivant les organismes, par la Cour ou par les chambres régionales et territoriales des comptes, et la certification des comptes de l’Etat et du régime de la sécurité sociale confiée à la Cour.
+
+### INDICATEUR 1.1 : Proportion de la masse financière jugée ou certifiée
 
 <!-- tableau id=p084-t337 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etat* | % | 10,1 | 19,3 | 18 | 18-20 | 15-25 | 15-25 |

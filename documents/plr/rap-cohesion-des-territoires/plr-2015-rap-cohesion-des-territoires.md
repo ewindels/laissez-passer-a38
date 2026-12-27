@@ -602,17 +602,13 @@ Le programme 177 comprend un BOP pour la DGCS (actions 11,12 et 14) au niveau ce
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'efficience de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement accompagné | % | 15 | 16 | 21 | 20 | 14 | 24 |
@@ -1479,17 +1475,13 @@ Enfin, en 2015, le mode de financement des aides personnelles a été réformé 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p063-t127 pages=63 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p063-t320 pages=63 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personne seule sans enfant | % | 24,6 | 24,8 | 24,6 | 25,0 | nd | 24,6 |
@@ -2100,17 +2092,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p086-t320 pages=86 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2013 Réalisation s. o. | 2014 Réalisation s.o. | 2015 Prévision PAP 2015 s. o. | 2015 Prévision actualisée PAP 2016 s.o. | 2015 Réalisation s.o. | 2017 Cible PAP 2015 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,3 | 7,5 | 7 | 7,2 | 7,4 | 6,5 |
@@ -2212,16 +2200,11 @@ Ainsi, la part des personnes auxquelles une offre adaptée a été faite sur le 
 
 ### Promouvoir la mixité sociale au sein des agglomérations
 
-<!-- tableau id=p089-t152 pages=89 -->
-Promouvoir la mixité sociale au sein des agglomérations
-
-|  |
-| --- |
-| INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p089-t256 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de communes soumises au taux de 20% |  | 380 | 422 | 423 | 383 | 422 | 410 |
@@ -2267,16 +2250,11 @@ Cette tendance est la traduction de l’efficacité du dispositif SRU, et de l�
 
 ### Améliorer et adapter la qualité du parc privé
 
-<!-- tableau id=p090-t426 pages=90 -->
-Améliorer et adapter la qualité du parc privé
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités
 
 <!-- tableau id=p090-t508 pages=90 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de logements aidés par l'Anah | Nombre | 65 136 | 74 812 | 73 050 | 78 050 | 77 621 | 73 050 |
@@ -2320,16 +2298,11 @@ La part des logements aidés dans le cadre d'une subvention aux syndicats de cop
 
 ### Soutenir l’accession sociale à la propriété
 
-<!-- tableau id=p092-t152 pages=92 -->
-Soutenir l’accession sociale à la propriété
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus
 
 <!-- tableau id=p092-t232 pages=92 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bénéficiaires du PTZ+ à revenus modestes (tranches 1) | % | 45 | 45 | 31 | 38 | 37 | 31 |
@@ -2350,16 +2323,11 @@ Les évolutions liées au plan pour la relance de la construction de logements a
 
 ### Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
-<!-- tableau id=p092-t566 pages=92 -->
-Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p092-t659 pages=92 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation énergétique globale des logements, corrigée des variations climatiques | Twh | 504 | 500 | 499 | 499 | nd | 485 |
@@ -2386,16 +2354,11 @@ Même si les variations de consommation énergétique sont nécessairement liée
 
 ### Promouvoir la planification, la connaissance et le développement des territoires
 
-<!-- tableau id=p093-t432 pages=93 -->
-Promouvoir la planification, la connaissance et le développement des territoires
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p093-t512 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux global de pénétration de la planification stratégique à l'échelle du SCOT | % | 48,6 | 55,2 | 65 | 60 | 57,7 | 80 |
@@ -2447,16 +2410,11 @@ En conclusion, la cible est donc très largement atteinte en 2015 avec un résul
 
 ### Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l'assistance à maîtrise d'ouvrage et l'aide aux petites communes
 
-<!-- tableau id=p095-t164 pages=95 -->
-Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l'assistance à maîtrise d'ouvrage et l'aide aux petites communes
-
-|  |
-| --- |
-| INDICATEUR 7.1 Qualité du travail des services de l'Etat dans la mise en oeuvre du droit des sols |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Qualité du travail des services de l'Etat dans la mise en oeuvre du droit des sols
 
 <!-- tableau id=p095-t244 pages=95 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur de respect des délais | % | 92 | 92 | 92 | 92 | 92 | 92 |

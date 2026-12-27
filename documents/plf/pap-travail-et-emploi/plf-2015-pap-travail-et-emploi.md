@@ -4674,10 +4674,7 @@ La prise en compte de la problématique amiante se situe « historiquement » à
 
 Le ministère du travail garantit la sécurité juridique et la qualité de la relation de travail : - en facilitant l’accès des usagers, salariés et employeurs, à une information claire, rapide et précise sur les textes qui les concernent ; - en renforçant les actions d’information et de contrôle de l’inspection du travail avec, par-delà l’approche visant à augmenter son volume d’activité, le souci constant de l’efficacité de l’action.
 
-<!-- tableau id=p145-t486 pages=145 -->
-| INDICATEUR 3.1 : Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales
 
 <!-- tableau id=p145-t523 pages=145 -->
 (du point de vue de l’usager)

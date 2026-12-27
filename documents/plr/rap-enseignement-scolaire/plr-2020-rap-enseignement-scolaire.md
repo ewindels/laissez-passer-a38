@@ -1146,17 +1146,13 @@ L’expérience et la stabilité des équipes pédagogiques exerçant en Éducat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t128 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF 1 – Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p039-t282 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) - total | % | Sans objet | Sans objet | 85 | 85 | 71,3 | 89 |
@@ -2631,17 +2627,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t128 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF 1 – Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants |
-| INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p076-t298 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) - total | % | 83,6 (± 2,19) | Sans objet | Sans objet | Sans objet | Sans objet | Sans objet |
@@ -5014,17 +5006,13 @@ Une école plus inclusive contribue également à la réduction des inégalités
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p132-t128 pages=132 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté
 
-|  |
-| --- |
-| OBJECTIF 1 – Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté |
-| INDICATEUR 1.1 – Taux d'absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux d'absentéisme des élèves
 
 <!-- tableau id=p132-t290 pages=132 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 2,9 | 3,9 | 2,6 | 3,5 | 4,4* | 2,6 |
@@ -6901,17 +6889,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p176-t128 pages=176 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF 1 – Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire |
-| INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p176-t302 pages=176 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) | % | Sans objet | Sans objet | 92,5 | 92,5 | 89,4 | 97 |
@@ -8797,17 +8781,13 @@ Les principales mesures conduites en 2020 sont les suivantes :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p220-t128 pages=220 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire
 
-|  |
-| --- |
-| OBJECTIF 1 – Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire |
-| INDICATEUR 1.1 – Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p220-t290 pages=220 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Postes enseignants du premier degré | Nb | 1 332 | 1 774 | < 750 | < 1 000 | 1 831 | < 500 |
@@ -14071,17 +14051,13 @@ Enfin, le ministère de l’agriculture et de l’alimentation et le ministère 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p335-t128 pages=335 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 – Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de réussite aux examens
 
 <!-- tableau id=p335-t286 pages=335 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chance de réussite supplémentaire aux examens des garçons par rapport à l'élève moyen | % | -1,7 | -1 | -1,9 | -1.7 | -1,4 | -1,5 |

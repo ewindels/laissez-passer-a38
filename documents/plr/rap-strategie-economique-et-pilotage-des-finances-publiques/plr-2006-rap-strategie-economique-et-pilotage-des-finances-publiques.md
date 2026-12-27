@@ -562,14 +562,9 @@ ACTION n° 05 : Systèmes d’information financière de l’Etat
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
 <!-- tableau id=p024-t298 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -2033,14 +2028,9 @@ ACTION n° 05 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p070-t127 pages=70 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Respecter les engagements européens en termes de délais de publication des résultats macroéconomiques de la France et des indices sectoriels sur l’économie française (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Respecter les engagements européens en termes de délais de publication des résultats macroéconomiques de la France et des indices sectoriels sur l’économie française (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Signe de l’écart entre les délais de fourniture des résultats macroéconomiques et ceux prévus par les engagements européens, en termes de délai de publication. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Signe de l’écart entre les délais de fourniture des résultats macroéconomiques et ceux prévus par les engagements européens, en termes de délai de publication.
 
 Unité 2004 Réalisation
 
@@ -2092,12 +2082,11 @@ INDICATEUR 2.1 : Pourcentage cumulé de communes ayant bénéficié depuis 2004 
 
 Commentaires techniques : De 2004 à 2007 l’enquête exhaustive conduite par rotation sur 20% des communes de moins de 10 000 habitants permet de publier l’estimation de population recensée de ces communes. A ce stade de la mise en œuvre du nouveau recensement, il ne s’agit pas de la population légale. A partir de 2008, la population légale de toutes les communes devra être publiée chaque année. L’indicateur intègrera donc les communes de plus de 10 000 habitants pour lesquelles le calcul de la population se fonde sur le cumul de plusieurs années de collecte (cinq au maximum). ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p071-t504 pages=71 -->
-|  |
-| --- |
-| La collecte du recensement s'est bien déroulée sur l'ensemble des communes et les grandes étapes du recensement étaient terminées dans les délais attendus. Toutes les communes de moins de 10 000 habitants enquêtées en 2006 ont vu leur estimation de population restituée aux maires, comme les années précédentes. Toutes les données figurent depuis le 16 janvier 2007 sur le site www.insee.fr. OBJECTIF n° 3 :  Améliorer la rapidité d’immatriculation des entreprises au répertoire SIRENE (du point de vue de l’usager) |
-| INDICATEUR 3.1 : Taux de rotation des stocks de création d’entreprises. |
-<!-- /tableau -->
+La collecte du recensement s'est bien déroulée sur l'ensemble des communes et les grandes étapes du recensement étaient terminées dans les délais attendus. Toutes les communes de moins de 10 000 habitants enquêtées en 2006 ont vu leur estimation de population restituée aux maires, comme les années précédentes. Toutes les données figurent depuis le 16 janvier 2007 sur le site www.insee.fr.
+
+### OBJECTIF n° 3 :  Améliorer la rapidité d’immatriculation des entreprises au répertoire SIRENE (du point de vue de l’usager)
+
+### INDICATEUR 3.1 : Taux de rotation des stocks de création d’entreprises.
 
 <!-- tableau id=p071-t677 pages=71 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

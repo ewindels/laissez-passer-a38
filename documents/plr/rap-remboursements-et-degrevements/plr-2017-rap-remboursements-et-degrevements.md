@@ -272,17 +272,13 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p015-t127 pages=15 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p015-t320 pages=15 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS | % | 88,5 | 88,9 | 80 | 80 | 89,93 | 80 |
@@ -1236,15 +1232,11 @@ Enfin, l’exécution de l’action 04 s'inscrit en baisse entre 2016 et 2017 (-
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux
+
+(du point de vue de l'usager)
 
 Unité 2015 Réalisation
 

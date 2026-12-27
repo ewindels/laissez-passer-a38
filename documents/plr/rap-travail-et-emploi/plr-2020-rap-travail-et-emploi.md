@@ -774,17 +774,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t128 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi |
-| INDICATEUR 1.1 – Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de retours à l'emploi
 
 <!-- tableau id=p029-t274 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nb | 4 262 527 | 4 320 090 | Non déterminé | 4 363 291 | 4 106 838 | Non déterminé |
@@ -3486,17 +3482,13 @@ INDICATEUR 5.2 Part des personnes en recherche d'emploi peu ou faiblement qualif
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p096-t128 pages=96 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal)
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal) |
-| INDICATEUR 1.1 – Part des contrôles engagés parmi les organismes actifs en formation professionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des contrôles engagés parmi les organismes actifs en formation professionnelle
 
 <!-- tableau id=p096-t274 pages=96 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles engagés parmi les organismes actifs en formation professionnelle | % | 1,65 | 1,89 | 2 | 1,25 | 1,6 | 2 |
@@ -6602,17 +6594,13 @@ Au-delà des fraudes complexes au détachement, les priorités ont aussi visé l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p177-t128 pages=177 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF 1 – Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail |
-| INDICATEUR 1.1 – Part de l'activité de contrôle des services de l'inspection du travail portant sur les priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part de l'activité de contrôle des services de l'inspection du travail portant sur les priorités de la politique du travail
 
 <!-- tableau id=p177-t298 pages=177 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles des services de l’inspection du travail portant sur les priorités de la politique du travail, sur l'ensemble des contrôles | % | 48 | 59,8 | 50 |  | 60 | 50 |
@@ -7996,17 +7984,13 @@ Au total, la consommation finale du P 155 s’est élevée en hors titre 2 à 80
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p215-t128 pages=215 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Développer la gestion des emplois, des effectifs et des compétences
 
-|  |
-| --- |
-| OBJECTIF 1 – Développer la gestion des emplois, des effectifs et des compétences |
-| INDICATEUR 1.1 – Ratio d'efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p215-t274 pages=215 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 3,68 | 3,96 | 3,68 | 3,68 | 4,02 | 3,1 |

@@ -457,17 +457,13 @@ Le Commissariat général à la stratégie et à la prospective (CGSP), dont l�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Publier, dans les meilleurs délais, les décrets d'application des lois
 
-|  |
-| --- |
-| OBJECTIF N° 1 Publier, dans les meilleurs délais, les décrets d'application des lois |
-| INDICATEUR 1.1 mission Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'application des lois
 
 <!-- tableau id=p018-t308 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 85,48 | 81,57 | NR | NR | 59,40 | NR |
@@ -525,16 +521,11 @@ Le taux d’application des lois au 31 décembre 2014 est inférieur à celui at
 
 ### OBJECTIF N° 2 Améliorer l’information du citoyen sur les actions du Gouvernement
 
-<!-- tableau id=p019-t423 pages=19 -->
-OBJECTIF N° 2 Améliorer l’information du citoyen sur les actions du Gouvernement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p019-t504 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sentiment d'information sur l'action du gouvernement | % | 51 | 48 | 51 | 40 | 44 | 51 |
@@ -777,16 +768,11 @@ Avec 14 millions d’euros de gain achat, l’objectif initialement prévu est l
 
 ### OBJECTIF N° 4 Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-<!-- tableau id=p025-t164 pages=25 -->
-OBJECTIF N° 4 Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
-
-|  |
-| --- |
-| INDICATEUR 4.1 Niveau de connaissance des citoyens sur le danger des drogues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p025-t244 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de connaissance des citoyens sur le danger des drogues | % | 65,3 | 64,20 | 88 | 69 | 68 | 90 |
@@ -821,16 +807,11 @@ Les deux indicateurs de la mission interministérielle de lutte contre la drogue
 
 ### OBJECTIF N° 5 Eclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p026-t560 pages=26 -->
-OBJECTIF N° 5 Eclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 5.1 Diffusion des travaux stratégiques et prospectifs |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Diffusion des travaux stratégiques et prospectifs
 
 <!-- tableau id=p026-t640 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes rattachés | nb | 277 472 | 299 511 | 260 000 | 300 000 | 272 619 | 275 000 |
@@ -870,16 +851,11 @@ Enfin, le troisième indicateur « Taux de satisfaction à l’égard des travau
 
 ### OBJECTIF N° 6 Améliorer la sécurité et la performance des systèmes d'information de l'Etat
 
-<!-- tableau id=p028-t152 pages=28 -->
-OBJECTIF N° 6 Améliorer la sécurité et la performance des systèmes d'information de l'Etat
-
-|  |
-| --- |
-| INDICATEUR 6.1 Niveau de sécurité des systèmes d’information de l’Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Niveau de sécurité des systèmes d’information de l’Etat
 
 <!-- tableau id=p028-t232 pages=28 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maturité globale en sécurité des systèmes d'information de l'Etat | note de 0 à 5 | 3,00 | 3,10 | 3,80 | 3,4 | 3,3 | 3,90 |
@@ -958,16 +934,11 @@ Le réseau interministériel de l'État (RIE) est un élément essentiel de la t
 
 ### OBJECTIF N° 7 Favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne
 
-<!-- tableau id=p030-t554 pages=30 -->
-OBJECTIF N° 7 Favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne
-
-|  |
-| --- |
-| INDICATEUR 7.1 mission Taux de déficit de transposition des directives européennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 mission Taux de déficit de transposition des directives européennes
 
 <!-- tableau id=p030-t636 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de déficit de transposition des directives européennes | % | 0,3 | 0,4 | 1 | 1 | 0,6 | 1 |
@@ -3811,17 +3782,13 @@ Les résultats relatifs au délai moyen d’instruction des dossiers du Défense
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
 <!-- tableau id=p098-t308 pages=98 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nbre | 468 | 477 | 460 | 435 | 440 | 517 |
@@ -3979,16 +3946,11 @@ Commission nationale de contrôle des interceptions de sécurité (CNCIS) En 201
 
 ### OBJECTIF N° 2 Éclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p103-t470 pages=103 -->
-OBJECTIF N° 2 Éclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai moyen de transmission d'un avis |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai moyen de transmission d'un avis
 
 <!-- tableau id=p103-t550 pages=103 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai de transmission d'un avis à l'autorité administrative après saisine de la CCSDN | jours | 31 | 31 | 30 | 30 | 30 | 30 |
@@ -4059,16 +4021,11 @@ Comité consultatif national d'éthique pour les sciences de la vie et de la san
 
 ### OBJECTIF N° 3 Renforcer l'efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
-<!-- tableau id=p106-t150 pages=106 -->
-OBJECTIF N° 3 Renforcer l'efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
 <!-- tableau id=p106-t244 pages=106 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de fréquences nouvelles autorisées et de nouveaux services conventionnés | Nbre | 786 | 1388 | 2 176 | 1 981 | 2059 | 575 |
@@ -4175,16 +4132,11 @@ Les échanges quotidiens et les réunions hebdomadaires entre le département PR
 
 ### OBJECTIF N° 4 Accompagner les professionnels dans leur démarche de conformité à la loi
 
-<!-- tableau id=p109-t138 pages=109 -->
-OBJECTIF N° 4 Accompagner les professionnels dans leur démarche de conformité à la loi
-
-|  |
-| --- |
-| INDICATEUR 4.1 Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL
 
 <!-- tableau id=p109-t232 pages=109 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de satisfaction des correspondants à la protection des données à caractère personnel relatif à la qualité de service rendu par la CNIL | % | SO | SO | 75 | 75 | 95 | 80 |
@@ -5840,17 +5792,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser les dépenses de fonctionnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser les dépenses de fonctionnement |
-| INDICATEUR 1.1 Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p149-t308 pages=149 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 269 | 344 | 263 | 258 | 277 | 255 |
@@ -5907,16 +5855,11 @@ L'évolution par poste de dépense est détaillée dans la justification au prem
 
 ### OBJECTIF N° 2 Améliorer l’efficience de la gestion immobilière des services déconcentrés de l’Etat
 
-<!-- tableau id=p150-t404 pages=150 -->
-OBJECTIF N° 2 Améliorer l’efficience de la gestion immobilière des services déconcentrés de l’Etat
-
-|  |
-| --- |
-| INDICATEUR 2.1 Optimisation de l’occupation de l’immobilier de bureau |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Optimisation de l’occupation de l’immobilier de bureau
 
 <!-- tableau id=p150-t486 pages=150 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / ETPT | m² / poste | 19,8 | 21,1 | 21,5 | 19,12 | 21,3 | 21,7 |
@@ -5944,16 +5887,11 @@ L'évolution du ratio entretien/courant entre la prévision actualisée du PAP 2
 
 ### OBJECTIF N° 3 Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
 
-<!-- tableau id=p151-t420 pages=151 -->
-OBJECTIF N° 3 Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de féminisation des postes de direction |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de féminisation des postes de direction
 
 <!-- tableau id=p151-t500 pages=151 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de féminisation des postes de direction | % | 29 | 28 | 30 | 30 | 36 | 31 |
@@ -7463,17 +7401,13 @@ Le programme n°401 « Transition numérique de l'État et modernisation de l'ac
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p185-t127 pages=185 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Innover, mutualiser et simplifier pour améliorer la qualité des services publics
 
-|  |
-| --- |
-| OBJECTIF N° 1 Innover, mutualiser et simplifier pour améliorer la qualité des services publics |
-| INDICATEUR 1.1 Évolution du taux de satisfaction des usagers et des agents |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution du taux de satisfaction des usagers et des agents
 
 <!-- tableau id=p185-t308 pages=185 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de projets ayant généré une augmentation de la satisfaction des usagers de plus de 15 % | % |  |  | non applicable |  | 0 | 50 |

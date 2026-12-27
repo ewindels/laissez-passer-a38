@@ -878,10 +878,7 @@ Premier sous-indicateur : moyenne mensuelle sur l’année du nombre de demandeu
 
 Source des données : Pôle emploi.
 
-<!-- tableau id=p031-t678 pages=31 -->
-| INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs
 
 <!-- tableau id=p031-t715 pages=31 -->
 (du point de vue du contribuable)

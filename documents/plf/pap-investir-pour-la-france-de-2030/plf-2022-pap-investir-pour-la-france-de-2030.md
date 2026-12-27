@@ -1904,17 +1904,13 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p066-t128 pages=66 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF 1 – Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 – Qualité du soutien à l'innovation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p066-t288 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises soutenues par le PIA dans le programme French Tech 120 | % | Non déterminé | Non déterminé | 50 | 47 | 50 | 55 |

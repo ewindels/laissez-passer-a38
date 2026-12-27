@@ -637,17 +637,13 @@ ACTION n° 04 : Qualité de la vie et handicaps
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique |
-| INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer
 
 <!-- tableau id=p025-t274 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des associations aux instances auxquelles elles doivent participer. | % | 78 | 74 | 80 | 80 | 76 | 85 |
@@ -678,10 +674,7 @@ L’indicateur est calculé sur la base des données fournies par le groupe IDA 
 
 Le calcul de la consommation d’alcool nécessite de consolider plusieurs sources comme les données fiscales et les chiffres de ventes, puis de retraiter ces données. En effet, les volumes d’alcool sont calculés à partir des recettes fiscales sur les boissons alcooliques (droits spécifiques) fournis par la Direction Générale des Douanes et Droits Indirects (DGDDI). Les données de population sont fournies par l’Insee. C’est pourquoi cet indicateur n’est en général disponible qu’à mi année. Il existe, par ailleurs, une incertitude sur l’évaluation des consommations non taxées d’alcool (autoconsommation, circuit de ventes non officiel). Il n’existe pas d’autres méthodes simples de calcul des volumes d’alcool consommés.
 
-<!-- tableau id=p026-t190 pages=26 -->
-| INDICATEUR 2.2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
 
 <!-- tableau id=p026-t232 pages=26 -->
 (du point de vue du citoyen)
@@ -2424,17 +2417,13 @@ ACTION n° 03 : Modernisation du système de soins
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins |
-| INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
 
 <!-- tableau id=p077-t274 pages=77 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) | % | 60 | 41,9 | 50 | 55 | 76,4 | 100 |
@@ -2491,17 +2480,15 @@ Les résultats du taux de levée des conditions mises à la certification par la
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p079-t457 pages=79 -->
-ANALYSE DES RÉSULTATS
+Le taux d’internes ayant effectué l’année recherche et qui participent à des fonctions de recherche s’établit pour 2008 à 76,5 % à un an et à 56,8 % à cinq ans. Bien qu’en légère diminution par rapport aux résultats de 2007 et aux prévisions effectuées pour 2008, ce taux reste à un niveau élevé qui confirme l’intérêt porté à court et moyen terme à des fonctions de recherche par ceux ayant effectué l’année recherche.
 
-|  |
-| --- |
-| Le taux d’internes ayant effectué l’année recherche et qui participent à des fonctions de recherche s’établit pour 2008 à 76,5 % à un an et à 56,8 % à cinq ans. Bien qu’en légère diminution par rapport aux résultats de 2007 et aux prévisions effectuées pour 2008, ce taux reste à un niveau élevé qui confirme l’intérêt porté à court et moyen terme à des fonctions de recherche par ceux ayant effectué l’année recherche. OBJECTIF n° 4 : Adapter la formation des étudiants en fonction des besoins de santé |
-| INDICATEUR 4.1 : Taux de satisfaction, mesuré à un an et à cinq ans après la fin des études, relatif aux stages extrahospitaliers des étudiants en troisième cycle des études médicales (stages extrahospitaliers et stages chez le praticien) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### OBJECTIF n° 4 : Adapter la formation des étudiants en fonction des besoins de santé
+
+### INDICATEUR 4.1 : Taux de satisfaction, mesuré à un an et à cinq ans après la fin des études, relatif aux stages extrahospitaliers des étudiants en troisième cycle des études médicales (stages extrahospitaliers et stages chez le praticien)
 
 <!-- tableau id=p079-t656 pages=79 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction à un an | % | 91,5 | 93 | 84 | 93,5 | 90,9 | 86 |
@@ -3559,17 +3546,13 @@ ACTION n° 03 : Coopération internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p112-t127 pages=112 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan |
-| INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
 <!-- tableau id=p112-t286 pages=112 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’objectifs mis en oeuvre comparé au nombre total d’objectifs du plan | nb | 37 | 52 | 60 | 60 | 60 | 60 |

@@ -614,17 +614,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé |
-| INDICATEUR 1.1 mission Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA | % | 11 | 11 | 11 |  | ND | 10 |
@@ -764,16 +760,11 @@ La poursuite du développement des stages financés depuis 2015 sur des crédits
 
 ### Prévenir et maîtriser les risques sanitaires
 
-<!-- tableau id=p031-t152 pages=31 -->
-Prévenir et maîtriser les risques sanitaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p031-t244 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité | % | 2,98 (échantillon de 17 ARS) | 4,13 (échantillon de 20 ARS) | 2 | SO | ND | 2 |
@@ -3695,17 +3686,13 @@ Les deux actions qui composent le programme « Protection maladie » visent à a
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles |
-| INDICATEUR 1.1 Délai moyen d'attribution de l'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen d'attribution de l'AME
 
 <!-- tableau id=p102-t320 pages=102 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 40 | 50 | orientation à la baisse | orientation à la baisse | 39 | 25 |
@@ -3755,16 +3742,11 @@ Cela démontre que la procédure de contrôle mise en place depuis 2008 est bien
 
 ### Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-<!-- tableau id=p103-t536 pages=103 -->
-Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p103-t618 pages=103 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois | % | 64 | 76 | 80 | 75 | 76 | 90 |

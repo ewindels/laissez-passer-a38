@@ -547,17 +547,13 @@ ACTION n° 04 : Grands projets de ville - opérations de renouvellement urbain
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer l’attractivité du logement en zone urbaine sensible (ZUS)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’attractivité du logement en zone urbaine sensible (ZUS) |
-| INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p023-t262 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2013 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | taux de couverture des démolitions par des reconstructions en flux annuel | % | 56 | 64 | 93 |  | 67 | sans objet |
@@ -618,15 +614,15 @@ Cet indice synthétique agrège des indicateurs mesurant la qualité ressentie d
 
 Commentaires techniques : Source des données : délégation interministérielle à la ville – agence nationale pour la rénovation urbaine. Explication sur la construction de l’indicateur : Il s’agit depuis 2007 de 192 sites prioritaires, qui sont les quartiers situés dans les zones de redynamisation urbaine de plus de  4000 habitants, dans les zones urbaines sensibles de plus de 9 000 habitants et les quartiers non classés en ZUS mais ayant bénéficié d’un grand projet de ville : les valeurs ont donc été affinées depuis 2006. En termes de prévision, ne sont prises en compte que les seules interventions effectivement approuvées par le conseil d’administration ou le comité d’engagement de l’ANRU. En termes de réalisation, la quote-part des crédits mobilisés en faveur de ces trois catégories de secteurs d’intervention est déterminée à partir des engagements comptables pris dans l’année, sous la forme d’une décision attributive de subvention. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p025-t232 pages=25 -->
-|  |
-| --- |
-| La part des crédits réservés aux zones prioritaires est plus élevée que la cible et tend à augmenter. La part réservée aux sites  relevant du deuxième cercle de priorité tend aujourd’hui à augmenter mais reste faible. Ces projets, qui ont fait l’objet de négociations importantes avec les régions et les départements, ont été conventionnés plus tardivement, ce qui explique le rééquilibrage dans le temps. La part des crédits correspondant aux opérations isolées est une part forfaitaire au niveau national, répartie par la suite par les départements au niveau local. OBJECTIF n° 4 : Maîtriser le coût et les délais du programme national de rénovation urbaine |
-| INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+La part des crédits réservés aux zones prioritaires est plus élevée que la cible et tend à augmenter. La part réservée aux sites  relevant du deuxième cercle de priorité tend aujourd’hui à augmenter mais reste faible. Ces projets, qui ont fait l’objet de négociations importantes avec les régions et les départements, ont été conventionnés plus tardivement, ce qui explique le rééquilibrage dans le temps. La part des crédits correspondant aux opérations isolées est une part forfaitaire au niveau national, répartie par la suite par les départements au niveau local.
+
+#### OBJECTIF n° 4 : Maîtriser le coût et les délais du programme national de rénovation urbaine
+
+#### INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
 
 <!-- tableau id=p025-t418 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2013 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du coût moyen du m² de logement social construit (indice base 100 en 2004) | points | 100 | 105,4 | - |  | 110,5 | sans objet |
@@ -1481,12 +1477,7 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 
 #### OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-<!-- tableau id=p052-t232 pages=52 -->
-OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires
-
-| INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p052-t274 pages=52 -->
 (du point de vue du citoyen)
@@ -2676,17 +2667,13 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t127 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges)sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges)sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p094-t274 pages=94 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires de minima sociaux : | % | 19,5 | 21 | 19,5 | 21,1 | 21,1 | 19,5 |
@@ -2699,10 +2686,7 @@ Commentaires techniques : Les aides personnelles au logement ont pour finalité 
 
 La réalisation 2007 correspond exactement à la prévision actualisée inscrite dans le PAP 2008. Globalement, la revalorisation des barèmes au 1er janvier 2007 a permis de limiter les taux d'effort des ménages. Les légers écarts constatés par rapport à la prévision faite au titre du PAP 2007 varient selon les catégories de bénéficiaires car les taux d'effort dépendent notamment des évolutions des revenus. OBJECTIF n° 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-<!-- tableau id=p094-t646 pages=94 -->
-| INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion
 
 <!-- tableau id=p094-t688 pages=94 -->
 (du point de vue du citoyen)
@@ -3830,17 +3814,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p129-t127 pages=129 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p129-t298 pages=129 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone tendue | % | 22,4 | 22,6 | 22 | 22,5 | 22,5 | 21 |
@@ -3850,10 +3830,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : Les données permettant de renseigner cet indicateur sont issues du fichier « numéro unique d’enregistrement des demandes de logement social », instauré par la loi du 29 juillet 1998 relative à la lutte contre l’exclusion. L’indicateur 1-1 est calculé à partir de l’ancienneté des demandes enregistrées dans les bases départementales du numéro unique. Dans 91 départements, ces bases utilisent l’application nationale développée par la direction générale de l’urbanisme, de l’habitat et de la construction (DGUHC), ce qui permet de calculer rapidement l’indicateur. Les neufs autres départements (Paris, ceux de la région Pays de Loire, Morbihan, Corrèze et Haute-Savoie) ont recours à des systèmes propres, ce qui implique un délai plus important pour la remontée des informations. Les résultats définitifs 2007 ne pourront être arrêtés qu’au cours du mois de juin 2008.
 
-<!-- tableau id=p129-t502 pages=129 -->
-| INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p129-t544 pages=129 -->
 (du point de vue du contribuable)
@@ -3939,17 +3916,15 @@ Commentaires techniques : La précision et la fiabilité de l’évaluation du r
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p132-t126 pages=132 -->
-ANALYSE DES RÉSULTATS
+La part de subventions consacrées à la lutte contre l’habitat indigne augmente régulièrement, de même que le nombre de logements traités (+ 22% par rapport à 2006, soit 7 134 logements traités) ; ces évolutions positives témoignent de la dynamique d’action enclenchée sur le sujet (développement de démarches opérationnelles et renforcement de l’action coercitive).
 
-|  |
-| --- |
-| La part de subventions consacrées à la lutte contre l’habitat indigne augmente régulièrement, de même que le nombre de logements traités (+ 22% par rapport à 2006, soit 7 134 logements traités) ; ces évolutions positives témoignent de la dynamique d’action enclenchée sur le sujet (développement de démarches opérationnelles et renforcement de l’action coercitive). OBJECTIF n° 4 : Adapter les logements aux besoins des personnes âgées et handicapées |
-| INDICATEUR 4.1 : taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### OBJECTIF n° 4 : Adapter les logements aux besoins des personnes âgées et handicapées
+
+#### INDICATEUR 4.1 : taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées
 
 <!-- tableau id=p132-t302 pages=132 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de logements aidés pour personnes âgées/handicapées | nombre | 11 352 | 13 203 | 14 500 | 23 800 | 29 271 | 14 500 |
@@ -3957,17 +3932,19 @@ ANALYSE DES RÉSULTATS
 | Taux | % | 8,6 | 10 | 10 | 16,4 | 22,3 | 10 |
 <!-- /tableau -->
 
-<!-- tableau id=p132-t452 pages=132 -->
-Commentaires techniques : La précision et la fiabilité de l’évaluation du résultat 2007 dépend de la qualité de la saisie opérée par l’ANAH, dans l’application OP@L. ANALYSE DES RÉSULTATS
+Commentaires techniques : La précision et la fiabilité de l’évaluation du résultat 2007 dépend de la qualité de la saisie opérée par l’ANAH, dans l’application OP@L.
 
-|  |
-| --- |
-| Les résultats 2007 sont satisfaisants, les chiffres sont en progression que ce soit en nombre de logements réhabilités en faveur des personnes âgées et handicapées ou en pourcentage par rapport au nombre de logements soutenus par l'ANAH. OBJECTIF n° 5 : Développer l’accession sociale à la propriété |
-| INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Les résultats 2007 sont satisfaisants, les chiffres sont en progression que ce soit en nombre de logements réhabilités en faveur des personnes âgées et handicapées ou en pourcentage par rapport au nombre de logements soutenus par l'ANAH.
+
+#### OBJECTIF n° 5 : Développer l’accession sociale à la propriété
+
+#### INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants
 
 <!-- tableau id=p132-t602 pages=132 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | part des ménages primo-accédants sur le total des accédants | % | 62,4 | 58 | 66 | 66 |  | 70 |

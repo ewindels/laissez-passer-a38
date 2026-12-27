@@ -546,17 +546,13 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social | Ratio | 4,2 | 3 | 5 | 3 | 1,4 | 5 |

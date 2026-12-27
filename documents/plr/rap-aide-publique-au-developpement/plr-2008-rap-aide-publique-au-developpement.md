@@ -493,17 +493,13 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux |
-| INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p022-t286 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 53,6 | 48,7 | 50 | 50,0 | 54,5 | 52 |
@@ -539,12 +535,7 @@ Pour 2008, la répartition de l'aide en faveur de l'Afrique sub-saharienne, des 
 
 ### OBJECTIF n° 2 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-<!-- tableau id=p023-t203 pages=23 -->
-OBJECTIF n° 2 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
-
-| INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 <!-- tableau id=p023-t246 pages=23 -->
 (du point de vue du contribuable)
@@ -2308,12 +2299,7 @@ ACTION n° 06 : Aide humanitaire et alimentaire
 
 ### OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
 
-<!-- tableau id=p071-t244 pages=71 -->
-OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
-
-| INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
 <!-- tableau id=p071-t286 pages=71 -->
 (du point de vue du citoyen)
@@ -2639,10 +2625,7 @@ Le taux d’engagement est impossible à renseigner avant le mois de juillet, mo
 
 - Rappel : la clé contributive française est de 24,3% sous le 9ème FED (2000-2007) et de 19, 55% sous le 10ème FED (2008-2013).
 
-<!-- tableau id=p080-t409 pages=80 -->
-| INDICATEUR 5.4 : Efficience de la procédure de financement des projets de coopération des ONG françaises soutenues par le MAE |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.4 : Efficience de la procédure de financement des projets de coopération des ONG françaises soutenues par le MAE
 
 <!-- tableau id=p080-t451 pages=80 -->
 (du point de vue du contribuable)
@@ -5536,17 +5519,13 @@ ACTION n° 03 : Autres actions bilatérales de codéveloppement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p144-t127 pages=144 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de codéveloppement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de codéveloppement |
-| INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires
 
 <!-- tableau id=p144-t262 pages=144 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de gestion concertée des flux migratoires | % | ND | 15 | 30 | 30 | 35 | 100 |

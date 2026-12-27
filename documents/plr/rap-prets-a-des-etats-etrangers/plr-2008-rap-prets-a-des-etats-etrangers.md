@@ -472,17 +472,13 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français |
-| INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- tableau id=p023-t286 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2012 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation) | % | 80 | 67 | 62 | 80 | 100 | 65 |
@@ -812,17 +808,13 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement |
-| INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p037-t286 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pays ayant franchi le point d’achèvement de l’initiative PPTE et respectant le critère de soutenabilité de la dette à la date considérée, par rapport au nombre total de pays ayant franchi le point d’achèvement | % | 90 | 91 | 92 | 91 | 87 | 95 |

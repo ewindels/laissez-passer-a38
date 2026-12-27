@@ -603,17 +603,15 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les délais de jugement |
-| La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR 1.1 mission Délai moyen constaté de jugement des affaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock.
+
+### INDICATEUR 1.1 mission Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p024-t327 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | au Conseil d'État | année | 9 mois et 2 jours | 8 mois | 9 mois | 8 mois | 9 mois | 9 mois |
@@ -684,16 +682,13 @@ Compte tenu d’un nombre de recours qui devrait être supérieur à celui des s
 
 ### Maintenir la qualité des décisions juridictionnelles
 
-<!-- tableau id=p026-t270 pages=26 -->
-Maintenir la qualité des décisions juridictionnelles
+L’effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d’indicateurs de taux d’annulation des décisions juridictionnelles.
 
-|  |
-| --- |
-| L’effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d’indicateurs de taux d’annulation des décisions juridictionnelles. INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p026-t401 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs. | % | 16 | 15 | 15 | 15 | 15 | 15 |
@@ -731,16 +726,13 @@ S’agissant de la Cour nationale du droit d’asile, le taux devrait rester sta
 
 ### Améliorer l’efficience des juridictions
 
-<!-- tableau id=p027-t286 pages=27 -->
-Améliorer l’efficience des juridictions
+Afin de mesurer les efforts des membres du Conseil d’État et des magistrats des cours administratives d’appel et des tribunaux administratifs, ainsi que ceux des agents de greffe, un indicateur de productivité est mis en place pour chaque degré de juridiction.
 
-|  |
-| --- |
-| Afin de mesurer les efforts des membres du Conseil d’État et des magistrats des cours administratives d’appel et des tribunaux administratifs, ainsi que ceux des agents de greffe, un indicateur de productivité est mis en place pour chaque degré de juridiction. INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile
 
 <!-- tableau id=p027-t416 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'État | Nbre | 80 | 91 | 85 | 85 | 85 | 85 |
@@ -1629,17 +1621,13 @@ Le Conseil économique, social et environnemental (CESE) est la troisième assem
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t127 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR 1.1 mission Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Production intellectuelle du CESE
 
 <!-- tableau id=p049-t289 pages=49 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | nombre | 32 | 15 | 25 | 25 | 25 | 25 |
@@ -1701,16 +1689,11 @@ Le nombre de visiteurs du site internet a significativement augmenté, à la sui
 
 ### Assurer le bon fonctionnement de l'institution
 
-<!-- tableau id=p050-t439 pages=50 -->
-Assurer le bon fonctionnement de l'institution
-
-|  |
-| --- |
-| INDICATEUR 2.1 Assiduité aux réunions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Assiduité aux réunions
 
 <!-- tableau id=p050-t520 pages=50 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de présence en plénières | % | 70 | 73 | 70 | 70 | 70 | 70 |
@@ -2290,16 +2273,11 @@ La maquette du PAP 2018 supprime par ailleurs du volet performance l'objectif n�
 
 ### Garantir la qualité des comptes publics
 
-<!-- tableau id=p066-t610 pages=66 -->
-Garantir la qualité des comptes publics
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p066-t691 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 16 | 33 | 15-25 | 15-25 | 15-25 | 15-25 |
@@ -2349,16 +2327,11 @@ La prévision pour 2017, celle pour 2018 ainsi que la cible pour 2020 reposent s
 
 ### Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
-<!-- tableau id=p067-t647 pages=67 -->
-Contribuer à l'amélioration de la gestion publique et des politiques publiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p067-t740 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes et chambres régionales et territoriales des comptes | % | 70 | 72 | 75 | 75 | 75 | 75 |
@@ -2413,16 +2386,11 @@ Les prévisions et cibles fixées, comprises entre 13 et 15 mois,tant pour la Co
 
 ### Assister les pouvoirs publics
 
-<!-- tableau id=p069-t152 pages=69 -->
-Assister les pouvoirs publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p069-t232 pages=69 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 100 | 100 | 95 | 95 | 95 | 95 |
@@ -2467,16 +2435,11 @@ La prévision actualisée 2017 tient compte des périodes de réserve liées aux
 
 ### Informer les citoyens
 
-<!-- tableau id=p070-t152 pages=70 -->
-Informer les citoyens
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre de retombées presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre de retombées presse
 
 <!-- tableau id=p070-t232 pages=70 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | Nombre | 30 022 | 26 824 | 18 000 | 26000 | 27000 | 27000 |
@@ -2524,16 +2487,11 @@ La prévision actualisée pour 2017 et la prévision pour 2018 ont été rééva
 
 ### Sanctionner les irrégularités et la mauvaise gestion
 
-<!-- tableau id=p071-t284 pages=71 -->
-Sanctionner les irrégularités et la mauvaise gestion
-
-|  |
-| --- |
-| INDICATEUR 5.1 Délais de jugement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Délais de jugement
 
 <!-- tableau id=p071-t364 pages=71 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | Mois | 10,24 | 11,4 | 11 | 10-11 | 10-11 | 10-11 |
@@ -3455,17 +3413,13 @@ Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p095-t127 pages=95 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à la qualité de l'élaboration des projets de textes financiers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à la qualité de l'élaboration des projets de textes financiers |
-| INDICATEUR 1.1 Avis rendus dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- tableau id=p095-t290 pages=95 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avis rendus dans les délais | % | 100 | 100 | 100 | 100 | 100 | 100 |

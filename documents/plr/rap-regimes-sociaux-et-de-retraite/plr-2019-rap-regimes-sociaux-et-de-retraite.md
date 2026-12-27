@@ -357,17 +357,13 @@ Les rapports d’activité des deux caisses de retraite retracent de manière d�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi |
-| INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p016-t284 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs en CFA sur la période (a) | Nb | 2578 | 2 324 | Sans objet | Sans objet | 2193 | Sans objet |
@@ -1058,17 +1054,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t128 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser le régime de protection sociale des marins
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser le régime de protection sociale des marins |
-| INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pension retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p033-t277 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo liquidation de pension retraite | € | 734 | 718 | 724 | 711 | 767 | 705 |
@@ -1812,17 +1804,13 @@ L’analyse des résultats de ces indicateurs démontre l’atteinte des objecti
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p053-t128 pages=53 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la gestion des régimes
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la gestion des régimes |
-| INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p053-t272 pages=53 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de retraite des mines | € | 180 | 175 | 185 | 190 | 180 | 182 |

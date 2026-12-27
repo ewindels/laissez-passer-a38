@@ -628,12 +628,7 @@ L’objectif poursuivi de promotion d’une démarche prospective européenne es
 
 ### OBJECTIF n° 2 : Améliorer les capacités de collecte et de traitement du renseignement (DGSE) et le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
 
-<!-- tableau id=p022-t190 pages=22 -->
-OBJECTIF n° 2 : Améliorer les capacités de collecte et de traitement du renseignement (DGSE) et le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
-
-| INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés)
 
 <!-- tableau id=p022-t227 pages=22 -->
 (du point de vue du citoyen)

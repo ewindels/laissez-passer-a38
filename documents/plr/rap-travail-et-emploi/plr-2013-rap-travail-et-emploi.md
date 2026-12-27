@@ -3223,10 +3223,7 @@ Commentaires : le bilan des emplois créés à l’échéance des conventions de
 
 Un module « revitalisation des territoires » en cours de construction sera intégré au nouveau système d’information relatif aux plans de sauvegarde de l’emploi (SI homologation PSE) mis à disposition des services déconcentrés. Ce module spécifique permettra notamment de réaliser une synthèse locale, régionale et nationale des conventions. Ainsi, le bilan 2014 des conventions de revitalisation se basera sur les informations contenues dans ce système.
 
-<!-- tableau id=p091-t520 pages=91 -->
-| INDICATEUR 3.2 : Taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques
 
 <!-- tableau id=p091-t557 pages=91 -->
 (du point de vue du citoyen)
@@ -5253,10 +5250,7 @@ Source des données : DGT Mode de calcul : Sur la totalité des contrôles opér
 
 Une légère reprise de la saisie globale dans l’outil dédié SITERE au cours de l’année 2013 permet de constater un redressement par rapport à 2012. Cette évolution n’est cependant pas assez sensible pour restituer l’activité réelle des agents, atteindre la cible fixée ou permettre une analyse pertinente. OBJECTIF n° 2 : Contribuer à la prévention et à la réduction des risques professionnels
 
-<!-- tableau id=p146-t638 pages=146 -->
-| INDICATEUR 2.1 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme
 
 <!-- tableau id=p146-t674 pages=146 -->
 (du point de vue du contribuable)
@@ -5274,10 +5268,7 @@ Commentaires techniques
 
 Source des données : DGT / ANACT Mode de calcul : Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensemble du réseau ANACT / ARACT consacrée à chaque thématique, au regard du temps opérationnel total. Le premier sous-indicateur prend en compte les interventions qui traitent de la gestion des âges et des conditions de travail à mettre en place pour accompagner l’allongement de la vie professionnelle. Cela comprend en particulier les démarches de prévention de la pénibilité. Le second sous-indicateur recouvre les démarches de prévention des risques professionnels, en particulier celles traitant des troubles musculo-squelettiques et des risques psychosociaux.
 
-<!-- tableau id=p147-t213 pages=147 -->
-| INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides
 
 <!-- tableau id=p147-t249 pages=147 -->
 (du point de vue du citoyen)
@@ -5415,10 +5406,7 @@ Précision sur la série : les réalisations 2011 et 2012 de l’indicateur 4.2 
 <!-- p. 152 -->
 <!-- entete-page: 152 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
-<!-- tableau id=p152-t124 pages=152 -->
-| INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC
 
 <!-- tableau id=p152-t160 pages=152 -->
 (du point de vue du citoyen)

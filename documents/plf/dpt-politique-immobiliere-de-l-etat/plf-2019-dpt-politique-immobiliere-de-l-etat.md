@@ -2581,16 +2581,13 @@ Adapter le patrimoine immobilier de l'État à ses missions Améliorer l'efficie
 
 ### Adapter le patrimoine immobilier de l'État à ses missions
 
-<!-- tableau id=p133-t312 pages=133 -->
-Adapter le patrimoine immobilier de l'État à ses missions
+Programme 152 : Gendarmerie nationale Programme 333 : Moyens mutualisés des administrations déconcentrées
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale Programme 333 : Moyens mutualisés des administrations déconcentrées INDICATEUR 1.1 Optimisation de l’occupation de l’immobilier de bureau  [Programme 333] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Optimisation de l’occupation de l’immobilier de bureau  [Programme 333]
 
 <!-- tableau id=p133-t436 pages=133 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / ETPT | m² / poste | 21,96 | 21,28 | 19,45 | 21,39 | 21,50 | 19,65 |
@@ -3381,16 +3378,13 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’admi
 
 ### Optimiser le parc immobilier de l'État
 
-<!-- tableau id=p151-t139 pages=151 -->
-Optimiser le parc immobilier de l'État
+Programme 723 : Opérations immobilières et entretien des bâtiments de l'État
 
-|  |
-| --- |
-| Programme 723 : Opérations immobilières et entretien des bâtiments de l'État INDICATEUR 3.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus  [Programme 723] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus  [Programme 723]
 
 <!-- tableau id=p151-t248 pages=151 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus, rapportée à l'ensemble des surfaces des bureaux domaniaux de l'Etat | % m² SUB | 21,74 | 22,55 | SO | 22 | 21 | 20 |
@@ -3707,16 +3701,13 @@ Le ministère s’engage sur le respect des coûts des opérations immobilières
 
 ### Améliorer la conservation du patrimoine immobilier de l'État
 
-<!-- tableau id=p159-t289 pages=159 -->
-Améliorer la conservation du patrimoine immobilier de l'État
+Programme 175 : Patrimoines
 
-|  |
-| --- |
-| Programme 175 : Patrimoines INDICATEUR 5.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175]
 
 <!-- tableau id=p159-t410 pages=159 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18,87 | 18,31 | >=15 | >=15 | >=15 | >=15 |
@@ -3737,16 +3728,13 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 
 ### Maîtriser l'évolution du coût des loyers
 
-<!-- tableau id=p160-t152 pages=160 -->
-Maîtriser l'évolution du coût des loyers
+Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale INDICATEUR 6.1 Evolution du coût global des loyers hors caserne  [Programme 152] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Evolution du coût global des loyers hors caserne  [Programme 152]
 
 <!-- tableau id=p160-t261 pages=160 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du coût global des loyers hors caserne | % | \+4,1 | 6,6 | <15 | <15 | <15 | <4,6 |

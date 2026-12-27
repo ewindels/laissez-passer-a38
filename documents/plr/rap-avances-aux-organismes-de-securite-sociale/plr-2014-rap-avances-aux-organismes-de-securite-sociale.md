@@ -249,17 +249,13 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'État |
-| INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- tableau id=p017-t320 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale | % |  | 100 | 100 | SO | 100 | 100 |
@@ -494,17 +490,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 840
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t128 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'État |
-| INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- tableau id=p027-t320 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale | % |  | 100 | 100 | SO | 100 | 100 |
@@ -750,17 +742,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 849
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t128 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Verser à l'ACOSS selon l'échéancier conventionnel la fraction de la TVA nette recouvrée par les services fiscaux de l'Etat |
-| INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- tableau id=p037-t320 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale | % | SO |  | 100 | SO | 100 | 100 |

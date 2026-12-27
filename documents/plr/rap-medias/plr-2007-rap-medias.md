@@ -514,17 +514,13 @@ ACTION n° 02 : Aides à la presse
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse |
-| INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients).
 
 <!-- tableau id=p024-t262 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique | Nbre | 264 | 281 | 275 | 302 | 313 | 275 |
@@ -1153,17 +1149,13 @@ ACTION n° 01 : Chaîne d’information internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t127 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial |
-| INDICATEUR 1.1 : Audience de la CFII |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Audience de la CFII
 
 <!-- tableau id=p050-t262 pages=50 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience de la CFII | millions de foyers | - | 72,8 | 17 | 80 | 85 | 30 |
@@ -1898,17 +1890,13 @@ ACTION n° 01 : Audiovisuel extérieur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Conforter la présence française et francophone dans le paysage audiovisuel mondial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conforter la présence française et francophone dans le paysage audiovisuel mondial |
-| INDICATEUR 1.1 : Audience de TV5 Monde et de RFI |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
 
 <!-- tableau id=p077-t262 pages=77 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience cumulée hebdomadaire de TV5 Monde | millions | 73,5 | 73,7 | 73,5 | 74,4 | 74,3 | 75 |
@@ -1949,10 +1937,7 @@ Zone Afrique : Sur l'ensemble des zones, l'offre de sport, très appréciée et 
 <!-- p. 79 -->
 <!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 79 -->
 
-<!-- tableau id=p079-t314 pages=79 -->
-| INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI)
 
 <!-- tableau id=p079-t357 pages=79 -->
 (du point de vue du contribuable)

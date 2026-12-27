@@ -519,17 +519,15 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi |
-| L’objectif ici poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif ici poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi.
+
+### INDICATEUR 1.1 Nombre de retours à l'emploi
 
 <!-- tableau id=p027-t333 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nombre | 3 729 507 | 3 944 897 | \+2,5 % | \+2,5 % | \+3 % | \+3 % |

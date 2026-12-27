@@ -1399,10 +1399,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 
 Les aides personnelles au logement visent à diminuer les dépenses de logement (loyers, charges locatives ou mensualités d’emprunt) des ménages modestes. Le calcul du « taux d’effort net » permet ainsi de mesurer la charge réellement supportée par les bénéficiaires après versement des aides. Les barèmes des aides personnelles au logement sont conçus pour garantir la distribution la plus équitable, en tenant compte des revenus et de la situation particulière de chaque catégorie de bénéficiaires. L’actualisation annuelle de ces barèmes, avec, à compter de 2008, une indexation des paramètres représentatifs de la dépense de logement sur l’évolution de l’indice de référence des loyers (IRL), permet de répondre à l’objectif de stabilisation des taux d’efforts nets des ménages. De surcroît, depuis 2008, l'indexation des loyers en cours de bail est limitée à l'IRL (indice de référence des loyers, qui suit mécaniquement l'indice de l'inflation), ce qui permet également de limiter les taux d’effort bruts (c’est-à-dire avant versement des aides personnelles) des différentes catégories de bénéficiaires.
 
-<!-- tableau id=p050-t389 pages=50 -->
-| INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p050-t426 pages=50 -->
 (du point de vue du citoyen)
@@ -2322,10 +2319,7 @@ Sous-indicateur « Pourcentage des subventions accordées par l’Anah pour sort
 
 Il est précisé que le traitement des copropriétés en difficulté et la résorption de l’habitat insalubre (RHI) ne sont pas dans le périmètre de cet indicateur. Les objectifs de sortie de situation d'indignité sont croissants de 2011 à 2015, avec une augmentation d'environ 15%. Cependant, compte tenu de l'augmentation plus importante d'autres actions de l'Anah, notamment celles s'inscrivant dans la lutte contre la précarité énergétique, leur poids relatif dans le volume de subventions accordées par l'Agence apparaît en légère diminution sur les projections triennales. Sous-indicateur « Nombre de logements sortis d’indignité, par zone. » Source des données : Ministère de l'égalité des territoires et du logement / DGALN, application OPAL (outil de pilotage d’aides au logement). Mode de calcul : Cet indicateur est déterminé par la somme des logements sortis d’indignité, par zone.
 
-<!-- tableau id=p077-t231 pages=77 -->
-| INDICATEUR 3.2 : Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées
 
 <!-- tableau id=p077-t267 pages=77 -->
 (du point de vue de l’usager)
@@ -2349,10 +2343,7 @@ Mode de calcul : le sous-indicateur 3.2.3 correspond au rapport entre :
 
 La diminution de l'indicateur observée en 2011 est due à l’augmentation des exigences à l’égard des propriétaires (certificat attestant la perte d’autonomie de la personne). La prévision du niveau de réalisation 2012 résulte de la prise en compte des besoins sur les territoires. Les objectifs en volume sont fortement croissants de 2011 à 2013, avec une hausse de plus de 50%, puis se maintiennent à un niveau élevé de 15 000 logements aidés par an jusqu'en 2015, ce qui confirme l'implication de l'Anah sur cette problématique aux enjeux majeurs. Cependant, compte tenu de l'augmentation plus importante d'autres actions de l'Anah, notamment celles s'inscrivant dans la lutte contre la précarité énergétique, leur poids relatif dans le volume de subventions accordées par l'Agence apparaît en légère diminution sur les projections triennales.
 
-<!-- tableau id=p077-t521 pages=77 -->
-| INDICATEUR 3.3 : Taux de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.3 : Taux de logements aidés par l’Anah dans le cadre de la lutte contre la précarité énergétique
 
 <!-- tableau id=p077-t557 pages=77 -->
 (du point de vue de l’usager)

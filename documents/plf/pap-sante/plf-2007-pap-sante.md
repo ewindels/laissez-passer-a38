@@ -716,14 +716,11 @@ Cette sous-action regroupe deux priorités de l’amélioration de la qualité d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique (du point de vue du citoyen) |
-| Cet objectif porte sur l’implication des représentants des usagers dans les instances de santé publique où la loi prévoit leur participation. Il s’agit d’atteindre un haut niveau de participation des représentants des usagers dans les structures de pilotage de la politique de santé publique. C’est une condition de meilleure adhésion de ces derniers aux objectifs de la politique de santé publique et aux actions engagées. Cela doit permettre également une meilleure adéquation des actions engagées aux besoins des populations. L’indicateur s’attache à mesurer la participation effective des représentants des associations d’usagers dans les instances de la politique de santé publique. INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer. |
-<!-- /tableau -->
+Cet objectif porte sur l’implication des représentants des usagers dans les instances de santé publique où la loi prévoit leur participation. Il s’agit d’atteindre un haut niveau de participation des représentants des usagers dans les structures de pilotage de la politique de santé publique. C’est une condition de meilleure adhésion de ces derniers aux objectifs de la politique de santé publique et aux actions engagées. Cela doit permettre également une meilleure adéquation des actions engagées aux besoins des populations. L’indicateur s’attache à mesurer la participation effective des représentants des associations d’usagers dans les instances de la politique de santé publique.
+
+### INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer.
 
 <!-- tableau id=p032-t347 pages=32 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -750,12 +747,9 @@ INDICATEUR 2.1 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
 Précisions méthodologiques : Compte tenu de la nouvelle méthodologie de comptage, la prévision 2006 est indicative. L’indicateur est désormais calculé sur la base des données fournies par le groupe IDA (Indicateurs d’Alcoolisation)3 élaboré, dans le cadre de travaux coordonnés par la DREES, pour le suivi de la loi relative à la politique de santé publique. Les années précédentes, l’indicateur utilisé était celui fourni d’une source étrangère : la World Drink Trend. Les nouvelles données ne concernent que les 15 ans et plus (et non plus l’ensemble de la population) ce qui explique en partie la hausse du niveau de l’indicateur, le mode différent de calcul entrant également en ligne de compte.
 
-<!-- tableau id=p033-t289 pages=33 -->
 Source des données : Office Français des Drogues et Toxicomanie (OFDT).
 
-| INDICATEUR 2.2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
 
 <!-- tableau id=p033-t331 pages=33 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

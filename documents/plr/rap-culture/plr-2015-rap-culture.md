@@ -750,17 +750,13 @@ Les orientations stratégiques pour l’année 2016 s’articulent autour des ax
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 Amélioration des procédures de signalement, de protection et de conservation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p029-t308 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées nationaux : suivi du récolement décennal des musées nationaux | % | 43,48 | 60,1 | 100 | 100 | 66,36 | n.c (1) |
@@ -873,16 +869,11 @@ Le chiffre 2015 du second indicateur est également conforme à la cible : pour 
 
 ### Accroître l'accès du public au patrimoine national
 
-<!-- tableau id=p032-t252 pages=32 -->
-Accroître l'accès du public au patrimoine national
-
-|  |
-| --- |
-| INDICATEUR 2.1 Accessibilité des collections au public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p032-t332 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées nationaux : taux d’ouverture des salles | % | 91,69 | 93,58 | > 95 | > 95 | 92,22 | > 95 |
@@ -981,16 +972,11 @@ Concernant l’accessibilité physique des collections (indicateur 2.1), les ré
 
 ### Elargir les sources d'enrichissement des patrimoines publics
 
-<!-- tableau id=p036-t536 pages=36 -->
-Elargir les sources d'enrichissement des patrimoines publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p036-t630 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des crédits des partenaires sur travaux MH / Montant des subventions versées par l'État | ratio | 2,09 | 2,10 | > 2 | > 2 | 2,2 | > 2 |
@@ -5194,17 +5180,13 @@ Le programme de La Belle Saison a été construit à partir de propositions arti
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p136-t308 pages=136 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d'aides à la création par l'État | % | 49 | 46 | 48 | 48 | 46 | >48 |
@@ -5279,16 +5261,11 @@ Dans les autres institutions (hors répertoire), le taux de création continue �
 
 ### Donner des bases économiques et professionnelles solides à la création
 
-<!-- tableau id=p138-t152 pages=138 -->
-Donner des bases économiques et professionnelles solides à la création
-
-|  |
-| --- |
-| INDICATEUR 2.1 Équilibre financier des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p138-t232 pages=138 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recette moyenne par place offerte | € | 59 | 63 | 59 | 60 | 62 | 60 |
@@ -5379,16 +5356,11 @@ Dans le secteur des arts plastiques, l’État a la maîtrise des acquisitions d
 
 ### Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
-<!-- tableau id=p140-t152 pages=140 -->
-Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Fréquentation des lieux subventionnés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p140-t232 pages=140 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 550 099 | 5 610 635 | 5 600 000 | 5 625 000 | 5 589 655 | 5 650 000 |
@@ -5461,16 +5433,11 @@ Dans le secteur des arts plastiques, les résultats de fréquentation apparaisse
 
 ### Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
 
-<!-- tableau id=p142-t152 pages=142 -->
-Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
-
-|  |
-| --- |
-| INDICATEUR 4.1 Effort de diffusion territoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p142-t232 pages=142 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : taux de représentations hors ville siège des structures de production et de diffusion subventionnées | % | 36 | 37 | >35 | >35 | 39 | >35 |
@@ -8479,17 +8446,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p218-t127 pages=218 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p218-t308 pages=218 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 81,44 | 80,55 | - | so | 84,79 | 80 |
@@ -8541,16 +8504,11 @@ Globalement, ces résultats témoignent de la qualité des formations de l’ESC
 
 ### Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
-<!-- tableau id=p219-t464 pages=219 -->
-Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p219-t544 pages=219 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des enfants et des jeunes en âge scolaire ayant bénéficié d’une action éducative d'une structure subventionnée par le ministère de la Culture et de la Communication | % | 28,82 | 34,30 | 30 | 37 | 36,56 | 32 |
@@ -8626,16 +8584,11 @@ Par ailleurs, les diagnostics réalisés ont également abouti à la production 
 
 ### Optimiser l'utilisation des crédits dédiés aux fonctions soutien
 
-<!-- tableau id=p222-t170 pages=222 -->
-Optimiser l'utilisation des crédits dédiés aux fonctions soutien
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p222-t250 pages=222 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût des fonctions soutien par ETP (hors charges immobilières) | K€ | 9 | 9,5 | 10 | 9,5 | 9 | 10 |

@@ -1252,10 +1252,7 @@ Pareillement, l’eau issue des installations de production et acheminée jusqu�
 
 La mise à disposition de la population d’une eau de bonne qualité sanitaire participe à la bonne santé de la population : la loi relative à la politique de santé publique et le plan national Santé-Environnement II fixent des objectifs contribuant à la garantie d’une eau distribuée de qualité. L’indicateur présenté ci-dessous obéit à une disposition réglementaire et constitue une information obligatoirement transmise à la commission européenne ; les cas de non-conformité peuvent donner lieu à contentieux.
 
-<!-- tableau id=p050-t605 pages=50 -->
-| INDICATEUR 4.1 : Pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p050-t642 pages=50 -->
 (du point de vue de l’usager)

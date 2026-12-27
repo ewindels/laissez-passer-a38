@@ -374,10 +374,7 @@ L'adoption d'un plan communal de sauvegarde (PCS) est formalisée par un arrêt�
 <!-- p. 18 -->
 <!-- entete-page: 18 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
-<!-- tableau id=p018-t124 pages=18 -->
-| INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p018-t160 pages=18 -->
 (du point de vue du citoyen)

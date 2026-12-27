@@ -1061,10 +1061,7 @@ Sources des données : Les données sont fournies par la division du patrimoine 
 
 - clos et couvert de l’hôtel de Clermont (P309).
 
-<!-- tableau id=p041-t624 pages=41 -->
-| INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p041-t661 pages=41 -->
 (du point de vue du citoyen)

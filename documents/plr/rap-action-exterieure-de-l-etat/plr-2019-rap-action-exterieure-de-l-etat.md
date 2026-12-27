@@ -548,17 +548,13 @@ En 2019 s’est également tenu un Sommet de l’OTAN (3-4 décembre 2019, Londr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Renforcer la sécurité internationale et la sécurité des Français
 
-|  |
-| --- |
-| OBJECTIF 1 Renforcer la sécurité internationale et la sécurité des Français |
-| INDICATEUR 1.1 Accroître la sécurité de la France au travers de celle de nos partenaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p022-t272 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des actions concourant à la priorité politique assignée à l’année N à la direction de la coopération de sécurité et de défense | % | Sans objet | Sans objet | 73 | 73 | 73 | 75 |
@@ -3751,17 +3747,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t128 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Renforcer l'influence culturelle et linguistique de la France
 
-|  |
-| --- |
-| OBJECTIF 1 Renforcer l'influence culturelle et linguistique de la France |
-| INDICATEUR 1.1 Présence de la culture et des idées françaises à l'étranger |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p097-t277 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets et de programmes culturels avec cofinancements extérieurs / nombre total de projets et de programmes culturels accompagnés par le réseau | % | 93 | 94 | 95 | 95 | 95 | 96 |
@@ -6954,17 +6946,13 @@ Ainsi en 2019, la consommation sur les 3 actions du programme 151 s’est établ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t128 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1     mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p172-t272 pages=172 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | jours | 11,7 | 13 | 11,5 | 11,7 | 15.6 | 10 |

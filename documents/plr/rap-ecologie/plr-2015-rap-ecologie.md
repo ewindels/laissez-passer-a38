@@ -968,17 +968,13 @@ Concernant les systèmes de transport intelligents, un ensemble d’actions a é
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service
 
 <!-- tableau id=p037-t320 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des coûts de construction des opérations routières, ferroviaires, fluviales et portuaires par rapport aux prévisions | % | -2,7 | 7,4 | -4,1 | -9,5 | -9,9 | <0,0 |
@@ -1095,16 +1091,11 @@ La réalisation 2015 est conforme à la prévision actualisée du PAP 2016 (1,0)
 
 ### Améliorer la qualité des infrastructures de transports
 
-<!-- tableau id=p040-t152 pages=40 -->
-Améliorer la qualité des infrastructures de transports
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré
 
 <!-- tableau id=p040-t232 pages=40 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût kilométrique moyen des opérations de régénération | k€ courants par km | 1075 | 1161 | 1260 | 1218 | 1251 (provisoire) | <1270 |
@@ -1215,16 +1206,11 @@ Le taux de disponibilité du réseau fluvial s’établit à 97,3 %, qui traduit
 
 ### Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
 
-<!-- tableau id=p044-t164 pages=44 -->
-Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Part modale des transports non routiers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Part modale des transports non routiers
 
 <!-- tableau id=p044-t244 pages=44 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part modale des transports collectifs terrestres dans l'ensemble des transports intérieurs de voyageurs | % | 16,0 | 15,9 (provisoire) | 16,6 | 15,8 | 15,8 (provisoire) | >17,2 |
@@ -3900,17 +3886,13 @@ INDICATEUR 2.1 Taux des actifs maritimes parmi les anciens élèves des établis
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p110-t127 pages=110 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement |
-| INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p110-t307 pages=110 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98,16 | 98,67 | >98 | >98 | 98.77 | >98 |
@@ -3981,16 +3963,11 @@ Les contrôles au titre de l’État du port ont permis d’atteindre les object
 
 ### Promouvoir la flotte de commerce et l'emploi maritime
 
-<!-- tableau id=p112-t152 pages=112 -->
-Promouvoir la flotte de commerce et l'emploi maritime
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux des actifs maritimes parmi les anciens élèves des établissements d'enseignement maritime après 5 ans d’activité. |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux des actifs maritimes parmi les anciens élèves des établissements d'enseignement maritime après 5 ans d’activité.
 
 <!-- tableau id=p112-t244 pages=112 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'actifs maritimes | % | 76,3 | 78 | >80 | >80 | 76.7 | >80 |
@@ -4047,16 +4024,11 @@ Pour l’indicateur 2-2, le constat pour 2015 est un ralentissement de la croiss
 
 ### Mieux contrôler les activités maritimes et en particulier la pêche
 
-<!-- tableau id=p113-t476 pages=113 -->
-Mieux contrôler les activités maritimes et en particulier la pêche
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d’infractions constatées à la pêche |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- tableau id=p113-t558 pages=113 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'infractions constatées dans le contrôle des pêches | % | 7,52 | 7,1 | 8 | 8,0 | 6.5 | 8 |
@@ -5603,17 +5575,13 @@ Météo-France maintient son effort en matière de gestion budgétaire. En 2015,
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p152-t127 pages=152 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Disposer d'un système performant de prévision météorologique et de prévention des risques météorologiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Disposer d'un système performant de prévision météorologique et de prévention des risques météorologiques |
-| INDICATEUR 1.1 Performances du modèle numérique Arpège de Météo-France à l'échéance de 48 heures comparées à celles des autres modèles de prévision numérique du temps |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Performances du modèle numérique Arpège de Météo-France à l'échéance de 48 heures comparées à celles des autres modèles de prévision numérique du temps
 
 <!-- tableau id=p152-t332 pages=152 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat du modèle de prévision numérique Arpège | % | 4,1 | 8,0 | SO | >4,5 | 5,8 | Nouvel indicateur |
@@ -5691,16 +5659,11 @@ L’indicateur de pertinence des bulletins marine de sécurité a été impacté
 
 ### Valoriser les informations météorologiques et les résultats de la recherche au profit de l'économie et du développement durable
 
-<!-- tableau id=p154-t242 pages=154 -->
-Valoriser les informations météorologiques et les résultats de la recherche au profit de l'économie et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution des recettes de l'établissement sur le marché des professionnels |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution des recettes de l'établissement sur le marché des professionnels
 
 <!-- tableau id=p154-t324 pages=154 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution annuelle | % | -2,7 | -5 | 1,0 | SO | -1,3 | 2,4 |
@@ -6527,17 +6490,13 @@ En matière de gestion des ressources minérales non énergétiques, une straté
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau |
-| INDICATEUR 1.1 Masses d'eau en bon état |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Masses d'eau en bon état
 
 <!-- tableau id=p180-t308 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Masses d'eau en bon état écologique | % | 43,5 | 43,5 | 43,5 | 43,5 | 43,6 | 43,5 |
@@ -6622,16 +6581,11 @@ Ce niveau permet de vérifier d’une part que les prescriptions de l’administ
 
 ### Préserver et restaurer la biodiversité
 
-<!-- tableau id=p182-t510 pages=182 -->
-Préserver et restaurer la biodiversité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Préservation de la biodiversité ordinaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Préservation de la biodiversité ordinaire
 
 <!-- tableau id=p182-t592 pages=182 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'abondance des oiseaux communs, catégorie des oiseaux inféodés à certains milieux | % | 74,5 | 76 | 77 | 72,8 | 73,8 | 77 |
@@ -9883,17 +9837,13 @@ De même que pour les contrats précédents, les ministères de tutelle effectue
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p272-t127 pages=272 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Elaborer une description du territoire faisant autorité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Elaborer une description du territoire faisant autorité |
-| INDICATEUR 1.1 Couverture du territoire en ortho-images numériques à forte résolution spatiale et temporelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Couverture du territoire en ortho-images numériques à forte résolution spatiale et temporelle
 
 <!-- tableau id=p272-t308 pages=272 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté maximale des ortho-images | ans | 4,4 | 4,9 | < 5 | 4,8 | 4,77 | < 5 |
@@ -9987,16 +9937,11 @@ Les principaux leviers d’action pour assurer cet objectif sont :
 
 ### Accroitre la diffusion et l'usage des données
 
-<!-- tableau id=p274-t338 pages=274 -->
-Accroitre la diffusion et l'usage des données
-
-|  |
-| --- |
-| INDICATEUR 2.1 Financement de l'institut par des ressources propres |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Financement de l'institut par des ressources propres
 
 <!-- tableau id=p274-t420 pages=274 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources propres tirées de la mise en place de portails géographiques de l'Etat | K€ | 419 | 1 171 | 3 000 | 1 490 | 1 237 | 5 000 |
@@ -10050,16 +9995,11 @@ Hors périmètre de mesure, la composante grands comptes internationaux s’est 
 
 ### Créer et valoriser le dispositif des connaissances, des compétences et de l'innovation
 
-<!-- tableau id=p275-t528 pages=275 -->
-Créer et valoriser le dispositif des connaissances, des compétences et de l'innovation
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de placement à un an des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de placement à un an des élèves
 
 <!-- tableau id=p275-t610 pages=275 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de placement à un an des élèves | % | 91,3 | 96,4 | > 90 | >90 | 100 | > 90 |
@@ -11018,17 +10958,13 @@ Outre la maîtrise des risques sur les ouvrages existants, l’État poursuit la
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p305-t127 pages=305 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement |
-| INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p305-t295 pages=305 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l'inspection (en ETPT) | ratio | 23,1 | 20,3 | 24 | 22 | 21,8 | 25 |
@@ -11101,16 +11037,11 @@ Au 31 décembre 2015, sur les 395 PPRT à réaliser, 343 ont été approuvés (e
 
 ### Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
 
-<!-- tableau id=p306-t652 pages=306 -->
-Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité du fonds déchets |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité du fonds déchets
 
 <!-- tableau id=p306-t732 pages=306 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficacité du fonds déchets | kt/an | 1869 | 2889 | 2000 | 2000 | 1650 | 2000 |
@@ -11172,16 +11103,11 @@ La construction de ces installations devrait permettre la réduction d’émissi
 
 ### Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
 
-<!-- tableau id=p308-t594 pages=308 -->
-Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de communes couvertes par un PPR |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de communes couvertes par un PPR
 
 <!-- tableau id=p308-t675 pages=308 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux cumulé d'approbation des PPRN par rapport aux PPRN prévus. | % | 78,2 | 83,2 | 88 | 88 | 85,9 | 93 |
@@ -11254,16 +11180,11 @@ En ce qui concerne la fiabilité de la carte de vigilance « crues », la valeur
 
 ### Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
 
-<!-- tableau id=p310-t612 pages=310 -->
-Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
-
-|  |
-| --- |
-| INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- tableau id=p310-t693 pages=310 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décisions de l'ASN de l'année N prises dans les délais prévus | % | 94,9 | 95 | 90 | 90 | 90 | 90 |
@@ -11345,16 +11266,11 @@ En 2015, l’ASN a piloté la préparation de la campagne nationale d’informat
 
 ### Mettre en sécurité l’ensemble du territoire minier
 
-<!-- tableau id=p313-t152 pages=313 -->
-Mettre en sécurité l’ensemble du territoire minier
-
-|  |
-| --- |
-| INDICATEUR 5.1 Nombre de défaillances sur les installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Nombre de défaillances sur les installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures
 
 <!-- tableau id=p313-t244 pages=313 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de défaillances sur les installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures. | nombre | 4 | 11 | 15 | 15 | 14 | 15 |
@@ -14114,17 +14030,13 @@ S’agissant de l’objectif de réduction des émissions de gaz à effet de ser
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p382-t127 pages=382 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables |
-| INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds chaleur renouvelable de l'ADEME
 
 <!-- tableau id=p382-t320 pages=382 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière biomasse industrie euros/Tep | €/tep | 411 | 363 | 540 | 540 | 615 | 540 |
@@ -14179,16 +14091,11 @@ Sur la base d’une durée de vie de 20 ans des équipements financés, le prix 
 
 ### Améliorer la qualité de l'air
 
-<!-- tableau id=p383-t567 pages=383 -->
-Améliorer la qualité de l'air
-
-|  |
-| --- |
-| INDICATEUR 2.1 Qualité de l'air |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Qualité de l'air
 
 <!-- tableau id=p383-t648 pages=383 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dépassements des valeurs limites de la qualité de l'air | nombre | 72 | 46 | 60 |  | 52 | 50 |
@@ -14245,16 +14152,11 @@ Cet indicateur est supprimé dans le PAP 2016.
 
 ### Réduire les émissions de gaz à effet de serre
 
-<!-- tableau id=p385-t152 pages=385 -->
-Réduire les émissions de gaz à effet de serre
-
-|  |
-| --- |
-| INDICATEUR 3.1 Emissions de gaz à effet de serre par habitant |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Emissions de gaz à effet de serre par habitant
 
 <!-- tableau id=p385-t232 pages=385 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions de gaz à effet de serre par habitant |  | 6,77 | 6,18 | 6,29 | 6,38 | 6.2 | <6,36 |
@@ -15918,17 +15820,13 @@ Au moment de la rédaction du présent document, le résultat définitif de l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p429-t127 pages=429 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique vers un développement durable
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique vers un développement durable |
-| INDICATEUR 1.1 mission Mobiliser les acteurs en faveur de la transition écologique et soutenir le développement des emplois de l'économie verte |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Mobiliser les acteurs en faveur de la transition écologique et soutenir le développement des emplois de l'économie verte
 
 <!-- tableau id=p429-t332 pages=429 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de projets territoriaux de développement durable et d'agendas 21 locaux reconnus (cumulé) | nombre de projets | 470 | 470 | 540 | 500 | 536 | 640 |
@@ -16176,16 +16074,11 @@ Par ailleurs, du fait des règles de calcul actuellement en vigueur de nombreux 
 
 ### Appliquer une politique des ressources humaines responsable
 
-<!-- tableau id=p434-t138 pages=434 -->
-Appliquer une politique des ressources humaines responsable
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effort en matière de formation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effort en matière de formation
 
 <!-- tableau id=p434-t220 pages=434 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de jours de formation suivis par agent | jours | 5,98 | 6,5 | 6,5 | 6,5 | 6,53 | 6,5 |

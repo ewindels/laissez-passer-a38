@@ -622,17 +622,13 @@ Autre déclinaison de la mission « Musée du XXIème siècle », les rencontr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t128 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p027-t289 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18,31 | 18.71 | >=15 | >=15 | 17,88 | >=15 |
@@ -6834,17 +6830,13 @@ Dans le secteur des arts visuels, l’objectif de modernisation du régime de s�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p171-t128 pages=171 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p171-t272 pages=171 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de la création par rapport au nombre de fauteuils mis en vente | % | 43 | 44 | >41 | >41 | 45 | >41 |
@@ -10769,17 +10761,13 @@ Enfin, le ministère de la Culture mène par ailleurs des actions concrètes en 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p268-t128 pages=268 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur |
-| INDICATEUR 1.1     mission Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p268-t272 pages=268 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 88,43 | 87 | 90 | 90 | 90 | 91 |

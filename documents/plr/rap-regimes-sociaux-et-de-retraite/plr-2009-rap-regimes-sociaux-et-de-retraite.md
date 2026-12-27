@@ -1148,17 +1148,13 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois
 
 <!-- tableau id=p044-t274 pages=44 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dans le délai d’un mois suivant l’échéance | % | 43,2 | 41 | 44,5 | non déterminé | 44,5 | 45,5 |
@@ -1262,17 +1258,15 @@ La construction de cet indicateur est calée sur celle de l’indicateur type RT
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p046-t374 pages=46 -->
-ANALYSE DES RÉSULTATS
+Les taux de recouvrement 2009 dépassent les objectifs initiaux. L’ENIM a mis en place un certain nombre de mesures destinées à améliorer son recouvrement : traitement automatisé des chèques, utilisation plus fréquente du retrait de rôles...
 
-|  |
-| --- |
-| Les taux de recouvrement 2009 dépassent les objectifs initiaux. L’ENIM a mis en place un certain nombre de mesures destinées à améliorer son recouvrement : traitement automatisé des chèques, utilisation plus fréquente du retrait de rôles... OBJECTIF n° 3 : Stabiliser la part des coûts de gestion dans la dépense totale |
-| INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Stabiliser la part des coûts de gestion dans la dépense totale
+
+### INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p046-t538 pages=46 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo liquidation de pension retraite. | € | 868,5 | 929 | 995 | 1006 | 1072 | 1060 |
@@ -2070,17 +2064,13 @@ ACTION n° 09 : Contributions exceptionnelles au compte d’affectation spécial
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p071-t127 pages=71 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p071-t274 pages=71 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % au jour du paiement | % | 79 | 89,8 | 76 | nc | 94,1 | 80 |

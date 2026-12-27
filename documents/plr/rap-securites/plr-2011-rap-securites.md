@@ -3764,12 +3764,7 @@ ACTION n° 05 : Exercice des missions militaires
 
 ### OBJECTIF n° 1 : Réduire l’insécurité
 
-<!-- tableau id=p109-t232 pages=109 -->
-OBJECTIF n° 1 : Réduire l’insécurité
-
-| INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
 (du point de vue du citoyen)
 

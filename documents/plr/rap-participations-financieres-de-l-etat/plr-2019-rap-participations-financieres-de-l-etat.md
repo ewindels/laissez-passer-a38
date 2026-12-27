@@ -535,17 +535,13 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Veiller à l'augmentation de la valeur des participations financières de l'État
 
-|  |
-| --- |
-| OBJECTIF 1 Veiller à l'augmentation de la valeur des participations financières de l'État |
-| INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p022-t272 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio résultat opérationnel / capitaux employés (Exercice comptable) | % | 5,1 | 4,6 | Non déterminé | Non déterminé | Non déterminé | Non déterminé |
@@ -1321,17 +1317,13 @@ Les cessions des participations permises par le projet de loi PACTE devront éga
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t128 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer au désendettement de l'État et d'administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer au désendettement de l'État et d'administrations publiques (APU) |
-| INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p043-t272 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette des administrations publiques (Etat et hors Etat) | M€ | -100 | -100 | -2000* | 0* | 0 | Non déterminé |

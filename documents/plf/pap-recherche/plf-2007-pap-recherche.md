@@ -1206,10 +1206,7 @@ INDICATEUR 5.2 : Part des étudiants étrangers inscrits en Master et en Doctora
 
 Précisions méthodologiques : Nombre d’étudiants étrangers non titulaires d’un baccalauréat inscrits dans des diplômes équivalents au cursus Master hors santé rapporté à l’ensemble des inscrits de ces mêmes formations Nombre d’étudiants étrangers non titulaires d’un baccalauréat inscrits dans des diplômes équivalents au cursus doctorat rapporté à l’ensemble des inscrits de cette formation. Source des données : DEPP
 
-<!-- tableau id=p049-t322 pages=49 -->
-| INDICATEUR 5.3 : Ratio de réussite comparé des étudiants étrangers par rapport aux étudiants français en licence, master. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.3 : Ratio de réussite comparé des étudiants étrangers par rapport aux étudiants français en licence, master.
 
 <!-- tableau id=p049-t363 pages=49 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -4317,10 +4314,7 @@ INDICATEUR 2.1 : Répartition de la couverture des besoins en logements.
 
 Précisions méthodologiques : Cet indicateur présente la moyenne de l’offre CROUS pour les étudiants boursiers. Le nombre d’académies qui ne sont pas dans une fourchette moyenne permet de mesurer la disparité de l’offre et son évolution. La réalisation 2004 a été réajustée par rapport au PLF 2006. Source des données : CNOUS/CROUS
 
-<!-- tableau id=p144-t513 pages=144 -->
-| INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p144-t555 pages=144 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -5361,14 +5355,11 @@ Cette action concerne les moyens particuliers que les opérateurs de recherche d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p183-t127 pages=183 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen) |
-| La qualité de la science française se manifeste principalement par sa capacité à produire des connaissances de niveau international dans le champ des disciplines couvert par le programme. Deux indicateurs bibliométriques mesurent la part de la science française par rapport au reste du monde. INDICATEUR 1.1 : Production scientifique des opérateurs du programme |
-<!-- /tableau -->
+La qualité de la science française se manifeste principalement par sa capacité à produire des connaissances de niveau international dans le champ des disciplines couvert par le programme. Deux indicateurs bibliométriques mesurent la part de la science française par rapport au reste du monde.
+
+#### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p183-t324 pages=183 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -8783,14 +8774,11 @@ Cette nouvelle génération permet à l’Europe de disposer d’une imagerie en
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p309-t127 pages=309 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises (du point de vue du citoyen) |
-| Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’Espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique. INDICATEUR 1.1 : Indicateur de production scientifique. |
-<!-- /tableau -->
+Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’Espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique.
+
+#### INDICATEUR 1.1 : Indicateur de production scientifique.
 
 <!-- tableau id=p309-t348 pages=309 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -12253,10 +12241,7 @@ Cet objectif répond aux finalités poursuivies par l’action “ politique de 
 
 - les brevets déposés par l’IFP dans le domaine de la recherche de base et exploratoire donnent rarement lieu à transfert de licences ; Cet indicateur ne prend pas en compte les autres modes de valorisation de la recherche auprès des industriels. Ceux-ci peuvent prendre plusieurs autres formes , par exemple, la conclusion de contrats de recherche et développement, de contrats de cession de brevets ou de contrats reposant sur des licences d’exploitation (ce qui fait l’objet de l’indicateur en question), ainsi que les participations au capital d’entreprises innovantes (via CEA Valorisation en ce qui concerne le CEA) et les créations d’entreprises issues des technologies développées par l’organisme dans le cadre des opérations d’essaimage. Toutefois, une évaluation de l’ensemble de ces activités de transfert se heurte à la difficulté majeure que constitue l’agrégation de données non homogènes (les contrats de collaboration peuvent par exemple être de nature très variée). C’est pourquoi, d’un point de vue opérationnel, il a été décidé de suivre les seules activités de transfert, à savoir les accords de licence et de cession réalisés à partir des brevets (objectif 2, indicateur 1) et les redevances perçues (objectif 4, indicateur 1). Il importe d’être prudent vis-à-vis des prévisions d’évolution de cet indicateur, dans la mesure où il est difficile d’établir des prévisions fiables sur un domaine étroit : en plus des fortes fluctuations statistiques sur des nombres relativement faibles, les licences et cessions sont intrinsèquement liées à une gestion des risques et sont donc soumises à des aléas importants.
 
-<!-- tableau id=p430-t433 pages=430 -->
-| INDICATEUR 2.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP
 
 <!-- tableau id=p430-t475 pages=430 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -12285,10 +12270,7 @@ En ce qui concerne les brevets marquants déposés en 2005 par le CEA dans le do
 
 - Pile thermoélectrique dont la source d'énergie provient de l'effet Seebeck, par exemple, pour la recherche d'un skieur enfoui sous la neige, qui constitue le débouché le plus avancé à ce stade. Source des données : CEA et IFP
 
-<!-- tableau id=p431-t321 pages=431 -->
-| INDICATEUR 2.2 : Mesure de l’incitation à la recherche industrielle sur les NTE et l’URE : participation des industriels au financement des projets de recherche financés sur fonds publics par l’ADEME, le CEA et l’IFP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Mesure de l’incitation à la recherche industrielle sur les NTE et l’URE : participation des industriels au financement des projets de recherche financés sur fonds publics par l’ADEME, le CEA et l’IFP
 
 <!-- tableau id=p431-t363 pages=431 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -13293,14 +13275,11 @@ L’instrument privilégié de l’action est le Fonds de Compétitivité des En
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p471-t127 pages=471 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité (du point de vue du citoyen) |
-| Les pôles ont pour objectif, dans une zone géographique et un domaine technologique donnés, d’assurer l’« ancrage » territorial de l’activité industrielle innovante en jouant des synergies entre celle-ci et le potentiel local de R&D. Ils visent donc, sur la base d’un ou plusieurs projets de recherche industrielle, coopératifs et ambitieux, à obtenir une certaine masse critique (laboratoires publics, entreprises, centres de formation…). INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds Unique interministériel de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3. |
-<!-- /tableau -->
+Les pôles ont pour objectif, dans une zone géographique et un domaine technologique donnés, d’assurer l’« ancrage » territorial de l’activité industrielle innovante en jouant des synergies entre celle-ci et le potentiel local de R&D. Ils visent donc, sur la base d’un ou plusieurs projets de recherche industrielle, coopératifs et ambitieux, à obtenir une certaine masse critique (laboratoires publics, entreprises, centres de formation…).
+
+#### INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds Unique interministériel de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3.
 
 Unité 2004 Réalisation
 
@@ -14411,10 +14390,7 @@ INDICATEUR 3.1 : Nombre de publications dans des revues scientifiques internatio
 
 Précisions méthodologiques : Sources des données : CSTB, LCPC, INRETS Explications sur la construction de l’indicateur : On compte les publications annuelles dans des revues à caractère scientifique rapportées au nombre de chercheurs. En attente de pouvoir disposer des informations provenant de l’Observatoire des sciences et des techniques (OST), les valeurs calculées des établissements sont renseignées dans le tableau.
 
-<!-- tableau id=p509-t695 pages=509 -->
-| INDICATEUR 3.2 : Reconnaissance scientifique des opérateurs du programme exprimée par l’indice de citation à deux ans des articles des opérateurs du programme |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Reconnaissance scientifique des opérateurs du programme exprimée par l’indice de citation à deux ans des articles des opérateurs du programme
 
 <!-- tableau id=p509-t737 pages=509 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -15405,10 +15381,7 @@ INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentiell
 
 Commentaire : l’indicateur associé est fondé sur les recensements annuels des projets conduits en commun et de leurs montants financiers et sur une évaluation de l’intérêt des retombées de ces projets pour la défense conduite par les spécialistes du ministère de la défense.
 
-<!-- tableau id=p544-t459 pages=544 -->
-| INDICATEUR 1.2 : Part des brevets français et européens déposés par les opérateurs du programme en matière de recherche duale |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des brevets français et européens déposés par les opérateurs du programme en matière de recherche duale
 
 <!-- tableau id=p544-t501 pages=544 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -16145,10 +16118,7 @@ INDICATEUR 3.3 : Temps de connexion aux sites de la CSI (en nombre de pages vues
 
 Précisions méthodologiques : Le temps de connexion n’est pour le moment pas disponible en minutes et l’intérêt porté au site de la CSI est donc pour le moment exprimé en nombre de pages vues par visiteur virtuel. Sources des données : Direction des publics de la CSI.
 
-<!-- tableau id=p570-t718 pages=570 -->
-| INDICATEUR 3.4 : Part des visiteurs de la CSI attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.4 : Part des visiteurs de la CSI attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite
 
 <!-- tableau id=p570-t760 pages=570 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

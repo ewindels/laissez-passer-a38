@@ -416,10 +416,7 @@ Précisions méthodologiques
 
 Source des données : Périmètre : L’ensemble des musées nationaux sous tutelle de la direction générale des patrimoines relevant du programme 175, visés à l’article D.421-2 du code du patrimoine. 1ère ligne : Le périmètre a été retraité des deux musées de la préhistoire (musée d'archéologie nationale de Saint-Germain-en-Laye et musée de préhistoire des Eyzies-de-Tayac) compte tenu du caractère très singulier des collections à récoler au sein de ces deux musées. 2ème ligne : Il s’agit de l’ensemble du périmètre des musées nationaux sous tutelle de la direction générale des patrimoines relevant du programme 175. Mode de calcul de l’indicateur : I = N1/N2 exprimé en % avec : N1 : Nombre de biens récolés en cumulé total (total items (TI) = nombre des unités individuelles (UI) récolées + nombre des unités estimées (UE) récolées) à la fin de l'année n ; N2 : Nombre de biens à récoler en cumulé total (total items (TI) = nombre des unités individuelles (UI) à récoler + nombre des unités estimées (UE) à récoler) à la fin de l'année n.
 
-<!-- tableau id=p021-t522 pages=21 -->
-| INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p021-t559 pages=21 -->
 (du point de vue du contribuable)
@@ -6578,10 +6575,7 @@ Précisions méthodologiques
 
 NB1 : il s’agit d’actions d’éducation artistique et culturelle menées par ou avec des structures subventionnées par le ministère. Le périmètre des actions EAC a été modifié afin de ne plus comptabiliser les actions peu à peu abandonnées par le ministère de l’éducation nationale (classes à PAC, classes culturelles ou ateliers). L’indicateur comprend : les, classes à options, les actions inscrites dans les conventions avec les collectivités territoriales, les actions d’éducation à l’image (écoles, collèges, lycéens au cinéma ), les projets fédérateurs (résidences d’artistes, jumelages, etc.). Cette modification de périmètre explique la différence entre les chiffres du RAP et ceux du PAP. NB2 : Du fait de la modification de périmètre décrite ci dessus il est à noter que l’augmentation d’1/2 point du résultat de l’indicateur revient à faire bénéficier d’actions d’éducation artistique et culturelle près de 60.000 enfants supplémentaires (contre 50 000 en 2012). Le ratio affiché prend en compte au numérateur le nombre de bénéficiaires de ces dispositifs. Le dénominateur décompte le nombre d'enfants et de jeunes scolarisés, dans le primaire et le secondaire, dans les établissements scolaires publics et privés en France. Sources des données : l’outil de collecte et d’analyse OPUS permet de remonter les informations des DRAC. 3 DRAC n’ont pas été en mesure de renseigner les indicateurs relatifs à l’éducation artistique et culturelle (PACA, Bourgogne, Limousin). Les données relatives au nombre d’enfants scolarisés dans les différentes régions sont issues des informations fournies aux DRAC par le ministère en charge de l ‘éducation.
 
-<!-- tableau id=p198-t670 pages=198 -->
-| INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p198-t706 pages=198 -->
 (du point de vue de l’usager)

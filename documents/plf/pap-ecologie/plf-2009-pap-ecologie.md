@@ -5003,10 +5003,7 @@ Ses axes de recherche prioritaires sont les suivants :
 
 Cet objectif illustre la performance du service public de la météorologie sur son activité centrale qui est la prévision. Utile au grand public et aux différents secteurs économiques dans la vie courante, elle participe aussi à la protection des populations et des biens en cas de situation météorologique exceptionnelle. La prévision mobilise l’ensemble des compétences et des moyens de Météo-France depuis la recherche et la climatologie jusqu’à l’expertise humaine, indispensable à l’interprétation des modèles numériques et qui tient compte des particularités géographiques et climatologiques locales. Plusieurs actions prioritaires menées dans le cadre du programme contribuent directement à cet objectif, notamment l’amélioration des capacités de calcul, le développement d’un nouveau modèle de prévision numérique et l’amélioration des capacités d’observation. Au-delà de ces aspects techniques, les actions de modernisation du management comme la certification qualité, la formation ou la mise en place d’une gestion prévisionnelle des emplois et des compétences y contribuent également, tandis que les efforts de réduction des dépenses se retrouvent dans l’indicateur de productivité. Les indicateurs retenus traduisent de façon directe la performance atteinte en identifiant la contribution de la modélisation numérique et la qualité des prévisions expertisées : bulletins départementaux, prévisions sur la France ou bulletins spécifiques au secteur de la marine. L’analyse des performances passées montre que la mobilisation de moyens de plus en plus modernes d’observation, de calcul ainsi que l’effort de recherche permettent en moyenne de gagner un jour de fiabilité dans les prévisions tous les dix ans. L’évolution récente des indicateurs est positive et le niveau de fiabilité des prévisions apparaît conforme aux objectifs même si les valeurs qui avaient été fixées comme cibles pour 2008 ne seront sans doute pas atteintes. Les objectifs pour 2009-2011 repartent d’une prévision plus réaliste tout en poursuivant dans la voie de l’amélioration de la performance. L’indicateur de productivité évolue cependant de façon négative sur la période à venir sous l’effet du très important accroissement du taux de cotisation au CAS Pensions de l’ensemble des établissements publics qui pèse sur les charges de personnel de l’établissement.
 
-<!-- tableau id=p184-t540 pages=184 -->
-| INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures
 
 <!-- tableau id=p184-t582 pages=184 -->
 (du point de vue de l’usager)
@@ -5058,10 +5055,7 @@ sur les produits et services que Météo-France obtient de ses filiales par rapp
 
 Précisions méthodologiques : Trois sous-indicateurs évaluent l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac. L’accroissement du taux de cotisation pensions des établissements publics augmente de façon mécanique la valeur de cet indicateur. Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. L’accroissement du taux de cotisation pensions des établissements publics réduit de façon mécanique la valeur de cet indicateur. Le dernier évalue l’évolution de la productivité des produits et services échangés par Météo-France avec ses filiales en calculant l’évolution par rapport à la référence de 2005 (indice 100) de la différence entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le terme de filiale est à prendre au sens large en intégrant aussi les sociétés dans lesquelles Météo-France a une participation non majoritaire. Les sociétés concernées par cet indicateur sont les suivantes : Météo-France International, Météorage, Predict Services et Metnext. Ces différents indicateurs sont issus du compte financier et de la comptabilité analytique de l’établissement.
 
-<!-- tableau id=p185-t555 pages=185 -->
-| INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine) |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
 
 <!-- tableau id=p185-t598 pages=185 -->
 (du point de vue de l’usager)
@@ -5081,10 +5075,7 @@ Nota : Indicateur mis en place en 2006 Précisions méthodologiques : Le sous-in
 
 Plusieurs événements exceptionnels récents ont contribué à une véritable prise de conscience du risque météorologique et de ses conséquences potentielles parfois dramatiques. La procédure de la vigilance météorologique a été mise en place par Météo-France à la fin de l’année 2001, en partenariat avec les services de l’État en charge de la sécurité civile, des transports et de l’environnement, pour prévenir la population de l’arrivée de tels événements. La carte de vigilance à quatre couleurs (vert, jaune, orange, rouge) et les conseils de comportement qui l’accompagnent permettent de diffuser de façon large et efficace cette information et de sensibiliser le grand public sur les comportements à adopter dans de telles circonstances. Aujourd’hui 86% des Français connaissent la carte de vigilance et 79% de ceux-ci en suivent les conseils. Ce dispositif a été étendu aux périodes de fortes chaleurs dans le cadre du plan canicule qui a passé en 2006 avec succès son premier vrai test opérationnel. Ce dispositif a par ailleurs été intégré avec celui de vigilance des crues en 2007. L’indicateur retenu porte sur la pertinence des informations données au niveau départemental (taux d’événements non détectés et de fausses alarmes), ainsi que sur le délai de détection des événements. Ces données sont complétées par une information relative à la pertinence des bulletins de sécurité marine qui est disponible depuis début 2007, et dont la valeur a été calculée a posteriori pour l’année 2006. Les actions d’accroissement de la capacité de calcul et des moyens d’observation de Météo-France et le développement en coopération internationale d’un nouveau modèle de prévision numérique AROME, destiné plus particulièrement à la prévision et au suivi des phénomènes dangereux sont les principaux axes développés pour améliorer la performance. Les deux derniers exercices ont fait apparaître de très bons résultats en matière de non-détection. Il apparaît en revanche un taux plus élevé de fausse alarme plus particulièrement lié aux phénomènes orageux et au passage en 2006 à une évaluation de la procédure au niveau départemental. En effet, des événements annoncés et dont la prévision se situe aujourd’hui aux limites de l’état de l’art, peuvent se dérouler sans concerner certains des départements placés initialement en vigilance orange. Un des axes majeurs des actions de développement et d’investissement de l’établissement vise précisément à améliorer la prévision et le suivi de tels phénomènes. L’objectif en matière de non-détection est maintenu à 5%, la priorité devant être donnée à l’amélioration des autres sous-indicateurs (fausses alarmes et anticipation du délai de détection). Les objectifs pour 2009-2011 sont recalés par rapport aux valeurs récemment constatés avec un objectif ambitieux d’amélioration à l’horizon 2011.
 
-<!-- tableau id=p186-t575 pages=186 -->
-| INDICATEUR 2.1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
 
 <!-- tableau id=p186-t618 pages=186 -->
 (du point de vue du citoyen)
@@ -5203,10 +5194,7 @@ La recherche est un élément clé de l’amélioration de la qualité des prév
 <!-- p. 189 -->
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 189 -->
 
-<!-- tableau id=p189-t195 pages=189 -->
-| INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public
 
 <!-- tableau id=p189-t238 pages=189 -->
 (du point de vue du citoyen)
@@ -6257,10 +6245,7 @@ L’objectif de cette action consiste à inciter de nombreux acteurs (opérateur
 
 - prendre en compte les milieux naturels marins et ultra marins.
 
-<!-- tableau id=p230-t389 pages=230 -->
-| INDICATEUR 7.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000 |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 7.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000
 
 <!-- tableau id=p230-t432 pages=230 -->
 (du point de vue du citoyen)
@@ -9067,10 +9052,7 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 - les actions de communication pour la diffusion de bonnes pratiques ou l’information des entreprises et des populations. La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installations réglementés. A travers les réglementations afférentes, le MEEDDAT dispose des moyens d’action pour prévenir et limiter l’exposition à ces risques afin d’assurer un haut niveau de protection des personnes, des biens et de l’environnement.
 
-<!-- tableau id=p320-t454 pages=320 -->
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT) |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
 <!-- tableau id=p320-t497 pages=320 -->
 (du point de vue du contribuable)
@@ -13547,17 +13529,15 @@ L’ACNUSA a été créée par la loi n°99-588 du 12 juillet 1999. Première au
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p456-t127 pages=456 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable |
-| La mobilisation des pouvoirs publics et de la société civile est un axe majeur d’action pour la mise en œuvre d’une politique efficace de développement durable. Un cadre de référence pour les projets territoriaux de développement durable des contrats de projet « Etat-Région » reposant sur des finalités et des éléments déterminants relatifs à la démarche à conduire pour tout projet de développement durable ainsi que la mise en place d’un dispositif d’encouragement et de reconnaissance de ces projets territoriaux ont été arrêtés. INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21 |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+La mobilisation des pouvoirs publics et de la société civile est un axe majeur d’action pour la mise en œuvre d’une politique efficace de développement durable. Un cadre de référence pour les projets territoriaux de développement durable des contrats de projet « Etat-Région » reposant sur des finalités et des éléments déterminants relatifs à la démarche à conduire pour tout projet de développement durable ainsi que la mise en place d’un dispositif d’encouragement et de reconnaissance de ces projets territoriaux ont été arrêtés.
+
+###### INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21
 
 <!-- tableau id=p456-t336 pages=456 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21 | % | 60 | 70 | 80 | 80 | 85 | 85 |

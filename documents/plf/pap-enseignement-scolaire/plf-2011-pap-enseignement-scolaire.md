@@ -1149,10 +1149,7 @@ Source : MEN – DGESCO Champ : Enseignement public, France métropolitaine + DO
 <!-- p. 46 -->
 <!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
-<!-- tableau id=p046-t124 pages=46 -->
-| INDICATEUR 2.2 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2) entre RAR et hors EP, et entre RRS et hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2) entre RAR et hors EP, et entre RRS et hors EP
 
 <!-- tableau id=p046-t160 pages=46 -->
 (du point de vue du citoyen)
@@ -1207,10 +1204,7 @@ Précisions méthodologiques
 
 Source : MEN – DEPP Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Le calcul de cet indicateur a été modifié. Il présentait auparavant des rapports de pourcentages, désormais remplacés par des écarts de pourcentages. Cet indicateur est établi à partir d'un protocole expérimental, sur la base des attestations de maîtrise des compétences du socle, telles que déclarées par les enseignants des élèves d'un échantillon représentatif d'environ 270 écoles visées au départ. Les valeurs n’ont pu être calculées en juin 2009, le nombre insuffisant de données recueillies selon le type d’école altérant la représentativité de l’échantillon. Des améliorations méthodologiques sont prévues pour obtenir des valeurs fiables. Les cibles 2011 et 2013 ont été fixées à partir de l’enquête sur les compétences de base en français et en mathématiques (indicateur 2.3).
 
-<!-- tableau id=p046-t528 pages=46 -->
-| INDICATEUR 2.3 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences de base en français et en mathématiques, entre RAR et hors EP, et entre RRS et hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences de base en français et en mathématiques, entre RAR et hors EP, et entre RRS et hors EP
 
 <!-- tableau id=p046-t565 pages=46 -->
 (du point de vue du citoyen)
@@ -1230,10 +1224,7 @@ Source : MEN-DEPP Champ : Enseignement public, France métropolitaine + DOM. Mod
 <!-- p. 47 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 47 -->
 
-<!-- tableau id=p047-t124 pages=47 -->
-| INDICATEUR 2.4 : Ecarts des pourcentages d’élèves entrant en 6ème avec au moins un an de retard, en RAR / hors EP, et en RRS / hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Ecarts des pourcentages d’élèves entrant en 6ème avec au moins un an de retard, en RAR / hors EP, et en RRS / hors EP
 
 <!-- tableau id=p047-t160 pages=47 -->
 (du point de vue du citoyen)
@@ -1361,10 +1352,7 @@ Sources : MEN - DGESCO Champ : Enseignement public, France métropolitaine + DOM
 
 L’État se doit d’assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire. La répartition du budget du programme, notamment des moyens en personnels, entre les budgets opérationnels de programme académiques (BOPA), vise donc à assurer une équité des dotations entre les académies, en tenant compte à la fois de la démographie des élèves et des disparités des situations géographiques et sociales.
 
-<!-- tableau id=p050-t383 pages=50 -->
-| INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p050-t420 pages=50 -->
 (du point de vue du contribuable)
@@ -3496,10 +3484,7 @@ Source: MEN - DEPP. Champ : Enseignements public + privé, France métropolitain
 
 - Dénominateur : population répartie par les mêmes tranches d'âge. Il s'agit d'un indicateur conjoncturel qui mesure le taux d'accès d'une population théorique et non le taux d'accès d’une génération réelle qui ne peut être calculé que lorsque celle-ci a atteint 18 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. Commentaire. Valeurs 2008 et 2009 : les taux d'accès au brevet sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or ces données, diffusées par l'Insee, font souvent l'objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement permanent de la population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Jusqu'à présent, les données utilisées étaient fondées sur le recensement de 1999, l'état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les valeurs 2008 et 2009, sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). En conséquence, le dénominateur des taux d'accès tend à augmenter, ce qui fait diminuer le taux d'accès lui-même. Pour le taux d'accès au brevet, la prise en compte de la nouvelle démographie conduit à une révision d'environ 1 point à la baisse au niveau national. L'écart peut être plus important pour certaines académies. Les prévisions 2010 et 2011 ont été réajustées compte tenu de la valeur de réalisation 2009. La cible 2013 s’appuie notamment sur la consolidation de l’accompagnement éducatif généralisé dans tous les collèges depuis la rentrée 2008.
 
-<!-- tableau id=p122-t698 pages=122 -->
-| INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p122-t735 pages=122 -->
 (du point de vue du citoyen)
@@ -9597,10 +9582,7 @@ Cette action intègre les crédits destinés au financement des dépenses de tra
 
 L’activité du ministère de l’éducation nationale (MEN) est ponctuée par plusieurs grands rendez-vous durant l’année scolaire, dont la réussite s’impose à l’ensemble des services du ministère comme une obligation de résultat compte tenu de leur importance. Il s’agit notamment de l’organisation de la rentrée scolaire et des épreuves d’examens ou de concours. Dans la mesure où le programme soutien de la politique de l’éducation nationale regroupe les fonctions « d’état major » tant au plan national qu’au plan local, il concourt directement à la réussite de ces grands rendez-vous. Le premier objectif est d’éviter des classes sans enseignant à la rentrée scolaire. Il induit donc un suivi renforcé du nombre de postes d’enseignants non pourvus à la rentrée scolaire, ainsi que de la durée moyenne des vacances de postes. Par ailleurs, dans un souci de plus grande efficience, un objectif de maîtrise du coût de la certification est également poursuivi.
 
-<!-- tableau id=p306-t368 pages=306 -->
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p306-t404 pages=306 -->
 (du point de vue de l’usager)

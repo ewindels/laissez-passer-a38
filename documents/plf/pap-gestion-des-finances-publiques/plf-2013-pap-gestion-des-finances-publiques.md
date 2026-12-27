@@ -910,10 +910,7 @@ Le principal dysfonctionnement qui peut affecter la chaîne de traitement des pe
 
 L'indicateur 7.1 « Pourcentage de demandes de départs en retraite urgents concédées, liquidées et mises en paiement dans un délai de deux mois » intègre, en sus des délais de traitement des dossiers reçus par le SRE, le temps nécessaire à la mise en paiement par les CGR. Le champ des dossiers concernés est celui des dossiers réellement urgents, c'est-à-dire ceux arrivés dans le mois précédant la date d'effet de la pension. Enfin, la durée de référence est de deux mois, en cohérence avec un objectif similaire du régime général.
 
-<!-- tableau id=p032-t672 pages=32 -->
-| INDICATEUR 7.1 : Pourcentage de demandes de départs en retraite urgents concédées, liquidées et mises en paiement dans un délai de deux mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.1 : Pourcentage de demandes de départs en retraite urgents concédées, liquidées et mises en paiement dans un délai de deux mois
 
 <!-- tableau id=p032-t708 pages=32 -->
 (du point de vue de l’usager)
@@ -9294,10 +9291,7 @@ L’indicateur global est calculé à partir de trois ratios « engagements réa
 
 - les politiques prioritaires de GRH (conditions de recrutement et d’emploi des agents non titulaires, promotion de l’égalité, conditions de travail et environnement professionnel.
 
-<!-- tableau id=p258-t378 pages=258 -->
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
 (du point de vue du contribuable)
 

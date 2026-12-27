@@ -567,17 +567,13 @@ Dans l’optique de regrouper ses services sur les deux implantations parisienne
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
 
-|  |
-| --- |
-| OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative |
-| INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « BOAMP.fr » | visites | 3 689 637 | 3 552 177 | 4 200 000 | 3 400 000 | 3 246 778 | 4 600 000 |
@@ -653,16 +649,11 @@ Le site fait également l’objet d’une amélioration continue sur les aspects
 
 ### Optimiser la production et la diffusion des données
 
-<!-- tableau id=p026-t530 pages=26 -->
-Optimiser la production et la diffusion des données
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p026-t610 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de la visite sur le site Légifrance | € | 0,16 | ND | 0,15 | SO | ND | 0,15 |
@@ -1295,16 +1286,11 @@ Cet indicateur augmente en 2016 par rapport à 2015 du fait de la reconnaissance
 
 ### Rationaliser l’occupation du parc immobilier
 
-<!-- tableau id=p047-t152 pages=47 -->
-Rationaliser l’occupation du parc immobilier
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p047-t232 pages=47 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / poste de travail | m²/poste | 11,29 | 11,14 | 11,74 | 11,83 | 11,5 | 12,45 |

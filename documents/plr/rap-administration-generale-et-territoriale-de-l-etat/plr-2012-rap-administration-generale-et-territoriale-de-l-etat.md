@@ -451,12 +451,7 @@ Le dépassement de l’objectif démontre la forte implication de l’ensemble d
 
 ### OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité nationale
 
-<!-- tableau id=p018-t232 pages=18 -->
-OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité nationale
-
-| INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p018-t268 pages=18 -->
 (du point de vue du citoyen)
@@ -474,10 +469,7 @@ Mode de calcul : nombre de communes du département soumises à l'obligation de 
 
 Commentaires : L'adoption d'un PCS est formalisée par un arrêté du maire. Le taux d'élaboration dépend néanmoins très souvent de l'accompagnement proposé par les services préfectoraux qui sensibilisent les maires à l'adoption du PCS, apportent un appui méthodologique et veillent à la cohérence du plan avec le dispositif ORSEC départemental.
 
-<!-- tableau id=p018-t475 pages=18 -->
-| INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p018-t511 pages=18 -->
 (du point de vue du citoyen)

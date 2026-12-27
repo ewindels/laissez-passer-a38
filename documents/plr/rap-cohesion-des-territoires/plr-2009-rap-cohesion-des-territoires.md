@@ -838,17 +838,13 @@ ACTION n° 04 : Rapatriés
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d’accueil et d’information
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’accès aux droits des publics les plus défavorisés par un meilleur accès aux dispositifs d’accueil et d’information |
-| INDICATEUR 1.1 : Taux d’aires d’accueil des gens du voyage dotées d’un dispositif d’accompagnement ou de suivi social et de santé |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux d’aires d’accueil des gens du voyage dotées d’un dispositif d’accompagnement ou de suivi social et de santé
 
 <!-- tableau id=p035-t286 pages=35 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’aires d’accueil des gens du voyage dotées d’un dispositif d’accompagnement ou de suivi social et de santé | % | nd (nouvel indicateur) | 51,9 | 35 | 35 | 50,7 | 38 |
@@ -939,10 +935,7 @@ Sous-indicateur 1 Source des données : DGCS/DRJSCS/DDJSCS. Enquête annuelle à
 <!-- p. 38 -->
 <!-- entete-page: 38 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
-<!-- tableau id=p038-t124 pages=38 -->
-| INDICATEUR 2.4 : Proportion du public accueilli en maison relais qui relève du public cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.4 : Proportion du public accueilli en maison relais qui relève du public cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans)
 
 <!-- tableau id=p038-t166 pages=38 -->
 (du point de vue du contribuable)
@@ -2382,17 +2375,13 @@ ACTION n° 04 : Rénovation urbaine et amélioration du cadre de vie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p087-t274 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 36,5 | 40,2 |  | - | - | - |
@@ -2627,10 +2616,7 @@ Source des données : ANRU Mode de calcul :
 
 - dénominateur : nombre total de logements engagés au titre de la reconstitution de l'offre de 2004 au 31/12 de chaque année. Modalités d’interprétation : au 31/12/2007, 70 % des logements engagés au titre de la reconstitution de l'offre sont financés par un PLUS-CD.
 
-<!-- tableau id=p092-t531 pages=92 -->
-| INDICATEUR 5.3 : Différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 5.3 : Différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
 
 <!-- tableau id=p092-t573 pages=92 -->
 (du point de vue de l’usager)
@@ -4153,17 +4139,13 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p139-t127 pages=139 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p139-t274 pages=139 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires de minima sociaux : | % | 21,1 | 21,1 | 21,1 | 21,7 | 21,7 | 21,1 |
@@ -5207,17 +5189,13 @@ ACTION n° 06 : Délégués du préfet dans les quartiers
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p171-t127 pages=171 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 : Fluidité du parc de logements sociaux |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
 <!-- tableau id=p171-t274 pages=171 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |  |  |  |  |  |  |  |

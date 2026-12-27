@@ -6945,10 +6945,7 @@ Le rajeunissement global de la population scolaire des collèges et, en particul
 
 - celui d’un collège qui soit un lieu de différenciation pédagogique et fasse la place à des actions de soutien pour les élèves les plus fragiles. Si de telles actions sont d’ores et déjà en place (accompagnement personnalisé en 6e ; programme personnalisés de réussite éducative (PPRE) ; « PPRE passerelles » et stages de remise à niveau facilitant l’entrée au collège des élèves les plus fragiles), elles bénéficieront des nouvelles marges de manœuvre laissées aux collèges dans la gestion de leur dotation et, dans les établissements comptant une forte proportion d’élèves en difficultés, de moyens supplémentaires. C’est sur la base de ces éléments que la cible de 82 % fixée pour 2015 a été confirmée et la prévision 2014 établie à 81,5 %.
 
-<!-- tableau id=p202-t504 pages=202 -->
-| INDICATEUR 2.3 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 (du point de vue du citoyen)
 
@@ -9400,13 +9397,11 @@ L’écart récurrent observé entre l’administration centrale et les services
 
 - une répartition des dépenses de renouvellement du parc informatique sur un nombre de postes bureautiques moindre en administration centrale. Le poids des charges fixes ou d’investissement est plus élevé sur le ratio pour l’administration centrale.
 
-<!-- tableau id=p267-t583 pages=267 -->
-| INDICATEUR 3.3 : Efficience de la gestion immobilière |
-| --- |
-| (du point de vue du contribuable) indicateur transversal |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
 <!-- tableau id=p267-t613 pages=267 -->
+(du point de vue du contribuable) indicateur transversal
+
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface : ratio SUB/SHON | % | 82 | 80 | 80 | 79 | 79 | > 82 |

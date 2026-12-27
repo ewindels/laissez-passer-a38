@@ -469,17 +469,13 @@ En outre, des dépenses d’investissement en vue de l’harmonisation des syst�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la prise en charge des demandeurs d'asile
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la prise en charge des demandeurs d'asile |
-| INDICATEUR 1.1 – Part des demandeurs d'asile hébergés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p021-t274 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile hébergés | % | 48 | 48 | 63 | 51 | 52 | 86 |
@@ -2014,17 +2010,13 @@ Ces mesures ont commencé à être mises en œuvre en 2018 et se sont poursuivie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t128 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR    mission 1.1 – Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p059-t290 pages=59 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte du niveau A1 | % | 62 | 68,3 | 75 | 75 | 73,8 | 75 |

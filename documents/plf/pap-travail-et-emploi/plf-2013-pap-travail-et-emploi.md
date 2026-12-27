@@ -2750,10 +2750,7 @@ Précisions méthodologiques
 
 Source des données : Les données de base constituant l’indicateur sont disponibles dans l’application SI AME, qui introduit la distinction « bénéficiaires directs et indirects ». Mode de calcul : Il s’agit de comptabiliser le nombre de : Bénéficiaires directs : nombre d’entreprises engagées dans une démarche d’anticipation, que celle-ci relève d’une action de développement des emplois et des compétences ou d’un appui conseil à la GPEC et nombre de salariés bénéficiant d’actions individuelles ou collectives. Bénéficiaires indirects : les entreprises dont la branche bénéficie d’un contrat d’études prospectives (CEP) ou d’un appui technique, les salariés pour lesquels l’entreprise bénéficie d’actions d’accompagnement en ressources humaines et l’ensemble des salariés dont la branche bénéficie d’un CEP ou d’un appui technique. Explication des valeurs cibles : Le périmètre de l’indicateur couvre l’ensemble des accords cadres conclus avec les branches professionnelles (entreprises et salariés entrant dans la démarche de développement de l’emploi et des compétences couvert par l’accord cadre). La projection 2015 est le résultat de la prolongation d’accords cadres pluriannuels, de la mise en place de quelques contrats d’études prospectives, et de  la signature d’accords cadres avec quelques branches au niveau national. S’agissant d’un indicateur nouveau, les PAP précédents n’ont pas mentionné le nombre d’entreprises. La prévision 2013 relative au nombre de bénéficiaires indirects (dont salariés) traduit une action prioritaire de l’État visant à la signature d’accords nationaux sur des filières stratégiques.
 
-<!-- tableau id=p080-t655 pages=80 -->
-| INDICATEUR 2.2 : Part des salariés bénéficiaires directs des actions de développement de l’emploi et des compétences (ADEC) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des salariés bénéficiaires directs des actions de développement de l’emploi et des compétences (ADEC)
 
 <!-- tableau id=p080-t692 pages=80 -->
 (du point de vue du contribuable)
@@ -4349,10 +4346,7 @@ Les questions de conditions de travail et de santé au travail seront, elles aus
 
 Cet objectif est transversal à l’ensemble du programme. Pour contribuer à l’atteinte des objectifs d’efficacité socio-économique du programme, les services d’inspection du travail doivent inscrire leurs interventions dans les entreprises sur les priorités définies par la politique du travail. Sur la totalité des contrôles opérés par l’inspection du travail, 50 % doivent être des contrôles programmés se répartissant de la manière suivante : - 35 % de contrôles sur cinq priorités nationales ; - 15 % déterminés par l’échelon régional, compte tenu des spécificités de chaque région. Les 50 % de contrôles restants relèvent des choix locaux des inspecteurs et contrôleurs du travail, notamment au regard des demandes émanant localement des salariés ou des institutions représentatives du personnel (IRP) ou  de la survenue d’accidents de travail ou de conflits collectifs. L’indicateur de synthèse qui en résulte a pour objet de mesurer la prise en compte dans l’activité de l’inspection du travail des priorités du programme : santé et sécurité au travail, droits fondamentaux du salarié, représentation du personnel et lutte contre le travail illégal.
 
-<!-- tableau id=p126-t419 pages=126 -->
-| INDICATEUR 1.1 : Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p126-t456 pages=126 -->
 (du point de vue du contribuable)
@@ -4520,10 +4514,7 @@ Précisions méthodologiques
 
 Le sous-indicateur relatif au délai moyen d’extension par l’administration du travail des accords de branche mesure la qualité du processus d’extension des textes conventionnels par l’administration centrale sous l’angle du délai. Correspondant à l’ancien indicateur 4.2, ce sous-indicateur porte dorénavant sur l’ensemble des accords examinés par les partenaires sociaux, tant en procédure dite « normale » qu’en procédure dite « accélérée », dans le cadre de la sous-commission « conventions et accords » de la commission nationale de la négociation collective. L’objectif est en effet d’apprécier le délai moyen constaté sur l’ensemble des procédures d’extension relevant de la compétence du ministère en charge du travail. La procédure accélérée est prévue par l'article R. 2261-5 du code du travail et vise exclusivement les accords salariaux. Elle permet une consultation dématérialisée des partenaires sociaux, qui est plus rapide que la consultation physique. La procédure normale, visant les accords autres que salariaux, est prévue par les articles L. 2261-24 et suivants du code du travail. Cet indicateur est calculé sur la période comprise entre la demande d’extension, matérialisée par l’envoi d’un récépissé, et la date de signature de l’arrêté d’extension. Les accords donnant lieu à un refus d’extension sont exclus du calcul. L’évolution du périmètre de ce sous-indicateur a conduit à recalculer les réalisations 2010 et 2011, afin de favoriser la lisibilité de la prévision 2013 et de la cible 2015. La prévision actualisée 2012 ne marque aucune évolution par rapport à la prévision retenue lors de l’élaboration du PAP 2012 et correspond à la prévision du PAP 2012 recalculée en tenant compte de ce changement de périmètre. La cible 2015 s’inscrit dans une dynamique de baisse par rapport à cette prévision actualisée. Le sous-indicateur relatif à la part des accords de branche étendus en mois de six mois par l’administration du travail porte également sur les accords examinés par les partenaires sociaux, à la fois en procédure dite « normale », mais aussi en procédure dite « accélérée », dans le cadre de la sous-commission « conventions et accords » de la commission nationale de la négociation collective. La cible 2015, fixée à 85 %, n’a pas vocation à atteindre le niveau de 100 %. En effet, le délai de 6 mois prescrit règlementairement ne concerne que les accords salariaux alors que cet indicateur mesure le délai d’extension des accords quelle que soit leur nature. Cette cible de 85 % est équilibrée et répond à l’objectif d’étendre les accords dans un délai inférieur à 6 mois tout en conservant la possibilité de recourir à un délai plus long pour garantir la sécurité juridique d’accords particulièrement complexes. Source des données : DGT
 
-<!-- tableau id=p130-t578 pages=130 -->
-| INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC
 
 <!-- tableau id=p130-t615 pages=130 -->
 (du point de vue du citoyen)

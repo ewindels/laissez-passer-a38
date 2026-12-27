@@ -3794,17 +3794,13 @@ L’État accompagnera également des projets d’investissements structurants e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p110-t128 pages=110 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création |
-| Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p110-t340 pages=110 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la programmation de créations dans les fauteuils mis en vente | % | 44 | 45 | >42 | >42 | >43 | >45 |

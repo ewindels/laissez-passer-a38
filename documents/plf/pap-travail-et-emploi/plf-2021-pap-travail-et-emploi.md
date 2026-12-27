@@ -654,17 +654,13 @@ Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t128 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi |
-| L’objectif poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 – Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 – Nombre de retours à l'emploi
 
 <!-- tableau id=p026-t332 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nb | 4 262 527 | 4 320 090 | Non déterminé | 4 363 291 | Non déterminé | Non déterminé |

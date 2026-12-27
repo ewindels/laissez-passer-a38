@@ -664,17 +664,13 @@ En matière de migrations, la France a plaidé en faveur d’une réponse unie e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Construire l’Europe
 
-|  |
-| --- |
-| OBJECTIF N° 1 Construire l’Europe |
-| INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Encadrement UE | % | 11 | 9,9 | 11 | S.O. | 11 | 11 |
@@ -743,16 +739,11 @@ En 2016, les événements suivant ont demandé une attention et/ou une action pa
 
 ### Renforcer la sécurité internationale et la sécurité des Français
 
-<!-- tableau id=p029-t518 pages=29 -->
-Renforcer la sécurité internationale et la sécurité des Français
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p029-t600 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de hauts responsables étrangers en activité, formés par la France (sous l'égide de la DCSD) | % | 42,5 | 42,2 | 42,9 | 43,1 | 43 | 43,8 |
@@ -865,16 +856,11 @@ En 2016, la direction des affaires stratégiques, de sécurité et du désarmeme
 
 ### Promouvoir le multilatéralisme
 
-<!-- tableau id=p032-t588 pages=32 -->
-Promouvoir le multilatéralisme
-
-|  |
-| --- |
-| INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p032-t668 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des mandats des opérations de maintien de la paix (OMP) | % | 31 | 27 | 20 | 20 | 25 | 25 |
@@ -930,16 +916,11 @@ En 2016, la direction NUOI a porté une attention particulière aux événements
 
 ### Assurer un service diplomatique efficient et de qualité
 
-<!-- tableau id=p034-t152 pages=34 -->
-Assurer un service diplomatique efficient et de qualité
-
-|  |
-| --- |
-| INDICATEUR 4.1 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p034-t232 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | % | 4,21 | 4,33 | 4.41 | 4,27 | 4,22 | 6 |
@@ -3547,17 +3528,13 @@ S'agissant enfin du réseau culturel et des opérateurs, l’année 2016 a été
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t127 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde |
-| INDICATEUR 1.1 Diffusion de la langue française |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diffusion de la langue française
 
 <!-- tableau id=p097-t308 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Nombre d’élèves inscrits dans un cursus bilingue au sein d’un établissement Label FrancEducation | Nombre | 19 289 | 28 617 | 37 500 | 28 600 | 65 000 | 42 500 |
@@ -3640,16 +3617,11 @@ Afin d’optimiser le positionnement et le développement des certifications sel
 
 ### Renforcer le développement international
 
-<!-- tableau id=p099-t418 pages=99 -->
-Renforcer le développement international
-
-|  |
-| --- |
-| INDICATEUR 2.1 Appui au commerce extérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Appui au commerce extérieur
 
 <!-- tableau id=p099-t498 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Solde du commerce extérieur hors énergie | milliards d'euros | - 20,8 | - 23,2 | x | -21 | -34,5 | - |
@@ -3745,16 +3717,11 @@ L’ensemble de ces chiffres prouve la forte capacité de résilience de la dest
 
 ### Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p102-t484 pages=102 -->
-Améliorer le pilotage et l'efficience dans la gestion des crédits
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p102-t566 pages=102 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 194 | 191 | 198 | 191 | 161 | 205,7 |
@@ -6484,17 +6451,13 @@ La tendance – déjà constatée les années précédentes – d’accroissemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p164-t127 pages=164 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p164-t308 pages=164 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 11,5 | 11,5 | 11 | 11,5 | 11,5 | 10 |

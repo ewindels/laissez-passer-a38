@@ -264,17 +264,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p014-t127 pages=14 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p014-t290 pages=14 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 8,83 | 8.8 | 9,2 | 10,1 | 9,2 | 15,4 |
@@ -348,16 +344,11 @@ Pour 2019, la prévision est établie sur la base des travaux de projection de l
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p016-t152 pages=16 -->
-Améliorer la qualité et la régularité des services nationaux de transport conventionnés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p016-t233 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 87,9 | 87.1 | 89 | 84 | 89 | 90 |
@@ -667,17 +658,13 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant |
-| INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p027-t290 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au matériel roulant rapportée aux véhicules-kilomètres | € / véhicules-km | 3,69 | 3.41 | 3 | 3,6 | 3,4 | 4,1 |

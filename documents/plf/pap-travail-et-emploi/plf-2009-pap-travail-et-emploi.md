@@ -905,11 +905,7 @@ Précisions méthodologiques : Les données de réalisation de l’année n sont
 
 Précisions méthodologiques : Ratio entre le total des bénéficiaires de l’obligation d’emploi placés dans l’année par la nouvelle institution, les CAP emploi et le nombre de bénéficiaires de l’obligation d’emploi inscrits à la nouvelle institution à la fin de l’année précédente. Source des données : CAP emploi et nouvelle institution
 
-<!-- tableau id=p037-t672 pages=37 -->
-| INDICATEUR 3.7 : Part des jeunes non qualifiés (niveaux VI et V bis et V sans diplôme) et des jeunes |
-| --- |
-| résidant en ZUS dans le total des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie) |
-<!-- /tableau -->
+### INDICATEUR 3.7 : Part des jeunes non qualifiés (niveaux VI et V bis et V sans diplôme) et des jeunes résidant en ZUS dans le total des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie)
 
 <!-- tableau id=p037-t727 pages=37 -->
 (du point de vue du contribuable)
@@ -3270,17 +3266,15 @@ Les dispositifs mis en œuvre dans le cadre de cette action visent à réduire l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p103-t127 pages=103 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle (objectif transversal)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle (objectif transversal) |
-| La masse financière contrôlable s’élève à environ 25 milliards d'euros annuellement. Le contrôle est réalisé par des inspecteurs et contrôleurs du travail assermentés. La crédibilité du contrôle des fonds de la formation professionnelle nécessite de pouvoir réaliser le contrôle d’une part significative des fonds à contrôler. INDICATEUR 1.1 : Part de la masse financière contrôlée sur la masse contrôlable |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+La masse financière contrôlable s’élève à environ 25 milliards d'euros annuellement. Le contrôle est réalisé par des inspecteurs et contrôleurs du travail assermentés. La crédibilité du contrôle des fonds de la formation professionnelle nécessite de pouvoir réaliser le contrôle d’une part significative des fonds à contrôler.
+
+### INDICATEUR 1.1 : Part de la masse financière contrôlée sur la masse contrôlable
 
 <!-- tableau id=p103-t312 pages=103 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la masse financière contrôlée sur la masse contrôlable | % | 2,12 | 2,50 | 3,20 | 3,10 | 3,20 | 3,40 |
@@ -3467,10 +3461,7 @@ En 2007, le secteur des hôtels, cafés et restaurants a connu une forte croissa
 
 Ce développement de l’emploi s’est produit en dépit de l’augmentation importante des coûts supportés par les employeurs du fait des contreparties négociées par la profession en échange des aides à l’emploi : dès l’année 2005, par accord collectif du 13 juillet avec la suppression du SMIC hôtelier, l’octroi de 6 jours de congés supplémentaires et la participation à un régime de prévoyance, puis, par convention collective du 5 février 2007, avec l’adoption d’une nouvelle grille salariale. Pour l’année 2008, le plafonnement de l’aide à 30 salariés en équivalents temps plein par entreprise et par mois, rendu nécessaire par la réglementation européenne sur les aides d’Etat (aide de minimis), ne concernera qu’au plus 2% des entreprises qui emploient près de 30% des salariés du secteur.
 
-<!-- tableau id=p109-t261 pages=109 -->
-| INDICATEUR 5.1 : Taux de croissance comparé de l’emploi dans le secteur HCR et dans le secteur tertiaire marchand |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Taux de croissance comparé de l’emploi dans le secteur HCR et dans le secteur tertiaire marchand
 
 <!-- tableau id=p109-t303 pages=109 -->
 (du point de vue du citoyen)
@@ -3506,10 +3497,7 @@ Source de données : ANSP, données traitées par le BIPE
 
 La nouvelle aide à la création d’entreprise est destinée à remplacer les dispositifs EDEN et chèques conseil. Ce nouveau dispositif consiste pour l’Etat à financer un accompagnement renforcé des chômeurs créateurs d’entreprises. Il doit concerner 20 000 créateurs par an pendant 4 ans (2009 – 2012). Chaque cursus sera en moyenne doté de 2000 €. Parallèlement les créateurs d’entreprise pourront bénéficier de prêts à taux zéro de la part de la CDC (100 M€/an pendant 4 ans). Les créateurs d’entreprises seront aidés dans leurs démarches par des opérateurs (au maximum 500) labellisés par l’Etat. Ces opérateurs réaliseront au profit des créateurs diverses prestations (étude de marché, stage, tableau de bord, coaching…).
 
-<!-- tableau id=p110-t342 pages=110 -->
-| INDICATEUR 6.1 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées.
 
 <!-- tableau id=p110-t385 pages=110 -->
 (du point de vue du citoyen)
@@ -5359,10 +5347,7 @@ Précisions méthodologiques : Trois secteurs particulièrement accidentogènes 
 
 - industrie du bois, ameublement, papier carton, textiles, vêtement. La mesure de l’indice de fréquence des accidents du travail dans ces secteurs à risques devra être comparée à l’indice de fréquence des accidents du travail de l’ensemble des secteurs pour constituer un indicateur objectif. En raison du temps du traitement des informations par les services de la CNAM sur ce champ d’investigation les résultats ne peuvent être communiqués que pour l’année n-2. Sources des données : CNAM / DARES
 
-<!-- tableau id=p163-t427 pages=163 -->
-| INDICATEUR 2.2 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme
 
 <!-- tableau id=p163-t469 pages=163 -->
 (du point de vue du contribuable)
@@ -5375,10 +5360,7 @@ Précisions méthodologiques : Trois secteurs particulièrement accidentogènes 
 
 Précisions méthodologiques : Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensemble du réseau ANACT/ARACT consacrée à chaque thématique, au regard du temps opérationnel total. A partir de 2010, les indicateurs et les cibles seront déterminés au regard du nouveau contrat de progrès, en cours de négociation, qui sera signé fin 2008 avec l’ANACT. Sources des données : DGT / ANACT
 
-<!-- tableau id=p163-t633 pages=163 -->
-| INDICATEUR 2.3 : Nombre de substances chimiques évaluées par l’AFSSET dans le cadre des procédures d’élaboration des valeurs limites d’exposition professionnelle (VLEP) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Nombre de substances chimiques évaluées par l’AFSSET dans le cadre des procédures d’élaboration des valeurs limites d’exposition professionnelle (VLEP)
 
 <!-- tableau id=p163-t676 pages=163 -->
 (du point de vue du citoyen)

@@ -271,17 +271,13 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p015-t127 pages=15 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p015-t320 pages=15 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS | % | 88,9 | 89,93 | 80 | 80 | 88,34 | 80 |
@@ -1233,17 +1229,13 @@ Enfin, la dépense de l’action 04 s'inscrit en augmentation entre 2017 et 2018
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible |
-| INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p043-t320 pages=43 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux | % | 98,1 | 98,19 | 96,0 | 95,5 | 97,1 | 95,5 |

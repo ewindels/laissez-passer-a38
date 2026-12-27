@@ -426,17 +426,13 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t127 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer l'innovation pédagogique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer l'innovation pédagogique |
-| INDICATEUR 1.1 Evolution des connaissances sur l'impact du numérique éducatif |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Evolution des connaissances sur l'impact du numérique éducatif
 
 <!-- tableau id=p019-t308 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution annuelle du nombre d'articles publiés dans revue à comité de lecture sur la thématique du numérique éducatif en France | % | sans objet | sans objet | \+3 | sans objet | sans objet | \+10 |
@@ -480,16 +476,11 @@ Selon le guide statistique « Repères et références statistiques » (RERS) 20
 
 ### Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
-<!-- tableau id=p020-t321 pages=20 -->
-Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution des établissements d'enseignement supérieur français dans les classements internationaux par rapport à l'Allemagne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution des établissements d'enseignement supérieur français dans les classements internationaux par rapport à l'Allemagne
 
 <!-- tableau id=p020-t414 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'écart entre le nombre d'établissements français et allemand apparaissant dans le top 100 des principaux classements internationaux | Nombre | sans objet | 3,25 | inférieur à 2,4 | sans objet | 2,25 | inférieur à 1 |
@@ -533,16 +524,11 @@ S’agissant de l’indicateur 2.2., le nombre de publications soutenues par le 
 
 ### Ouvrir les établissements à de nouveaux modes de gestion
 
-<!-- tableau id=p021-t394 pages=21 -->
-Ouvrir les établissements à de nouveaux modes de gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p021-t475 pages=21 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des cofinancements dans le financement total | % | 27,8 | 31,8 | 30 | 35,8 | 35 | 50 |
@@ -1213,17 +1199,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t127 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faciliter l'appropriation de l'innovation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faciliter l'appropriation de l'innovation |
-| INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA
 
 <!-- tableau id=p042-t308 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des brevets déposés par les entreprises soutenues par le PIA dans l'ensemble des brevets déposés par les entreprises en France | % | sans objet | sans objet | 4,2 | sans objet | 4,1 | 4,8 |
@@ -1287,16 +1269,11 @@ De même, s’agissant de l’indicateur 1.3. (évolution de la valeur ajoutée 
 
 ### Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-<!-- tableau id=p043-t644 pages=43 -->
-Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Progression de l'investissement privé dans les investissements "verts" des entreprises soutenues |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Progression de l'investissement privé dans les investissements "verts" des entreprises soutenues
 
 <!-- tableau id=p043-t725 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution annuelle du ratio relatif au montant de l'investissement privé dans le montant des investissements "verts" des entreprises soutenues | % | sans objet | sans objet | 8 | sans objet | sans objet | 10 |
@@ -1925,17 +1902,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p063-t127 pages=63 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 Taux de pérennité des entreprises soutenues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p063-t308 pages=63 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de pérennité à 3 ans des entreprises soutenues et le taux de pérennité à 3 ans des entreprises créées en France | % | SO | 28,7 | supérieur ou égal à 10 | 22,4 | 29 | supérieur ou égal à 15 |
@@ -2013,16 +1986,11 @@ Indicateur 1.4 : selon la publication « l’innovation dans les entreprises en 
 
 ### Soutenir la modernisation des entreprises françaises
 
-<!-- tableau id=p065-t152 pages=65 -->
-Soutenir la modernisation des entreprises françaises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises
 
 <!-- tableau id=p065-t245 pages=65 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises recensées comme "numérisées" dans le total des entreprises françaises | % | sans objet | sans objet | \+15 | sans objet | sans objet | \+25 |

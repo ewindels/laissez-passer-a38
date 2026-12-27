@@ -659,17 +659,13 @@ ACTION n° 06 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de jugement |
-| INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock.
 
 <!-- tableau id=p025-t262 pages=25 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d’Etat. | année | 1 an et 5 jours | 9 mois et 19 jours | 1 an | 11 mois | 10 mois | 1 an |
@@ -1634,17 +1630,13 @@ ACTION n° 01 : Conseil économique et social
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation |
-| INDICATEUR 1.1 : Avis rendus au gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Avis rendus au gouvernement
 
 <!-- tableau id=p059-t274 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’avis produits sur saisine gouvernementale | Nombre | 6 | 5 |  |  | 4 |  |
@@ -2247,17 +2239,13 @@ ACTION n° 04 : Soutien aux activités des juridictions financières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p078-t127 pages=78 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics |
-| INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
 
 <!-- tableau id=p078-t262 pages=78 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etat* | % | ND | 10,1 | 18 | 15 | 19,3 | 15 à 25 |

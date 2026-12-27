@@ -4749,10 +4749,7 @@ Cet indicateur est désormais intégré dans les tableaux de bord des directions
 
 Source des données : GAME et relevés hebdomadaires des activités avec accompagnement éducatif (enseignement, activités socio-éducatives, éducation à la santé…) effectivement suivies par les mineurs détenus au sein des quartiers mineurs et des EPM. Mode de calcul : ratio entre le total des heures effectivement suivies par les mineurs détenus et le nombre total de mineurs détenus sur la période considérée. Les relevés sont hebdomadaires et c’est aussi la durée qui paraît la plus significative. C’est la moyenne sur l’année qui est calculée.
 
-<!-- tableau id=p157-t172 pages=157 -->
-| INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation
 
 <!-- tableau id=p157-t208 pages=157 -->
 (du point de vue de l’usager)

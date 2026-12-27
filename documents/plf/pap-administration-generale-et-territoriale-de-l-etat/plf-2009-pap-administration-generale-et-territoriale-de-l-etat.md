@@ -626,10 +626,7 @@ Précisions méthodologiques : Sources des données : Préfectures / SDAT. Mode 
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur mesure le respect du programme de visites périodiques établi pour l’année pour les établissements recevant du public (ERP) soumis à obligation de contrôle. Les ERP soumis à obligation de contrôle sont les ERP de 1ère, 2ème, 3ème et 4ème catégories ainsi que les locaux à sommeil de 5ème catégorie. Sont comptabilisés au numérateur les établissements recevant du public (ERP) soumis à obligation de contrôle ayant fait l’objet d’une visite périodique au cours de l’année (hors visites inopinées, d’ouverture, de réception de travaux et de visites de chantier) et au dénominateur les ERP soumis à obligation de contrôle qui auraient dû faire l’objet d’une telle visite au cours de l’année. Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement. Les ERP de 1ère catégorie font l’objet d’une attention particulière : le nombre total de ces établissements visités en 2007 s’élève à environ 3 000 (hors Paris et Hauts-Commissariats). * Les chiffres communiqués ne prennent pas en compte les collectivités d’outre mer intégrées au programme en 2008, ainsi que Paris car la sécurité préventive contre les risques d’incendie et de panique dans les établissements recevant du public relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale.
 
-<!-- tableau id=p028-t512 pages=28 -->
-| INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 <!-- tableau id=p028-t554 pages=28 -->
 (du point de vue du citoyen)
@@ -735,10 +732,7 @@ En vertu de l’article 72 de la Constitution, « le représentant de l’Etat, 
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Mode de calcul : L’indicateur est fondé sur le nombre d’actes reçus l’année précédente. Le taux national et la valeur-cible sont déterminés après agrégation des réponses des préfectures. Le résultat national de cet indicateur est en effet, la moyenne des résultats départementaux. Sont comptabilisés les actes relevant des 3 domaines (intercommunalité, commande publique, urbanisme et l’environnement) auxquels peuvent d’adjoindre ceux relevant d’une priorité définie localement par le préfet dans le cadre de sa stratégie de contrôle. Ces actes proviennent des communes et de leurs établissements publics, des établissements publics de coopération intercommunale (EPCI), des départements et régions et de leurs établissements publics Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Cet indicateur, renseigné annuellement jusqu’en 2006 puis trimestriellement à partir de 2007, ne concerne que le contrôle de légalité « stricto sensu » exercé par le préfet (et pas le contrôle budgétaire).
 
-<!-- tableau id=p031-t482 pages=31 -->
-| INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture (actes budgétaires exclus) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture (actes budgétaires exclus)
 
 <!-- tableau id=p031-t524 pages=31 -->
 (du point de vue du citoyen)
@@ -3546,17 +3540,15 @@ L’action 6 « Conseil juridique et traitement du contentieux », mise en œuvr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p117-t127 pages=117 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer |
-| Cet objectif est rattaché à l’action « État-major ». Il reconnaît le rôle stratégique du ministère pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'État outre-mer. L’indicateur de performance associé mesure la qualité et la réactivité du ministère en matière juridique au regard notamment de sa vocation interministérielle. INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Cet objectif est rattaché à l’action « État-major ». Il reconnaît le rôle stratégique du ministère pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'État outre-mer. L’indicateur de performance associé mesure la qualité et la réactivité du ministère en matière juridique au regard notamment de sa vocation interministérielle.
+
+#### INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais
 
 <!-- tableau id=p117-t324 pages=117 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de textes d’application des lois publiés dans les délais. | % | 69 | 66 | 85 | 75 | 85 | 100 |

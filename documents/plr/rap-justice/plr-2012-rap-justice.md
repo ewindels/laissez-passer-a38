@@ -987,10 +987,7 @@ Pour le dénominateur, les données sont issues de l’infocentre ressources hum
 
 Pour le numérateur, les affaires poursuivables correspondent aux procès-verbaux et aux plaintes traités par les parquets des juridictions du premier degré au cours de l’année (qui peuvent concerner aussi bien des procès-verbaux reçus dans l’année que des affaires antérieures), déduction faite du volume d’affaires pour lesquelles aucune autre décision qu’un classement ne peut être envisagée (infraction mal caractérisée, charges insuffisantes, défaut d’élucidation, action publique éteinte).
 
-<!-- tableau id=p029-t520 pages=29 -->
-| INDICATEUR 2.5 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.5 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p029-t556 pages=29 -->
 (du point de vue du contribuable)
@@ -6412,12 +6409,7 @@ Pour ce faire, la DPJJ dispose de deux réseaux de services :
 
 ### OBJECTIF n° 1 : Optimiser la prise en charge des mineurs délinquants
 
-<!-- tableau id=p162-t232 pages=162 -->
-OBJECTIF n° 1 : Optimiser la prise en charge des mineurs délinquants
-
-| INDICATEUR 1.1 : Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p162-t268 pages=162 -->
 (du point de vue de l’usager)
@@ -6476,10 +6468,7 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 
 - Dénominateur : effectif total de la population de référence. Sources des données : Le panel des mineurs suivi en justice qui exploite les données des fichiers issus des applications informatiques utilisées par les tribunaux pour enfants (échantillon au 1/24ème). L’indicateur est tributaire des limites intrinsèques de cette source. Les mineurs « sortent » du panel à leur majorité. En conséquence, le délai d’un an « d’observation » après la fin de la dernière mesure exercée par la PJJ impose de réduire dans le panel l’observation aux jeunes qui ne dépassent pas 17 ans à cette date. Par ailleurs, la taille du panel, qui détermine la population de référence, est réduite ce qui limite la portée de l’indicateur.
 
-<!-- tableau id=p163-t463 pages=163 -->
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p163-t499 pages=163 -->
 (du point de vue de l’usager)
@@ -6513,12 +6502,9 @@ L’objectif fixé est de réaliser un audit de tous les établissements et serv
 
 Cet indicateur concerne les établissements et services mettant en œuvre les décisions judiciaires pour les seuls mineurs délinquants y compris les structures polyvalentes du secteur public.
 
-<!-- tableau id=p164-t227 pages=164 -->
 Source des données : Tableau de bord des 9 Directions interrégionales chargées des audits des établissements et services, du secteur public et du secteur associatif habilités par la justice.
 
-| INDICATEUR 1.6 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.6 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre
 
 <!-- tableau id=p164-t263 pages=164 -->
 (du point de vue du citoyen)

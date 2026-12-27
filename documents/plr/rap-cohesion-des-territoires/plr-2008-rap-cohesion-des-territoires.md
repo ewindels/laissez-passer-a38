@@ -534,17 +534,13 @@ ACTION n° 04 : Grands projets de ville - opérations de renouvellement urbain
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Maintenir l’offre de logements sociaux dans le cadre du PNRU
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maintenir l’offre de logements sociaux dans le cadre du PNRU |
-| INDICATEUR 1.1 : Taux de couverture des démolitions par des reconstructions |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p023-t262 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | taux de couverture des démolitions par des reconstructions en flux cumulé | % | 64 | 67 | 80 | 70 | 72 | 100 |
@@ -558,10 +554,7 @@ Sources des données : délégation interministérielle à la ville - agence nat
 
 L’écart constaté entre les démolitions et la reconstitution de l’offre diminue année après année : même si les prévisions du PAP 2008 ne sont pas atteintes, on observe une augmentation notable du taux de couverture. Il faut souligner que les opérations de reconstitution de l’offre sont particulièrement complexes, notamment du fait des manques de disponibilités foncières, qui imposent des contraintes majeures aux porteurs de projet et en raison du déficit frictionnel inévitable qui résulte des opérations programmant des reconstructions sur site après démolition. L’amélioration de cet indicateur montre que, malgré l’augmentation des coûts de construction, de plus en plus de projets arrivent à maturité. OBJECTIF n° 2 : Améliorer la qualité de l’habitat pour les habitants des quartiers concernés par le PNRU
 
-<!-- tableau id=p023-t628 pages=23 -->
-| INDICATEUR 2.1 : Différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
 
 <!-- tableau id=p023-t670 pages=23 -->
 (du point de vue de l’usager)
@@ -1621,17 +1614,13 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p054-t127 pages=54 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p054-t274 pages=54 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 30,3 | 30,3 | - |  |  | - |
@@ -1754,12 +1743,7 @@ La satisfaction des structures qui emploient des adultes-relais se maintient à 
 
 ### OBJECTIF n° 4 : Optimiser l’utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l’information
 
-<!-- tableau id=p058-t190 pages=58 -->
-OBJECTIF n° 4 : Optimiser l’utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l’information
-
-| INDICATEUR 4.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales)
 
 <!-- tableau id=p058-t233 pages=58 -->
 (du point de vue du contribuable)
@@ -2896,17 +2880,13 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t127 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p094-t274 pages=94 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires de minima sociaux : | % | 21 | 21,1 | 21,1 | 21,1 | 21,1 | 21,1 |
@@ -4002,17 +3982,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p127-t127 pages=127 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 : Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p127-t298 pages=127 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone tendue | % | 22,6 | 22,5 | 22,4 | 22,4 | 23,1 | 20 |
@@ -4024,10 +4000,7 @@ Commentaires techniques
 
 Les données permettant de renseigner cet indicateur sont issues du fichier « numéro unique d’enregistrement des demandes de logement social », instauré par la loi du 29 juillet 1998 relative à la lutte contre l’exclusion. L’indicateur 1-1 est calculé à partir de l’ancienneté des demandes enregistrées dans les bases départementales du numéro unique. Dans 91 départements, ces bases utilisent l’application nationale développée par la direction de l'habitat, de l'urbanisme et des paysages (DHUP), ce qui permet de calculer rapidement l’indicateur. Les neufs autres départements (Paris, ceux de la région Pays de Loire, Morbihan, Corrèze et Haute-Savoie) ont recours à des systèmes propres, ce qui implique un délai plus important pour la remontée des informations. Les résultats définitifs 2008 ne pourront être arrêtés qu’au cours du mois de juin 2009.
 
-<!-- tableau id=p127-t504 pages=127 -->
-| INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p127-t546 pages=127 -->
 (du point de vue du contribuable)
@@ -4087,11 +4060,7 @@ En ce qui concerne l’indicateur 1-1, il est nécessaire, en raison des conditi
 
 S’agissant de l’indicateur 1-3, l’exercice 2008 se caractérise par une baisse des dossiers « bailleurs institutionnels » en zone tendue, baisse qui explique l’altération des réalisations par rapport aux objectifs en zone A. Hors bailleurs institutionnels, la proportion de logements à loyers maîtrisés en zone tendue est stable et représente près de 50% de la production. L’effort de ciblage de la production dans  les secteurs tendus et moyennement tendus reste à poursuivre. En ce qui concerne l’indicateur 1-4, on constate la résistance au développement du dispositif de conventionnement en zone A pour des logements ne nécessitant pas de travaux, donc louables immédiatement. Le dispositif se révèle insuffisamment attractif pour des propriétaires qui peuvent assez facilement trouver un locataire sans avoir à accepter les contraintes de modération de loyer sur une durée de neuf ans qu’implique le conventionnement. En zone B, le dispositif reste stable et rencontre un grand intérêt chez les propriétaires puisque c’est dans ce secteur qu’ont été signées 53% des conventions sur des logements sans travaux à financer. OBJECTIF n° 2 : Mieux répartir les logements sociaux au sein des agglomérations
 
-<!-- tableau id=p129-t341 pages=129 -->
-| INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à |
-| --- |
-| l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
 <!-- tableau id=p129-t396 pages=129 -->
 (du point de vue du citoyen)

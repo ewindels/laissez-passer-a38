@@ -768,14 +768,9 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines (du point de vue du citoyen, de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines (du point de vue du citoyen, de l’usager et du contribuable) |
-| INDICATEUR 1.1 : Amélioration des procédures de protection |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Amélioration des procédures de protection
 
 <!-- tableau id=p029-t274 pages=29 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -3017,14 +3012,9 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création française (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création française (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État.
 
 <!-- tableau id=p098-t274 pages=98 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5177,14 +5167,9 @@ ACTION n° 07 : Fonctions soutien communes aux trois programmes
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p167-t127 pages=167 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme.
 
 <!-- tableau id=p167-t298 pages=167 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |

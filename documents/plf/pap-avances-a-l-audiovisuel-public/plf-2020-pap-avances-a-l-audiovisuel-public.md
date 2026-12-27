@@ -2036,17 +2036,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t138 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p067-t348 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les charges d'exploitation | % | 68,3 | 68,7 | ND | 69,0 | 69,7 | ND |
@@ -3326,17 +3322,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t138 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p105-t336 pages=105 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 68,8 | 67,6 | 67,3 | 67,8 | 66,9 | ND |

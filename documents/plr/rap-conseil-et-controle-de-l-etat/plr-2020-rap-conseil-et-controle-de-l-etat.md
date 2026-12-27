@@ -610,17 +610,13 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF 1 – Réduire les délais de jugement |
-| INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p022-t274 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | au Conseil d'État | année | 7 mois et 27 jours | 7 mois et 20 jours | 9 mois | 7 mois et 20 jours | 7 mois et 29 jours | 9 mois |
@@ -2029,17 +2025,13 @@ En ce qui concerne l’exécution budgétaire de l’année 2020, les impacts de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t128 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR    mission 1.1 – Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Production intellectuelle du CESE
 
 <!-- tableau id=p058-t286 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | Nb | 31 | 28 | 30 | 23 | 22 | 30 |
@@ -2977,17 +2969,13 @@ Concernant le volet performance du programme, la réalisation 2020 des quatorze 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t128 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Garantir la qualité des comptes publics
 
-|  |
-| --- |
-| OBJECTIF 1 – Garantir la qualité des comptes publics |
-| INDICATEUR 1.1 – Part contrôlée des comptes tenus par les comptables publics (en masse financière) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p082-t274 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 33 | 16 | 15-25 | 15-25 | 9 | 15-25 |
@@ -4586,17 +4574,13 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t128 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à la qualité de l'élaboration des projets de textes financiers
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à la qualité de l'élaboration des projets de textes financiers |
-| INDICATEUR 1.1 – Avis rendus dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Avis rendus dans les délais
 
 <!-- tableau id=p119-t274 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avis rendus dans les délais | % | 100 | 100 | 100 | 100 | 100 | 100 |

@@ -197,16 +197,13 @@ Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale e
 
 ### Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
-<!-- tableau id=p013-t324 pages=13 -->
-Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
+Programme 156 : Gestion fiscale et financière de l'État et du secteur public local
 
-|  |
-| --- |
-| Programme 156 : Gestion fiscale et financière de l'État et du secteur public local INDICATEUR 1.1 Efficacité de la lutte contre la fraude fiscale  [Programme 156] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Efficacité de la lutte contre la fraude fiscale  [Programme 156]
 
 <!-- tableau id=p013-t433 pages=13 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de recouvrement DGFiP en droits en pénalités sur créances de contrôle fiscal (CFE et CSP) prises en charge en N-1 | % | 65,69 | 67,22 | 65 | 65 | 65 | 65 |
@@ -287,16 +284,13 @@ Dans ces conditions, le cap fixé à l'horizon 2020 est maintenu et le niveau de
 
 ### Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
-<!-- tableau id=p015-t297 pages=15 -->
-Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
+Programme 302 : Facilitation et sécurisation des échanges
 
-|  |
-| --- |
-| Programme 302 : Facilitation et sécurisation des échanges INDICATEUR 2.1 Efficacité des contrôles douaniers et fiscaux  [Programme 302] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Efficacité des contrôles douaniers et fiscaux  [Programme 302]
 
 <!-- tableau id=p015-t406 pages=15 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contentieux fiscaux à enjeu | Nombre | 3 565 | 3384 | 3 500 | 3500 | 3700 | 4 000 |

@@ -540,17 +540,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t127 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières
 
-|  |
-| --- |
-| OBJECTIF N° 1 Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières |
-| INDICATEUR 1.1 mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles
 
 <!-- tableau id=p021-t320 pages=21 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles | % | 30,74 | 28,5 | 28,18 | 27,83 | 27.76 | 27,45 |
@@ -649,16 +645,11 @@ Quant à la préservation de l'environnement, les résultats des politiques publ
 
 ### Investir dans les territoires ruraux et les filières d'avenir
 
-<!-- tableau id=p024-t365 pages=24 -->
-Investir dans les territoires ruraux et les filières d'avenir
-
-|  |
-| --- |
-| INDICATEUR 2.1 Poids de l'installation aidée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Poids de l'installation aidée
 
 <!-- tableau id=p024-t446 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de l'installation aidée | % | 50,25 | 50,25 (provisoire) | 60 | 60 | 60 (provisoire) | 70 |
@@ -784,16 +775,11 @@ Les leviers d'action contribuant à la réussite des objectifs visés en forêt 
 
 ### Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques
 
-<!-- tableau id=p028-t152 pages=28 -->
-Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de gestion des aides PAC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de gestion des aides PAC
 
 <!-- tableau id=p028-t233 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de mise en oeuvre des aides du 1er pilier et des aides surfaces du 2nd pilier / montant des soutiens 1er pilier et aides surfaces 2nd pilier reçus. | % | 2,72 | ND | 3,1 | ND | ND | 2,8 |
@@ -819,16 +805,11 @@ Les réalisations n’ont pas pu être complétées du fait de difficultés d’
 
 ### Mieux contrôler les activités de pêche
 
-<!-- tableau id=p029-t152 pages=29 -->
-Mieux contrôler les activités de pêche
-
-|  |
-| --- |
-| INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p029-t233 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’inspections de navires de pêche en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -4810,17 +4791,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p123-t127 pages=123 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement |
-| INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p123-t308 pages=123 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de doses unités de pesticides vendues (plan Ecophyto) | Million | 93,9 | 94,2 | 77,4 | 83,4 | ND | 66,5 |
@@ -4895,16 +4872,11 @@ Compte tenu de l'attrait croissant du dispositif, le nombre de projets alimentai
 
 ### Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
-<!-- tableau id=p125-t152 pages=125 -->
-Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de l'activité de l'ANSES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de l'activité de l'ANSES
 
 <!-- tableau id=p125-t233 pages=125 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers d'autorisation de mise sur le marché traités par l'ANSES dans les délais réglementaires | % | 85 | 90 | 89 | 90 | 91 | 93 |
@@ -5008,16 +4980,11 @@ Le résultat 2018 de 25 % d'établissements non conformes est supérieur à la c
 
 ### S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
 
-<!-- tableau id=p127-t416 pages=127 -->
-S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Préparation à la gestion de risques sanitaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Préparation à la gestion de risques sanitaires
 
 <!-- tableau id=p127-t497 pages=127 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des exercices interministériels de préparation à la gestion de crises sanitaires | % | 61 | 84 | 20 (nouveau cycle) | 20 | 17 | 65 |
@@ -6938,17 +6905,13 @@ Une mutualisation de la gestion dans les domaines de l’informatique, de l’im
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p184-t127 pages=184 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère |
-| INDICATEUR 1.1 Taux d'utilisation des téléprocédures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'utilisation des téléprocédures
 
 <!-- tableau id=p184-t308 pages=184 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'utilisation des téléprocédures | % | 98 | 96,4 | 96 | 95 | 96 | 78 |
@@ -7086,16 +7049,11 @@ L’efficience de la gestion des ressources humaines est un objectif porté par 
 
 ### Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p188-t151 pages=188 -->
-Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Efficience de la fonction immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Efficience de la fonction immobilière
 
 <!-- tableau id=p188-t232 pages=188 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / Poste de travail | m²/poste de travail | 13,86 | 13,53 | 13,36 | 13,41 | 13,41 | 12 |

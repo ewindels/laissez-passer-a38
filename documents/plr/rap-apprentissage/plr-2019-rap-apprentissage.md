@@ -610,17 +610,13 @@ Le versement aux régions s’est élevé à 325 M€ au titre de l’exercice 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t128 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Accroître les effectifs d'apprentis
 
-|  |
-| --- |
-| OBJECTIF 1 Accroître les effectifs d'apprentis |
-| INDICATEUR 1.1 Effectif d'apprentis au 31 décembre de l'année considérée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effectif d'apprentis au 31 décembre de l'année considérée
 
 <!-- tableau id=p025-t272 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif d'apprentis au 31 décembre de l'année considérée | Nb | 421 700 | 437100 | 458000 |  | 491300 | Sans objet |

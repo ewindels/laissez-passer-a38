@@ -434,17 +434,13 @@ ACTION n° 01 : Radars
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 : Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 81,9 | 81,5 | 81 | 81 | 80,6 | 80 |
@@ -1372,17 +1368,13 @@ ACTION n° 01 : Fichier national du permis de conduire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t127 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire |
-| INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p049-t262 pages=49 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation du programme de modernisation du système informatique du FNPC | % |  | 10 | 40 |  | 10 | 100 |

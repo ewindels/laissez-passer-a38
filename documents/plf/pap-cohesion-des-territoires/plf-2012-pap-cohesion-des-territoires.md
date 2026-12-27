@@ -841,10 +841,7 @@ Précisions méthodologiques
 
 Le SIAO (service intégré d’accueil et d’orientation) est une organisation et une mise en réseau des acteurs et des moyens de la veille sociale. Il constitue le dispositif prévu à l’article L.345-2 du CASF. Dans ce cadre, il est chargé d’assurer la régulation des orientations vers l’offre d’hébergement et de logement (adapté ou de droit commun). Cet indicateur vise à mesurer la montée en puissance de l’activité des SIAO dans leur mission de régulation des orientations des personnes sans abri en demande de solution d’hébergement ou de logement. Source des données : Les données synthétisées pour la production de l’indicateur sont des données anonymisées. La collecte des informations est réalisée par la direction générale de la cohésion sociale. Elle s’appuie sur l’obligation faite aux SIAO de renseigner un certain nombre d’indicateurs fixés au niveau national. Mode de calcul Numérateur : Nombre de personnes hébergées ou logées, dont la demande d’hébergement ou de logement a été adressée au SIAO Dénominateur : Nombre total de personnes hébergées Le nombre de personnes hébergées suite à une orientation par le SIAO est renseigné par l’ensemble des SIAO. Le nombre total de personnes hébergées est collecté par l’ensemble des structures d’hébergement. Il faut considérer que l’unité de comptage est la personne.
 
-<!-- tableau id=p035-t459 pages=35 -->
-| INDICATEUR 1.3 : Proportion de places en maison relais par rapport au nombre de places d’hébergement (HI + HS + HU) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion de places en maison relais par rapport au nombre de places d’hébergement (HI + HS + HU)
 
 <!-- tableau id=p035-t495 pages=35 -->
 (du point de vue de l’usager)
@@ -893,10 +890,7 @@ L’écart type permet de calculer la dispersion des coûts moyens régionaux d�
 <!-- p. 37 -->
 <!-- entete-page: PLF 2012 Prévention de l’exclusion et insertion des personnes vulnérables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 37 -->
 
-<!-- tableau id=p037-t124 pages=37 -->
-| INDICATEUR 1.6 : Part des ménages hébergés grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.6 : Part des ménages hébergés grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois
 
 <!-- tableau id=p037-t160 pages=37 -->
 (du point de vue du contribuable)
@@ -3027,10 +3021,7 @@ Les valeurs renseignées en réalisation 2010 correspondent en réalité à une 
 
 Le contexte socio-économique (crise financière, différentiel de loyer avec le parc privé, vieillissement des occupants du parc social, etc.) ne permet pas une évolution aussi rapide que celle prévue initialement (9,9 % au lieu de 10,0 % prévue en 2010) du taux de mobilité. La prévision 2011 a donc été réactualisée en conséquence mais reste néanmoins ambitieuse. La prévision 2012 (sur le plan national) est confirmée ainsi que la cible 2013.
 
-<!-- tableau id=p107-t664 pages=107 -->
-| INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
 <!-- tableau id=p107-t700 pages=107 -->
 (du point de vue du contribuable)
@@ -3094,11 +3085,7 @@ L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solid
 
 Cet objectif doit en toute logique conduire l’État et, depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales, les collectivités locales (à qui la compétence logement a été déléguée), à mieux cibler les financements apportés aux opérations situées dans les communes « déficitaires » dans l’exercice de programmation des aides au logement social. Le bilan triennal de l’article 55 de la loi SRU réalisé en 2011 pour la période 2008-2011 est positif si l’on considère le nombre de logements sociaux locatifs financés dans les communes visées par la loi.
 
-<!-- tableau id=p109-t666 pages=109 -->
-| INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à |
-| --- |
-| l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
 <!-- tableau id=p109-t715 pages=109-110 -->
 (du point de vue du citoyen)

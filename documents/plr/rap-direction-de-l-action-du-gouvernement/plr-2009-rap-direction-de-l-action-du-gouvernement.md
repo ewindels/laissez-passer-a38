@@ -815,17 +815,13 @@ ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Publier, dans les meilleurs délais, les décrets d’application des lois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Publier, dans les meilleurs délais, les décrets d’application des lois |
-| INDICATEUR 1.1 : Taux d’exécution des lois promulguées depuis le début de la législature |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’exécution des lois promulguées depuis le début de la législature
 
 <!-- tableau id=p030-t262 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N effectivement publiés | % | - | 75,73 | - | - | 84,18 | - |
@@ -3786,17 +3782,13 @@ ACTION n° 07 : Sécurité et protection des libertés
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p117-t127 pages=117 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 : Nombre de réclamations traitées par an et par un ETP d’agent traitant de la HALDE |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de réclamations traitées par an et par un ETP d’agent traitant de la HALDE
 
 <!-- tableau id=p117-t262 pages=117 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de réclamations traitées par an et par un ETP d’agent traitant | Nbre | 176,4 | 152,7 | 163,3 | 155,1 | 214,9 | 196,1 |

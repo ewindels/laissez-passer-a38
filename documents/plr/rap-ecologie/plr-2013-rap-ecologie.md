@@ -3823,12 +3823,7 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 
 ### OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
 
-<!-- tableau id=p102-t232 pages=102 -->
-OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
-
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p102-t268 pages=102 -->
 (du point de vue du citoyen)

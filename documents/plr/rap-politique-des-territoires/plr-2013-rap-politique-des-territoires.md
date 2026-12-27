@@ -437,10 +437,7 @@ Commentaires techniques
 
 Source des données : Application « PAT » Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés à l’échéance de la réalisation du programme. Explications sur la construction : Rapport entre les emplois effectivement créés ou maintenus à la fin de la réalisation du programme (numérateur) et les créations ou les maintiens d’emplois prévus (dénominateur) dans les conventions d’attribution de la PAT (5 ans au plus après le début du programme). La méthode de calcul de cet indicateur a été modifiée dans le PAP 2011, la valeur de l’exercice 2011 a donc été corrigée. Lecture et pertinence : La PAT est un outil d’intervention géographiquement ciblé sur les zones les plus fragiles et dont l’attribution est conditionnée au maintien et à la création d’emplois et à la réalisation d’investissements. L’indicateur proposé permet de suivre l’effet induit de la PAT en faveur de l’emploi et de vérifier la pertinence des choix de la commission interministérielle d’aide à la localisation des activités (CIALA) au vu des résultats des décisions d’aide en termes d’emploi.
 
-<!-- tableau id=p022-t564 pages=22 -->
-| INDICATEUR 1.2 : Montants et taux de réalisation des investissements des entreprises bénéficiaires de la PAT |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Montants et taux de réalisation des investissements des entreprises bénéficiaires de la PAT
 
 <!-- tableau id=p022-t600 pages=22 -->
 (du point de vue de l’usager)
@@ -506,10 +503,7 @@ Source des données : Agence de services et de paiement (ASP)
 
 Explications sur la construction : Ce dispositif national visant à redynamiser les sites concernés par la restructuration des unités territoriales de défense a été mis en œuvre à partir de 2009. Numérateur : nombre d’emplois créés dans le cadre des CRSD et des PLR. Dénominateur : nombre d’emplois directs inscrits dans l’objectif de création (18 000 emplois en 2013). Sont pris en compte les emplois directs créés par chacune des actions des contrats de redynamisation des sites de défense (CRSD) et des plans locaux de restructuration (PLR). L’indicateur est mesuré pendant la durée du dispositif local (3-5 ans). Les préfectures assurent la collecte des données par l’intermédiaire des maîtres d’ouvrage ou par les entreprises puis les saisissent dans le logiciel PRESAGE pour chacune des actions des dispositifs locaux. L’infocentre de PRESAGE permet l’agrégation des données concernant chacune des actions. Lecture et pertinence : Les rapports de l’infocentre de PRESAGE permettent une présentation des données totalisées au niveau national mais aussi par CRSD, par PLR, par région et  par type d’actions. Cependant, le recueil des informations par voie déclarative peut être sujet à erreur. De plus, il peut y avoir des confusions entre les notions d’emplois directs, indirects, induits et maintenus.
 
-<!-- tableau id=p025-t298 pages=25 -->
-| INDICATEUR 2.2 : Ecart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Ecart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p025-t334 pages=25 -->
 (du point de vue du citoyen)

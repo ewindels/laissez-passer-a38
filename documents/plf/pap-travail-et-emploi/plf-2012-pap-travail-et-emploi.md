@@ -5155,10 +5155,7 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer à l�
 
 - 15 % déterminés par l’échelon régional, compte tenu des spécificités de chaque région. Les 50 % de contrôles non programmés relèvent des choix des inspecteurs et contrôleurs du travail, notamment au regard des demandes émanant localement des salariés ou des institutions représentatives du personnel (IRP) ou de la survenue d’accidents de travail ou de conflits collectifs. L’indicateur de synthèse qui en résulte a pour objet de mesurer la prise en compte dans l’activité de l’inspection du travail des priorités du programme : santé et sécurité au travail, droits fondamentaux du salarié, représentation du personnel et lutte contre le travail illégal.
 
-<!-- tableau id=p157-t445 pages=157 -->
-| INDICATEUR 1.1 : Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p157-t481 pages=157 -->
 (du point de vue du contribuable)
@@ -5325,10 +5322,7 @@ Précisions méthodologiques
 
 L’indicateur mesure la qualité du processus d’extension des textes conventionnels par l’administration centrale sous l’angle du délai. Il porte sur les accords examinés par les partenaires sociaux en procédure dite « normale », c’est-à-dire hors procédures accélérées, dans le cadre de la sous-commission « conventions et accords » de la commission nationale de la négociation collective. Cet indicateur est calculé sur la période comprise entre la demande d’extension, matérialisée par l’envoi d’un récépissé, et la date de signature de l’arrêté d’extension. Les accords donnant lieu à un refus d’extension sont exclus du calcul. La cible 2013 a été revue à la baisse afin de tenir compte de la réalisation 2010 et du maintien probable de l’activité conventionnelle à un niveau élevé en raison des obligations ou incitations en matière de négociation collective pesant sur les branches (seniors, égalité professionnelle, pénibilité). Source des données : DGT
 
-<!-- tableau id=p161-t244 pages=161 -->
-| INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC
 
 <!-- tableau id=p161-t281 pages=161 -->
 (du point de vue du citoyen)
@@ -6441,10 +6435,7 @@ Dans ce cadre, trois indicateurs font l’objet d’un suivi spécifique :
 
 -la part des agents des services déconcentrés affectés dans les métiers dont le renforcement a été décidé dans le schéma stratégique de la gestion des ressources humaines. Cet indicateur mesure l’importance des redéploiements vers les missions prioritaires des services ; - le nombre des régions dont l’écart entre l’effectif réel et l’effectif prévu est contenu dans l’intervalle de +/- 2 %. Cet indicateur mesure le nombre de régions dont l’effectif réel s’écarte au maximum de 2% de l’effectif de référence notifié aux régions ; - le taux de bénéficiaires de l’obligation d’emploi des travailleurs handicapés. Cet indicateur mesure la contribution de la mission à l’effort d’intégration et de solidarité.
 
-<!-- tableau id=p194-t589 pages=194 -->
-| INDICATEUR 3.1 : Part des agents de la mission affectés aux métiers définis comme prioritaires par le plan de gestion prévisionnel des effectifs, des emplois et des compétences |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des agents de la mission affectés aux métiers définis comme prioritaires par le plan de gestion prévisionnel des effectifs, des emplois et des compétences
 
 <!-- tableau id=p194-t626 pages=194 -->
 (du point de vue de l’usager)

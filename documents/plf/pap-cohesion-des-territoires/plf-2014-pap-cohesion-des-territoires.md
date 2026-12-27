@@ -1380,10 +1380,7 @@ Les évolutions attendues pour 2013 (prévision actualisée) sont une stabilisat
 
 L’État est un acteur majeur du droit au logement aux côtés des collectivités territoriales. Parmi les domaines dans lesquels s’exercent ses responsabilités, la prévention des expulsions constitue une priorité. Cet objectif suppose l’action conjuguée de multiples acteurs : services de l’État (préfectures et tribunaux civils), bailleurs sociaux ou représentants des bailleurs privés, huissiers, services sociaux départementaux ou communaux, associations, etc. Les services de l’État assurent la coordination, notamment dans le cadre des chartes de prévention des expulsions. L’État doit également veiller à ce que les populations les plus vulnérables, qui cumulent à la fois difficultés financières et situations de logements précaires, puissent accéder, dans les conditions de droit commun, à un logement autonome.
 
-<!-- tableau id=p051-t373 pages=51 -->
-| INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement
 
 <!-- tableau id=p051-t410 pages=51 -->
 (du point de vue du contribuable)

@@ -689,17 +689,13 @@ La DGRIS a assuré tout au long de l’année 2020 le pilotage et la coordinatio
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD)
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD) |
-| INDICATEUR 1.1 – Taux d'avis émis dans les délais prescrits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p023-t290 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'avis émis dans les délais prescrits | % | 92,7 | 93,3 | 93 | 93 | 93,1 | 93 |
@@ -4128,17 +4124,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t128 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la fonction stratégique connaissance-anticipation
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la fonction stratégique connaissance-anticipation |
-| INDICATEUR 1.1 – Taux de satisfaction de la fonction stratégique connaissance - anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p101-t278 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 85 | 85 | 85 | 85 | 85 | 85 |
@@ -9934,17 +9926,13 @@ A l’instar des autres opérateurs culturels français, l’année 2020 a été
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p233-t128 pages=233 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-|  |
-| --- |
-| OBJECTIF 1 – Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM |
-| INDICATEUR 1.1 – Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de reclassement du personnel militaire
 
 <!-- tableau id=p233-t274 pages=233 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des militaires ayant recours à l'ARD | % | 66 | 64 | 70 | 64 | 58 | 72 |
@@ -16309,17 +16297,13 @@ En conclusion, les mesures prises au cours de l’année 2020 ont permis une ex�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p372-t128 pages=372 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF 1 – Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR    mission 1.1 – Taux de réalisation des équipements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de réalisation des équipements
 
 <!-- tableau id=p372-t290 pages=372 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales | % | 62 | 61,6 | 85 | 85 | 60,6 | 85 |

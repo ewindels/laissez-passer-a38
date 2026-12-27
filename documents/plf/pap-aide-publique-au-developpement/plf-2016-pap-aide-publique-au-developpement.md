@@ -1285,13 +1285,7 @@ Les cibles ont été calculées à partir des cibles du FMLSTP pour la période 
 
 ### OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
 
-<!-- tableau id=p054-t152 pages=54 -->
-OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
-
-|  |
-| --- |
-| Les bouleversements entraînés par la mondialisation ont changé les enjeux de la coopération internationale pour le développement et incite la France à promouvoir une approche globale du développement. La préservation des biens publics mondiaux (BPM) est à ce titre clairement inscrite dans le mandat de la coopération française, en particulier la maîtrise du changement climatique et de ses conséquences, la biodiversité et la lutte contre la propagation des maladies contagieuses. L’importance croissante de ces problématiques collectives est illustrée par la multiplicité et l’ampleur des crises récentes. Pour répondre à ces défis, la stratégie française s’appuie sur le constat que l’évolution des BPM est largement conditionnée par les modes de développement. Cette action possède une dimension universelle qui fait de la préservation des BPM une politique publique globale qui touche à la fois les pays les plus pauvres et les pays à revenu intermédiaire que la France peut soutenir en les incitant à se tourner vers un modèle de développement préservant les biens publics mondiaux. |
-<!-- /tableau -->
+Les bouleversements entraînés par la mondialisation ont changé les enjeux de la coopération internationale pour le développement et incite la France à promouvoir une approche globale du développement. La préservation des biens publics mondiaux (BPM) est à ce titre clairement inscrite dans le mandat de la coopération française, en particulier la maîtrise du changement climatique et de ses conséquences, la biodiversité et la lutte contre la propagation des maladies contagieuses. L’importance croissante de ces problématiques collectives est illustrée par la multiplicité et l’ampleur des crises récentes. Pour répondre à ces défis, la stratégie française s’appuie sur le constat que l’évolution des BPM est largement conditionnée par les modes de développement. Cette action possède une dimension universelle qui fait de la préservation des BPM une politique publique globale qui touche à la fois les pays les plus pauvres et les pays à revenu intermédiaire que la France peut soutenir en les incitant à se tourner vers un modèle de développement préservant les biens publics mondiaux.
 
 ### INDICATEUR 2.1 Préserver les biens publics mondiaux
 
@@ -1328,13 +1322,7 @@ La stratégie de l’AFD et la cible ci-mentionnée figurent explicitement dans 
 
 ### OBJECTIF N° 3 Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
-<!-- tableau id=p055-t164 pages=55 -->
-OBJECTIF N° 3 Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
-
-|  |
-| --- |
-| La France défend l’idée que parvenir à une réduction durable de la pauvreté dans toutes ces dimensions implique la mise en œuvre de politiques de développement différenciées, adaptées au contexte et aux besoins locaux. Le CICID du 31 juillet 2013 a redéfini les contours des partenariats géographiques dans lesquels elle intervient, et a acté un nouvel effort de concentration de l’aide en subventions de la mission APD en direction des pays les plus pauvres. Ainsi, en 2014, la France a concentré les deux tiers des subventions mises en œuvre par l’AFD vers les pays pauvres prioritaires. Les pays en crise, sortie de crise ou en situation de fragilité ont bénéficié d’une attention particulière. En réponse à l’un des objectifs présents dans le Contrat d’Objectifs et de Moyens de l’AFD, plus de 85% de l’effort financier en faveur du développement ont été dirigés vers les pays de l’Afrique subsaharienne et les pays voisins du sud et de l’est de la Méditerranée en 2014. |
-<!-- /tableau -->
+La France défend l’idée que parvenir à une réduction durable de la pauvreté dans toutes ces dimensions implique la mise en œuvre de politiques de développement différenciées, adaptées au contexte et aux besoins locaux. Le CICID du 31 juillet 2013 a redéfini les contours des partenariats géographiques dans lesquels elle intervient, et a acté un nouvel effort de concentration de l’aide en subventions de la mission APD en direction des pays les plus pauvres. Ainsi, en 2014, la France a concentré les deux tiers des subventions mises en œuvre par l’AFD vers les pays pauvres prioritaires. Les pays en crise, sortie de crise ou en situation de fragilité ont bénéficié d’une attention particulière. En réponse à l’un des objectifs présents dans le Contrat d’Objectifs et de Moyens de l’AFD, plus de 85% de l’effort financier en faveur du développement ont été dirigés vers les pays de l’Afrique subsaharienne et les pays voisins du sud et de l’est de la Méditerranée en 2014.
 
 La loi n° 2014-773 du 7 juillet 2014, en reconnaissant le rôle et la complémentarité de l'ensemble des acteurs impliqués dans la politique de développement et de solidarité internationale, notamment les organisations de la société civile, entérine le rôle croissant joué par celles-ci dans le domaine du développement et de la solidarité internationale. A ce titre, le ministère des Affaires étrangères et du Développement international privilégie les partenariats avec les organisations non gouvernementales.
 

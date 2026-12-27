@@ -793,17 +793,13 @@ Le pilotage de la politique d’emploi des travailleurs handicapés a été renf
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi |
-| INDICATEUR 1.1 Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de retours à l'emploi
 
 <!-- tableau id=p032-t308 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nombre | 3 613 870 | 3 729 507 | \+2 % | \+2 % | 3 944 897 | \+3 % |
@@ -886,16 +882,11 @@ Cette stabilisation sur un an s’observe également pour les publics qui rencon
 
 ### Améliorer l'efficacité du service rendu à l'usager par Pôle emploi
 
-<!-- tableau id=p034-t155 pages=34 -->
-Améliorer l'efficacité du service rendu à l'usager par Pôle emploi
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi
 
 <!-- tableau id=p034-t236 pages=34 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi | % | 28,3 | 28,1 | 30,1 | 29 | 30,5 | 31,1 |
@@ -1011,16 +1002,11 @@ Le nombre d’agents de Pôle emploi-en équivalent temps plein travaillé- qui 
 
 ### Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
-<!-- tableau id=p037-t164 pages=37 -->
-Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p037-t244 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion dans l'emploi à l'issue d'un CAE (CUI non marchand) | % | 40,5 | nd | 44 | 42 | nd | 45 |
@@ -3349,17 +3335,13 @@ Dans le cadre du programme 103, le développement de l’emploi se traduit égal
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p095-t127 pages=95 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal) |
-| INDICATEUR 1.1 Nombre de contrôles engagés sur nombre d'entités contrôlables |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de contrôles engagés sur nombre d'entités contrôlables
 
 <!-- tableau id=p095-t308 pages=95 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contrôles engagés sur nombre d'entités contrôlables | % | 1,21 | 1,3 | 1,35 | 1,35 | 1,35 | 2,50 |
@@ -3386,16 +3368,11 @@ En 2016, le nombre de contrôles est en hausse par rapport à 2015. La valeur af
 
 ### Sécuriser l'emploi par l'anticipation des mutations économiques
 
-<!-- tableau id=p096-t152 pages=96 -->
-Sécuriser l'emploi par l'anticipation des mutations économiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC
 
 <!-- tableau id=p096-t244 pages=96 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC | % | 84 | 83 | 85 | 84 | 83 | 85 |
@@ -3462,16 +3439,11 @@ En 2016, 90 % des entreprises qui ont eu recours à l’activité partielle sont
 
 ### Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
 
-<!-- tableau id=p097-t528 pages=97 -->
-Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation
 
 <!-- tableau id=p097-t622 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation | % | 80 | 80 | 80 | 80 | nd | 80 |
@@ -3535,16 +3507,11 @@ En intégrant les retours à l'emploi non durable, le taux de reclassement s'él
 
 ### Faciliter l'insertion dans l'emploi par le développement de l'alternance
 
-<!-- tableau id=p099-t152 pages=99 -->
-Faciliter l'insertion dans l'emploi par le développement de l'alternance
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage
 
 <!-- tableau id=p099-t232 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage | % | 62 | 64,6 | 64 | 65 | 68,3 | 65 |
@@ -3598,16 +3565,11 @@ En ce qui concerne le taux d'insertion dans l'emploi à l'issue du contrat de pr
 
 ### Promouvoir par l'accompagnement la création et la reprise des TPE
 
-<!-- tableau id=p100-t634 pages=100 -->
-Promouvoir par l'accompagnement la création et la reprise des TPE
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de création et taux de pérennité à 3 ans des entreprises accompagnées dans le parcours nacre |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de création et taux de pérennité à 3 ans des entreprises accompagnées dans le parcours nacre
 
 <!-- tableau id=p100-t715 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de création des entreprises | % | 61,2 | 61,5 | 64 | SO | 60,6 | 65 |
@@ -5843,17 +5805,13 @@ Au-delà des secteurs traditionnels du bâtiment et de travaux publics, des caf�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p159-t127 pages=159 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF N° 1 Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail |
-| INDICATEUR 1.1 Part des contrôles des services de l’inspection du travail portant sur les priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des contrôles des services de l’inspection du travail portant sur les priorités de la politique du travail
 
 <!-- tableau id=p159-t332 pages=159 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles des services de l’inspection du travail portant sur les priorités de la politique du travail | % | 21 | 23 | 34,5 | 34,5 | 24,1 | 35 |
@@ -5871,16 +5829,11 @@ Les résultats de l’indicateur 1.1 ont été impactés en 2016 par le passage 
 
 ### Contribuer à la prévention et à la réduction des risques professionnels
 
-<!-- tableau id=p159-t623 pages=159 -->
-Contribuer à la prévention et à la réduction des risques professionnels
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part du temps opérationnel de l'ANACT consacré aux trois thématiques prioritaires du contrat d'objectifs et de performance |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part du temps opérationnel de l'ANACT consacré aux trois thématiques prioritaires du contrat d'objectifs et de performance
 
 <!-- tableau id=p159-t716 pages=159 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des interventions du réseau ANACT consacrées aux trois thématiques prioritaires | % | N.D. | 75 | 80 | 80 | 73 | 85 |
@@ -5928,16 +5881,11 @@ S’agissant de l’indicateur 2.2, la mise en place des réseaux régionaux de 
 
 ### Garantir l'effectivité du droit du travail
 
-<!-- tableau id=p161-t152 pages=161 -->
-Garantir l'effectivité du droit du travail
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales
 
 <!-- tableau id=p161-t244 pages=161 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales | % | 53 | 52 | 48 | 50 | 51 | 50 |
@@ -5957,16 +5905,11 @@ La réalisation 2016 de l’indicateur 3.1 est conforme aux prévisions et quasi
 
 ### Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
-<!-- tableau id=p161-t557 pages=161 -->
-Dynamiser la négociation collective et améliorer les conditions du dialogue social
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Part des entreprises et des salariés concernés par une négociation collective |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Part des entreprises et des salariés concernés par une négociation collective
 
 <!-- tableau id=p161-t638 pages=161 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises employant au moins 11 salariés ayant négocié au moins une fois dans l'année | % | 16,2 | 16,5 | 21 | 20 | ND | >=22 |
@@ -6029,16 +5972,11 @@ Les processus de rationalisation et d’optimisation de la procédure d’extens
 
 ### Lutter efficacement contre le travail illégal
 
-<!-- tableau id=p163-t366 pages=163 -->
-Lutter efficacement contre le travail illégal
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal
 
 <!-- tableau id=p163-t458 pages=163 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal | % | 22 | 24 | 25,5 | 25,5 | 25,5 | 26 |
@@ -7092,17 +7030,13 @@ Cette réforme de structure a été accompagnée financièrement tout au long de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p194-t127 pages=194 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer la gestion des emplois, des effectifs et des compétences
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer la gestion des emplois, des effectifs et des compétences |
-| INDICATEUR 1.1 transversal Ratio d'efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p194-t308 pages=194 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 3,42 | 3,44 | 3,2 | 3,2 | 3,3 | 3,1 |
@@ -7259,16 +7193,11 @@ La mise en œuvre de façon constante de mesures correctrices, par projet, contr
 
 ### Améliorer la qualité du service rendu dans les autres fonctions transversales
 
-<!-- tableau id=p198-t468 pages=198 -->
-Améliorer la qualité du service rendu dans les autres fonctions transversales
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des publications programmées diffusées au plus tard le mois suivant la date indiquée |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des publications programmées diffusées au plus tard le mois suivant la date indiquée
 
 <!-- tableau id=p198-t550 pages=198 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications programmées diffusées au plus tard le mois suivant la date indiquée | % | 42,5 | 60 | 60 | 60 | 55 | 62 |

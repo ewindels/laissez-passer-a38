@@ -653,17 +653,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t128 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p024-t306 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE au 30/06/2020 et au 30/09/2020 | % | Sans objet | 59,8 | Sans objet | Sans objet | Sans objet | Sans objet |
@@ -1024,17 +1020,13 @@ INDICATEUR 2.2 Maitrise de l'endettement des entreprises bénéficiaires d'une o
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t128 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques |
-| INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État"
 
 <!-- tableau id=p036-t330 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre la recette de cession et le coût d’acquisition des titres | M€ | Sans objet | Sans objet | >0 | >0 | >0 | >0 |
@@ -1452,17 +1444,13 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p048-t128 pages=48 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif |
-| INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires
 
 <!-- tableau id=p048-t314 pages=48 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires | % | Sans objet | 18,3 | Non déterminé | 20,20 | 0,00 | Sans objet |

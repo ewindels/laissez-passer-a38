@@ -553,10 +553,7 @@ S'assurer que les crédits affectés aux banques et aux fonds multilatéraux son
 
 La détermination de cibles pour cet indicateur est rendue délicate par le fait que son évolution est principalement déterminée par les décisions stratégiques des différentes institutions dont la France n’a, par définition, pas la totale maîtrise. Malgré cette contrainte, un objectif de ciblage géographique de l'aide a été fixé pour 2009 à 58 % sur la ZSP, 52 % sur les PMA et à 51 % sur l'Afrique subsaharienne. Ces cibles impliquent de renforcer la concentration de l'aide multilatérale sur les pays les plus pauvres et les plus importants pour la France.
 
-<!-- tableau id=p027-t381 pages=27 -->
-| INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p027-t424 pages=27 -->
 (du point de vue du contribuable)
@@ -4530,17 +4527,15 @@ L'action couvre les relations bilatérales et concerne des programmes de dévelo
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p145-t127 pages=145 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de développement solidaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de développement solidaire |
-| S’assurer que l'objectif de 21 accords relatifs à la gestion concertée des flux migratoires soit poursuivi au cours de la période 2009-2011, selon un séquençage de 7 accords par an. Ces accords traduisent une nouvelle conception du partenariat avec les pays d'origine des flux migratoires vers la France : l'approche globale. Il comporte un volet relatif à l'organisation de la migration légale et à la lutte contre l'immigration irrégulière (mesurée par l'indicateur 1-1). Un volet particulier relatif au développement solidaire peut être inclus (mesuré par l'indicateur 1-2). INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+S’assurer que l'objectif de 21 accords relatifs à la gestion concertée des flux migratoires soit poursuivi au cours de la période 2009-2011, selon un séquençage de 7 accords par an. Ces accords traduisent une nouvelle conception du partenariat avec les pays d'origine des flux migratoires vers la France : l'approche globale. Il comporte un volet relatif à l'organisation de la migration légale et à la lutte contre l'immigration irrégulière (mesurée par l'indicateur 1-1). Un volet particulier relatif au développement solidaire peut être inclus (mesuré par l'indicateur 1-2).
+
+### INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires
 
 <!-- tableau id=p145-t336 pages=145 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de gestion concertée des flux migratoires | % | ND | ND | 30 | 30 | 33 | 100 |

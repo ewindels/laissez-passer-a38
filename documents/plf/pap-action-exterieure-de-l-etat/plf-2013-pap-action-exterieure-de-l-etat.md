@@ -3172,10 +3172,7 @@ Développer l’influence de la France à l’étranger est une composante essen
 
 - nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français.
 
-<!-- tableau id=p091-t544 pages=91 -->
-| INDICATEUR 1.1 : Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques
 
 <!-- tableau id=p091-t585 pages=91 -->
 (du point de vue de l’usager)

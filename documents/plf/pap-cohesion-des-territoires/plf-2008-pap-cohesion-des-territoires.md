@@ -533,10 +533,7 @@ Parmi les 751 zones urbaines sensibles et les quartiers ayant obtenu une déroga
 <!-- p. 27 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 202 Rénovation urbaine 27 -->
 
-<!-- tableau id=p027-t159 pages=27 -->
-| INDICATEUR 3.1 : Part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover
 
 <!-- tableau id=p027-t202 pages=27 -->
 (du point de vue du contribuable)

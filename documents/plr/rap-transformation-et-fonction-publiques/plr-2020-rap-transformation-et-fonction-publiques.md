@@ -464,17 +464,13 @@ L'objectif fixé est la notification des marchés de travaux en 2021.
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t128 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la transition énergétique dans le cadre de la PIE
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la transition énergétique dans le cadre de la PIE |
-| INDICATEUR 1.1 – Économie d'énergie attendue |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Économie d'énergie attendue
 
 <!-- tableau id=p020-t274 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Économie d’énergie attendue | kWh | Sans objet | 139 000 000 | 139 000 000 | 139 000 000 | 137 500 000 | 139 000 000 |
@@ -1112,17 +1108,13 @@ Ce transfert de responsabilité s’est déroulé de façon fluide au plan admin
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t128 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 – Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p039-t274 pages=39 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | 18 | 58 | 50 | 50 | 57 | 50 |
@@ -1710,17 +1702,13 @@ En 2020, 6 868 186€ dont 2 508 273 € de dépenses de personnel, ont ét�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p057-t128 pages=57 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines »
 
-|  |
-| --- |
-| OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines » |
-| INDICATEUR 1.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p057-t290 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’instruction des projets à compter de l’accusé de réception des dossiers complets par le comité de sélection | jours |  | 10,3 | 50 | 50 | 27,5 | 50 |
@@ -2192,17 +2180,13 @@ Dans le même temps, et en lien avec le décret du 15 juillet 2020 qui place la 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p071-t128 pages=71 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents |
-| INDICATEUR 1.1 – Nombre de problèmes investigués |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de problèmes investigués
 
 <!-- tableau id=p071-t274 pages=71 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de problèmes investigués | Nb | Non déterminé | 47 | 80 | 50 | 50 | 80 |

@@ -422,10 +422,7 @@ NB : la prévision à la mi-2012, calculée à l’occasion du PAP 2013, porte s
 <!-- p. 18 -->
 <!-- entete-page: 18 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
-<!-- tableau id=p018-t124 pages=18 -->
-| INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p018-t160 pages=18 -->
 (du point de vue du citoyen)

@@ -668,14 +668,11 @@ ACTION n° 06 : Lutte contre le changement climatique
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Limiter les risques et les pollutions d’origine industrielle ou agricole (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter les risques et les pollutions d’origine industrielle ou agricole (du point de vue du citoyen et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Prévention des risques technologiques et des pollutions. INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP) |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Prévention des risques technologiques et des pollutions.
+
+## INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP)
 
 <!-- tableau id=p030-t296 pages=30 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5119,14 +5116,11 @@ ACTION n° 08 : Commission nationale du débat public
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p169-t127 pages=169 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Développement durable. INDICATEUR 1.1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21 |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Développement durable.
+
+## INDICATEUR 1.1 : Nombre de projets de développement durable locaux répondant aux critères de reconnaissance des agendas 21
 
 <!-- tableau id=p169-t296 pages=169 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -5169,12 +5163,13 @@ INDICATEUR 2.2 : Taux de réponse aux demandes des organisations internationales
 
 Commentaires techniques : De 2005 à 2006, le taux de réponse aux demandes des organisations internationales est passé de 69 % à 71 %. Ceci est dû principalement à une forte progression de l’indicateur Agence européenne pour l’environnement (83 % en 2006 contre 79 % en 2005) tandis que l’indicateur Eurostat avec 58 % reste stable par rapport à 2005. L’indicateur étant constitué à partir de la moyenne de ces deux chiffres, le taux de progression global 2006 est donc de 71 % pour un objectif fixé à 75 %. Par ailleurs, le chiffre Eurostat étant fixé pour deux ans, la progression potentielle repose un an sur deux sur le seul chiffre de l’Agence. Dans le cadre du PAP 2007 cet indicateur devient : « Taux de réponse dans les délais aux demandes des organisations internationales ». ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p170-t543 pages=170 -->
-|  |
-| --- |
-| L’année 2006 a été marquée par la publication du rapport sur l’état de l’environnement en France, une augmentation sensible de la diffusion de l’information environnementale sur le site internet de l’Ifen et l’amélioration de la transmission des flux de données auprès de l’Agence européenne pour l’environnement. OBJECTIF n° 3 : Améliorer la qualité de la contribution du MEDD à l’action internationale de la France (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 03 : Action internationale. INDICATEUR 3.1 : Pourcentage des interlocuteurs du MEDD considérant que celui-ci contribue significativement au renforcement de l’influence de la France à l’international |
-<!-- /tableau -->
+L’année 2006 a été marquée par la publication du rapport sur l’état de l’environnement en France, une augmentation sensible de la diffusion de l’information environnementale sur le site internet de l’Ifen et l’amélioration de la transmission des flux de données auprès de l’Agence européenne pour l’environnement.
+
+## OBJECTIF n° 3 : Améliorer la qualité de la contribution du MEDD à l’action internationale de la France (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 03 : Action internationale.
+
+## INDICATEUR 3.1 : Pourcentage des interlocuteurs du MEDD considérant que celui-ci contribue significativement au renforcement de l’influence de la France à l’international
 
 <!-- tableau id=p170-t726 pages=170 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |

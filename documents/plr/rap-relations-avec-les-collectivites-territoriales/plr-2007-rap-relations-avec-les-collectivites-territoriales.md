@@ -482,17 +482,13 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les projets de développement local |
-| INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF. |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’évolution des investissements réalisés grâce à la DGE (a) | % | \+ 7,6% | - 8,54% | \+ 2,9% | 0% | \+ 0,2% | \+ 2,9% |
@@ -1011,17 +1007,13 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les investissements des départements
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les investissements des départements |
-| INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p044-t274 pages=44 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’évolution des investissements réalisés grâce à la DGE (a) | % | \+ 0,7% | - 3,06% | \+ 2,9% |  | - 3,52% | \+ 2,9% |
@@ -1968,17 +1960,13 @@ ACTION n° 03 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t127 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles |
-| INDICATEUR 1.1 : Délai de réalisation des opérations subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai de réalisation des opérations subventionnées
 
 <!-- tableau id=p084-t274 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de réalisation des opérations achevées dans l’année | Années | 2,75 | 3 | 2,6 | 2,6 | 3,3 | 2,5 |
@@ -2082,10 +2070,7 @@ L’objectif relatif aux dates de publication sur le site internet de la DGCL de
 | Nombre de questions posées |  | 3056 | 2199 | 3100 | 2800 | 2474 | 3100 |
 <!-- /tableau -->
 
-<!-- tableau id=p087-t638 pages=87 -->
-| INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
 <!-- tableau id=p087-t680 pages=87 -->
 (du point de vue de l’usager)
@@ -2688,17 +2673,13 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
 
-<!-- tableau id=p111-t141 pages=111 -->
-CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
+### OBJECTIF n° 1 : Accroître le degré d’intégration des groupements
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître le degré d’intégration des groupements |
-| INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle).
 
 <!-- tableau id=p111-t288 pages=111 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Communautés d’agglomération | % | 0,32 | 0,28 | 0,29 | 0,30 |
@@ -2782,17 +2763,13 @@ Les premiers résultats de l’étude quinquennale ont été communiqués à la 
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
-<!-- tableau id=p114-t140 pages=114 -->
-CONCOURS FINANCIERS AUX DÉPARTEMENTS
+### OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités |
-| INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p114-t276 pages=114 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Volumes financiers relatifs consacrés à la péréquation (en % de la DGF) | % | 9,18 | 9,77 | 10,44 | 10 |
@@ -2825,17 +2802,13 @@ Les premiers résultats de l’étude quinquennale ont ainsi été communiqués 
 
 ## CONCOURS FINANCIERS AUX RÉGIONS
 
-<!-- tableau id=p116-t140 pages=116 -->
-CONCOURS FINANCIERS AUX RÉGIONS
+### OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités |
-| INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p116-t276 pages=116 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
 | En % de la DGF | % | 1,94 | 2,26 | 2,55 | 2,5 |
@@ -2843,12 +2816,9 @@ CONCOURS FINANCIERS AUX RÉGIONS
 
 ANALYSE DES RÉSULTATS ET DES ÉCARTS
 
-<!-- tableau id=p116-t418 pages=116 -->
 En matière d’effort financier consacré à la péréquation entre les régions, le gouvernement a atteint sa cible en 2007 (2,55% de la DGF répartie entre les régions).
 
-| INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 <!-- tableau id=p116-t460 pages=116 -->
 (du point de vue du citoyen)

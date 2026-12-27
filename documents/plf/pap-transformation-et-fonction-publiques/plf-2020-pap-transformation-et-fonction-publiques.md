@@ -918,17 +918,13 @@ Le projet de loi de finances pour 2020 prévoit de poursuivre cet effort en fave
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t128 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p036-t300 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | SO | 18 | 25 | 60 | 50 | 50 |
@@ -1305,17 +1301,13 @@ Un comité de sélection, présidé par le directeur général de l’administra
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t128 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines »
 
-|  |
-| --- |
-| OBJECTIF S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines » |
-| Le fonds d’accompagnement interministériel des ressources humaines fonctionne sur la base d’un processus de sélection en continu adapté aux calendriers propres à chaque projet de transformation de services. Le fonctionnement efficient du fonds doit permettre au porteur de projet de connaître dans un délai raisonnable les plafonds de co-financement par le fonds qui lui sont alloués par le comité de sélection. INDICATEUR Efficience du fonds d'accompagnement interministériel « Ressources Humaines » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Le fonds d’accompagnement interministériel des ressources humaines fonctionne sur la base d’un processus de sélection en continu adapté aux calendriers propres à chaque projet de transformation de services. Le fonctionnement efficient du fonds doit permettre au porteur de projet de connaître dans un délai raisonnable les plafonds de co-financement par le fonds qui lui sont alloués par le comité de sélection. INDICATEUR Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p049-t362 pages=49 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’instruction des projets à compter de l’accusé de réception des dossiers complets par le comité de sélection | jours | SO |  | 60 | 60 | 50 | 50 |
@@ -1610,17 +1602,13 @@ Cette perspective s’appuiera sur la capacité de la DINSIC à attirer en son s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p060-t128 pages=60 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Favoriser l’émergence de produits numériques utiles aux usagers et aux agents
 
-|  |
-| --- |
-| OBJECTIF Favoriser l’émergence de produits numériques utiles aux usagers et aux agents |
-| INDICATEUR Nombre de problèmes investigués |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR Nombre de problèmes investigués
 
 <!-- tableau id=p060-t305 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de problèmes investigués | Nb | NA | NA | 42 | 42 | 80 | 80 |

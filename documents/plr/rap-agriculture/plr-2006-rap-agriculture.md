@@ -748,14 +748,9 @@ ACTION n° 07 : Mise en oeuvre des politiques de l’agriculture et du développ
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Part des surfaces sous engagement agro-environnemental / surface agricole utilisée (SAU). |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des surfaces sous engagement agro-environnemental / surface agricole utilisée (SAU).
 
 <!-- tableau id=p028-t274 pages=28 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -2795,14 +2790,9 @@ ACTION n° 04 : Gestion des aides nationales et communautaires
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p090-t127 pages=90 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U). |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U).
 
 <!-- tableau id=p090-t286 pages=90 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -4256,14 +4246,9 @@ ACTION n° 04 : Prévention des risques et protection de la forêt
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p138-t127 pages=138 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Valeur ajoutée du secteur "exploitations forestières et première transformation du bois". |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Valeur ajoutée du secteur "exploitations forestières et première transformation du bois".
 
 <!-- tableau id=p138-t274 pages=138 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -5476,14 +5461,9 @@ ACTION n° 04 : Moyens communs
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p174-t127 pages=174 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Développer une gestion des ressources humaines de qualité en favorisant la diversité des parcours professionnels et en accompagnant l’évolution des missions et des métiers (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Développer une gestion des ressources humaines de qualité en favorisant la diversité des parcours professionnels et en accompagnant l’évolution des missions et des métiers (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de mobilité des agents des catégories « A administratifs » et « A techniques » après plus de trois ans au même poste. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de mobilité des agents des catégories « A administratifs » et « A techniques » après plus de trois ans au même poste.
 
 <!-- tableau id=p174-t298 pages=174 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -5505,12 +5485,11 @@ INDICATEUR 1.2 : Pourcentage des agents ayant suivi une formation au cours des t
 
 Commentaires techniques : Cet indicateur qui est un indicateur simple d’activité a été remplacé dans le PAP 2007 par un indicateur d’efficience, à savoir « L’évolution du coût de la journée-stagiaire dans les programmes de formation (hors enseignement) » ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p174-t550 pages=174 -->
-|  |
-| --- |
-| Cet objectif et le suivant ont été regroupés dans le PAP 2007 au sein d’un même objectif : « Optimiser le formation et la gestion des ressources humaines ». OBJECTIF n° 2 : Développer une gestion des ressources humaines de qualité en maîtrisant les coûts de gestion (du point de vue du contribuable) |
-| INDICATEUR 2.1 : Pourcentage d’équivalents temps plein (ETP) affectés à la gestion du personnel rapportés au nombre d’agents gérés. |
-<!-- /tableau -->
+Cet objectif et le suivant ont été regroupés dans le PAP 2007 au sein d’un même objectif : « Optimiser le formation et la gestion des ressources humaines ».
+
+### OBJECTIF n° 2 : Développer une gestion des ressources humaines de qualité en maîtrisant les coûts de gestion (du point de vue du contribuable)
+
+### INDICATEUR 2.1 : Pourcentage d’équivalents temps plein (ETP) affectés à la gestion du personnel rapportés au nombre d’agents gérés.
 
 <!-- tableau id=p174-t712 pages=174 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -5546,12 +5525,7 @@ La réalisation (3530€) est meilleure que la prévision actualisée figurant a
 
 ### OBJECTIF n° 4 : Produire et diffuser des informations pertinentes pour l’aide à la décision, auprès des acteurs économiques et des pouvoirs publics (du point de vue de l’usager)
 
-<!-- tableau id=p176-t170 pages=176 -->
-OBJECTIF n° 4 :  Produire et diffuser des informations pertinentes pour l’aide à la décision, auprès des acteurs économiques et des pouvoirs publics (du point de vue de l’usager)
-
-| INDICATEUR 4.1 : Satisfaction de l’utilisateur des informations sur les marchés : taux de satisfaction et taux de réabonnement. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Satisfaction de l’utilisateur des informations sur les marchés : taux de satisfaction et taux de réabonnement.
 
 <!-- tableau id=p176-t211 pages=176 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5572,14 +5546,15 @@ INDICATEUR 4.2 : Respect des engagements européens en termes de délai et de qu
 | jour | 5,7 |  | 0 |  |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p176-t483 pages=176 -->
-Commentaires techniques : Cet indicateur a été supprimé dans le PAP 2007. ANALYSE DES RÉSULTATS
+Commentaires techniques : Cet indicateur a été supprimé dans le PAP 2007.
 
-|  |
-| --- |
-| Cet objectif ainsi que les indicateurs qui lui étaient rattachés ont été supprimés. En effet, s’ils constituaient des indicateurs de contrôle de gestion des services, ils n’étaient en rien stratégiques pour le programme 215. OBJECTIF n° 5 : Mettre en oeuvre les actions des directions régionales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service (du point de vue du contribuable) |
-| INDICATEUR 5.1 : Efficience de la masse salariale en Direction régionale de l’agriculture et de la forêt - DRAF (hors services statistiques). |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Cet objectif ainsi que les indicateurs qui lui étaient rattachés ont été supprimés. En effet, s’ils constituaient des indicateurs de contrôle de gestion des services, ils n’étaient en rien stratégiques pour le programme 215.
+
+### OBJECTIF n° 5 : Mettre en oeuvre les actions des directions régionales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service (du point de vue du contribuable)
+
+### INDICATEUR 5.1 : Efficience de la masse salariale en Direction régionale de l’agriculture et de la forêt - DRAF (hors services statistiques).
 
 <!-- tableau id=p176-t644 pages=176 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -5606,14 +5581,15 @@ INDICATEUR 6.1 : Nombre de m2 par agent.
 | m2 | NC |  | NC |  |  | NC |
 <!-- /tableau -->
 
-<!-- tableau id=p177-t453 pages=177 -->
-Commentaires techniques : cet indicateur a été supprimé dans le PAP 2007. ANALYSE DES RÉSULTATS
+Commentaires techniques : cet indicateur a été supprimé dans le PAP 2007.
 
-|  |
-| --- |
-| Cet indicateur non renseigné et très contestable a été remplacé dans le PAP 2007 par un indicateur d’efficience mesurant l’évolution du coût d’un poste de travail en administration centrale. OBJECTIF n° 7 : Gérer de manière optimale la politique informatique du ministère (du point de vue du contribuable) |
-| INDICATEUR 7.1 : Coût moyen de fonctionnement des applications informatiques (logiciel, maintenance) par utilisateur (hors enseignement). |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Cet indicateur non renseigné et très contestable a été remplacé dans le PAP 2007 par un indicateur d’efficience mesurant l’évolution du coût d’un poste de travail en administration centrale.
+
+### OBJECTIF n° 7 : Gérer de manière optimale la politique informatique du ministère (du point de vue du contribuable)
+
+### INDICATEUR 7.1 : Coût moyen de fonctionnement des applications informatiques (logiciel, maintenance) par utilisateur (hors enseignement).
 
 <!-- tableau id=p177-t609 pages=177 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |

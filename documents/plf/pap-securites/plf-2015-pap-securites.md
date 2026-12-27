@@ -5320,10 +5320,7 @@ Dénominateur : Nombre d’appareils en base sur l’année.
 
 La disponibilité à hauteur de 95 % des hélicoptères en base sur l’année correspond à une indisponibilité de 5 %, ce qui est un niveau ambitieux, afin de permettre de rendre le service de qualité attendu par les usagers.
 
-<!-- tableau id=p153-t364 pages=153 -->
-| INDICATEUR 2.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
 <!-- tableau id=p153-t401 pages=153 -->
 (du point de vue de l’usager)

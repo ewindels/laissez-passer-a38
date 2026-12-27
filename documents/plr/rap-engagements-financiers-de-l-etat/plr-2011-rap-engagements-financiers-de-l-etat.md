@@ -666,10 +666,7 @@ En application de l’article 123 du Traité sur le fonctionnement de l’Union 
 <!-- p. 29 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 29 -->
 
-<!-- tableau id=p029-t325 pages=29 -->
-| INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT)
 
 <!-- tableau id=p029-t362 pages=29 -->
 (du point de vue du contribuable)

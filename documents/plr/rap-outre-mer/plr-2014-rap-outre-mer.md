@@ -362,17 +362,13 @@ Opérateur unique du programme, LADOM met en œuvre des parcours de formation et
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p016-t320 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | 0,2 | - 0,2 | 0,6 | 0,6 | - 0,7 | 0,8 |
@@ -415,16 +411,11 @@ Au regard de la situation en métropole, les mesures d’exonérations de cotisa
 
 #### OBJECTIF N° 2 Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
-<!-- tableau id=p018-t218 pages=18 -->
-OBJECTIF N° 2 Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p018-t300 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des volontaires stagiaires du SMA en fin de contrat | % | 73,8 | 76,3 | 75 | 76 | 77,4 | 77 |
@@ -2242,17 +2233,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t127 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p069-t308 pages=69 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio du nombre de demandeurs de logements sociaux (hors demande de mutations internes) en fin d'année N rapporté au nombre de relogements de demandeurs au cours de l'année N (hors mutations internes) en outre-mer | Ratio | 15,3 | 9 | 10 | 9 | 5,5 | 10 |
@@ -2313,16 +2300,11 @@ La durée moyenne de réalisation des opérations locatives en 2014 s’établit
 
 #### OBJECTIF N° 2 Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
 
-<!-- tableau id=p071-t354 pages=71 -->
-OBJECTIF N° 2 Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p071-t434 pages=71 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions d'investissement | € | 1,9 | 2,1 | 2,4 | 2,1 | 2,6 | 2,5 |
@@ -2381,16 +2363,11 @@ Hormis Saint-Pierre-et-Miquelon qui n’a pas financé d’opération cette ann�
 
 #### OBJECTIF N° 3 Optimiser l'efficience des dispositifs favorisant la continuité territoriale
 
-<!-- tableau id=p073-t442 pages=73 -->
-OBJECTIF N° 3 Optimiser l'efficience des dispositifs favorisant la continuité territoriale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût moyen des passeports mobilité |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Coût moyen des passeports mobilité
 
 <!-- tableau id=p073-t522 pages=73 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Passeport-mobilité études - Zone Atlantique | € | 625 | 648 | 625 | SO | 764,2 | 625 |

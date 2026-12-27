@@ -2580,17 +2580,13 @@ Enfin, un instrument en fonds propres est également prévu dans ce programme, p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t128 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Augmenter la compétitivité de notre économie
 
-|  |
-| --- |
-| OBJECTIF 1 – Augmenter la compétitivité de notre économie |
-| INDICATEUR 1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4
 
 <!-- tableau id=p086-t302 pages=86 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4 | % | Sans objet | Sans objet | Sans objet | Sans objet | Non déterminé | Non déterminé |
@@ -3073,17 +3069,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t128 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Accompagner les entreprises innovantes
 
-|  |
-| --- |
-| OBJECTIF 1 – Accompagner les entreprises innovantes |
-| INDICATEUR 1.1 – Nombre de start-ups accompagnées par le PIA 4 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de start-ups accompagnées par le PIA 4
 
 <!-- tableau id=p101-t306 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de start-ups accompagnées par le PIA 4 | Nb | Sans objet | Sans objet | Sans objet | Sans objet | Non déterminé | Non déterminé |

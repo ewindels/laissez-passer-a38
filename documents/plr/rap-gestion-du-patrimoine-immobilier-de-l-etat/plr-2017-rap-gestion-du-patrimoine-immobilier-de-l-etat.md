@@ -707,17 +707,13 @@ Les principales opérations immobilières financées sur le programme 723 en 201
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat |
-| INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central
 
 <!-- tableau id=p032-t308 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de vente d'un bien immobilier en central | mois | 16,69 | 16,4 | 16 | 17 | 17,4 | 16 |
@@ -1383,17 +1379,13 @@ Les principales opérations immobilières financées sur le programme 724 en 201
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t127 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat |
-| INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré
 
 <!-- tableau id=p049-t308 pages=49 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de vente d'un bien immobilier en déconcentré | mois | 16,69 | 16,4 | 16 | 17 | 17,4 | 16 |

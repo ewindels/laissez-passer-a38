@@ -779,17 +779,13 @@ ACTION n° 02 : Promotion de l’activité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Favoriser le développement de secteurs à forts potentiels d’emplois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser le développement de secteurs à forts potentiels d’emplois |
-| INDICATEUR 1.1 : Croissance de l’emploi dans le secteur HCR comparé à l’ensemble des secteurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Croissance de l’emploi dans le secteur HCR comparé à l’ensemble des secteurs
 
 <!-- tableau id=p032-t262 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Secteur HCR : création nette d’emplois | milliers | \+13,9 | \+20,5 | \+25,3 | \+12,2 | \+25,2 | \+26,1 |
@@ -1889,17 +1885,13 @@ ACTION n° 02 : Mise en situation d’emploi des publics fragiles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux |
-| INDICATEUR 1.1 : Proportion de guichets uniques ANPE/ASSEDIC et localisations ANPE / ASSEDIC inférieures à 200 m |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion de guichets uniques ANPE/ASSEDIC et localisations ANPE / ASSEDIC inférieures à 200 m
 
 <!-- tableau id=p072-t274 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guichets uniques ANPE-ASSEDIC dans le cadre des maisons de l’emploi/nombre de maisons de l’emploi |  |  |  | 12,5 |  | 9,8 | 12,5 |
@@ -2001,10 +1993,7 @@ Commentaires techniques : Source des données : DG-ANPE Périmètre des données
 
 Commentaires techniques : Source des données : DG-ANPE Périmètre des données : Le délai de satisfaction se définit comme étant la durée écoulée entre la date d’enregistrement de l’offre et la date de sa satisfaction. Ce délai est exprimé en jours calendaires. Fiabilité des données : une modification du mode de calcul a été introduite, afin de mieux prendre en compte les offres d’emploi prévisionnelles, volontairement déposées à l’agence longtemps avant le recrutement effectif. Cette modification du mode de calcul introduit une rupture de série. La série a cependant été reconstruite pour les années 2006 et 2007 de manière à disposer de résultats ayant pour base le même périmètre. Ces résultats sont donc tout à fait comparables entre eux.
 
-<!-- tableau id=p075-t627 pages=75 -->
-| INDICATEUR 3.3 : Taux de sorties durables (supérieures à 6 mois) de la liste des demandeurs d’emploi 18 mois après leur inscription sur la liste |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.3 : Taux de sorties durables (supérieures à 6 mois) de la liste des demandeurs d’emploi 18 mois après leur inscription sur la liste
 
 <!-- tableau id=p075-t670 pages=75 -->
 (du point de vue du citoyen)
@@ -2021,10 +2010,7 @@ Commentaires techniques : Source des données : DG-ANPE Périmètre des données
 
 Le résultat annuel est égal au rapport entre la somme des numérateurs correspondant aux cohortes mensuelles de juillet n-2 à juin n-1 inclus et la somme du nombre de demandeurs d’emploi des cohortes de juillet n-2 à juin n-1 inclus. L’indicateur est désormais calculé à partir de l’inscription sur les listes et non plus à partir du premier entretien. La série a été reconstruite de manière à disposer de résultats 2005, 2006 et 2007 ayant pour base le même périmètre. Les résultats sont donc totalement comparables entre eux. Fiabilité des données : les données, collectées dans le fichier historique de l’ANPE, sont de bonne qualité.
 
-<!-- tableau id=p076-t182 pages=76 -->
-| INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA
 
 <!-- tableau id=p076-t224 pages=76 -->
 (du point de vue du citoyen)
@@ -4064,17 +4050,13 @@ ACTION n° 02 : Amélioration de l’accès des actifs à la qualification
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p141-t127 pages=141 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle |
-| INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle
 
 <!-- tableau id=p141-t262 pages=141 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle | % | 1 | 0,96 | 1,30 | 1,30 | 1,01 | 1,30 |
@@ -4121,10 +4103,7 @@ Le pourcentage de la masse financière contrôlée sur la masse contrôlable est
 
 Commentaires techniques : Source des données : SI EDEC – DRTEFP-DGEFP / Mission du développement de l'emploi et des compétences Périmètre des données : La notion de cofinancement s’entend comme tous financements privés, publics, FSE compris autre que le financement sur le budget de la mission travail et emploi du ministère. Les données fournies sont rattachées à l’année de versement par l’Etat de son financement. Cet indicateur s’applique à l’ensemble des interventions d’EDEC (aide aux études prospectives et aux diagnostics -volet prospectif du dispositif- et aides aux actions en faveur du développement des compétences – ADEC). Fiabilité des données : Un système d’information (SI EDEC) a été mis en place en 2006 et développé en 2007. L’appropriation de ce SI par les services étant avérée, la fiabilité de la valeur pourra donc être considérée comme satisfaisante. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
-<!-- tableau id=p142-t697 pages=142 -->
-| INDICATEUR 2.2 : Part des premiers niveaux de qualification (PNQ) et des salariés expérimentés (45 ans et plus) dans les publics bénéficiaires de ce dispositif |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Part des premiers niveaux de qualification (PNQ) et des salariés expérimentés (45 ans et plus) dans les publics bénéficiaires de ce dispositif
 
 <!-- tableau id=p142-t740 pages=142 -->
 (du point de vue du contribuable)
@@ -4209,10 +4188,7 @@ Commentaires techniques : Source des données : DRTEFP- DGEFP / Mission fonds na
 
 Les données sont remontées par les DDTEFP sous format Excel de façon normalisée sur la base d’une  circulaire de 2006 à partir des conventions. Le système d’information automatisé SI-PSE sera opérationnel au premier trimestre 2008, ce qui permettra de disposer pour l’année 2008 de données partielles en flux. Indicateur stable depuis 2006 et maintenu dans le PLF 2008.
 
-<!-- tableau id=p146-t182 pages=146 -->
-| INDICATEUR 4.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) des salariés bénéficiant de la CRP |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) des salariés bénéficiant de la CRP
 
 <!-- tableau id=p146-t224 pages=146 -->
 (du point de vue du citoyen)
@@ -4265,10 +4241,7 @@ Commentaires techniques : Périmètre des données : Nombre de sortants ayant ro
 
 Commentaires techniques : Source des données : fichiers SIREN de l’Insee transmis et retraités par la DARES Périmètre des données : Numérateur : effectif des jeunes de moins de 26 ans en apprentissage ou contrat de professionnalisation dans les entreprises de plus de 250 salariés (hors apprentis du secteur public et secteur agricole). Dénominateur : effectif en emploi dans les entreprises de 250 salariés et plus dans le secteur marchand non agricole (secteurs EB-EP de la nomenclature économique de Synthèse niveau 16). Motifs de non disponibilité des données : les nouveaux fichiers SIREN (2006, 2007) de l’Insee sont indisponibles à la DARES. L’adaptation du fichier SIREN par la DARES pour l’exploitation des données n’a pas encore été réalisée. Indicateur introduit en 2007 et maintenu en 2008.
 
-<!-- tableau id=p147-t660 pages=147 -->
-| INDICATEUR 5.4 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : - 26 ans, 26-45 ans, + 45 ans) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 5.4 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : - 26 ans, 26-45 ans, + 45 ans)
 
 <!-- tableau id=p147-t702 pages=147 -->
 (du point de vue du citoyen)
@@ -5853,17 +5826,13 @@ ACTION n° 04 : Lutte contre le travail illégal
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p198-t127 pages=198 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Cibler l’intervention des services d’inspection sur les priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Cibler l’intervention des services d’inspection sur les priorités de la politique du travail |
-| INDICATEUR 1.1 : Part des contrôles portant sur les priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Part des contrôles portant sur les priorités de la politique du travail
 
 <!-- tableau id=p198-t262 pages=198 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles portant sur les priorités de la politique du travail | % |  | 17,93 |  | 19,5 | 20,39 |  |
@@ -6942,12 +6911,7 @@ ACTION n° 07 : Fonds social européen - Assistance technique
 
 ##### OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs
 
-<!-- tableau id=p231-t232 pages=231 -->
-OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs
-
-| INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année
 
 <!-- tableau id=p231-t274 pages=231 -->
 (du point de vue de l’usager)
@@ -6963,10 +6927,7 @@ OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des o
 
 Commentaires techniques : Le taux de délégations de crédits effectives sur les deux premiers mois a été conforme à la prévision pour l’ensemble des programmes, sauf sur le programme 111. L’indicateur sera supprimé dans le PAP 2009, la cible étant globalement  atteinte.
 
-<!-- tableau id=p231-t469 pages=231 -->
-| INDICATEUR 1.2 : Proportion des crédits d’intervention délégués ou pilotés au niveau régional, par programme |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.2 : Proportion des crédits d’intervention délégués ou pilotés au niveau régional, par programme
 
 <!-- tableau id=p231-t512 pages=231 -->
 (du point de vue de l’usager)

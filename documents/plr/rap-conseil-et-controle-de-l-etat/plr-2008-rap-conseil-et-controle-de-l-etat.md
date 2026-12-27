@@ -631,17 +631,13 @@ ACTION n° 06 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de jugement |
-| INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p024-t262 pages=24 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d’Etat. | année | 9 mois et 19 jours | 10 mois | 1 an | 10 mois | 9 mois et 15 jours | 1 an |
@@ -718,17 +714,15 @@ Au Conseil d’État, malgré l’augmentation des entrées, liée au contentieu
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p026-t257 pages=26 -->
-ANALYSE DES RÉSULTATS
+Les taux d’annulation des décisions rendues par une juridiction de niveau inférieur sont également satisfaisants. L’augmentation du nombre d’affaires jugées ne s’est donc pas traduite par une moindre qualité des décisions juridictionnelles. Le taux d’annulation des jugements des tribunaux administratifs demeure inférieur à la cible en appel, et s’en rapproche dans le cadre des contentieux où leur contestation se fait directement devant le Conseil d’État. Le taux d’annulation des arrêts des cours administratives d’appel par le Conseil d’État reste inférieur à la cible.
 
-|  |
-| --- |
-| Les taux d’annulation des décisions rendues par une juridiction de niveau inférieur sont également satisfaisants. L’augmentation du nombre d’affaires jugées ne s’est donc pas traduite par une moindre qualité des décisions juridictionnelles. Le taux d’annulation des jugements des tribunaux administratifs demeure inférieur à la cible en appel, et s’en rapproche dans le cadre des contentieux où leur contestation se fait directement devant le Conseil d’État. Le taux d’annulation des arrêts des cours administratives d’appel par le Conseil d’État reste inférieur à la cible. OBJECTIF n° 3 : Améliorer l’efficience des juridictions |
-| INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Améliorer l’efficience des juridictions
+
+### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel
 
 <!-- tableau id=p026-t444 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d’Etat | Nbre | 80 | 85 | 80 | 83 | 86 | 80 |
@@ -1744,17 +1738,13 @@ ACTION n° 03 : Communication et international
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t127 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation |
-| INDICATEUR 1.1 : Avis rendus au gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Avis rendus au gouvernement
 
 <!-- tableau id=p058-t274 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’avis produits sur saisine gouvernementale | nombre | 5 | 4 | 2 | 2 | 8 | 2 |
@@ -2563,17 +2553,13 @@ ACTION n° 04 : Soutien aux activités des juridictions financières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p080-t127 pages=80 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au respect de la régularité et de la fiabilité de la gestion et des comptes publics |
-| INDICATEUR 1.1 : Proportion de la masse financière jugée ou certifiée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion de la masse financière jugée ou certifiée
 
 <!-- tableau id=p080-t262 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etat* | % | 10,1 | 19,3 | 18 | 18 à 20 | 18,6 | 15 à 25 |

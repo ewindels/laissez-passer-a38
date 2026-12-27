@@ -607,17 +607,13 @@ En CP, 727,18 M€ ont été consommés, soit un taux de consommation de 99,99 %
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 Amélioration des procédures de signalement, de protection et de conservation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées nationaux : suivi du récolement décennal des musées nationaux sans les musées de la préhistoire | % | 51,11 | 57,67 | 100 | sous-indicateur supprimé | 65,99 | 100 |
@@ -732,16 +728,11 @@ Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.4), le mi
 
 #### OBJECTIF N° 2 Accroître l'accès du public au patrimoine national
 
-<!-- tableau id=p029-t138 pages=29 -->
-OBJECTIF N° 2 Accroître l'accès du public au patrimoine national
-
-|  |
-| --- |
-| INDICATEUR 2.1 Accessibilité des collections au public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p029-t220 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées nationaux : taux d’ouverture des salles | % | 92,02 | 91,69 | > 95 | > 95 | 93,58 | > 95 |
@@ -840,16 +831,11 @@ Pour les archives nationales, deux nouveaux services départementaux d’archive
 
 #### OBJECTIF N° 3 Elargir les sources d'enrichissement des patrimoines publics
 
-<!-- tableau id=p033-t232 pages=33 -->
-OBJECTIF N° 3 Elargir les sources d'enrichissement des patrimoines publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p033-t324 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des crédits des partenaires sur travaux MH / Montant des subventions versées par l'État | ratio | 2,36 | 2,09 | > 2 | > 2 | 2,09 | > 2 |
@@ -5084,17 +5070,13 @@ La réalisation de nouveaux équipements verra l’achèvement des projets lanc�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p132-t127 pages=132 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p132-t308 pages=132 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d'aides à la création par l'État | % | 49 | 49 | >46 | 48 | 46 | > 46 |
@@ -5169,16 +5151,11 @@ La place de la création dans les structures de production augmente sensiblement
 
 #### OBJECTIF N° 2 Donner des bases économiques et professionnelles solides à la création
 
-<!-- tableau id=p134-t138 pages=134 -->
-OBJECTIF N° 2 Donner des bases économiques et professionnelles solides à la création
-
-|  |
-| --- |
-| INDICATEUR 2.1 Équilibre financier des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p134-t220 pages=134 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recette moyenne par place offerte | € | 62 | 59 | 57 | 59 | 63 | >57 |
@@ -5300,16 +5277,11 @@ Les conventions d’objectifs avec les structures et leur évaluation constituen
 
 #### OBJECTIF N° 3 Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
-<!-- tableau id=p137-t138 pages=137 -->
-OBJECTIF N° 3 Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Fréquentation des lieux subventionnés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p137-t220 pages=137 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 477 792 | 5 550 099 | 5 400 000 | 5 550 000 | 5 541 190 | > 5 400 000 |
@@ -5376,16 +5348,11 @@ En termes de public scolaire, à périmètre constant, la part du public scolair
 
 #### OBJECTIF N° 4 Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
 
-<!-- tableau id=p139-t138 pages=139 -->
-OBJECTIF N° 4 Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
-
-|  |
-| --- |
-| INDICATEUR 4.1 Effort de diffusion territoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p139-t220 pages=139 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : taux de représentations hors ville siège des structures de production et de diffusion subventionnées | % | 36 | 36 | >35 | >35 | 36 | > 35 |
@@ -8678,17 +8645,13 @@ Le ministère sera également fortement mobilisé sur la réforme de l’adminis
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p219-t127 pages=219 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p219-t295 pages=219 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 82,17 | 81,44 | - | - | 80,55 | - |
@@ -8748,16 +8711,11 @@ Dans le secteur du patrimoine, on note un taux d'insertion dans le champ en fort
 
 #### OBJECTIF N° 2 Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
-<!-- tableau id=p220-t528 pages=220 -->
-OBJECTIF N° 2 Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p220-t608 pages=220 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des enfants et des jeunes en âge scolaire ayant bénéficié d’une action éducative d'une structure subventionnée par le ministère de la Culture et de la Communication | % | 27,77 | 28,82 | 28,5 | 29 | 34,30 | 30 |
@@ -8832,16 +8790,11 @@ En termes d’accessibilité, le ministère poursuit ses efforts et les oriente,
 
 #### OBJECTIF N° 3 Optimiser l'utilisation des crédits dédiés aux fonctions soutien
 
-<!-- tableau id=p223-t138 pages=223 -->
-OBJECTIF N° 3 Optimiser l'utilisation des crédits dédiés aux fonctions soutien
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p223-t220 pages=223 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût des fonctions soutien par ETP (hors charges immobilières) | K€ | 10,0 | 9 | 10 | 10 | 9,5 | < 10 |

@@ -442,17 +442,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes |
-| INDICATEUR    mission 1.1 – Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'application des lois
 
 <!-- tableau id=p018-t286 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 94 | 95 | Non rempli | Non déterminé | 88 | Non rempli |
@@ -4515,17 +4511,13 @@ L’optimisation des fonctions support demeure également une préoccupation con
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p118-t128 pages=118 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF 1 – Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p118-t274 pages=118 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nb | 475 | 477 | 475 | 450 | 470 | 475 |

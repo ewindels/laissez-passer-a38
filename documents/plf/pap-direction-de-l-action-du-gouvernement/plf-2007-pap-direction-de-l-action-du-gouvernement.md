@@ -709,12 +709,9 @@ Cette action comprend les subventions allouées à trois organismes : l’IRES, 
 
 ## OBJECTIF n° 1 : Améliorer l’information du citoyen sur les actions du Gouvernement (du point de vue du citoyen)
 
-<!-- tableau id=p029-t283 pages=29 -->
 Cet objectif vise à mesurer la performance du Service d’Information du Gouvernement (SIG).
 
-| INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales/crédits propres du SIG utilisés sur l’année pour les campagnes de communication |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales/crédits propres du SIG utilisés sur l’année pour les campagnes de communication
 
 <!-- tableau id=p029-t325 pages=29 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

@@ -315,15 +315,11 @@ Dans un second temps, ces travaux de préparation ont débouché sur un dossier 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le parc immobilier
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le parc immobilier |
-| INDICATEUR 1.1 Performance énergétique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Performance énergétique
+
+(du point de vue du contribuable)
 
 Unité 2016 Réalisation
 
@@ -718,17 +714,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p028-t308 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | SO | SO | 33 | 20 | 18 | 25 |
@@ -750,16 +742,11 @@ En tout état de cause, 2018 a constitué une phase de lancement d’un disposit
 
 ### S'assurer de l'efficacité des projets financés
 
-<!-- tableau id=p029-t139 pages=29 -->
-S'assurer de l'efficacité des projets financés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des projets entraînant une hausse significative de satisfaction auprès des agents et des usagers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des projets entraînant une hausse significative de satisfaction auprès des agents et des usagers
 
 <!-- tableau id=p029-t220 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de projets ayant généré une augmentation de la satisfaction des usagers de plus de 15 % | % | SO | SO | 70 | SO | SO | 85 |

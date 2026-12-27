@@ -550,17 +550,13 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Réduire les délais de jugement |
-| La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p021-t346 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | au Conseil d'État | année | 7 mois et 20 jours | 7 mois et 29 jours | 9 mois | 8 mois et 7 jours | 9 mois | 9 mois |
@@ -1737,17 +1733,13 @@ L’année 2022 marquera donc une étape majeure puisque la nouvelle mandature d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t128 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR    mission 1.1 – Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Production intellectuelle du CESE
 
 <!-- tableau id=p051-t318 pages=51 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | Nb | 28 | 22 | 18 | 22 | 23 | 30 |

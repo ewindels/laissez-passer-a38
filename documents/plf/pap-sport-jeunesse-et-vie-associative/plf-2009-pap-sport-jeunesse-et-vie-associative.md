@@ -644,10 +644,7 @@ Précisions méthodologiques :
 
 Précisions méthodologiques : L’écart entre le taux de licences féminines et le taux de licences au plan national est présenté sous forme d’indice c'est-à-dire sous forme du rapport entre le taux de licences au plan national et le taux de licences féminines. Ainsi, pour 2007, le taux de licences au plan national est près de 1,5 fois plus élevé (+146%) que le taux de licences féminines (25,2% / 17,3% -> 146%). Le champ géographique est la France métropolitaine et les départements d’outre mer hors collectivités d’outre mer (COM). Le taux de licences féminines est estimé en 2007 à 17,3% (5,68 millions de licences féminines hors COM / 32,77 millions de femmes hors COM) alors que le taux de licences au plan national, en 2007, est estimé à 25,2% (16,05 millions de licences hors COM / 63,75 millions de personnes). Il est rappelé que pour 100 licences délivrées en 2007, 35,4 l’ont été à des femmes et 64,6 à des hommes. Sources des données : Insee Bilan démographique 2006 – MEOS Licences sportives, recensement 2007.
 
-<!-- tableau id=p032-t624 pages=32 -->
-| INDICATEUR 1.5 : Ecart entre le taux de licences dans les quartiers sensibles et le taux de licences au plan national |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.5 : Ecart entre le taux de licences dans les quartiers sensibles et le taux de licences au plan national
 
 <!-- tableau id=p032-t666 pages=32 -->
 (du point de vue de l’usager)
@@ -2759,10 +2756,7 @@ Précisions méthodologiques : on entend par :
 
 La finalité première des formations professionnelles dans le champ de l’animation conduisant au Brevet d’Aptitude Professionnel d’Assistant Animateur Technique (BAPAAT), au Brevet d’État d’Animateur Technique de l’Éducation Populaire et de la jeunesse (BEATEP), au Brevet Professionnel de la Jeunesse de l’Éducation Populaire et du Sport (BPJEPS -nouveau diplôme), au Diplôme d’État aux Fonctions d’Animateurs (DEFA) et au Diplôme d’État de Directeur de Projet d’Animation et de Développement (DE-DPAD) est de conduire à une insertion professionnelle réussie. L’évaluation doit donc reposer sur une observation des débuts de carrière afin d’identifier toutes les situations traversées par les diplômés entre leur sortie du système éducatif et la date de l’enquête : emploi, chômage, inactivité, formation ou études.
 
-<!-- tableau id=p098-t666 pages=98 -->
-| INDICATEUR 5.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p098-t708 pages=98 -->
 (du point de vue du citoyen)

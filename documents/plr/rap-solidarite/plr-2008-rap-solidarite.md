@@ -915,17 +915,13 @@ ACTION n° 04 : Rapatriés
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer la cohésion sociale par une réduction de la pauvreté
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la cohésion sociale par une réduction de la pauvreté |
-| INDICATEUR 1.1 : Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil
 
 <!-- tableau id=p035-t262 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil | % | 18,2 | indicateur livré à l’été 2009 | 15 |  | nd | 7 |
@@ -2246,12 +2242,7 @@ ACTION n° 02 : Autres expériences en matière sociale et d’économie sociale
 
 #### OBJECTIF n° 1 : Inciter les bénéficiaires à reprendre un emploi
 
-<!-- tableau id=p080-t232 pages=80 -->
-OBJECTIF n° 1 : Inciter les bénéficiaires à reprendre un emploi
-
-| INDICATEUR 1.1 : Différentiel entre le taux d’emploi des allocataires de minima en territoire expérimental et celui des allocataires hors territoire expérimental |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Différentiel entre le taux d’emploi des allocataires de minima en territoire expérimental et celui des allocataires hors territoire expérimental
 
 <!-- tableau id=p080-t274 pages=80 -->
 (du point de vue du citoyen)
@@ -3308,17 +3299,13 @@ ACTION n° 03 : Protection des enfants et des familles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t127 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants |
-| INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans
 
 <!-- tableau id=p114-t286 pages=114 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. | % | 71 | 74 | 80 |  | 91 | 80 |
@@ -3402,13 +3389,7 @@ La baisse de 1,2% s'explique notamment par la baisse sensible (-10%) du pourcent
 
 #### OBJECTIF n° 4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux
 
-<!-- tableau id=p117-t215 pages=117 -->
-OBJECTIF n° 4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux
-
-| INDICATEUR 4.1 : Pourcentage des comptes rendus d’appels téléphoniques transmis par le Service |
-| --- |
-| national d’accueil téléphonique de l’enfance en danger (SNATED) aux conseils généraux ayant donnés lieu à une décision de protection de l’enfance |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Pourcentage des comptes rendus d’appels téléphoniques transmis par le Service national d’accueil téléphonique de l’enfance en danger (SNATED) aux conseils généraux ayant donnés lieu à une décision de protection de l’enfance
 
 <!-- tableau id=p117-t270 pages=117 -->
 (du point de vue de l’usager)
@@ -3426,10 +3407,7 @@ Source des données : DGAS, GIPED. Si la collecte des données relatives au nomb
 
 - 3541 (= 86,4 %) faisaient état d'une mesure antérieure et / ou consécutive.
 
-<!-- tableau id=p117-t529 pages=117 -->
-| INDICATEUR 4.2 : Pourcentage des établissements faisant l’objet d’un contrôle dans les deux mois suivant un signalement de maltraitance |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Pourcentage des établissements faisant l’objet d’un contrôle dans les deux mois suivant un signalement de maltraitance
 
 <!-- tableau id=p117-t572 pages=117 -->
 (du point de vue de l’usager)
@@ -4611,17 +4589,13 @@ ACTION n° 06 : Pilotage du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p155-t127 pages=155 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie |
-| INDICATEUR 1.1 : Délai moyen de traitement des dossiers |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délai moyen de traitement des dossiers
 
 <!-- tableau id=p155-t274 pages=155 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des dossiers | mois |  | 3,7 | 4 |  | 4,2 | 4 |
@@ -5981,17 +5955,13 @@ ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p199-t127 pages=199 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources |
-| INDICATEUR 1.1 : Indice de satisfaction ou de renoncement aux soins des bénéficiaires de la CMUc |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Indice de satisfaction ou de renoncement aux soins des bénéficiaires de la CMUc
 
 <!-- tableau id=p199-t262 pages=199 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des bénéficiaires de la CMUc | /10 | 7,9 | 7,6 | 8 | 8 | 7,1 | 8 |
@@ -7081,17 +7051,13 @@ ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p234-t127 pages=234 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches |
-| INDICATEUR 1.1 : Proportion d’accords collectifs (de branche ou d’entreprise) incluant une clause visant à la réduction des inégalités / nombre total d’accords |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion d’accords collectifs (de branche ou d’entreprise) incluant une clause visant à la réduction des inégalités / nombre total d’accords
 
 <!-- tableau id=p234-t286 pages=234 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’accords de branche | % | 3,08 | 4,02 | 6 |  | 5 | 6 |
@@ -8330,17 +8296,13 @@ ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p269-t127 pages=269 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat |
-| INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO)
 
 <!-- tableau id=p269-t286 pages=269 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention de la légionellose dans les établissements de santé : pourcentage des établissements contrôlés | % | 11,9 | 9,31 | 10 |  | 11,7 | 10 |

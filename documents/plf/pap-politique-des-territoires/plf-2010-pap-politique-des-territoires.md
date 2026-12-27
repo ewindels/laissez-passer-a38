@@ -758,10 +758,7 @@ L’objectif est destiné à souligner l’importance que revêt la création d�
 <!-- p. 34 -->
 <!-- entete-page: 34 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p034-t124 pages=34 -->
-| INDICATEUR 2.1 : Taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires
 
 <!-- tableau id=p034-t160 pages=34 -->
 (du point de vue du citoyen)

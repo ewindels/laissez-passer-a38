@@ -774,10 +774,7 @@ par rapport au nombre de places d’hébergement"
 
 Précisions méthodologiques sous- indicateur 1 : Cet indicateur mesure la bonne adéquation de la répartition des maisons relais sur le territoire en fonction de la  population cible Le coefficient de variation est un indicateur de dispersion (écart type par rapport à la moyenne). Plus on se rapproche de zéro, plus l’objectif de couverture du territoire est réalisé. Source : Enquête annuelle à partir des recueils de données CNAF et DGAS / DRASS / DDASS. Au numérateur : écart-type du ratio nombre de places en maisons-relais/ population cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans). Source des données : DGAS/DRASS/DDASS. Enquête annuelle à partir du recueil des données CNAF et DGAS. Périodicité : annuelle Cette présentation est connue des services déconcentrés et ne pose pas de problème. La DGAS fournit chaque année pour chaque département le coefficient de variation qui le regarde. Précisions méthodologiques sous-indicateur 2 : Nombre de places en résidences d’accueil et maisons-relais / Nombre de places d’hébergement (CHU et CHRS). Source des données : Maison-relais : base de données nationale Hébergement (CHU et CHRS) : tableau de bord DGAS
 
-<!-- tableau id=p034-t567 pages=34 -->
-| INDICATEUR 2.4 : Proportion du public accueilli en maison relais qui relève du public cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Proportion du public accueilli en maison relais qui relève du public cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans)
 
 <!-- tableau id=p034-t610 pages=34 -->
 (du point de vue du contribuable)
@@ -891,12 +888,9 @@ Précisions méthodologiques : L’indicateur retenu permet de mesurer d’une p
 
 - un candidat qui obtient une partie d'un diplôme par VAE, puis poursuit son parcours par la formation et obtient son diplôme à l'issue des épreuves de certification ne sera pas comptabilisé dans les diplômés VAE, - à l'inverse un candidat qui obtient une partie d'un diplôme à l'issue des épreuves de certification (ou par dispenses d'épreuves de certification), poursuit son parcours par la VAE et obtient ainsi son diplôme, sera comptabilisé dans les diplômés VAE. Champ couvert : diplômes en travail social délivrés par les DRASS. Numérateur : Nombre de diplômes de travail social délivrés par les DRASS centre d’examen par validation des acquis de l’expérience (VAE) (totale ou partielle complétée par formation ou expérience) : enquête DGAS auprès des DRASS. Dénominateur : Nombre de diplômes délivrés par les DRASS, centres d’examen, par VAE et à l’issue des épreuves de certification : enquête DGAS SOLEN auprès des DRASS . Source des données : DGAS/DRASS/. Nombre de diplômes délivrés par les DRASS à l’issue d’une VAE (enquête DGAS auprès des DRASS) OBJECTIF n° 5 : Parachever la mise en oeuvre des mesures de solidarité en faveur des rapatriés et harkis.
 
-<!-- tableau id=p038-t610 pages=38 -->
 3.145 dossiers ont été effectivement déposés dont 719 déclarés éligibles ; Ces derniers ont tous été examinés et doivent donner lieu à paiement avant la fin 2008.
 
-| INDICATEUR 5.1 : Pourcentage des enfants de harkis inscrits dans le dispositif qui bénéficient d’un retour vers l’emploi |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Pourcentage des enfants de harkis inscrits dans le dispositif qui bénéficient d’un retour vers l’emploi
 
 <!-- tableau id=p038-t653 pages=38 -->
 (du point de vue de l’usager)
@@ -4646,11 +4640,7 @@ Objectif concourant aux politiques transversales suivantes :
 
 -ville ; - inclusion sociale. L’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU ») vise à promouvoir la mixité sociale au sein des agglomérations. C’est pourquoi elle fait obligation aux communes des agglomérations de plus de 50 000 habitants d’atteindre, sur 20 ans, le seuil minimal de 20 % de logements locatifs sociaux. L’application progressive de cette disposition doit permettre, non seulement d’augmenter l’offre locative sociale, mais surtout d’en rééquilibrer la répartition entre les communes. Cet objectif doit en toute logique conduire l’État et, depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales, les collectivités locales (à qui la compétence logement a été déléguée), à mieux cibler les financements apportés et ainsi donner, dans l’exercice de programmation des aides au logement social, priorité aux opérations situées dans les communes « déficitaires ».
 
-<!-- tableau id=p159-t518 pages=159 -->
-| INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à |
-| --- |
-| l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
 <!-- tableau id=p159-t573 pages=159 -->
 (du point de vue du citoyen)

@@ -6002,10 +6002,7 @@ En ce qui concerne les efforts vers les zones prioritaires en matière d’éduc
 
 Précisions méthodologiques : Le périmètre de cet indicateur a été actualisé : l’indicateur prend en compte les établissements publics du ministère de la culture et recevant du public, y compris les monuments relevant de la compétence du Centre des monuments historiques (CMN) (soit environ 90 lieux pour le seul CMN). La liste des sites relevant de la compétence du CMN a été mise à jour et exclut donc désormais les établissements décentralisés : haut koenigsbourg, jumièges et chambord. Il est à noter que les établissements labellisés sont les suivants : le Louvre, la CSI, le Centre Pompidou, la BPI, le Musée Rodin, la BnF, le musée d’Orsay et les Arts Déco, le site d’Aigues-Mortes, l’Arc de triomphe, la chapelle expiatoire, les grottes de la Vézère, le Panthéon et la basilique Saint-Denis et le château et les remparts de Carcassonne. Mode de calcul : on rapporte, en %, la fréquentation des lieux labellisés à la fréquentation globale des lieux susceptibles de recevoir le label. Il est à noter que l’augmentation d’1 point de l’indicateur correspond à une augmentation de plus de 380 000 entrées. NB : à ce jour, la fréquentation des sites du CMN et de l’ensemble des sites du spectacle vivant a été actualisée pour 2007, mais celle des autres EP date de 2006 et sera mise à jour dès que possible. Sources des données : association “Tourisme/Handicap” organisme porteur du label “ Tourisme/Handicap ”, mission des publics de la DDAI, CMN, DAPA.
 
-<!-- tableau id=p205-t546 pages=205 -->
-| INDICATEUR 3.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p205-t588 pages=205 -->
 (du point de vue du contribuable)

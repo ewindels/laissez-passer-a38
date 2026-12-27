@@ -1316,10 +1316,7 @@ Précisions méthodologiques
 
 L’extraction des données relatives aux calamités agricoles ayant été améliorée, les données de cet indicateur ont été entièrement révisées depuis 2008. Construction de l’indicateur : La durée moyenne en jours, pour les sinistres dont les premiers paiements sont intervenus dans l’année considérée, entre la réunion du comité départemental d’expertise (CDE) réuni en vue de demander la reconnaissance du caractère de calamité agricole et le premier ordre de paiement à des agriculteurs sinistrés donné par la direction départementale des territoires (DDT) à la trésorerie générale du département. Cet indicateur rend compte du délai écoulé entre le constat de dommages causés par un aléa climatique (CDE réuni à cet effet) et les premières indemnisations versées aux sinistrés dans le cadre du régime des calamités agricoles. Méthode de calcul : Nombre de jours total de l’année N écoulés entre le constat de dommages causés par un aléa climatique et les premières indemnisations versées aux sinistrés dans le cadre des régimes de calamités agricoles rapporté au nombre d’aléas climatiques de l’année N. Source des données : DGPAAT Explication des prévisions : L’augmentation observée en 2009 est liée à la tempête Klaus. L’objectif 2013 dans le cadre de la déclinaison de la loi de modernisation de l’agriculture et de la pêche est de réduire le temps nécessaire aux versements des indemnisations.
 
-<!-- tableau id=p047-t462 pages=47 -->
-| INDICATEUR 5.3 : Taux de pénalité financière (refus d’apurement) au titre de la politique agricole commune (PAC) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.3 : Taux de pénalité financière (refus d’apurement) au titre de la politique agricole commune (PAC)
 
 <!-- tableau id=p047-t498 pages=47 -->
 (du point de vue du contribuable)
@@ -5381,10 +5378,7 @@ Les pratiques agricoles mises en œuvre par les agriculteurs font largement appe
 <!-- p. 164 -->
 <!-- entete-page: 164 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
-<!-- tableau id=p164-t124 pages=164 -->
-| INDICATEUR 1.1 : Taux des non conformités au regard de l’application de la réglementation en matière d’utilisation des produits phytosanitaires |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux des non conformités au regard de l’application de la réglementation en matière d’utilisation des produits phytosanitaires
 
 <!-- tableau id=p164-t160 pages=164 -->
 (du point de vue du citoyen)
@@ -5400,15 +5394,11 @@ Source des données : Les données relatives aux contrôles de l’utilisation d
 
 #### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
-<!-- tableau id=p164-t416 pages=164 -->
-INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p164-t433 pages=164 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de doses unités de pesticides (indicateur Ecophyto 2018) | Million | 67 | 67 | en baisse | 62 | 60 | 53 |

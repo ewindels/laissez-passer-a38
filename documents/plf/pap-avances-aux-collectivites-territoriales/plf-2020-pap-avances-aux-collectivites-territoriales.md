@@ -605,17 +605,13 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t128 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine
 
-|  |
-| --- |
-| OBJECTIF Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine |
-| INDICATEUR Taux de versement des avances aux collectivités sur contributions directes locales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- tableau id=p029-t303 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de versement des avances aux collectivités sur contributions directes locales | % | 99,59 | 99,38 | 100 | 100 | 100 | 100 |

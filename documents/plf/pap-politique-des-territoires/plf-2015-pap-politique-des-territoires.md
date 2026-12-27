@@ -432,10 +432,7 @@ La prévision actualisée 2014 a été revue à la baisse compte tenu des résul
 
 L’objectif vise à mesurer les effets des politiques mises en œuvre par le CGET pour la redynamisation des territoires confrontés à des difficultés économiques ou géographiques. La création et le maintien d’emplois dans les zones fragilisées est essentiel dans la réalisation de cet objectif, notamment pour les territoires confrontés aux restructurations des sites de défense. L’accès aux services publics ou collectifs pour tous les citoyens est une condition nécessaire pour la redynamisation des territoires. A cet égard, les maisons de services au public constituent un dispositif novateur pour une progression de l’accessibilité des services.
 
-<!-- tableau id=p026-t490 pages=26 -->
-| INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p026-t527 pages=26 -->
 (du point de vue du citoyen)

@@ -342,17 +342,13 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'efficacité et l'attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'efficacité et l'attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 – Contribution à l'exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Contribution à l'exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p016-t274 pages=16 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 13,4 | 12,2 | 15,8 | 21,7 | 26,3 (provisoire) | 19,5 |
@@ -891,17 +887,13 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t128 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'utilisation du matériel roulant |
-| INDICATEUR 1.1 – Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant
 
 <!-- tableau id=p033-t274 pages=33 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de trains supprimés à cause d’une défaillance du matériel roulant | % | 0,56 | 0,49 | 0,3 | 0,3 | 0,60 | 0,30 |

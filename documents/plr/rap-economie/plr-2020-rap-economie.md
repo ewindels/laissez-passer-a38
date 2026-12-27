@@ -684,17 +684,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t128 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer l'efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer l'efficacité des aides aux entreprises |
-| INDICATEUR    mission 1.1 – Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p025-t286 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance de la valeur ajoutée des entreprises aidées par Bpifrance financement et le taux de croissance de la valeur ajoutée des entreprises comparables | points | 5,2 | 4,4 | >0 | 5 | > 0 | > 0 |
@@ -3829,17 +3825,13 @@ La crise sanitaire, qui a entraîné un léger retard de déploiement, conjugué
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t128 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Couvrir intégralement la France en accès à très haut débit d'ici 2022
 
-|  |
-| --- |
-| OBJECTIF 1 – Couvrir intégralement la France en accès à très haut débit d'ici 2022 |
-| INDICATEUR 1.1 – Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- tableau id=p106-t290 pages=106 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 | % | 81 | 83 | 85 | 85 | 85 | 85 |
@@ -4308,17 +4300,13 @@ Afin de permettre à tous les publics de comprendre les publications de l’Inse
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p121-t128 pages=121 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 – Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p121-t302 pages=121 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des comptes trimestriels | jours | 0 pour 46 tableaux, 22 pour 2 tableaux (soit 0,9 en moyenne) | 0 | 0 | 0 | 0 | 0 |
@@ -5685,17 +5673,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p155-t128 pages=155 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la qualité de l'analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la qualité de l'analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 – Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p155-t298 pages=155 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du PIB |  |  |  |  |  |  |  |

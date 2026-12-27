@@ -667,17 +667,13 @@ Enfin, le décret n° 2023-829 du 29 août 2023 crée l’Office mineurs (OFMIN
 
 ##### LA PRÉVENTION DE LA RÉCIDIVE
 
-<!-- tableau id=p024-t197 pages=24 -->
-LA PRÉVENTION DE LA RÉCIDIVE
+#### OBJECTIF DPT-905 Favoriser les conditions d'insertion professionnelle des détenus
 
-|  |
-| --- |
-| OBJECTIF DPT-905 Favoriser les conditions d'insertion professionnelle des détenus |
-| INDICATEUR P107-498-499 Pourcentage de personnes détenues bénéficiant d'une activité rémunérée à l'intérieur des établissements pénitentiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR P107-498-499 Pourcentage de personnes détenues bénéficiant d'une activité rémunérée à l'intérieur des établissements pénitentiaires
 
 <!-- tableau id=p024-t404 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de personnes détenues bénéficiant d'une activité rémunérée à l'intérieur des établissements pénitentiaires | % | 30.4 | 28.1 | 35 | 44,5 | 48 | 50 |
@@ -783,18 +779,15 @@ Pour le sous-indicateur 2, l’augmentation traduit la dynamique portée par la 
 
 #### OBJECTIF DPT-906 Optimiser la prise en charge des mineurs délinquants
 
-<!-- tableau id=p027-t151 pages=27 -->
-OBJECTIF DPT-906 Optimiser la prise en charge des mineurs délinquants
+LA PRISE EN COMPTE DES VICTIMES
 
-|  |
-| --- |
-| LA PRISE EN COMPTE DES VICTIMES |
-| OBJECTIF DPT-907 Développer l'efficacité des dispositifs permettant l'accompagnement et l'indemnisation des victimes |
-| INDICATEUR P101-519-4367 Taux de prise en charge des victimes d'infractions pénales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### OBJECTIF DPT-907 Développer l'efficacité des dispositifs permettant l'accompagnement et l'indemnisation des victimes
+
+#### INDICATEUR P101-519-4367 Taux de prise en charge des victimes d'infractions pénales
 
 <!-- tableau id=p027-t412 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de prise en charge des victimes d'infractions pénales | % | 68,1 | 68 | 68 | 69 | 69 | 69 |
@@ -831,17 +824,13 @@ La tendance longue d’amélioration devrait se poursuivre pour se stabiliser à
 
 ##### LA PRÉVENTION PAR L'ÉDUCATION
 
-<!-- tableau id=p030-t197 pages=30 -->
-LA PRÉVENTION PAR L'ÉDUCATION
+#### OBJECTIF DPT-866 Conduire le maximum d'élèves au niveau de compétences attendues en fin de scolarité et à l'obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF DPT-866 Conduire le maximum d'élèves au niveau de compétences attendues en fin de scolarité et à l'obtention des diplômes correspondants |
-| INDICATEUR P141-325-10095 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR P141-325-10095 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p030-t422 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en langue française à l'oral et à l'écrit (domaine 1) - en REP+ | % | Sans objet | 70,5 | Sans objet | Sans objet | 75 | Sans objet |
@@ -1065,17 +1054,13 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 
 ##### L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
 
-<!-- tableau id=p036-t476 pages=36 -->
-L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
+#### OBJECTIF DPT-883 Faire respecter l'école et ses obligations
 
-|  |
-| --- |
-| OBJECTIF DPT-883 Faire respecter l'école et ses obligations |
-| INDICATEUR P230-11408-346 Taux d'absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR P230-11408-346 Taux d'absentéisme des élèves
 
 <!-- tableau id=p036-t673 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 4,1 | 6,9 | 3 | 3 | 2,5 | 2,5 |
@@ -1183,17 +1168,13 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 
 ##### LA SANTÉ
 
-<!-- tableau id=p042-t197 pages=42 -->
-LA SANTÉ
+#### OBJECTIF DPT-884 Promouvoir la santé des élèves
 
-|  |
-| --- |
-| OBJECTIF DPT-884 Promouvoir la santé des élèves |
-| INDICATEUR P230-349-348 Proportion d’élèves ayant bénéficié de visites médicales et de dépistage obligatoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR P230-349-348 Proportion d’élèves ayant bénéficié de visites médicales et de dépistage obligatoires
 
 <!-- tableau id=p042-t394 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Élèves ayant bénéficié d'un dépistage infirmier dans leur 12e année | % | Non déterminé | 71 | 80 | 85 | 87 | 90 |
@@ -1236,17 +1217,13 @@ Pour les élèves relevant d’un dépistage infirmier dans leur 12e année, soi
 
 ##### LA LUTTE CONTRE LA DROGUE ET LA TOXICOMANIE
 
-<!-- tableau id=p043-t447 pages=43 -->
-LA LUTTE CONTRE LA DROGUE ET LA TOXICOMANIE
+#### OBJECTIF DPT-2484 Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-|  |
-| --- |
-| OBJECTIF DPT-2484 Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies |
-| INDICATEUR P129-10603-12879 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR P129-10603-12879 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p043-t658 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | % | 69 | 71 | 73 | 74 | 75 | 75 |

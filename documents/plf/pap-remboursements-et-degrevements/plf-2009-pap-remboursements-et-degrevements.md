@@ -1075,10 +1075,7 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 
 L’objectif est d’améliorer le service à l’usager en réduisant le délai entre le dépôt d’une contestation de la taxe mise à sa charge et la disposition par l’usager de la restitution afférente. Cet objectif s’inscrit de manière corrélative à l’ensemble des travaux dépendant du programme « gestion fiscale et financière de l’État et du secteur public local » et qui visent à faire diminuer le volume des réclamations contentieuses par des actions préventives (meilleure information dispensée aux contribuables…). La réalisation de cet objectif s’appuie sur le traitement efficace des déclarations, demandes ou réclamations et sur un développement des modalités de restitution par virement. L’indicateur porte sur les délais de traitement de réclamations contentieuses relatives à la taxe d’habitation (TH).
 
-<!-- tableau id=p048-t345 pages=48 -->
-| INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p048-t387 pages=48 -->
 (du point de vue de l’usager)

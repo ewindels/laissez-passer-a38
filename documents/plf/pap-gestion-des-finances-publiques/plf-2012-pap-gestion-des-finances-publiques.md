@@ -1256,10 +1256,7 @@ Précisions méthodologiques
 
 Exprimé en taux, cet indicateur comprend, au dénominateur, le nombre total des opérations de contrôle fiscal externe au titre d’une année. Au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal externe ayant détectées des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance déclarative après mise en demeure) et leur niveau (il est nécessaire soit qu’elles dépassent un montant de 7 500 euros et qu’elles représentent plus de 30 % des droits éludés, soit qu'elles représentent plus de 50 % du total des pénalités appliquées intérêts de retard compris). La cible de 29 % fixée à l'horizon 2013 se veut un bon compromis entre la volonté de la DGFiP d'être présente sur tous les créneaux de la fraude, y compris ceux où le niveau de recouvrement des créances se révèle plus faible, et les finalités budgétaires de l'activité du contrôle fiscal qui n'en demeurent pas moins importantes. Source de données : DGFiP
 
-<!-- tableau id=p053-t658 pages=53 -->
-| INDICATEUR 4.2 : Taux de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2
 
 <!-- tableau id=p053-t695 pages=53 -->
 (du point de vue du contribuable)
@@ -1437,10 +1434,7 @@ Précisions méthodologiques
 
 L’indicateur rapporte le nombre total d’accords locaux de dématérialisation conclus avec les ordonnateurs du secteur public local dans chacun des trois domaines concernés par le champ de mise en œuvre de la dématérialisation (paye - titres de recettes et pièces justificatives de recette – mandats et pièces justificatives de dépense) au volume total du potentiel ciblé, à savoir les régions, les départements, les communes de plus de 20 000 habitants, les communautés urbaines, les hôpitaux de plus de 600 lits (et plus de 300 lits pour le volet titres de recette) et les offices publics de l’habitat. Le panel de collectivités cibles comprend en outre six collectivités de petite taille par département. Il représente 4730 conventions ciblées, pour les trois champs de dématérialisation. Il est précisé que l’indicateur déclaré auditable, dés l’origine, par l’inspection générale des finances, est servi à partir des accords locaux de dématérialisation signés au cas par cas entre les trois acteurs (ordonnateur local, comptable et DRFiP/DDFiP, et chambre régionale des comptes compétente). L’indicateur ne prend donc pas en compte tous les accords locaux de dématérialisation signés, alors même qu’on constate une forte proportion de collectivités de taille modeste qui s’engagent avec leur comptable dans la dématérialisation. Le niveau de la cible 2013 acte un ralentissement temporaire du rythme de progression de la dématérialisation consécutivement à la mise à disposition d'une solution technique source potentielle de nouveaux progrès (passage industrialisé au protocole d'échange standard (PES)) selon un calendrier différé. Source des données : DGFiP
 
-<!-- tableau id=p059-t406 pages=59 -->
-| INDICATEUR 8.2 : Taux brut de recouvrement des recettes des collectivités locales - hors fiscalité et dotations |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 8.2 : Taux brut de recouvrement des recettes des collectivités locales - hors fiscalité et dotations
 
 <!-- tableau id=p059-t443 pages=59 -->
 (du point de vue du contribuable)
@@ -10431,10 +10425,7 @@ La prévision 2011 a été revue à la baisse par rapport à celle indiquée en 
 <!-- p. 317 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 317 -->
 
-<!-- tableau id=p317-t124 pages=317 -->
-| INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p317-t160 pages=317 -->
 (du point de vue du contribuable)

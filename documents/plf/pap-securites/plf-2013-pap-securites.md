@@ -474,10 +474,7 @@ Le programme « Police nationale » poursuivra son effort d’adaptation aux bes
 
 La baisse de l’insécurité est la première mission de la police nationale. Les six indicateurs rattachés à cet objectif permettent d’évaluer l’impact pour le citoyen et la qualité du service de la police nationale en matière de lutte contre l’insécurité. Les indicateurs d’évolution du nombre de crimes et délits en matière d’atteintes aux biens, en matière d’atteintes volontaires à l’intégrité physique des personnes et en matière d’escroqueries et d’infractions économiques et financières constatés en zone police rendent compte de la mobilisation des policiers et de leur adaptation constante aux évolutions des formes de la délinquance. L’indicateur d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens met en relation l’évolution de la part d’activité que les policiers consacrent aux missions de surveillance générale sur l’ensemble de leurs missions et l’évolution du nombre de faits délictueux constatés en matière d’atteintes aux biens. Il permet de mesurer l’impact de la présence policière sur la voie publique en matière de délinquance et d’évaluer l’efficacité des opérations de prévention et de répression. L’efficacité recherchée implique une présence policière aux heures et dans les lieux où les faits de délinquance sont les plus nombreux. L'amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d'intervention raccourcis et comparables d'un espace à l'autre. Le taux d’engagement des effectifs sur le terrain rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l'extérieur des locaux visent à accroître l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l'amélioration des délais d'intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s'accompagne d'une augmentation du travail procédural réalisé à l'intérieur des locaux. L’indicateur du délai moyen d’intervention de nuit en zone police illustre la qualité de service rendu aux usagers ayant appelé le « 17 Police secours » entre 18h et 6h. Ce nouvel indicateur permet également d'apprécier la pertinence du maillage territorial, en tenant compte de l'adaptation des ressources humaines à la criminalité constatée et aux attentes de la population.
 
-<!-- tableau id=p020-t591 pages=20 -->
-| INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
 (du point de vue du citoyen)
 
@@ -2510,10 +2507,7 @@ Ces données incluent également les faits enregistrés par la gendarmerie marit
 <!-- p. 80 -->
 <!-- entete-page: 80 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
-<!-- tableau id=p080-t124 pages=80 -->
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
 
 <!-- tableau id=p080-t160 pages=80 -->
 (du point de vue du citoyen)

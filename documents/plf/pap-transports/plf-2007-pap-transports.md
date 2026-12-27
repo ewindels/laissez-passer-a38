@@ -2794,13 +2794,9 @@ INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (c
 | M€/km | 0,85 | 0,92 | 0,934 | 0,975 | 0,959 | 1,035 |
 <!-- /tableau -->
 
-<!-- tableau id=p108-t501 pages=108 -->
 Précisions méthodologiques : Source des données : Réseau Ferré de France.
 
-| INDICATEUR 2.2 : Coût kilométrique moyen des opérations d’entretien (rémunération acquittée par Réseau |
-| --- |
-| ferré de France - RFF rapportée au périmètre de voies et installations faisant l’objet d’opérations d’entretien) |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Coût kilométrique moyen des opérations d’entretien (rémunération acquittée par Réseau ferré de France - RFF rapportée au périmètre de voies et installations faisant l’objet d’opérations d’entretien)
 
 <!-- tableau id=p108-t554 pages=108 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -4141,14 +4137,9 @@ L’action vise à contribuer au remboursement d’une partie de la dette de la 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p153-t127 pages=153 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n°1 : Assurer une gestion au meilleur coût de la dette ferroviaire (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Assurer une gestion au meilleur coût de la dette ferroviaire (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Coût moyen du stock de dette |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût moyen du stock de dette
 
 <!-- tableau id=p153-t274 pages=153 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |

@@ -790,12 +790,7 @@ ACTION n° 02 : Edition et information administratives
 
 ### OBJECTIF n° 1 : Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
 
-<!-- tableau id=p031-t244 pages=31 -->
-OBJECTIF n° 1 : Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
-
-| INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires ») |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires »)
 
 <!-- tableau id=p031-t280 pages=31 -->
 (du point de vue de l’usager)

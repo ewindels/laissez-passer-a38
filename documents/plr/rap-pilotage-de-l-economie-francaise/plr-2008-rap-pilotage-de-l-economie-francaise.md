@@ -638,17 +638,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 : Signe de l’écart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Signe de l’écart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion
 
 <!-- tableau id=p025-t286 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Signe de l’écart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion. | jours | > 0 | > 0 | ≥ 0 | ≥ 0 | > 0 | ≥ 0 |
@@ -2050,17 +2046,13 @@ ACTION n° 04 : Moyens des programmes "accès et retour à l’emploi" et "accom
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p060-t127 pages=60 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p060-t286 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points | -0,4 (croissance +2,2%) | -0,2 (croissance +2,2%) | voir RESF 2008 | ND (croissance +2%) | 1,3 (croissance +0,7%) |  |

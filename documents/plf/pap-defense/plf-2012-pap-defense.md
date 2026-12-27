@@ -4345,13 +4345,11 @@ Pour la flotte de transport, la couverture du besoin de projection n'est que par
 
 - pour la DIRISI : les contraintes conduisent à privilégier les actions vitales ainsi que le soutien des moyens dévolus à la posture permanente de sûreté, à l’action de l’état en mer et aux opérations intérieures. Source des données : Les états-majors d'armée et les directions centrales.
 
-<!-- tableau id=p134-t453 pages=134 -->
-| INDICATEUR 5.2 : Taux de satisfaction des contrats opérationnels permettant de circonscrire les crises |
-| --- |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Taux de satisfaction des contrats opérationnels permettant de circonscrire les crises
 
 <!-- tableau id=p134-t474 pages=134 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Terre | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -16092,10 +16090,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : l’indicateur compare le ratio des engagements réalisés au profit des opérations autres que principales sur les engagements totaux réalisés, d’une part, au ratio des engagements prévus dans les JPE au profit des opérations autres que principales sur les engagements totaux prévus dans les JPE, d’autre part. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA.
 
-<!-- tableau id=p433-t302 pages=433 -->
-| INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales
 
 <!-- tableau id=p433-t338 pages=433 -->
 (du point de vue du citoyen)
@@ -16109,10 +16104,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées depuis le premier janvier des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux identifiés dans les tableaux des fiches JPE.
 
-<!-- tableau id=p433-t532 pages=433 -->
-| INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p433-t568 pages=433 -->
 (du point de vue du citoyen)

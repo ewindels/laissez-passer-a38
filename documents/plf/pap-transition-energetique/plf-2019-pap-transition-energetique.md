@@ -292,17 +292,13 @@ Les effacements de consommation d'électricité représentent des moyens efficac
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t315 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 17,8 | 18,4 | 20,50 | 19,2 | 20,3 | 22 à 24 selon le scénario bas ou haut de la PPE |
@@ -327,16 +323,11 @@ Il est à noter que la PPE pour la métropole sera révisée avant la fin de l�
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-<!-- tableau id=p019-t139 pages=19 -->
-Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
-
-|  |
-| --- |
-| INDICATEUR 2.1 Volume de bio-méthane injecté |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p019-t220 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de bio-méthane injecté | TWh | 0,2 | 0,4 | 1,3 | 0,8 | 1,7 | 2,5 |

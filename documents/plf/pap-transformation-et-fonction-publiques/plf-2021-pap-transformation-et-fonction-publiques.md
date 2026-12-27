@@ -926,17 +926,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t128 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF 1 – S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 – Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p036-t306 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d'instruction moyen des projets à compter de l'accusé de réception des dossiers complets par le comité de sélection | jours | 55* | 71 | 60 | 98 | 60 | 60 |
@@ -1638,17 +1634,13 @@ La stratégie du programme 352 s'articule autour de deux objectifs qui reflèten
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t128 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents |
-| INDICATEUR 1.1 – Nombre de problèmes investigués |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de problèmes investigués
 
 <!-- tableau id=p062-t302 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de problèmes investigués | Nb | NA | 47 | 80 | 50 | 140 | 200 |

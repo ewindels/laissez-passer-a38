@@ -526,17 +526,13 @@ ACTION n° 04 : Soutien au programme "Immigration et asile"
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’efficacité du traitement des recours hiérarchiques visant des décisions de refus d’autorisation de travail
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’efficacité du traitement des recours hiérarchiques visant des décisions de refus d’autorisation de travail |
-| INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchiques traités dans l’année |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchiques traités dans l’année
 
 <!-- tableau id=p022-t274 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne d’instruction des dossiers de recours hiérarchiques traités dans l’année | jours | 36 | 21 | 30 | 25 | 21,5 | 30 |
@@ -2084,17 +2080,13 @@ ACTION n° 15 : Soutien du programme "intégration et accès à la nationalité"
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer les conditions d’accueil et d’intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les conditions d’accueil et d’intégration des étrangers |
-| INDICATEUR 1.1 : Taux d’étrangers (non francophones) signataires du CAI qui obtiennent le DILF à l’issue de la formation prescrite dans le cadre du CAI à compter de 2007 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’étrangers (non francophones) signataires du CAI qui obtiennent le DILF à l’issue de la formation prescrite dans le cadre du CAI à compter de 2007
 
 <!-- tableau id=p068-t274 pages=68 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’étrangers (non francophones) signataires du CAI qui obtiennent le DILF à l’issue de la formation prescrite dans le cadre du CAI à compter de 2007 | % | ND | 92 | 70 | 70 | 50 | 75 |

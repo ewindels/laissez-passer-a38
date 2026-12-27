@@ -395,14 +395,11 @@ La communication est nécessaire au maintien du lien entre la Nation et son arm�
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n°1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé (du point de vue de l’usager et du contribuable) |
-| Le respect de cet objectif est mesuré au moyen de deux indicateurs. INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD |
-<!-- /tableau -->
+Le respect de cet objectif est mesuré au moyen de deux indicateurs.
+
+## INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
 <!-- tableau id=p022-t300 pages=22 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

@@ -1101,17 +1101,13 @@ En 2021, la société entend poursuivre la stratégie établie par son COM à tr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t128 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits
 
-|  |
-| --- |
-| OBJECTIF 1 – Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits |
-| ARTE est un acteur important de la création audiovisuelle et multimédia européenne, grâce à sa stratégie dynamique de production d’œuvres originales, basées sur les capacités émancipatrices et le pouvoir fédérateur de la culture. INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+ARTE est un acteur important de la création audiovisuelle et multimédia européenne, grâce à sa stratégie dynamique de production d’œuvres originales, basées sur les capacités émancipatrices et le pouvoir fédérateur de la culture. INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p039-t340 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des investissements programmes dans les dépenses totales | % | 81 | 80 | 79 | 79 | 80 | Non déterminé |
@@ -2086,17 +2082,13 @@ La société a fondé ses prévisions budgétaires 2021 sur une dotation publiqu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t128 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p068-t340 pages=68 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les charges d'exploitation | % | 68,7 | 66,7 | 69,7 | 68,1 | 68,2 | baisse |
@@ -3364,17 +3356,13 @@ La société a fondé ses prévisions budgétaires 2021 sur une dotation publiqu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t128 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF 1 – Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p107-t332 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 67,6 | 67,1 | 66,9 | Non déterminé | stabilité | stabilité |

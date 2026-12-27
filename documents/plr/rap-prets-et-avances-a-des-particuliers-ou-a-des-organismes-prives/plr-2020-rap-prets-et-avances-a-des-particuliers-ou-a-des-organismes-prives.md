@@ -707,17 +707,13 @@ Il s’agit avec ces prêts participatifs d’améliorer la structure de bilan d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t128 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p028-t274 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social | ratio | 0,59 | 1,52 | 5 | 1 | 1,3 | 5 |
@@ -1942,17 +1938,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t128 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Apporter une réponse ciblée et efficace pour les entreprises stratégiques présentant de réelles possibilités de reprise
 
-|  |
-| --- |
-| OBJECTIF 1 – Apporter une réponse ciblée et efficace pour les entreprises stratégiques présentant de réelles possibilités de reprise |
-| INDICATEUR 1.1 – Taux de défaillance des entreprises soutenues au 31/12/2020, au 31/12/2021, au 31/12/2022 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de défaillance des entreprises soutenues au 31/12/2020, au 31/12/2021, au 31/12/2022
 
 <!-- tableau id=p068-t290 pages=68 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de défaillance des entreprises soutenues au 31/12/2020, au 31/12/2021, au 31/12/2022 | % | Sans objet | Sans objet |  | 5 | 0 |  |

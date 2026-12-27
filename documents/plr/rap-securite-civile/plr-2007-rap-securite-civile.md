@@ -589,17 +589,13 @@ ACTION n° 04 : Neutralisation des engins explosifs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts |
-| INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flottille bombardiers d’eau amphibies | % | 91,50 | 89,90 | 95 |  | 94,8 | 95 |
@@ -668,12 +664,7 @@ La faible augmentation du coût global de l’heure de vol, alors que les param�
 
 ### OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
 
-<!-- tableau id=p025-t178 pages=25 -->
-OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
-
-| INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile
 
 <!-- tableau id=p025-t221 pages=25 -->
 (du point de vue du contribuable)
@@ -704,17 +695,15 @@ Commentaires techniques : Numérateur : effectifs en opération ou en alerte. D�
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p026-t146 pages=26 -->
-ANALYSE DES RÉSULTATS
+L’indicateur est stable. Il permet de constater que la totalité du temps d’activité des effectifs est consacré au service opérationnel.
 
-|  |
-| --- |
-| L’indicateur est stable. Il permet de constater que la totalité du temps d’activité des effectifs est consacré au service opérationnel. OBJECTIF n° 5 : Optimiser le coût d’exploitation de la flotte du Groupement d’Hélicoptères de la Sécurité Civile (GHSC) |
-| INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### OBJECTIF n° 5 : Optimiser le coût d’exploitation de la flotte du Groupement d’Hélicoptères de la Sécurité Civile (GHSC)
+
+### INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
 <!-- tableau id=p026-t309 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité totale de la flotte | % | 81,50 | 79,1 | 85 | 80 | 78,3 | 90 |
@@ -1864,17 +1853,13 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p063-t127 pages=63 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt |
-| INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p063-t262 pages=63 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colonnes prévisionnelles | ratio | 0,08 | 0,04 | 0.17 | 0,17 | 0,03 | 0.19 |

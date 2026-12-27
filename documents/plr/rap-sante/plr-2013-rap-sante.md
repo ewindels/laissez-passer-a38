@@ -717,10 +717,7 @@ Cet indicateur qui vise à mesurer la qualité de la projection annuelle réalis
 
 Le pilotage des systèmes d’information apparaît comme un des éléments essentiels de l’amélioration du niveau et de la qualité de l’offre de soins. L’agence technique de l’information sur l’hospitalisation (ATIH) est un acteur déterminant de l’optimisation du renforcement du pilotage de l’objectif national des dépenses d’assurance maladie (ONDAM). Il est donc apparu souhaitable de relier la dotation qui lui est versée par l’État et l’atteinte de l’objectif qui lui est assigné dans le cadre du renforcement de cet objectif du pilotage de l’ONDAM, en perfectionnant les outils de suivi et de contrôle des dépenses des établissements de santé. Au regard des chiffres du réalisé 2013, on observe que l’objectif poursuivi est atteint. Cette amélioration des résultats s’explique par le fait que l’Agence dispose avec le temps, d’un historique de données plus important, et les méthodes de prévisions mises en œuvre sont donc de plus en plus robustes. Par ailleurs, il y a lieu de noter que ces méthodes de prévisions sont réévaluées tous les ans, dans une démarche d’amélioration continue de la qualité. OBJECTIF n° 9 : Adapter la formation des étudiants en fonction des besoins de santé
 
-<!-- tableau id=p032-t601 pages=32 -->
-| INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p032-t637 pages=32 -->
 (du point de vue du citoyen)

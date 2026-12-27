@@ -1161,10 +1161,7 @@ Taux d'emploi des diplômés de l'enseignement supérieur
 | 2004 | 2007 | 2010 |
 <!-- /tableau -->
 
-<!-- tableau id=p046-t594 pages=46 -->
-| INDICATEUR 1.3 : Pourcentage d’une classe d’âge diplômée aux différents niveaux de diplôme de l’enseignement supérieur |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.3 : Pourcentage d’une classe d’âge diplômée aux différents niveaux de diplôme de l’enseignement supérieur
 
 <!-- tableau id=p046-t630 pages=46 -->
 (du point de vue du citoyen)
@@ -8030,10 +8027,7 @@ Précisions méthodologiques
 
 Pourcentage de jeunes suivant ou ayant suivi des études supérieures, parmi l’ensemble des jeunes âgés de 20-21 ans en début d’année dont le père relève de telle ou telle catégorie socio-professionnelle (nomenclature INSEE), calcul d’une moyenne annuelle. Source des données : Il est établi à partir de l’enquête Emploi de l’INSEE qui, depuis 2003, est effectuée tout au long de l’année, en continu, les ménages étant interrogés sur six trimestres consécutifs. Commentaires : La cible 2013 est d’ores et déjà dépassée pour le premier sous-indicateur et l’on note une amélioration, entre 2009 et 2010, de l’accès à l’enseignement supérieur des jeunes de 20/21 ans dont les parents sont employeurs, cadres, ainsi qu’employés et ouvriers. Les valeurs définitives ne sont disponibles pour une année n qu’à partir du mois de juin n+4 puisqu’elles résultent de données pondérées qui sont provisoires pendant quatre ans. Les prévisions et cibles  tiennent compte des réformes engagées notamment dans les domaines de l’orientation et de l’accompagnement social des étudiants. La phase 2 du plan « réussite en licence », devrait permettre de poursuivre l’accompagnement de la démocratisation de l’accès à l’enseignement supérieur. La généralisation de l’orientation active, la spécialisation progressive des études et la mise en œuvre de passerelles à différentes étapes des cursus ne peuvent que favoriser la réussite des étudiants les plus fragiles dont une partie est issue de milieux modestes peu familiarisés avec le monde de l’enseignement supérieur.
 
-<!-- tableau id=p200-t520 pages=200 -->
-| INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p200-t556 pages=200 -->
 (du point de vue du citoyen)
@@ -9897,10 +9891,7 @@ Mode de calcul : Taux de participation : on observe ici les participations d’�
 <!-- p. 260 -->
 <!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p260-t124 pages=260 -->
-| INDICATEUR 4.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 4.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p260-t160 pages=260 -->
 (du point de vue du citoyen)
@@ -19215,12 +19206,9 @@ Nouvel indicateur pour le PLF 2011, remplaçant l’indicateur redevances sur br
 
 Limites et biais connus : Les redevances des brevets sont, pour les Écoles des Mines et l’Institut Télécom, des revenus fortement irréguliers. Les taux élevés constatés en 2009 s’expliquent par la conjonction de fortes redevances reçues par l’Institut Télécom sur les brevets des turbocodes (dont la propriété est partagée avec France Télécom) et par la cession par l’École des Mines de Paris d’un brevet important sur le captage de CO2.
 
-<!-- tableau id=p542-t677 pages=542 -->
 Source des données : consolidation des informations apportées par les organismes concernés.
 
-| INDICATEUR 2.2 : Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.2 : Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p542-t713 pages=542-543 -->
 (du point de vue du contribuable)
@@ -19355,10 +19343,7 @@ Précisions méthodologiques
 
 Ces indicateurs sont calculés sur la base de réponses obtenues aux enquêtes « premier emploi » des écoles, qui ne sont pas exhaustives, mais dont les taux de réponse sont supérieurs à 50%. Pour l'indicateur 5.2.a, l’enquête est réalisée en moyenne 6 mois  après l'obtention du diplôme. Pour l’indicateur 5.2.b, l’enquête est réalisée en moyenne 18 mois après l’obtention du diplôme. Il faut cependant souligner que ces délais varient d’une école à l’autre, ce qui influence le taux de placement mesuré. (*) Nouvel-indicateur apparu au PAP 2011. Mode de calcul Taux d'insertion des diplômés : nombre d'ingénieurs diplômés au cours de l'année (indicateur 5.2.a) et de l'année précédente (indicateur 5.2.b) ayant trouvé un emploi à la date de l'enquête premier emploi, rapporté au nombre de d'ingénieurs diplômés de la même promotion ayant un emploi ou en cherchant un. Part des docteurs formés dans les écoles employés par une entreprise ou un établissement industriel : nombre de docteurs formés par les écoles des Mines, de l'Institut Télécom et de Supélec au cours de l'année n-1 (indicateur 5.2.c) ou n-2 (indicateur 5.2.d) occupant un emploi dans une entreprise ou un établissement industriel à la date de l'enquête de l'année n, rapporté au nombre de docteurs de la même promotion Source des données : informations fournies par les écoles
 
-<!-- tableau id=p546-t532 pages=546 -->
-| INDICATEUR 5.3 : Ratio ressources propres sur ressources totales des Ecoles des Mines, de l’Institut Télécom et de Supélec |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 5.3 : Ratio ressources propres sur ressources totales des Ecoles des Mines, de l’Institut Télécom et de Supélec
 
 <!-- tableau id=p546-t568 pages=546 -->
 (du point de vue du contribuable)
@@ -21918,10 +21903,7 @@ Pour le site de la Cité, environ un quart des dépenses de fonctionnement conce
 
 Les hypothèses de cibles fixées, déjà ambitieuses, sont maintenues et constituent une performance d’autant plus importante du fait de la fusion. Cette cible, affichée sous forme de fourchette signifie que les attentes en termes de ressources propres s’établissent au-delà de 20,5 % mais qu’il n’est pas demandé à l’établissement de dépasser un taux de 22 %. Certaines contraintes sont toutefois à prendre en compte : l’élasticité des tarifs est contrainte (maintien de prix accessibles) ; les produits diffusés au niveau régional doivent également garder des tarifs abordables ; les travaux de rénovation de l’accueil des publics.
 
-<!-- tableau id=p621-t556 pages=621 -->
-| INDICATEUR 2.1 : Part des ressources propres d’Universcience, opérateur de la culture scientifique et technique |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.1 : Part des ressources propres d’Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p621-t593 pages=621 -->
 (du point de vue du contribuable)
@@ -22910,10 +22892,7 @@ L’objectif consistant à mobiliser les connaissances scientifiques vers les se
 
 Compte tenu du fait que plusieurs structures interviennent en faveur de cet objectif, la construction d’un indicateur d’ensemble est délicate, car la nature des productions attendues de la part de ces acteurs est diverse. Aussi l’indicateur présenté en loi de finances est-il centré sur la part principale des crédits de l’action 2, portant sur le CEMAGREF.
 
-<!-- tableau id=p653-t679 pages=653 -->
-| INDICATEUR 3.1 : Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 3.1 : Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques
 
 <!-- tableau id=p653-t716 pages=653 -->
 (du point de vue du citoyen)

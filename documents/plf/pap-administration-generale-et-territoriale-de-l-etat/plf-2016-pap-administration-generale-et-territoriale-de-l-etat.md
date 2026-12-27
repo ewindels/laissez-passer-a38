@@ -2668,16 +2668,11 @@ Objectif n°2 « Rendre la gestion efficiente » Au sein de l’indicateur 2.2 �
 
 ### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-<!-- tableau id=p081-t459 pages=81 -->
-OBJECTIF N° 1 Optimiser la fonction juridique du ministère
-
-|  |
-| --- |
-| INDICATEUR 1.1 Taux de réussite de l’Etat devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de réussite de l’Etat devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p081-t540 pages=81 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour le contentieux des étrangers devant les juridictions administratives et judiciaires | % | 75 | 79 | 77 | 81 | 81 | 81 |

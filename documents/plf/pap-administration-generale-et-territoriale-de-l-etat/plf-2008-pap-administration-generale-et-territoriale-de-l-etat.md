@@ -3419,17 +3419,15 @@ L’action 6 « Conseil juridique et traitement du contentieux », mise en œuvr
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p115-t127 pages=115 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer |
-| Cet objectif est rattaché à l’action « État-major ». Il reconnaît le rôle stratégique du ministère pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'État outre-mer. L’indicateur de performance associé mesure la qualité et la réactivité du ministère en matière juridique au regard notamment de sa vocation interministérielle. INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Cet objectif est rattaché à l’action « État-major ». Il reconnaît le rôle stratégique du ministère pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'État outre-mer. L’indicateur de performance associé mesure la qualité et la réactivité du ministère en matière juridique au regard notamment de sa vocation interministérielle.
+
+## INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais
 
 <!-- tableau id=p115-t324 pages=115 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de textes d’application des lois publiés dans les délais. | % | ND | 69 | 80 | 75 | 85 | 100 |

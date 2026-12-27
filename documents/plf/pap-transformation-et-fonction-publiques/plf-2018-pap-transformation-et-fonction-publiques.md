@@ -574,17 +574,13 @@ Le secrétariat du fonds sera assuré par la direction du budget.
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p025-t290 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | SO | SO | SO | SO | 33 | 25 |
@@ -595,16 +591,11 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### S'assurer de l'efficacité des projets financés
 
-<!-- tableau id=p025-t434 pages=25 -->
-S'assurer de l'efficacité des projets financés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des projets entraînant une hausse significative de satisfaction auprès des agents et des usagers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des projets entraînant une hausse significative de satisfaction auprès des agents et des usagers
 
 <!-- tableau id=p025-t515 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de projets ayant généré une augmentation de la satisfaction des usagers de plus de 15 % | % | SO | SO | SO | SO | 70 | 85 |

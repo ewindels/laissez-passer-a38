@@ -594,14 +594,9 @@ ACTION n° 04 : Information et formation
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer la qualité de la gestion des alertes sanitaires (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la qualité de la gestion des alertes sanitaires (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Impact des retours d’expérience sur les procédures |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Impact des retours d’expérience sur les procédures
 
 <!-- tableau id=p025-t262 pages=25 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -768,12 +763,11 @@ INDICATEUR 7.1 : Délai de traitement des autorisations de mise sur le marché (
 
 Commentaires techniques : Indicateur fiable et raisonnablement précis (mesure sur 500 dossiers). Il s’agit pour l’AMM nationale du délai entre la réception du dossier et la notification d’AMM ou de demande d’informations complémentaires après premier passage en commission d’AMM ; ce délai inclut les échanges avec le demandeur, relatifs au projet d’AMM, échanges de durée très variable dépendant des délais de réponse des entreprises et de la teneur de leurs observations. Ce délai a été calculé sur le flux des nouvelles demandes, hors opération exceptionnelle de traitement d’un arriéré de demandes anciennes qui a fait l’objet en 2006 d’une affectation temporaire de moyens supplémentaires dédiés et a ainsi pu être résorbé. Pour l’AMM en reconnaissance mutuelle, l’indicateur mesure le délai entre la réception des traductions envoyées par le demandeur et la notification de l’AMM. Ce délai inclut le temps des échanges avec le demandeur concernant les projets de traduction du RCP qu’il a proposés à l’AFSSAPS à l’issue de la procédure européenne. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p029-t408 pages=29 -->
-|  |
-| --- |
-| Le bon résultat obtenu pour l’AMM nationale reste à consolider dans la durée, notamment grâce à la mise en œuvre des outils informatique en cours de construction. Un important effort reste encore à accomplir pour ce qui concerne l’AMM en reconnaissance mutuelle, notamment au niveau des procédures d’échanges avec le demandeur. OBJECTIF n° 8 : Accroître le nombre de greffes (du point de vue du citoyen) |
-| INDICATEUR 8.1 : Nombre de greffes / nombre de greffes en attente |
-<!-- /tableau -->
+Le bon résultat obtenu pour l’AMM nationale reste à consolider dans la durée, notamment grâce à la mise en œuvre des outils informatique en cours de construction. Un important effort reste encore à accomplir pour ce qui concerne l’AMM en reconnaissance mutuelle, notamment au niveau des procédures d’échanges avec le demandeur.
+
+## OBJECTIF n° 8 : Accroître le nombre de greffes (du point de vue du citoyen)
+
+## INDICATEUR 8.1 : Nombre de greffes / nombre de greffes en attente
 
 <!-- tableau id=p029-t583 pages=29 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2370,14 +2364,15 @@ INDICATEUR 5.2 : Performance des contrôles importations en provenance des pays 
 | Taux d’interceptions lors des contrôles à l’importation de produits alimentaires en provenance de pays tiers | % | 0,76 |  | >0,64 |  |  | >0,58 |
 <!-- /tableau -->
 
-<!-- tableau id=p078-t499 pages=78 -->
-Commentaires techniques : Indicateur abandonné dans le PAP 2007. ANALYSE DES RÉSULTATS
+Commentaires techniques : Indicateur abandonné dans le PAP 2007.
 
-|  |
-| --- |
-| Objectif abandonné dans le PAP 2007. OBJECTIF n° 6 : Eliminer les farines animales stockées au moindre coût pour l’Etat (du point de vue du contribuable) |
-| INDICATEUR 6.1 : Dépense unitaire d’élimination des stocks de farines animales. |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Objectif abandonné dans le PAP 2007.
+
+## OBJECTIF n° 6 : Eliminer les farines animales stockées au moindre coût pour l’Etat (du point de vue du contribuable)
+
+## INDICATEUR 6.1 : Dépense unitaire d’élimination des stocks de farines animales.
 
 <!-- tableau id=p078-t636 pages=78 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |

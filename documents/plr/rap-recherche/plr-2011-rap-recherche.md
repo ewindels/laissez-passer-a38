@@ -11402,10 +11402,7 @@ Champ : ensemble des ménages ordinaires de France métropolitaine.
 
 Ces taux résultent de données pondérées. Ces pondérations sont provisoires pendant 4 ans puisqu’elles sont calées sur le recensement de la population qui nécessite une enquête annuelle lourde dont les résultats arrivent bien plus tard que les remontées de l'enquête emploi. Ainsi la pondération d’une année n n'est définitive qu'à partir de juin n+4. C'est pourquoi les taux calculés pour les années 2009 et 2010 ont été revus et sont légèrement différents des taux indiqués au PAP et RAP antérieurs.
 
-<!-- tableau id=p225-t489 pages=225 -->
-| INDICATEUR 1.2 : Évolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.2 : Évolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p225-t526 pages=225 -->
 (du point de vue du citoyen)
@@ -11480,12 +11477,9 @@ Cet indicateur permet d’apprécier la progression du taux de couverture des be
 
 Mode de calcul : Nombre de places * 100 / nombre de boursiers
 
-<!-- tableau id=p227-t561 pages=227 -->
 Source des données : CNOUS/CROUS - Sous-direction des systèmes d’information et des études statistiques DGESIP/DGRI.
 
-| INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p227-t597 pages=227 -->
 (du point de vue de l’usager)
@@ -17442,10 +17436,7 @@ Commentaires techniques
 
 Mode de calcul : le pourcentage du sous-indicateur 2.1.2 « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est obtenu en divisant le produit de ces redevances par le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le calcul est ensuite pondéré sous forme de moyenne triennale glissante : la réalisation 2011 est la moyenne des années 2009 à 2011. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes. Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
-<!-- tableau id=p384-t446 pages=384 -->
-| INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p384-t482 pages=384 -->
 (du point de vue du contribuable)
@@ -24203,10 +24194,7 @@ Mode de calcul : Publications scientifiques de rang « A » annuelles, rapporté
 
 Indicateur 2.1 : Les retours financiers sur les titres de propriété intellectuelle détenus représentent une ressource marginale des Écoles des mines, de l’Institut Télécom et de Supélec. L’essentiel de la valorisation de la recherche, hors enseignement, est, en effet, effectué dans le cadre de contrats prévoyant que la propriété intellectuelle résultant des travaux revient au partenaire industriel. Les redevances afférentes sont donc, pour ces établissements, des revenus fortement irréguliers puisqu’elles sont liées à la situation économique des entreprises qui mettent en œuvre les brevets. Le taux élevé constaté en 2009 s’explique par des redevances reçues par l’Institut Télécom sur le brevet des turbocodes (dont la propriété est partagée avec France Télécom) ainsi que par la cession d'un brevet sur le captage de CO2 par Mines ParisTech. Les redevances perçues par les établissements sont revenues à leur niveau courant en 2010 et ont légèrement baissé en 2011. Indicateur 2.2 : Sur tous les périmètres considérés, les résultats dépassent les prévisions et attestent d’un bon niveau d’autofinancement de la recherche, dont une part très significative correspond à des financements privés. Indicateur 2.3 : Le nombre de publications de rang A est stable sur la période, et conforme aux objectifs, ce qui montre que la production scientifique des Écoles des mines, de l’Institut Télécom et du GENES est visible dans les publications scientifiques internationales. OBJECTIF n° 3 : Contribuer au développement des entreprises technologiquement innovantes
 
-<!-- tableau id=p564-t644 pages=564 -->
-| INDICATEUR 3.1 : Ecart du taux de croissance sur trois ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.1 : Ecart du taux de croissance sur trois ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires
 
 <!-- tableau id=p564-t681 pages=564 -->
 (du point de vue du citoyen)

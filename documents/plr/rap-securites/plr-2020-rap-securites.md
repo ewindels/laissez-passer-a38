@@ -637,17 +637,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité |
-| INDICATEUR 1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p023-t286 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes de violences physiques crapuleuses | Nb | 81 737 | 80 117 | en baisse | en baisse | 66 991 | en baisse |
@@ -4344,17 +4340,13 @@ Enfin, pour soutenir son plan stratégique 2019-2023 d’anticipation et de maî
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p110-t128 pages=110 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité |
-| INDICATEUR 1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p110-t290 pages=110 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes de violences physiques crapuleuses | Nb | 13 481 | 12 524 | en baisse | en baisse | 10 698 | en baisse |
@@ -6930,17 +6922,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t128 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF 1 – Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes |
-| INDICATEUR 1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p168-t286 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués (France métropolitaine) | Nb | 3 248 | 3 244 | en baisse | en baisse | 2550 | en baisse |
@@ -8222,17 +8210,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p204-t128 pages=204 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt |
-| INDICATEUR    mission 1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p204-t278 pages=204 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des incendies ne dépassant pas 5 hectares | % | 95,8 | 91,46 | 96 | 96 | 93,39 | 96 |

@@ -578,17 +578,13 @@ Ses actions de pilotage et de coordination de l’action internationale se tradu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD)
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD) |
-| INDICATEUR 1.1 Taux d'avis émis dans les délais prescrits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p021-t289 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'avis émis dans les délais prescrits | % | 97,05 | 92,7 | 93 | 93 | 93,3 | 93 |
@@ -3417,17 +3413,13 @@ Enfin, sur le plan « Conditions de vie et exercice du métier de militaire », 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p088-t128 pages=88 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer la fonction stratégique connaissance-anticipation
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer la fonction stratégique connaissance-anticipation |
-| INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p088-t272 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 85 | 85 | 85 | 85 | 85 | 85 |
@@ -7620,17 +7612,13 @@ L’année 2019 a en particulier vu l’achèvement de la rénovation de la pré
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p193-t128 pages=193 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-|  |
-| --- |
-| OBJECTIF 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM |
-| INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p193-t272 pages=193 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des militaires ayant recours à l'ARD | % | 67 | 66 | 71 | 70 | 64 | 72 |
@@ -13942,17 +13930,13 @@ Le système de forces « Dissuasion », garantie fondamentale de la sécurité n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p354-t128 pages=354 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1     mission Taux de réalisation des équipements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux de réalisation des équipements
 
 <!-- tableau id=p354-t289 pages=354 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales | % | 65,8 | 62 | 85 | 85 | 61,6 | 85 |

@@ -603,12 +603,7 @@ La DILA a franchi en 2012 une nouvelle étape de modernisation de la diffusion l
 
 ##### OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
-<!-- tableau id=p024-t178 pages=24 -->
-OBJECTIF n° 2 : Optimiser la production et la diffusion des données
-
-| INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public » |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
 <!-- tableau id=p024-t215 pages=24 -->
 (du point de vue du contribuable)

@@ -515,14 +515,9 @@ ACTION n° 04 : Neutralisation des engins explosifs
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts, en renforts des moyens terrestres, de manière à en assurer la maîtrise et à en limiter la propagation (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts, en renforts des moyens terrestres, de manière à en assurer la maîtrise et à en limiter la propagation (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la «saison feux» |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la «saison feux»
 
 <!-- tableau id=p023-t298 pages=23 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -1817,14 +1812,9 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Optimiser la mise en oeuvre des colonnes de renforts prévisionnelles et curatives (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la mise en oeuvre des colonnes de renforts prévisionnelles et curatives (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p062-t274 pages=62 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -1854,14 +1844,11 @@ Commentaires techniques : Sources des données : Bureau de l’analyse et de la 
 
 ## ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p063-t136 pages=63 -->
-ANALYSE DES RÉSULTATS
+L’indicateur n°1 de l’objectif n°2 “ taux de formation des acteurs de gestion de crise de préfectures ” a été supprimé dans le PAP 2007, celui-ci étant jugé comme un indicateur d’activité et non comme un indicateur de performance.
 
-|  |
-| --- |
-| L’indicateur n°1 de l’objectif n°2 “ taux de formation des acteurs de gestion de crise de préfectures ” a été supprimé dans le PAP 2007, celui-ci étant jugé comme un indicateur d’activité et non comme un indicateur de performance. OBJECTIF n° 3 : Promouvoir les orientations prioritaires de la Sécurité civile par le renforcement de la sécurité des sapeurs pompiers en intervention et l’harmonisation des moyens des services départementaux d’incendie et de secours (du point de vue du citoyen) |
-| INDICATEUR 3.1 : Accidentologie des sapeurs-pompiers en service commandé |
-<!-- /tableau -->
+## OBJECTIF n° 3 : Promouvoir les orientations prioritaires de la Sécurité civile par le renforcement de la sécurité des sapeurs pompiers en intervention et l’harmonisation des moyens des services départementaux d’incendie et de secours (du point de vue du citoyen)
+
+## INDICATEUR 3.1 : Accidentologie des sapeurs-pompiers en service commandé
 
 <!-- tableau id=p063-t297 pages=63 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

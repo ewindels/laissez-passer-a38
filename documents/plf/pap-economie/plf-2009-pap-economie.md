@@ -1584,10 +1584,7 @@ Précisions méthodologiques : Le taux des mesures administratives dans le total
 
 Précisions méthodologiques : L’indicateur est le taux de suite opérationnelle des indices transmis par les unités départementales aux services spécialisés que sont les brigades interrégionales de concurrence. Par suite opérationnelle, on entend notamment les indices mis en enquête, rattachés à une enquête en cours, traités dans le cadre des pratiques commerciales restrictives (PCR), ou des micro-PAC, donnant lieu à un rappel de réglementation, transmis au parquet ou donnant lieu à toute autre suite. Source des données : système d'information de la DGCCRF.
 
-<!-- tableau id=p058-t682 pages=58 -->
-| INDICATEUR 6.3 : Part des indices de pratiques anticoncurrentielles (PAC) sur les secteurs à enjeux représentant 50% du PIB |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.3 : Part des indices de pratiques anticoncurrentielles (PAC) sur les secteurs à enjeux représentant 50% du PIB
 
 <!-- tableau id=p058-t724 pages=58 -->
 (du point de vue du citoyen)

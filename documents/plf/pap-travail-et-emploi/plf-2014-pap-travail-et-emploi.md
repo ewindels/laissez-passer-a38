@@ -463,10 +463,7 @@ Travailleurs handicapés : L’augmentation constante entre les 1ers trimestres 
 
 - meilleure identification du public « travailleurs handicapés » et fiabilité accrue des données de pôle emploi. Les prévisions pour 2013 et 2014 ont été revues à la baisse pour tenir compte de ce phénomène et de la conjoncture économique. Cette révision est également motivée par les données du réalisé 2012 fournies par la DARES : les prévisions initiales semblent désormais difficiles à atteindre, alors que la conjoncture économique et la situation des travailleurs handicapés sur le marché du travail demeurent fortement dégradées. La cible 2014 n’est pas disponible hormis pour le taux de retour à l’emploi des travailleurs handicapés : en effet, cette donnée ne fait pas l’objet d’un suivi dans le cadre de la convention tripartite. Une sollicitation complémentaire auprès de Pôle emploi est toutefois envisagée.
 
-<!-- tableau id=p020-t408 pages=20 -->
-| INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription
 
 <!-- tableau id=p020-t444 pages=20 -->
 (du point de vue du citoyen)

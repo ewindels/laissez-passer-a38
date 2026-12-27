@@ -3332,16 +3332,13 @@ Dans le PAP 2016, les indicateurs "Part des charges de personnel dans les charge
 
 ### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-<!-- tableau id=p120-t285 pages=120 -->
-OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
+Les ressources publiques affectées aux entités de l’audiovisuel extérieur doivent être prioritairement dédiées aux dépenses de programmes.
 
-|  |
-| --- |
-| Les ressources publiques affectées aux entités de l’audiovisuel extérieur doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p120-t391 pages=120 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 66,8 | 67,8 | 69,1 | 69,0 | 69,8 | n.d. |

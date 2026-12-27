@@ -645,17 +645,13 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t138 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF mission Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF mission Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR     mission Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR     mission Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement
 
 <!-- tableau id=p026-t327 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse positive du SIAO aux demandeurs d'hébergement | % | 48 | 32 | 52 | 33 | 33 | 53 |
@@ -4318,17 +4314,13 @@ Enfin, l’État poursuit les actions en faveur des territoires concernés par l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p138-t138 pages=138 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF mission Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF mission Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR     mission Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR     mission Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p138-t327 pages=138 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale | écart | -1,0 | -1.9 | -1,9 | -1,9 | -1,9 | -1,0 |
@@ -6724,17 +6716,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p206-t138 pages=206 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p206-t327 pages=206 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart toutes catégories confondues | Nombre étab./1000h | -32,3 | -31,8 | -28 |  | -27 | -27 |

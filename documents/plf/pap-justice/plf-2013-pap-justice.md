@@ -551,10 +551,7 @@ Les données sont traitées par le greffe de la Cour de cassation et traitées s
 
 Le nombre de pourvois porté devant la Cour de cassation en 2011 est resté stable (environ 20 700 pour 20 350 en 2010) contrairement aux années précédentes (hausse de + 11,5 % entre 2007 et 2010 et  seulement + 1,5 % sur l‘année 2011). Dans le même temps, les arrêts rendus par les cours d’appel sont en hausse de + 8 % en 2011, L’autre élément important est le nombre de cassations, qui affiche une hausse de + 31,7 % en 2011 par rapport à 2010. On peut expliquer cette hausse significative des arrêts rendus par le traitement d’affaires en stock. En effet, le stock avait augmenté de 2 000 affaires en 2007 avant de se stabiliser mais, en 2011, ce sont environ 770 affaires de moins qui en sortent. Une autre explication pourrait être l’instabilité juridique résultant de l’introduction de la question prioritaire de constitutionnalité qui, dans certains domaines, a pu entraîner des revirements de jurisprudence.
 
-<!-- tableau id=p023-t443 pages=23 -->
-| INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p023-t480 pages=23 -->
 (du point de vue du contribuable)
@@ -4312,10 +4309,7 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 <!-- p. 137 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 137 -->
 
-<!-- tableau id=p137-t124 pages=137 -->
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p137-t160 pages=137 -->
 (du point de vue de l’usager)

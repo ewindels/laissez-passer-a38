@@ -5711,12 +5711,7 @@ Dans le cadre « d’Insee Ambition 2015 », une nouvelle direction, la directio
 
 ### OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
 
-<!-- tableau id=p159-t244 pages=159 -->
-OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
-
-| INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p159-t280 pages=159 -->
 (du point de vue du citoyen)

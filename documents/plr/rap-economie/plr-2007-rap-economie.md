@@ -1314,12 +1314,7 @@ ACTION n° 07 : Développement international de l’économie française
 
 #### OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises
 
-<!-- tableau id=p042-t232 pages=42 -->
-OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises
-
-| INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
 <!-- tableau id=p042-t274 pages=42 -->
 (du point de vue du citoyen)
@@ -1400,15 +1395,15 @@ Afin d’éviter les doubles comptabilisations, les entreprises clientes sont d�
 
 Précisions méthodologiques : Mode de calcul : l’unité de mesure du niveau de satisfaction est le pourcentage des prestations payantes d’UBIFRANCE et du réseau international du MINEFI pour lesquelles les clients se sont déclarés satisfaits ou très satisfaits. La périodicité de la mesure est trimestrielle. Cet indicateur ne porte actuellement que sur les actions d’information, prestations sur mesure et d’accompagnement. Il sera progressivement étendu à d’autres types de prestations, notamment les opérations de promotion collectives. L’indicateur doit s’interpréter en tendance au regard de la cible fixée. L’indicateur est disponible depuis 2004. Contrôle et validation de l’indicateur : cet indicateur, et le mode de calcul retenu pour l’établir, sont validés chaque année au moyen d’une enquête téléphonique par sondage effectuée à l’initiative d’UBIFRANCE auprès d’un échantillon représentatif d’entreprises composant la clientèle d’UBIFRANCE et du réseau international du MINEFI. Le mode de calcul retenu pour cette enquête consiste à établir une moyenne pondérée des résultats par lignes de produits permettant de calculer un pourcentage synthétique de clients satisfaits et très satisfaits. La dernière enquête, effectuée en 2004 par l’institut IPSOS, a donné un taux de satisfaction de 97%, comparable au taux de 95% qui ressort des questionnaires d’évaluation de la satisfaction retournés par les clients de prestations payantes et saisis dans la base de données ATHENA. Source des données : La collecte des données de base est réalisée par le système automatisé de gestion et d’information de la DGTPE (base de données ATHENA). Les services responsables de la collecte et de la synthèse des données de base sont la DGTPE et UBIFRANCE. L’indicateur est calculé depuis le 1er janvier de chaque année sur la base des questionnaires d’évaluation de la satisfaction retournés par les clients de prestations payantes et saisis dans la base de données de la DGTPE. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p044-t521 pages=44 -->
-|  |
-| --- |
-| En 2007, UBIFRANCE et le réseau des Missions Économiques ont atteint leurs objectifs. On enregistre une progression importante sur l’indicateur 2.1 par rapport à 2006, tandis que l’indicateur 2.2 est stabilisé à un niveau élevé. OBJECTIF n° 3 : Contribuer de manière efficiente à une meilleure maîtrise de la consommation d’énergie |
-| INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+En 2007, UBIFRANCE et le réseau des Missions Économiques ont atteint leurs objectifs. On enregistre une progression importante sur l’indicateur 2.1 par rapport à 2006, tandis que l’indicateur 2.2 est stabilisé à un niveau élevé.
+
+#### OBJECTIF n° 3 : Contribuer de manière efficiente à une meilleure maîtrise de la consommation d’énergie
+
+#### INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
 
 <!-- tableau id=p044-t708 pages=44 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) | % | ND | 0,03 | 1,2 | 1,4 | 1,1 | 2,9 |
@@ -4342,12 +4337,7 @@ ACTION n° 05 : Soutien au réseau des directions régionales de l’industrie, 
 
 #### OBJECTIF n° 1 : Prévenir et limiter les risques d’accidents dus aux matériels et installations réglementés
 
-<!-- tableau id=p129-t232 pages=129 -->
-OBJECTIF n° 1 : Prévenir et limiter les risques d’accidents dus aux matériels et installations réglementés
-
-| INDICATEUR 1.1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 <!-- tableau id=p129-t274 pages=129 -->
 (du point de vue du citoyen)
@@ -6098,17 +6088,13 @@ ACTION n° 09 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi (DGDDI-DGCCRF)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi (DGDDI-DGCCRF) |
-| INDICATEUR 1.1 : Montant des saisies de marchandises de contrefaçon. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Montant des saisies de marchandises de contrefaçon.
 
 <!-- tableau id=p180-t274 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des saisies de marchandises de contrefaçon. | M€ | 293 | 271,6 | 330 | N.D. | 412 | 340 |
@@ -6222,10 +6208,7 @@ Indicateur 2. 1 :
 
 En ce qui concerne l’indicateur 3.1, le déroulement du contrôle des entreprises responsables de la première mise sur le marché, nouvelle procédure mise en place en 2006, se fait conformément aux prévisions. OBJECTIF n° 4 : Améliorer l’efficacité de la lutte contre les fraudes douanières et la contrebande
 
-<!-- tableau id=p183-t439 pages=183 -->
-| INDICATEUR 4.1 : Saisies de stupéfiants et de tabacs ou de cigarettes de contrebande (valeur ou quantité des marchandises saisies). |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Saisies de stupéfiants et de tabacs ou de cigarettes de contrebande (valeur ou quantité des marchandises saisies).
 
 <!-- tableau id=p183-t482 pages=183 -->
 (du point de vue du citoyen)
@@ -8110,17 +8093,13 @@ ACTION n° 04 : Prestations à certains retraités des mines
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p235-t127 pages=235 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Mettre en sécurité l’ensemble du territoire minier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre en sécurité l’ensemble du territoire minier |
-| INDICATEUR 1.1 : Nombre de sinistres constatés sur des concessions diagnostiquées sans risque ou mises en sécurité. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de sinistres constatés sur des concessions diagnostiquées sans risque ou mises en sécurité.
 
 <!-- tableau id=p235-t274 pages=235 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sinistres constatés sur des concessions diagnostiquées sans risque ou mises en sécurité. | nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -8201,17 +8180,15 @@ Commentaires techniques : (1) Cet indicateur n’a pas été repris dans le PAP 
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p237-t583 pages=237 -->
-ANALYSE DES RÉSULTATS
+Ces trois indicateurs sont sans objet en 2007, aucune expropriation n’ayant été réalisée au cours de cette année.
 
-|  |
-| --- |
-| Ces trois indicateurs sont sans objet en 2007, aucune expropriation n’ayant été réalisée au cours de cette année. OBJECTIF n° 4 : Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dûs |
-| INDICATEUR 4.1 : Coût de gestion/encours des prestations |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### OBJECTIF n° 4 : Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dûs
+
+#### INDICATEUR 4.1 : Coût de gestion/encours des prestations
 
 <!-- tableau id=p237-t734 pages=237-238 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion | M€ | 10,453 | 11,2 | 12,242 | 13,048 | 12,6 | * |

@@ -1128,12 +1128,9 @@ Malgré un contexte économique défavorable, les prévisions anticipent une sta
 | Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme du champ animation | % | 83 | 84 | 85 |
 <!-- /tableau -->
 
-<!-- tableau id=p043-t326 pages=43 -->
 Source des données : Mission des Études, de l’Observation et des Statistiques (MEOS)
 
-| INDICATEUR 6.2 : Part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.2 : Part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension
 
 <!-- tableau id=p043-t362 pages=43 -->
 (du point de vue du contribuable)

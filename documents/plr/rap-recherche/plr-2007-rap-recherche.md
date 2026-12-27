@@ -1329,17 +1329,13 @@ ACTION n° 16 : Dotations globalisées aux établissements publics d’enseignem
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t127 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Répondre aux besoins de qualification supérieure
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Répondre aux besoins de qualification supérieure |
-| INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
 <!-- tableau id=p042-t262 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur | % | 42,5 | 43,8 | 44,7 |  |  | 50 |
@@ -1834,12 +1830,9 @@ Les sciences de la vie, biotechnologie et santé, ainsi que les sciences et tech
 | Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français | % | 1,29 | 1,53 | 1,2 |  |  | 1,3 |
 <!-- /tableau -->
 
-<!-- tableau id=p057-t379 pages=57 -->
 Source des données : OST Commentaires techniques : Les données 2005 et 2006 sont des données définitives.
 
-| INDICATEUR 9.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 9.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p057-t421 pages=57 -->
 (du point de vue du contribuable)
@@ -5311,17 +5304,13 @@ ACTION n° 04 : Pilotage et animation du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p157-t127 pages=157 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Promouvoir une égale probabilité d’accès des différentes classes sociales aux formations de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir une égale probabilité d’accès des différentes classes sociales aux formations de l’enseignement supérieur |
-| INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale.
 
 <!-- tableau id=p157-t274 pages=157 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employeurs, cadres, professions intermédiaires | % | 79 | 78 | 78,5 | 78,5 | 74 | 80 |
@@ -6859,17 +6848,13 @@ ACTION n° 14 : Moyens généraux et d’appui à la recherche
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p208-t127 pages=208 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Orienter l’effort public de recherche et développement technologique vers les domaines prioritaires de l’action gouvernementale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter l’effort public de recherche et développement technologique vers les domaines prioritaires de l’action gouvernementale |
-| INDICATEUR 1.1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication)
 
 <!-- tableau id=p208-t298 pages=208 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de la mission attribués aux sciences de la vie (SDV) | % | 27 | 22,2 (BCRD : 27,7) | 28 | 22,5 | 22,5 | 30 |
@@ -6931,10 +6916,7 @@ S’agissant du soutien financier à la création d’emploi, on observe une len
 
 Les évolutions de valeur de l’indicateur ne sont pas significatives car au bout de quatre ans l’ensemble des laboratoires sont évalués, soit à travers la procédure de contractualisation quadriennale des laboratoires liés à l’université, soit par des dispositifs propres à chaque  organisme de recherche. L’objectif majeur du développement de l’évaluation se met en œuvre désormais avec la mise en en place de l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES) inscrite dans la loi de programme pour la recherche du 18 avril 2006. Pour la première fois l’ensemble des unités et universités et des principaux organismes de recherche seront évalués par la même instance, selon des méthodes harmonisées et dans une période de quatre ans. Les premières évaluations des unités suivant cette nouvelle procédure  sont en cours ; c’est en 2008 également que seront évalués, par l’AERES, les premiers organismes de recherche, INSERM et CEMAGREF.
 
-<!-- tableau id=p210-t589 pages=210 -->
-| OBJECTIF n° 4 : Préparer par la recherche en entreprise les viviers de compétences scientifiques pour répondre aux besoins de la recherche et de l’économie de demain |
-| --- |
-<!-- /tableau -->
+###### OBJECTIF n° 4 : Préparer par la recherche en entreprise les viviers de compétences scientifiques pour répondre aux besoins de la recherche et de l’économie de demain
 
 ###### INDICATEUR 4.1 : Pourcentage des doctorants CIFRE soutenant leur thèse en trois ans au plus
 
@@ -7151,10 +7133,7 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 <!-- p. 218 -->
 <!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
-<!-- tableau id=p218-t202 pages=218 -->
-| INDICATEUR 11.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 11.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p218-t244 pages=218 -->
 (du point de vue du contribuable)
@@ -9755,17 +9734,13 @@ ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p297-t127 pages=297 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international |
-| INDICATEUR 1.1 : Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p297-t262 pages=297 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique française | % | 6,17 | 6,38 | 6,1 |  |  | 6,2 |
@@ -11867,17 +11842,13 @@ ACTION n° 07 : Développement des satellites de méteorologie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p367-t127 pages=367 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises |
-| INDICATEUR 1.1 : Indicateur de production scientifique. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Indicateur de production scientifique.
 
 <!-- tableau id=p367-t274 pages=367 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part française des publications de référence internationale liées à la recherche spatiale dans la production de l’Union européenne (UE 25) | % | 18,2 | 17,1 | 20 | 20 | ND | 25 |
@@ -11898,10 +11869,7 @@ Commentaires techniques : le corpus considéré contient entre 5000 et 6000 publ
 
 Commentaires techniques : La valeur 2006 ne peut être renseignée à la date d’édition du présent rapport. En effet, les données brutes provisoires relatives aux citations sont disponibles trop tardivement pour permettre les retraitements et extractions assez lourds nécessaires à la documentation de l’indicateur sur le périmètre du programme, celui-ci ne correspondant pas à une discipline académique. La valeur 2007 n’est pas disponible par construction.
 
-<!-- tableau id=p367-t614 pages=367 -->
-| INDICATEUR 1.3 : Chiffre à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années. |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.3 : Chiffre à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années.
 
 <!-- tableau id=p367-t656 pages=367 -->
 (du point de vue du citoyen)
@@ -11932,17 +11900,15 @@ Le premier indicateur retrouve, en 2006, son niveau de 2004, qui était lui-mêm
 
 ###### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p368-t566 pages=368 -->
-ANALYSE DES RÉSULTATS
+Les deux indicateurs sont en progression, le retour en cadence opérationnel du lanceur Ariane 5 (six lancements en 2007) lui ayant permis, d’une part, de retrouver pleinement la confiance de ses clients et, d’autre part, de diluer ses coûts fixes.
 
-|  |
-| --- |
-| Les deux indicateurs sont en progression, le retour en cadence opérationnel du lanceur Ariane 5 (six lancements en 2007) lui ayant permis, d’une part, de retrouver pleinement la confiance de ses clients et, d’autre part, de diluer ses coûts fixes. OBJECTIF n° 3 : Répondre aux besoins du futur par la recherche et la maîtrise de la technologie dans le domaine spatial |
-| INDICATEUR 3.1 : Taux de bon fonctionnement des satellites fabriqués par l’industrie française. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+###### OBJECTIF n° 3 : Répondre aux besoins du futur par la recherche et la maîtrise de la technologie dans le domaine spatial
+
+###### INDICATEUR 3.1 : Taux de bon fonctionnement des satellites fabriqués par l’industrie française.
 
 <!-- tableau id=p368-t728 pages=368 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites géostationnaires | % |  | 81 | 85 | 85 | 80,4 | 90 |
@@ -13117,17 +13083,13 @@ ACTION n° 05 : Pilotage du programme et recherche partenariale en appui aux pol
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p407-t127 pages=407 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international |
-| INDICATEUR 1.1 : Production scientifique des opérateurs du programme (instituts de recherche : INERIS, IRSN) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Production scientifique des opérateurs du programme (instituts de recherche : INERIS, IRSN)
 
 <!-- tableau id=p407-t274 pages=407 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique française | % | 0.219 | 0.204 | 0,234 |  | 0.209 | 0,234 |
@@ -13176,10 +13138,7 @@ L’indicateurs 1.3 reflète l’insertion des activités de recherche du progra
 
 En l’absence du recul nécessaire pour juger de l’évolution des sous-indicateurs de participation aux PCRD, il est difficile de déterminer si ces évolutions sont significatives. Le sous indicateur relatif à l’ouverture européenne, a subi une forte hausse jusqu’en 2006. C’est le résultat de la volonté d’ouverture européenne privilégiée par le programme 189. Un ralentissement de la progression est constaté en 2007, les opportunités de collaborations européennes s’annonçant désormais moins nombreuses et le 7ème PCRD étant moins porté sur les problématiques environnementales.
 
-<!-- tableau id=p408-t612 pages=408 -->
-| OBJECTIF n° 2 : Mettre à la disposition de la nation les connaissances scientifiques et l’expertise nécessaires au maintien d’un très haut niveau de protection contre les risques nucléaires et radiologiques |
-| --- |
-<!-- /tableau -->
+###### OBJECTIF n° 2 : Mettre à la disposition de la nation les connaissances scientifiques et l’expertise nécessaires au maintien d’un très haut niveau de protection contre les risques nucléaires et radiologiques
 
 ###### INDICATEUR 2.1 : Synergie expertise/recherche (IRSN) exprimée par la part de l’activité consacrée à la recherche dans le budget de l’IRSN
 
@@ -13196,17 +13155,15 @@ En l’absence du recul nécessaire pour juger de l’évolution des sous-indica
 
 ###### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p409-t136 pages=409 -->
-ANALYSE DES RÉSULTATS
+La valeur obtenue de 49.5% en 2007 reflète l’équilibre budgétaire souhaité entre recherche et expertise.
 
-|  |
-| --- |
-| La valeur obtenue de 49.5% en 2007 reflète l’équilibre budgétaire souhaité entre recherche et expertise. OBJECTIF n° 3 : Développer une expertise nationale dans le domaine de l’environnement et de la maîtrise de l’énergie |
-| INDICATEUR 3.1 : Effet de levier des budgets incitatifs (ADEME) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+###### OBJECTIF n° 3 : Développer une expertise nationale dans le domaine de l’environnement et de la maîtrise de l’énergie
+
+###### INDICATEUR 3.1 : Effet de levier des budgets incitatifs (ADEME)
 
 <!-- tableau id=p409-t274 pages=409 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier des budgets incitatifs (ADEME) | ratio | 1.94 | 1.32 | ≥2 | 1.6 | 1.46 | ≥2 |
@@ -14376,17 +14333,13 @@ ACTION n° 03 : Compétitivité et développement du secteur des hydrocarbures e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p446-t127 pages=446 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l’ensemble du cycle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l’ensemble du cycle |
-| INDICATEUR 1.1 : Taux d’atteinte des résultats dans les délais prévus sur les volets « optimisation et évolution de l’outil industriel » et « déchets radioactifs, maîtrise de l’impact des activités nucléaires ». |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Taux d’atteinte des résultats dans les délais prévus sur les volets « optimisation et évolution de l’outil industriel » et « déchets radioactifs, maîtrise de l’impact des activités nucléaires ».
 
 <!-- tableau id=p446-t274 pages=446 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Optimisation et évolution de l’outil industriel | % | 50 | 88 | 100 | 100 | 100 | 100 |
@@ -15799,17 +15752,13 @@ ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p489-t127 pages=489 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité |
-| INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds Unique interministériel de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds Unique interministériel de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3.
 
 <!-- tableau id=p489-t298 pages=489 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds Unique interministériel de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3. | Ratio |  | pôles labellisés à partir de 2006 | * |  |  |  |
@@ -15935,10 +15884,7 @@ Commentaires techniques : Cet indicateur comportait des biais qui en rendaient l
 
 Commentaires techniques : Le calcul est effectué sur la base des remboursements cumulés obtenus sur les aides accordées 7 ans auparavant. Les montants remboursés intègrent  le remboursement des avances remboursables selon un échéancier contractuel et les reversements suite aux recalculs des aides (abandon d'un projet après un premier versement  ou avant engagement des dépenses de R&D …). Cette durée de 7 ans est une durée moyenne de remboursement puisque, en fonction d'un certain nombre de critères objectifs, l'entreprise concernée peut renégocier l'échéancier  de remboursement qui peut être étalé sur 10 ans. Par ailleurs il faut signaler qu'OSEO-anvar est aujourd'hui intitulé OSEO-innovation.
 
-<!-- tableau id=p493-t649 pages=493 -->
-| INDICATEUR 4.3 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO-anvar. |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 4.3 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO-anvar.
 
 <!-- tableau id=p493-t692 pages=493 -->
 (du point de vue du citoyen)
@@ -15998,10 +15944,7 @@ Commentaires techniques : Les résultats de cet indicateur sont construits sur l
 
 L'adéquation des formations des écoles du programme aux besoins des entreprises est due tout autant à la valeur de l'enseignement dispensé qu'à la qualité des échanges avec les acteurs économiques, dont certains sont des employeurs potentiels. Elle est renforcée par leur implication dans les parcours de formation et les instances des écoles. Les éléments présentés ci-dessus sont complémentaires à ceux présentés dans le RAP du programme 134. OBJECTIF n° 6 : Renforcer l’efficience des aides de l’Etat au travers de leur ciblage
 
-<!-- tableau id=p495-t438 pages=495 -->
-| INDICATEUR 6.1 : Effet de levier moyen des aides notifiées du Fonds de compétitivité des entreprises en engagements. |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 6.1 : Effet de levier moyen des aides notifiées du Fonds de compétitivité des entreprises en engagements.
 
 <!-- tableau id=p495-t480 pages=495 -->
 (du point de vue du citoyen)
@@ -18392,17 +18335,13 @@ ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p575-t127 pages=575 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Accroître la coopération entre la recherche de défense et la recherche civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la coopération entre la recherche de défense et la recherche civile |
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées.
 
 <!-- tableau id=p575-t274 pages=575 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. | % | ND | 84 | 90 | 90 | 84,8 | 90 |
@@ -19566,17 +19505,13 @@ ACTION n° 04 : Recherches transversales et pilotage du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p609-t127 pages=609 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Produire des connaissances scientifiques et techniques au meilleur niveau international
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques et techniques au meilleur niveau international |
-| INDICATEUR 1.1 : Nombre moyen de publications scientifiques de rang A par rapport au nombre de chercheurs (en ETP) dans les domaines du patrimoine et de la création |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Nombre moyen de publications scientifiques de rang A par rapport au nombre de chercheurs (en ETP) dans les domaines du patrimoine et de la création
 
 <!-- tableau id=p609-t274 pages=609 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne des publications dans les laboratoires (CRCC, C2RMF et LRMH) | Nombre | 0,9 | 1,04 | 1 |  | 1,3 | 1 |
@@ -20782,17 +20717,13 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p649-t127 pages=649 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international |
-| INDICATEUR 1.1 : Taux d’insertion des diplômés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
 <!-- tableau id=p649-t274 pages=649 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’insertion des diplômés à 3 mois | % | 62.6 | 74.7 | 65% | 66 | 75.1 | 65% |

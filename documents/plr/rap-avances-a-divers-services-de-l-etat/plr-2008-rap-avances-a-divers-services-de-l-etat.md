@@ -425,17 +425,13 @@ ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer le respect des conditions de financement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le respect des conditions de financement |
-| INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p022-t262 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décrets pris en Conseil d’État, au titre d’une dérogation à la règle concernant la fixation du taux d’intérêt des avances | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -747,17 +747,13 @@ Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’an
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR    mission 1.1 – Part de logements sociaux attribués à des ménages sans domicile |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Part de logements sociaux attribués à des ménages sans domicile
 
 <!-- tableau id=p030-t306 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des logements sociaux attribués à des ménages sans domicile | % | 5 | 5,6 | Sans objet | 6 | 6 | 6 |
@@ -4395,17 +4391,13 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p142-t128 pages=142 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p142-t318 pages=142 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale | écart | -2,5 | 1,6 | -1,7 | -2,5 | -2,4 | Non déterminé |
@@ -5523,17 +5515,13 @@ INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activit�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p177-t128 pages=177 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p177-t318 pages=177 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart toutes catégories confondues | Nombre étab./1000h | -33,7 | -29,1 | -26 | -26 | -25,5 | -25 |

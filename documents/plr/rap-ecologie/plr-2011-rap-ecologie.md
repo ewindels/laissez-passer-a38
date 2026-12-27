@@ -4286,10 +4286,7 @@ Commentaires techniques
 
 Les données proviennent de la DSCR à partir du système d’information « Euclide-Aurige », renseigné par les inspecteurs du permis de conduire et de la sécurité routière dans les services déconcentrés, qui assurent un suivi d’activité en temps réel de l’ensemble du domaine du permis de conduire.
 
-<!-- tableau id=p121-t604 pages=121 -->
-| INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
 <!-- tableau id=p121-t641 pages=121 -->
 (du point de vue du contribuable)
@@ -7561,10 +7558,7 @@ Commentaires techniques
 
 Nota : Les résultats des modèles des autres services météorologiques nationaux et du Centre européen de prévisions météorologiques à moyen terme (CEPMMT) ne font pas l’objet de prévisions, mais sont mentionnés a posteriori, à titre de comparaison, pour les besoins d’analyse de l’indicateur. Précisions méthodologiques : Cet indicateur a été défini par l’Organisation Météorologique Mondiale (OMM) qui le suit depuis plus de vingt ans. Il mesure l’erreur de prévision d’une grandeur météorologique standard (le géopotentiel à 500 hPa, exprimé en mètres), calculée à partir de la pression de surface et des profils verticaux de température et d'humidité dans l’atmosphère. Il traduit donc globalement la qualité de la prévision de cet ensemble de paramètres. La performance est mesurée par l’écart-type entre la prévision numérique du modèle et les radiosondages qui sont des observations de référence en altitude. S’agissant d’un écart entre une prévision et la situation constatée, plus la valeur de l’indicateur est proche de zéro, meilleure est la prévision du modèle. L’observation contient elle même une part d’erreur. La qualité des prévisions à 24 heures des meilleurs modèles est maintenant proche de celle des observations de référence, alors que ce n’est pas encore le cas pour les prévisions à 48 heures d’échéance, ce qui explique le choix de l’échéance 48h pour définir cet indicateur. Compte tenu des variations saisonnières de ce type de scores, les résultats sont présentés sous la forme d’une moyenne glissante réalisée sur 12 mois (365 prévisions). Les résultats du modèle national mis en œuvre par Météo-France sont comparés, sur l’Europe, à la moyenne des résultats des modèles des principaux services météorologiques nationaux et au meilleur d’entre eux parmi la liste suivante : Royaume-Uni, Allemagne, Canada, Japon, États-Unis. Les résultats du CEPMMT sont présentés de façon spécifique. En effet, les performances atteintes par le CEPMMT, qui n’est pas soumis aux contraintes opérationnelles de prévision à courte échéance des services météorologiques nationaux, ne peuvent pas être atteintes par ces services. Elles constituent néanmoins une référence intéressante. Source : Résultats produits par les différents services selon une procédure définie par l’Organisation Météorologique Mondiale (OMM), par référence aux mêmes observations de référence et échangées dans le cadre de l’OMM.
 
-<!-- tableau id=p208-t678 pages=208 -->
-| INDICATEUR 1.2 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
 
 <!-- tableau id=p208-t715 pages=208-209 -->
 (du point de vue du citoyen)
@@ -8627,10 +8621,7 @@ Cet indicateur rend compte de l’action de l’État pour veiller à ce que l�
 
 - données de l’enquête annuelle auprès des DDT(M) relative à l’état d’avancement des plans locaux d’urbanisme (PLU), des plans d’occupation des sols (POS) et des cartes communales. Mode de calcul : Cet indicateur se calcule selon le ratio suivant : nombre de logements autorisés dans les communes périurbaines couvertes par un plan local d’urbanisme (PLU), un plan d’occupation des sols (POS) ou une carte communale (CC) divisé par le nombre total de logements autorisés dans les communes périurbaines sur territoire métropolitain.
 
-<!-- tableau id=p243-t571 pages=243 -->
-| INDICATEUR 1.2 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p243-t607 pages=243 -->
 (du point de vue du citoyen)

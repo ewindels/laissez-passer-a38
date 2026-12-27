@@ -872,17 +872,13 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance générale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police
 
 <!-- tableau id=p028-t262 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de crimes et délits constatés en zone Police | % | -0,77 | -1,35 | -1 à -2 | -1 à -2 | -4,21 | en baisse |
@@ -3014,17 +3010,13 @@ ACTION n° 05 : Exercice des missions militaires
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p092-t127 pages=92 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique) |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés
 
 <!-- tableau id=p092-t262 pages=92 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 1 039 378 | 1 026 132 | entre 998 550 et 988 463 | 1 005 609 | 1 003 527 | - |
@@ -3277,10 +3269,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les donnée
 
 Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les données des unités sont intégrées dans les bases départementales des statistiques de la route (BDSR) de chaque Escadron départemental de sécurité routière (EDSR). L’activité est suivie par la Base nationale des statistiques de l’activité (BNSA). Les données sont nationales (métropole et outre-mer).
 
-<!-- tableau id=p099-t588 pages=99 -->
-| INDICATEUR 7.3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
 
 <!-- tableau id=p099-t631 pages=99 -->
 (du point de vue du citoyen)

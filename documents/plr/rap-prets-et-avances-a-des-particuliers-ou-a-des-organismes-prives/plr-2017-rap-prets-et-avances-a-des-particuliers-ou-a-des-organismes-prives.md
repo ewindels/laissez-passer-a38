@@ -524,17 +524,13 @@ Ces prêts constituent des interventions ponctuelles de l’État au plan de fin
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social | Ratio | 1,4 | 5 | 5 | 5 | 7,3 | 5 |

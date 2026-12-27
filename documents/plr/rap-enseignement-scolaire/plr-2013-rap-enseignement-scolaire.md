@@ -2570,12 +2570,9 @@ Champ : Enseignements public + privé. France métropolitaine + DOM
 
 Il s'agit de la proportion de bacheliers dans une génération fictive calculée à partir des données démographiques de l'année considérée. Ce nombre est obtenu en calculant pour chaque âge, le rapport entre le nombre de lauréats au baccalauréat à la session n et la population totale de cet âge établie pour l'année n, et en faisant la somme de ces taux par âge. Il s'agit donc du taux d'accès d'une génération fictive et non du taux d'accès d'une génération réelle qui ne peut être calculé qu'après de nombreuses années. La population par âge est issue des estimations publiées chaque année par l'Insee. Les deux dernières années sont soumises à révision : ainsi, en 2014, le taux d'accès de la session 2011 est définitif, mais les taux des sessions 2012 et 2013 sont encore provisoires. Portant sur une classe d’âge, ce taux rend compte des résultats de l’ensemble des modes d’accès à ce diplôme (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres…). Cette déclinaison rend compte de la diversité des voies de formation empruntées pour accéder à cette certification, ainsi que des évolutions des équilibres entre celles-ci. Exemple d'interprétation pour le taux d’accès au baccalauréat de la session 2013 en France métropolitaine et DOM : l'indicateur vaut 73,2 %, cela signifie que si les taux de candidature et de réussite par âge observés à la session 2013 restaient inchangés à l'avenir, 73,2 % de la génération des jeunes âgés de 15 ans en 2012 obtiendraient le baccalauréat.
 
-<!-- tableau id=p079-t626 pages=79 -->
 Tous les sous-indicateurs sont calculés selon le même procédé.
 
-| INDICATEUR 1.2 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 (du point de vue du citoyen)
 
@@ -7421,12 +7418,9 @@ Cette déclinaison rend compte de la diversité des voies de formation emprunté
 
 Exemple d’interprétation pour le taux d’accès au baccalauréat de la session 2013 en France métropolitaine et DOM : l’indicateur vaut 73,7 %, cela signifie que si les taux de candidature et de réussite par âge observés à la session 2013 restaient inchangés à l’avenir, 73,7 % de la génération des jeunes âgés de 15 ans en 2012 obtiendraient le baccalauréat.
 
-<!-- tableau id=p206-t600 pages=206 -->
 Tous les sous-indicateurs sont calculés selon le même procédé.
 
-| INDICATEUR 2.7 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.7 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
 <!-- tableau id=p206-t640 pages=206 -->
 (du point de vue du citoyen)

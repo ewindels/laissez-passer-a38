@@ -850,17 +850,13 @@ L'objectif réside prioritairement sur une utilisation optimale des moyens au se
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Rendre une justice de qualité
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Rendre une justice de qualité |
-| INDICATEUR    mission 1.1 – Délai moyen de traitement des procédures civiles, hors procédures courtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p030-t306 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | mois | 16,7 | 17,9 | 16,5 | 17,5 | 16,5 | 15,5 |

@@ -871,17 +871,13 @@ ACTION n° 07 : Mise en oeuvre des politiques de l’agriculture et du développ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux |
-| INDICATEUR 1.1 : Part des surfaces contractualisées en Natura 2000 dans le total des surfaces contractualisées en mesures agro-environnementales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des surfaces contractualisées en Natura 2000 dans le total des surfaces contractualisées en mesures agro-environnementales
 
 <!-- tableau id=p034-t274 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surfaces contractualisées en Natura 2000 sur surfaces contractualisées en mesures agro-environnementales | % | 8,66 | 8,8 | 9,2 | 9,2 | 10,77 | 11 |
@@ -3086,17 +3082,13 @@ ACTION n° 04 : Gestion des aides nationales et communautaires
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité |
-| INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 <!-- tableau id=p102-t274 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U). | % | 2,00 | 2,02 | 2,55 | 2,55 | 2,12 (provisoire) | 3 |
@@ -3106,10 +3098,7 @@ Commentaires techniques
 
 Sources des données : Les données sont issues, d’une part, des statistiques produites par le SSP (S.A.U.), d’autre part, des statistiques élaborées par l’Agence bio sur la base des notifications de surfaces transmises par les agriculteurs en application de la réglementation communautaire. NB : compte tenu du calendrier de disponibilité des données statistiques, la valeur de la SAU retenue au dénominateur est celle de l’année N-1. La valeur de la surface cultivée en agriculture biologique est, quant à elle, une estimation provisoire pour l’année N. Les données pour les réalisations 2006 et 2007 ont été corrigées suite à une erreur matérielle lors de l'évaluation de cette donnée.
 
-<!-- tableau id=p102-t434 pages=102 -->
-| INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une indication géographique protégée (IGP), par type de production |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une indication géographique protégée (IGP), par type de production
 
 <!-- tableau id=p102-t476 pages=102 -->
 (du point de vue du citoyen)
@@ -4637,17 +4626,13 @@ ACTION n° 04 : Prévention des risques et protection de la forêt
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p152-t127 pages=152 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois |
-| INDICATEUR 1.1 : Pourcentage de bois récolté par rapport à l’accroissement biologique annuel |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de bois récolté par rapport à l’accroissement biologique annuel
 
 <!-- tableau id=p152-t262 pages=152 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de bois récolté par rapport à l’accroissement biologique annuel. | % | 58,9 | 61 | 62,6 | - | Non disponible | 66,3 |
@@ -4723,17 +4708,15 @@ Commentaires techniques
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p154-t126 pages=154 -->
-ANALYSE DES RÉSULTATS
+Un effort particulier a été réalisé en 2007 en matière de garanties de gestion durable dans les forêts privées, grâce à la mise en oeuvre d’un nouveau contrat d’objectifs signé avec les centres de la propriété  forestière pour la période 2007-2011. Cet effort a été poursuivi en 2008 et la réalisation, encore provisoire, devrait donc dépasser les prévisions.
 
-|  |
-| --- |
-| Un effort particulier a été réalisé en 2007 en matière de garanties de gestion durable dans les forêts privées, grâce à la mise en oeuvre d’un nouveau contrat d’objectifs signé avec les centres de la propriété  forestière pour la période 2007-2011. Cet effort a été poursuivi en 2008 et la réalisation, encore provisoire, devrait donc dépasser les prévisions. OBJECTIF n° 4 : Développer la prévention des risques et améliorer la protection de la forêt |
-| INDICATEUR 4.1 : Taux d’extinction des feux de forêt « naissants » |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### OBJECTIF n° 4 : Développer la prévention des risques et améliorer la protection de la forêt
+
+### INDICATEUR 4.1 : Taux d’extinction des feux de forêt « naissants »
 
 <!-- tableau id=p154-t302 pages=154 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’extinction des feux de forêt « naissants ». | % | 84 | 76 | 77 | 77 | 80 (donnée provisoire) | 78 |
@@ -6217,17 +6200,13 @@ ACTION n° 04 : Moyens communs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p200-t127 pages=200 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers |
-| INDICATEUR 1.1 : Indice de pénétration des téléprocédures |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indice de pénétration des téléprocédures
 
 <!-- tableau id=p200-t274 pages=200 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de pénétration des téléprocédures | % | 29 | 44 | 53 | 59 | 64 | 62 |

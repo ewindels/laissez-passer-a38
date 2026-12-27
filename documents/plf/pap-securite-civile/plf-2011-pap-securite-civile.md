@@ -661,10 +661,7 @@ Dénominateur : parc total de véhicules. Numérateur et dénominateur prennent 
 
 Cet objectif répond à l’action 2 du programme, relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques. La disponibilité recherchée est à la fois celle des hommes et des matériels. L’indicateur est centré sur la disponibilité des personnels. À effectif constant, l’amélioration de l’indicateur traduit l’optimisation de la structure (pertinence de l’alternance des périodes de formation, de permissions et de disponibilité durant l’année, stabilisation des jeunes recrues).
 
-<!-- tableau id=p029-t265 pages=29 -->
-| INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables)
 
 <!-- tableau id=p029-t302 pages=29 -->
 (du point de vue du contribuable)

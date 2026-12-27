@@ -839,14 +839,11 @@ La société diffuse deux programmes principaux :
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p047-t127 pages=47 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial (du point de vue du citoyen) |
-| La société s'adresse aux populations des pays dans lesquels elle est diffusée. Au sein de ces populations, elle vise plus particulièrement les décideurs politiques et économiques, les professionnels des médias et, plus généralement, les téléspectateurs réguliers des chaînes d’information nationales et internationales. INDICATEUR 1.1 : Audience de la CFII |
-<!-- /tableau -->
+La société s'adresse aux populations des pays dans lesquels elle est diffusée. Au sein de ces populations, elle vise plus particulièrement les décideurs politiques et économiques, les professionnels des médias et, plus généralement, les téléspectateurs réguliers des chaînes d’information nationales et internationales.
+
+## INDICATEUR 1.1 : Audience de la CFII
 
 <!-- tableau id=p047-t311 pages=47 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

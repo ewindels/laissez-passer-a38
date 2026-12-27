@@ -4518,17 +4518,15 @@ Le ministère encourage l’amélioration de la rémunération du travail artist
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p125-t127 pages=125 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création |
-| Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. Les indicateurs retenus mesurent le renouvellement des bénéficiaires des dispositifs d’aides (1.1) et le renouvellement de l’offre de création dans les domaines du spectacle vivant et des arts plastiques (1.2). INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. Les indicateurs retenus mesurent le renouvellement des bénéficiaires des dispositifs d’aides (1.1) et le renouvellement de l’offre de création dans les domaines du spectacle vivant et des arts plastiques (1.2).
+
+### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p125-t339 pages=125 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d'aides à la création par l'État | % | 46 | 56 | >46 | >48 | >48 | >50 |
@@ -4567,16 +4565,13 @@ Le second indicateur de l’objectif n°1 mesure l’effort des établissements 
 
 ### Donner des bases économiques et professionnelles solides à la création
 
-<!-- tableau id=p126-t570 pages=126 -->
-Donner des bases économiques et professionnelles solides à la création
+Les indicateurs 2.1 et 2.2 mesurent l’équilibre financier des principaux opérateurs du programme et la part de la rémunération des artistes dans les budgets des institutions subventionnées.
 
-|  |
-| --- |
-| Les indicateurs 2.1 et 2.2 mesurent l’équilibre financier des principaux opérateurs du programme et la part de la rémunération des artistes dans les budgets des institutions subventionnées. INDICATEUR 2.1 Équilibre financier des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p126-t676 pages=126 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonctions supports au budget | % | n.d. | 68,7 | SO | <68,5 | <68 | <67,5 |
@@ -4632,16 +4627,13 @@ Dans le secteur des arts plastiques, les acquisitions des FRAC sont cofinancées
 
 ### Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
-<!-- tableau id=p128-t590 pages=128 -->
-Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
+Le ministère de la Culture entend développer la fréquentation des lieux culturels subventionnés et notamment celle du public jeune. Les indicateurs retenus mesurent le niveau de fréquentation de ces institutions et la proportion du public scolaire au sein du public total.
 
-|  |
-| --- |
-| Le ministère de la Culture entend développer la fréquentation des lieux culturels subventionnés et notamment celle du public jeune. Les indicateurs retenus mesurent le niveau de fréquentation de ces institutions et la proportion du public scolaire au sein du public total. INDICATEUR 3.1 Fréquentation des lieux subventionnés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p128-t708 pages=128-129 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 610 798 | 5959501 | 5 650 000 | 5 900 000 | 5 900 000 | 6 000 000 |

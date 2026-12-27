@@ -825,16 +825,11 @@ Une nouvelle modalité de calcul a été mise en place en 2018, pour regrouper d
 
 ### Mieux contrôler les activités de pêche
 
-<!-- tableau id=p029-t425 pages=29 -->
-Mieux contrôler les activités de pêche
-
-|  |
-| --- |
-| INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p029-t506 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’inspections de navires de pêche en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -2874,17 +2869,13 @@ La démarche de management par la qualité de la DGAL, dont les services déconc
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p089-t127 pages=89 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement |
-| INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p089-t290 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de doses unités de pesticides vendues (plan Ecophyto) | Million | ND | ND | 77,4 | 83,4 | 73,4 | 66,5 |
@@ -2941,16 +2932,11 @@ L'ensemble de ces explications justifie que le nombre de PAT reconnus à ce jour
 
 ### Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
-<!-- tableau id=p091-t243 pages=91 -->
-Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de l'activité de l'ANSES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de l'activité de l'ANSES
 
 <!-- tableau id=p091-t324 pages=91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers d'autorisation de mise sur le marché traités par l'ANSES dans les délais réglementaires | % | 85 | 90 | 89 | 90 | 91 | 93 |
@@ -3030,16 +3016,11 @@ Les modalités du contrôle de l'effectivité des mesures de biosécurité au se
 
 ### S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
 
-<!-- tableau id=p093-t538 pages=93 -->
-S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Préparation à la gestion de risques sanitaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Préparation à la gestion de risques sanitaires
 
 <!-- tableau id=p093-t619 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des exercices interministériels de préparation à la gestion de crises sanitaires | % | 61 | 84 | 20 (nouveau cycle) | 20 | 45 | 65 |

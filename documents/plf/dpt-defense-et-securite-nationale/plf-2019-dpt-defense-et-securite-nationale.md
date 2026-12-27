@@ -223,16 +223,13 @@ Assurer la fonction stratégique intervention. Renforcer l'efficience de l'actio
 
 ### Développer les capacités scientifiques, technologiques et industrielles nécessaires à la défense.
 
-<!-- tableau id=p012-t312 pages=12 -->
-Développer les capacités scientifiques, technologiques et industrielles nécessaires à la défense.
+Programme 144 : Environnement et prospective de la politique de défense Programme 191 : Recherche duale (civile et militaire)
 
-|  |
-| --- |
-| Programme 144 : Environnement et prospective de la politique de défense Programme 191 : Recherche duale (civile et militaire) INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées  [Programme 191] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées  [Programme 191]
 
 <!-- tableau id=p012-t448 pages=12 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. | % | 82,6 | 77 | 87 | 86 | 87 | 87 |
@@ -290,16 +287,13 @@ La prévision fixée pour 2019 (80 %) prend en compte le fait que les études am
 
 ### Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc.
 
-<!-- tableau id=p014-t210 pages=14 -->
-Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc.
+Programme 178 : Préparation et emploi des forces
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces INDICATEUR 2.1 Niveau de réalisation des activités et de l'entraînement  [Programme 178] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Niveau de réalisation des activités et de l'entraînement  [Programme 178]
 
 <!-- tableau id=p014-t319 pages=14 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (norme LPM : 90) | jours | 72 | 81 | 81 | 81 | 81 | 81 |
@@ -487,16 +481,13 @@ Systèmes sol-air moyenne portée (SAMP) Air : La baisse de DTO en 2019 et 2020 
 
 ### Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées.
 
-<!-- tableau id=p020-t534 pages=20 -->
-Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées.
+Programme 146 : Équipement des forces
 
-|  |
-| --- |
-| Programme 146 : Équipement des forces INDICATEUR 3.1 Taux de réalisation des équipements  [Programme 146] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de réalisation des équipements  [Programme 146]
 
 <!-- tableau id=p020-t643 pages=20-21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales | % | 67,2 | 65,8 | 85 | 85 | 85 | 85 |
@@ -524,16 +515,13 @@ Pour pallier les aléas et les risques rencontrés, le programme 146 est soumis 
 
 ### Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
 
-<!-- tableau id=p021-t580 pages=21 -->
-Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
+Programme 178 : Préparation et emploi des forces
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces INDICATEUR 4.1 Coût de la fonction maintien en condition opérationnelle par milieu  [Programme 178] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût de la fonction maintien en condition opérationnelle par milieu  [Programme 178]
 
 <!-- tableau id=p021-t689 pages=21 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût transitoire moyen de la fonction MCO terrestre par matériel et jour de préparation opérationnelle | € | 80 | 75 | 65 | 65 | 70 | 70 |
@@ -612,16 +600,13 @@ Le coût à l’heure de vol 2019 est en augmentation. Cela est principalement d
 
 ### Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense
 
-<!-- tableau id=p024-t312 pages=24 -->
-Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense
+Programme 144 : Environnement et prospective de la politique de défense
 
-|  |
-| --- |
-| Programme 144 : Environnement et prospective de la politique de défense INDICATEUR 5.1 Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits  [Programme 144] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits  [Programme 144]
 
 <!-- tableau id=p024-t433 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits | % | 62 | 58 | 80 | 77 | 90 | 100 |
@@ -644,16 +629,13 @@ La prévision 2019 et la cible 2020 tiennent compte des efforts engagés pour re
 
 ### Assurer la permanence des fonctions stratégiques connaissance anticipation
 
-<!-- tableau id=p025-t152 pages=25 -->
-Assurer la permanence des fonctions stratégiques connaissance anticipation
+Programme 178 : Préparation et emploi des forces
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces INDICATEUR 6.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation  [Programme 178] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation  [Programme 178]
 
 <!-- tableau id=p025-t261 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 85 | 85 | 85 | 85 | 85 | 85 |
@@ -689,16 +671,13 @@ Sous indicateur 1.1.2 : La mission de la direction du renseignement militaire (D
 
 ### Assurer la fonction stratégique de prévention.
 
-<!-- tableau id=p026-t312 pages=26 -->
-Assurer la fonction stratégique de prévention.
+Programme 178 : Préparation et emploi des forces
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces INDICATEUR 7.1 Efficacité du pré-positionnement des forces  [Programme 178] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Efficacité du pré-positionnement des forces  [Programme 178]
 
 <!-- tableau id=p026-t421 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des forces pré-positionnées engagées dans les opérations dans un délai inférieur à 5 jours | % | 90 | 93 | 90 | 94 | 90 | 90 |
@@ -726,16 +705,13 @@ Sous-indicateur 2.1.2 : La formation des forces étrangères est réalisée prin
 
 ### Contrôler les transferts de biens et technologies sensibles.
 
-<!-- tableau id=p027-t296 pages=27 -->
-Contrôler les transferts de biens et technologies sensibles.
+Programme 144 : Environnement et prospective de la politique de défense
 
-|  |
-| --- |
-| Programme 144 : Environnement et prospective de la politique de défense INDICATEUR 8.1 Délai de traitement des dossiers d'exportation de matériels de guerre  [Programme 144] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Délai de traitement des dossiers d'exportation de matériels de guerre  [Programme 144]
 
 <!-- tableau id=p027-t405 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’instruction "Défense" des demandes de licence | nbre de jours | 19 | 19 | 20 | 20 | 20 | 20 |
@@ -764,16 +740,13 @@ L’indicateur est calculé à partir de données extraites du système d’info
 
 ### Assurer la fonction stratégique de protection.
 
-<!-- tableau id=p028-t312 pages=28 -->
-Assurer la fonction stratégique de protection.
+Programme 178 : Préparation et emploi des forces Programme 105 : Action de la France en Europe et dans le monde
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces Programme 105 : Action de la France en Europe et dans le monde INDICATEUR 9.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection  [Programme 178] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection  [Programme 178]
 
 <!-- tableau id=p028-t448 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de réalisation des contrats pour l'armée de terre | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -850,16 +823,13 @@ Sous-indicateur 2.2.2 « Nombre de consultations de la rubrique ‘Conseils aux 
 
 ### Renforcer la surveillance des espaces nationaux.
 
-<!-- tableau id=p030-t585 pages=30 -->
-Renforcer la surveillance des espaces nationaux.
+Programme 205 : Affaires maritimes Programme 176 : Police nationale Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes Programme 176 : Police nationale Programme 152 : Gendarmerie nationale INDICATEUR 10.1 Taux d'engagement des effectifs sur le terrain  [Programme 152] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 10.1 Taux d'engagement des effectifs sur le terrain  [Programme 152]
 
 <!-- tableau id=p030-t724 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'engagement des effectifs sur le terrain | % | 61,3 | 60,84 | >63 | >63 | >63 | >65 |
@@ -952,16 +922,13 @@ NB : l’actualisation en juillet 2018 du taux de contrôle des navires étrange
 
 ### Optimiser la capacité d'intervention des services opérationnels.
 
-<!-- tableau id=p033-t152 pages=33 -->
-Optimiser la capacité d'intervention des services opérationnels.
+Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale INDICATEUR 11.1 Indice d'engagement des forces mobiles en prévention de proximité  [Programme 152] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Indice d'engagement des forces mobiles en prévention de proximité  [Programme 152]
 
 <!-- tableau id=p033-t261 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d'engagement des forces mobiles en prévention de proximité | indice | 0,88 | 1,23 | >1 | >1 | >1 | >1 |
@@ -996,16 +963,13 @@ L’analyse de 2018 permettra d’identifier les secteurs à privilégier pour 2
 
 ### Garantir l'exercice des missions militaires
 
-<!-- tableau id=p034-t198 pages=34 -->
-Garantir l'exercice des missions militaires
+Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale INDICATEUR 12.1 Taux d'engagement des unités dans les missions militaires  [Programme 152] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Taux d'engagement des unités dans les missions militaires  [Programme 152]
 
 <!-- tableau id=p034-t307 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'engagement des unités dans les missions militaires | % | 3,3 | 2,9 | <5 | <5 | <5 | <5 |
@@ -1032,16 +996,13 @@ Force armée, la gendarmerie est appelée à l’exécution de missions militair
 
 ### Ajuster la capacité opérationnelle du service de déminage pour faire face à la menace terroriste.
 
-<!-- tableau id=p035-t152 pages=35 -->
-Ajuster la capacité opérationnelle du service de déminage pour faire face à la menace terroriste.
+Programme 161 : Sécurité civile
 
-|  |
-| --- |
-| Programme 161 : Sécurité civile INDICATEUR 13.1 Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) [Programme 161] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 13.1 Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) [Programme 161]
 
 <!-- tableau id=p035-t273 pages=35 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Interventions sur objets suspects dans les délais des équipes prépositionnées (<15') | % | 97,1 | 91,75 | 100 | 95 | 98 | 100 |
@@ -1075,16 +1036,13 @@ Afin de réduire les délais d’intervention, le groupement d’intervention du
 
 ### Améliorer la sécurité des systèmes d'information de l'Etat.
 
-<!-- tableau id=p036-t152 pages=36 -->
-Améliorer la sécurité des systèmes d'information de l'Etat.
+Programme 129 : Coordination du travail gouvernemental
 
-|  |
-| --- |
-| Programme 129 : Coordination du travail gouvernemental INDICATEUR 14.1 Niveau de sécurité des systèmes d’information de l’État  [Programme 129] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 14.1 Niveau de sécurité des systèmes d’information de l’État  [Programme 129]
 
 <!-- tableau id=p036-t261 pages=36 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maturité globale en sécurité des systèmes d'information de l'État | note de 0 à 5 | 2,5 | 2,7 | 3 | 2,7 | 2,8 | 3,5 |
@@ -1127,16 +1085,13 @@ En matière de détection des incidents de sécurité, malgré la poursuite du d
 
 ### Assurer la fonction stratégique intervention.
 
-<!-- tableau id=p038-t324 pages=38 -->
-Assurer la fonction stratégique intervention.
+Programme 178 : Préparation et emploi des forces
 
-|  |
-| --- |
-| Programme 178 : Préparation et emploi des forces INDICATEUR 15.1 Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France [Programme 178] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 15.1 Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France [Programme 178]
 
 <!-- tableau id=p038-t445 pages=38 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Armée de terre | % | 70 | 85 | 90 | 85 | 90 | 90 |
@@ -1270,16 +1225,13 @@ DIRISI: Le résultat est issu des seules indisponibilités ayant un impact opér
 
 ### Renforcer l'efficience de l'action civile et militaire de la France à l'étranger.
 
-<!-- tableau id=p042-t152 pages=42 -->
-Renforcer l'efficience de l'action civile et militaire de la France à l'étranger.
+Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale INDICATEUR 16.1 Nombre de jours OPEX  [Programme 152] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 16.1 Nombre de jours OPEX  [Programme 152]
 
 <!-- tableau id=p042-t261 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours OPEX | jours-gendarme | 36 897 | 14 729 | suivi | suivi | suivi | suivi |

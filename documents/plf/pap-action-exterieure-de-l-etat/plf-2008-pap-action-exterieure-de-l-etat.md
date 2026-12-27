@@ -3327,10 +3327,7 @@ Après deux années de mise en œuvre de la réforme du DELF et du DALF et en l�
 
 Les ambitions de notre pays dans le domaine culturel et audiovisuel nécessitent des instruments efficaces et adaptés aux actions menées à l’égard des marchés étrangers solvables en faveur des quatre grands secteurs que sont le cinéma, le livre, le disque et les programmes audiovisuels. Par ailleurs, un soutien est apporté par l’opérateur CulturesFrance à la diffusion artistique à l’étranger dans les différents domaines d’expression : arts visuels, arts de la scène, musiques classiques et actuelles ainsi qu’à la littérature (tournées d’auteurs, traductions). L’indicateur 2.1 mesure l’impact du travail de diffusion et de promotion mené par le réseau de coopération et d’action culturelle et ses opérateurs (Unifrance films, Syndicat national de l’édition, Bureau export de la musique française et TV France International) auprès des partenaires commerciaux de la France.
 
-<!-- tableau id=p101-t612 pages=101 -->
-| INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français
 
 <!-- tableau id=p101-t655 pages=101 -->
 (du point de vue du contribuable)

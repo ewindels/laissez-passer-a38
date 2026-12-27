@@ -554,12 +554,9 @@ Mode de calcul : I = N1/N2 exprimé en % avec :
 
 N1 : Nombre de biens récolés en cumulé total (total items (TI) = nombre des unités individuelles (UI) récolées + nombre des unités estimées (UE) récolées) à la fin de l'année n ;
 
-<!-- tableau id=p023-t547 pages=23 -->
 N2 : Nombre de biens à récoler en cumulé total (total items (TI) = nombre des unités individuelles (UI) à récoler + nombre des unités estimées (UE) à récoler) à la fin de l'année n.
 
-| INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p023-t583 pages=23 -->
 (du point de vue du contribuable)

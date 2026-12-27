@@ -831,17 +831,13 @@ Neuf réunions de Commissions de la Filière ont été organisées en 2019, asso
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t128 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réduire les inégalités d'accès à la pratique sportive
 
-|  |
-| --- |
-| OBJECTIF 1 Réduire les inégalités d'accès à la pratique sportive |
-| INDICATEUR 1.1     mission Pratique sportive des publics prioritaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p032-t272 pages=32 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de licences des jeunes de 14 à 20 ans | % | 56,1 | 56,8 | 57 | 57,2 | 56,4 | 57,5 |
@@ -3518,17 +3514,13 @@ INDICATEUR 1.2 Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeune
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t128 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser l'engagement et la mobilité de tous les jeunes
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser l'engagement et la mobilité de tous les jeunes |
-| INDICATEUR 1.1     mission Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p094-t289 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes en mission de service civique au cours d'une année n étant sorti du système scolaire sans aucun diplôme | % | 17 | 17,2 | 19 | 18 | 17,2 | 20 |
@@ -5009,17 +5001,13 @@ Le respect des échéances, en particulier, reste au cœur du projet annuel de p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p134-t128 pages=134 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Garantir la livraison des ouvrages olympiques dans les délais requis
 
-|  |
-| --- |
-| OBJECTIF 1 Garantir la livraison des ouvrages olympiques dans les délais requis |
-| INDICATEUR 1.1 Taux de signature des conventions relatives aux opérations financées par la SOLIDEO |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de signature des conventions relatives aux opérations financées par la SOLIDEO
 
 <!-- tableau id=p134-t272 pages=134 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de signature des conventions d’études relatives aux opérations financées par la SOLIDEO | % | Sans objet | 33 | 100 |  | 80 | 100 |

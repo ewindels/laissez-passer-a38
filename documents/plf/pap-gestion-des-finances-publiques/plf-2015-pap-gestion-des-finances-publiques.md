@@ -4944,10 +4944,7 @@ La douane française a fait de l’accompagnement des entreprises à l’interna
 <!-- p. 146 -->
 <!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
-<!-- tableau id=p146-t124 pages=146 -->
-| INDICATEUR 2.1 : Part du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement)
 
 (du point de vue de l’usager)
 

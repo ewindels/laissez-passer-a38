@@ -14754,17 +14754,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p427-t128 pages=427 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l'international
 
-|  |
-| --- |
-| OBJECTIF 1 – Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l'international |
-| L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle. Deux enquêtes sont lancées chaque année auprès des étudiants des deux dernières promotions pour déterminer le taux d'insertion des diplômés dans les 12 mois et dans les 24 mois suivant leur diplôme. INDICATEUR 1.1 – Taux d'insertion des diplômés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle. Deux enquêtes sont lancées chaque année auprès des étudiants des deux dernières promotions pour déterminer le taux d'insertion des diplômés dans les 12 mois et dans les 24 mois suivant leur diplôme. INDICATEUR 1.1 – Taux d'insertion des diplômés
 
 <!-- tableau id=p427-t352 pages=427 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des hommes diplômés dans les 24 mois suivant l'obtention du diplôme | % | 95,8 | 95,1 | 90 | 94 | 92 | 92 |

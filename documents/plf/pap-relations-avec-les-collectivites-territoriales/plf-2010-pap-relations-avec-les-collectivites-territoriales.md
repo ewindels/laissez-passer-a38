@@ -1633,10 +1633,7 @@ Précisions méthodologiques
 
 Cet indicateur prend en compte les rectifications relatives à la DGF (et toutes ses composantes) et au Fonds de Solidarité de la Région Ile de France au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Elles émanent à la fois d’erreurs de calculs effectuées par les services de la DGCL et de la prise en compte de données erronées (voirie, logements sociaux,…) fournies par les services déconcentrés de l’État concernés. Les rectifications sans incidence financière ne sont pas comptabilisées. Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
-<!-- tableau id=p077-t320 pages=77 -->
-| INDICATEUR 2.2 : Nombre, montant moyen et volume des rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Nombre, montant moyen et volume des rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés)
 
 <!-- tableau id=p077-t357 pages=77 -->
 (du point de vue de l’usager)
@@ -2249,10 +2246,7 @@ Précisions méthodologiques
 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Explications sur la construction de l’indicateur : Sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et DFM) et au dénominateur le montant total de la DGF notifiée aux départements. Cet indicateur est renseigné annuellement. La prise en compte en 2009 des chiffres de population issus du nouveau mode de recensement de la population (+ 1,5 millions de personnes recensées prises en compte dans le cadre de la répartition de la DGF en 2009 par rapport à 2008) ayant comme conséquence directe une augmentation du poids de la dotation forfaitaire au sein de la DGF globale, il avait été décidé de maintenir pour 2009 la cible 2008 (à hauteur de 11%). Grâce aux choix opérés par le comité des finances locales, cette cible a été pleinement atteinte puisque 11,05 % des volumes financiers relatifs à la DGF des départements ont été consacrés aux dotations de péréquation. En 2010, la cible va être augmentée pour atteindre 11,1%.
 
-<!-- tableau id=p099-t686 pages=99 -->
-| INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements
 
 <!-- tableau id=p099-t728 pages=99 -->
 (du point de vue du citoyen)
@@ -2302,10 +2296,7 @@ Précisions méthodologiques
 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution. Ces dotations étant les plus efficaces pour réduire les inégalités, l'augmentation de son poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Explications sur la construction de l’indicateur : Sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions. Cet indicateur est renseigné annuellement. En 2009, l’indicateur a largement dépassé sa cible (3,15% pour une cible fixée à 3,00%). Ce résultat correspond au choix du Comité des Finances Locales de retenir, comme en 2008, le taux de 84 % du taux de progression de la DGF pour la dotation forfaitaire des régions (contre 88 % avant 2008). Cette orientation a confirmé la tendance à une augmentation du poids de la péréquation au sein de la DGF des régions. Cette tendance devrait encore se confirmer en 2010.
 
-<!-- tableau id=p101-t661 pages=101 -->
-| INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 <!-- tableau id=p101-t703 pages=101 -->
 (du point de vue du citoyen)

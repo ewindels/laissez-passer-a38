@@ -752,17 +752,13 @@ ACTION n° 14 : Ordre de la Libération
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Publier, dans les meilleurs délais, les décrets d’application des lois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Publier, dans les meilleurs délais, les décrets d’application des lois |
-| INDICATEUR 1.1 : Taux d’exécution des lois promulguées depuis le début de la législature |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’exécution des lois promulguées depuis le début de la législature
 
 <!-- tableau id=p026-t262 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N effectivement publiés | % | - | - |  | 59,78 | 75,73 |  |
@@ -3242,17 +3238,13 @@ ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réussir l’organisation de la Présidence française de l’union européenne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réussir l’organisation de la Présidence française de l’union européenne |
-| INDICATEUR 1.1 : Perception de l’organisation de la présidence par les autres Etats membres de l’Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Perception de l’organisation de la présidence par les autres Etats membres de l’Union européenne
 
 <!-- tableau id=p102-t274 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction | indice |  |  | 4/5 | 4/5 | 4,3/5 | 4/5 |

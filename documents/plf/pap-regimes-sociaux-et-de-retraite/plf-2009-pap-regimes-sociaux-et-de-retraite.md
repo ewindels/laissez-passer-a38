@@ -652,11 +652,7 @@ La Caisse de retraite du personnel de la Régie autonome des transports parisien
 
 Précisions méthodologiques : La caisse de retraite des agents RATP a démarré son activité dans le courant du premier semestre 2006. Les prévisions 2006 et 2007 avaient été élaborées sur la base des références de gestion par la RATP. La création de la caisse se traduit de facto par de nouvelles modalités de détermination des coûts de gestion induits notamment par les frais générés par la mise en place de la caisse. De plus, le périmètre des coûts pris en compte a été élargi entre les prévisions et les résultats 2006 par l’intégration de nouveaux facteurs (personnel, frais d’exploitation et d’informatique, frais de communication) propres à la caisse. Commentaires techniques : L' accélération du nombre de départs dans le courant 2007 explique pourquoi le coût observé reste très en-deçà des prévisions précédentes. La caisse estime que la série devrait se stabiliser à nouveau à partir de 2008.
 
-<!-- tableau id=p030-t689 pages=30 -->
-| INDICATEUR 3.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : |
-| --- |
-| au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 <!-- tableau id=p030-t743 pages=30-31 -->
 (du point de vue de l’usager)
@@ -1873,17 +1869,15 @@ La présentation de l’action 07 est identique à la présentation de l’actio
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements. INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements.
+
+### INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p076-t324 pages=76 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % au jour du paiement | % | 68,7 | 79 | 75 | 75 | 76 | 80 |

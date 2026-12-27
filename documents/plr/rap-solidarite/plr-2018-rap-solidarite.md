@@ -577,17 +577,13 @@ Face au vieillissement des travailleurs migrants -et en particulier des « Chiba
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Inciter à l’activité et au maintien dans l’emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Inciter à l’activité et au maintien dans l’emploi |
-| INDICATEUR 1.1 mission Part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 8,5 | 8,5 | 9,5 | 9,5 | 8,4 | 10,5 |
@@ -701,16 +697,11 @@ L’indicateur 1.4 permet d’indiquer si la prime d’activé atteint l’objec
 
 ### Améliorer le repérage des enfants en danger ou en risque de danger
 
-<!-- tableau id=p027-t596 pages=27 -->
-Améliorer le repérage des enfants en danger ou en risque de danger
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) et suites données par les Conseils départementaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) et suites données par les Conseils départementaux
 
 <!-- tableau id=p027-t689 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels décrochés par le SNATED (pour 100 appels reçus) | % | 87,9 | 88,2 | 88 | ND | 88,0 | 88 |
@@ -735,16 +726,11 @@ Ces résultats sont à mettre en lien avec une augmentation de l’activité de 
 
 ### Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
-<!-- tableau id=p028-t429 pages=28 -->
-Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Coût moyen des mesures de protection exercées par les services tutélaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- tableau id=p028-t510 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des services mandataires dont la valeur du point service est inférieure de 10% à la moyenne nationale | % | 13 | 12 | 16 | 17 | 10 | 14 |
@@ -2072,17 +2058,13 @@ INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d'accu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître l’effectivité et la qualité des décisions prises au sein des MDPH
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître l’effectivité et la qualité des décisions prises au sein des MDPH |
-| INDICATEUR 1.1 mission Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p068-t320 pages=68 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des dossiers relatifs aux enfants | mois | 3,40 | ND | 2 | S.O | S.O | ≤ 2 |
@@ -2136,16 +2118,11 @@ Enfin, le tableau de bord Siperf-AAH, qui retrace l’évolution du nombre de b�
 
 ### Développer l'insertion professionnelle des travailleurs handicapés - usagers des ESAT
 
-<!-- tableau id=p070-t318 pages=70 -->
-Développer l'insertion professionnelle des travailleurs handicapés - usagers des ESAT
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des travailleurs handicapés (en ESAT) concernés par une formation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des travailleurs handicapés (en ESAT) concernés par une formation
 
 <!-- tableau id=p070-t399 pages=70 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des travailleurs handicapés (en ESAT) concernés par une formation dans le cadre des OPCA conventionnés | % | 21,8 | 24,1 | 24 | 24 | N.D | 25 |
@@ -2177,16 +2154,11 @@ Cet indicateur a été remplacé par un indicateur mesurant l’égalité d’ac
 
 ### Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation adultes handicapés (AAH)
 
-<!-- tableau id=p071-t387 pages=71 -->
-Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation adultes handicapés (AAH)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des allocataires de l’AAH percevant une rémunération d’activité |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des allocataires de l’AAH percevant une rémunération d’activité
 
 <!-- tableau id=p071-t468 pages=71 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sollicitant l’AAH bénéficiant d’une décision positive de RQTH | % | 41 | 43 | 50 | S.O | 47 | 50 |
@@ -2234,16 +2206,11 @@ La croissance des revenus d’activité des bénéficiaires de l’AAH en milieu
 
 ### Lutter contre les situations de maltraitance des personnes vulnérables
 
-<!-- tableau id=p073-t284 pages=73 -->
-Lutter contre les situations de maltraitance des personnes vulnérables
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p073-t376 pages=73 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les personnes adultes handicapées | % | 76 | 71 | 78 | 78 | 75 | 80 |
@@ -3039,17 +3006,13 @@ L’ensemble des actions portées par le programme sont conduites dans le cadre 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t127 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au développement de l'égalité professionnelle et de la négociation collective
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au développement de l'égalité professionnelle et de la négociation collective |
-| INDICATEUR 1.1 Proportion de dispositifs pour l'égalité femmes - hommes mis en place au sein des branches professionnelles et des entreprises |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion de dispositifs pour l'égalité femmes - hommes mis en place au sein des branches professionnelles et des entreprises
 
 <!-- tableau id=p105-t320 pages=105 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d'accords de branche | % | 13,4 | 15,9 | 15 |  | 18,1 | 14.5 |
@@ -3105,16 +3068,11 @@ Pour l’année 2018 comme cela a été le cas en 2017, ces crédits ne sont plu
 
 ### Améliorer la qualité de service en matière d'aide aux personnes victimes de violence
 
-<!-- tableau id=p107-t152 pages=107 -->
-Améliorer la qualité de service en matière d'aide aux personnes victimes de violence
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'appels traités par la permanence téléphonique nationale de référence |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p107-t233 pages=107 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FNSF (Fédération nationale solidarité femmes) | % | 78,6 | 75,8 | 80 | 80 | 79,7 | 82 |
@@ -3943,17 +3901,13 @@ Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p130-t127 pages=130 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faire de la Gestion des Ressources Humaines (GRH) un levier de performance
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire de la Gestion des Ressources Humaines (GRH) un levier de performance |
-| INDICATEUR 1.1 transversal Ratio d'efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p130-t308 pages=130 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 3,3 | 3,46 | 3,1 | 3,1 | 3,68 | 3,1 |
@@ -4131,16 +4085,11 @@ Parallèlement, une démarche de startup d’État (en relation avec l'incubateu
 
 ### Améliorer la qualité du service rendu dans les autres fonctions transversales
 
-<!-- tableau id=p136-t353 pages=136 -->
-Améliorer la qualité du service rendu dans les autres fonctions transversales
-
-|  |
-| --- |
-| INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p136-t446 pages=136 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart mesuré en jours | jours | -1 | -3 | >=0 | >=0 | -15 | >=0 |

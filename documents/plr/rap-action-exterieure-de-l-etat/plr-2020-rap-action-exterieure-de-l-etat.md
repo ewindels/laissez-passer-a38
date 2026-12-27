@@ -557,17 +557,13 @@ Elle a enfin poursuivi son soutien aux initiatives en matière de défense europ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer la sécurité internationale et la sécurité des Français
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer la sécurité internationale et la sécurité des Français |
-| INDICATEUR 1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des actions concourant aux priorités politiques assignées à l’année N à la direction de la coopération de sécurité et de défense | % | Sans objet | 73 | 74 | 75 | 75 | 75 |
@@ -3705,17 +3701,13 @@ En ce sens, en 2020, les travaux se sont poursuivis et intensifiés, notamment s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t128 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer l'influence culturelle, linguistique et éducative de la France
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer l'influence culturelle, linguistique et éducative de la France |
-| INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p101-t274 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets et de programmes culturels avec cofinancements extérieurs / nombre total de projets et de programmes culturels accompagnés par le réseau | % | 94 | 95 | 95 |  | Sans objet | 96 |
@@ -7250,17 +7242,13 @@ L’objectif 2 « simplification des démarches administrative », qui suit la d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p186-t128 pages=186 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer la qualité et l'efficience du service consulaire
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer la qualité et l'efficience du service consulaire |
-| INDICATEUR 1.1 – Nombre de documents délivrés par ETPT |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p186-t274 pages=186 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Administration des Français (réseau) | Nb | 98 | 130 | 105 | 80 | 83 | 180 |

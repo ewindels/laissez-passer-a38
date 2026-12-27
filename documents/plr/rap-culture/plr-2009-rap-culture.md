@@ -1080,17 +1080,13 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p040-t127 pages=40 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p040-t262 pages=40 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées de France : effort d’élaboration des plans de récolement décennal des musées | % | 15,48 | 23,53 | 45 | 100 Périmètre modifié dans le PLF 2010 (Musées nationaux) | 32,41 | 55 |
@@ -1343,10 +1339,7 @@ Les indicateurs qui mesurent l’accessibilité physique des collections en 2009
 
 La politique active du ministère en faveur du jeune public s’est poursuivie en 2009. L’indicateur mesurant la part des moins de 18 ans accueillis par les musées nationaux et les monuments nationaux est cependant en recul de moins d'1 point par rapport à 2008. Cette diminution s’explique essentiellement par l’important travail de fiabilisation du décompte du jeune public qui se poursuit depuis 2007 (exploitation des données issues des billetteries informatisées à la place d’enquêtes annuelles des publics). Il doit par ailleurs être souligné que l'évolution de cet indicateur est amplifiée par le fait que parfois un léger recul (Centre des monuments nationaux) en valeur absolue du nombre de visiteurs de moins de 18 ans ou même une augmentation de leur fréquentation (Cité de l'architecture et du patrimoine) se conjugue avec une hausse de la fréquentation globale plus importante. Pour ce dernier établissement par exemple, l'exposition Grand Pari(s), si elle a connu le succès, a peu attiré le jeune public. La part des scolaires reçus par les services éducatifs des Archives nationales est relativement stable. La fréquentation des sites Internet des institutions patrimoniales et architecturales est de 112.747.000 visites en 2009. Ce résultat est en nette progression en 2009 par rapport à 2008 avec une hausse de 9% des visites. Les taux de satisfaction des visiteurs des monuments gérés par le Centre des monuments nationaux (CMN) et du musée du Louvre connaissent des fortunes diverses. La baisse constatée entre 2008 (51,6%) et 2009 (47,8%) pour le premier établissement s'explique principalement par un taux de "très satisfaits" faible au château d'Azay-le-Rideau et à Locmariaquer. Les taux de satisfaction constatés au musée du Louvre sont, quant à eux, en nette augmentation entre 2008 et 2009 : + 3 points pour la satisfaction globale (65% contre 62%) et + 4 points pour l'apport culturel (62% contre 58%). Les valeurs constatées pour 2009 dépassent ainsi les prévisions actualisées pour 2009 faites dans le PAP 2010. OBJECTIF n° 3 : Elargir les sources d’enrichissement des patrimoines publics
 
-<!-- tableau id=p046-t436 pages=46 -->
-| INDICATEUR 3.1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p046-t479 pages=46 -->
 (du point de vue du contribuable)
@@ -4516,17 +4509,13 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p128-t127 pages=128 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création |
-| INDICATEUR 1.1 : Renouvellement des bénéficiaires des commandes, des acquisitions et des aides à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Renouvellement des bénéficiaires des commandes, des acquisitions et des aides à la création
 
 <!-- tableau id=p128-t274 pages=128 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État | % | 45 | 43 | > 45 | > 45 | 46 | > 45 |
@@ -7526,17 +7515,13 @@ ACTION n° 07 : Fonctions de soutien du ministère
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p206-t127 pages=206 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 : Niveau d’insertion professionnelle des diplômés de l’enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Niveau d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
 <!-- tableau id=p206-t262 pages=206 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecoles nationales supérieures d’architecture | % |  | 76,3 | > 75 | 77 | 81 | > 75 |

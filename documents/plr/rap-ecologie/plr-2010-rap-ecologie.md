@@ -5925,12 +5925,7 @@ ACTION n° 05 : Soutien au programme
 
 #### OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
 
-<!-- tableau id=p156-t232 pages=156 -->
-OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
-
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p156-t268 pages=156 -->
 (du point de vue du citoyen)
@@ -8789,12 +8784,7 @@ La valeur de l’indicateur relatif au coût annuel de l’hectare de réserves 
 
 #### OBJECTIF n° 6 : Inciter par le biais d’actions partenariales à la conservation des espaces naturels et des espèces animales et végétales menacés
 
-<!-- tableau id=p240-t190 pages=240 -->
-OBJECTIF n° 6 : Inciter par le biais d’actions partenariales à la conservation des espaces naturels et des espèces animales et végétales menacés
-
-| INDICATEUR 6.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000 |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000
 
 <!-- tableau id=p240-t227 pages=240 -->
 (du point de vue du contribuable)

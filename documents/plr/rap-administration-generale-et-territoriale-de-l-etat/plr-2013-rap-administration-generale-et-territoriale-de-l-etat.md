@@ -444,12 +444,9 @@ Commentaires techniques
 
 Source des données : Préfectures /SDAT
 
-<!-- tableau id=p018-t444 pages=18 -->
 Mode de calcul : nombre de communes du département soumises à l'obligation de réaliser un PCS qui l'ont effectivement établi/ nombre de communes soumises à l'obligation de réaliser un PCS.
 
-| INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p018-t480 pages=18 -->
 (du point de vue du citoyen)

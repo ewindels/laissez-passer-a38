@@ -997,10 +997,7 @@ La production de connaissances par les opérateurs de recherche du programme doi
 
 Deux indicateurs d’efficience permettent de mesurer cet objectif. L’indicateur 4.1 mesure le développement de cette culture de la valorisation chez les opérateurs du programme : il permet une appréciation qualitative de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent. L’indicateur 4.2 complète cette approche en mesurant financièrement l’intensité du transfert des laboratoires de recherche vers les entreprises.
 
-<!-- tableau id=p033-t186 pages=33 -->
-| INDICATEUR 4.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p033-t222 pages=33 -->
 (du point de vue du contribuable)
@@ -12764,10 +12761,7 @@ Précisions méthodologiques
 
 Mode de calcul : le pourcentage du sous-indicateur 2.1.2 « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est obtenu en divisant le produit de ces redevances par le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le calcul est ensuite pondéré sous forme de moyenne triennale glissante : la réalisation 2011 est la moyenne des années 2009 à 2011. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes. Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
-<!-- tableau id=p311-t675 pages=311 -->
-| INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p311-t711 pages=311 -->
 (du point de vue du contribuable)
@@ -19994,10 +19988,7 @@ Le plan à moyen terme (PMT), validé par le Conseil d’administration du CNES 
 
 En conséquence, malgré la légère progression26 enregistrée en 2011, la prévision 2013 et la cible 2015 sont revues à la baisse pour atteindre 87 % (contre 90 % cible 2013 initialement prévue au PAP 2012).
 
-<!-- tableau id=p515-t444 pages=515 -->
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p515-t480 pages=515 -->
 (du point de vue du citoyen)

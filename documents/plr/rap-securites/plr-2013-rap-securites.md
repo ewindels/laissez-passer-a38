@@ -824,10 +824,7 @@ Les prévisions des taux d’élucidation des principaux indicateurs de la déli
 <!-- p. 30 -->
 <!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
-<!-- tableau id=p030-t124 pages=30 -->
-| INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p030-t160 pages=30 -->
 (du point de vue du citoyen)
@@ -4751,12 +4748,7 @@ Le bilan provisoire 2013 de l’accidentalité routière fait état de 3 258 per
 
 ### OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
 
-<!-- tableau id=p144-t244 pages=144 -->
-OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
-
-| INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p144-t280 pages=144 -->
 (du point de vue du citoyen)

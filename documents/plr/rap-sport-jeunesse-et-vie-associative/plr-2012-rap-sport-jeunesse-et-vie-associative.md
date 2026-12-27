@@ -965,12 +965,7 @@ Par ailleurs en année olympique, le nombre d’arrêts de carrière pour les SH
 
 ### OBJECTIF n° 6 : Adapter la formation aux évolutions des métiers et recentrer l’offre de formation des établissements sur les missions de service public.
 
-<!-- tableau id=p033-t190 pages=33 -->
-OBJECTIF n° 6 : Adapter la formation aux évolutions des métiers et recentrer l’offre de formation des établissements sur les missions de service public.
-
-| INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p033-t227 pages=33 -->
 (du point de vue de l’usager)

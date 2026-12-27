@@ -767,17 +767,13 @@ Les policiers ont également bénéficié de la montée en puissance du protocol
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Évaluer objectivement la prévention de la délinquance
 
-|  |
-| --- |
-| OBJECTIF N° 1 Évaluer objectivement la prévention de la délinquance |
-| INDICATEUR 1.1 Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p027-t320 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses | Nombre | 98 916 | 94 220 | en baisse | en baisse | 88 140 | en baisse |
@@ -836,16 +832,11 @@ Ces résultats s’expliquent d’une part par la poursuite du déploiement de d
 
 ### Renforcer l'activité des services pour mieux combattre la délinquance
 
-<!-- tableau id=p028-t517 pages=28 -->
-Renforcer l'activité des services pour mieux combattre la délinquance
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'élucidation ciblés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'élucidation ciblés
 
 <!-- tableau id=p028-t598 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élucidation des vols avec violence | % | 10,77 | 12,69 | en hausse | en hausse | 12,60 | en hausse |
@@ -1058,16 +1049,11 @@ En 2017, le délai moyen d’intervention de nuit demeure au-dessus de la cible 
 
 ### Optimiser l'emploi des forces mobiles
 
-<!-- tableau id=p032-t444 pages=32 -->
-Optimiser l'emploi des forces mobiles
-
-|  |
-| --- |
-| INDICATEUR 3.1 Indice d'engagement des forces mobiles en prévention de proximité |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Indice d'engagement des forces mobiles en prévention de proximité
 
 <!-- tableau id=p032-t524 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d'engagement des forces mobiles en prévention de proximité | indice | 0,57 | 0,99 | >1 | >1 | 1,43 | >1 |
@@ -1092,16 +1078,11 @@ En 2017, l’indice d’engagement des forces mobiles en prévention de proximit
 
 ### Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
-<!-- tableau id=p033-t152 pages=33 -->
-Renforcer l'efficacité dans la lutte contre l'insécurité routière
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre de tués en zone police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre de tués en zone police
 
 <!-- tableau id=p033-t232 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de tués en zone police | nombre | 968 | 1 022 | en baisse | en baisse | 978 | en baisse |
@@ -1190,16 +1171,11 @@ Il convient de relever la forte progression de l’indice sur les zones de comp�
 
 ### Optimiser l’emploi des ressources
 
-<!-- tableau id=p034-t666 pages=34 -->
-Optimiser l’emploi des ressources
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de disponibilité technique des véhicules |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p034-t747 pages=34 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité technique des véhicules | % | 97 | 96,29 | >95 | >95 | 94 | >95 |
@@ -3701,17 +3677,13 @@ Enfin, pour relever les défis technologiques et scientifiques complexes liés �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t127 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Evaluer objectivement la prévention de la délinquance
 
-|  |
-| --- |
-| OBJECTIF N° 1 Evaluer objectivement la prévention de la délinquance |
-| INDICATEUR 1.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p094-t320 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses | Nombre | 13 256 | 13 070 | en baisse | en baisse | 12 960 | en baisse |
@@ -3764,16 +3736,11 @@ Après deux années de baisse, les atteintes aux biens enregistrées par la gend
 
 ### Renforcer l'activité des services pour mieux combattre la délinquance
 
-<!-- tableau id=p095-t606 pages=95 -->
-Renforcer l'activité des services pour mieux combattre la délinquance
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'élucidation ciblés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'élucidation ciblés
 
 <!-- tableau id=p095-t686 pages=95 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élucidation des vols avec violence | % | 25,4 | 22,0 | en hausse | en hausse | 24,49 | > 28 |
@@ -3937,16 +3904,11 @@ Le délai moyen d’intervention de nuit s’établit à 13 minutes et 45 second
 
 ### Optimiser l'emploi des forces mobiles
 
-<!-- tableau id=p100-t152 pages=100 -->
-Optimiser l'emploi des forces mobiles
-
-|  |
-| --- |
-| INDICATEUR 3.1 Indice d'engagement des forces mobiles en prévention de proximité |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Indice d'engagement des forces mobiles en prévention de proximité
 
 <!-- tableau id=p100-t232 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d'engagement des forces mobiles en prévention de proximité | indice | 0,78 | 0,88 | >1 | >1 | 1,23 | > 1 |
@@ -3981,16 +3943,11 @@ Malgré la recrudescence des missions d’ordre public qu’elle se voit confier
 
 ### Renforcer l’efficacité dans la lutte contre l’insécurité routière
 
-<!-- tableau id=p101-t152 pages=101 -->
-Renforcer l’efficacité dans la lutte contre l’insécurité routière
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre de tués en zone Gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre de tués en zone Gendarmerie
 
 <!-- tableau id=p101-t232 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de tués | Nombre | 2 623 | 2 630 | en baisse | en baisse | 2 629 | < 2 000 |
@@ -4063,16 +4020,11 @@ L’indice d’efficacité du dépistage des stupéfiants sur les accidents corp
 
 ### Optimiser l’emploi des ressources
 
-<!-- tableau id=p102-t636 pages=102 -->
-Optimiser l’emploi des ressources
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de disponibilité technique des véhicules |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p102-t716 pages=102 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité technique des véhicules | % | 86,3 | 93,2 | >92 | >92 | 93,2 | > 92 |
@@ -4156,16 +4108,11 @@ L’évolution du coût global des loyers hors caserne se situe à +6,6 %, soit 
 
 ### Garantir l'exercice des missions militaires
 
-<!-- tableau id=p104-t544 pages=104 -->
-Garantir l'exercice des missions militaires
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux d'engagement des unités dans les missions militaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux d'engagement des unités dans les missions militaires
 
 <!-- tableau id=p104-t626 pages=104 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'engagement des unités dans les missions militaires | % | 3,1 | 3,3 | <5 | <5 | 2,9 | < 5 |
@@ -6014,17 +5961,13 @@ Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maxim
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes |
-| INDICATEUR 1.1 Nombre annuel des tués (France métropolitaine et départements d'outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre annuel des tués (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p147-t320 pages=147 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués (France métropolitaine) | Nombre | 3 461 | 3 477 | 3350 | en baisse | 3 456 | 2400 |
@@ -6069,16 +6012,11 @@ A ce stade de l’exercice, il n’est pas possible de fournir une estimation.
 
 ### Améliorer le service du permis de conduire dans le cadre du développement de l’éducation routière tout au long de la vie
 
-<!-- tableau id=p148-t504 pages=148 -->
-Améliorer le service du permis de conduire dans le cadre du développement de l’éducation routière tout au long de la vie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai d’attente moyen aux examens et coût unitaire d'obtention du permis de conduire |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai d’attente moyen aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- tableau id=p148-t585 pages=148 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B | jours calendaires | 72 | 63 | 45 | 57 | 63 | 45 |
@@ -7120,17 +7058,13 @@ Cette réorganisation vise à renforcer la capacité prospective et stratégique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p176-t127 pages=176 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l’efficacité et l'efficience des dispositifs de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l’efficacité et l'efficience des dispositifs de lutte contre les feux de forêt |
-| INDICATEUR 1.1 mission Efficacité du dispositif de protection des forêts pendant la campagne "saison feux" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p176-t308 pages=176 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des incendies ne dépassant pas 5 hectares | % | 93,5 | 92,9 | 94,30 | 94,00 | 88,26 | 96 |
@@ -7170,16 +7104,11 @@ La valeur du sous-indicateur « proportion de feux rapidement traités, moins de
 
 ### Assurer l'efficacité et l'efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
-<!-- tableau id=p177-t398 pages=177 -->
-Assurer l'efficacité et l'efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux de disponibilité des hélicoptères par flotte en base |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux de disponibilité des hélicoptères par flotte en base
 
 <!-- tableau id=p177-t480 pages=177 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité des hélicoptères EC145 de la sécurité civile en base. | % | 93,5 | 93,04 | 95 | 95,00 | 93,86 | 95 |
@@ -7238,16 +7167,11 @@ La hausse constatée en 2017 et l’atteinte des objectifs au-delà de la cible 
 
 ### Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste
 
-<!-- tableau id=p178-t452 pages=178 -->
-Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p178-t546 pages=178 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) | % | 6,9 | 9 | -10 | 0 | 27,1 | - 10,0 |
@@ -7320,16 +7244,11 @@ Le délai moyen d’intervention des équipes de déminage a diminué en 2017 : 
 
 ### Harmoniser les moyens des services départementaux d'incendie et de secours
 
-<!-- tableau id=p180-t152 pages=180 -->
-Harmoniser les moyens des services départementaux d'incendie et de secours
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- tableau id=p180-t232 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès | % | 83,5 | 87,7 | 90 | 92,30 | 90,1 | 100,0 |

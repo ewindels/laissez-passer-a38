@@ -785,10 +785,7 @@ Il s’agit des activités centrées sur les équipements et les infrastructures
 
 La baisse de l’insécurité est la première mission de la police nationale. La circulaire du ministre de l’intérieur, de l’outre-mer et des collectivités territoriales du 12 février 2010 fixe une nouvelle architecture de la statistique de la criminalité et de la délinquance. L’objectif principal est de se doter d’un outil lisible et permettant un pilotage fin des actions entreprises aussi bien au niveau national que local, ainsi que de distinguer l’évolution constatée de la délinquance et la performance des services. Les six indicateurs rattachés à cet objectif permettent d’évaluer la qualité du service de la police nationale en matière de lutte contre l’insécurité. Compte-tenu de l’évolution de la mesure de la performance en matière de criminalité et de délinquance, cinq d’entre eux n’étaient pas renseignés en PAP 2010. Les indicateurs d’évolution du nombre de crimes et délits en matière d’atteintes aux biens, en matière d’atteintes volontaires à l’intégrité physique des personnes et en matière d’escroqueries et d’infractions économiques et financières constatés en zone police rendent compte de la mobilisation des policiers et de leur adaptation constante aux évolutions des formes de la délinquance. L’indicateur d’évolution du nombre d’infractions révélées par l’action des services rend compte de l’efficacité de l’action engagée et de l’efficacité de l’ensemble de la chaine policière et pénale. L’indicateur d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens met en relation l’évolution de la part d’activité que les policiers consacrent aux missions de surveillance générale sur l’ensemble de leurs missions et l’évolution du nombre de faits délictueux constatés en matière d’atteintes aux biens. Il permet de mesurer l’impact de la présence policière sur la voie publique en matière de délinquance et d’évaluer l’efficacité des opérations de prévention et de répression. L’efficacité recherchée implique une présence policière aux heures et dans les lieux où les faits de délinquance sont les plus nombreux. L'amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d'intervention raccourcis et comparables d'un espace à l'autre. Le taux d’engagement des effectifs sur le terrain rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l'extérieur des locaux sont susceptibles d'augmenter l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l'amélioration des délais d'intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s'accompagne d'une augmentation du travail procédural réalisé à l'intérieur des locaux.
 
-<!-- tableau id=p032-t628 pages=32 -->
-| INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
 (du point de vue du citoyen)
 
@@ -1047,10 +1044,7 @@ Précisions méthodologiques
 
 Les prévisions des taux d’élucidation des grandes catégories d’infractions ont été calculées sur la base d’une part constante des catégories dans l’ensemble des faits constatés et d’une répartition également constante des taux d’élucidation des catégories concernées dans le taux global d’élucidation. Il convient, pour une analyse pertinente du taux d’élucidation, de rappeler qu’un fait constaté en 2009 ne sera pas systématiquement élucidé la même année mais peut s’intégrer dans le taux d’élucidation de l’année suivante. Source des données : la collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par la direction centrale de la police judiciaire (DCPJ) et fait l’objet d’une restitution mensuelle consolidée semestriellement et annuellement. Les données concernent la métropole (hors outre-mer).
 
-<!-- tableau id=p039-t577 pages=39 -->
-| INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p039-t613 pages=39 -->
 (du point de vue du citoyen)
@@ -2904,10 +2898,7 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 4001 : index de 1 à 12, 15 à 26, 46 à 49, 51,52, 73. Il concerne les faits de violences physiques non crapuleuses et crapuleuses, les menaces de violences, les violences sexuelles (exemple :coups et blessures volontaires, atteintes aux mœurs, infractions contre la famille et l’enfance…). Le second sous-indicateur fournit une information sur le volume annuel représenté par cette forme de délinquance. Sources des données : Les données sont alimentées par les unités territoriales qui génèrent des messages d’information statistique (MIS) à l’aide de l’application BB2000 de la gendarmerie. Ces MIS sont collectés et contrôlés par les brigades départementales de renseignements et d’investigations judiciaires (BDRIJ) de chaque groupement de gendarmerie départementale (GGD). Les informations obtenues sont intégrées dans les bases départementales des statistiques de la délinquance (BDSD). Chaque début de mois M, les données intégrées durant le mois M-1 sont extraites des BDSD vers la base nationale des statistiques de la délinquance (BNSD) puis validées par les services de la direction générale avant d’être disponibles via l’Infocentre gendarmerie. Ces données incluent les faits enregistrés par la gendarmerie maritime et la gendarmerie de l’air. Elles ne concernent que la métropole.
 
-<!-- tableau id=p096-t260 pages=96 -->
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
 
 <!-- tableau id=p096-t296 pages=96 -->
 (du point de vue du citoyen)
@@ -3148,10 +3139,7 @@ Précisions méthodologiques
 
 Ces indicateurs mesurent les taux d’élucidation des crimes et délits en matière d’atteintes aux biens, d’atteintes volontaires à l’intégrité physique des personnes et d'escroqueries et d’infractions économiques et financières, constatés par la gendarmerie sur la base des index de l’état 4001. Il s’agit d’un ratio entre le nombre de faits élucidés et ceux enregistrés par les militaires de la gendarmerie. Il traduit la performance obtenue en matière de recherche et de mise en cause des auteurs de crimes et délits. Source des données : Les messages d’information statistique (MIS) sont collectés par les Brigades départementales de renseignements et d’investigations judiciaires (BDRIJ) de chaque groupement de gendarmerie départementale et intégrés dans les Bases départementales des statistiques de la délinquance (BDSD). Chaque mois M, les données intégrées durant le mois M-1 sont extraites des BDSD vers la Base nationale des statistiques de la délinquance (BNSD) puis validées par la direction générale avant d’être diffusées et disponibles sur l’Infocentre gendarmerie. Ces données concernent la métropole ; elles incluent les faits enregistrés par la gendarmerie maritime et la gendarmerie de l'air.
 
-<!-- tableau id=p103-t536 pages=103 -->
-| INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p103-t573 pages=103 -->
 (du point de vue du citoyen)

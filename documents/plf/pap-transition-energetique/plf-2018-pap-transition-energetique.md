@@ -300,16 +300,11 @@ Par ailleurs, les indicateurs du programme 764 restent inchangés mais les cible
 
 ### Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-<!-- tableau id=p018-t328 pages=18 -->
-Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t409 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 16,2 | 17,8 | 18,3 | 19,40 | 20,50 | 22 à 24 selon le scénario bas ou haut de la PPE |

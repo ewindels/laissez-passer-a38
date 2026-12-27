@@ -1707,10 +1707,7 @@ Outre qu’ils sont déterminants pour la satisfaction des usagers, le suivi de 
 
 Enfin, le projet expérimental « IMPACT » qui a été lancé en 2014, a pour objectif de répondre à trois enjeux principaux : simplifier et personnaliser le parcours des usagers ; améliorer les délais de traitement en cohérence avec la loi de 2005 ; renforcer la qualité de la prise de décision et l’égalité de traitement sur le territoire. Dans le cadre de ce projet, différents inducteurs de charge de travail pour les MDPH et d’insatisfaction des usagers ont été identifiés, ce qui a permis de mettre en évidence des leviers pour améliorer les délais de traitement des demandes et renforcer la qualité de la décision. En particulier, l'incomplétude des dossiers de demande (à la fois s'agissant du formulaire de demande et du certificat médical) est un facteur d'inefficience pour les MDPH. Ainsi, un des axes majeurs de simplification envisagé vise à faire évoluer le formulaire de demande en MDPH (en le centrant sur l'expression des besoins de l'usager contrairement à l'approche actuelle qui obéit à une logique de demande de prestations) et le certificat médical l'accompagnant. En clarifiant les documents à remplir par l’usager et le médecin, cette proposition a pour objectif d’améliorer la qualité de l’information transmise à la MDPH et, par voie de conséquence, à faciliter la mission d’évaluation des MDPH.
 
-<!-- tableau id=p066-t666 pages=66 -->
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 (du point de vue de l’usager)
 

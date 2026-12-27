@@ -2999,16 +2999,11 @@ Dans le cadre de la mise en œuvre du plan « Préfectures nouvelle génération
 
 ### Améliorer la performance des fonctions supports
 
-<!-- tableau id=p082-t526 pages=82 -->
-Améliorer la performance des fonctions supports
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p082-t608 pages=82 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 77,8 | 82,32 | 85 | 85 | 85 | 90 |

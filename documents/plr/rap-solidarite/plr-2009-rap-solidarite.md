@@ -658,17 +658,13 @@ ACTION n° 03 : Généralisation du revenu de Solidarité active
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Inciter les bénéficiaires à reprendre un emploi
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Inciter les bénéficiaires à reprendre un emploi |
-| INDICATEUR 1.1 : Différentiel entre le taux d’emploi des allocataires de minima en territoire expérimental et celui des allocataires hors territoire expérimental |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Différentiel entre le taux d’emploi des allocataires de minima en territoire expérimental et celui des allocataires hors territoire expérimental
 
 <!-- tableau id=p030-t274 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allocataires RMI Allocataires API | % % |  | 9 NC |  |  |  |  |
@@ -726,17 +722,15 @@ S’agissant de l’indicateur 1.1, le rapport final sur l’évaluation de l’
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p031-t377 pages=31 -->
-ANALYSE DES RÉSULTATS
+Les travaux du comité d’évaluation n’ont pas permis de renseigner cet indicateur choisi pour mesurer l’impact du RSA sur le taux de pauvreté des bénéficiaires (la sortie de la prestation marquant la sortie de la pauvreté). L’impact de la prestation sur le taux de pauvreté a été in fine évalué selon des modèles de microsimulation.
 
-|  |
-| --- |
-| Les travaux du comité d’évaluation n’ont pas permis de renseigner cet indicateur choisi pour mesurer l’impact du RSA sur le taux de pauvreté des bénéficiaires (la sortie de la prestation marquant la sortie de la pauvreté). L’impact de la prestation sur le taux de pauvreté a été in fine évalué selon des modèles de microsimulation. OBJECTIF n° 3 : Favoriser l’insertion professionnelle des bénéficiaires de contrats aidés au moyen du contrat unique d’insertion |
-| INDICATEUR 3.1 : Différentiel entre le taux de pérennisation des contrats uniques d’insertion et des contrats aidés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### OBJECTIF n° 3 : Favoriser l’insertion professionnelle des bénéficiaires de contrats aidés au moyen du contrat unique d’insertion
+
+#### INDICATEUR 3.1 : Différentiel entre le taux de pérennisation des contrats uniques d’insertion et des contrats aidés
 
 <!-- tableau id=p031-t564 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Différentiel entre le taux de pérennisation des contrats uniques d’insertion et des contrats aidés | % |  |  |  |  |  |  |
@@ -1697,17 +1691,13 @@ ACTION n° 03 : Protection des enfants et des familles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants |
-| INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans
 
 <!-- tableau id=p062-t286 pages=62 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. | % | 74 | 79 | 85 |  | 79 | 100 |
@@ -1773,15 +1763,15 @@ L’indicateur doit être scindé en deux sous-indicateurs (un pour l’API long
 
 Sous-indicateur 1 (API longue) : Il s'agit de suivre une cohorte de bénéficiaires de l'API longue présents dans l'échantillon ENIAMS (voire ci-après) au 31 décembre d'une année n, et de mesurer la proportion de ceux qui, un an plus tard, ont retrouvé le chemin de l'autonomie (par l'activité et/ou par la remise en couple). L’indicateur circonscrit le suivi des bénéficiaires à leur sortie des minima sociaux (appréciée un an après leur présence à l’API), qui indique a contrario les allocataires qui n’ont pas trouvé le chemin de l’autonomie, que ce soit par la fin de l’isolement ou par la reprise d’activité. Une augmentation de l’indicateur témoigne d’une amélioration de la situation. Sous-indicateur 2 (API courte) : De la même façon, il s'agit de suivre une cohorte de bénéficiaires de l'API courte présents dans l'échantillon ENIAMS (voire ci-après) au 31 décembre d'une année n, et de mesurer la proportion de ceux qui, un an plus tard, ont retrouvé le chemin de l'autonomie (par l'activité et/ou par la remise en couple) Une augmentation de la valeur de ces deux sous-indicateurs témoigne d’une amélioration de la situation.  Cette amélioration peut s’expliquer par un effet accru des politiques d’activation ou par une amélioration de la conjoncture économique. La sortie des minima sociaux peut également s’expliquer par une augmentation des remises en couple des allocataires. En 2011, l’API aura été fusionnée dans le cadre du revenu de solidarité active (RSA), ce qui explique qu’aucune valeur cible 2011 n’a été fixée. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p064-t318 pages=64 -->
-|  |
-| --- |
-| Les modalités de calcul de l’indicateur ne permettent de disposer que des résultats au 31/12/2008 de l’indicateur 2.2 dans le calendrier de ce rapport annuel de performances. La dégradation du résultat de l’indicateur qui est une « photo » au 31 décembre de l’année considérée est le reflet du retournement de conjoncture perceptible dès le début du second semestre 2008. OBJECTIF n° 3 : Permettre dans de bonnes conditions l’adoption d’enfants qui ont besoin d’une famille |
-| INDICATEUR 3.1 : Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française pour l’adoption |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les modalités de calcul de l’indicateur ne permettent de disposer que des résultats au 31/12/2008 de l’indicateur 2.2 dans le calendrier de ce rapport annuel de performances. La dégradation du résultat de l’indicateur qui est une « photo » au 31 décembre de l’année considérée est le reflet du retournement de conjoncture perceptible dès le début du second semestre 2008.
+
+#### OBJECTIF n° 3 : Permettre dans de bonnes conditions l’adoption d’enfants qui ont besoin d’une famille
+
+#### INDICATEUR 3.1 : Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française pour l’adoption
 
 <!-- tableau id=p064-t505 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française pour l’adoption | % | 19 | 17,8 | 30 | 19 | 17 | 35 |
@@ -1862,10 +1852,7 @@ Commentaires techniques
 
 La sortie des mesures de protection juridique doit être facilitée par les dispositions prévues par la loi du 5 mars 2007, entrée en vigueur le 1er janvier 2009, notamment, par l’obligation de réviser régulièrement les mesures : tous les 2 ans pour les tutelles aux prestations sociales « adulte » (TPSA) / mesures d’accompagnement judiciaire (MAJ) qui s’y substitueront, tous les 5 ans pour les tutelles et curatelles). La mise en œuvre par les départements (en aval du dispositif judiciaire) de mesures d’accompagnement social personnalisé (MASP) doit également participer de cette évolution des sorties. Source des données : informations collectées par les DDASS auprès des mandataires judiciaires à la protection des majeurs : services et personnes physiques. Avec la réforme, un système d’information doit être créé en lien avec le ministère de la justice pour avoir des données concernant l’ensemble des mesures de protection bénéficiant d’un financement public. Explications sur la construction des sous-indicateurs : ils sont annuels et sont à renseigner à partir des données relatives au nombre prévisionnel de sorties et d’entrées du dispositif de protection judiciaire en N et des personnes sous mesure de protection au 1er janvier de N. Mode de calcul : Premier indicateur : (Nombre de sorties en cumul annuel en N-1 / nombre de mesures au 01 /01/ N-1) X 100 Deuxième indicateur : (Nombre de sorties en N-1 en cumul annuel / nombre de mesures nouvelles au 31/12/N-1) X100 Troisième indicateur : (Nombre de sorties en N-1 en cumul annuel / flux de mesures en N-1 (entrées +sorties)) X 100
 
-<!-- tableau id=p067-t538 pages=67 -->
-| INDICATEUR 5.2 : Part des services mandataires à la protection judiciaire des majeurs pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20% |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.2 : Part des services mandataires à la protection judiciaire des majeurs pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%
 
 <!-- tableau id=p067-t581 pages=67 -->
 (du point de vue du contribuable)
@@ -2952,17 +2939,13 @@ ACTION n° 06 : Pilotage du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p104-t127 pages=104 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie |
-| INDICATEUR 1.1 : Délai moyen de traitement des dossiers |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délai moyen de traitement des dossiers
 
 <!-- tableau id=p104-t274 pages=104 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des dossiers relatifs aux enfants | mois |  |  | 2,3 | 2.3 | nc | 2 |
@@ -4191,17 +4174,13 @@ ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p142-t127 pages=142 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer au développement de l’égalité professionnelle par l’orientation, la diversification des emplois et la négociation collective
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’égalité professionnelle par l’orientation, la diversification des emplois et la négociation collective |
-| INDICATEUR 1.1 : Part des filles, au niveau national, parmi les élèves des terminales des filières scientifiques et technologiques (séries S et STI) dans les lycées. Indicateur associé : nombre de candidatures au Prix de la vocation scientifique et technique des filles |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des filles, au niveau national, parmi les élèves des terminales des filières scientifiques et technologiques (séries S et STI) dans les lycées. Indicateur associé : nombre de candidatures au Prix de la vocation scientifique et technique des filles
 
 <!-- tableau id=p142-t298 pages=142 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des filles en terminale S | % | 46,4 | 46 | 46,9 |  |  | 47,2 |
@@ -5484,17 +5463,13 @@ ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Constituer les ARS dans les délais prévus
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Constituer les ARS dans les délais prévus |
-| INDICATEUR 1.1 : Taux de personnels de DRASS et de DDASS ayant vocation à rejoindre les ARS affectés en ARS au 31/12/2009 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de personnels de DRASS et de DDASS ayant vocation à rejoindre les ARS affectés en ARS au 31/12/2009
 
 <!-- tableau id=p180-t274 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de personnel de DRASS et de DDASS ayant vocation à rejoindre les ARS affectés en ARS au 31/12/2009 | % |  |  | 100 |  | 100 | 100 |

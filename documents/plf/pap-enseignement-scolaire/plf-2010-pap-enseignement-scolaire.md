@@ -1060,12 +1060,9 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 
 - favoriser la réussite des élèves scolarisés dans les écoles des réseaux « ambition réussite » (RAR) et des réseaux de réussite scolaire (RRS), - permettre la réduction des écarts en matière de résultats scolaires entre les élèves scolarisés en éducation prioritaire et ceux qui n’en relèvent pas, - scolariser les élèves présentant un handicap ou un trouble de la santé invalidant en aménageant les conditions de leur scolarité, - étudier l’évolution de leurs résultats scolaires.
 
-<!-- tableau id=p043-t495 pages=43 -->
-| INDICATEUR 2.1 : Rapport des proportions d’élèves maîtrisant en fin de CE1 les trois compétences du |
-| --- |
-| palier 1 du socle commun en Réseaux Ambition Réussite / hors Education Prioritaire et en Réseaux |
-| Réussite Scolaire / hors Education Prioritaire |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Rapport des proportions d’élèves maîtrisant en fin de CE1 les trois compétences du palier 1 du socle commun en Réseaux Ambition Réussite / hors Education Prioritaire et en Réseaux
+
+Réussite Scolaire / hors Education Prioritaire
 
 <!-- tableau id=p043-t543 pages=43 -->
 (du point de vue du citoyen)
@@ -1123,10 +1120,7 @@ Un rapport de 0,5 pour le premier sous indicateur signifierait que le pourcentag
 
 Source : MEN-DEPP Champ : public, France métro + DOM. Mode de calcul : Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par des échantillons représentatifs d’élèves des CM2 des écoles « Ambition-réussite », des écoles des réseaux de réussite scolaire et des autres écoles publiques. Il présente, pour le français comme pour les mathématiques, le pourcentage d’élèves atteignant le seuil retenu de compétences dans l'échantillon. Il est construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves ; il doit donc être assorti d’intervalles de confiance. Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de 95%), il faut tenir compte d’une marge d’incertitude pour interpréter les éventuelles évolutions de l’indicateur.
 
-<!-- tableau id=p044-t701 pages=44 -->
-| INDICATEUR 2.4 : Rapports des proportions d’élèves entrant en 6ème avec au moins un an de retard en RAR / hors EP et en RRS / hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Rapports des proportions d’élèves entrant en 6ème avec au moins un an de retard en RAR / hors EP et en RRS / hors EP
 
 <!-- tableau id=p044-t737 pages=44 -->
 (du point de vue du citoyen)
@@ -1221,10 +1215,7 @@ Précisions méthodologiques
 
 Source de données : MEN – DGESCO Champ : Enseignement public, France métro + DOM Mode de calcul : Cet indicateur rapporte le nombre de groupes de langues vivantes étrangères en enseignement élémentaire pris en charge par des maîtres du premier degré au nombre total de cours de langues vivantes étrangères dispensés à des élèves de l’enseignement élémentaire. Les données servant de base à ce calcul sont recueillies par une enquête annuelle remplie en début d’année scolaire par les inspections académiques. Le ratio national résulte de l’agrégation des données provenant des 30 académies. Les enquêtes sont remplies de façon déclarative, ce qui peut entraîner certaines imprécisions.
 
-<!-- tableau id=p047-t394 pages=47 -->
-| INDICATEUR 3.3 : Part du volume de formation destinée à la spécialisation des personnels se consacrant à la grande difficulté scolaire ou au handicap |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Part du volume de formation destinée à la spécialisation des personnels se consacrant à la grande difficulté scolaire ou au handicap
 
 <!-- tableau id=p047-t430 pages=47 -->
 (du point de vue du contribuable)
@@ -3511,10 +3502,7 @@ Précisions méthodologiques
 
 Source : MEN-DEPP Champ : Enseignement public, France métro + DOM. Il s’agit ici de rendre compte de l’effort de compensation fait en direction des élèves des collèges situés en Réseau ambition réussite ou en réseau de réussite scolaire afin que ceux-ci bénéficient de conditions d’enseignement améliorées. L’indicateur compare le nombre d’élèves par division (classe) en réseau « Ambition réussite » et en réseau de réussite scolaire au nombre d’élèves par division dans les autres collèges publics.
 
-<!-- tableau id=p117-t600 pages=117 -->
-| INDICATEUR 2.5 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du second degré |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.5 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du second degré
 
 <!-- tableau id=p117-t636 pages=117 -->
 (du point de vue du citoyen)

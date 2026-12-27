@@ -1901,17 +1901,15 @@ La présentation de l’action 07 est identique à la présentation de l’actio
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements. INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements.
+
+## INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p076-t324 pages=76 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % au jour du paiement | % | 46,3 | 68,7 | 46,3 * | 74 | 75 | 76 |

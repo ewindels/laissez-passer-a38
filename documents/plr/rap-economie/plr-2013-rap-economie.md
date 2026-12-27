@@ -4728,12 +4728,7 @@ La mise en place du nouveau cadre d'emploi des enquêteurs a entraîné en 2013 
 
 ### OBJECTIF n° 5 : Améliorer la mesure des performances économiques et du progrès social
 
-<!-- tableau id=p139-t178 pages=139 -->
-OBJECTIF n° 5 : Améliorer la mesure des performances économiques et du progrès social
-
-| INDICATEUR 5.1 : Nombre cumulé de nouvelles contributions de l’Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Nombre cumulé de nouvelles contributions de l’Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi
 
 <!-- tableau id=p139-t215 pages=139 -->
 (du point de vue du citoyen)
@@ -6161,12 +6156,7 @@ Le sous-indicateur relatif au taux de retour des questionnaires a été supprim�
 
 ### OBJECTIF n° 5 : Assurer un traitement efficace du surendettement
 
-<!-- tableau id=p178-t178 pages=178 -->
-OBJECTIF n° 5 : Assurer un traitement efficace du surendettement
-
-| INDICATEUR 5.1 : Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p178-t215 pages=178 -->
 (du point de vue de l’usager)

@@ -1485,16 +1485,13 @@ Dans le cadre du POS (Plan d’orientation stratégique), le volume de l'activit
 
 ### Faire valoir les priorités stratégiques françaises dans l'aide publique acheminée par les canaux européens
 
-<!-- tableau id=p059-t471 pages=59 -->
-Faire valoir les priorités stratégiques françaises dans l'aide publique acheminée par les canaux européens
+Le Fonds européen de développement représente environ la moitié des crédits de paiement du programme 209. Cet objectif vise à refléter la capacité d’entraînement de la France sur la politique européenne de développement.
 
-|  |
-| --- |
-| Le Fonds européen de développement représente environ la moitié des crédits de paiement du programme 209. Cet objectif vise à refléter la capacité d’entraînement de la France sur la politique européenne de développement. INDICATEUR 3.1 Part des engagements du FED sur les priorités stratégiques françaises |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des engagements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p059-t577 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des engagements du FED dans les pays prioritaires de la France | % | 32,85 | 22,86* | 20 | 20 | 20 | 20 |

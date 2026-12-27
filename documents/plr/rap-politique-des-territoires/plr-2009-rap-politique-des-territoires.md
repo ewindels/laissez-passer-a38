@@ -826,17 +826,13 @@ ACTION n° 04 : Instruments de pilotage et d’étude
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires |
-| INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p033-t262 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT | % | 97,70 | 95 | 95 | 95 | 95 | >= 90 |
@@ -924,12 +920,7 @@ Les résultats constatés sur l’ensemble de l’objectif démontrent que si la
 
 ### OBJECTIF n° 2 : Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p035-t191 pages=35 -->
-OBJECTIF n° 2 : Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
-
-| INDICATEUR 2.1 : Taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires
 
 <!-- tableau id=p035-t234 pages=35 -->
 (du point de vue du citoyen)
@@ -2009,17 +2000,13 @@ ACTION n° 08 : Plan chlordécone en Martinique et en Guadeloupe
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t127 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Reconquérir la qualité de l’eau en Bretagne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Reconquérir la qualité de l’eau en Bretagne |
-| INDICATEUR 1.1 : Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates
 
 <!-- tableau id=p067-t262 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2013 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates | % | 21,1 % | 17 % | 14 % | 14% | 14,1 % | 7 % |

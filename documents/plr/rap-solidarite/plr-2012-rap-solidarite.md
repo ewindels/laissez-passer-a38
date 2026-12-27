@@ -522,12 +522,9 @@ Commentaires techniques
 
 Chaque reprise d’emploi est comptabilisée, même si elle ne concerne qu’une activité de quelques heures au cours du trimestre. La méthode de calcul de cet indicateur a changé depuis le RAP 2011 et tient compte désormais d’une moyenne sur quatre trimestres. Il s’agit de la moyenne sur les 4 trimestres du ratio : (Foyers présents en T-1 avec revenus d’activité de la Déclaration Trimestrielle de Revenu (DTR) nuls et présents en T avec revenus d’activité de la DTR non nuls) / (Foyers bénéficiaires du socle seul en T-1) La réalisation 2012 est de 7,1 %, obtenue sur la base des trimestres T4 2011 à T3 2012. Comme chaque année, on ne dispose que fin mars de la donnée de décembre qui permettrait d’indiquer la moyenne sur la période T1 2012 à T4 2012. Toutefois, l’année dernière, le chiffre de décembre n’avait pas modifié la moyenne calculée 3 mois plus tôt (7,3 %). On peut donc d’ores et déjà considérer que cet indicateur est une nouvelle fois en baisse.
 
-<!-- tableau id=p021-t489 pages=21 -->
 Source des données : fichiers CNAF, CCMSA et ASP
 
-| INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire
 
 <!-- tableau id=p021-t525 pages=21 -->
 (du point de vue du citoyen)
@@ -5534,10 +5531,7 @@ Mode de calcul : pour le sous-indicateur 3.1.1 Le délai moyen est calculé ains
 
 - directive A échue en février de l’année n-1, transposée en février de l’année n : 12 - directive B échue en juin de l’année n, transposée en décembre de l’année n : 6 - directive C échue en juin de l’année n-2, toujours pas transposée en décembre de l’année n : 31 - directive D transposée l’année n avec 2 mois d’avance, pas de “ bonus ” : 0 - directive E échue l’année n-3 et transposée en n-1 : non prise en compte (comptabilisée sur l’indicateur de l’année n-1) Total du retard des 4 directives (ABCD) = 49. Toutes les directives échues en l’année n (décembre inclus) ou les années précédentes et non encore transposées sont prises en compte. Exemple: 15 directives échues pour un total de 350 mois. Calcul de l’indice : (49+350)/(4+15) = 21 mois La valeur exacte de l’indicateur pour une année donnée est établie en tout début de l’année suivante.
 
-<!-- tableau id=p166-t586 pages=166 -->
-| INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p166-t627 pages=166 -->
 (du point de vue du citoyen)

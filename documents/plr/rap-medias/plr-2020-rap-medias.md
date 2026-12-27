@@ -470,17 +470,13 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t274 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du chiffre d'affaires vidéo | % | 10,6 | 9,1 | Non connu | 16 | 12,6 | Sans objet |
@@ -1922,17 +1918,13 @@ En ce qui concerne le secteur du cinéma, le dispositif de soutien exceptionnel 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR    mission 1.1 – Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p064-t274 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nb | 926 231 | 920 818 | 920 000 | 385 000 | 338 068 | 920 000 |

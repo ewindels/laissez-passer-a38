@@ -875,17 +875,13 @@ Les services de contrôle fiscal ont également été fortement mobilisés pour 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques |
-| INDICATEUR 1.1 – Efficacité de la lutte contre la fraude fiscale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p030-t290 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles ciblés par Intelligence Artificielle (IA) et data mining | % | 13,85 | 21,95 | 35 | 30 | 32,49 | - |
@@ -3884,17 +3880,13 @@ Dans le domaine immobilier, l'effort de rationalisation de l'utilisation des bâ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t128 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'information du Parlement et la qualité des services rendus aux administrations
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'information du Parlement et la qualité des services rendus aux administrations |
-| INDICATEUR 1.1 – Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État
 
 <!-- tableau id=p097-t274 pages=97 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction du Parlement | % | 79 | 91 | 90 | 85 | 95 | 95 |
@@ -6152,17 +6144,13 @@ Enfin, la douane a poursuivi la préparation des transferts de fiscalités, en l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p150-t128 pages=150 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Intensifier la lutte contre la fraude et renforcer la protection des entreprises et des consommateurs
 
-|  |
-| --- |
-| OBJECTIF 1 – Intensifier la lutte contre la fraude et renforcer la protection des entreprises et des consommateurs |
-| INDICATEUR 1.1 – Lutte contre la fraude douanière et la criminalité organisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Lutte contre la fraude douanière et la criminalité organisée
 
 <!-- tableau id=p150-t290 pages=150 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contentieux à enjeu en matière de lutte contre la fraude | Nb | 11 877 | 12 458 | 11 500 | 10500 | 11 850 | 10 000 |
@@ -8078,17 +8066,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p195-t128 pages=195 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF 1 – Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| INDICATEUR 1.1 – Part des agents ayant basculé dans le dispositif RIFSEEP |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des agents ayant basculé dans le dispositif RIFSEEP
 
 <!-- tableau id=p195-t286 pages=195 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant basculé dans le dispositif RIFSEEP | % | 85,8 | 90 | 90 |  | 90 | 100 |

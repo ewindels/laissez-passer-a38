@@ -595,12 +595,7 @@ Le programme « Prêts pour le développement économique et social » permet de
 
 ### OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises
 
-<!-- tableau id=p029-t232 pages=29 -->
-OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises
-
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p029-t268 pages=29 -->
 (du point de vue du contribuable)

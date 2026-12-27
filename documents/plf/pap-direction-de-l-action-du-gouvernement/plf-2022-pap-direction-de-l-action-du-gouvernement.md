@@ -6104,17 +6104,13 @@ La présidence tournante offre à l’État-membre la possibilité de laisser so
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p158-t128 pages=158 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Exercer une présidence durable de l’Union européenne
 
-|  |
-| --- |
-| OBJECTIF 1 – Exercer une présidence durable de l’Union européenne |
-| INDICATEUR 1.1 – Emissions de gaz à effet de serre |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Emissions de gaz à effet de serre
 
 <!-- tableau id=p158-t302 pages=158 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions de gaz à effet de serre | kg équivalent carbone | Sans objet | Sans objet | Sans objet | Sans objet | 72 000 | < 75 000 |

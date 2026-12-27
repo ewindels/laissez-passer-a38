@@ -3677,17 +3677,13 @@ Le responsable du programme est le directeur général du Trésor, président de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p133-t128 pages=133 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Retracer l'amortissement de la dette de l'État en 2020 et 2021 liée à la covid-19
 
-|  |
-| --- |
-| OBJECTIF 1 – Retracer l'amortissement de la dette de l'État en 2020 et 2021 liée à la covid-19 |
-| INDICATEUR 1.1 – Taux de réalisation de l'objectif annuel inscrit dans l'échéancier |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de réalisation de l'objectif annuel inscrit dans l'échéancier
 
 <!-- tableau id=p133-t306 pages=133 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation de l'objectif annuel inscrit dans l'échéancier | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | 100 |

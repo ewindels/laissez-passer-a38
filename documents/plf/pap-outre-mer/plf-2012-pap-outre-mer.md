@@ -2198,10 +2198,7 @@ N.B.:
 
 - L’indicateur porte, à compter du PAP 2009, sur le dispositif de la convention d’action foncière (CAFO) mis en place en 2009 en remplacement de la convention de programmation urbaine (CPU) qui n’a pas pu être mise en œuvre.
 
-<!-- tableau id=p074-t155 pages=74 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p074-t191 pages=74 -->
 (du point de vue de l’usager)

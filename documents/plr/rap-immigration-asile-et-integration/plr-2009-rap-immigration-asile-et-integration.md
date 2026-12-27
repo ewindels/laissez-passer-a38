@@ -588,17 +588,13 @@ ACTION n° 04 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’immigration du travail
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’immigration du travail |
-| INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchique visant des décisions de refus d’autorisation de travail traités dans l’année |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchique visant des décisions de refus d’autorisation de travail traités dans l’année
 
 <!-- tableau id=p026-t274 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne d’instruction des dossiers de recours hiérarchiques visant des décisions de refus d’autorisation de travail traités dans l’année | Jour | 21 | 21,5 | 25 |  | 27 | 20 |
@@ -2438,17 +2434,13 @@ ACTION n° 14 : Naturalisation et accès à la nationalité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer les conditions d’accueil et d’intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les conditions d’accueil et d’intégration des étrangers |
-| INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil d’intégration qui obtiennent le DILF |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil d’intégration qui obtiennent le DILF
 
 <!-- tableau id=p076-t274 pages=76 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil d’intégration qui obtiennent le DILF | % | 92,1 | 50 | 73 | 64 | 55 | 78 |

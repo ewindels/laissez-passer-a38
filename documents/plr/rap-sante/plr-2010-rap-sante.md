@@ -5173,10 +5173,7 @@ Commentaires techniques
 
 Le délai d’instruction correspond au délai qui s’écoule entre la date de réception du dossier complet par l’organisme instructeur et la date de délivrance d’une attestation de droits. Cette information est recueillie mensuellement par le système d’information de la CNAMTS auprès de la totalité des CPAM et CGSS, organismes gestionnaires de l’aide médicale de l’État. La CNAMTS a mis en place, dans le cadre de ses travaux d’harmonisation de la gestion de l’AME, un dispositif de reporting qui est effectif depuis le second semestre 2007. A ce titre, des informations chiffrées relatives à l’activité de ce processus sont collectées trimestriellement auprès des CPAM et CGSS par le département « contrôle de gestion réseaux ». La CNAMTS pondère le délai moyen par le volume d’attestations de droits délivrées par chaque organisme gestionnaire de l’aide médicale de l’État et les résultats des CPAM et CGSS sont agrégés par la CNAMTS. L’indicateur, après l’évolution à la baisse de 2008 à 2009, passant de 27 à 24 jours a de nouveau légèrement progressé en 2010, avec un délai de 25 jours. Si les contraintes en matière de contrôle, en particulier celui des ressources (cf. indicateur 2.2), qui avaient expliqué l’allongement du délai entre 2007 et 2008 sont intégrées par les caisses, la mise en place progressive du titre d’admission sécurisé avec remise en mains propres au titulaire explique vraisemblablement cette évolution.
 
-<!-- tableau id=p161-t250 pages=161 -->
-| INDICATEUR 2.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
 <!-- tableau id=p161-t286 pages=161 -->
 (du point de vue du contribuable)

@@ -669,10 +669,7 @@ Mode de calcul : Il s’agit du nombre d’affaires faisant l’objet d’une ca
 
 Ne sont pas comptabilisées dans ce mode de calcul, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Le nouveau mode de calcul a été appliqué rétroactivement aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur.
 
-<!-- tableau id=p023-t378 pages=23 -->
-| INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p023-t414 pages=23 -->
 (du point de vue du contribuable)
@@ -5894,12 +5891,9 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 
 - Dénominateur : effectif total de la population de référence.
 
-<!-- tableau id=p168-t272 pages=168 -->
 Ainsi, le résultat 2013 porte sur les jeunes dont la prise en charge a cessé en 2011. Ce résultat consiste en une première estimation qui sera actualisée à l’été 2014.
 
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p168-t308 pages=168 -->
 (du point de vue de l’usager)

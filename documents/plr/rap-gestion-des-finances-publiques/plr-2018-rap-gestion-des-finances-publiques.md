@@ -634,17 +634,13 @@ Enfin, dans un contexte de diminution des dépenses publiques, la maîtrise du c
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques |
-| INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme)
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'usagers particuliers respectant leurs obligations déclaratives | % | 97,9 | 97,53 | >=98 | >=97,50 | 97,70 | >=98 |
@@ -863,16 +859,11 @@ Dans le cadre de la poursuite du déploiement du mode facturier, la part des dé
 
 ### Renforcer la qualité de service au profit des usagers et des partenaires
 
-<!-- tableau id=p029-t152 pages=29 -->
-Renforcer la qualité de service au profit des usagers et des partenaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Qualité des comptes publics |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Qualité des comptes publics
 
 <!-- tableau id=p029-t233 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de qualité des comptes de l'État | Jours | 20,04 | 20,9 | 20 | 20 | 23,93 | 18 |
@@ -1084,16 +1075,11 @@ Le taux de respect du délai d'un mois, hors délais négociés, pour la répons
 
 ### Maîtriser les coûts de gestion de la DGFiP au profit d'une efficience accrue
 
-<!-- tableau id=p033-t606 pages=33 -->
-Maîtriser les coûts de gestion de la DGFiP au profit d'une efficience accrue
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d'intervention et d'évolution de la productivité |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p033-t688 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur l'impôt | % | 0,86 | 0,84 | 0,87 | 0,83 | 0,81 | 0,82 |
@@ -3653,17 +3639,13 @@ Enfin, dans le cadre des orientations interministérielles, les ministères éco
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p092-t127 pages=92 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'information du Parlement et la qualité des services rendus aux administrations
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'information du Parlement et la qualité des services rendus aux administrations |
-| INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État
 
 <!-- tableau id=p092-t308 pages=92 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction du Parlement | % | 87 | 67 | 92 | 92 | 79 | 95 |
@@ -3736,16 +3718,11 @@ A compter de 2017, l’AIFE a modifié le mode de calcul de l’indicateur. Le n
 
 ### Améliorer les conditions d'emploi des personnels
 
-<!-- tableau id=p094-t305 pages=94 -->
-Améliorer les conditions d'emploi des personnels
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p094-t398 pages=94 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 78,02 | 77,93 | 77 | 77 | 77,67 | 77 |
@@ -3776,16 +3753,11 @@ Enfin, le troisième sous-indicateur concerne l’accès des catégories de pers
 
 ### Maîtriser le coût des fonctions support
 
-<!-- tableau id=p095-t296 pages=95 -->
-Maîtriser le coût des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Gains relatifs aux actions achat interministérielles animées par la DAE |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Gains relatifs aux actions achat interministérielles animées par la DAE
 
 <!-- tableau id=p095-t377 pages=95 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Economies achats relatives aux actions achat interministérielles animées par la DAE | Millions d'€ | 111 | 90 | 100 | 100 | ND | 100 |
@@ -5593,17 +5565,13 @@ En 2019 et 2020, la douane poursuivra la mise en œuvre de ces priorités dans u
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p138-t127 pages=138 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Intensifier la lutte contre la fraude et renforcer la protection des entreprises et des consommateurs
 
-|  |
-| --- |
-| OBJECTIF N° 1 Intensifier la lutte contre la fraude et renforcer la protection des entreprises et des consommateurs |
-| INDICATEUR 1.1 Lutte contre la fraude douanière et la criminalité organisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Lutte contre la fraude douanière et la criminalité organisée
 
 <!-- tableau id=p138-t308 pages=138 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contentieux à enjeu en matière de lutte contre la fraude | Nombre | 10 404 | 10 959 | 9 000 | 9 300 | 11 877 | 10 000 |
@@ -5675,16 +5643,11 @@ Avec 9553 constatations, la cible 2018 est atteinte. La protection du consommate
 
 ### Soutenir le développement des entreprises à l'international
 
-<!-- tableau id=p140-t152 pages=140 -->
-Soutenir le développement des entreprises à l'international
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part des opérations du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Part des opérations du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé
 
 <!-- tableau id=p140-t245 pages=140 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des opérations du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé | % | 80,5 | 84 | 78 | 85 | 86,3 | 80 |
@@ -5768,16 +5731,11 @@ Outre des enjeux liés à la disponibilité des informations, les résultats de 
 
 ### Améliorer l'efficacité de la collecte et des contrôles en matière douanière et fiscale
 
-<!-- tableau id=p142-t212 pages=142 -->
-Améliorer l'efficacité de la collecte et des contrôles en matière douanière et fiscale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Efficacité de la collecte des recettes douanières |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Efficacité de la collecte des recettes douanières
 
 <!-- tableau id=p142-t293 pages=142 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de la collecte des recettes douanières | % | 0,41 | 0,40 | 0,41 | 0,41 | 0,39 | 0,40 |
@@ -7340,17 +7298,13 @@ INDICATEUR 1.2 Nombre de corps de fonctionnaires relevant de l'État ou des éta
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP
 
 <!-- tableau id=p180-t320 pages=180 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant basculé dans le dispositif RIFSEEP | % | 100 | ND | 100 | 85,8 | 85,8 | 100 |
@@ -7411,16 +7365,11 @@ S’agissant de la proportion de corps régis par des dispositions statutaires c
 
 ### Optimiser la formation initiale des fonctionnaires
 
-<!-- tableau id=p182-t219 pages=182 -->
-Optimiser la formation initiale des fonctionnaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p182-t300 pages=182 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût complet annuel d'un élève IRA | € | 60 968 | 61 560 | 59 909 | 59 405 | 59 920 | 59 909 |
@@ -7452,16 +7401,11 @@ Les efforts continus, réalisés par les IRA visant à la maîtrise des dépense
 
 ### Optimiser la réponse aux besoins des agents en matière d’action sociale
 
-<!-- tableau id=p183-t152 pages=183 -->
-Optimiser la réponse aux besoins des agents en matière d’action sociale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p183-t245 pages=183 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale dans le coût total pour l'État | % | 4,92 | 5,64 | 4,80 | 5,65 | 5,24 | 4,40 |

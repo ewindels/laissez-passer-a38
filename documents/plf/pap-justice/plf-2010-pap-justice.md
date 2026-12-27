@@ -4439,10 +4439,7 @@ Cet indicateur est inscrit pour partie dans la loi d’orientation et de program
 <!-- p. 148 -->
 <!-- entete-page: 148 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p148-t124 pages=148 -->
-| INDICATEUR 1.2 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p148-t160 pages=148 -->
 (du point de vue de l’usager)
@@ -4461,10 +4458,7 @@ Cet indicateur remplace celui relatif au taux de couverture éducative des place
 
 - dans les quartiers mineurs, cette programmation était de 13 heures par semaine. Il convient de noter par ailleurs que la globalité de l’intervention éducative en détention ne se limite pas aux activités socio-éducatives. Les éducateurs de la PJJ assurent surtout l’élaboration et la mise en œuvre des projets de sortie pour chaque mineur, les aménagements de peine, le lien avec les familles et avec les services extérieurs, la participation aux commissions, ainsi que le partenariat avec les intervenants externes en détention. Mode de calcul : ratio entre le total des heures effectivement suivies par les mineurs détenus et le nombre total de mineurs détenus sur la période considérée. Les relevés sont hebdomadaires et c’est aussi la durée qui parait la plus significative. C’est la moyenne sur l’année qui est calculée.
 
-<!-- tableau id=p148-t504 pages=148 -->
-| INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation
 
 <!-- tableau id=p148-t540 pages=148 -->
 (du point de vue de l’usager)
@@ -6187,10 +6181,7 @@ L’indicateur retenu a pour objectif de mesurer les dépenses mises en recouvre
 
 - des frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, - de la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle témoin assisté, mis en examen, prévenu accusé, condamné ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité, selon les dispositions de l’article 47 de la loi précitée. La mise en recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle répond au souci d’une bonne gestion des deniers de l’État. La qualité du recouvrement participe aussi du bon équilibre du droit à l’accès à la justice, en mettant sur un pied d’égalité l’ensemble des justiciables à supporter le coût du fonctionnement de la justice.
 
-<!-- tableau id=p199-t648 pages=199 -->
-| INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 <!-- tableau id=p199-t685 pages=199 -->
 (du point de vue du contribuable)

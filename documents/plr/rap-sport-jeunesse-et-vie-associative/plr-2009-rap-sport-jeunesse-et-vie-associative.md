@@ -740,17 +740,13 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible |
-| INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives
 
 <!-- tableau id=p029-t274 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de licences | Million | 16,25 | 16,78 | 16,6 | 16,39 | 17,03 | 16,9 |
@@ -1012,12 +1008,7 @@ classée d’une place et dans une position plus fragile face à la concurrence 
 
 ### OBJECTIF n° 5 : Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p037-t178 pages=37 -->
-OBJECTIF n° 5 : Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
-
-| INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
 <!-- tableau id=p037-t221 pages=37 -->
 (du point de vue du citoyen)
@@ -1119,10 +1110,7 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 
 2008), et s’inscrit dans la tendance à la hausse des contrôles hors compétition. Le résultat pour l’année 2009 est légèrement inférieur à la prévision de mi 2009 (17 %). Cette situation est imputable à la difficulté de maintenir, hors ressources supplémentaires, le nombre et la proportion des contrôles à l’entraînement. Le taux de cas positifs aux contrôles antidopage réalisé s’élève à 2,9 % en 2009 contre 3,1% en 2008, illustrant l’effet dissuasif d’une lutte antidopage devenue de plus en plus efficace. Hors international, 8 406 contrôles ont été effectués qui ont révélé 247 infractions : 243 en compétition et 4 hors compétition. Le taux de cas positifs aux contrôles antidopage réalisé est égal à la prévision initiale de 2009, témoignant d’une bonne performance et d’une bonne estimation à cette date. OBJECTIF n° 6 : Adapter l’offre de formation aux évolutions des métiers
 
-<!-- tableau id=p040-t302 pages=40 -->
-| INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p040-t345 pages=40 -->
 (du point de vue de l’usager)
@@ -2889,17 +2877,13 @@ ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p090-t127 pages=90 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Fournir une information de qualité aux jeunes et aux usagers institutionnels
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Fournir une information de qualité aux jeunes et aux usagers institutionnels |
-| INDICATEUR 1.1 : Qualité de service rendu pour l’information relative à la vie associative |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Qualité de service rendu pour l’information relative à la vie associative
 
 <!-- tableau id=p090-t262 pages=90 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des usagers institutionnels très satisfaits des informations délivrées relatives à la vie associative | % | 45 | 53 | 50 | 53 | 56 | 55 |
@@ -4241,17 +4225,13 @@ ACTION n° 05 : Logistique, investissements et moyens généraux de l’administ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p134-t127 pages=134 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines |
-| INDICATEUR 1.1 : Nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois
 
 <!-- tableau id=p134-t274 pages=134 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio : nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois. | % | 22,6 | 47,49 | 28 | 28 | 8,19 | 33 |

@@ -1201,10 +1201,7 @@ Précisions méthodologiques : pourcentage des téléspectateurs de 15 ans et pl
 
 Précisions méthodologiques : cet indicateur mesure le poids des 25-49 ans dans l’audience d’ARTE en France rapporté à leur poids dans l’audience globale de la télévision (les 25-49 ans représentent en 2006 40,8 % de l’audience des 15 ans et plus pour l’ensemble de la télévision). Une valeur inférieure à 100 % traduit donc une sous représentation des 25-49 ans. Compte tenu des objectifs fixés à ARTE, dans le COM 2007-2011, d’élargir son public vers les jeunes, on devrait observer pour les années à venir une augmentation de la valeur de l’indicateur. Sources des données : ARTE France et Médiamétrie.
 
-<!-- tableau id=p048-t680 pages=48 -->
-| INDICATEUR 1.3 : Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
 <!-- tableau id=p048-t722 pages=48 -->
 (du point de vue du citoyen)

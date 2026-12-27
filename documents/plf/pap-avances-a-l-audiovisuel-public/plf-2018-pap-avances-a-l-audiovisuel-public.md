@@ -1062,16 +1062,13 @@ Le COM 2017-2021 a été bâti pour donner à ARTE la possibilité de continuer 
 
 ### Assurer la maîtrise de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p037-t274 pages=37 -->
-Assurer la maîtrise de la masse salariale et optimiser la gestion
+Les équipes d’ARTE mettent en œuvre cette stratégie éditoriale et de distribution de programmes culturels européens de qualité, avec le souci constant d’une gestion économe, responsable et innovante.
 
-|  |
-| --- |
-| Les équipes d’ARTE mettent en œuvre cette stratégie éditoriale et de distribution de programmes culturels européens de qualité, avec le souci constant d’une gestion économe, responsable et innovante. INDICATEUR 3.1 Maîtrise des charges |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- tableau id=p037-t380 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges de personnel | M€ | 7,5 | 7,7 | ND | 22,9 | 23,4 | 24,3 |
@@ -1936,17 +1933,15 @@ Le montant de la dotation définitive ayant été arrêté récemment, les prév
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p066-t127 pages=66 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes.
+
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p066-t327 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les charges d'exploitation | % | 67,5 | 69,2 | 68.7 | 68,9 | n.d. | n.d. |
@@ -3251,17 +3246,15 @@ Le programme 847,créé lors du PLF 2015, a pour objet l’intégralité du fina
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t127 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à TV 5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à TV 5 Monde doivent être prioritairement dédiées aux dépenses de programmes.
+
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p107-t315 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 66,7 | 67,7 | 67,6 | 68,4 | 67,4 | n.d. |

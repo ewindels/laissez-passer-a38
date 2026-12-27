@@ -381,17 +381,13 @@ Le plan d’affaires 2016-2020 approuvé par le Conseil d’administration en d�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p016-t320 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les dépenses totales | % | 81,3 | 81,6 | progression | 81,4 | 81,9 | n.d. |
@@ -473,16 +469,11 @@ La disponibilité de l’audio-description en télévision de rattrapage est ég
 
 #### S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p018-t448 pages=18 -->
-S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audiences de France Télévisions |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 mission Audiences de France Télévisions
 
 <!-- tableau id=p018-t528 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience des chaînes | % | 76 | 75,5 | >70 | SO | 71,6 | n.d. |
@@ -579,16 +570,11 @@ Par ailleurs, Médiamétrie NetRatings mesure l’audience 3 écrans (ordinateur
 
 #### Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p021-t518 pages=21 -->
-Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Maîtrise des charges et des effectifs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p021-t598 pages=21 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 36,2 | 37,0 | baisse | SO | 36,5 | n.d. |
@@ -1022,17 +1008,13 @@ Note : vous sont présentées ci-dessous les données prévisionnelles d’arrê
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t127 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p038-t320 pages=38 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les dépenses totales | % | 79 | 79 | 79 | SO | 80 | ND* |
@@ -1090,16 +1072,11 @@ ARTE France, qui sous-titre d’ores et déjà 100 % des programmes éligibles, 
 
 #### S’adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p040-t138 pages=40 -->
-S’adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audiences |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Audiences
 
 <!-- tableau id=p040-t220 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience | % | 20,9 | 21,5 | ND* | SO | 21,4 | ND** |
@@ -1136,16 +1113,11 @@ En 2017, l’audience numérique d’Arte a connu une progression importante. El
 
 #### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p041-t272 pages=41 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Maîtrise des charges et des effectifs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p041-t354 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 7,5 | 7,7 | ND* | SO | 7,7 | ND* |
@@ -1680,17 +1652,13 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p057-t127 pages=57 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global |
-| INDICATEUR 1.1 Proposer une offre radiophonique et culturelle de service public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p057-t320 pages=57 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Inter : part de nouveautés parmi les titres diffusés | % | 43,2 | 49 | >=50 | >=50 | 54,5 | ND |
@@ -1746,16 +1714,11 @@ Avec plus de 283 000 personnes accueillies en 2017 et 259 000 en 2016, la Maison
 
 #### S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p058-t490 pages=58 -->
-S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audience des antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 mission Audience des antennes de Radio France
 
 <!-- tableau id=p058-t572 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience nationale cumulée sur un jour moyen |  | - | - | - | - | - |  |
@@ -1861,16 +1824,11 @@ L’étude des publics démontre le résultat des efforts menés aussi bien en t
 
 #### Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p061-t412 pages=61 -->
-Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p061-t492 pages=61 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 56,0 | 57,0 | 57,9 | SO | 57,2 | ND |
@@ -2266,17 +2224,13 @@ Note : sont présentées ci-dessous les données prévisionnelles d’arrêté d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p076-t320 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Médias Monde | % | 67,5 | 69,2 | 68,7 | 67,9 | 68,3 | Légère augmentation |
@@ -2311,16 +2265,11 @@ Ces augmentations sont en partie compensées par la réalisation d’économies 
 
 #### Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-<!-- tableau id=p077-t152 pages=77 -->
-Développer la présence française et francophone dans le paysage audiovisuel mondial
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p077-t232 pages=77 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience réelle totale hebdomadaire en millions | millions / semaines |  | - | - |  | - | - |
@@ -2489,16 +2438,11 @@ Les environnements numériques offrent également aux médias de FMM un relais d
 
 #### Assurer la maîtrise de l'emploi, de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p082-t568 pages=82 -->
-Assurer la maîtrise de l'emploi, de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p082-t648 pages=82 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Médias Monde | % | 3,4 | 3,5 | 3,6 | 3,8 | 3,8 | Augmentation |
@@ -2943,17 +2887,13 @@ Note : Sont présentées ci-dessous les données prévisionnelles d’arrêté d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p099-t308 pages=99 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 61,3 | 69,45 | 77 | 77 | 78,1 | n.d. |
@@ -3065,16 +3005,11 @@ Par ailleurs, la forte croissance de vidéos de l’Ina vues sur les plateformes
 
 #### Constituer et transmettre les savoirs et les compétences
 
-<!-- tableau id=p102-t138 pages=102 -->
-Constituer et transmettre les savoirs et les compétences
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p102-t220 pages=102 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion professionnelle des diplômés | % | 90 | 82 | >60 | >60 | 80 | n.d. |
@@ -3111,16 +3046,11 @@ Les résultats de l’objectif 2 placent le taux d’insertion professionnelle d
 
 #### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p103-t152 pages=103 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Maîtrise des charges et des effectifs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p103-t232 pages=103 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnels dans les charges d'exploitation | % | 60,2 | 58,9 | 58,7 | 67,3 | 58,5 | n.d. |
@@ -3674,17 +3604,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p121-t127 pages=121 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p121-t320 pages=121 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 66,7 | 67,7 | 67,6 | 68,4 | 68,8 | n.d. |
@@ -3735,16 +3661,11 @@ Dès lors, les coûts de grille (incluant dépenses de programmes et dépenses t
 
 #### Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-<!-- tableau id=p122-t516 pages=122 -->
-Développer la présence française et francophone dans le paysage audiovisuel mondial
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p122-t597 pages=122 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience cumulée hebdomadaire totale | millions / semaines | 40,2 | 41,6 | Stabilité | Stabilité | 41,9 | n.d. |
@@ -3851,16 +3772,11 @@ Les résultats de l’objectif 2 tendent à démontrer la pertinence du plan str
 
 #### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p125-t372 pages=125 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p125-t452 pages=125 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 9,2 | 9,6 | Légère baisse | 9 | 9 | n.d. |

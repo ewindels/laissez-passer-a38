@@ -306,16 +306,11 @@ Les indicateurs du programme 764 restent inchangés mais les cibles ont été aj
 
 ### Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-<!-- tableau id=p018-t273 pages=18 -->
-Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t354 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 16,8 | 16,2 | SO | 17,5 | 18,3 | 18,3 |
@@ -691,16 +686,13 @@ Le dispositif de performance du programme 765 est inchangé.
 
 ### Contribuer à l'apurement du défaut de compensation de la CSPE
 
-<!-- tableau id=p031-t249 pages=31 -->
-Contribuer à l'apurement du défaut de compensation de la CSPE
+Afin de respecter l’engagement des ministres de rembourser le déficit de compensation cumulé à fin 2015, un échéancier de remboursement a été défini par arrêté. Il prévoit un remboursement total de la dette à EDF d’ici fin 2020.
 
-|  |
-| --- |
-| Afin de respecter l’engagement des ministres de rembourser le déficit de compensation cumulé à fin 2015, un échéancier de remboursement a été défini par arrêté. Il prévoit un remboursement total de la dette à EDF d’ici fin 2020. INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE
 
 <!-- tableau id=p031-t368 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du déficit de compensation de la CSPE | M€ | SO | 5772 | SO | 5579 | 4351 | 4351 |

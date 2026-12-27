@@ -248,17 +248,13 @@ Par ailleurs, partant du constat que plusieurs offres de commercialisation de v�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Orienter les choix des consommateurs vers des véhicules peu polluants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Orienter les choix des consommateurs vers des véhicules peu polluants |
-| INDICATEUR 1.1 Part des véhicules soumis au malus dans les ventes totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des véhicules soumis au malus dans les ventes totales
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des véhicules soumis au malus dans les ventes totales | % | 16,4 | 16,6 | 16,9 | nd | 17,3 | 10,6 |
@@ -596,17 +592,13 @@ Le paiement des super-bonus est effectué par l’Agence de services et de paiem
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Retirer du marché les véhicules les plus polluants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Retirer du marché les véhicules les plus polluants |
-| INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- tableau id=p029-t308 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de voitures ayant bénéficié du super-bonus | nombre | 11 674 | 5893 | 8000 | 8000 | 2642 | 8000 |

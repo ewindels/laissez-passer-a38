@@ -408,17 +408,13 @@ Dans la mesure où la péréquation verticale s’opère par financement sur les
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF N° 1 Promouvoir les projets de développement local |
-| INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25 % et 35 % |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25 % et 35 %
 
 <!-- tableau id=p020-t308 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25 % et 35 % | % | 51,34 | 50,17 | 57 | 55 | 49,92 | 60 |
@@ -1482,17 +1478,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle |
-| INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p051-t332 pages=51 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 10,26 | 7,03 | 6 | 8 | 10,5 | 6 |
@@ -2168,17 +2160,13 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
-<!-- tableau id=p069-t141 pages=69 -->
-CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
+### OBJECTIF N° 1 Garantir une gestion des dotations adaptée aux contraintes des collectivités locales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir une gestion des dotations adaptée aux contraintes des collectivités locales |
-| INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p069-t338 pages=69 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision | 2017 Réalisation | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de rectifications | Nombre | 10 | 52 | 30 | < 150 | 40 | < 150 |

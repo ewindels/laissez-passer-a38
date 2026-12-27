@@ -620,17 +620,13 @@ Au final, ce sont donc 170 M€ en AE et 216 M€ en CP du programme 149 qui ont
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t128 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières
 
-|  |
-| --- |
-| OBJECTIF 1 Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières |
-| INDICATEUR 1.1     mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles
 
 <!-- tableau id=p024-t284 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles | % | 28,5 | 27.76 | 28,24 | 25 | 26,63 | 27,45 |
@@ -5116,17 +5112,13 @@ Enfin, une mission inter-inspections sur l’organisation des contrôles relatif
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t128 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement |
-| INDICATEUR 1.1     mission Maîtrise de l'utilisation des pesticides et des antibiotiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Maîtrise de l'utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p126-t272 pages=126 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de doses unités de pesticides vendues (plan Ecophyto) | millions | 108 | Non déterminé | 73,4 | 101,5 | 126,2 | 88,5 |
@@ -7625,17 +7617,13 @@ Le ministère poursuit ses efforts et ses investissements, conformément aux ori
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p184-t128 pages=184 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère
 
-|  |
-| --- |
-| OBJECTIF 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère |
-| INDICATEUR 1.1 Taux d'utilisation des téléprocédures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'utilisation des téléprocédures
 
 <!-- tableau id=p184-t272 pages=184 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'utilisation des téléprocédures | % | 96,4 | 96 | 75 | 73,4 | 95 | 78 |

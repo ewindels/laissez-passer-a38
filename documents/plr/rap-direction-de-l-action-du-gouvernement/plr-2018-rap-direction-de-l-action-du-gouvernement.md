@@ -479,17 +479,13 @@ INDICATEUR 6.3 Pourcentage des personnels d'encadrement partenaires du SGMAP est
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes |
-| INDICATEUR 1.1 mission Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'application des lois
 
 <!-- tableau id=p020-t320 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’application des lois de plus de six mois promulguées depuis le début de la législature | % | 91 | 95 | NR | NR | 94 | NR |
@@ -624,16 +620,11 @@ Plusieurs facteurs peuvent concourir aux retards de transposition qui peuvent ê
 
 ### Améliorer l’information du citoyen sur les actions du Gouvernement
 
-<!-- tableau id=p023-t374 pages=23 -->
-Améliorer l’information du citoyen sur les actions du Gouvernement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p023-t455 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sentiment d'information sur l'action du gouvernement | % | 46 | 46 | 46 | 48 | 49 | 45 |
@@ -708,16 +699,11 @@ La MILDECA souhaite souligner que les éléments sur la connaissance des dangers
 
 ### Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-<!-- tableau id=p025-t328 pages=25 -->
-Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
-
-|  |
-| --- |
-| INDICATEUR 3.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p025-t409 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | % | 70,5 | 69 | 70 | 70 | 69 | 70 |
@@ -752,16 +738,11 @@ La conclusion de conventions pluriannuelles d’objectifs multipartites destiné
 
 ### Eclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p026-t386 pages=26 -->
-Eclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 4.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p026-t479 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs sur le site de France Stratégie et des organismes associés à son réseau | Nombre | SO | 1 467 465 | 1 364 750 | 1 405 000 | 1418369 | 1 477 135 |
@@ -797,16 +778,11 @@ Afin de répondre aux recommandations de la Cour des comptes, France Stratégie 
 
 ### Améliorer la sécurité et la performance des systèmes d'information de l'État
 
-<!-- tableau id=p027-t325 pages=27 -->
-Améliorer la sécurité et la performance des systèmes d'information de l'État
-
-|  |
-| --- |
-| INDICATEUR 5.1 mission Niveau de sécurité des systèmes d’information de l’État |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 mission Niveau de sécurité des systèmes d’information de l’État
 
 <!-- tableau id=p027-t406 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maturité globale en sécurité des systèmes d'information de l'État | note de 0 à 5 | 2,5 | 2,7 | 3 | 2,7 | 2.7 | 3,5 |
@@ -922,16 +898,11 @@ Afin d’accélérer globalement l’accroissement de cet indicateur, la directi
 
 ### Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
 
-<!-- tableau id=p030-t164 pages=30 -->
-Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux de déploiement effectif des mesures de simplifications |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux de déploiement effectif des mesures de simplifications
 
 <!-- tableau id=p030-t245 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de simplification en phase d'expérimentation, en cours de mises en oeuvre ou déployées sur l'année | % | 85 | 91 | 90 | S.O. | S.O. | 92 |
@@ -4451,17 +4422,13 @@ Du point de vue du contribuable, le nombre de saisines ou de dossiers traités p
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p113-t127 pages=113 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Défendre et protéger efficacement les droits et les libertés |
-| INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant
 
 <!-- tableau id=p113-t308 pages=113 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de saisines traitées par an et par ETP d'agents traitants du Défenseur des droits | Nbre | 462,5 | 473 | 475 | 475 | 475 | 475 |
@@ -4728,16 +4695,11 @@ Cette effectivité doit être considérée au regard, d’une part, de la qualit
 
 ### Éclairer la décision politique en offrant une expertise reconnue
 
-<!-- tableau id=p121-t230 pages=121 -->
-Éclairer la décision politique en offrant une expertise reconnue
-
-|  |
-| --- |
-| INDICATEUR 2.1 Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p121-t323 pages=121 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai de transmission d'un avis à l'autorité administrative après saisine de la CCSDN | jours | 22 | 16 | 30 | 30 | 21 | 30 |
@@ -6293,17 +6255,13 @@ Le programme 333 est donc intégralement consacré à l’administration territo
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p160-t127 pages=160 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'efficience de la gestion des services déconcentrés de l'État |
-| INDICATEUR 1.1 transversal Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p160-t308 pages=160 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 450 | 445 | 445 | 384 | 431 | 441 |
@@ -6416,16 +6374,11 @@ Parallèlement, le ratio d'entretien courant/m² avait été ajusté suivant la 
 
 ### Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
 
-<!-- tableau id=p162-t479 pages=162 -->
-Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de féminisation des postes de direction |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de féminisation des postes de direction
 
 <!-- tableau id=p162-t560 pages=162 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de féminisation des postes de direction | % | 42 | 45 | 40 | 40 | 40 | 40 |

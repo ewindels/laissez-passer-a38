@@ -1118,17 +1118,13 @@ Pour sa part, la subvention pour charges de service public de l’Institution na
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t128 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles |
-| L’objectif est de mesurer le délai d’instruction des dossiers de pension militaire d’invalidité (PMI), afin de quantifier l’amélioration de la qualité du service rendu. Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience. INDICATEUR    mission 1.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+L’objectif est de mesurer le délai d’instruction des dossiers de pension militaire d’invalidité (PMI), afin de quantifier l’amélioration de la qualité du service rendu. Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience. INDICATEUR    mission 1.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p038-t354 pages=38 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement du flux de dossiers de pension militaire d'invalidité | jours | 220 | 228 | 220 | 230 | 230 | 215 |

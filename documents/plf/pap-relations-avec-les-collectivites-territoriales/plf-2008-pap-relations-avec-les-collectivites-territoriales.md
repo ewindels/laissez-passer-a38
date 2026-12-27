@@ -1525,17 +1525,15 @@ Cette action inclut les dotations destinées à compenser les charges globales d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles |
-| Au nom de la solidarité nationale, l’État conduit des programmes d’investissement exceptionnel ou soutient les collectivités déstabilisées par des circonstances exceptionnelles (inondations, tempêtes). Il convient de s’assurer de la réalisation des opérations engagées dans les meilleurs délais. Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consommation des crédits. INDICATEUR 1.1 : Délai séparant la décision de subvention de la fin de réalisation du projet |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Au nom de la solidarité nationale, l’État conduit des programmes d’investissement exceptionnel ou soutient les collectivités déstabilisées par des circonstances exceptionnelles (inondations, tempêtes). Il convient de s’assurer de la réalisation des opérations engagées dans les meilleurs délais. Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consommation des crédits.
+
+## INDICATEUR 1.1 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p072-t337 pages=72 -->
+(du point de vue du contribuable)
+
 | Délai moyen de réalisation des opérations achevées dans l’année | Unité › Années | 2005 Réalisation › 2 ans et 9 mois | 2006 Réalisation › 3 ans | 2007 Prévision PAP 2007 › 2 ans et 7 mois | 2007 Prévision actualisée › 2 ans et 7 mois | 2008 Prévision › < 2 ans et 6 mois | 2009 Cible › < 2 et 6 mois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des opérations achevées dans le délai de cinq ans | % |  | 86% | 99% | 99% | 99% | 100% |
@@ -2106,10 +2104,7 @@ Précisions méthodologiques : Le coefficient d’intégration fiscale (CIF) per
 <!-- p. 92 -->
 <!-- entete-page: 92 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2008 -->
 
-<!-- tableau id=p092-t124 pages=92 -->
-| INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p092-t166 pages=92 -->
 (du point de vue du citoyen)

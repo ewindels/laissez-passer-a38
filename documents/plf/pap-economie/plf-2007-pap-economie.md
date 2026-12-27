@@ -4937,10 +4937,7 @@ INDICATEUR 1.2 : Part des mesures administratives dans le total des suites donn�
 
 Précisions méthodologiques : Le taux des mesures administratives dans le total des suites données aux contrôles est le rapport entre le nombre de ces mesures et le nombre total de suites qui peuvent prendre la forme d’un procès-verbal, d’un rappel de réglementation, d’un courrier d’information notifiant les textes applicables, dune mesure administrative d’un certificat de mise en conformité ou d’une saisie. Source des données : système d’information de la DGCCRF.
 
-<!-- tableau id=p171-t470 pages=171 -->
-| INDICATEUR 1.3 : Taux de suite opérationnelle des indices transmis par les directions départementales de la concurrence et de la répression des fraudes aux services spécialisés (BIEC). |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Taux de suite opérationnelle des indices transmis par les directions départementales de la concurrence et de la répression des fraudes aux services spécialisés (BIEC).
 
 <!-- tableau id=p171-t512 pages=171 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -4950,10 +4947,7 @@ Précisions méthodologiques : Le taux des mesures administratives dans le total
 
 Précisions méthodologiques : L’indicateur est le taux de suite opérationnelle des indices transmis par les directions départementales aux services spécialisés que sont les brigades interrégionales de concurrence. Par suite opérationnelle, on entend notamment les indices mis en enquête ou rattachés à une enquête en cours, les classements avec avertissement, rattachés à une enquête en cours, à une transmission au parquet ou toute autre suite. Source des données : Système d’information de la DGCCRF.
 
-<!-- tableau id=p171-t629 pages=171 -->
-| INDICATEUR 1.4 : Part des indices de pratiques anticoncurrentielles (PAC) sur les secteurs à enjeux représentant 50% du PIB. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Part des indices de pratiques anticoncurrentielles (PAC) sur les secteurs à enjeux représentant 50% du PIB.
 
 <!-- tableau id=p171-t671 pages=171 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

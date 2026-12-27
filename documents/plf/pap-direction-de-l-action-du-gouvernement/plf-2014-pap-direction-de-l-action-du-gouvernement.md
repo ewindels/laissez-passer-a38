@@ -4448,10 +4448,7 @@ Les effectifs gérants du CSA correspondent aux ETPT affectés au département d
 
 Concernant les indicateurs de 2013 et 2015, la prévision est constamment à la baisse : les effectifs gérants seront maintenus au niveau actuel, alors que les effectifs gérés poursuivent une augmentation régulière (+13 ETPT en 2011, +12 ETPT en 2012, +10 ETPT en 2013 et +7 ETPT en 2014).
 
-<!-- tableau id=p119-t174 pages=119 -->
-| INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 (du point de vue du citoyen)
 

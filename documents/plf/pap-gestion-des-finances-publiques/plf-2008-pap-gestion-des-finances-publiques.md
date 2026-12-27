@@ -1140,10 +1140,7 @@ Précisions méthodologiques : Cet indicateur rapporte le nombre total de conven
 
 Le principal dysfonctionnement qui peut affecter la chaîne de traitement des pensions, est le retard dans la concession, qui entraîne une rupture entre le versement du traitement et celui de la pension. De fait, c’est donc la vitesse de traitement du dossier qui constitue le meilleur indicateur de l’efficacité du service rendu aux usagers par le Service des Pensions. Ce même impératif de réactivité s'applique également au traitement des réclamations ou des demandes d'information formulées par les usagers. Le premier indicateur porte sur les dossiers qui doivent être traités dans un délai ne dépassant pas deux semaines, de façon à prévenir tout risque de rupture entre le versement du traitement et celui de la pension. Le deuxième indicateur complète le précédent en mesurant le taux de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. L’indicateur correspond à des situations humaines difficiles, dans lesquelles il est important que les ayants cause n’aient pas à souffrir de dysfonctionnements administratifs. Au demeurant, il s’agit de dossiers rendus de plus en plus complexes du fait de la recomposition des familles : le service doit donc, dans des délais extrêmement brefs, effectuer des vérifications de situations familiales parfois lourdes. Le troisième indicateur mesure la capacité du service à répondre aux usagers dans des délais rapides et prévisibles. Il s'agit, depuis 2005, d'un indicateur composite, qui évalue le pourcentage de courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques. Cet indicateur est, cette année, enrichi par un item supplémentaire intégrant la qualité de la réponse du pôle d'accueil téléphonique du service mis en place en juin 2004. L'indicateur prend ainsi en compte le pourcentage d'appels téléphoniques décrochés (i.e. ayant fait l'objet d'une réponse humaine). Ce nouveau composant de l'indicateur est conforme à la définition commune à l'ensemble des régimes de retraite. Dans les prochaines années, le Service des Pensions aura à faire face aux conséquences du « papy-boom » de la fonction publique. De 2003 à 2008, le nombre annuel de départs en retraite devrait passer de 85.000 à 98.000. Dans ces conditions, les cibles de résultats doivent être fixées à des niveaux réalistes, le maintien ou une progression limitée de la valeur des cibles des indicateurs de qualité de service représentant, dans un tel contexte d’accroissement des dossiers à traiter, un bon niveau de performance.
 
-<!-- tableau id=p045-t483 pages=45 -->
-| INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines
 
 <!-- tableau id=p045-t526 pages=45 -->
 (du point de vue de l’usager)
@@ -2668,10 +2665,7 @@ La mesure et la réduction des charges administratives pesant sur les entreprise
 
 Au niveau européen, cette démarche est devenue une véritable politique de l’Union consacrée par le Conseil européen, qui a précisé en mars 2007 un objectif de réduction de 25% des charges liées à la réglementation européenne. Chacun des membres de l’Union a été également invité à s’engager sur la même voie. Au niveau national, cette démarche a été initiée depuis fin 2004 par la DUSA (Délégation aux usagers et aux simplifications administratives) et développée par la DGME dès 2006 avec 112 régimes d’autorisations mesurés. Dans la continuité de l’année 2007 où une nouvelle vague de mesures est mise en place pour 216 nouvelles obligations, 2008 portera une accélération de ce chantier avec une cible ambitieuse de mesure, mais aussi de réingénierie source de gains pour les entreprises et pour l’administration. La MRCA s’inscrit dans la revue générale des politiques publiques.
 
-<!-- tableau id=p094-t260 pages=94 -->
-| INDICATEUR 2.1 : Etat d’avancement du programme de mesure et de réduction des charges administratives (nombre de mesures étudiées en vue de la réduction des charges) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Etat d’avancement du programme de mesure et de réduction des charges administratives (nombre de mesures étudiées en vue de la réduction des charges)
 
 <!-- tableau id=p094-t302 pages=94 -->
 (du point de vue du citoyen)
@@ -6588,10 +6582,7 @@ Cet objectif porte sur l’action du ministère chargé de la fonction publique 
 
 - Promotion de la gestion prévisionnelle des ressources humaines dans la fonction publique de l’État Le 14 novembre 2005, dans le cadre d’une communication sur les orientations de la politique de la fonction publique, le ministre de la fonction publique a annoncé en conseil des ministres la création de « conférences annuelles de gestion prévisionnelle des ressources humaines » destinées à élaborer des schémas stratégiques de gestion des ressources humaines. Ces schémas stratégiques permettent à la DGAFP et aux ministères d’examiner les stratégies pluriannuelles au sein desquelles s’inscrive leur action ainsi que la cohérence de ces stratégies avec la politique générale de GRH voulue par le Gouvernement. Ce dispositif, expérimenté dans un premier temps avec sept ministères volontaires a été étendu en 2007 à l’ensemble des ministères (circulaire du 16 novembre 2006).
 
-<!-- tableau id=p226-t456 pages=226 -->
-| INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPEEC |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPEEC
 
 <!-- tableau id=p226-t498 pages=226 -->
 (du point de vue du citoyen)
@@ -6704,10 +6695,7 @@ Cet objectif porte sur l’amélioration de la qualité du service rendu aux usa
 <!-- p. 231 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 231 -->
 
-<!-- tableau id=p231-t113 pages=231 -->
-| INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective
 
 <!-- tableau id=p231-t156 pages=231 -->
 (du point de vue du contribuable)

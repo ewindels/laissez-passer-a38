@@ -785,17 +785,13 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance générale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police
 
 <!-- tableau id=p030-t262 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de crimes et délits constatés en zone Police | % | -4,21 | -2,47 | -3 | -3 | -0,6 | en baisse |
@@ -3210,17 +3206,13 @@ ACTION n° 05 : Exercice des missions militaires
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance générale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Gendarmerie
 
 <!-- tableau id=p098-t262 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution du nombre de crimes et délits constatés en zone Gendarmerie | % | -2,2 | \+3,27 | -3 | -2 | -2,11 | en baisse |
@@ -3425,12 +3417,7 @@ Cet objectif concerne les deux missions principales des escadrons de gendarmerie
 
 ### OBJECTIF n° 6 : Renforcer l’efficacité dans la lutte contre l’insécurité routière
 
-<!-- tableau id=p105-t178 pages=105 -->
-OBJECTIF n° 6 : Renforcer l’efficacité dans la lutte contre l’insécurité routière
-
-| INDICATEUR 6.1 : Evolution de l’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Evolution de l’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
 <!-- tableau id=p105-t221 pages=105 -->
 (du point de vue du citoyen)
@@ -3458,10 +3445,7 @@ Commentaires techniques
 
 Précisions méthodologiques : Cet indicateur permet de mesurer la part des dépistages positifs, c’est-à-dire débouchant sur la constatation d’une infraction (après confirmation de l’analyse sanguine), sur le total des dépistages effectués en matière de stupéfiants (dépistages urinaires et salivaires). Source des données : Les données des unités opérationnelles sont intégrées dans les bases départementales des statistiques d’activité (BDSA) de chaque groupement de gendarmerie départementale. L’activité est suivie par la Base nationale des statistiques de l’activité (BNSA). Les données sont nationales (métropole et outre-mer).
 
-<!-- tableau id=p105-t608 pages=105 -->
-| INDICATEUR 6.3 : Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.3 : Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes
 
 <!-- tableau id=p105-t650 pages=105 -->
 (du point de vue du citoyen)

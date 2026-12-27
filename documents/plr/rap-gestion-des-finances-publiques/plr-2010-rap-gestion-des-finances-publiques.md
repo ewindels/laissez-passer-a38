@@ -1686,12 +1686,7 @@ La dématérialisation des principaux flux relatifs à la chaîne financière et
 
 ###### OBJECTIF n° 9 : Optimiser, par l’accélération des délais de traitement, la qualité du service rendu aux agents publics en matière de pension
 
-<!-- tableau id=p058-t190 pages=58 -->
-OBJECTIF n° 9 : Optimiser, par l’accélération des délais de traitement, la qualité du service rendu aux agents publics en matière de pension
-
-| INDICATEUR 9.1 : Pourcentage de dossiers de départs en retraite urgents traités dans un délai de deux mois |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 9.1 : Pourcentage de dossiers de départs en retraite urgents traités dans un délai de deux mois
 
 <!-- tableau id=p058-t227 pages=58 -->
 (du point de vue de l’usager)

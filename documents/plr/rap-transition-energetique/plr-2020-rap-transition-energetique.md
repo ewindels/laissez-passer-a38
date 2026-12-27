@@ -382,17 +382,13 @@ Des appels d’offres annuels sont organisés depuis le début de l'année 2018 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à porter à 40 % la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à porter à 40 % la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 – Part des ENR dans la production d'électricité ( %) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des ENR dans la production d'électricité ( %)
 
 <!-- tableau id=p018-t286 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 22,7 | 20,7 | 21,7 | 22,0 | 22 | 22 à 24 selon le scénario bas ou haut de la PPE |

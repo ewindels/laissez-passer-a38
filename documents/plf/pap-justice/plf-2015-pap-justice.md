@@ -2192,10 +2192,7 @@ Le développement des aménagements de peine est une des actions majeures menée
 <!-- p. 81 -->
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 81 -->
 
-<!-- tableau id=p081-t199 pages=81 -->
-| INDICATEUR 1.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 (du point de vue du citoyen)
 

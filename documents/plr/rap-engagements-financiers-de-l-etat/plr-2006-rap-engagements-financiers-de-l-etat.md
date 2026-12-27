@@ -1382,14 +1382,9 @@ ACTION n° 05 : Autres garanties
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
 
 <!-- tableau id=p051-t286 pages=51 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2215,14 +2210,9 @@ ACTION n° 02 : Instruments de financement du logement
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p080-t127 pages=80 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année). |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
 
 <!-- tableau id=p080-t286 pages=80 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

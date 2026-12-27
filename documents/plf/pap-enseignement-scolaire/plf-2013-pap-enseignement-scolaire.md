@@ -956,10 +956,7 @@ Explication des valeurs cibles : le développement de la formation et de l’acc
 
 Les valeurs cibles ont été déterminées en fonction de la forte progression depuis 2008 (60,9 %) mais aussi de la relative difficulté à pourvoir ces postes dans le 1er degré. Néanmoins l’accent est mis sur l’effort de formation des personnels se destinant à accompagner des élèves handicapés dans leur scolarité.
 
-<!-- tableau id=p033-t412 pages=33 -->
-| INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p033-t449 pages=33 -->
 (du point de vue du contribuable)
@@ -6537,10 +6534,7 @@ Le responsable du programme 139 est le directeur des affaires financières du mi
 
 Le socle commun de connaissances et de compétences, inscrit dans la loi n° 2005-380 du 23 avril 2005, est le cadre de référence de la scolarité obligatoire. Chaque élève doit parvenir à sa maîtrise au terme de sa scolarité. Les actions correspondantes du programme sont principalement les actions 1 et 2. Les indicateurs retenus concernent essentiellement les compétences acquises par les élèves à l’issue de la scolarité primaire. Les indicateurs 1.1 et 1.2 évaluent la maîtrise des compétences du socle commun, au nombre de deux en fin de CE1, et de sept en fin de CM2. Ils permettent de mesurer les acquis des élèves à chaque fin de cycle, moments clefs de leur scolarité élémentaire. Concernant les langues vivantes étrangères, le référentiel choisi en fin de CM2 est le niveau A1 du cadre européen commun de référence, ce qui permettra à terme de situer le niveau de nos élèves parmi l'ensemble européen. S'agissant de la maîtrise des technologies de l’information et de la communication, la référence est le B2i (brevet informatique et internet), l'attestation du niveau 1 du B2i étant délivrée après évaluation de chaque élève selon un protocole fixé au niveau national. Les indicateurs 1.3 (proportion d’élèves en retard à l’entrée de la sixième) et 1.4 (taux de redoublement) mesurent la fluidité des parcours scolaires. Les différentes modalités d’aide aux élèves et de personnalisation des parcours mises en place par la loi d’orientation de 2005 (PPRE), la réforme de l’école de 2008 (aide personnalisée, stage de remise à niveau) ou mises en place à la rentrée 2011 (PPRE « passerelles » en sixième) doivent permettre de faire baisser les taux de redoublement et, par là même, de réduire le retard à l’entrée au collège. En effet, de nombreuses études, dont celle menée par le Haut conseil de l’évaluation de l’école (HCE), ont montré le caractère inéquitable et inefficace du redoublement. Inefficace car il entraîne de moindres progrès des élèves et une perte de motivation. Inéquitable par sa grande variabilité géographique et par le fait qu’il touche beaucoup plus fréquemment les enfants de milieux modestes. L’objectif très volontariste de 8 % d’élèves entrant en sixième avec au moins un an de retard provient de la réforme de 2008 qui vise à diviser par deux ce pourcentage entre 2008 et 2013. La création dès la rentrée de 2012 de nouveaux emplois de professeurs des écoles et l’engagement présidentiel relatif au « plus de maîtres que de classes » permettront de renforcer les dispositifs d’aide aux élèves en difficulté. Le redoublement ne devrait subsister qu’en fin de cycle (CE1, CM2) et de manière exceptionnelle.
 
-<!-- tableau id=p180-t602 pages=180 -->
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun
 
 <!-- tableau id=p180-t638 pages=180 -->
 (du point de vue du citoyen)
@@ -6560,10 +6554,7 @@ Source : MEN - DGESCO - DEPP Champ : Enseignement privé sous contrat, France m�
 
 Mode de calcul : Cet indicateur était jusqu‘en 2011 renseigné grâce aux évaluations nationales de CE1, passées en mai par tous les élèves, permettant de déterminer la proportion de ceux qui ont de bons ou de très bons acquis en français (lecture, compréhension, déchiffrage, vocabulaire) et en mathématiques (nombre, calcul, géométrie) ; ceci permettait d’estimer le pourcentage d’élèves qui, en fin de CE1, maîtrisaient les deux premières compétences du palier 1 du socle commun. La décision a été prise de ne plus faire remonter à l’administration centrale les résultats des évaluations de mai 2012 ; il n’est donc pas possible de renseigner cet indicateur pour 2012. Une réflexion et une concertation sont engagées dans le cadre de la préparation de la loi d’orientation et de programmation afin de développer au niveau national des instruments de mesure des résultats du système éducatif pour permettre de guider le pilotage ministériel et académique. Une nouvelle méthodologie sera donc élaborée pour 2013 et de nouvelles cibles déterminées pour 2013 et 2015 à partir du nouveau référentiel.
 
-<!-- tableau id=p181-t208 pages=181 -->
-| INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
 
 (du point de vue du citoyen)
 

@@ -8151,10 +8151,7 @@ Commentaires techniques
 
 Les différents ratios utilisés reprennent les définitions établies par France Domaine en la matière. Le ratio m²/poste correspond à la surface utile nette rapportée au nombre de postes. Périmètre : Ces données sont calculées pour les 8 sites de l’administration centrale :  Valois & Montpensier, Bons-Enfants, Pyramides, Beaubourg, Francs-Bourgeois, St-Cyr, Renard, Louvois.
 
-<!-- tableau id=p235-t560 pages=235 -->
-| INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
 <!-- tableau id=p235-t596 pages=235 -->
 (du point de vue du citoyen)

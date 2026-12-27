@@ -627,17 +627,13 @@ Les principales opérations immobilières financées en 2018 sur le programme 72
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le parc immobilier de l’État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le parc immobilier de l’État |
-| INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- tableau id=p029-t308 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de vente d'un bien immobilier | mois | 16,4 |  | 16 |  | 17,8 | 16 |

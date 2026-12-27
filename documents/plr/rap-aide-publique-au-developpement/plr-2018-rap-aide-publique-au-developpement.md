@@ -371,17 +371,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux |
-| INDICATEUR 1.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 62 | 58 | 65 | 68 | 67 | 65 |
@@ -421,16 +417,11 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 
 ### Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement
 
-<!-- tableau id=p019-t170 pages=19 -->
-Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État
 
 <!-- tableau id=p019-t263 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État | € | 13,5 | 14,9 | 14 | 12,4 | 14,2 | 12 |
@@ -1651,17 +1642,13 @@ En 2018, le gouvernement a pris l'engagement de consacrer d’ici à 2022, 500 M
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p052-t127 pages=52 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Lutter contre la pauvreté et réduire les inégalités
 
-|  |
-| --- |
-| OBJECTIF N° 1 Lutter contre la pauvreté et réduire les inégalités |
-| INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p052-t308 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Part des engagements du FED sur l'agriculture durable et la sécurité alimentaire | % | 21,15 | 17,85** | 12 | SO* | 10,55 | 12 |
@@ -1730,16 +1717,11 @@ L’AFD fait également partie d’un projet, octroyé en 2018, sur la budgétis
 
 ### Promouvoir l'Agenda du développement durable
 
-<!-- tableau id=p054-t305 pages=54 -->
-Promouvoir l'Agenda du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Promouvoir l'Agenda du développement durable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Promouvoir l'Agenda du développement durable
 
 <!-- tableau id=p054-t386 pages=54 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Part des autorisations d'engagement de l'AFD en subventions et en prêts dans les États étrangers ayant un co-bénéfice climat | % | 52 | 50,4 | >50 | SO* | 51 | >50 |
@@ -1784,16 +1766,11 @@ Depuis 2017, le financement de la contribution française au Fonds mondial de lu
 
 ### Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
-<!-- tableau id=p056-t164 pages=56 -->
-Renforcer les partenariats, mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Renforcer les partenariats |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Renforcer les partenariats
 
 <!-- tableau id=p056-t245 pages=56 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Part de l'APD bilatérale française transitant par la société civile | % | 4,5* | 5,1* | 5,4 |  | 5,9 | 6,4 |

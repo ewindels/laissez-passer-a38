@@ -848,17 +848,13 @@ ACTION n° 07 : Réseau diplomatique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France et des Français.
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France et des Français. |
-| INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes
 
 <!-- tableau id=p032-t262 pages=32 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.Volume de connexions au site de France Diplomatie | Nombre | 18 453 359 | 16 773 194 | 25 000 000 | N.C. | 17 341 206 | 32 000 000 |
@@ -3776,17 +3772,13 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Relever les défis de la mondialisation.
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Relever les défis de la mondialisation. |
-| INDICATEUR 1.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produite par les services scientifiques. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produite par les services scientifiques.
 
 <!-- tableau id=p108-t274 pages=108 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produite par les services scientifiques | Nombre | 4 812 991 | 4 812 991 | 5 500 000 | 5 900 000 | 6 135 220 | 6 000 000 |
@@ -5982,17 +5974,13 @@ ACTION n° 03 : Instruction des demandes de visa
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t127 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p172-t262 pages=172 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Passeports (réseau) | Jour | 21 | 17,5 | 15 | 18 | 11 | 14 |

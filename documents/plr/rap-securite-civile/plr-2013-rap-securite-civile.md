@@ -455,10 +455,7 @@ Mode de calcul : Le taux d’activités opérationnelles se calcule en divisant 
 
 L’objectif est atteint lorsque la valeur de l’indicateur oscille entre 65 % et 75 %. Cet intervalle correspond à un optimum dans l’équilibre du temps consacré entre la préparation opérationnelle, l’astreinte et l’engagement opérationnel. Il reflète également la répartition entre la mission base (29 %) et la mission projection (71 %). La « mission base » correspond aux effectifs nécessaires pour faire fonctionner le régiment, permettant la réalisation de la « mission projection » regroupant le personnel pouvant être engagé en opérations.
 
-<!-- tableau id=p019-t590 pages=19 -->
-| INDICATEUR 2.2 : Taux d’engagement opérationnel des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Taux d’engagement opérationnel des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
 <!-- tableau id=p019-t627 pages=19 -->
 (du point de vue de l’usager)
@@ -574,12 +571,7 @@ L'analyse des données relatives aux stocks sur la période du 1er janvier au 31
 
 ### OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
 
-<!-- tableau id=p023-t190 pages=23 -->
-OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
-
-| INDICATEUR 5.1 : Interventions sur objets suspects hors délais (Improvised explosive devices disposal ou IEDD) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Interventions sur objets suspects hors délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p023-t227 pages=23 -->
 (du point de vue de l’usager)

@@ -1364,17 +1364,13 @@ ACTION n° 11 : Soutien au réseau des directions régionales de l’industrie, 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises |
-| INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par OSEO-Garantie et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par OSEO-Garantie et celui des entreprises comparables
 
 <!-- tableau id=p043-t274 pages=43 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par OSEO-Garantie et le taux de croissance de la valeur ajoutée des entreprises comparables | points | \+59 | \+64,3 | \+35 | \+50 | \+80,6 | > 35 |
@@ -4387,17 +4383,13 @@ ACTION n° 04 : Soutien du programme tourisme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers |
-| INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat
 
 <!-- tableau id=p126-t286 pages=126 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du partenariat dans le financement de Maison de la France | % | 52,9 | 55,3 | 56 | 56 | 56,7 | 60 |
@@ -5768,26 +5760,19 @@ ACTION n° 09 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t127 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi |
-| INDICATEUR 1.1 : Part des mesures administratives dans le total des suites données aux contrôles |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des mesures administratives dans le total des suites données aux contrôles
 
 <!-- tableau id=p168-t274 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des mesures administratives dans le total des suites données aux contrôles. | % | 4,5 | 7,0 | 7,5 | 7,5 | 8,1 | 7,5 |
 <!-- /tableau -->
 
-<!-- tableau id=p168-t355 pages=168 -->
-| INDICATEUR 1.2 : Taux de suite opérationnelle des indices transmis par les directions départementales de la concurrence et de la répression des fraudes aux services spécialisés (BIEC). |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux de suite opérationnelle des indices transmis par les directions départementales de la concurrence et de la répression des fraudes aux services spécialisés (BIEC).
 
 <!-- tableau id=p168-t397 pages=168 -->
 (du point de vue du citoyen)

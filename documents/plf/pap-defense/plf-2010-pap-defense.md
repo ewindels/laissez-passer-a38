@@ -803,10 +803,7 @@ Seule l’application des mesures de protection fait donc l’objet d’un objec
 <!-- p. 37 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 37 -->
 
-<!-- tableau id=p037-t124 pages=37 -->
-| INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (DGSE) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (DGSE)
 
 <!-- tableau id=p037-t160 pages=37 -->
 (du point de vue du citoyen)
@@ -4066,13 +4063,11 @@ La protection des citoyens et du territoire est la fonction première des forces
 <!-- p. 121 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 121 -->
 
-<!-- tableau id=p121-t127 pages=121 -->
-| INDICATEUR 3.1 : Taux de satisfaction des contrats opérationnels de protection du territoire |
-| --- |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Taux de satisfaction des contrats opérationnels de protection du territoire
 
 <!-- tableau id=p121-t148 pages=121 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de réalisation des contrats (alertes) pour l’armée de terre | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -13617,10 +13612,7 @@ Précisions méthodologiques
 
 Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications sur la construction de l'indicateur : Montant cumulé des intérêts moratoires versés sur l’année considérée au titre des dépenses pour l’équipement des forces (hors transferts CEA) par les ordonnateurs DGA. NB : La valeur du sous-indicateur dépend du niveau de paiement autorisé. Source des données : Ce sous-indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Sous-indicateur 2.1.2 : Montants des intérêts moratoires versés/montant des paiements. Explications sur la construction de l'indicateur : Montant cumulé des intérêts moratoires versés sur l’année considérée au titre des dépenses pour l’équipement des forces (hors transferts CEA) par les ordonnateurs DGA rapporté au montant des paiements effectués. NB : La valeur du sous-indicateur dépend du niveau de paiement autorisé. Source des données : Ce sous-indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces".
 
-<!-- tableau id=p374-t540 pages=374 -->
-| INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
 (du point de vue du contribuable)
 

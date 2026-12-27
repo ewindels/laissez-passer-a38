@@ -849,17 +849,13 @@ Les échanges ont eu pour objectif, tout au long de l’année 2020, de définir
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t128 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Rendre une justice de qualité
 
-|  |
-| --- |
-| OBJECTIF 1 – Rendre une justice de qualité |
-| INDICATEUR    mission 1.1 – Délai moyen de traitement des procédures civiles, hors procédures courtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p029-t274 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | mois | 15,5 | 16,7 | 15,5 | 16,8 | 17,9 | 15,5 |
@@ -4112,17 +4108,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p111-t128 pages=111 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser la réinsertion
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser la réinsertion |
-| INDICATEUR    mission 1.1 – Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'une mesure sous écrou de DDSE, PE ou SL |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'une mesure sous écrou de DDSE, PE ou SL
 
 <!-- tableau id=p111-t286 pages=111 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’une mesure sous écrou de DDSE, PE ou SL | % | 21,5 | 21,8 | 26 | 22 | 23.3 | 26 |
@@ -6790,17 +6782,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p175-t128 pages=175 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives
 
-|  |
-| --- |
-| OBJECTIF 1 – Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives |
-| INDICATEUR 1.1 – Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p175-t290 pages=175 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de milieu ouvert (hors MJIE) tous fondements juridiques confondus | jours | 15,7 | 18,5 | 10 | 21,0 | 20,6 | <9 |
@@ -8433,17 +8421,13 @@ Après une augmentation de 1 M€ entre 2018 et 2019, les subventions versées 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p217-t128 pages=217 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès de tous au droit et à la justice
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès de tous au droit et à la justice |
-| INDICATEUR 1.1 – Délai de traitement des demandes d'aide juridictionnelle |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai de traitement des demandes d'aide juridictionnelle
 
 <!-- tableau id=p217-t274 pages=217 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des demandes d’aide juridictionnelle | jours | 37,5 | 41,1 | 36 | 50,8 | 52,5 | < 37 |
@@ -9866,17 +9850,13 @@ Au global, les dépenses de l’action sociale ministérielle s’élèvent à 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p253-t128 pages=253 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la qualité et l'efficience des fonctions de soutien
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la qualité et l'efficience des fonctions de soutien |
-| INDICATEUR 1.1 – Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p253-t274 pages=253 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart budgétaire agrégé (immobilier judiciaire) | % | 3,87 | 8,2 | 12,49 | 6,21 | 6,59 | 12,49 |
@@ -12859,17 +12839,13 @@ Le plafond d’emplois autorisé en loi de finances s’élevait à 22 équivale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p325-t128 pages=325 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à la continuité du fonctionnement de l'institution judiciaire
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à la continuité du fonctionnement de l'institution judiciaire |
-| INDICATEUR 1.1 – Délai utile d'examen des propositions de nomination du garde des Sceaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p325-t274 pages=325 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Propositions CSM siège | jours | 23 | 30 | 45 | 30 | 36 | 45 |

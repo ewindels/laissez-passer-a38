@@ -566,17 +566,13 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 : Ecart entre le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année et le taux de croissance de l’emploi salarié outre-mer au titre de la même année |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Ecart entre le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année et le taux de croissance de l’emploi salarié outre-mer au titre de la même année
 
 <!-- tableau id=p024-t286 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année et le taux de croissance de l’emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,43 | -0,23 | 0,25 | 0,15 | 0,41 | 0,55 |
@@ -1886,17 +1882,13 @@ ACTION n° 07 : Insertion économique et coopération régionales
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
 
 <!-- tableau id=p068-t274 pages=68 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | % | _ | _ | 10 | _ | _ | 20 |

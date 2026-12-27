@@ -475,14 +475,9 @@ ACTION n° 02 : Aménagement des quartiers participant à la rénovation urbaine
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Renforcer l’attractivité du logement en zone urbaine sensible (ZUS) (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’attractivité du logement en zone urbaine sensible (ZUS) (du point de vue du citoyen) |
-| INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions |
-<!-- /tableau -->
+## INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p023-t274 pages=23 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2011 Cible PAP 2006 |
@@ -1360,14 +1355,9 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p054-t127 pages=54 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des secteurs prioritaires les plus fragiles en soutenant leur développement économique et la création d’emploi en leur sein (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des secteurs prioritaires les plus fragiles en soutenant leur développement économique et la création d’emploi en leur sein (du point de vue du citoyen) |
-| INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (nombre d’établissements pour 1 000 habitants) et celle constatée dans les unités urbaines correspondantes |
-<!-- /tableau -->
+## INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (nombre d’établissements pour 1 000 habitants) et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p054-t298 pages=54 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2301,12 +2291,7 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 
 ## OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement (du point de vue du contribuable)
 
-<!-- tableau id=p091-t244 pages=91 -->
-OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement (du point de vue du contribuable)
-
-| INDICATEUR 1.1 : taux d’effort brut moyen et taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : taux d’effort brut moyen et taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants
 
 <!-- tableau id=p091-t286 pages=91 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -2360,12 +2345,11 @@ Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans l
 
 - des réserves sur la fiabilité technique résultant de la méthode de calcul : les données étant calculées à partir des échantillons de bénéficiaires fournis par la Caisse nationale des allocations familiales (CNAF) et la Caisse centrale de la mutualité sociale agricole (CCMSA), des risques existent en matière de fiabilité de la représentativité de chaque catégorie. L’échantillon risque, en effet, de sous représenter ou de sur représenter le poids des différentes catégories. C’est pour l’ensemble de ces raisons que cet indicateur est devenu un élément de contexte à partir du PAP 2007. Les valeurs 2006 dépendent de l’échantillon des bénéficiaires 2006 non disponibles à ce jour. Cet indicateur, même s’il n’a pas été abandonné principalement pour cette raison, comporte bien des difficultés de calcul. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p092-t221 pages=92 -->
-|  |
-| --- |
-| Concernant l’indicateur 1-1, les légers écarts entre la prévision 2006 et la réalisation 2006 proviennent du changement de la date d'actualisation des barèmes des aides, initialement prévue au 1er juillet 2006 et finalement intervenue le 1er janvier 2007, afin de faire coïncider la période de revalorisation avec l'exercice budgétaire. OBJECTIF n° 2 : Favoriser l’insertion par le logement des personnes en grande difficulté (du point de vue du citoyen) |
-| INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision d’expulsion |
-<!-- /tableau -->
+Concernant l’indicateur 1-1, les légers écarts entre la prévision 2006 et la réalisation 2006 proviennent du changement de la date d'actualisation des barèmes des aides, initialement prévue au 1er juillet 2006 et finalement intervenue le 1er janvier 2007, afin de faire coïncider la période de revalorisation avec l'exercice budgétaire.
+
+## OBJECTIF n° 2 : Favoriser l’insertion par le logement des personnes en grande difficulté (du point de vue du citoyen)
+
+## INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision d’expulsion
 
 <!-- tableau id=p092-t383 pages=92 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -3176,14 +3160,9 @@ ACTION n° 05 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p121-t127 pages=121 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues (du point de vue du contribuable) |
-| INDICATEUR 1.1 : pourcentage des demandeurs de logement social dont l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |
-<!-- /tableau -->
+## INDICATEUR 1.1 : pourcentage des demandeurs de logement social dont l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p121-t286 pages=121 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

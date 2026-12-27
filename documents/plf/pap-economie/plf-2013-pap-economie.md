@@ -3897,10 +3897,7 @@ Les données économiques globales issues de la comptabilité nationale et les i
 
 - Indices économiques conjoncturels : le règlement de la Commission européenne sur les statistiques de court terme (STS) vise à harmoniser la production de ces indicateurs et à réduire leur délai de mise à disposition. Il définit le calendrier de livraison des indicateurs à Eurostat. L'objectif est de stabiliser de façon durable la ponctualité de l'INSEE. La cible de l'indicateur concernant la diffusion des comptes trimestriels et celle concernant la diffusion des indices économiques conjoncturels sont abaissées à 0 jour, l’objectif étant une diffusion de l’ensemble de ces données pérennisée sans aucun retard. Ces valeurs correspondent aux nombres de jours de retard cumulés entre les dates de diffusion effectives et les dates définies dans les engagements européens. Chaque année, 60 transmissions d’indicateurs sont effectuées vers Eurostat. De multiples incidents sont susceptibles d’impacter les délais de transmission, qu’ils soient relatifs à l’application informatique, à la chaîne de calcul des indices, à la disponibilité des serveurs ou à de possibles erreurs matérielles. La cible fixée pour 2013 se base sur la réalisation de 2011, en visant à reproduire ce même bon résultat de façon pérenne.
 
-<!-- tableau id=p117-t550 pages=117 -->
-| INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p117-t591 pages=117 -->
 (du point de vue du citoyen)

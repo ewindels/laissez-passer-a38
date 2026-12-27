@@ -3702,12 +3702,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
 
-<!-- tableau id=p101-t244 pages=101 -->
-OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
-
-| INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p101-t280 pages=101 -->
 (du point de vue du citoyen)
@@ -3731,10 +3726,7 @@ A ce stade de l’exercice, l’indicateur ne peut donc être renseigné uniquem
 
 Les indicateurs renseignés pour 2012 sont donc encore provisoires et pourront être éventuellement corrigés lors de la publication des chiffres définitifs et intégrés dans le projet annuel de performances pour 2014.
 
-<!-- tableau id=p101-t543 pages=101 -->
-| INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p101-t580 pages=101 -->
 (du point de vue du citoyen)
@@ -3801,10 +3793,7 @@ A la date d’élaboration de ce document, les informations du mois de décembre
 <!-- p. 103 -->
 <!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et circulation routières 103 -->
 
-<!-- tableau id=p103-t124 pages=103 -->
-| INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
 <!-- tableau id=p103-t160 pages=103 -->
 (du point de vue du contribuable)
@@ -7877,10 +7866,7 @@ Cette progression particulièrement favorable est, contrairement aux années ant
 
 Ainsi, les projections pour 2012 initialement estimées sur la base de l’évolution pourtant déjà favorable de +18 % constatée entre 2010 et 2011 avaient conduit à un résultat prévisionnel de 8,6 logements créés pour 1 000 habitants. Ce chiffre est notablement dépassé avec 9,2 logements pour 1 000 habitants.
 
-<!-- tableau id=p212-t636 pages=212 -->
-| OBJECTIF n° 2 : Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 2 : Assurer aux usagers et aux collectivités locales, un service de qualité en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
 
 ### INDICATEUR 2.1 : Qualité du travail des services de l’Etat dans la mise en oeuvre du droit des sols
 
@@ -12364,12 +12350,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et réduire l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement
 
-<!-- tableau id=p330-t244 pages=330 -->
-OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et réduire l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement
-
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
 (du point de vue du contribuable)
 

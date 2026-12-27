@@ -466,17 +466,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR 1.1 Taux de réalisation des objectifs de création d'emplois effectivement créés par les bénéficiaires de la PAT |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de réalisation des objectifs de création d'emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p023-t320 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des objectifs de création d'emplois effectivement créés par les bénéficiaires de la PAT | % | 69 | 69 | 58 | S.O | 64 | >=70 |
@@ -549,16 +545,11 @@ Le dernier indicateur, relatif à l’AFII, vise à mesurer la valeur ajoutée d
 
 ### OBJECTIF N° 2 Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p025-t494 pages=25 -->
-OBJECTIF N° 2 Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p025-t586 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) | % | 39 | 70 | 80 | 72 | 75 | 90 |
@@ -620,16 +611,11 @@ S’agissant de l'indicateur 2.3, le nombre d’emplois liés aux PER a continu�
 
 ### OBJECTIF N° 3 Concevoir et piloter l'action publique en matière d'aménagement du territoire
 
-<!-- tableau id=p027-t446 pages=27 -->
-OBJECTIF N° 3 Concevoir et piloter l'action publique en matière d'aménagement du territoire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l'observatoire des territoires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l'observatoire des territoires
 
 <!-- tableau id=p027-t538 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l'observatoire des territoires. | nombre | 246 388 | 249 016 | 250 000 | S.O | 240 056 | 300 000 |
@@ -2256,17 +2242,13 @@ Le programme des interventions territoriales de l’État (PITE) est composé de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne
 
-|  |
-| --- |
-| OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne |
-| INDICATEUR 1.1 Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates
 
 <!-- tableau id=p072-t308 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates | % | 3,3 % | 6,5 % | 4 % | so | 3,3 % | 3 % |
@@ -2330,16 +2312,11 @@ Cet indicateur s’attache spécifiquement à rendre compte de la mise en œuvre
 
 ### OBJECTIF N° 2 Assurer une remise à niveau des équipements structurants de la Corse
 
-<!-- tableau id=p074-t138 pages=74 -->
-OBJECTIF N° 2 Assurer une remise à niveau des équipements structurants de la Corse
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de stations d'épuration aux normes en équivalent habitants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage de stations d'épuration aux normes en équivalent habitants
 
 <!-- tableau id=p074-t220 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de stations d'épuration aux normes en équivalent habitants | % | 48 % | 74 % | 57 % | 90 % | 91,6 % | 65 % |
@@ -2370,16 +2347,11 @@ Le suivi de la performance du programme exceptionnel d’investissements (PEI) e
 
 ### OBJECTIF N° 3 Préserver la biodiversité, les habitats et le caractère de zone humide du Marais Poitevin
 
-<!-- tableau id=p075-t138 pages=75 -->
-OBJECTIF N° 3 Préserver la biodiversité, les habitats et le caractère de zone humide du Marais Poitevin
-
-|  |
-| --- |
-| INDICATEUR 3.1 Surface des prairies dans la zone du marais poitevin |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Surface des prairies dans la zone du marais poitevin
 
 <!-- tableau id=p075-t220 pages=75 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface des prairies dans la zone du marais poitevin | ha | 35 645 | 35 410 | 36 000 | so | 35 052 | 36 500 |
@@ -2413,16 +2385,11 @@ L’indicateur « Protection des prairies par le biais d’une contractualisatio
 
 ### OBJECTIF N° 4 Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
 
-<!-- tableau id=p076-t540 pages=76 -->
-OBJECTIF N° 4 Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
-
-|  |
-| --- |
-| INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p076-t634 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées végétales | % | 1 % | 0,6 % | 0,5 % | 0,5 % | 0,5 % | 0,4 % |

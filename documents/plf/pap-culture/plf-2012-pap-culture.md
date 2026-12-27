@@ -978,13 +978,11 @@ Le ministère de la culture et de la communication a notamment pour mission d'as
 <!-- p. 39 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 39 -->
 
-<!-- tableau id=p039-t127 pages=39 -->
-| INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation |
-| --- |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p039-t148 pages=39 -->
+(du point de vue du citoyen)
+
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | % | Chiffres disponibles non significatifs | 33 | 60 | 45 | 60 |

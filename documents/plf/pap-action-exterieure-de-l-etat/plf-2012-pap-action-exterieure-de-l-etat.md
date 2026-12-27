@@ -5962,15 +5962,11 @@ Les volumes en jeu ont justifié la création d’un outil de suivi des coûts. 
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
-<!-- tableau id=p174-t367 pages=174 -->
-INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
-
-| (du point de vue de l’usager) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p174-t385 pages=174 -->
+(du point de vue de l’usager)
+
+indicateur de la mission
+
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | Jour | 11,2 | 11,3 | 11 | <12 | <12 |

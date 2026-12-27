@@ -554,17 +554,13 @@ A l’occasion du 35e festival des Francophonies en Limousin, deux journées de 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p027-t320 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18,87 | 18,31 | >=15 | >=15 | 18.71 | >=15 |
@@ -620,16 +616,11 @@ Le ministère s’est engagé à améliorer la connaissance et la conservation d
 
 ### Accroître l'accès du public au patrimoine national
 
-<!-- tableau id=p029-t463 pages=29 -->
-Accroître l'accès du public au patrimoine national
-
-|  |
-| --- |
-| INDICATEUR 2.1 Accessibilité des collections au public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p029-t544 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musées nationaux : taux d’ouverture des salles | % | 92,11 | 90,17 | >95 |  | 91.78 | >95 |
@@ -703,16 +694,11 @@ Au-delà d’une politique d’élargissement de l’accès des institutions aux
 
 ### Elargir les sources d'enrichissement des patrimoines publics
 
-<!-- tableau id=p034-t139 pages=34 -->
-Elargir les sources d'enrichissement des patrimoines publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p034-t232 pages=34 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des crédits des partenaires sur travaux MH / Montant des subventions versées par l'État | ratio | 2,2 | 2,4 | >2 | >2 | 2 | >2 |
@@ -5763,17 +5749,13 @@ Le décret instaurant le conseil national des professions des arts visuels a ét
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF N° 1 Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p149-t308 pages=149 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d'aides à la création par l'État | % | 56 | 60 | >48 |  | 54 | >50 |
@@ -5824,16 +5806,11 @@ Le taux de création des trois dernières saisons des institutions dites de rép
 
 ### Donner des bases économiques et professionnelles solides à la création
 
-<!-- tableau id=p150-t494 pages=150 -->
-Donner des bases économiques et professionnelles solides à la création
-
-|  |
-| --- |
-| INDICATEUR 2.1 Équilibre financier des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p150-t575 pages=150 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonctions supports au budget | % | 68,7 | 69 | <68 | <60 | 56 | <67,5 |
@@ -5891,16 +5868,11 @@ Dans le secteur des arts visuels, le ministère fixe au Centre National des Arts
 
 ### Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
-<!-- tableau id=p152-t152 pages=152 -->
-Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Fréquentation des lieux subventionnés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p152-t233 pages=152 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 959 501 | 5 707 680 | 5 900 000 | 5 850 000 | 5461849 | 6 000 000 |
@@ -5959,16 +5931,11 @@ Quant à la part du public jeune dans le spectacle vivant, elle progresse de 1,5
 
 ### Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
 
-<!-- tableau id=p153-t628 pages=153 -->
-Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
-
-|  |
-| --- |
-| INDICATEUR 4.1 Effort de diffusion territoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p153-t709 pages=153 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectacle vivant : taux de représentations hors ville siège des structures de production et de diffusion subventionnées | % | 37 | 36 | >37 | >37 | 38 | >39 |
@@ -9305,17 +9272,13 @@ Le ministère de la Culture a poursuivi en 2018 son soutien en faveur de l’emp
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p238-t127 pages=238 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p238-t308 pages=238 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 83,21 | 88,43 | 82 | 89 | 87 | 83 |
@@ -9343,16 +9306,11 @@ L’enquête d’insertion a été mise en place en 2008 et renouvelée annuelle
 
 ### Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
-<!-- tableau id=p239-t409 pages=239 -->
-Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p239-t490 pages=239 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des enfants et des jeunes en âge scolaire ayant bénéficié d’une action éducative d'une structure subventionnée par le ministère de la Culture | % | 45,17 | 52,73 | 80 | 80 | 70 | 100 |
@@ -9423,16 +9381,11 @@ Enfin, dans le cadre d’un pacte républicain, le ministère a renforcé le sou
 
 ### Optimiser l'utilisation des crédits dédiés aux fonctions soutien
 
-<!-- tableau id=p242-t152 pages=242 -->
-Optimiser l'utilisation des crédits dédiés aux fonctions soutien
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p242-t233 pages=242 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût des fonctions soutien par ETP (hors charges immobilières) | K€ | 9,2 | 8,2 | <9 | 8 | 8.7 | 9 |

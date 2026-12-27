@@ -363,17 +363,13 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t128 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Renforcement des réseaux basse tension
 
-|  |
-| --- |
-| OBJECTIF 1 Renforcement des réseaux basse tension |
-| INDICATEUR 1.1 Coût moyen du km de fil |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen du km de fil
 
 <!-- tableau id=p017-t272 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen du km de câble souterrain posé | € | 87 133 | 89681 | 95000 |  | 90440 | 94000 |
@@ -1075,17 +1071,13 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t128 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer à l'électrification des sites isolés dans les zones non desservies par les réseaux d'électricité
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer à l'électrification des sites isolés dans les zones non desservies par les réseaux d'électricité |
-| INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole
 
 <!-- tableau id=p035-t284 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sites isolés en métropole ayant bénéficié d'une desserte en électricité par le biais d'un financement du CAS Facé | Nb | 14 | 8 | 20 |  | 7 | 20 |

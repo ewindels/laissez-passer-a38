@@ -5240,10 +5240,7 @@ Les politiques des publics sont gérées par les programmes Patrimoines et Créa
 <!-- p. 180 -->
 <!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-<!-- tableau id=p180-t309 pages=180 -->
-| INDICATEUR 3.1 : Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public.
 
 <!-- tableau id=p180-t351 pages=180 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

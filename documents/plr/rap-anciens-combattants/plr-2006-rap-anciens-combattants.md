@@ -526,14 +526,11 @@ ACTION n° 04 : Communication
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé (du point de vue du citoyen, de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé (du point de vue du citoyen, de l’usager et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Journée d’appel de préparation à la défense. INDICATEUR 1.1 : Taux d’une classe d’âge ayant effectué la JAPD |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Journée d’appel de préparation à la défense.
+
+### INDICATEUR 1.1 : Taux d’une classe d’âge ayant effectué la JAPD
 
 <!-- tableau id=p022-t284 pages=22 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2444,14 +2441,11 @@ ACTION n° 05 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p076-t127 pages=76 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles (du point de vue de l’usager et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Administration de  la dette viagère. INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Administration de  la dette viagère.
+
+### INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 <!-- tableau id=p076-t284 pages=76 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

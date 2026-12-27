@@ -680,17 +680,15 @@ L'évolution du système d'information budgétaire et comptable en 2006 et celle
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données |
-| Cet objectif vise à mesurer la performance de la DJO en phase de production amont. Les leviers d'action reposent sur les mesures destinées à promouvoir la saisie à la source, parmi lesquelles la politique tarifaire (tarif dégressif selon support de transmission) et le développement de partenariats (concentrateurs, préfectures, SOLON...). INDICATEUR 1.1 : Taux moyen de saisie à la source |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+Cet objectif vise à mesurer la performance de la DJO en phase de production amont. Les leviers d'action reposent sur les mesures destinées à promouvoir la saisie à la source, parmi lesquelles la politique tarifaire (tarif dégressif selon support de transmission) et le développement de partenariats (concentrateurs, préfectures, SOLON...).
+
+## INDICATEUR 1.1 : Taux moyen de saisie à la source
 
 <!-- tableau id=p030-t325 pages=30 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux moyen de saisie à la source | % | 58,2 | 66,66 | 80 | 80 | 95 | 95 |

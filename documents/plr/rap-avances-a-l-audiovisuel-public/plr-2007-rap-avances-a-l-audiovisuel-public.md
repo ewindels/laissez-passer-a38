@@ -495,17 +495,13 @@ ACTION n° 01 : France Télévisions
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée |
-| INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total
 
 <!-- tableau id=p023-t262 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Télévisions | % | n.d. | n.d. | ≥ 100 | indicateur modifié | n.d. | ≥ 100 |
@@ -979,17 +975,13 @@ ACTION n° 01 : ARTE-France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée |
-| INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total
 
 <!-- tableau id=p043-t262 pages=43 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARTE France | % | 88 | 100 | ≥ 100 | indicateur modifié | > 100 | ≥ 100 |
@@ -1009,10 +1001,7 @@ Précisions méthodologiques : taux de progression du budget d’approvisionneme
 
 Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé la chaîne pendant au moins quinze minutes non consécutives dans la semaine. Source des données : ARTE France (à partir des données de Médiamétrie).
 
-<!-- tableau id=p043-t622 pages=43 -->
-| INDICATEUR 1.3 : Part des programmes d’ARTE France adaptés au public sourd et malentendant hors publicité et habillage antenne |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Part des programmes d’ARTE France adaptés au public sourd et malentendant hors publicité et habillage antenne
 
 <!-- tableau id=p043-t664 pages=43 -->
 (du point de vue du citoyen)
@@ -1397,17 +1386,13 @@ ACTION n° 01 : Radio France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée |
-| INDICATEUR 1.1 : Audience cumulée en jour moyen du lundi au vendredi, concernant les antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Audience cumulée en jour moyen du lundi au vendredi, concernant les antennes de Radio France
 
 <!-- tableau id=p062-t274 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radio France | % | 26,5 | 24,4 | stabilité | > 24,4 | 26,3 | stabilité |
@@ -1474,12 +1459,7 @@ Le Mouv’, qui cible un public jeune adepte des titres musicaux anglo-saxons, a
 
 #### OBJECTIF n° 2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes
 
-<!-- tableau id=p064-t206 pages=64 -->
-OBJECTIF n° 2 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes
-
-| INDICATEUR 2.1 : Volume d’heures produites et diffusées par Radio France, rapporté au total des effectifs permanents |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Volume d’heures produites et diffusées par Radio France, rapporté au total des effectifs permanents
 
 <!-- tableau id=p064-t249 pages=64 -->
 (du point de vue du contribuable)
@@ -1910,17 +1890,13 @@ ACTION n° 01 : Radio France Internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p081-t127 pages=81 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée |
-| INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI)
 
 <!-- tableau id=p081-t262 pages=81 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI) | Million | 23,3 | 24 | 42 | 25,2 | 31,9 | augmentation |
@@ -2256,17 +2232,13 @@ ACTION n° 01 : Institut national de l’audiovisuel
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p095-t127 pages=95 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p095-t262 pages=95 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2015 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 29 | 37 | 41 | 41 | 45 | 100 |

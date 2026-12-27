@@ -328,10 +328,7 @@ En application des codes de la défense et de la sécurité intérieure, les pr�
 
 - l’autre mesurant le taux d’activation des centres opérationnels départementaux des préfectures. Cet indicateur mesure le taux de préfectures ayant activé leur centre opérationnel départemental au moins 12 jours dans l’année, soit un jour par mois en moyenne. La loi de modernisation de la sécurité civile du 13 août 2004, complétée par le décret 2005-1157 du 13 septembre 2005 relatif au plan ORSEC, a institué une structure opérationnelle fixe dans la chaîne de commandement départementale appelée centre opérationnel départemental (COD), complétée le cas échéant par un ou plusieurs postes de commandement opérationnel de préparation aux crises de toutes natures. Ainsi, il est possible de mesurer la préparation aux crises au regard de l’effectivité des plans particuliers d’intervention qui sont établis, en vue de la protection des populations, des biens et de l’environnement, pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe. De même, l’entraînement effectif des équipes est mesuré et garanti pour tous types de crises. La visibilité et l’efficacité des acteurs de l’État au sein de la communauté des acteurs de gestion de crises, notamment les collectivités locales et les grands opérateurs de services publics, est ainsi assurée.
 
-<!-- tableau id=p017-t308 pages=17 -->
-| INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p017-t348 pages=17 -->
 (du point de vue du citoyen)
@@ -351,10 +348,7 @@ Explication des valeurs cibles : la valeur cible a été fixée au regard de la 
 
 Commentaires : L'adoption d'un PCS est formalisée par un arrêté du maire. Le taux d'élaboration dépend néanmoins très souvent de l'accompagnement proposé par les services préfectoraux qui sensibilisent les maires à l'adoption du PCS, apportent un appui méthodologique et veillent à la cohérence du plan avec le dispositif ORSEC départemental.
 
-<!-- tableau id=p017-t563 pages=17 -->
-| INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p017-t604 pages=17 -->
 (du point de vue du citoyen)

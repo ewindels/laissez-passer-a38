@@ -7221,16 +7221,11 @@ Les autres indicateurs existants au PAP 2015 sont reconduits au PAP 2016.
 
 ### OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien
 
-<!-- tableau id=p196-t441 pages=196 -->
-OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien
-
-|  |
-| --- |
-| INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p196-t522 pages=196 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart budgétaire agrégé (immobilier judiciaire) | % | 1,82 | 1,76 |  | 2,23 | 4,07 | 1,95 |

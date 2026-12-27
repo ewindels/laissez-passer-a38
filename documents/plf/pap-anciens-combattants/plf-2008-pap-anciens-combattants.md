@@ -4682,10 +4682,7 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 <!-- p. 137 -->
 <!-- entete-page: PLF 2008 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 158 137 -->
 
-<!-- tableau id=p137-t113 pages=137 -->
-| INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après l’émission de la recommandation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après l’émission de la recommandation
 
 <!-- tableau id=p137-t156 pages=137 -->
 (du point de vue de l’usager)

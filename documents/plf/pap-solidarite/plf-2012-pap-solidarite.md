@@ -1529,10 +1529,7 @@ L’objectif vise à développer la prévention et le repérage des risques auxq
 <!-- p. 60 -->
 <!-- entete-page: 60 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p060-t124 pages=60 -->
-| INDICATEUR 2.1 : Taux d’appels traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les enfants (SNATED) et suites données par les Conseils généraux |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Taux d’appels traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les enfants (SNATED) et suites données par les Conseils généraux
 
 <!-- tableau id=p060-t160 pages=60 -->
 (du point de vue de l’usager)
@@ -3862,10 +3859,7 @@ Précisions méthodologiques
 
 Source des données : ministère des Solidarités et de la Cohésion sociale / Direction générale de la cohésion sociale/ service des droits des femmes et de l’égalité et le ministère de l’Education nationale /DGESCO/ suivi des stratégies et performances académiques. Champ : élèves en classes de terminale dans les séries S et STI Mode de calcul : proportion de filles parmi les inscrits en terminale dans les séries S et STI Concernant les champs part des filles en terminales : L’Education nationale fournit des valeurs uniquement pour l’indicateur général (part des filles en terminales scientifiques et techniques), et non pour les sous-indicateurs (part des filles en terminales S et part des filles en terminales STI°. Les programmes 139 et 141 maintiennent leur cible pour 2013 en ce qui concerne la part globale des filles en terminales scientifiques et technologiques. Pour le programme 137, la cible 2013 est maintenue pour la part des filles en terminales S et la cible STI suit quant à elle la progression continue de ces dernières années. Concernant le champ relatif au nombre de candidatures au PVST : les prévisions et cibles ont été réajustées compte-tenu de la valeur de la réalisation 2010. Une évaluation du dispositif est prévue.
 
-<!-- tableau id=p138-t429 pages=138 -->
-| INDICATEUR 1.2 : Proportion de dispositifs pour l’égalité hommes - femmes mis en place dans le monde de l’entreprise |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Proportion de dispositifs pour l’égalité hommes - femmes mis en place dans le monde de l’entreprise
 
 <!-- tableau id=p138-t465 pages=138 -->
 (du point de vue de l’usager)
@@ -3906,10 +3900,7 @@ Source des données : associations concernées Explication sur la construction d
 <!-- p. 140 -->
 <!-- entete-page: 140 Égalité entre les hommes et les femmes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p140-t124 pages=140 -->
-| INDICATEUR 2.2 : Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres
 
 <!-- tableau id=p140-t160 pages=140 -->
 (du point de vue du contribuable)
@@ -4779,10 +4770,7 @@ Le ratio d’efficience bureautique mesure le coût bureautique moyen par poste.
 
 - d’un coût moyen par catégorie arrondi du RAP N-1. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base du nombre de PC fixes et portables ou, si le nombre de postes est supérieur au nombre d’ETPT, sur la base des ETPT. Le champ de l’indicateur est étendu depuis le PAP 2011 aux dépenses bureautiques des ARS. Source des données : DAFIIS-SDSI.
 
-<!-- tableau id=p168-t339 pages=168 -->
-| INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières)
 
 <!-- tableau id=p168-t375 pages=168 -->
 (du point de vue du contribuable)
@@ -4883,10 +4871,7 @@ La présente législature prendra fin au début de l'année 2012 et une nouvelle
 
 Par voie de conséquence, estimer trois ans à l'avance le dépassement moyen du délai de transposition de directives qui, par définition, ne sont pas encore connues en 2011, est un exercice délicat. L’objectif affiché est néanmoins de respecter le délai de transposition.
 
-<!-- tableau id=p171-t153 pages=171 -->
-| INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p171-t189 pages=171 -->
 (du point de vue du citoyen)

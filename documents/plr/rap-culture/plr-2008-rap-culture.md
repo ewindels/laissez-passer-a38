@@ -926,17 +926,13 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t127 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p036-t262 pages=36 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental : capacité de traitement des demandes de protection d’édifices | % | 20,1 | 18,3 | 40 | Retrait de l’indicateur au PLF 2009 | 15,1 | 50 |
@@ -3541,17 +3537,13 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t127 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création |
-| INDICATEUR 1.1 : Renouvellement des bénéficiaires des commandes, des acquisitions et des aides à la création |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Renouvellement des bénéficiaires des commandes, des acquisitions et des aides à la création
 
 <!-- tableau id=p114-t274 pages=114 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État. | % | 42,80 | 45,40 | >45 | >45 | 48 | > 45 |
@@ -5860,17 +5852,13 @@ ACTION n° 07 : Fonctions de soutien du ministère
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p185-t127 pages=185 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 : Niveau d’insertion professionnelle des diplômés de l’enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Niveau d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
 <!-- tableau id=p185-t262 pages=185 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecoles nationales supérieures d’architecture | % | 73,5 |  | > 75 | 75 | 76,3 | > 75 |
@@ -5961,10 +5949,7 @@ Les établissements ont jusqu’en 2015 pour se mettre en conformité avec la lo
 
 - personnes mal ou non voyantes = 47 monuments (+ 88 % par rapport à 2007) - personnes en fauteuil = 23 monuments (+ 44 % par rapport à 2007) - personnes sourdes = 56 monuments (+ 30 % par rapport à 2007) - personnes déficientes intellectuelles = 47 monuments (+ 38 % par rapport à 2007). Le ministère de la Culture et de la Communication oriente résolument son action en direction des territoires prioritaires, notamment via ses actions d’éducation artistique et culturelle. En effet, l’éducation artistique et culturelle est reconnue en tant que facteur de cohésion sociale et d’affirmation de la diversité culturelle. A ce titre, il est essentiel que des efforts soient poursuivis dans un esprit d’égalité des chances comme de dialogue entre les cultures. En ce qui concerne les efforts vers les zones prioritaires en matière d’éducation artistique et culturelle, les chiffres remontés par les DRAC soulignent les efforts faits dans ce domaine. Il apparaît en effet, que les actions sont proportionnellement plus importantes en direction des zones prioritaires que vers les territoires dans leur ensemble et dépassent donc la prévision faite au PLF 2009. Ce constat doit être nuancé par le fait qu’à ce stade, la totalité des DRAC n’a pas été en mesure de renseigner l’indicateur, 5 d’entre elles ont encore à collecter des informations. Le renseignement par les DRAC restantes pourrait donc faire varier le résultat. Cependant, au vu des chiffres obtenus, la cible reste d’actualité, car il ne s’agit pas non plus de défavoriser les zones non prioritaires. Le ministère poursuit son effort et reste vigilant, dans l’ensemble des régions à ce que des actions spécifiques soient menées en directions des territoires qui en ont le plus besoin.
 
-<!-- tableau id=p190-t461 pages=190 -->
-| OBJECTIF n° 4 : Promouvoir le dialogue interculturel et les échanges culturels au sein de l’espace européen et international |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 4 : Promouvoir le dialogue interculturel et les échanges culturels au sein de l’espace européen et international
 
 ### INDICATEUR 4.1 : Part d’étudiants européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère
 

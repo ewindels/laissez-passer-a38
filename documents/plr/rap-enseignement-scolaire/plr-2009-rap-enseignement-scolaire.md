@@ -795,17 +795,13 @@ ACTION n° 07 : Personnels en situations diverses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p032-t286 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | en français | % | 85,2 (± 2,2) | 87,4 (± 1,8) | 88 | 88 | 88,3 (± 2) | 92 |
@@ -816,10 +812,7 @@ Commentaires techniques
 
 Source des données : MEN-DEPP Champ : Enseignement public, France métro + DOM. Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des CM2 des écoles publiques Il présente, pour le français comme pour les mathématiques, le pourcentage d’élèves atteignant le seuil retenu de compétences dans l'échantillon. Il est construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves ; il doit donc être assorti d’intervalles de confiance. Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de 95%), il faut tenir compte d’une marge d’incertitude pour interpréter les éventuelles évolutions de l’indicateur.
 
-<!-- tableau id=p032-t482 pages=32 -->
-| INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CE1 les trois compétences du palier 1 du socle commun |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CE1 les trois compétences du palier 1 du socle commun
 
 <!-- tableau id=p032-t524 pages=32 -->
 (du point de vue du citoyen)
@@ -995,10 +988,7 @@ Source des données : MEN - DEPP Champ : Enseignement public, France métropolit
 <!-- p. 37 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 37 -->
 
-<!-- tableau id=p037-t124 pages=37 -->
-| INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
 <!-- tableau id=p037-t166 pages=37 -->
 (du point de vue du citoyen)
@@ -1016,10 +1006,7 @@ Commentaires techniques
 
 Source des données : MEN-DGESCO Champ : Enseignement public, France métropolitaine + DOM Mode de calcul Cet indicateur vise à rendre compte de l’effort de compensation fait en direction des élèves des écoles des réseaux « ambition réussite », d’une part, et des réseaux « de réussite scolaire », d’autre part, afin que ceux-ci bénéficient de conditions d’enseignement améliorées. En 2009-2010 les écarts sont calculés par les inspecteurs d'académie et remontés à la DGESCO sur le site web de la DEPP. A partir de la rentrée 2010, les données seront extraites d'une application informatisée dans les inspections d’académie sur la Base élèves 1er degré.
 
-<!-- tableau id=p037-t422 pages=37 -->
-| INDICATEUR 2.6 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du premier degré |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.6 : Evolution de la scolarisation et de la réussite scolaire des élèves handicapés du premier degré
 
 <!-- tableau id=p037-t465 pages=37 -->
 (du point de vue du citoyen)
@@ -2686,17 +2673,13 @@ ACTION n° 13 : Personnels en situations diverses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t127 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 : Taux d’accès au baccalauréat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
 <!-- tableau id=p084-t274 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | % | 64 | 63,6 | 64,5 | 64,2 | 65,6 | 66 |
@@ -2728,10 +2711,7 @@ Commentaires techniques
 
 \1. Sources des données : MEN - DEPP. Champ : Enseignements public et privé, France métro + DOM. Cet indicateur est destiné à vérifier, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Il présente donc la proportion de bacheliers dans une génération de personnes qui présenteraient  à chaque âge les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon le baccalauréat pour tenir compte de parcours scolaires différents. On somme ensuite, pour chaque PCS, le taux d'accès aux bacs généraux. Les origines sociales sont définies à partir de la nomenclature des PCS (Professions et catégories sociales) de l’INSEE ; la catégorie « Défavorisée » correspond principalement aux ouvriers, retraités ouvriers et employés, chômeurs n'ayant jamais travaillé, personnes sans activité professionnelle et PCS inconnu. Cet indicateur conjoncturel mesure le taux d'accès d'une population théorique. Il ne s'agit pas du taux d'accès d’une réelle génération qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès réel d'une génération. En l'absence de bases de données par PCS, sont utilisées les données sur les élèves en 6ème sept ans auparavant. Les répartitions par PCS des différentes populations sont donc estimées par la répartition en 6ème. Il existe donc un biais si la structure des professions des parents évolue entre les classes de 6ème et de terminale. Commentaires. Valeur 2009 : les taux d'accès au baccalauréat sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or ces données, diffusées par l'Insee, font souvent l'objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement Permanent de la Population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Jusqu'à présent, les données utilisées étaient fondées sur le recensement de 1999, l'état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour la valeur 2009, sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). En conséquence, le dénominateur des taux d'accès tend à augmenter, ce qui fait diminuer le taux d'accès lui-même. 2. Sources des données : MEN - DEPP. Champ : Enseignements public et privé, France métro + DOM. Il s’agit du rapport entre le nombre d’enfants de familles appartenant aux PCS défavorisées bacheliers * 100 et le nombre total de bacheliers. 3. Sources des données : MEN - DEPP. Champ : Enseignements public, France métro + DOM. Il s’agit du rapport entre le nombre d’enfants de familles appartenant aux PCS défavorisées en CPGE * 100 et le nombre total d’élèves de CPGE CPGE : classes préparatoires aux grandes écoles.
 
-<!-- tableau id=p085-t570 pages=85 -->
-| INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
 <!-- tableau id=p085-t612 pages=85 -->
 (du point de vue du citoyen)
@@ -2846,10 +2826,7 @@ Commentaires techniques
 
 - Source : MEN-DEPP - Champ : Enseignement public et privé sauf pour les compétences 2 et 4 portant sur le public uniquement, France métropolitaine + DOM. Les indicateurs portant sur la compétence 2 (pratique d’une langue vivante étrangère) et la compétence 4 (B2i collège) ont été renseignés à partir de remontées des résultats obtenus au diplôme national du brevet par les élèves des collèges publics lors de la session 2009. Ces données correspondent donc aux résultats de l’année scolaire 2008-2009. Les indicateurs portant sur les cinq autres compétences ont été évalués par une enquête réalisée par la DEPP en juin 2009 ; ils correspondent à l’année scolaire 2008-2009. Ils sont établis annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des classes de 3ème des collèges publics.
 
-<!-- tableau id=p087-t448 pages=87 -->
-| INDICATEUR 1.7 : Proportion des jeunes de 15 ans dont le niveau de lecture (niveau 1) est inférieur ou égal à 1 aux tests de PISA |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.7 : Proportion des jeunes de 15 ans dont le niveau de lecture (niveau 1) est inférieur ou égal à 1 aux tests de PISA
 
 <!-- tableau id=p087-t490 pages=87 -->
 (du point de vue du citoyen)
@@ -3095,10 +3072,7 @@ Commentaires techniques
 
 Un rapport de 0,5 pour le premier sous indicateur signifierait que le taux de réussite en RAR est la moitié du taux de réussite hors EP. Cet indicateur doit se rapprocher de 1 si l’on veut obtenir une maîtrise égale des compétences pour les élèves scolarisés dans ou en dehors des établissements de l’éducation prioritaire. Source : MEN-DEPP Champ : Enseignement public, France métro + DOM. Cet indicateur devrait permettre, sous réserve d’être attentif aux conditions de comparabilité liées notamment aux caractéristiques sociales des publics concernés, d’analyser l’ampleur et l’évolution des écarts entre les résultats au brevet des d’élèves des collèges « Ambition-réussite », ceux des collèges des réseaux de réussite scolaire et les résultats des élèves des autres collèges publics. Il est fondé, pour chacun de ces ensembles d’élèves, sur le rapport entre le nombre d’admis au brevet au nombre total des élèves présents au brevet.
 
-<!-- tableau id=p093-t358 pages=93 -->
-| INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en RAR - hors EP et en RRS - hors EP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en RAR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p093-t401 pages=93 -->
 (du point de vue du citoyen)
@@ -3380,10 +3354,7 @@ Source des données : MEN. DGESCO - Champ : Enseignement public, France métro +
 
 - les mieux dotées (dotation constatée - dotation théorique > 2%) ou - les moins dotées (dotation théorique - dotation constatée > 2%). Pour une plus grande équité entre les académies, l’objectif prioritaire est de ramener les écarts de dotation dans une fourchette de + ou – 2 %.
 
-<!-- tableau id=p101-t596 pages=101 -->
-| INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 <!-- tableau id=p101-t639 pages=101 -->
 (du point de vue du contribuable)
@@ -3427,10 +3398,7 @@ Commentaires techniques
 
 - absences non remplacées d'enseignants pour formation, - absences non remplacées d'enseignants pour des raisons individuelles : raisons médicales, congés statutaires (activités syndicales, congés d'adoption, autorisations d'absence). Ces deux dernières catégories de raisons sont regroupées dans le deuxième sous - indicateur « pour absence d’enseignants non remplacées ». La structure des répondants respecte la structure de l'échantillon.
 
-<!-- tableau id=p102-t526 pages=102 -->
-| INDICATEUR 7.4 : Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 7.4 : Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves)
 
 <!-- tableau id=p102-t569 pages=102 -->
 (du point de vue du contribuable)
@@ -3448,12 +3416,9 @@ Sources des données : MEN - DEPP. Champ : Enseignement public, France métro + 
 <!-- p. 103 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
-<!-- tableau id=p103-t164 pages=103 -->
 Ces sous-indicateurs sont donc calculés comme suit : a : nombre de collèges de moins de 200 élèves x 100 / nombre total de collèges. b : nombre de LP de moins de 200 élèves x 100 / nombre total de LP.
 
-| INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p103-t206 pages=103 -->
 (du point de vue du contribuable)
@@ -5230,17 +5195,13 @@ ACTION n° 05 : Accueil et service aux élèves
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Faire respecter l’école et ses obligations
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire respecter l’école et ses obligations |
-| INDICATEUR 1.1 : Taux d’absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’absentéisme des élèves
 
 <!-- tableau id=p147-t262 pages=147 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a : à l’école élémentaire | % | - |  | - |  |  | (*) |
@@ -5405,12 +5366,9 @@ Les données permettant le calcul du premier sous indicateur (a) sont recueillie
 
 Ce sous indicateur est établi comme suit : 100* (élèves handicapés intégrés dans une école du premier degré public ou un établissement du second degré public bénéficiant d'un auxiliaire vie scolaire / nombre d'enfants handicapés intégrés dans une école du premier degré public ou un établissement du second degré public).
 
-<!-- tableau id=p151-t619 pages=151 -->
 Il s'agit d'élèves intégrés à temps plein ou à temps partiel. L'accompagnement par un auxiliaire vie scolaire peut être à temps partiel même si l'élève est intégré à temps plein.
 
-| INDICATEUR 4.2 : Proportion de personnels d’assistance sociale en EP rapportée au pourcentage d’élèves en EP |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Proportion de personnels d’assistance sociale en EP rapportée au pourcentage d’élèves en EP
 
 <!-- tableau id=p151-t662 pages=151 -->
 (du point de vue du contribuable)
@@ -6811,17 +6769,13 @@ ACTION n° 12 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p191-t127 pages=191 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun
 
 <!-- tableau id=p191-t286 pages=191 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves maîtrisant en fin de CE1 les 3 compétences du palier 1 du socle commun | % | - |  | 94 |  |  | 98 |
@@ -7152,10 +7106,7 @@ Commentaires techniques
 <!-- p. 199 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 199 -->
 
-<!-- tableau id=p199-t124 pages=199 -->
-| INDICATEUR 2.10 : Taux d’accès à un Bac Professionnel des élèves de 2nde professionnelle (public+privé) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.10 : Taux d’accès à un Bac Professionnel des élèves de 2nde professionnelle (public+privé)
 
 <!-- tableau id=p199-t166 pages=199 -->
 (du point de vue du citoyen)
@@ -8864,12 +8815,7 @@ ACTION n° 10 : Transports scolaires
 
 #### OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
 
-<!-- tableau id=p246-t232 pages=246 -->
-OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
-
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p246-t274 pages=246 -->
 (du point de vue de l’usager)

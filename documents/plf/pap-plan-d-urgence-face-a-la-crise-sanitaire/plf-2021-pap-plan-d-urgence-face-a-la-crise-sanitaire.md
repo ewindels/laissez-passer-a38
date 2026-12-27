@@ -650,17 +650,13 @@ L’aide financière accordée au titre du fonds de solidarité a pu s’ajouter
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t128 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p028-t306 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE au 30/06/2020 et au 30/09/2020 | % | Sans objet | Sans objet | Sans objet | 70,8 et 69,5 | Sans objet | Sans objet |
@@ -1035,17 +1031,13 @@ INDICATEUR 2.2 Maîtrise de l'endettement des entreprises bénéficiaires d'une 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p040-t128 pages=40 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques |
-| INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État"
 
 <!-- tableau id=p040-t330 pages=40 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre la recette de cession et le coût d’acquisition des titres | M€ |  |  |  | Sans objet | >0 | >0 |

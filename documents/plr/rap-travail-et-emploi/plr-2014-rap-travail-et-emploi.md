@@ -544,17 +544,13 @@ En termes de renforcement du pilotage de la politique d’emploi des travailleur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi |
-| INDICATEUR 1.1 Taux de retour à l'emploi de tous les publics |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2014 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous publics | % | 4,3 | 3,9 | 10 | 4,5 | 3,7 | nd |
@@ -609,16 +605,11 @@ Le taux de persistance en situation de chômage a augmenté légèrement (de 0,3
 
 #### OBJECTIF N° 2 Améliorer l'efficacité du service rendu à l'usager par Pôle emploi
 
-<!-- tableau id=p023-t630 pages=23 -->
-OBJECTIF N° 2 Améliorer l'efficacité du service rendu à l'usager par Pôle emploi
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des offres d'emploi avec présélection satisfaites par mise en relation positive avec identifiant |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Part des offres d'emploi avec présélection satisfaites par mise en relation positive avec identifiant
 
 <!-- tableau id=p023-t712 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2014 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des offres d'emploi avec présélection satisfaites par mise en relation positive avec identifiant | % | 55,3 | 63,5 | 60 | 60 | 63,1 | 60 |
@@ -776,16 +767,11 @@ Côté employeurs, le taux de satisfaction des employeurs clients sur l’adapta
 
 #### OBJECTIF N° 3 Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
-<!-- tableau id=p028-t150 pages=28 -->
-OBJECTIF N° 3 Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat unique d'insertion |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 mission Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat unique d'insertion
 
 <!-- tableau id=p028-t232 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion dans l'emploi à l'issue d'un CAE (CUI non marchand) | % | 35,8 | nd | 45 | 40 | nd | 50 |
@@ -3131,17 +3117,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p091-t127 pages=91 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal) |
-| INDICATEUR 1.1 Part de la masse financière contrôlée sur la masse contrôlable |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part de la masse financière contrôlée sur la masse contrôlable
 
 <!-- tableau id=p091-t308 pages=91 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la masse financière contrôlée sur la masse contrôlable | % | 3,84 | 2.26 | 3.20 | sans objet | 1,79 | 3,20 |
@@ -3176,16 +3158,11 @@ Les employeurs de dix salariés et plus ainsi que tous les prestataires de forma
 
 #### OBJECTIF N° 2 Développer l'anticipation des mutations économiques dans les entreprises, les branches et les territoires au bénéfice des salariés les plus fragilisés
 
-<!-- tableau id=p092-t570 pages=92 -->
-OBJECTIF N° 2 Développer l'anticipation des mutations économiques dans les entreprises, les branches et les territoires au bénéfice des salariés les plus fragilisés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de bénéficiaires directs et indirects de la politique du développement des emplois et des compétences |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Nombre de bénéficiaires directs et indirects de la politique du développement des emplois et des compétences
 
 <!-- tableau id=p092-t662 pages=92 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires directs | nombre | nd | nd | nd | SO | nd | nd |
@@ -3243,16 +3220,11 @@ Les engagements de développement de l’emploi et des compétences (EDEC) et le
 
 #### OBJECTIF N° 3 Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
 
-<!-- tableau id=p094-t164 pages=94 -->
-OBJECTIF N° 3 Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation
 
 <!-- tableau id=p094-t256 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés par rapport au nombre d'emplois supprimés, à l'échéance des conventions de revitalisation | % | 85 | 80 | 75 | 80 | 80 | 80 |
@@ -3310,16 +3282,11 @@ Dans le cadre du dispositif de revitalisation des territoires, le nombre d’emp
 
 #### OBJECTIF N° 4 Faciliter l'insertion dans l'emploi par le développement de l'alternance, l'accès aux compétences-clefs et la validation des acquis de l'expérience
 
-<!-- tableau id=p096-t164 pages=96 -->
-OBJECTIF N° 4 Faciliter l'insertion dans l'emploi par le développement de l'alternance, l'accès aux compétences-clefs et la validation des acquis de l'expérience
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 mission Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage
 
 <!-- tableau id=p096-t244 pages=96 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage | % | 58,6 | 55,3 | 63 | 60 | 53,6 | 66 |
@@ -3398,16 +3365,11 @@ Concernant le programme «  compétences-clés », l’extranet Rosace permet à
 
 #### OBJECTIF N° 5 Promouvoir par l'accompagnement la création et la reprise des TPE
 
-<!-- tableau id=p098-t374 pages=98 -->
-OBJECTIF N° 5 Promouvoir par l'accompagnement la création et la reprise des TPE
-
-|  |
-| --- |
-| INDICATEUR 5.1 Améliorer la viabilité des entreprises accompagnées dans le parcours nacre |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 5.1 Améliorer la viabilité des entreprises accompagnées dans le parcours nacre
 
 <!-- tableau id=p098-t456 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de création des entreprises | % | 60,2 | 60,4 | 65 | 61 | 61,2 | 68 |
@@ -5399,17 +5361,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p151-t127 pages=151 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF N° 1 Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de la politique du travail |
-| INDICATEUR 1.1 Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p151-t332 pages=151 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles des services de l’inspection du travail portant sur 5 priorités de la politique du travail | % | 28 | 29 | 34 | 34 | 21 | 35 |
@@ -5432,16 +5390,11 @@ L'année 2014 a été consacrée à l’élaboration et la mise en œuvre d’un
 
 #### OBJECTIF N° 2 Contribuer à la prévention et à la réduction des risques professionnels
 
-<!-- tableau id=p152-t138 pages=152 -->
-OBJECTIF N° 2 Contribuer à la prévention et à la réduction des risques professionnels
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme
 
 <!-- tableau id=p152-t232 pages=152 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des interventions du réseau ANACT consacrées à la gestion des âges | % | 33 | 35 | 30 | SO | ND | 30 |
@@ -5508,16 +5461,11 @@ L’année 2014 a été marquée par un chantier de refonte de l’ensemble des 
 
 #### OBJECTIF N° 3 Garantir l'effectivité du droit du travail
 
-<!-- tableau id=p155-t278 pages=155 -->
-OBJECTIF N° 3 Garantir l'effectivité du droit du travail
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales
 
 <!-- tableau id=p155-t372 pages=155 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales | % | 36 | 39 | 43 | 43 | 53 | >=47 |
@@ -5552,16 +5500,11 @@ L'année 2014 a été consacrée à l’élaboration et la mise en œuvre d’un
 
 #### OBJECTIF N° 4 Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
-<!-- tableau id=p156-t300 pages=156 -->
-OBJECTIF N° 4 Dynamiser la négociation collective et améliorer les conditions du dialogue social
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Part des entreprises et des salariés concernés par une négociation collective |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 mission Part des entreprises et des salariés concernés par une négociation collective
 
 <!-- tableau id=p156-t380 pages=156 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises employant au moins 11 salariés ayant négocié au moins une fois dans l'année | % | 17,4 | 17,3 | 20 | 20 | ND | >=21 |
@@ -5619,16 +5562,11 @@ Pour ces deux sous-indicateurs, les résultats 2014 s’expliquent toujours en p
 
 #### OBJECTIF N° 5 Lutter efficacement contre le travail illégal
 
-<!-- tableau id=p158-t522 pages=158 -->
-OBJECTIF N° 5 Lutter efficacement contre le travail illégal
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 5.1 Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal
 
 <!-- tableau id=p158-t614 pages=158 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation de l'inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal | % | 22 | 23 | 24 | 24 | 22 | 25 |
@@ -6626,17 +6564,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p188-t127 pages=188 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Accroître l'efficience de la gestion des moyens
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître l'efficience de la gestion des moyens |
-| INDICATEUR 1.1 transversal Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p188-t308 pages=188 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | Euros/poste | 1 234 | 1 138 | 979 | 996 | voir P124 | 962 |
@@ -6702,16 +6636,11 @@ Concernant les services déconcentrés, l’efficience de la gestion immobilièr
 
 #### OBJECTIF N° 2 Développer la gestion des emplois, des effectifs et des compétences
 
-<!-- tableau id=p189-t643 pages=189 -->
-OBJECTIF N° 2 Développer la gestion des emplois, des effectifs et des compétences
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de régions dont l’écart entre l’effectif réel et l’effectif prévu est contenu dans l’intervalle de +/- 2 % |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Nombre de régions dont l’écart entre l’effectif réel et l’effectif prévu est contenu dans l’intervalle de +/- 2 %
 
 <!-- tableau id=p189-t736 pages=189 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de régions dont l’écart entre l’effectif réel et l’effectif prévu est contenu dans l’intervalle de +/- 2 % | Nombre | 16 | 16 | 18 | n.d. | 17 | >=19 |
@@ -6749,16 +6678,11 @@ S’agissant de l’indicateur 2.2 relatif à l’obligation d’emploi de trava
 
 #### OBJECTIF N° 3 Accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluation
 
-<!-- tableau id=p191-t138 pages=191 -->
-OBJECTIF N° 3 Accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluation
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des publications programmées diffusées au plus tard le mois suivant la date indiquée |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des publications programmées diffusées au plus tard le mois suivant la date indiquée
 
 <!-- tableau id=p191-t220 pages=191 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications programmées diffusées au plus tard le mois suivant la date indiquée | % | 75 | 35 | >= 75 | 55 | 42,5 | 77 |
@@ -8556,17 +8480,13 @@ Un comité d’engagement et de suivi (CES) sera chargé de la sélection des pr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p236-t127 pages=236 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Accompagner les mutations économiques en encourageant un accompagnement conjoint des acteurs économiques, de la formation et de l'enseignement.
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accompagner les mutations économiques en encourageant un accompagnement conjoint des acteurs économiques, de la formation et de l'enseignement. |
-| INDICATEUR 1.1 Nombre de partenariats territoriaux pour l’emploi et la formation financés par le programme d’investissements d’avenir |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Nombre de partenariats territoriaux pour l’emploi et la formation financés par le programme d’investissements d’avenir
 
 <!-- tableau id=p236-t332 pages=236 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2018 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombres de partenariats financés | Unité |  |  | nd | 0 | 0 | 20 |

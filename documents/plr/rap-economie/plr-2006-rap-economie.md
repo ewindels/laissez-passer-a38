@@ -883,14 +883,9 @@ ACTION n° 07 : Développement international de l’économie française
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’efficacité des aides aux entreprises (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
 <!-- tableau id=p032-t274 pages=32 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -1128,11 +1123,7 @@ INDICATEUR 5.1 : Evolution de la productivité des écoles d’ingénieurs
 
 Commentaires techniques : La productivité de l’année n se calcule en faisant le rapport entre le nombre d’élèves diplômés (ingénieurs, master et mastère) en année n et le montant des crédits budgétaires affectés par le programme. L’indicateur d’évolution de la productivité se calcule en rapportant la différence entre la productivité des années n et n-1 à celle de l’année n-1.
 
-<!-- tableau id=p038-t663 pages=38 -->
-| INDICATEUR 5.2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des |
-| --- |
-| stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP) |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP)
 
 <!-- tableau id=p038-t716 pages=38-39 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -3376,14 +3367,9 @@ ACTION n° 05 : Soutien au réseau des directions régionales de l’industrie, 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t127 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Prévenir et limiter les risques d’accidents dus aux matériels et installations réglementés (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prévenir et limiter les risques d’accidents dus aux matériels et installations réglementés (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 <!-- tableau id=p105-t286 pages=105 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5108,14 +5094,9 @@ ACTION n° 09 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p161-t127 pages=161 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi (DGDDI-DGCCRF) (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi (DGDDI-DGCCRF) (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Montant des saisies de marchandises de contrefaçon. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Montant des saisies de marchandises de contrefaçon.
 
 <!-- tableau id=p161-t274 pages=161 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -5342,12 +5323,11 @@ INDICATEUR 5.1 : Délai moyen d’immobilisation des marchandises dédouanées d
 
 Commentaires techniques : Le délai moyen d’immobilisation des marchandises dédouanées dans la journée est calculé sur la base des déclarations traitées au cours de la journée de leur dépôt dans un bureau de douane. Celles-ci représentent en moyenne annuelle constante environ 97% de l’ensemble des déclarations de douane. L’automatisation du traitement des données permet d’en assurer la fiabilité. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p167-t343 pages=167 -->
-|  |
-| --- |
-| L’atteinte du résultat en 2006 traduit la poursuite des démarches de rationalisation des opérations de dédouanement, notamment en ce qui concerne l’organisation et les méthodes de contrôle, en vue de sélectionner les déclarations de douane à soumettre au contrôle en perturbant le moins possible la logique économique des flux commerciaux de marchandises. OBJECTIF n° 6 :  Apporter des réponses rapides et satisfaisantes aux usagers (du point de vue de l’usager) |
-| INDICATEUR 6.1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information |
-<!-- /tableau -->
+L’atteinte du résultat en 2006 traduit la poursuite des démarches de rationalisation des opérations de dédouanement, notamment en ce qui concerne l’organisation et les méthodes de contrôle, en vue de sélectionner les déclarations de douane à soumettre au contrôle en perturbant le moins possible la logique économique des flux commerciaux de marchandises.
+
+### OBJECTIF n° 6 :  Apporter des réponses rapides et satisfaisantes aux usagers (du point de vue de l’usager)
+
+### INDICATEUR 6.1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information
 
 <!-- tableau id=p167-t516 pages=167 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

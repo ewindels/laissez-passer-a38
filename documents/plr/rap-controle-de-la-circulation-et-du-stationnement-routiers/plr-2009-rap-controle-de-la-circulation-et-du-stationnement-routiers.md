@@ -478,17 +478,13 @@ ACTION n° 03 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 : Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p024-t274 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 81,5 | 80,6 | 80 | 80 | 80 | 79 |
@@ -1527,17 +1523,13 @@ ACTION n° 01 : Fichier national du permis de conduire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t127 pages=55 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire |
-| INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p055-t262 pages=55 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation du programme de modernisation du système informatique du FNPC | % | N.D | 5 | 20 | 7 | 7 | 95 |

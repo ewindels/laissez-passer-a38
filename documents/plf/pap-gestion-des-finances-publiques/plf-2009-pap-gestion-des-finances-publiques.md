@@ -1148,10 +1148,7 @@ La mise en œuvre de cet objectif repose d’une part sur la détection, puis la
 
 Précisions méthodologiques : Cet indicateur, exprimé en taux, comprend au dénominateur, le nombre des opérations de contrôle fiscal sur place réalisées au cours d’une année, et au numérateur, les opérations dites à caractère répressif, c’est-à-dire ayant abouti à la caractérisation d’un manquement délibéré, d’une défaillance déclarative, et/ou ayant donné lieu à propositions de poursuites pénales. Commun à toutes les catégories d’usagers, cet indicateur est décliné dans chaque direction des services fiscaux ou DLU de la DGFiP et fait l’objet d’une mesure chaque trimestre. Il est proposé de fixer la prévision 2009 à 18%, tenant compte des progrès réalisés durant le précédent contrat et orientant clairement l’action des services. Ce niveau de progression raisonnée permet de concilier la volonté de progresser dans la détection et la pénalisation des fraudes sans dégrader la démarche de renforcement de la qualité des opérations. Source de données : DGFiP
 
-<!-- tableau id=p051-t635 pages=51 -->
-| INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2
 
 <!-- tableau id=p051-t678 pages=51 -->
 (du point de vue du contribuable)
@@ -1359,10 +1356,7 @@ Acteur de la décentralisation, la DGFiP oriente ses actions autour de deux axes
 <!-- p. 57 -->
 <!-- entete-page: PLF 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 57 -->
 
-<!-- tableau id=p057-t357 pages=57 -->
-| INDICATEUR 8.1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF) |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 8.1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF)
 
 <!-- tableau id=p057-t399 pages=57 -->
 (du point de vue de l’usager)
@@ -1417,10 +1411,7 @@ Le principal dysfonctionnement qui peut affecter la chaîne de traitement des pe
 
 Précisions méthodologiques : Mode de calcul : Le sous-indicateur 9-1-1 prend en compte les dossiers en instance un mois avant la date d'effet de la pension, augmentés des dossiers reçus au Service des Pensions dans le mois précédant l'entrée en vigueur de la pension et mesure le taux de ces dossiers traités par le Service des Pensions dans un délai de deux semaines. Source des données : Service des Pensions. Le sous-indicateur 9-1-2 porte sur les dossiers qui doivent être traités dans un délai ne dépassant pas 2 mois. Il mesure le délai global s'écoulant de la réception du dossier en provenance du ministère employeur à la mise en paiement par le centre régional des pensions. Source des données : Service des Pensions et DGFiP (centres régionaux des pensions)
 
-<!-- tableau id=p059-t221 pages=59 -->
-| INDICATEUR 9.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 9.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
 
 <!-- tableau id=p059-t263 pages=59 -->
 (du point de vue de l’usager)
@@ -1432,11 +1423,7 @@ Précisions méthodologiques : Mode de calcul : Le sous-indicateur 9-1-1 prend e
 
 Précisions méthodologiques : Mode de calcul : l’indicateur mesure le taux des dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. Source des données : Service des Pensions.
 
-<!-- tableau id=p059-t387 pages=59 -->
-| INDICATEUR 9.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les |
-| --- |
-| correspondances classiques, et de 48 heures, pour les messages électroniques et les appels téléphoniques décrochés par une personne physique |
-<!-- /tableau -->
+###### INDICATEUR 9.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques et les appels téléphoniques décrochés par une personne physique
 
 <!-- tableau id=p059-t441 pages=59 -->
 (du point de vue de l’usager)
@@ -5133,10 +5120,7 @@ Précisions méthodologiques : La série n’est pas comparable. En effet, compt
 
 - la réactivité du service (délais), - la qualité du dialogue, - la qualité de l’information et la pertinence des analyses, - le caractère opérationnel des observations et recommandations. L’indicateur affichera une cible de 75% pour l’ensemble des appréciations « satisfait » et « très satisfait ». Source des données : CGEFI
 
-<!-- tableau id=p179-t589 pages=179 -->
-| INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement
 
 <!-- tableau id=p179-t632 pages=179 -->
 (du point de vue de l’usager)
@@ -8100,10 +8084,7 @@ Le coût de gestion correspond à la rémunération des prestataires de service.
 
 A l’origine, cet indicateur ne concernait que les coûts de gestion de la Mutualité fonction publique Services (MFPS). A l’occasion de la signature d’une nouvelle convention le 1er avril 2005, le coût de gestion de MFPS qui n’avait fait l’objet d’aucune revalorisation depuis 1997, a été réévalué. La valeur de l’indicateur en 2006 correspond uniquement au coût de gestion des prestations chèques-vacances, aide ménagère à domicile et aide à l’installation des personnels. Suite à l’accord sur l’évolution de l’action sociale dans la fonction publique 2006-2008 signé le 25 janvier 2006 par le ministre de la fonction publique et trois organisations syndicales représentatives, l’indicateur a été étendu à la prestation « CESU – garde d’enfant de moins de trois ans ». La valeur de l’indicateur en 2007 tient donc également compte des frais facturés par le prestataire, ACE (Accor – Caisse d’épargne) pour la gestion de cette prestation. La gestion de la prestation « CESU – garde d’enfant de trois à six ans », dont la création a été annoncée par le ministre de la fonction publique en janvier 2007, a été confiée à ACE après mise en concurrence. Le coût de gestion facturé par ce prestataire sera, par conséquent, intégré dans l’indicateur à compter de 2008. La prévision actualisée 2008 est donc inférieure à la prévision 2008 du PAP 2008. Par ailleurs, suite au relevé de conclusions du 21 février 2008 relatif à l’amélioration des politiques sociales pour mieux prendre en compte les besoins des agents dans la fonction publique, le montant plafond de l’AIP est revalorisé à compter du 1er septembre 2008 et le champ des dépenses pouvant être couvertes est élargi aux frais de déménagement et au dépôt de garantie. En conséquence, le montant total des aides versées augmentera tandis que le coût au dossier restera inchangé, ce qui aura un effet à la baisse sur l’indicateur à compter de 2008. En 2008, les coûts de gestion afférents à l’ensemble des prestations détaillées ci-avant sont estimés à 5,34 M€. En 2009, le terme de la convention liant l’État à MFP Services pour la gestion des prestations « Chèque-vacances », « Aide ménagère à domicile » et « Aide à l’installation des personnels » et le terme du marché « CESU – garde d’enfant de moins de trois ans » conclu en 2006 pour une durée de trois ans, devrait permettre un réexamen du coût de gestion des prestations interministérielles d’action sociale. Les gains induits par la mise en œuvre d’une procédure de mise en concurrence concourront à optimiser l’utilisation des crédits consacrés à l’action sociale interministérielle.
 
-<!-- tableau id=p272-t390 pages=272 -->
-| INDICATEUR 3.3 : Taux de pénétration des prestations CESU- garde d’enfant 0/3 ans- garde d’enfant 3/6 ans |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 3.3 : Taux de pénétration des prestations CESU- garde d’enfant 0/3 ans- garde d’enfant 3/6 ans
 
 <!-- tableau id=p272-t432 pages=272 -->
 (du point de vue de l’usager)

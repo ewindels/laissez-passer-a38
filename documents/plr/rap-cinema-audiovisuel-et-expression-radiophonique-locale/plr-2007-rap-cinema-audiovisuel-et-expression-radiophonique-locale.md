@@ -662,17 +662,13 @@ ACTION n° 04 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger |
-| INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
 <!-- tableau id=p026-t262 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | % | 36,6 | 45 | 35-40 | 38 | 36,5 | 35-40 |
@@ -1468,17 +1464,13 @@ ACTION n° 04 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p052-t127 pages=52 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels |
-| INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés
 
 <!-- tableau id=p052-t262 pages=52 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage du COSIP notifié aux dix premières sociétés | % | 19,69 | 19,71 | 23-24 | 18-20 | 18,1 | 23-25 |
@@ -2001,17 +1993,13 @@ ACTION n° 02 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p070-t127 pages=70 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité |
-| INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective
 
 <!-- tableau id=p070-t262 pages=70 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d’une subvention sélective | % | 74 | 78 | 75 | 80 | 92 | 80 |

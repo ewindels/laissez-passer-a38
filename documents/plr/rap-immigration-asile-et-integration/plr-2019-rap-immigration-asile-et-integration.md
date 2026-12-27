@@ -459,17 +459,13 @@ Concernant le programme frontières sécurisées et fluides (PFSF), les travaux 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la prise en charge des demandeurs d'asile
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la prise en charge des demandeurs d'asile |
-| INDICATEUR 1.1 Part des demandeurs d'asile hébergés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p021-t272 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile hébergés | % | 47 | 48 | 72 | 52 | 48 | 86 |
@@ -2316,17 +2312,13 @@ Ces mesures ont commencé à être mises en œuvre en 2018 et se sont poursuivie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t128 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR 1.1     mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p067-t289 pages=67 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte du niveau A1 | % | 60 | 62 | 70 | 75 | 68,3 | 75 |

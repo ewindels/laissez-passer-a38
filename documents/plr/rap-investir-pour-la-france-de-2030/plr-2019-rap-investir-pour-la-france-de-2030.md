@@ -405,17 +405,13 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Développer l'innovation pédagogique
 
-|  |
-| --- |
-| OBJECTIF 1 Développer l'innovation pédagogique |
-| INDICATEUR 1.1 Part des établissements scolaires/écoles impliqués dans des projets collaboratifs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p018-t272 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des établissements scolaires et des écoles qui collaborent avec des établissements d’enseignement supérieur et laboratoires de recherche | % | 0,8 (554) | 1 (662) | 1 | 1,9 (1199) | 1,9 (1201) | 1,2 |
@@ -1225,17 +1221,13 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t128 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Faciliter l'appropriation de l'innovation
 
-|  |
-| --- |
-| OBJECTIF 1 Faciliter l'appropriation de l'innovation |
-| INDICATEUR 1.1 Part de brevets déposés par les SATT, les IRT et les ITE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part de brevets déposés par les SATT, les IRT et les ITE
 
 <!-- tableau id=p042-t277 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des brevets déposés par les SATT, les IRT et les ITE dans l’ensemble des brevets déposés en France | % | 3,2 | 3,2 | 4 | 3,5 | 2,4 | 5 |
@@ -1971,17 +1963,13 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF 1 Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 Taux de pérennité des entreprises soutenues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p064-t272 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de pérennité à 3 ans des entreprises soutenues et le taux de pérennité à 3 ans des entreprises créées en France | points | 25 | 25 | supérieur ou égal à 15 | supérieur ou égal à 15 | 20 | supérieur ou égal à 15 |

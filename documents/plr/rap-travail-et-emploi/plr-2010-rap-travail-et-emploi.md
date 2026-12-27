@@ -4103,12 +4103,7 @@ La politique « former plutôt que licencier » impulsée par l’État dans les
 
 ### OBJECTIF n° 3 : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique.
 
-<!-- tableau id=p131-t190 pages=131 -->
-OBJECTIF n° 3 : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique.
-
-| INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation
 
 <!-- tableau id=p131-t227 pages=131 -->
 (du point de vue du citoyen)

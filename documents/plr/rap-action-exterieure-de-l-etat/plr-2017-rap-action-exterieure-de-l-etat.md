@@ -611,17 +611,13 @@ S’agissant des migrations et des réfugiés, la France s’est mobilisée afin
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité internationale et la sécurité des Français
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité internationale et la sécurité des Français |
-| INDICATEUR 1.1 Evaluation de la politique de coopération, de sécurité et de défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Evaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p025-t298 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de hauts responsables étrangers en activité, formés par la France (sous l'égide de la DCSD) | % | 43,9 | 43 | 44,2 | 40,5 | 40 | 43,8 |
@@ -773,16 +769,11 @@ L’évolution des destinations de voyages vers une concentration des séjours d
 
 ### Promouvoir le multilatéralisme et construire l'Europe
 
-<!-- tableau id=p029-t268 pages=29 -->
-Promouvoir le multilatéralisme et construire l'Europe
-
-|  |
-| --- |
-| INDICATEUR 2.1 Optimiser l'effort français en faveur du maintien de la paix |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p029-t348 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des mandats des opérations de maintien de la paix (OMP) | % | 27 | 25 | 20 | 25 | 67 | 25 |
@@ -844,16 +835,11 @@ Dans un contexte de forte pression américaine, le budget des OMP pour la pério
 
 ### Assurer un service diplomatique efficient et de qualité
 
-<!-- tableau id=p031-t152 pages=31 -->
-Assurer un service diplomatique efficient et de qualité
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p031-t232 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | % | 4,24 | 4,16 | 4,42 | 4,37 | 4,40 | 6 |
@@ -3548,17 +3534,13 @@ En outre, en 2017, Atout France a poursuivi la mise en œuvre le plan de relance
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde |
-| INDICATEUR 1.1 Diffusion de la langue française |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diffusion de la langue française
 
 <!-- tableau id=p098-t308 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Nombre d’élèves inscrits dans un cursus bilingue au sein d’un établissement Label FrancEducation | Nombre | 28 617 | 65 000 | 42 500 | 95 773 | 95 743 | 42 500 |
@@ -3673,16 +3655,11 @@ En 2017, la version espagnole de l’application a été lancée. Les utilisateu
 
 ### Renforcer le développement international
 
-<!-- tableau id=p101-t590 pages=101 -->
-Renforcer le développement international
-
-|  |
-| --- |
-| INDICATEUR 2.1 Appui au commerce extérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Appui au commerce extérieur
 
 <!-- tableau id=p101-t670 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Solde du commerce extérieur hors énergie | milliards d'euros | - 23,2 | -34,5 | -20 | -44,4 | -41,2 | - |
@@ -3781,16 +3758,11 @@ Les événements de 2015 et de 2016 ont fortement pesé sur la fréquentation to
 
 ### Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p105-t152 pages=105 -->
-Améliorer le pilotage et l'efficience dans la gestion des crédits
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p105-t232 pages=105 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 191 | 161 | 191 | 154 | 165 | 205,7 |
@@ -6573,17 +6545,13 @@ Les aménagements du réseau se sont enfin poursuivis, avec notamment la fermetu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p166-t127 pages=166 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p166-t308 pages=166 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 11,5 | 11,5 | 10 | 11 | 11,7 | 10 |

@@ -565,17 +565,13 @@ En effet, l’année 2014 et le premier semestre 2015 ont été marqués par la 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA provenant des marchés à fort potentiel de croissance | M€ | 40,3 | 41,5 | N/D |  | 45,9 (p) | N/D |
@@ -639,16 +635,11 @@ La moindre croissance de 2014 était due à l’impact de l’application des r�
 
 ### Veiller au maintien du pluralisme de la presse
 
-<!-- tableau id=p026-t592 pages=26 -->
-Veiller au maintien du pluralisme de la presse
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Diffusion de la presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p026-t674 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion de l'ensemble de la presse "Editeurs" | base 100 en 2007 | 82,3 | 80,6 | 79,1 | 77,6 | 76,8 (p) | 73,7 |
@@ -752,16 +743,11 @@ Cette augmentation (de 20,5 % de 2014 à 2015) devrait se poursuivre et s’ampl
 
 ### Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-<!-- tableau id=p030-t152 pages=30 -->
-Améliorer le ciblage et l'efficacité des dispositifs d'aide
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l'aide à l'investissement du fonds stratégique pour le développement de la presse | % | 3,0 | 4,5 | 3,5 | 3,6 | 4,1 | 3,5 |
@@ -1801,17 +1787,13 @@ En effet, à travers cet accord, les acteurs de la filière musicale, artistes-i
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p060-t127 pages=60 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR 1.1 mission Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fréquentation des bibliothèques
 
 <!-- tableau id=p060-t308 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nombre | 839 906 | 810 367 | 930 000 | 810 000 | 813 354 | 970 000 |
@@ -1897,16 +1879,11 @@ Le délai médian de catalogage des monographies entrées par dépôt légal s�
 
 ### Soutenir la création et la diffusion du livre
 
-<!-- tableau id=p063-t230 pages=63 -->
-Soutenir la création et la diffusion du livre
-
-|  |
-| --- |
-| INDICATEUR 2.1 Renouvellement de la création éditoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p063-t310 pages=63 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des auteurs et des traducteurs bénéficiant pour la 1ère fois des aides à la création (CNL) | % | 46 | 51 | 50 | 45 | 43,5 | 50 |
@@ -3521,17 +3498,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p103-t127 pages=103 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir les efforts des radios associatives dans leurs missions sociales de proximité |
-| INDICATEUR 1.1 Contribution des subventions sélectives à l'expression radiophonique locale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution des subventions sélectives à l'expression radiophonique locale
 
 <!-- tableau id=p103-t308 pages=103 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d'une subvention sélective | % | 92,6 | 90,6 | 60 | 60 | 56,4 | 60 |
@@ -3575,16 +3548,11 @@ Les cibles respectives des deux sous-indicateurs de l’indicateur 1.1 ont été
 
 ### Diversifier les ressources des radios locales associatives
 
-<!-- tableau id=p104-t588 pages=104 -->
-Diversifier les ressources des radios locales associatives
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires
 
 <!-- tableau id=p104-t682 pages=104 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires | % | 59,2 | 59,4 | 60 | 60 | 60,1 | 60 |

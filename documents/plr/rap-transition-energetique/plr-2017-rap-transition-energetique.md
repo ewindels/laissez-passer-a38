@@ -297,17 +297,13 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p015-t127 pages=15 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p015-t320 pages=15 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 16,2 | 17,8 | 18,3 | 19,40 | 18,4 | 18,3 |
@@ -321,16 +317,11 @@ Concernant l’électricité renouvelable, la production des filières solaire e
 
 ### Contribuer à l'injection annuelle de 6,1 TWh de bio-méthane à l'horizon 2023
 
-<!-- tableau id=p015-t508 pages=15 -->
-Contribuer à l'injection annuelle de 6,1 TWh de bio-méthane à l'horizon 2023
-
-|  |
-| --- |
-| INDICATEUR 2.1 Volume de bio-méthane injecté |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p015-t588 pages=15 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de bio-méthane injecté | TWh | 0,08 | 0,2 | 0,6 | 0,4 | 0,4 | 0,6 |
@@ -790,17 +781,13 @@ Concernant le CAS « Transition énergétique », 76 % des charges 2017 ont ét�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à l'apurement du défaut de compensation de la CSPE
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à l'apurement du défaut de compensation de la CSPE |
-| INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE
 
 <!-- tableau id=p030-t308 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du déficit de compensation de la CSPE | M€ | 5 779,8 | 5 585,8 | 4 351 | SO | 4 357,8 | 4 351 |

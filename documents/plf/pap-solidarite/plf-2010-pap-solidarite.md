@@ -2378,10 +2378,7 @@ Outre qu’ils sont déterminants pour la satisfaction de l’attente des usager
 
 - préparation de la migration des systèmes d’information OPALES et ITAC vers le nouveau système de gestion de l’information. Le calcul effectif des indicateurs est ainsi affecté par ces délais de mise en œuvre en 2009 et 2010. Par ailleurs, le taux de dispersion des décisions d’AAH constitue une information importante pour mesurer les écarts de pratiques entre MDPH et pour mesurer l’action de l’État pour garantir l’équité territoriale en la matière.
 
-<!-- tableau id=p093-t542 pages=93 -->
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 (du point de vue de l’usager)
 
@@ -2478,10 +2475,7 @@ En cas de RQTH, il pourra alors être proposé à l’allocataire après un bila
 
 La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse du taux des appels traités (c’est-à-dire décrochés et ayant donné lieu à une information ou à une orientation de l’appelant) par la plate-forme nationale d’écoute maltraitance créée le 5 février 2008 dans le cadre du lancement du 3977. L’association française pour la bientraitance des aînés ou handicapés (AFBAH) anime depuis lors ce nouveau numéro national. Elle s’appuie pour le traitement des situations signalées sur un réseau d’antennes départementales principalement animées par l’association Allô maltraitance personnes âgées ou handicapées (ALMA).
 
-<!-- tableau id=p096-t377 pages=96 -->
-| INDICATEUR 4.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p096-t414 pages=96 -->
 (du point de vue de l’usager)
@@ -4701,10 +4695,7 @@ Cet objectif porte sur la manière dont les nouvelles structures déconcentrées
 
 - la mise en place des conventions de service intégrant le contrôle interne comptable dans les ARS. Dans un premier temps, le processus sur lequel porteront les efforts est le processus « interventions », qui représentera au minimum 75 % des enjeux dans les DRJSCS et les ARS.
 
-<!-- tableau id=p170-t406 pages=170 -->
-| INDICATEUR 4.1 : Proportion des services territoriaux ayant mis en place leur procédure de contrôle interne comptable |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.1 : Proportion des services territoriaux ayant mis en place leur procédure de contrôle interne comptable
 
 <!-- tableau id=p170-t443 pages=170 -->
 (du point de vue du contribuable)

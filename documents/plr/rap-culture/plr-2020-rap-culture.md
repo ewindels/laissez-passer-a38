@@ -562,17 +562,13 @@ Dans ce cadre, la restitution au Bénin de 26 œuvres du trésor royal d’Abome
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p022-t290 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18.71 | 17,88 | >=15 | >=15 | 18,53 | >=15 |
@@ -6813,17 +6809,13 @@ Enfin, le ministère a continué d’être mobilisé en 2020 afin de renforcer l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p169-t128 pages=169 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p169-t274 pages=169 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la programmation de créations dans les fauteuils mis en vente | % | 44 | 45 | >42 | >42 | 43 | >42 |
@@ -11072,17 +11064,13 @@ Enfin, le ministère de la Culture mène par ailleurs des actions concrètes en 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p274-t128 pages=274 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur |
-| INDICATEUR    mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p274-t274 pages=274 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 87 | 90 | 91 | 91 | 88 | 91 |

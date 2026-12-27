@@ -664,17 +664,13 @@ ACTION n° 03 : Soutien technique, administratif et commercial
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données |
-| INDICATEUR 1.1 : Taux moyen de saisie à la source |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux moyen de saisie à la source
 
 <!-- tableau id=p029-t262 pages=29 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux moyen de saisie à la source | % | 73,7 | 94,30 | 88 | 88 | 95,21 | 88 |
@@ -1506,17 +1502,13 @@ ACTION n° 03 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p054-t127 pages=54 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Faciliter l’accès des usagers à l’information administrative à coût optimal
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faciliter l’accès des usagers à l’information administrative à coût optimal |
-| INDICATEUR 1.1 : Coût unitaire du renseignement administratif |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût unitaire du renseignement administratif
 
 <!-- tableau id=p054-t262 pages=54 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût par consultation unitaire du portail internet | € | 0,06<n<0,07 | 0,06 | 0,07 | 0,06 | 0,05 | 0,07 |

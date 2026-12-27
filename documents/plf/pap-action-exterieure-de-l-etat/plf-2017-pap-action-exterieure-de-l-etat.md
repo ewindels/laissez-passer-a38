@@ -3104,16 +3104,13 @@ Sous-indicateur 2.2.5 « Montant des recettes touristiques liées aux séjours d
 
 ### Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p089-t258 pages=89 -->
-Améliorer le pilotage et l'efficience dans la gestion des crédits
+Les ambitions de notre pays dans le domaine de la diplomatie culturelle et d'influence nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action dans un contexte budgétaire contraint, il convient notamment de dynamiser les ressources externes.
 
-|  |
-| --- |
-| Les ambitions de notre pays dans le domaine de la diplomatie culturelle et d'influence nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action dans un contexte budgétaire contraint, il convient notamment de dynamiser les ressources externes. INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p089-t388 pages=89 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 194 | 191 | 198 | 191 | 191 | 205,7 |

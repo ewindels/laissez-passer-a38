@@ -959,12 +959,7 @@ Soucieuse de la continuité des séries statistiques, l’Agence a maintenu ces 
 
 ### OBJECTIF n° 6 : Adapter la formation aux évolutions des métiers et recentrer l’offre de formation des établissements sur les missions de service public.
 
-<!-- tableau id=p034-t414 pages=34 -->
-OBJECTIF n° 6 : Adapter la formation aux évolutions des métiers et recentrer l’offre de formation des établissements sur les missions de service public.
-
-| INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p034-t451 pages=34 -->
 (du point de vue de l’usager)

@@ -4151,10 +4151,7 @@ INDICATEUR 2.2 : Taux des avis émis par le MEDD dans le cadre de l’évaluatio
 
 Cet indicateur permet de mesurer la fonction de garant environnemental. Cette dernière est reflétée par la production et la coproduction de textes réglementaires et par l’impact des avis émis par le MEDD. Précisions méthodologiques : Calcul du taux des avis repris sur le total des avis émis par le ministère. Compte-tenu de la nature et du mode de calcul de l'indicateur, sa mise en place s'est faite via une expérimentation réalisée en 2005. Les valeurs pour 2004 et 2005 ne peuvent donc être renseignées. Source : MEDD.
 
-<!-- tableau id=p139-t698 pages=139 -->
-| INDICATEUR 2.3 : Perception par le public des politiques environnementales : niveau d’implication du public en tant qu’acteur des politiques environnementales |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.3 : Perception par le public des politiques environnementales : niveau d’implication du public en tant qu’acteur des politiques environnementales
 
 <!-- tableau id=p139-t740 pages=139 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

@@ -615,17 +615,13 @@ Par ailleurs, les travaux réalisés dans le cadre du projet CONCORDe se sont po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la production et la diffusion des données
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la production et la diffusion des données |
-| INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « BOAMP.fr » | visites | 3 552 177 | 3 246 778 | 3 550 000 | 3 300 000 | 3 205 125 | 4 600 000 |
@@ -1309,16 +1305,11 @@ Cependant, la DILA s’est engagée en 2017 dans une politique volontariste en f
 
 ### Rationaliser l’occupation du parc immobilier
 
-<!-- tableau id=p047-t152 pages=47 -->
-Rationaliser l’occupation du parc immobilier
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p047-t232 pages=47 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / poste de travail | m²/poste | 11,14 | 11,5 | 13,03 | 13 | 14,24 | 12,45 |

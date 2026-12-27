@@ -13946,10 +13946,7 @@ Au vu des ratios actuellement constatés, un objectif de 1 brevet au moins par m
 
 Via son volet espace, le programme « Écosystèmes d’excellence » doit permettre à la France de conserver son leadership dans le secteur spatial au plan européen. Les moyens supplémentaires mobilisés dans ce cadre devront permettre l’augmentation du volume de la coiffe du lanceur Ariane 5 pour élargir son exploitation dans l’attente de la mise en service du lanceur Ariane 6 ainsi que l’adaptation des filières actuelles de satellites géostationnaires à la propulsion électrique.
 
-<!-- tableau id=p392-t265 pages=392 -->
-| INDICATEUR 4.1 : Part du marché « ouvert » des lancements de satellites prise par la nouvelle version d’Ariane 5 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part du marché « ouvert » des lancements de satellites prise par la nouvelle version d’Ariane 5
 
 <!-- tableau id=p392-t302 pages=392 -->
 (du point de vue de l’usager)
@@ -18525,10 +18522,7 @@ Par ailleurs, un effort prioritaire a été consenti aux actions de recherche et
 
 Le ministère de la défense a entrepris une réforme de sa gouvernance de la science, recherche et technologie (S&T), qui a été validée en 2013. L’un des principes de cette nouvelle gouvernance est l’augmentation du périmètre d’intervention, en ajoutant aux études amont les activités menées sur subventions, et ceci afin de garantir la cohérence des actions menées et l’optimisation de l’emploi des ressources. Il s’agit, dans le cadre d’une concertation et d’une coopération du ministère avec la recherche civile, et avec les deux opérateurs bénéficiaires du programme (CNES et CEA), d’élaborer des projets de recherche duale d’intérêt défense bien identifiés, notamment par des orientations données à des programmes civils ou par l’adaptation de technologies civiles pour répondre à des besoins défense, à court et moyen terme. Le programme contribue également au cofinancement d’activités d’études et de recherche à caractères scientifique et technologique, qui permettent à la Défense de connaître très en amont les avancées de la recherche civile susceptibles d’être exploitées à plus ou moins long terme dans les systèmes d’armes.
 
-<!-- tableau id=p539-t418 pages=539 -->
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p539-t454 pages=539 -->
 (du point de vue du citoyen)

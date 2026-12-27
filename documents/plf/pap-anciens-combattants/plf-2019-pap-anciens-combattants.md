@@ -1061,16 +1061,13 @@ La cible 2020 du délai de traitement des dossiers PMI a été réajustée à 26
 
 #### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p039-t270 pages=39 -->
-Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
+Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS).
 
-|  |
-| --- |
-| Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS). INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p039-t376 pages=39 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 18 509 | 18 893 | 19 000 | 19 000 | 19 500 | 19 500 |
@@ -1105,16 +1102,13 @@ Les actions récurrentes engagées pour développer la télétransmission des fl
 
 #### Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
-<!-- tableau id=p040-t194 pages=40 -->
-Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
+L’objectif de performance de l’office national des anciens combattants et des victimes de guerre (ONAC-VG) aide à améliorer la qualité du service rendu aux bénéficiaires. Il s’agit de mesurer l’accroissement de la productivité des agents pour l’instruction des demandes de cartes et titres, puis de contrôler l’instruction des dossiers de cartes et titres en maintenant les effectifs au niveau utile compte tenu des variations de la charge de travail.
 
-|  |
-| --- |
-| L’objectif de performance de l’office national des anciens combattants et des victimes de guerre (ONAC-VG) aide à améliorer la qualité du service rendu aux bénéficiaires. Il s’agit de mesurer l’accroissement de la productivité des agents pour l’instruction des demandes de cartes et titres, puis de contrôler l’instruction des dossiers de cartes et titres en maintenant les effectifs au niveau utile compte tenu des variations de la charge de travail. INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p040-t324 pages=40 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de cartes et titres traités par agent | Nombre | 1 225 | 880 | 1 100 | 900 | 900 | 1 000 |

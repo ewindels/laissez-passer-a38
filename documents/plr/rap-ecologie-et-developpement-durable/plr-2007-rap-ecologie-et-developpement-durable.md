@@ -720,17 +720,13 @@ ACTION n° 05 : Lutte contre les pollutions de l’eau et des milieux aquatiques
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Limiter les risques technologiques et réduire l’impact des déchets et des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter les risques technologiques et réduire l’impact des déchets et des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement |
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP)
 
 <!-- tableau id=p027-t286 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETP) | ratio | 23 | 24,9 | 24 | 24 | 25 | 26 |
@@ -751,10 +747,7 @@ Commentaires techniques : La définition de l’indicateur a été revue en 2007
 <!-- p. 28 -->
 <!-- entete-page: 28 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
-<!-- tableau id=p028-t134 pages=28 -->
-| INDICATEUR 1.2 : Pourcentage des mesures fiables de la qualité de l’air rendu immédiatement disponible pour le public |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Pourcentage des mesures fiables de la qualité de l’air rendu immédiatement disponible pour le public
 
 <!-- tableau id=p028-t176 pages=28 -->
 (du point de vue du citoyen)
@@ -889,10 +882,7 @@ La réduction des dommages par l’amélioration des ouvrages et des dispositifs
 
 Commentaires techniques : Cet indicateur est calculé à partir de la base de données ERU (Eaux résiduaires urbaines). Le périmètre de cet indicateur est stabilisé depuis 2006 suite à une nouvelle révision des zones sensibles, qui a eu pour effet d’augmenter le nombre de station dans cette catégorie au détriment des deux autres catégories, et un re-découpage sur les autres agglomérations (+ 5 000 EH jusqu’en 2005 devenu ensuite + 2 000 EH).
 
-<!-- tableau id=p033-t422 pages=33 -->
-| INDICATEUR 4.2 : Taux d’équivalent-habitants couverts par des stations d’épuration conformes aux normes européennes |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Taux d’équivalent-habitants couverts par des stations d’épuration conformes aux normes européennes
 
 <!-- tableau id=p033-t465 pages=33 -->
 (du point de vue du citoyen)
@@ -2589,17 +2579,13 @@ ACTION n° 04 : Incitation à la gestion durable du patrimoine naturel
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p088-t127 pages=88 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Satisfaire aux obligations communautaires de bon état de l’eau et des milieux aquatiques en conciliant les différents usages de l’eau.
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire aux obligations communautaires de bon état de l’eau et des milieux aquatiques en conciliant les différents usages de l’eau. |
-| INDICATEUR 1.1 : Efficacité de la police de l’eau |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Efficacité de la police de l’eau
 
 <!-- tableau id=p088-t274 pages=88 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de l’activité consacrée aux contrôles ramenée à l’activité totale des ETP des services de police de l’eau | % | 15 | 14 | 20 | 16 | 16,1 | 20 |
@@ -4787,17 +4773,13 @@ ACTION n° 08 : Commission nationale du débat public
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p155-t127 pages=155 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable |
-| INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance
 
 <!-- tableau id=p155-t274 pages=155 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance | % | nd | 63 | 70 | 70 | 68 | 80 |

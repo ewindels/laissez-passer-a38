@@ -4594,14 +4594,11 @@ L'action comporte les postes suivants :
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers (du point de vue de l’usager) |
-| Cet objectif s’inscrit dans le cadre de la politique informatique du ministère dont l’un des axes forts est d’optimiser les relations du MAP et des usagers. Deux indicateurs viennent rendre compte du degré de réalisation de cet objectif. Le premier est un indicateur de qualité : il rend compte d’une politique qui cherche à simplifier la relation avec l’usager et à lui offrir des services plus étendus et de meilleure qualité. Le second est un indicateur d’efficience de la gestion : il mesure une action qui vise à réduire les charges de gestion en diminuant les erreurs d’identification des usagers et en développant la collaboration avec les autres administrations. INDICATEUR 1.1 : Indice de pénétration des téléprocédures |
-<!-- /tableau -->
+Cet objectif s’inscrit dans le cadre de la politique informatique du ministère dont l’un des axes forts est d’optimiser les relations du MAP et des usagers. Deux indicateurs viennent rendre compte du degré de réalisation de cet objectif. Le premier est un indicateur de qualité : il rend compte d’une politique qui cherche à simplifier la relation avec l’usager et à lui offrir des services plus étendus et de meilleure qualité. Le second est un indicateur d’efficience de la gestion : il mesure une action qui vise à réduire les charges de gestion en diminuant les erreurs d’identification des usagers et en développant la collaboration avec les autres administrations.
+
+### INDICATEUR 1.1 : Indice de pénétration des téléprocédures
 
 <!-- tableau id=p149-t347 pages=149 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

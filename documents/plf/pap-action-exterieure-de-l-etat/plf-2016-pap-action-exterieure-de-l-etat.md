@@ -3125,16 +3125,13 @@ Sous-indicateur 2.2.5 « Montant des recettes touristiques liées aux séjours d
 
 ### OBJECTIF N° 3 Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p095-t246 pages=95 -->
-OBJECTIF N° 3 Améliorer le pilotage et l'efficience dans la gestion des crédits
+Les ambitions de notre pays dans le domaine de la coopération culturelle, scientifique et universitaire nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action dans un contexte budgétaire contraint, il convient notamment de dynamiser les ressources externes.
 
-|  |
-| --- |
-| Les ambitions de notre pays dans le domaine de la coopération culturelle, scientifique et universitaire nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action dans un contexte budgétaire contraint, il convient notamment de dynamiser les ressources externes. INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p095-t384 pages=95 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 205,7 | 194 | 205,7 | 196 | 198 | 205,7 |

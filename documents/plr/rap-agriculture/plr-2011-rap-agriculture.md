@@ -8862,10 +8862,7 @@ Commentaires techniques
 
 Pour les grands projets immobiliers : Source des données : bureau du patrimoine immobilier du ministère. Mode de calcul de l'indicateur : nombre de projets : nombre de projets > 1 M€ lancés à la date de calcul de l'indicateur. Le pourcentage d'évolution compare la durée (ou le coût) cumulée prévisionnelle des projets à la date du calcul de l'indicateur, à la durée (ou le coût) cumulée prévisionnelle des projets, à la date de lancement des projets. Pour les grands projets informatiques : Sources des données : les données sont issues des revues d'assurance qualité réalisées pour chaque projet. Mode de calcul de l'indicateur : d'une part, l'indicateur mesure en pourcentage l'évolution de la durée prévisionnelle des projets à la date de calcul de l'indicateur, rapportée à la durée prévisionnelle des projets à leur lancement ; d'autre part, l'indicateur mesure en pourcentage l'évolution du coût prévisionnel des projets à la date de calcul de l'indicateur, rapportée au coût prévisionnel des projets à leur lancement. Le coût des projets inclut les coûts directs (externalisation de prestations de maîtrise d'œuvre, de recette...) et les coûts indirects (charges de personnel réalisant les fonctions de maître d'ouvrage et de maître d'œuvre). Les projets retenus sont les projets lancés à la date de calcul de l'indicateur dont le coût total estimé au lancement est supérieur à 1 M€. Une réévaluation des cibles a été effectuée à l’occasion du PAP 2012, portant les cibles pour 2013 à : 1 le « nombre de projets informatiques », < 10 le « pourcentage d’évolution de la durée des projets » et < 1,5 le « dépassement de coût cumulé ».
 
-<!-- tableau id=p247-t626 pages=247 -->
-| INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p247-t662 pages=247 -->
 (du point de vue du citoyen)

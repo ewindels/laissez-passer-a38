@@ -600,17 +600,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises |
-| INDICATEUR 1.1 Ecart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ecart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par Bpifrance financement (anciennement OSÉO) et le taux de croissance de la valeur ajoutée des entreprises comparables | points | 6,2 (génération 2009) | 8 (génération 2010) | >=10 (génération 2011) | >=10 (génération 2011) | 6,6 (génération 2011) | >=10 (génération 2012) |
@@ -702,16 +698,11 @@ En ce qui concerne l’indicateur 1.2 qui mesure le taux de pérennité à 3 ans
 
 ### OBJECTIF N° 2 Améliorer la qualité et l'efficacité du soutien aux entreprises à l'exportation
 
-<!-- tableau id=p026-t138 pages=26 -->
-OBJECTIF N° 2 Améliorer la qualité et l'efficacité du soutien aux entreprises à l'exportation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export
 
 <!-- tableau id=p026-t220 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export | ratio | 15,7 | 15,8 | 13,86 | 13,86 | 15,02 | ND |
@@ -749,16 +740,11 @@ Avec 5 612 départs de volontaires internationaux en entreprises (VIE) en poste 
 
 ### OBJECTIF N° 3 Répondre aux besoins des entrepreneurs en simplifiant l'environnement administratif des entreprises
 
-<!-- tableau id=p027-t138 pages=27 -->
-OBJECTIF N° 3 Répondre aux besoins des entrepreneurs en simplifiant l'environnement administratif des entreprises
-
-|  |
-| --- |
-| INDICATEUR 3.1 Complexité ressentie du dispositif réglementaire et administratif encadrant la création et le développement des entreprises |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Complexité ressentie du dispositif réglementaire et administratif encadrant la création et le développement des entreprises
 
 <!-- tableau id=p027-t232 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rang de classement international de la France en matière de réglementation favorisant la création et le développement des entreprises | rang | 23 | 29 | 26 | SO | 25 | 26 |
@@ -783,16 +769,11 @@ Il convient cependant d’observer qu’un certain nombre d’autres pays ont d�
 
 ### OBJECTIF N° 4 Assurer le fonctionnement loyal et sécurisé des marchés
 
-<!-- tableau id=p028-t138 pages=28 -->
-OBJECTIF N° 4 Assurer le fonctionnement loyal et sécurisé des marchés
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC)
 
 <!-- tableau id=p028-t232 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) | % | 40,7 | 41,5 | 41 | 41 | 42,3 | 41,5 |
@@ -851,16 +832,11 @@ L’indicateur 4.3, dont le résultat en 2014 s’élève à 61,3 %, n’est pas
 
 ### OBJECTIF N° 5 Rendre des décisions de qualité dans les délais
 
-<!-- tableau id=p029-t410 pages=29 -->
-OBJECTIF N° 5 Rendre des décisions de qualité dans les délais
-
-|  |
-| --- |
-| INDICATEUR 5.1 Délai moyen de réponse aux demandes d'avis |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Délai moyen de réponse aux demandes d'avis
 
 <!-- tableau id=p029-t490 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ARCEP - avis tarifaires | Jours | 11,6 | 7,29 | 15 | SO | 11,11 | 15 |
@@ -921,16 +897,11 @@ Pour l’Autorité de la concurrence, la réalisation n’est pas conforme à la
 
 ### OBJECTIF N° 6 Promouvoir l'offre touristique de qualité et le tourisme social en favorisant les partenariats financiers
 
-<!-- tableau id=p031-t182 pages=31 -->
-OBJECTIF N° 6 Promouvoir l'offre touristique de qualité et le tourisme social en favorisant les partenariats financiers
-
-|  |
-| --- |
-| INDICATEUR 6.1 Impact des politiques sociales de l'ANCV |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Impact des politiques sociales de l'ANCV
 
 <!-- tableau id=p031-t262 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre cumulé de bénéficiaires de l'action sociale | nombre | 210 038 | 226 325 | 239 000 | 211 277 | 227 100 | 260 000 |
@@ -4612,17 +4583,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p123-t127 pages=123 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p123-t332 pages=123 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des comptes trimestriels | Jours | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -4650,16 +4617,11 @@ L’indicateur traduit les engagements de qualité et de rapidité dans la diffu
 
 ### OBJECTIF N° 2 Traiter l'enquête de recensement dans les délais qui assurent la qualité
 
-<!-- tableau id=p124-t138 pages=124 -->
-OBJECTIF N° 2 Traiter l'enquête de recensement dans les délais qui assurent la qualité
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits
 
 <!-- tableau id=p124-t232 pages=124 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits | % | 99,989 | 100 | 100 | 100 | 100 | 100 |
@@ -4680,16 +4642,11 @@ En 2014, les trois phases se sont déroulées conformément au calendrier prévi
 
 ### OBJECTIF N° 3 Alléger la charge de réponse des entreprises aux enquêtes statistiques
 
-<!-- tableau id=p125-t138 pages=125 -->
-OBJECTIF N° 3 Alléger la charge de réponse des entreprises aux enquêtes statistiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA)
 
 <!-- tableau id=p125-t232 pages=125 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) | temps en mn | < 60 min | < 55 min | <= 53 min | <= 53 min | < 53 min | <= 50 min |
@@ -4711,16 +4668,11 @@ D’autres mesures sont en outre mises en pratique pour éviter que des petites 
 
 ### OBJECTIF N° 4 Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
 
-<!-- tableau id=p125-t585 pages=125 -->
-OBJECTIF N° 4 Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
-
-|  |
-| --- |
-| INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- tableau id=p125-t678 pages=125 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 en Euros constants (base 100 en 2006) | indice | 85,9 | 91,0 | <= 100 | <= 100 | 102,4 | <= 100 |
@@ -4752,16 +4704,11 @@ Il n’y aura pas de module ad-hoc en 2015, ce qui pourrait mécaniquement faire
 
 ### OBJECTIF N° 5 Améliorer la mesure des performances économiques et du progrès social
 
-<!-- tableau id=p127-t138 pages=127 -->
-OBJECTIF N° 5 Améliorer la mesure des performances économiques et du progrès social
-
-|  |
-| --- |
-| INDICATEUR 5.1 Nombre cumulé de nouvelles contributions de l'Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Nombre cumulé de nouvelles contributions de l'Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi
 
 <!-- tableau id=p127-t232 pages=127 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre cumulé de nouvelles contributions de l'Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi | Nombre | 2 | 4 | 6 | SO | 6 | 8 |
@@ -6070,17 +6017,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p159-t127 pages=159 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p159-t332 pages=159 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015** Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du PIB |  |  |  |  |  |  |  |
@@ -6174,16 +6117,11 @@ Le montant porté dans la colonne « réalisation 2014 » est un résultat provi
 
 ### OBJECTIF N° 2 Contribuer à l'accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d'application de la législation fiscale
 
-<!-- tableau id=p162-t150 pages=162 -->
-OBJECTIF N° 2 Contribuer à l'accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d'application de la législation fiscale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délais de production des textes d’application |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délais de production des textes d’application
 
 <!-- tableau id=p162-t232 pages=162 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de textes d’application publiés dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | 76,2 | 57,65 | 75 | 70 | 74,32 | 75 |
@@ -6209,16 +6147,11 @@ Le nombre important de textes et de commentaires à publier ainsi que leur compl
 
 ### OBJECTIF N° 3 Assurer la transposition des directives européennes dans les délais
 
-<!-- tableau id=p162-t624 pages=162 -->
-OBJECTIF N° 3 Assurer la transposition des directives européennes dans les délais
-
-|  |
-| --- |
-| INDICATEUR 3.1 Performance des services pour la transposition des directives sous la responsabilité de la Direction générale du Trésor |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Performance des services pour la transposition des directives sous la responsabilité de la Direction générale du Trésor
 
 <!-- tableau id=p162-t717 pages=162 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Performance administrative | ratio | 1 | 1 | 1 | SO | 1 | 1 |
@@ -6260,16 +6193,11 @@ S’agissant de la performance communautaire, la réalisation 2014 de 0,7 se sit
 
 ### OBJECTIF N° 4 Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
-<!-- tableau id=p163-t550 pages=163 -->
-OBJECTIF N° 4 Assurer l'efficacité du réseau international de la Direction générale du Trésor
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de satisfaction sur les demandes de veilles sectorielles et d'analyses comparatives internationales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de satisfaction sur les demandes de veilles sectorielles et d'analyses comparatives internationales
 
 <!-- tableau id=p163-t643 pages=163 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des administrations clientes sur les veilles et études comparatives internationales | % | 96 | 100 | >=95 | SO | 100 | >=95 |
@@ -6298,16 +6226,11 @@ Dans ce contexte, un nouvel indicateur a été défini dans le PAP 2015. Il est 
 
 ### OBJECTIF N° 5 Assurer un traitement efficace du surendettement
 
-<!-- tableau id=p164-t379 pages=164 -->
-OBJECTIF N° 5 Assurer un traitement efficace du surendettement
-
-|  |
-| --- |
-| INDICATEUR 5.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p164-t460 pages=164 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier sur l'ensemble de la procédure | mois | 4,02 | 4,09 | 3,80 | 4 | 4,03 | 3,60 |
@@ -7525,17 +7448,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p195-t127 pages=195 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir les plans industriels les plus structurants pour les filières
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir les plans industriels les plus structurants pour les filières |
-| INDICATEUR 1.1 Ratio des investissements privés générés par les investissements publics en faveur des projets industriels d'avenir |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio des investissements privés générés par les investissements publics en faveur des projets industriels d'avenir
 
 <!-- tableau id=p195-t320 pages=195 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio des investissements privés générés par les investissements publics en faveur des projets industriels d'avenir | Nb | SO | SO | (*) | 0(*) | 0(*) | 2 |
@@ -7553,16 +7472,11 @@ Par construction, le ratio des investissements privés par rapport aux investiss
 
 ### OBJECTIF N° 2 Soutenir l'industrialisation des résultats de projets de R&D
 
-<!-- tableau id=p195-t589 pages=195 -->
-OBJECTIF N° 2 Soutenir l'industrialisation des résultats de projets de R&D
-
-|  |
-| --- |
-| INDICATEUR 2.1 Volume du chiffre d'affaires développé grâce aux industrialisations soutenues dans le programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Volume du chiffre d'affaires développé grâce aux industrialisations soutenues dans le programme
 
 <!-- tableau id=p195-t670 pages=195 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA directement lié à ces innovations | M€ | SO | SO | (*) | 0(*) | 0(*) | ND |
@@ -7583,16 +7497,11 @@ Les premières retombées en termes de chiffre d’affaires des projets ne sont 
 
 ### OBJECTIF N° 3 Soutenir la modernisation des moyens de production sur le territoire par la robotisation
 
-<!-- tableau id=p196-t262 pages=196 -->
-OBJECTIF N° 3 Soutenir la modernisation des moyens de production sur le territoire par la robotisation
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de robots installés par les entreprises bénéficiaires du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de robots installés par les entreprises bénéficiaires du programme
 
 <!-- tableau id=p196-t342 pages=196 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de robots installés par les entreprises bénéficiaires du programme | Nb | SO | SO | (*) | 0(*) | 0(*) | 100 |
@@ -7986,17 +7895,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p208-t127 pages=208 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir par des interventions en capital les entreprises porteuses des innovations de rupture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir par des interventions en capital les entreprises porteuses des innovations de rupture |
-| INDICATEUR 1.1 Volume du chiffre d’affaires des innovations de rupture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Volume du chiffre d’affaires des innovations de rupture
 
 <!-- tableau id=p208-t308 pages=208 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume du chiffre d'affaires crée par la commercialisation d'innovations de rupture soutenues dans le cadre du programme | % | SO | SO | (*) | 0(*) | 0(*) | 0 |
@@ -8014,16 +7919,11 @@ Les premières retombées en termes de chiffre d’affaires des projets ne sont 
 
 ### OBJECTIF N° 2 Apporter un soutien financier aux projets d’innovation de modèle économique ou de procédé
 
-<!-- tableau id=p208-t598 pages=208 -->
-OBJECTIF N° 2 Apporter un soutien financier aux projets d’innovation de modèle économique ou de procédé
-
-|  |
-| --- |
-| INDICATEUR 2.1 Volume du chiffre d'affaires développé grâce aux innovations de modèles et de procédé |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Volume du chiffre d'affaires développé grâce aux innovations de modèles et de procédé
 
 <!-- tableau id=p208-t679 pages=208 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA directement lié à ces innovations | M€ | SO | SO | (*) | 0(*) | 0(*) | 50 |
@@ -8044,16 +7944,11 @@ Les premières retombées en termes de chiffre d’affaires des projets ne sont 
 
 ### OBJECTIF N° 3 Financer des projets innovants de développement de la culture de l’innovation et de l’entrepreneuriat dans les établissements d’enseignement
 
-<!-- tableau id=p209-t274 pages=209 -->
-OBJECTIF N° 3 Financer des projets innovants de développement de la culture de l’innovation et de l’entrepreneuriat dans les établissements d’enseignement
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pourcentage d’une classe d’âge sensibilisé à l’innovation et l’entrepreneuriat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage d’une classe d’âge sensibilisé à l’innovation et l’entrepreneuriat
 
 <!-- tableau id=p209-t354 pages=209 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d’une classe d’âge sensibilisé à l’innovation et l’entrepreneuriat | % | SO | SO | (*) | 0(*) | 0(*) | 15 |
@@ -8071,16 +7966,11 @@ Le lancement de l’appel à projets fin 2014 « culture de l’innovation et de
 
 ### OBJECTIF N° 4 Sécuriser les actifs de propriété industrielle les plus structurants pour les filières émergentes d’intérêt stratégique
 
-<!-- tableau id=p209-t618 pages=209 -->
-OBJECTIF N° 4 Sécuriser les actifs de propriété industrielle les plus structurants pour les filières émergentes d’intérêt stratégique
-
-|  |
-| --- |
-| INDICATEUR 4.1 Chiffre d'affaires associé à l'exploitation de la PI licencié par le fonds souverain de brevets |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Chiffre d'affaires associé à l'exploitation de la PI licencié par le fonds souverain de brevets
 
 <!-- tableau id=p209-t699 pages=209 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA directement lié à l'exploitation de la PI dans les PME et ETI clientes | M€ | SO | SO | (*) | 0(*) | 0(*) | 5 |
@@ -8101,16 +7991,11 @@ La mise en place du fonds fin 2014 implique que les premiers flux de chiffres d�
 
 ### OBJECTIF N° 5 Soutenir les projets d’innovation les plus structurants des pôles de compétitivité
 
-<!-- tableau id=p210-t260 pages=210 -->
-OBJECTIF N° 5 Soutenir les projets d’innovation les plus structurants des pôles de compétitivité
-
-|  |
-| --- |
-| INDICATEUR 5.1 Quotité des avances remboursables effectivement remboursée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Quotité des avances remboursables effectivement remboursée
 
 <!-- tableau id=p210-t340 pages=210 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Quotité des avances remboursables effectivement remboursée | % | SO | SO | (*) | 0(*) | 0(*) | ND |
@@ -8584,17 +8469,13 @@ Pour ce qui concerne l’exercice 2014, l’évaluation des projets adossés au 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p225-t127 pages=225 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser le développement de l’économie numérique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser le développement de l’économie numérique |
-| INDICATEUR 1.1 Ratio des investissements privés générés par les investissements publics du Fonds national pour la société numérique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio des investissements privés générés par les investissements publics du Fonds national pour la société numérique
 
 <!-- tableau id=p225-t320 pages=225 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier généré par les investissements publics sur les investissements privés | % | SO | SO | 100 | ND (*) | 0 (*) | 100 |
@@ -8627,16 +8508,11 @@ Par construction le ratio des investissements privés par rapport aux investisse
 
 ### OBJECTIF N° 2 Créer un environnement stimulant le développement des écosystèmes d’entreprises du secteur numérique et la croissance de champions français du numérique
 
-<!-- tableau id=p226-t150 pages=226 -->
-OBJECTIF N° 2 Créer un environnement stimulant le développement des écosystèmes d’entreprises du secteur numérique et la croissance de champions français du numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Développement des entreprises identifiées et bénéficiant des programmes d’accélération au sein des « Quartiers numériques » |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Développement des entreprises identifiées et bénéficiant des programmes d’accélération au sein des « Quartiers numériques »
 
 <!-- tableau id=p226-t244 pages=226 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chiffre d’affaires | M€ | SO | SO | ND | ND (*) | 0 (*) | 250 |

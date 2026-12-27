@@ -407,14 +407,9 @@ ACTION n° 02 : Régimes de retraite des transports terrestres
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif d’efficacité de gestion (du point de vue du citoyen et de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif d’efficacité de gestion (du point de vue du citoyen et de l’usager) |
-| INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 <!-- tableau id=p020-t286 pages=20 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -473,11 +468,7 @@ INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 Commentaires techniques : source SNCF La réalisation 2006 est meilleure que la cible initiale, ce résultat positif constitue la nouvelle référence et entraînera le recalage des cibles ultérieures dans le PAP 2008.
 
-<!-- tableau id=p021-t464 pages=21 -->
-| INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : |
-| --- |
-| au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance |
-<!-- /tableau -->
+## INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 <!-- tableau id=p021-t518 pages=21 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -993,14 +984,9 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Réduire le délai moyen de traitement d’un dossier (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Réduire le délai moyen de traitement d’un dossier (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
 <!-- tableau id=p039-t274 pages=39 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -1042,10 +1028,7 @@ Commentaires techniques : Le délai de traitement imputable à l’administratio
 
 S’agissant de l’indicateur “pourcentage de pensions payées suivant la date du premier paiement dû”, la prévision 2006 du premier sous indicateur (% de pensions payées suivant la date du premier paiement dû dans le délai d’un mois) est pratiquement atteinte. Il enregistre au demeurant une progression de plus 0,5 points par rapport au résultat 2005. En ce qui concerne le second sous indicateur (% de pensions payées suivant la date du premier paiement dû dans le délai de deux mois), l’objectif n’est pas atteint et marque même un recul par rapport à la situation atteinte en 2005. Ce second objectif qui correspond au traitement des dossiers techniquement les plus difficiles mérite donc d’être révisé : il paraît aujourd’hui plus pertinent de se fixer une cible de 62% à l’horizon 2009, dans l’attente des améliorations qui seront apportées par la refonte de l’application “pensions”. Le résultat de l’indicateur “délai moyen de traitement d’une feuille de soins papier“ est en retrait par rapport à l’objectif initial. Ce résultat s’explique par une réorganisation des centres de liquidation des prestations, réorganisation qui a généré des retards sur la première partie de l’année, de sorte que le résultat observé en moyenne annuelle dépasse l’objectif cible. Toutefois, il convient également de signaler que l’indicateur était descendu au dessous de l’objectif cible de 7 jours dès le mois d’octobre 2006. Il convient également de souligner que ces délais restent inférieurs à ceux observés au régime général (13 jours en 2005, 12,5 jours jusqu’en septembre 2006). Pour compléter cet indicateur, un indicateur sur le suivi du délai de traitement des feuilles de soins électroniques a été mis en place : le résultat 2006 (2,98 jours) est également meilleur que celui du régime général (8 jours en 2005 pour le délai de remboursement des FSE aux assurés, 4,5 jours en 2005 pour le délai de traitement des FSE aux professionnels de santé). Le résultat de l’indicateur « délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours) » est satisfaisant et n’appelle pas en conséquence de commentaires particuliers.
 
-<!-- tableau id=p040-t434 pages=40 -->
-| OBJECTIF n° 2 : Optimiser le taux de recouvrement des cotisations (du point de vue de l’usager et du contribuable) |
-| --- |
-<!-- /tableau -->
+## OBJECTIF n° 2 : Optimiser le taux de recouvrement des cotisations (du point de vue de l’usager et du contribuable)
 
 ## INDICATEUR 2.1 : Taux de recouvrement « global ».
 
@@ -1689,14 +1672,9 @@ ACTION n° 08 : Ajustement comptable exceptionnel sur le compte d’affectation 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Réduire le délai moyen de traitement d’un dossier (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Réduire le délai moyen de traitement d’un dossier (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p064-t274 pages=64 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |

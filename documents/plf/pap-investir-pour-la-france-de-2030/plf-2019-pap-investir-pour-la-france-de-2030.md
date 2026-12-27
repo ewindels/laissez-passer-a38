@@ -312,17 +312,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer l'innovation pédagogique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer l'innovation pédagogique |
-| INDICATEUR 1.1 Part des établissements scolaires/écoles impliqués dans des projets collaboratifs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p016-t290 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des établissements scolaires et des écoles qui collaborent avec des établissements d’enseignement supérieur et laboratoires de recherche | % | SO | 0,8 (554) | SO | 0,8 (554) | 1 | 1,2 |
@@ -348,16 +344,11 @@ La part des établissements augmente progressivement au fil du déploiement de l
 
 ### Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
-<!-- tableau id=p017-t152 pages=17 -->
-Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français les mieux classés dans le classement de l’Université de Leiden |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français les mieux classés dans le classement de l’Université de Leiden
 
 <!-- tableau id=p017-t245 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du rang moyen des 10 universités françaises les mieux classées fin 2010 en fonction du nombre de leurs publications les plus citées | Nombre (rang) | 167 | 124 | SO | 112 | 104 | 100 |
@@ -393,16 +384,11 @@ Source des données : classement Leiden
 
 ### Ouvrir les établissements à de nouveaux modes de gestion
 
-<!-- tableau id=p018-t152 pages=18 -->
-Ouvrir les établissements à de nouveaux modes de gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p018-t233 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des cofinancements dans le financement total | % | 27,8 | 31,8 | 30 | 35,8 | 37 | 40 |
@@ -918,17 +904,13 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t127 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faciliter l'appropriation de l'innovation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faciliter l'appropriation de l'innovation |
-| INDICATEUR 1.1 Part de brevets déposés par les SATT, les IRT et les ITE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part de brevets déposés par les SATT, les IRT et les ITE
 
 <!-- tableau id=p036-t290 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des brevets déposés par les SATT, les IRT et les ITE dans l’ensemble des brevets déposés en France | % | 3,5 | 2,9 | SO | 3,5 | 4 | 5 |
@@ -967,16 +949,11 @@ Le PIA3 a prévu une enveloppe de 200 M€ pour financer les SATT les plus perfo
 
 ### Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-<!-- tableau id=p037-t262 pages=37 -->
-Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de réussite commerciale des démonstrateurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de réussite commerciale des démonstrateurs
 
 <!-- tableau id=p037-t343 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part d’avances remboursables remboursées par rapport aux avances remboursables versées aux porteurs de projets | % | 4,2 | 4,2 | SO | 4 | 4,5 | 5 |
@@ -1420,17 +1397,13 @@ Comme dans les PIA précédents, les fonds d'investissement auront un fonctionne
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p054-t127 pages=54 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 Taux de pérennité des entreprises soutenues |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p054-t290 pages=54 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de pérennité à 3 ans des entreprises soutenues et le taux de pérennité à 3 ans des entreprises créées en France | Points | SO | 28,7 | supérieur ou égal à 10 | 22,4 | supérieur ou égal à 15 | supérieur ou égal à 15 |
@@ -1473,16 +1446,11 @@ Source des données : France Invest et INSEE
 
 ### Soutenir la modernisation des entreprises françaises
 
-<!-- tableau id=p055-t263 pages=55 -->
-Soutenir la modernisation des entreprises françaises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution du nombre de partenaires privés impliqués dans des projets d’innovation collaborative (PSPC) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution du nombre de partenaires privés impliqués dans des projets d’innovation collaborative (PSPC)
 
 <!-- tableau id=p055-t356 pages=55 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance du nombre de partenaires privés impliqués dans des projets d’innovation collaborative (PSPC) | % | SO | \+7,5 | SO | \+5 | \+5 | \+5 |

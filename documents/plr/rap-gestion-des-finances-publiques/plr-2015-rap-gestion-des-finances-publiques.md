@@ -801,17 +801,13 @@ En effet, alors que les charges de la DGFiP ne cessent de croître, elle contrib
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude |
-| INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme)
 
 <!-- tableau id=p031-t308 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'usagers particuliers respectant leurs obligations déclaratives | % | 98,47 | 98,40 | >=98 | >=98 | 98,26 | >=98 |
@@ -959,16 +955,11 @@ Enfin, le taux d’abandon contentieux des rappels suite à contrôle fiscal ext
 
 ### Payer rapidement et contrôler efficacement les dépenses publiques
 
-<!-- tableau id=p035-t152 pages=35 -->
-Payer rapidement et contrôler efficacement les dépenses publiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai de paiement des dépenses publiques |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai de paiement des dépenses publiques
 
 <!-- tableau id=p035-t232 pages=35 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai global de paiement des dépenses de l'Etat | Jours | 19,4 | 18,27 | 21 | 21 | 18,96 | 20 |
@@ -1045,16 +1036,11 @@ Dans le cadre de l’extension du traitement de la dépense de l’État en mode
 
 ### Développer la qualité de service
 
-<!-- tableau id=p037-t152 pages=37 -->
-Développer la qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 Qualité des comptes publics |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Qualité des comptes publics
 
 <!-- tableau id=p037-t232 pages=37 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de qualité des comptes de l'Etat | % | 99,87 | 100 | 97 | 97 | 96,32 | 98 |
@@ -1218,16 +1204,11 @@ Enfin, le taux de retraites calculées à partir des comptes individuels retrait
 
 ### Améliorer l'efficience de la DGFiP
 
-<!-- tableau id=p041-t581 pages=41 -->
-Améliorer l'efficience de la DGFiP
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p041-t662 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur l'impôt | % | 0,88 | 0,86 | 0,85 | 0,83 | 0,82 | 0,80 |
@@ -3760,17 +3741,13 @@ Le programme « Conduite et pilotage des politiques économiques et financières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'information auprès du Parlement et des publics externes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'information auprès du Parlement et des publics externes |
-| INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat
 
 <!-- tableau id=p102-t308 pages=102 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de documentation des indicateurs | % | 99 | 99 | 99 | SO | 99 | 99 |
@@ -3818,16 +3795,11 @@ La finalité de la communication conduite à partir des crédits de ce programme
 
 ### Améliorer la qualité des prestations de service aux administrations
 
-<!-- tableau id=p104-t152 pages=104 -->
-Améliorer la qualité des prestations de service aux administrations
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de satisfaction des commanditaires/clients |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p104-t232 pages=104 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des commanditaires des missions de l'IGF (1) | % | 92,2 | 87,2 | 91 | SO | 89,8 | 91 |
@@ -3882,16 +3854,11 @@ La trajectoire 2016-2017 s’appuie, quant à elle, sur une prévision de moindr
 
 ### Mettre en oeuvre une gestion personnalisée des ressources humaines
 
-<!-- tableau id=p105-t538 pages=105 -->
-Mettre en oeuvre une gestion personnalisée des ressources humaines
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des agents de catégorie C ayant suivi au moins une formation dans l'année |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des agents de catégorie C ayant suivi au moins une formation dans l'année
 
 <!-- tableau id=p105-t620 pages=105 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents de catégorie C ayant suivi au moins une formation dans l'année. | % | 78,9 | 74,5 | 70 | SO | 58 | 70 |
@@ -3943,16 +3910,11 @@ Ces deux indicateurs sont supprimés des documents budgétaires 2016. En effet, 
 
 ### Améliorer les conditions d'emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d'action sociale adaptées.
 
-<!-- tableau id=p107-t164 pages=107 -->
-Améliorer les conditions d'emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d'action sociale adaptées.
-
-|  |
-| --- |
-| INDICATEUR 4.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p107-t256 pages=107 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 77,04 | 77,4 | >= 77 | 77,4 | 77,58 | >= 77 |
@@ -3979,16 +3941,11 @@ Enfin, la cible fixée pour le troisième sous-indicateur, relatif aux familles 
 
 ### Maîtriser le coût des fonctions support
 
-<!-- tableau id=p108-t230 pages=108 -->
-Maîtriser le coût des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 5.1 transversal Gains relatifs aux actions achat interministérielles animées par le SAE |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 transversal Gains relatifs aux actions achat interministérielles animées par le SAE
 
 <!-- tableau id=p108-t310 pages=108 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gains relatifs aux actions achat interministérielles animées par le SAE | Millions d'€ | 104,3 | 102 | 100 | 102 | 146 | 100 |
@@ -6027,17 +5984,13 @@ La DGDDI poursuivra également les chantiers engagés en matière de simplificat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p157-t127 pages=157 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
 
-|  |
-| --- |
-| OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens |
-| INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande
 
 <!-- tableau id=p157-t320 pages=157 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 9 522 | 10 175 | 8 500 | 8 500 | 10 955 | 9 100 |
@@ -6113,16 +6066,11 @@ Les résultats de l’année 2015 sont une nouvelle fois en progression et la ci
 
 ### Soutenir le développement des entreprises à l'international
 
-<!-- tableau id=p160-t152 pages=160 -->
-Soutenir le développement des entreprises à l'international
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement)
 
 <!-- tableau id=p160-t244 pages=160 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement) | % | 31,1 | 32,7 | 35 | 35 | 33,7 | 40 |
@@ -6175,16 +6123,11 @@ Sur ce point, il convient également de souligner que la dématérialisation en 
 
 ### Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
 
-<!-- tableau id=p161-t656 pages=161 -->
-Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d’intervention sur les recettes douanières |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d’intervention sur les recettes douanières
 
 <!-- tableau id=p161-t736 pages=161 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur les recettes douanières | % | 0,45 | 0,45 | 0,44 | 0,44 | 0,44 | 0,42 |
@@ -8216,17 +8159,13 @@ France Domaine s’assure du respect des grandes orientations du programme défi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p212-t127 pages=212 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le coût de l'entretien relevant du propriétaire par la mise en place d'une maintenance préventive et la réalisation des contrôles réglementaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le coût de l'entretien relevant du propriétaire par la mise en place d'une maintenance préventive et la réalisation des contrôles réglementaires |
-| INDICATEUR 1.1 Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif
 
 <!-- tableau id=p212-t320 pages=212 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif | % | 48 | 44 | 58 | 50 | 62 | 65 |
@@ -9039,17 +8978,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p236-t127 pages=236 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p236-t332 pages=236 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents de catégorie B de la filière administrative s'inscrivant dans un dispositif de simplification indemnitaire | % | 0 | 0 | nd | 30 | 100 | nd |
@@ -9122,16 +9057,11 @@ Le Gouvernement s’est engagé à procéder à une nouvelle concertation avant 
 
 ### Optimiser la formation initiale des fonctionnaires
 
-<!-- tableau id=p238-t152 pages=238 -->
-Optimiser la formation initiale des fonctionnaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p238-t232 pages=238 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût complet annuel d'un élève IRA | € | 60 090 | 59 802 | 60 425 | 60 236 | 60 839 | 60 425 |
@@ -9173,16 +9103,11 @@ Concernant l’ENA, le coût annuel d’un élève s’élève à 85 032 € en 
 
 ### Optimiser la réponse aux besoins des agents en matière d’action sociale
 
-<!-- tableau id=p239-t350 pages=239 -->
-Optimiser la réponse aux besoins des agents en matière d’action sociale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p239-t444 pages=239 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale dans le coût total pour l'Etat | % | 3,96 | 4,47 | 4,21 | 4,20 | 4,24 | 4,20 |

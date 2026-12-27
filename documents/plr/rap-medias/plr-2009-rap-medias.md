@@ -607,17 +607,13 @@ ACTION n° 02 : Aides à la presse
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse |
-| INDICATEUR 1.1 : Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p029-t262 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA provenant des marchés à fort potentiel de croissance | M€ | 29,7 | 30,3 |  | 37,6 | 32,7 |  |
@@ -787,10 +783,7 @@ Commentaires techniques
 
 L’effet de levier des aides à l’investissement attribuées dans le cadre du fonds d’aide à la modernisation de la presse, du fonds d’aide au développement des services en ligne des entreprises de presse et de l’aide à la modernisation des diffuseurs de presse est mesuré par le rapport entre le montant total des projets soutenus et le montant des aides attribuées pour soutenir ces projets. Sources des données : DGMIC
 
-<!-- tableau id=p033-t460 pages=33 -->
-| INDICATEUR 5.2 : Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- tableau id=p033-t503 pages=33 -->
 (du point de vue du contribuable)
@@ -1674,17 +1667,13 @@ ACTION n° 02 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité |
-| INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective
 
 <!-- tableau id=p064-t262 pages=64 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d’une subvention sélective | % | 92 | 92 | 80 | 90 | 91 | 80 |
@@ -2475,17 +2464,13 @@ ACTION n° 01 : Action audiovisuelle extérieure
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p096-t127 pages=96 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer la présence française et francophone dans le paysage audiovisuel mondial |
-| INDICATEUR 1.1 : Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Audience réelle
 
 <!-- tableau id=p096-t262 pages=96 -->
+(du point de vue du citoyen)
+
 | Audience réelle | Unité › % audience | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 |  |  |  |  |  |  |  |

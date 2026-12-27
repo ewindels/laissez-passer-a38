@@ -546,14 +546,11 @@ ACTION n° 03 : Soutien technique, administratif et commercial
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données (du point de vue de l’usager et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Intégration et édition des données. INDICATEUR 1.1 : Taux moyen de saisie à la source |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Intégration et édition des données.
+
+## INDICATEUR 1.1 : Taux moyen de saisie à la source
 
 <!-- tableau id=p025-t284 pages=25 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

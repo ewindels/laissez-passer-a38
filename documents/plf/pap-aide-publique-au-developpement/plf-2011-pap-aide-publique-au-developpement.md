@@ -1777,11 +1777,7 @@ Sources des données : AFD / MAEE et Base de données du Comité d’aide au dé
 
 (1) : Aide extérieure communautaire : FED et part APD du budget général de la CE Cette politique de l’UE envers l’Afrique sub-saharienne s’inscrit dans la même logique que la politique d’APD française. L’évolution de ce sous-indicateur peut ainsi témoigner des efforts conduits pour renforcer l’influence de la France au sein des instances de décision européennes.
 
-<!-- tableau id=p071-t657 pages=71 -->
-| INDICATEUR 2.2 : Evaluation de la performance des organismes mettant en oeuvre cette politique par |
-| --- |
-| rapport aux engagements des contrats d’objectifs et de moyens (COM) ou contrats d’objectifs et de performance (COP) |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Evaluation de la performance des organismes mettant en oeuvre cette politique par rapport aux engagements des contrats d’objectifs et de moyens (COM) ou contrats d’objectifs et de performance (COP)
 
 <!-- tableau id=p071-t706 pages=71 -->
 (du point de vue du contribuable)
@@ -3685,10 +3681,7 @@ Cette action s’inscrit dans une dimension bilatérale et concerne des programm
 
 S’assurer que l'objectif de 20 accords relatifs à la gestion concertée des flux migratoires et de développement solidaire soit atteint en 2013 et que les actions financées dans le cadre des projets solidaires impliquent les migrants installés en France.
 
-<!-- tableau id=p128-t294 pages=128 -->
-| INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
 (du point de vue du citoyen)
 

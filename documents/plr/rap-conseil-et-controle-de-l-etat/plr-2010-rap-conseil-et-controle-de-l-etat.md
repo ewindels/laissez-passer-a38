@@ -921,10 +921,7 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 
 Les taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs et des décisions de la Cour nationale du droit d’asile ont diminué. La légère progression du taux d’annulation par le Conseil d’État des jugements des arrêts des cours administratives, et par les cours administratives d’appel des jugements de tribunaux administratifs, est trop faible pour être significative. OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
-<!-- tableau id=p033-t391 pages=33 -->
-| INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel
 
 <!-- tableau id=p033-t427 pages=33 -->
 (du point de vue du contribuable)

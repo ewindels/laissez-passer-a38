@@ -583,17 +583,13 @@ La répartition des crédits de ce programme entre régions est fixée à l’ar
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître les effectifs d’apprentis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître les effectifs d’apprentis |
-| INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p028-t308 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif d'apprentis au 31 décembre de l'année considérée | Nombre | 409 331 | 405 205 | 485 000 | 450 000 | ND | 500 000 |

@@ -3649,10 +3649,7 @@ Précisions méthodologiques
 
 L’indicateur est calculé en mesurant le niveau d’avancement des mesures annoncées lors des quatre premiers conseils de modernisation des politiques publiques. La collecte des éléments qui permettent de mesurer l’état d’avancement des mesures se fait auprès des ministères en charge de la mise en œuvre des réformes, notamment auprès des secrétariats généraux, chargés du suivi de la RGPP au sein de leur ministère. Ces éléments figurent dans un rapport public qui dresse plusieurs fois par an l’état d’avancement de la RGPP.
 
-<!-- tableau id=p118-t594 pages=118 -->
-| OBJECTIF n° 2 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 2 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat
 
 La DGME est chargée d’animer et de conduire, en liaison avec les ministères, les travaux interministériels de modernisation de l’État. Elle travaille avec toutes les administrations (services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales) pour construire les référentiels et le cadre de la modernisation, accompagner les expérimentations et veiller à leur généralisation, mutualiser les bonnes pratiques. En entretenant un contact permanent et étroit avec les différentes administrations, en portant des initiatives interministérielles et en coordonnant les chantiers ministériels de modernisation de l’État, la DGME s’efforce d’ajuster en permanence le rythme de ses travaux et les offres d’appui qu’elle propose aux besoins précis des ministères. L’indicateur proposé porte sur le niveau de satisfaction des principaux cadres de l’État quant à l’appui apporté aux administrations par la DGME pour la conduite des travaux de modernisation de l’État, au travers d’actions telles que la mise en place des sites Internet et extranet, des lettres d’information, l’animation des réseaux interministériels, la création de modules de formation, de guides méthodologiques, l’élaboration de référentiels, un appui technique aux services, la participation aux séminaires organisés par les administrations, etc.
 
@@ -9786,10 +9783,7 @@ L’indicateur global est calculé à partir de quatre ratios « engagements ré
 
 - les conditions de travail, l’environnement professionnel et l’action sociale.
 
-<!-- tableau id=p297-t539 pages=297 -->
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique concernée par le dispositif de rémunération à la performance |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique concernée par le dispositif de rémunération à la performance
 
 (du point de vue du contribuable)
 

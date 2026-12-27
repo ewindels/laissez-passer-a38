@@ -1189,10 +1189,7 @@ Source des données : Les données sont issues du greffe de la Cour de cassation
 
 Mode de calcul : Il s’agit du nombre d’affaires faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et non plus rapporté aux seuls pourvois portés devant la Cour de cassation. Ne sont pas comptabilisées dans ce mode de calcul, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Le nouveau mode de calcul a été appliqué rétroactivement aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur. Donnée disponible vers mai 2011 (publication du rapport annuel d’activité).
 
-<!-- tableau id=p041-t652 pages=41 -->
-| INDICATEUR 1.6 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.6 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p041-t688 pages=41 -->
 (du point de vue du contribuable)

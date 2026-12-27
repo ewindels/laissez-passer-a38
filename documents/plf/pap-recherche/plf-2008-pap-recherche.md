@@ -1315,10 +1315,7 @@ Précisions méthodologiques : Mode de calcul : nombre d’entrées / nombre de 
 
 - une modernisation des accès aux collections très attractive : portails d’accès, Wifi, postes de consultation informatique nombreux. A côté des contrats de projets Etat - Régions, les contrats d’établissement constituent le levier principal des actions d’amélioration des services et des conditions d’accueil.
 
-<!-- tableau id=p052-t372 pages=52 -->
-| INDICATEUR 6.3 : Consultation des ressources électroniques : nombre de documents téléchargés et taux de demandes satisfaites |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.3 : Consultation des ressources électroniques : nombre de documents téléchargés et taux de demandes satisfaites
 
 <!-- tableau id=p052-t415 pages=52 -->
 (du point de vue de l’usager)
@@ -4622,10 +4619,7 @@ Le développement de l’accueil d’étudiants étrangers dans les établisseme
 
 Précisions méthodologiques : Cet indicateur présente la moyenne de l’offre CROUS pour les étudiants boursiers. Le nombre d’académies qui ne sont pas dans une fourchette moyenne permet de mesurer la disparité de l’offre et son évolution. Source des données : CNOUS/CROUS Commentaires : Les cibles ont été revues à la hausse. D’une part la montée en charge du plan Anciaux amorcée en 2006 se confirme en 2007 et ne pourra que s’amplifier dans les années suivantes même si certaines difficultés subsistent encore : rareté et coût élevé du foncier, surcoûts liés à l’envolée de l’indice des coûts de la construction ou à l’intégration de la Haute qualité environnementale (HQE) dans les opérations immobilières. D’autre part, le respect des engagements pris dans le cadre du plan Anciaux constitue une des priorités rappelées par la ministre dans le cadre du chantier sur les conditions de vie étudiante. Un bilan très complet de la mise en œuvre de ce plan va être réalisé en vue de proposer des réponses aux blocages identifiés dès la fin de l’année 2007.
 
-<!-- tableau id=p158-t476 pages=158 -->
-| INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p158-t518 pages=158 -->
 (du point de vue de l’usager)
@@ -6176,10 +6170,7 @@ Les organismes de recherche du programme forment un socle de production de conna
 
 Précisions méthodologiques : Cet indicateur mesure la part des demandes de dépôts de brevets faites par les opérateurs du programme, en référence française ou européenne (UE 25), enregistrées à l’INPI (Institut national de la propriété industrielle) et à l’OEB (Office européen de brevets), en demande directe et en PCT (Patent Cooperation Treaty) – cette voie permet à tout déposant, où qu’il soit dans le monde, de déposer une demande de brevets simultanément dans 120 pays. La date utilisée est ici celle de la publication de la demande de dépôt. Toutes les demandes de brevets n’aboutissent pas à une délivrance, mais elles reflètent convenablement l’activité inventive. Même si les variations de l’indicateur sont lentes, c’est son tendanciel au cours du temps qui constitue le signal le plus important. Mode de calcul : nombre de demandes des opérateurs du programme/nombre de demandes enregistrées à l’INPI et à l’OEB en référence française et européenne. Source des données : INPI-OEB, indicateurs OST. Limites et biais connus : les dépôts de marque ne sont pas pris en compte.
 
-<!-- tableau id=p214-t542 pages=214 -->
-| INDICATEUR 4.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p214-t584 pages=214 -->
 (du point de vue du contribuable)
@@ -10351,17 +10342,15 @@ Cette nouvelle génération permet à l’Europe de disposer d’une imagerie en
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p360-t127 pages=360 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises |
-| Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique. INDICATEUR 1.1 : Indicateur de production scientifique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique.
+
+#### INDICATEUR 1.1 : Indicateur de production scientifique
 
 <!-- tableau id=p360-t348 pages=360 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part française des publications de référence internationale liées à la recherche spatiale dans la production de l’Union européenne (UE 25) | % |  |  | 20 | 20 | 21 | 25 |
@@ -12851,10 +12840,7 @@ L’indicateur concernant le CEA est limité aux NTE car, sur les activités nuc
 
 Ligne 2 : - IFP : Au numérateur figure le chiffre d’affaires réalisé par l’IFP au titre de l’ensemble des redevances qu’il perçoit. Au dénominateur, les charges directes retenues sont constituées par le budget total des activités de recherche et développement de l’IFP valorisées à leur coût complet. Les prévisions 2007 et 2008 pour l’IFP ainsi que la valeur cible 2010 ont été mises en conformité avec les hypothèses de cadrage budgétaire du contrat d’objectifs 2006-2010 (signé 13 février 2007 entre l’Etat et l’IFP) qui prévoit notamment une augmentation des ressources propres de l’IFP. La progression résulte essentiellement des retours sous forme de redevances et de dividendes en provenance des filiales stratégiques de l’IFP.
 
-<!-- tableau id=p447-t191 pages=447 -->
-| INDICATEUR 4.2 : Mesure de l’efficience de la gestion des brevets : montant des redevances et licences sur brevets IFP / dépenses de propriété intellectuelle afférentes |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Mesure de l’efficience de la gestion des brevets : montant des redevances et licences sur brevets IFP / dépenses de propriété intellectuelle afférentes
 
 <!-- tableau id=p447-t234 pages=447 -->
 (du point de vue du contribuable)
@@ -13980,17 +13966,15 @@ L’instrument privilégié de l’action est le Fonds de Compétitivité des En
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p486-t127 pages=486 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité |
-| Les pôles ont pour objectif, dans une zone géographique et un domaine technologique donnés, d’assurer l’« ancrage » territorial de l’activité industrielle innovante en jouant des synergies entre celle-ci et le potentiel local de R&D. Les quatre premiers appels à projets (2006 et 2007) ont permis de sélectionner quelque 330 projets, représentant près de 3 Md€ de dépenses de R&D et mobilisant 9 000 chercheurs. Une évaluation du dispositif est prévue en 2008. INDICATEUR 1.1 : Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel (FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les pôles ont pour objectif, dans une zone géographique et un domaine technologique donnés, d’assurer l’« ancrage » territorial de l’activité industrielle innovante en jouant des synergies entre celle-ci et le potentiel local de R&D. Les quatre premiers appels à projets (2006 et 2007) ont permis de sélectionner quelque 330 projets, représentant près de 3 Md€ de dépenses de R&D et mobilisant 9 000 chercheurs. Une évaluation du dispositif est prévue en 2008.
+
+#### INDICATEUR 1.1 : Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel (FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4
 
 <!-- tableau id=p486-t348 pages=486 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel (FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4. | Ratio |  |  | * | * | * |  |
@@ -14091,10 +14075,7 @@ L’indicateur est égal à la différence entre le taux de croissance de la pop
 
 Précisions méthodologiques : Différence entre le rapport (nombre d'entreprises technologiques toujours en activité en année / nombre d'entreprises technologiques créées dans les écoles en année n-3) et le taux de survie à trois ans d'entreprises nouvelles donné par l'INSEE. Mode de calcul : (nombre d'entreprises technologiques créées dans les écoles toujours en activité en année n /nombre d'entreprises technologiques créées dans les écoles en année n-3) – (taux de survie à trois ans d'entreprises nouvelles donné par l'INSEE). Le taux de survie des entreprises est calculé à partir de la moyenne constatée sur 2 ans. Source des données : consolidation des résultats des enquêtes réalisées par les écoles concernées et l’INSEE. A titre d’information, les éléments disponibles auprès de l’INSEE indiquent que pour les entreprises créées il y a 3 ans, le taux de survie est de l’ordre de 63 %. Les derniers chiffres publiés par l’INSEE le sont avec un décalage dans le temps important (les dernières données portent sur les entreprises créées en 1998).
 
-<!-- tableau id=p489-t406 pages=489 -->
-| INDICATEUR 3.3 : Incidence du dispositif d’aide aux projets des jeunes entreprises innovantes (JEI) sur l’accroissement de la recherche et développement privés |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.3 : Incidence du dispositif d’aide aux projets des jeunes entreprises innovantes (JEI) sur l’accroissement de la recherche et développement privés
 
 <!-- tableau id=p489-t448 pages=489 -->
 (du point de vue du contribuable)
@@ -14135,10 +14116,7 @@ Précisions méthodologiques : Total des remboursements perçus par OSEO Innovat
 
 Précisions méthodologiques : Montant total des engagements juridiques nets d’aides sur le budget propre d’OSEO Innovation donnant lieu à un retour en année n rapporté au total des engagements réalisés par OSEO Innovation sur son budget propre en année n. La cible pourra être revue après le rapprochement avec l’AII. Source des données : résultat d’une enquête issue des bases de données d’OSEO Innovation.
 
-<!-- tableau id=p490-t402 pages=490 -->
-| INDICATEUR 4.3 : Progression de la dépense de R&D d’entreprises aidées par l’AII, entre la dernière année précédant le versement de la première aide et la première année de remboursement de cette aide |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.3 : Progression de la dépense de R&D d’entreprises aidées par l’AII, entre la dernière année précédant le versement de la première aide et la première année de remboursement de cette aide
 
 <!-- tableau id=p490-t445 pages=490 -->
 (du point de vue du contribuable)

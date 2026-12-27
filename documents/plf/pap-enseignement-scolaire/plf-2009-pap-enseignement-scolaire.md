@@ -799,10 +799,7 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 
 Cet objectif majeur de l’ensemble du programme traduit l’ambition de la communauté nationale pour l’Ecole de la République : une école démocratique dispensant une formation de qualité. Les actions correspondantes du programme sont plus précisément les actions 1 et 2. Les indicateurs retenus portent sur les compétences acquises par les élèves à l’issue de la scolarité primaire. L’accent est mis sur la maîtrise des compétences de base en français et en mathématiques. Des évaluations bilan en CE1 et en CM2, en français et en mathématiques, seront mises en œuvre dès la prochaine rentrée scolaire dans le cadre des nouveaux programmes de l’école primaire. L’indicateur 1.1 est un indicateur provisoire maintenu tant que les indicateurs suivants, portant sur la maîtrise des compétences du socle commun de connaissances et de compétences, en fin de CE1 et de CM2, ne seront pas entièrement renseignés. L’évaluation de ces compétences, au nombre de 3 en fin de CE1, et de 7 en fin de CM2, permet de cerner les progrès des élèves dans des domaines recouvrant l’ensemble des champs nécessaires à l’élaboration d’une culture commune pour tous les élèves. Pour ce qui concerne les langues vivantes étrangères, le référentiel choisi en fin de CM2 est le niveau A1 du cadre européen commun de référence, ce qui permettra à terme de situer le niveau de nos élèves parmi l'ensemble européen. S'agissant de la maîtrise des technologies de l’information et de la communication, la référence est le B2i (Brevet informatique et Internet) ; l'attestation du niveau 1 du B2i étant délivrée après évaluation de chaque élève selon un protocole fixé au niveau national.
 
-<!-- tableau id=p037-t505 pages=37 -->
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p037-t547 pages=37 -->
 (du point de vue du citoyen)
@@ -998,10 +995,7 @@ Prioritaire)
 
 La prévision de 0,9 pour 2011 signifie que  le pourcentage d’élèves en « réseau ambition réussite » maîtrisant les sept compétences du socle commun en fin de CM2 est inférieur de 10 points à celui obtenu hors éducation prioritaire. Cet indicateur doit tendre vers 1, soit une maîtrise égale pour les élèves scolarisés dans ou en dehors des établissements de l’éducation prioritaire. Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : en s’appuyant en partie sur les évaluations bilan de CM2 et par l’intermédiaire de remontées des circonscriptions, il devrait être possible d’avoir une évaluation de ces rapports de proportions.
 
-<!-- tableau id=p041-t385 pages=41 -->
-| INDICATEUR 2.3 : Rapports des proportions d’élèves maîtrisant en fin de CM2 les compétences de base en français et en mathématiques en RAR / hors EP et en RRS / hors EP |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.3 : Rapports des proportions d’élèves maîtrisant en fin de CM2 les compétences de base en français et en mathématiques en RAR / hors EP et en RRS / hors EP
 
 <!-- tableau id=p041-t427 pages=41 -->
 (du point de vue du citoyen)
@@ -1064,10 +1058,7 @@ Précisions méthodologiques :
 
 - Sources : MEN - DEPP - Champ : Enseignements public et privé sous contrat, France métropolitaine + DOM Cet indicateur compare la « fluidité » des parcours scolaires en élémentaire entre les réseaux ambition réussite, les réseaux de réussite scolaire et le reste du secteur public. Il est construit à partir du flux d’élèves venant des écoles publiques de chacun de ces ensembles qui entrent en 6ème dans les établissements publics et privés, avec un âge supérieur à l’âge « normal ».
 
-<!-- tableau id=p042-t420 pages=42 -->
-| INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
 <!-- tableau id=p042-t462 pages=42 -->
 (du point de vue du citoyen)
@@ -3721,10 +3712,7 @@ Précisions méthodologiques :
 
 - Mode de calcul : Cet indicateur vise à d’apprécier le nécessaire équilibre à trouver entre, d’une part, la demande sociale en faveur du maintien d’établissements à proximité des usagers et donc d'un tissu scolaire dense et, d’autre part, l’optimisation des moyens afin d’atteindre une masse critique nécessaire pour assurer une formation de qualité. C'est donc le pourcentage de collèges et de LP ayant des effectifs inférieurs à 200 élèves qui est apparu le plus significatif. Cet indicateur est décomposé en deux sous - indicateurs portant sur deux catégories d'EPLE non assimilables -les collèges et les LP- qui, d'une part, n'ont pas le même rôle dans le paysage éducatif et, d'autre part, relèvent de collectivités territoriales différentes (département / région). Les notions de « collèges » et de « LP » font référence à la nature des EPLE (en tant qu'entité juridique), telle qu'elle est renseignée dans la Base Centrale des Etablissements (BCE). La taille des EPLE, qui entre dans l'élaboration du numérateur de l'indicateur, prend en compte l'intégralité des élèves sous statut scolaire (hors ceux de la MGI), qu'ils soient scolarisés dans l'EPLE lui-même, dans ses sections ou dans ses annexes (ainsi, les élèves de SEGPA entrent dans le calcul de la taille des collèges). Ces sous-indicateurs sont donc calculés comme suit : a : nombre de collèges de moins de 200 élèves x 100 / nombre total de collèges. b : nombre de LP de moins de 200 élèves x 100 / nombre total de LP.
 
-<!-- tableau id=p118-t458 pages=118 -->
-| INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p118-t501 pages=118 -->
 (du point de vue du contribuable)
@@ -7047,10 +7035,7 @@ Précisions méthodologiques :
 
 - Cet indicateur est établi annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des classes de 3ème (y compris SEGPA) des collèges publics Il présente, pour le français comme pour les mathématiques, le rapport (x100) du nombre des élèves atteignant le seuil de compétences retenu au nombre total des élèves de l'échantillon. Construit selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur le acquis des élèves, cet indicateur doit être assorti d’intervalles de confiance (+/- 3,6 pour le français et +/- 2,7 pour les mathématiques). Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de 95%) il faut tenir compte d’une marge d’incertitude pour interpréter les éventuelles évolutions de l'indicateur.
 
-<!-- tableau id=p223-t565 pages=223 -->
-| INDICATEUR 2.3 : Proportion des jeunes de 15 ans dont le niveau de lecture (niveau 1) est inférieur ou égal à 1 aux tests de PISA |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.3 : Proportion des jeunes de 15 ans dont le niveau de lecture (niveau 1) est inférieur ou égal à 1 aux tests de PISA
 
 <!-- tableau id=p223-t607 pages=223 -->
 (du point de vue du citoyen)
@@ -11243,10 +11228,7 @@ Moyenne pondérée 81 Précisions méthodologiques : Sources des données : base
 
 Précisions méthodologiques : Insertion à 7 mois : sous-indicateur en cours de construction Insertion à 45 mois : Sources des données : enquête postale avec deux relances pour les BTSA, Bacs professionnels, BTA et BEPA et enquête téléphonique pour les CAPA dont le taux de réponse par l’enquête postale n’était pas satisfaisant. L’enquête est labellisée par le Conseil national de l’information statistique (CNIS), inscrite au programme des enquêtes statistiques des services publics. Explications sur la construction du sous-indicateur : il s’agit d’apprécier le pourcentage de chaque cohorte de diplômés sortis de formation initiale scolaire ou par apprentissage et entrés dans la vie active, occupant un emploi (CDI ou CDD) 45 mois après l’obtention de leur diplôme. Dans une cohorte de diplômés, ne sont pris en compte que ceux qui n’ont pas obtenu de diplôme supérieur (ex : un diplômé de BEPA, qui a ensuite obtenu un bac professionnel, ne sera pas pris en compte au titre des diplômés du BEPA, mais du bac professionnel si ce dernier diplôme est le plus élevé obtenu par le jeune). La moitié des diplômés est sondée alternativement chaque année : les titulaires de BTSA et de BEPA ont fait l’objet d’une enquête en 2008, ceux d’un Bac pro, d’un BTA et d’un CAPA en 2007. Pour la moitié non sondée une année donnée, le taux calculé l’année précédente est reconduit pour l’année suivante. Un taux d’insertion global est calculé par une moyenne des taux relatifs à chaque diplôme, pondérée par la part des titulaires de chaque diplôme dans l’ensemble de la population enquêtée.
 
-<!-- tableau id=p330-t695 pages=330 -->
-| INDICATEUR 1.3 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le Ministère de l’agriculture et de la pêche |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.3 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le Ministère de l’agriculture et de la pêche
 
 <!-- tableau id=p330-t737 pages=330 -->
 (du point de vue du citoyen)
@@ -11279,13 +11261,11 @@ Parmi les missions confiées par le législateur à l’enseignement agricole, c
 
 Précisions méthodologiques : Sources des données : enquête d’activité expérimentée en 2006, réalisée depuis 2007, portant sur les actions d’animation des territoires et de développement agricole menées par les établissements d’enseignement agricole. Explications sur la construction de l’indicateur : les données d’activité de chaque établissement, ainsi que les totaux régionaux et nationaux, sont rapportés à la taille moyenne d’un EPLEFPA de l’enseignement agricole. Les unités de mesure, indiquées dans le tableau présentant l’indicateur, sont ainsi un « nombre de conventions pour l’EPLEFPA de taille moyenne » et un « nombre de demi-journées pour l’EPLEFPA de taille moyenne ». Ceci revient à calculer pour chaque établissement, dans chaque région et au niveau national, un niveau d’activité qui neutralise l’effet « taille de l’établissement ». Les valeurs sont alors interprétables les unes par rapport aux autres, l’indicateur étant le reflet de la politique conduite au niveau de l’établissement et non le résultat d’un simple effet de volume lié à la taille de l’EPLEFPA, ou d’un ensemble d’EPLEFPA pour les valeurs régionales ou nationales.
 
-<!-- tableau id=p331-t638 pages=331 -->
-| INDICATEUR 2.2 : Taux de satisfaction des usagers et des stagiaires de l’enseignement agricole |
-| --- |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+###### INDICATEUR 2.2 : Taux de satisfaction des usagers et des stagiaires de l’enseignement agricole
 
 <!-- tableau id=p331-t665 pages=331 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des usagers de l’enseignement agricole | % | - | 75,3 | 71 | 83 | 83,1 | 83,3 |

@@ -655,17 +655,13 @@ Ce programme, dont le directeur général des finances publiques est responsable
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t128 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine
 
-|  |
-| --- |
-| OBJECTIF 1 – Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine |
-| INDICATEUR 1.1 – Taux de versement des avances aux collectivités sur contributions directes locales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- tableau id=p029-t318 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de versement des avances aux collectivités sur contributions directes locales | % | 94,58 | 94,95 | 100 | 100 | 100 | 100 |
@@ -1094,17 +1090,13 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t128 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des départements au mécanisme d'avances remboursables
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des départements au mécanisme d'avances remboursables |
-| Permettre aux départements et collectivités concernées de faire face à la baisse momentanée de leurs recettes de DMTO. INDICATEUR 1.1 – Taux de consommation des crédits au 31/12/2020 et au 30/06/2021 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Permettre aux départements et collectivités concernées de faire face à la baisse momentanée de leurs recettes de DMTO. INDICATEUR 1.1 – Taux de consommation des crédits au 31/12/2020 et au 30/06/2021
 
 <!-- tableau id=p043-t328 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des crédits au 31/12/2020 et au 30/06/2021 | % | Sans objet | 78,86 | 100 | 21,14 | Sans objet | 100 |

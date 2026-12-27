@@ -2065,15 +2065,11 @@ Compte tenu de l’importance du paramètre « anticipation » dans le cadre de 
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-<!-- tableau id=p066-t297 pages=66 -->
-INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p066-t314 pages=66 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | ratio | 14,4 | 22,2 | 10 | 10 | 10 |

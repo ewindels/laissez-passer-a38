@@ -7266,16 +7266,13 @@ Les évolutions de la maquette portent sur les indicateurs :
 
 ### Développer et promouvoir l’adaptation des règles actuelles aux exigences d’une gestion modernisée des ressources humaines de la fonction publique
 
-<!-- tableau id=p194-t376 pages=194 -->
-Développer et promouvoir l’adaptation des règles actuelles aux exigences d’une gestion modernisée des ressources humaines de la fonction publique
+Deux indicateurs rattachés à des actions essentielles conduites par la ministre en charge de la fonction publique (la rénovation de la rémunération et les fusions et suppressions de corps) visent à rendre compte de sa performance dans ces domaines.
 
-|  |
-| --- |
-| Deux indicateurs rattachés à des actions essentielles conduites par la ministre en charge de la fonction publique (la rénovation de la rémunération et les fusions et suppressions de corps) visent à rendre compte de sa performance dans ces domaines. INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p194-t506 pages=194 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire | % | nd | nd | SO | 55 % | 68 % | 100 % |

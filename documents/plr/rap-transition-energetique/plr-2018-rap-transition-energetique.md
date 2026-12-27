@@ -309,17 +309,13 @@ La loi relative à la transition énergétique pour la croissance verte vise à 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 17,8 | 18,4 | 20,50 | 19,2 | 22,7 | 22 à 24 selon le scénario bas ou haut de la PPE |
@@ -333,16 +329,11 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-<!-- tableau id=p018-t539 pages=18 -->
-Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
-
-|  |
-| --- |
-| INDICATEUR 2.1 Volume de bio-méthane injecté |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p018-t620 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de bio-méthane injecté | TWh | 0,2 | 0,4 | 1,3 | 0,8 | 0,7 | 2,5 |

@@ -406,17 +406,13 @@ INDICATEUR 2.2 Capacité des banques multilatérales et de développement et des
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à la mise en œuvre des ODD, en concentrant l'aide sur les pays prioritaires et les priorités stratégiques françaises
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à la mise en œuvre des ODD, en concentrant l'aide sur les pays prioritaires et les priorités stratégiques françaises |
-| INDICATEUR 1.1 – Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p019-t302 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 67 | 71 | 72 | 66 | 65 | 72 |
@@ -2266,17 +2262,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t128 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à la mise en oeuvre des ODD, en renforçant la composante bilatérale et en concentrant l'aide sur les pays prioritaires
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à la mise en oeuvre des ODD, en renforçant la composante bilatérale et en concentrant l'aide sur les pays prioritaires |
-| INDICATEUR 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p067-t286 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits bilatéraux pour la stabilité internationale et réponse aux fragilités (sortie de crise, action d’urgence, FAV) | % | 26,9 | 39,8 | 43,2 | 41,8 | 29,4 | 25 |

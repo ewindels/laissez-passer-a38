@@ -1767,10 +1767,7 @@ L’indicateur retenu doit permettre de mesurer le degré de couverture par le P
 
 La cible pour 2012 correspond à une dématérialisation de 45 % des avis de contraventions aux règles de circulation et de stationnement.
 
-<!-- tableau id=p065-t358 pages=65 -->
-| INDICATEUR 1.1 : Part des procès-verbaux électroniques dans les contraventions de police de la circulation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des procès-verbaux électroniques dans les contraventions de police de la circulation
 
 <!-- tableau id=p065-t394 pages=65 -->
 (du point de vue du contribuable)

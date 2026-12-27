@@ -638,14 +638,9 @@ ACTION n° 05 : Animation du réseau des préfectures
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés.
 
 <!-- tableau id=p024-t262 pages=24 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -1868,14 +1863,11 @@ ACTION n° 05 : Vie associative et soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Mandater l’aide publique aux partis politiques dans un délai court (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mandater l’aide publique aux partis politiques dans un délai court (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Financement des partis. INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Financement des partis.
+
+## INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances.
 
 <!-- tableau id=p062-t296 pages=62 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -1885,12 +1877,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : Source des données : ministère de l’intérieur et de l’aménagement du territoire (secrétariat général – direction de la modernisation de l’action territoriale – sous-direction des affaires politiques et de la vie associative – bureau des élections et des études politiques). ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p062-t434 pages=62 -->
-|  |
-| --- |
-| La réalisation 2006 s’est avérée meilleure que la prévision. En effet, 26 jours ont séparé la publication de la loi de finances de l’envoi au Premier ministre du projet de décret portant répartition de l’aide publique. Ce résultat est satisfaisant car il est proche de la cible fixée pour 2008, à savoir 25 jours. Cet objectif a pu être atteint grâce à une organisation efficace du processus d’élaboration du décret portant répartition de l’aide publique. OBJECTIF n° 2 : Organiser les élections au meilleur coût (du point de vue du contribuable) |
-| Objectif rattaché à l’action n° 02 : Organisation des élections. INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales. |
-<!-- /tableau -->
+La réalisation 2006 s’est avérée meilleure que la prévision. En effet, 26 jours ont séparé la publication de la loi de finances de l’envoi au Premier ministre du projet de décret portant répartition de l’aide publique. Ce résultat est satisfaisant car il est proche de la cible fixée pour 2008, à savoir 25 jours. Cet objectif a pu être atteint grâce à une organisation efficace du processus d’élaboration du décret portant répartition de l’aide publique.
+
+## OBJECTIF n° 2 : Organiser les élections au meilleur coût (du point de vue du contribuable)
+
+Objectif rattaché à l’action n° 02 : Organisation des élections.
+
+## INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
 <!-- tableau id=p062-t606 pages=62 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -2943,14 +2936,9 @@ ACTION n° 07 : Libertés publiques
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p093-t127 pages=93 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Optimiser le coût du programme « conduite et pilotage des politiques de l’intérieur » (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le coût du programme « conduite et pilotage des politiques de l’intérieur » (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Coût du programme / budget du ministère (hors crédits d’intervention). |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Coût du programme / budget du ministère (hors crédits d’intervention).
 
 <!-- tableau id=p093-t274 pages=93 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

@@ -337,12 +337,7 @@ Le programme reflète également les priorités sectorielles de la politique d�
 
 ### OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-<!-- tableau id=p018-t244 pages=18 -->
-OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
-
-| INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 (du point de vue du contribuable)
 

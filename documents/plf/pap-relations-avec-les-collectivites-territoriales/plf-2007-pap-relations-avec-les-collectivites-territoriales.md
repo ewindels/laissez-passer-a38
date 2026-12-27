@@ -1443,14 +1443,11 @@ Cette action inclut les dotations destinées à compenser les charges globales d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles (du point de vue du citoyen) |
-| Au nom de la solidarité nationale, l’Etat conduit des programmes d’investissement exceptionnel ou soutient les collectivités déstabilisées par des circonstances exceptionnelles (inondations, tempêtes). Il convient de s’assurer de la réalisation des opérations engagées dans les meilleurs délais. Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consommation des crédits. INDICATEUR 1.1 : Délai de réalisation des opérations subventionnées |
-<!-- /tableau -->
+Au nom de la solidarité nationale, l’Etat conduit des programmes d’investissement exceptionnel ou soutient les collectivités déstabilisées par des circonstances exceptionnelles (inondations, tempêtes). Il convient de s’assurer de la réalisation des opérations engagées dans les meilleurs délais. Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consommation des crédits.
+
+## INDICATEUR 1.1 : Délai de réalisation des opérations subventionnées
 
 <!-- tableau id=p068-t337 pages=68 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -2081,10 +2078,7 @@ Précisions méthodologiques : L’indicateur traduit l’effort spécifique fou
 
 Il s’agit donc de mesurer par le biais de cet indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation. Explications sur la construction de l’indicateur : sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) ainsi que le montant du FSRIF et au dénominateur le montant total de la DGF notifiée et du FSRIF. Cet indicateur est renseigné annuellement.
 
-<!-- tableau id=p089-t191 pages=89 -->
-| INDICATEUR 3.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes
 
 <!-- tableau id=p089-t233 pages=89 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
@@ -2119,10 +2113,7 @@ INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 Précisions méthodologiques : L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution. Ces dotations étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Il faut noter que la réalisation pour 2006 tient compte des abondements de la DGF consécutifs à la réforme de la DGE des départements.  A périmètre 2005, la réalisation pour 2006 s’établit à 9,91%. Explications sur la construction de l’indicateur : sont comptabilisés au numérateur le montant des dotations de péréquation (Dotation de péréquation et DFM) et au dénominateur le montant total de la DGF notifiée aux départements. Cet indicateur est renseigné annuellement.
 
-<!-- tableau id=p090-t607 pages=90 -->
-| INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements
 
 <!-- tableau id=p090-t649 pages=90 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |

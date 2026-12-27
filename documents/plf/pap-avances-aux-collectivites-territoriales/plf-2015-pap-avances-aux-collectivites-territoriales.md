@@ -547,10 +547,7 @@ Les chiffres indiqués ci-dessus appellent quelques remarques :
 
 Dans le cadre d’une démarche de qualité vis-à-vis des départements, au regard des avances sur TICPE relatives à la compensation du transfert du RMI puis du RSA, l’objectif consiste à mettre à disposition les fonds de manière régulière. Par analogie avec la procédure des avances sur imposition, la mise à disposition des fonds est faite le 20 de chaque mois, sauf dans le cas où le 20 est un jour non ouvré, le versement étant alors effectué le premier jour ouvré suivant. L’article 46 de la loi de finances pour 2006 précise que cette part est versée mensuellement, à raison d’un douzième du droit à compensation du département. La régularisation annuelle fait l’objet d’un versement complémentaire, dès que le montant en est connu.
 
-<!-- tableau id=p025-t656 pages=25 -->
-| INDICATEUR 2.1 : Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- tableau id=p025-t693 pages=25 -->
 (du point de vue de l’usager)

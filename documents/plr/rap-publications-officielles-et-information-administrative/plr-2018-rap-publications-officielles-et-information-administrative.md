@@ -518,17 +518,13 @@ Enfin, la DILA a poursuivi ses efforts de maîtrise des dépenses de fonctionnem
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la production et la diffusion des données
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la production et la diffusion des données |
-| INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « BOAMP.fr » | visites | 3 246 778 | 3 205 125 | 3 300 000 | 3 100 000 | 3 219 901 | 3 300 000 |
@@ -1239,16 +1235,11 @@ La baisse de la part des bénéficiaires de l’obligation d’emploi de personn
 
 ### Rationaliser l’occupation du parc immobilier
 
-<!-- tableau id=p043-t600 pages=43 -->
-Rationaliser l’occupation du parc immobilier
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p043-t681 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / poste de travail | m²/poste | 11,5 | 14,24 | 12,76 | 12,7 | 12,7 | 13,8 |

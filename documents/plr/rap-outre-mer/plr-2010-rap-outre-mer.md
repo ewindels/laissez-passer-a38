@@ -2408,10 +2408,7 @@ Rappel :
 
 - La Guyane, hors périmètre, n’apparaît plus dans cet indicateur depuis le PAP 2010. La plus grande partie du foncier de Guyane appartenant à l’État, la CAFO n’est pas un outil adapté.
 
-<!-- tableau id=p075-t525 pages=75 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p075-t561 pages=75 -->
 (du point de vue de l’usager)

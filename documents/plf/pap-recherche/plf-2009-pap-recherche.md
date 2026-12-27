@@ -1154,10 +1154,7 @@ Source des données : DEPP Commentaires : L’augmentation du nombre de bachelie
 
 Précisions méthodologiques : Les données sont disponibles en juin de l’année n+2 pour les sortants de l’année n. Source des données : INSEE Commentaires : Le plan pluriannuel pour la réussite en licence, fondé sur le développement de l’orientation active, sur le renforcement de l’encadrement pédagogique, sur la spécialisation progressive dans les études avec la possibilité de réorientation, sur la professionnalisation ainsi que sur l’évaluation de la qualité des enseignements, doit conduire à une baisse significative du taux d’échec dans le premier cycle de l’enseignement supérieur.
 
-<!-- tableau id=p047-t411 pages=47 -->
-| INDICATEUR 2.3 : Part des licences obtenues trois ans après une première inscription en L1 (1ère année de licence ou de Deug, ou d’IUT) ou en STS dans le total des licenciés |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.3 : Part des licences obtenues trois ans après une première inscription en L1 (1ère année de licence ou de Deug, ou d’IUT) ou en STS dans le total des licenciés
 
 <!-- tableau id=p047-t453 pages=47 -->
 (du point de vue du contribuable)
@@ -1545,10 +1542,7 @@ Commentaire : L’ensemble des leviers d’action mentionnés dans le texte de p
 
 Précisions méthodologiques : Cet indicateur est calculé à partir d’enquêtes auprès des organismes et services publics, car il impose de séparer précisément dans les comptes mêmes des opérateurs les ressources de recherche des ressources d’enseignement. Source des données : DEPP Commentaires : L’ensemble des leviers d’action mentionnés dans le texte de présentation de l’objectif concourent à soutenir l’activité de dépôt de brevets par les opérateurs du programme.  La forte progression de l’indicateur en 2006 s’explique par une augmentation des ressources sur redevance de +65%, rapportée à une faible augmentation de l’ensemble des ressources (+1,7%). Une hausse modeste de la part des ressources apportées par les redevances sur titre de propriété intellectuelle dans les ressources recherche totales des opérateurs du programme peut donc être envisagée d’ici 2012. L’augmentation de cette proportion traduit une amélioration forte de l’activité concernée dans la mesure où dans le même temps les financements de l’Etat augmenteront également de manière importante.
 
-<!-- tableau id=p061-t428 pages=61 -->
-| INDICATEUR 9.3 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 9.3 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p061-t470 pages=61 -->
 (du point de vue du contribuable)
@@ -1587,10 +1581,7 @@ La construction de l’espace européen de la recherche décidée par les Chefs 
 
 Trois indicateurs permettent de mesurer cet objectif. Deux indicateurs concernent les programmes cadre de R & D de l’union européenne. La comparaison entre les résultats du 5ème PCRD et du 6ème  PCRD et a fortiori avec ceux du 7ème PCRD n’est pas significative dans la mesure où chaque programme est différent selon la structuration et les thèmes qui ont été retenus. Le résultat doit être apprécié au regard des autres pays de l’union européenne. S’agissant des articles co-publiés, cet indicateur mesure la coopération établie entre les pays de l’union sous l’égide de l’union européenne dans la perspective de la constitution d’une « Europe de la connaissance » inscrite dans la stratégie de Lisbonne.
 
-<!-- tableau id=p063-t236 pages=63 -->
-| INDICATEUR 11.1 : Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 11.1 : Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne
 
 <!-- tableau id=p063-t278 pages=63 -->
 (du point de vue du citoyen)
@@ -1602,10 +1593,7 @@ Trois indicateurs permettent de mesurer cet objectif. Deux indicateurs concernen
 
 Précisions méthodologiques : Mode de calcul : le chiffre de la réalisation pour le 6ème PCRD (2002-2006) est le nombre de participations des opérateurs du programme dans les projets financés sur le nombre total des participations aux projets financés par le 6ème PCRD Source des données : base Cordis, indicateurs OST. Observations méthodologiques : la commission européenne maintient une base de données de projets qu’elle finance dans le cadre de ses programmes cadres de recherche développement (PCRD) : la base CORDIS. Les données sont validées, calibrées et structurées par l’OST (Observatoire des sciences et des techniques). Les projets sont agrégés sans double compte. Limites et biais connus : les programmes de l’Union européenne sont exécutés en continu sur une base pluriannuelle. Les indicateurs sont renseignés pour l’exécution à mi-programme et en fin de programme, par exemple, pour le 5ème PCRD (1999-2002), pour 2000 et 2002. La donnée 2002 concerne l’ensemble des projets retenus dans le cadre du 5ème PCRD. Le calendrier de déroulement des appels d’offres et de l’alimentation de la base CORDIS est tel que la donnée définitive pour le 5ème PCRD n’a été stabilisée qu’en 2006. Celle-ci s’élève à 1,99.
 
-<!-- tableau id=p063-t504 pages=63 -->
-| INDICATEUR 11.2 : Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 11.2 : Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R & D de l’Union européenne
 
 <!-- tableau id=p063-t546 pages=63 -->
 (du point de vue du citoyen)
@@ -6515,10 +6503,7 @@ Les organismes de recherche du programme construisent un socle de production de 
 
 N.B. : cet indicateur est nouveau. Les délais de production du PAP 2009 n’ont pas permis de le renseigner. Les valeurs de réalisation, prévision et cible seront disponibles au PAP 2010. Mode de calcul : l’indicateur est un ratio. Au numérateur figure le nombre de brevets déposés en priorité (premier dépôt par la voie nationale auprès de l’INPI ou par la voie européenne auprès de l’OEB) dans l’année considérée par les opérateurs du périmètre observé. Le dénominateur est le montant total des recettes sur SCSP réalisées par ces opérateurs pour l’année de référence, l’unité de compte étant la dizaine de millions d’euros. Source des données : OST, comptes financiers et budgets des opérateurs. Observations méthodologiques : le périmètre est celui des organismes producteurs de recherche du programme 172 qui sont opérateurs principaux de l’Etat : CNRS, CEA civil, INSERM, INRIA, INED. Il s’agit d’un indicateur « du point de vue du contribuable », la dépense retenue est la dépense financée sur SCSP, quoique la propriété intellectuelle résulte souvent de travaux de recherche successifs, indistinctement financés sur SCSP et sur ressources propres. Ainsi construit, l’indicateur propose une moyenne de l’effort public de recherche par invention attestée par un dépôt de brevet. La perception donnée par cet indicateur n’est cependant que partielle, l’issue des recherches scientifiques disposant d’un impact économique direct se traduisant aussi par d’autres formes de propriété intellectuelle, notamment dans le cas de logiciels ou de bases de données et collections, voire de propriété informelle par l’intermédiaire des savoir faire ; les inventions protégées représentent toutefois le vecteur le plus fiable pour une évaluation quantitative de la valorisation. Son évolution permet ainsi de qualifier globalement l’effort de la recherche publique pour contribuer à la compétitivité économique, depuis la stratégie de recherche jusqu’à l’efficience du dispositif de valorisation.
 
-<!-- tableau id=p225-t693 pages=225 -->
-| INDICATEUR 3.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 3.2 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p225-t736 pages=225 -->
 (du point de vue du contribuable)
@@ -10757,17 +10742,15 @@ Cette nouvelle génération permet à l’Europe de disposer d’une imagerie en
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p375-t127 pages=375 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises |
-| Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique. INDICATEUR 1.1 : Indicateur de production scientifique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les techniques spatiales contribuent de manière essentielle aux progrès de la science car les données obtenues par les grands observatoires spatiaux n’auraient pas pu être acquises autrement. L’utilisation scientifique de l’espace a été une véritable révolution scientifique pour l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan en particulier en Europe dans l’établissement des choix des programmes et leur exploitation scientifique.
+
+###### INDICATEUR 1.1 : Indicateur de production scientifique
 
 <!-- tableau id=p375-t348 pages=375 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part française des publications de référence internationale liées à la recherche spatiale dans la production de l’Union européenne (UE 25) | % | 17,1 |  | 21 | 17,3 | 17,5 | 25 |
@@ -13306,10 +13289,7 @@ Le premier indicateur doit être interprété tout en prenant en compte les él�
 
 - les brevets déposés par l’IFP dans le domaine de la recherche de base et exploratoire donnent rarement lieu à transfert de licences ; Cet indicateur ne prend pas en compte les autres modes de valorisation de la recherche auprès des industriels, comme la conclusion de contrats de recherche et développement, ainsi que les participations au capital d’entreprises innovantes (via CEA Valorisation en ce qui concerne le CEA) et les créations d’entreprises issues des technologies développées par l’organisme dans le cadre des opérations d’essaimage. Toutefois, une évaluation de l’ensemble de ces activités de transfert se heurte à la difficulté majeure que constitue l’agrégation de données non homogènes (les contrats de collaboration peuvent par exemple être de nature très variée). C’est pourquoi, d’un point de vue opérationnel, il a été décidé de suivre les seules activités de transfert, à savoir les accords de licence et de cession réalisés à partir des brevets (objectif 2, indicateur 1) et les redevances perçues (objectif 4, indicateur 1). Il importe d’être prudent vis-à-vis des prévisions d’évolution de cet indicateur, dans la mesure où il est difficile d’établir des prévisions fiables sur un domaine étroit : en plus des fortes fluctuations statistiques sur des nombres relativement faibles, les licences et cessions sont intrinsèquement liées à une gestion des risques et sont donc soumises à des aléas importants.
 
-<!-- tableau id=p460-t449 pages=460 -->
-| INDICATEUR 2.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP
 
 <!-- tableau id=p460-t491 pages=460 -->
 (du point de vue du citoyen)
@@ -14812,10 +14792,7 @@ Précisions méthodologiques : L’indicateur a vocation à mesurer l’impact d
 
 Mode de calcul : La population des entreprises aidées par OSEO Innovation pour le compte de l’Etat est stratifiée en fonction de 3 critères : l’âge, la taille et le secteur d’activité. En fonction des effectifs des cellules obtenues, un travail sera entrepris pour réaliser  des regroupements en strates suffisamment larges. Le taux de croissance, entre les années n-4 et n-1, du CA des entreprises aidées en année n-8 (engagement) par OSEO Innovation est obtenu par la sommation des taux de croissance de chaque strate, pondérés par la part du CA des entreprises de chaque strate dans le total du CA des entreprises aidées par OSEO Innovation pour le compte de l’Etat. Le taux de croissance des entreprises similaires est obtenu avec les pondérations visées à l’alinéa précédent, sur la base des taux de croissance de chaque strate d’une population d’entreprises françaises de stratification identique. L’indicateur est égal à la différence entre le taux de croissance de la population « OSEO » et le taux de croissance de la population des entreprises similaires. Source de données, limites et biais : Le calcul sera effectué par le SESSI sur la base de la liste d’entreprises aidées que lui fournit OSEO Innovation. Les chiffres bruts font apparaître des résultats qui peuvent difficilement être aggloméré pour donner une valeur unique à l'indicateur. Par exemple, l'écart est d'environ + 5% pour les services aux entreprises (secteur qui représentait, en 1998, respectivement pour Oseo 20%, en nombre, des entreprises aidées avec 3% du total des CA, et sur l'ensemble des entreprises françaises 40%, avec 16% du total des CA) alors qu'il est de –1% pour les industries de biens de consommation (secteur qui représentait quant à lui, en 1998, 7 %, en nombre, des entreprises aidées par Oseo et 8% du total des chiffres d'affaires correspondants, et 8%, en nombre, du total des entreprises françaises avec 7% du total des chiffres d'affaires correspondants). A titre d'exemple une moyenne pondérée de ces deux pourcentages, +5 % et -1 %, ne donnerait pas une idée suffisamment juste de la dispersion des résultats particuliers
 
-<!-- tableau id=p510-t332 pages=510 -->
-| INDICATEUR 3.2 : Ecart entre le taux de survie à trois ans des entreprises technologiques aidées par les écoles, et le taux moyen de survie des entreprises nouvelles |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 3.2 : Ecart entre le taux de survie à trois ans des entreprises technologiques aidées par les écoles, et le taux moyen de survie des entreprises nouvelles
 
 <!-- tableau id=p510-t374 pages=510 -->
 (du point de vue du citoyen)
@@ -14899,10 +14876,7 @@ Précisions méthodologiques : L’effet de levier moyen est calculé en rapport
 
 Précisions méthodologiques : la proportion des aides de l’Agence nationale de la recherche attribuées aux entreprises est calculée par référence aux aides engagées sur les appels à projets, hors les frais de gestion. Source des données : bases de données de l'ANR.
 
-<!-- tableau id=p512-t346 pages=512 -->
-| INDICATEUR 5.3 : Effet de levier moyen des aides à l’Innovation Stratégique Industrielle (ISI) d’OSEO innovation |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 5.3 : Effet de levier moyen des aides à l’Innovation Stratégique Industrielle (ISI) d’OSEO innovation
 
 <!-- tableau id=p512-t388 pages=512 -->
 (du point de vue du contribuable)
@@ -18542,10 +18516,7 @@ Précisions méthodologiques : En 2007, les sous-indicateurs, désormais exprim�
 
 Précisions méthodologiques : On calcule la part des visiteurs de la CSI attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite. Il s’agit d’un indicateur composite élaboré par la Cité permettant de noter tous les aspects d’une visite ; l’enquête est conduite par un observatoire des publics sur des échantillons représentatifs, tout au long de l’année sur tous les espaces de la Cité  des sciences. Sources des données : CSI : direction des publics.
 
-<!-- tableau id=p639-t304 pages=639 -->
-| OBJECTIF n° 3 : Renforcer l’autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l’amélioration de la part de leurs ressources propres |
-| --- |
-<!-- /tableau -->
+###### OBJECTIF n° 3 : Renforcer l’autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l’amélioration de la part de leurs ressources propres
 
 L'augmentation de la fréquentation, la recherche de partenariats pour la CSI via la fondation Villette, les actions de communication, le démarchage d'entreprises pour augmenter la fréquentation du Centre des congrès et le nombre de concessions permettront d'influer favorablement sur la part des ressources propres de la CSI. On constate en 2007 un bon niveau de recettes de billetterie qui s’élèvent à de 8,4 M€ et correspondent à une fréquentation d’environ 1,6 millions de visiteurs payants. Les recettes relatives à la location des espaces du Centre des congrès et aux concessions atteignent un très bon niveau, à 4,8 M€. Enfin, les recettes de partenariat et de mécénat liées à une politique active dans ce domaine s’élèvent à 2,4 MEUR, dont 1,5 MEUR en investissement. La cible fixée pour le CSI est une fourchette entre 19 et 22% en conformité avec la cible du contrat de performance. Certains points viennent étayer les cibles ainsi déterminées : seules une partie des activités de la Cité sont en accès payant ; la part de gratuité (touchant 1,5 million de visiteurs) pèse dans le budget global et ne génère que peu de ressources propres (ce sont corrélativement des activités difficiles à mécéner et non commerciales par définition). Le ratio est calculé sur les ressources totales y compris investissement. Celui-ci pèse lourd dans le budget de la CSI notamment du fait des réhabilitations techniques en cours. 25% des dépenses de fonctionnement concernent l’entretien et l’exploitation du bâtiment : ces dépenses par définition ne génèrent aucune ressource propre, lesquelles sont liées à l’accueil des publics, aux mécénats, aux activités commerciales. Au cours de dernières années, qui ont enregistré un record historique de billetterie et un très bon niveau d’expositions soutenues par le mécénat, le pourcentage n’a atteint que 22,6% en 2006 et un peu moins de 21% en 2005. L’élasticité est donc faible malgré de très bons résultats. 25% de ressources propres pour la Cité signifie en 2006 une augmentation de 3,5M€ de ses ressources propres par rapport à ce qui a été constaté, et qui est le plus haut niveau depuis 2003. Il a été fait l’hypothèse pour 2010 d’une cible plus ambitieuse comprise entre 20,5 % et 22 %, conforme à l’accord d’intéressement signé en juin 2008 à la Cité des sciences et de l’industrie, qui prend toutefois en compte certaines contraintes : la 4ème travée rénovée n’ouvrira qu’en 2011, l’élasticité des tarifs est contrainte (maintien de prix accessibles), les produits diffusés au niveau régional doivent également garder des tarifs très faibles. Au PLF 2007, il avait été décidé de ne pas faire apparaître, dans les indicateurs sur les opérateurs, le Palais de la découverte, tant que la tutelle de cet établissement relevait du seul ministère chargé de la Recherche. Au PLF 2008, le Palais de la découverte a été ajouté à cet indicateur et ainsi maintenu au PLF 2009. Le niveau de ressources propres du Palais de la découverte est légèrement inférieur à la cible fixée, cela étant notamment dû à la fréquentation du site : du fait des travaux de ravalement qui ont fortement perturbé l'accueil. Par ailleurs, l'exposition Dinosaure avait connu une fréquentation record en 2005 et 2006, qui ne peut pas être reproduite chaque année. La cible a donc été réajustée en fonction de la capacité réelle du Palais de la découverte en matière de ressources propres. Enfin, les conclusions de la Révision générale des politiques publiques concernant le rapprochement de la Cité des sciences et de l’industrie et du Palais de la découverte devront être prises en compte.
 

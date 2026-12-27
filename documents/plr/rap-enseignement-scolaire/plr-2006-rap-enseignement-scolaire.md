@@ -666,14 +666,9 @@ ACTION n° 07 : Personnels en situations diverses
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p029-t286 pages=29 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -2224,14 +2219,9 @@ ACTION n° 14 : Subventions globalisées aux EPLE
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux d’accès au baccalauréat |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
 <!-- tableau id=p077-t274 pages=77 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -4456,14 +4446,9 @@ ACTION n° 05 : Accueil et service aux élèves
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p141-t127 pages=141 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Faire respecter l’école et ses obligations (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire respecter l’école et ses obligations (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux d’absentéisme des élèves. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux d’absentéisme des élèves.
 
 <!-- tableau id=p141-t262 pages=141 -->
 | a : à l’école élémentaire | Unité › % | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -5849,14 +5834,9 @@ ACTION n° 12 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p187-t127 pages=187 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques.
 
 <!-- tableau id=p187-t286 pages=187 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -6017,10 +5997,7 @@ INDICATEUR 2.7 : Proportion d’élèves ayant obtenu au terme de leur scolarit�
 
 Commentaires techniques : Cet indicateur est en cours de construction par la direction générale de l’enseignement scolaire (DGESCO) et la direction des études, de la prospective et de la performance (DEPP) et ne peut être renseigné pour 2006.
 
-<!-- tableau id=p190-t606 pages=190 -->
-| INDICATEUR 2.8 : Proportion d’élèves entrés en 2nde GT et obtenant le baccalauréat général ou technologique. |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.8 : Proportion d’élèves entrés en 2nde GT et obtenant le baccalauréat général ou technologique.
 
 <!-- tableau id=p190-t648 pages=190 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -7500,12 +7477,7 @@ ACTION n° 10 : Transports scolaires
 
 ## OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire (du point de vue de l’usager et du contribuable)
 
-<!-- tableau id=p238-t244 pages=238 -->
-OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire (du point de vue de l’usager et du contribuable)
-
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p238-t286 pages=238 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -10040,14 +10012,9 @@ ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p308-t127 pages=308 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux de réussite aux examens |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de réussite aux examens
 
 <!-- tableau id=p308-t274 pages=308 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

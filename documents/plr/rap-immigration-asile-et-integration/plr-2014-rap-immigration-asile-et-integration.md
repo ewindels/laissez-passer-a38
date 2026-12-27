@@ -360,17 +360,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile dans les centres d'accueil pour demandeurs d'asile (CADA)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile dans les centres d'accueil pour demandeurs d'asile (CADA) |
-| INDICATEUR 1.1 Pourcentage d'hébergement en CADA des demandeurs d'asile en cours de procédure remplissant les conditions d'accès à cet hébergement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage d'hébergement en CADA des demandeurs d'asile en cours de procédure remplissant les conditions d'accès à cet hébergement
 
 <!-- tableau id=p016-t332 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'hébergement en CADA des demandeurs d'asile en cours de procédure remplissant les conditions d'accès à cet hébergement | % | 33,2 | 36,2 | 39 | 38 | 39,4 | 45 |
@@ -409,16 +405,11 @@ Les taux de déboutés et de réfugiés en présence indue en CADA se sont lég�
 
 ### OBJECTIF N° 2 Réduire les délais de traitement de la demande d'asile
 
-<!-- tableau id=p017-t412 pages=17 -->
-OBJECTIF N° 2 Réduire les délais de traitement de la demande d'asile
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p017-t494 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dossiers traités dans l'année par équivalent temps plein d'agent instructeur | Dossier | 375 | 390 | 420 | 400 | 428 | 412 à 420 |
@@ -442,16 +433,11 @@ Pour l’année 2014, le délai moyen de traitement est de 203 jours, soit en l�
 
 ### OBJECTIF N° 3 Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
-<!-- tableau id=p018-t242 pages=18 -->
-OBJECTIF N° 3 Améliorer l'efficacité de la lutte contre l'immigration irrégulière
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées
 
 <!-- tableau id=p018-t324 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de mesures de reconduites à la frontière exécutées | Mesure de reconduite | 21 841 | 20 853 | * | * | 19 942 | * |
@@ -2031,17 +2017,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t127 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR 1.1 mission Taux d'étrangers (non francophones) bénéficiaires d'une prescription linguistique dans le cadre du contrat d'accueil et d'intégration qui obtiennent un titre attestant de leur niveau en langue française |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'étrangers (non francophones) bénéficiaires d'une prescription linguistique dans le cadre du contrat d'accueil et d'intégration qui obtiennent un titre attestant de leur niveau en langue française
 
 <!-- tableau id=p058-t320 pages=58 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'étrangers (non francophones) bénéficiaires d'une prescription linguistique dans le cadre du contrat d'accueil et d'intégration qui obtiennent un titre attestant de leur niveau en langue française | % | 55,4 | 47,3 | 68 | 68 | 51,5 | 70 |
@@ -2077,16 +2059,11 @@ Les résultats au DILF montrent enfin qu’une partie de la population concerné
 
 ### OBJECTIF N° 2 Améliorer l'efficacité du traitement des dossiers de naturalisation
 
-<!-- tableau id=p059-t230 pages=59 -->
-OBJECTIF N° 2 Améliorer l'efficacité du traitement des dossiers de naturalisation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p059-t312 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne d'instruction d'un dossier de naturalisation | Jour | 233 | 255 | 275 | 270 | 268 | 270 |

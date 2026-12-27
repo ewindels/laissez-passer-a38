@@ -3122,12 +3122,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### OBJECTIF n° 1 : Accroître l’effectivité et la qualité des décisions prises au sein des MDPH
 
-<!-- tableau id=p098-t232 pages=98 -->
-OBJECTIF n° 1 : Accroître l’effectivité et la qualité des décisions prises au sein des MDPH
-
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 (du point de vue de l’usager)
 

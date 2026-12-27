@@ -1104,10 +1104,7 @@ Source : MENJVA – DGESCO - DEPP Champ : Enseignement public, France métropoli
 
 Pour la compétence 3 « compétences sociales et civiques », on se reposera à terme sur les évaluations renseignées par les enseignants lorsque le livret personnel de compétences sera complètement déployé dans le primaire. Ce livret numérique expérimenté à la rentrée 2010 sera généralisé progressivement dans le premier degré au cours de l’année scolaire 2011-2012. Les évaluations nationales de CE1, en place depuis 2009, sont passées par tous les élèves en français (lecture, compréhension, déchiffrage, vocabulaire) et mathématiques (nombre, calcul, géométrie). Les valeurs de réalisation 2010 ont été ajustées pour corrections techniques relatives au champ des élèves concernés. Explication des valeurs cibles : les cibles 2013 s’appuient sur les résultats encourageants des évaluations de CE1 de 2011 conduites auprès de la première cohorte d’élèves ayant bénéficié de la réforme de l’école de 2008.
 
-<!-- tableau id=p044-t473 pages=44 -->
-| INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 <!-- tableau id=p044-t509 pages=44 -->
 (du point de vue du citoyen)
@@ -3773,10 +3770,7 @@ Source : MENJVA – DEPP à partir des données extraites par Eurostat (commissi
 
 Champ : Enseignements public + privé. Jeunes âgés de 20 à 24 ans. Explication des valeurs cibles : Cet indicateur est l’un des cinq critères de référence chiffrés du suivi de la Stratégie de Lisbonne. 78,6 % des jeunes âgés de 20 à 24 ans de l’Union Européenne étaient diplômés du second cycle de l’enseignement secondaire en 2009, alors qu’en France, 83,6 % des jeunes de ces âges (81 % des hommes et 86 % des femmes) déclarent détenir un diplôme de l’enseignement supérieur, un baccalauréat, un BEP, ou un CAP. La France vise 87% en 2013 en s’appuyant notamment sur la réforme du lycée professionnel.
 
-<!-- tableau id=p123-t469 pages=123 -->
-| INDICATEUR 1.4 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 <!-- tableau id=p123-t505 pages=123 -->
 (du point de vue du citoyen)
@@ -4107,10 +4101,7 @@ a : (Nombre d'admis au brevet dans les établissements situés en ECLAIR) / (nom
 
 ECLAIR)*100. b : (Nombre d'admis au brevet dans les établissements situés en RRS) / (nombre de présents au brevet dans les établissements RRS) *100. c : (Nombre d'admis au brevet dans les établissements hors EP) / (nombre de présents au brevet dans les établissements hors EP) *100. Explication des valeurs cibles : Les prévisions actualisées 2011 tiennent compte de valeurs de réalisation 2010 moins positives qu’attendu ; les cibles 2013 ont été révisées en conséquence.
 
-<!-- tableau id=p131-t312 pages=131 -->
-| INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en ECLAIR - hors EP et en RRS - hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en ECLAIR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p131-t348 pages=131 -->
 (du point de vue du citoyen)
@@ -4388,10 +4379,7 @@ Il est calculé en rapportant le nombre de journées de remplacement ou de suppl
 
 Il renseigne sur le rendement net du potentiel de remplacement et se calcule en rapportant le nombre de journées de remplacement et de suppléance de 15 jours et plus assurées par le potentiel « net » pour le remplacement et la suppléance (TZR, MAGE et contractuels en CDI), au nombre de journées dues par ce même potentiel. Certains enseignants sont donc exclus du potentiel mobilisable pour le remplacement : les enseignants ayant une disponibilité inférieure à un tiers de leur obligation réglementaire de service, les agents en congé de maladie supérieur à 15 jours, les indisponibles (affectés en université, missions académiques, personnes dans l’incapacité provisoire d’enseigner ou en mission de reconversion…) ainsi que les surnombres disciplinaires.
 
-<!-- tableau id=p137-t431 pages=137 -->
-| INDICATEUR 6.2 : Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.2 : Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation
 
 <!-- tableau id=p137-t468 pages=137 -->
 (du point de vue de l’usager)
@@ -8615,10 +8603,7 @@ STL * 100 et les effectifs totaux de ces classes terminales.
 <!-- p. 270 -->
 <!-- entete-page: 270 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p270-t124 pages=270 -->
-| INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
 (du point de vue du citoyen)
 
@@ -8643,10 +8628,7 @@ Précisions méthodologiques
 
 Source : MENJVA - DEPP à partir des données extraites par Eurostat (commission européenne) des enquêtes européennes sur les forces de travail Champ : Enseignements public + privé sous contrat ; jeunes âgés de 20 à 24 ans. Explication des valeurs cibles : Cet indicateur est l’un des cinq critères de référence chiffrés du suivi de la Stratégie de Lisbonne. 78,6 % des jeunes âgés de 20 à 24 ans de l’Union Européenne étaient diplômés du second cycle de l’enseignement secondaire en 2009, alors qu’en France, 83,6 % des jeunes de ces âges (81 % des hommes et 86 % des femmes) déclarent détenir un diplôme de l’enseignement supérieur, un baccalauréat, un BEP, ou un CAP. La France vise 87% en 2013 en s’appuyant notamment sur la réforme du lycée professionnel.
 
-<!-- tableau id=p270-t429 pages=270 -->
-| INDICATEUR 2.7 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.7 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 <!-- tableau id=p270-t465 pages=270 -->
 (du point de vue du citoyen)
@@ -8725,10 +8707,7 @@ Cet indicateur conjoncturel mesure le taux d'accès d'une population théorique.
 
 \3. Source : MENJVA - DEPP Champ : Enseignements public et privé sous contrat, France métropolitaine + DOM. Il s’agit du rapport entre le nombre d’enfants bacheliers de familles appartenant aux PCS défavorisées * 100 et le nombre total de bacheliers.
 
-<!-- tableau id=p272-t369 pages=272 -->
-| INDICATEUR 2.10 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.10 : Taux d’accès à un baccalauréat général ou technologique des élèves de 2nde générale ou technologique
 
 <!-- tableau id=p272-t405 pages=272 -->
 (du point de vue du citoyen)
@@ -13403,10 +13382,7 @@ Précisions méthodologiques
 
 Sources des données : crédits des BOP centraux et déconcentrés, systèmes d’information de la direction générale de l’enseignement et de la recherche (GUEPARD pour les ETP, Scolagri pour les effectifs élèves). Explications sur la construction de l’indicateur : l’indicateur est calculé en totalisant les crédits du BOP déconcentré et les ETP valorisés au coût moyen de la catégorie NNE. Pour certaines de ces dépenses, des clés sont calculées pour évaluer la quote-part dédiée à la formation au sens strict. Les emplois au titre de la vie scolaire par exemple, ne sont pris en compte que partiellement pour exclure l’activité liée à l’hébergement et à la restauration des élèves internes et demi-pensionnaires. Explications des prévisions : un facteur influençant de manière significative le coût unitaire de formation est le nombre moyen d’élèves par classe. La maîtrise du coût unitaire est obtenue par une approche d’ensemble, avec des filières à fort niveau de recrutement (environnement, services) et d’autres où la nécessité de répondre aux besoins des bassins d’emploi demande de maintenir des classes alors que l’effectif est moins important. Par ailleurs, un nouveau système d’information pour l’enregistrement des emplois et du service des enseignants est entré en application fin 2009. De ce fait, la méthode de calcul de l’indicateur a été revue pour pouvoir prendre en compte les données telles qu’issues du système d’information rénové. La rénovation de la méthode de calcul, qui prend désormais mieux en compte certaines dépenses ainsi que la part d’activité consacrée par les personnels de direction à la formation par voie scolaire, entraîne, pour une année donnée et toutes choses étant égales par ailleurs, une augmentation de la valeur de l’indicateur de +525 euros. Il a été tenu compte de cet impact, ainsi que de la réalisation 2010, pour réévaluer les prévisions 2011 et 2012, et la cible 2013 (8 500 euros au lieu de 7 800 initialement).
 
-<!-- tableau id=p389-t478 pages=389 -->
-| INDICATEUR 3.2 : Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Pourcentage de structures pédagogiques comportant 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p389-t515 pages=389 -->
 (du point de vue du contribuable)

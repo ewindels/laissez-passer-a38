@@ -567,10 +567,7 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 
 Précisions méthodologiques : L’effet de levier des aides à l’investissement attribuées dans le cadre du fonds d’aide à la modernisation de la presse, du fonds d’aide au développement des services en ligne des entreprises de presse et de l’aide à la modernisation des diffuseurs de presse est mesuré par le rapport entre le montant total des projets soutenus et le montant des aides attribuées pour soutenir ces projets. Sources des données : DDM
 
-<!-- tableau id=p027-t589 pages=27 -->
-| INDICATEUR 5.2 : Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 5.2 : Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- tableau id=p027-t631 pages=27 -->
 (du point de vue du contribuable)

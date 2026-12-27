@@ -487,17 +487,13 @@ L’imprimerie s’adapte à l’évolution des besoins des clients, avec un dé
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la production et la diffusion des données
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la production et la diffusion des données |
-| INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p022-t278 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « BOAMP.fr » | visites | 3 219 901 | 3 180 777 | 3 200 000 | 2 900 000 | 3 345 193 | 3 200 000 |
@@ -1186,17 +1182,13 @@ La DILA a poursuivi en 2020 ses efforts de maîtrise des dépenses de fonctionne
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t128 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser les fonctions soutien
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser les fonctions soutien |
-| INDICATEUR 1.1 – Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Ratio d'efficience bureautique
 
 <!-- tableau id=p042-t274 pages=42 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 1 980 | 1 738 | 1 848 | 1 994 | 1 974 | 1 848 |

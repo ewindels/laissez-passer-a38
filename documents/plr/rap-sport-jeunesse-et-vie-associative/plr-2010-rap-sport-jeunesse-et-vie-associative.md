@@ -3162,12 +3162,7 @@ ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et d
 
 ### OBJECTIF n° 1 : Soutenir les initiatives et les projets des jeunes
 
-<!-- tableau id=p098-t232 pages=98 -->
-OBJECTIF n° 1 : Soutenir les initiatives et les projets des jeunes
-
-| INDICATEUR 1.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir"
 
 <!-- tableau id=p098-t268 pages=98 -->
 (du point de vue du citoyen)
@@ -4917,10 +4912,7 @@ Commentaires techniques
 
 Cet indicateur interministériel correspond au ratio effectifs gérants / effectifs gérés. Il a été calculé en tenant compte de la gestion commune des programmes 124 et 210. L’effectif gérant est exprimé en ETP et l’effectif géré en unités physiques. Le ratio est obtenu en rapportant le nombre de gérants (383 ETP) à l’effectif intégralement géré (12.269 agents). Il est signalé que les changements de périmètre intervenus entre 2009 et 2010 (gestion commune des programmes 124 et 210 et mise en place des ARS notamment) conduisent à d’importantes évolutions tant du nombre de gérés que du nombre de gérants. En conséquence, les ratios 2010 et 2009 ne sont pas totalement homogènes. Cet indicateur ne couvre que les effectifs intégralement gérés, à savoir les agents affectés en administration centrale et dans les directions chargées de la cohésion sociale, de la jeunesse et des sports. Sont donc exclus du périmètre de l’indicateur les agents affectés en ARS ainsi que, pour le secteur sport-jeunesse la population des personnels administratifs, techniques, ouvriers et de service (ATOS) qui relèvent pour leur gestion du ministère de l’éducation nationale. Source des données : DRH
 
-<!-- tableau id=p149-t495 pages=149 -->
-| INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p149-t531 pages=149 -->
 (du point de vue du citoyen)

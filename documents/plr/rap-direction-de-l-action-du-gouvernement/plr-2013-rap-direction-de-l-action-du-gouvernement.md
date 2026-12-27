@@ -4245,10 +4245,7 @@ La visibilité du CCNE dans les médias a été légèrement supérieure aux pr�
 
 La hausse de la fréquentation du site internet du CCNE est liée d’une part, à cette actualité et d’autre part, à la refonte du site qui a permis d’en améliorer l’ergonomie. OBJECTIF n° 3 : Renforcer l’efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
-<!-- tableau id=p121-t339 pages=121 -->
-| INDICATEUR 3.1 : Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
 <!-- tableau id=p121-t376 pages=121 -->
 (du point de vue de l’usager)

@@ -978,12 +978,7 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 #### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-<!-- tableau id=p040-t232 pages=40 -->
-OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
-
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois
 
 <!-- tableau id=p040-t274 pages=40 -->
 (du point de vue de l’usager)
@@ -1725,17 +1720,13 @@ ACTION n° 09 : Contributions exceptionnelles au compte d’affectation spécial
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t127 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p065-t274 pages=65 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % au jour du paiement | % | 68,7 | 79 | 75 | 75 | 89,8 | 76 |

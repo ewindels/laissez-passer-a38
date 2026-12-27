@@ -2319,10 +2319,7 @@ Outre qu’ils sont déterminants pour la satisfaction des usagers, le suivi de 
 
 - identification des éditeurs intéressés et des solutions techniques adaptées. Compte-tenu des enjeux associés à la réalisation d’un tel système d’information et de la complexité du futur outil, la CNSA, en lien avec l’Assemblée des départements de France a décidé de lancer au second semestre 2013 un audit sur l’avancement du système d’information des MDPH.
 
-<!-- tableau id=p079-t541 pages=79 -->
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 (du point de vue de l’usager)
 

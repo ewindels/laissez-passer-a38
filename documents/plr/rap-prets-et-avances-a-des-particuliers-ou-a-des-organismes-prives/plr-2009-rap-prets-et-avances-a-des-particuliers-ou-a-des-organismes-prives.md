@@ -445,17 +445,13 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger |
-| INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- tableau id=p022-t286 pages=22 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours entre la date de réception de la demande et la date de validation par l’ordonnateur | Jours | 9 | 8,65 | 10 |  | 1,45 | 8 |
@@ -843,17 +839,13 @@ ACTION n° 01 : Prêts pour le développement économique et social
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p037-t274 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social | Ratio | 3,0 | 9,1 | 10,0 | 6,2 | 4,5 | 10,0 |
@@ -1166,17 +1158,13 @@ ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t127 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Préparer et accompagner la production de véhicules électriques ou hybrides, et d’équipements dédiés
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Préparer et accompagner la production de véhicules électriques ou hybrides, et d’équipements dédiés |
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile
 
 <!-- tableau id=p050-t286 pages=50 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile | Ratio |  |  | - | 4 | NS | - |

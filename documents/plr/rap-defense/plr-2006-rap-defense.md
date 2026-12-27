@@ -652,14 +652,11 @@ ACTION n° 06 : Diplomatie de défense
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Prospective des systèmes de forces. INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 02 : Prospective des systèmes de forces.
+
+### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective
 
 <!-- tableau id=p024-t284 pages=24 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -3044,14 +3041,9 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p092-t127 pages=92 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
 <!-- tableau id=p092-t286 pages=92 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -3088,10 +3080,7 @@ Indicateur 1.1: Niveau de certification selon les critères de l'Union Européen
 
 La mission de dissuasion nucléaire est défensive et a pour vocation de protéger les intérêts vitaux. Sa crédibilité repose sur la tenue d’une posture opérationnelle impliquant un dimensionnement suffisant des moyens. L’objectif de tenue de la posture de dissuasion concerne la disponibilité opérationnelle des composantes océanique et aéroportée ainsi que celle des moyens de commandement et de transmissions associés. Les indicateurs et les commentaires associés, liés à la tenue de la posture de dissuasion, sont classifiés. OBJECTIF n° 3 : Disposer d’une capacité d’intervention extérieure (du point de vue du citoyen)
 
-<!-- tableau id=p093-t608 pages=93 -->
-| INDICATEUR 3.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
 
 <!-- tableau id=p093-t650 pages=93 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -3429,10 +3418,7 @@ Près de 70 % des effectifs du ministère sont au sein du programme « Préparat
 
 Indicateur 5.3 : Taux de fidélisation du personnel militaire Les résultats sont globalement conformes aux objectifs; le service des essences des armées (SEA) et, dans une moindre mesure, l’armée de terre, ont rencontrés quelques difficultés, qu’ils prévoient de pallier. Dans l'armée de terre, le taux de fidélisation est légèrement inférieur à l'objectif retenu dans le PAP (93,8%) sous l'effet de l'accroissement du taux d'attrition en début de parcours professionnel pour les engagés volontaires de l'armée de terre (EVAT). Un groupe de travail a été créé en décembre 2006 afin de dégager les mesures qui permettront de remédier à cette situation et dont les premiers effets sont attendus dès 2007. Dans la marine, la fidélisation des brevetés supérieurs et de maîtrise demeure la priorité. OBJECTIF n° 6 : Atteindre les objectifs de préparation et d’activité opérationnelles (du point de vue du citoyen et du contribuable)
 
-<!-- tableau id=p101-t303 pages=101 -->
-| INDICATEUR 6.1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
 
 <!-- tableau id=p101-t345 pages=101 -->
 | Unité jours | 2004 Réalisation › 90 (40) | 2005 Réalisation › 96 (40) | 2006 Prévision PAP 2006 › 96 (46) | 2006 Prévision PAP 2007 › 96 (46) | 2006 Réalisation › 96 (40) |
@@ -3493,10 +3479,7 @@ patrouille maritime
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007 Sources des données : Armées Précision et fiabilité de l'évaluation de la réalisation de 2006 : Indicateur est précis et fiable. Il reprend les objectifs quantitatifs fixés par la loi de programmation militaire (LPM). Il n’est, en revanche, pas représentatif de l’atteinte de qualifications opérationnelles, qui seront définies à l’horizon 2008 (prise en compte dans le PAP 2009). Déjà, l’armée de terre travaille sur la mesure de sa préparation opérationnelle, notamment sur la performance de la préparation opérationnelle de ses brigades interarmes. Ce travail sera étendu en 2007 à d’autres unités. Il est à noter pour l’armée de l’air que l’objectif de 400 heures par pilote de transport n’est pas techniquement réalisable. Aussi, la valeur cible de 320 heures qui devrait être retenue pour le PAP 2008 correspond-t-elle à un standard communément admis dans les armées de l’air étrangères.
 
-<!-- tableau id=p101-t684 pages=101 -->
-| INDICATEUR 6.2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.2 : Part des crédits de fonctionnement contribuant à la préparation opérationnelle (hors OPEX et OPINT)
 
 <!-- tableau id=p101-t726 pages=101 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -6966,14 +6949,11 @@ ACTION n° 06 : Action sociale
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p191-t127 pages=191 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le coût de la gestion centrale (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le coût de la gestion centrale (du point de vue du contribuable) |
-| Objectif rattaché à l’action n° 03 : Gestion centrale. INDICATEUR 1.1 : Dépense des fonctions support ministérielles / dépenses du ministère |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 03 : Gestion centrale.
+
+### INDICATEUR 1.1 : Dépense des fonctions support ministérielles / dépenses du ministère
 
 <!-- tableau id=p191-t272 pages=191 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -7072,10 +7052,7 @@ INDICATEUR 3.5 : Taux de vacance moyen des logements par armée
 
 Commentaires techniques : Indicateur PLF 2006 abandonné en 2007 et remplacé par l’indicateur « Taux de vacance moyen des logements familiaux » Le nouvel indicateur du PAP 2007 est un indicateur global et il ne prend pas en compte la gendarmerie.
 
-<!-- tableau id=p193-t642 pages=193 -->
-| INDICATEUR 3.6 : Dépense de fonctionnement des services d’infrastructure et de la DMPA (SDP/MRAI) rapporté au budget total de la fonction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.6 : Dépense de fonctionnement des services d’infrastructure et de la DMPA (SDP/MRAI) rapporté au budget total de la fonction
 
 <!-- tableau id=p193-t684 pages=193 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | ND Cible PAP 2006 |
@@ -9747,14 +9724,9 @@ ACTION n° 05 : Préparation et  conduite des opérations d’armement
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p265-t127 pages=265 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mettre à disposition les équipements des armées en maîtrisant les coûts et les délais (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre à disposition les équipements des armées en maîtrisant les coûts et les délais (du point de vue de l’usager et du contribuable) |
-| INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées
 
 <!-- tableau id=p265-t274 pages=265 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |

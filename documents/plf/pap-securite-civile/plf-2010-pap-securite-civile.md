@@ -620,10 +620,7 @@ Cet objectif répond à l’action 2 du programme, relative aux interventions sp
 <!-- p. 29 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 29 -->
 
-<!-- tableau id=p029-t124 pages=29 -->
-| INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables)
 
 <!-- tableau id=p029-t160 pages=29 -->
 (du point de vue du contribuable)

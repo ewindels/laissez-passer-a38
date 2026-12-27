@@ -352,17 +352,13 @@ Ce nouveau dispositif a vocation à remplacer, à terme, l’activité partielle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des entreprises à l'allocation d'activité partielle
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des entreprises à l'allocation d'activité partielle |
-| INDICATEUR 1.1 – Délai moyen entre la demande d’allocation et son versement à l’employeur |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai moyen entre la demande d’allocation et son versement à l’employeur
 
 <!-- tableau id=p016-t274 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen entre la demande d’allocation et son versement à l’employeur | jours | Sans objet | Sans objet |  | 15 jours | 6,68 |  |
@@ -838,17 +834,13 @@ Il est précisé que l’ensemble des données sont arrêtées au 31 décembre 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t128 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p032-t278 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE au 30/06/2020 et au 30/09/2020 | % | Sans objet | Sans objet |  | 70,8 et 69,5 | 59,8 |  |
@@ -1404,17 +1396,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t128 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques |
-| INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État"
 
 <!-- tableau id=p049-t302 pages=49 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre la recette de cession et le coût d’acquisition des titres | M€ |  |  |  | Sans objet | Sans objet |  |
@@ -1953,17 +1941,13 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t128 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif |
-| INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires
 
 <!-- tableau id=p065-t286 pages=65 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires | % |  |  |  |  | 16,6 % |  |

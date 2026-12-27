@@ -885,17 +885,13 @@ INDICATEUR 1.2 Proportion des crédits déconcentrés de l'agence nationale du s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t128 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Réduire les inégalités d'accès à la pratique sportive et promouvoir l'insertion du sport dans les différentes politiques publiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Réduire les inégalités d'accès à la pratique sportive et promouvoir l'insertion du sport dans les différentes politiques publiques |
-| INDICATEUR    mission 1.1 – Pratique sportive des publics prioritaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Pratique sportive des publics prioritaires
 
 <!-- tableau id=p033-t270 pages=33 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de licences des jeunes de 14 à 20 ans | % | 56,8 | 56,4 | 57,5 | 57,5 | 57,6 | 57,5 |
@@ -3803,17 +3799,13 @@ INDICATEUR 1.2 Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeune
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t128 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'engagement et la mobilité de tous les jeunes
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'engagement et la mobilité de tous les jeunes |
-| INDICATEUR    mission 1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p102-t290 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes en mission de service civique au cours d'une année n étant sorti du système scolaire sans aucun diplôme | % | 17,2 | 17,2 | 19 | 17,5 | 15,5 | 20 |
@@ -5273,17 +5265,13 @@ Chaque conseil d’administration a également permis de faire un point d’éta
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p143-t128 pages=143 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Garantir la livraison des ouvrages olympiques dans les délais requis
 
-|  |
-| --- |
-| OBJECTIF 1 – Garantir la livraison des ouvrages olympiques dans les délais requis |
-| INDICATEUR 1.1 – Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- tableau id=p143-t286 pages=143 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’opérations ayant atteint le jalon de notification du marché (cas des marchés globaux) ou de validation de l’avant-projet détaillé (loi MOP) | % | Sans objet |  | 90 | 90 | Non su | Non déterminé |

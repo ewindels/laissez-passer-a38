@@ -526,12 +526,9 @@ Les données concernent la métropole (hors outre-mer).
 
 Mode de calcul :
 
-<!-- tableau id=p021-t501 pages=21 -->
 Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone Police (données de l’année N / données de l’année N-1)
 
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police
 
 <!-- tableau id=p021-t538 pages=21 -->
 (du point de vue du citoyen)
@@ -3405,10 +3402,7 @@ Commentaires techniques
 
 Cet indicateur met en relation l’évolution du nombre d’infractions relevées en matière de conduite sous influence de produits stupéfiants et l’évolution du nombre d’accidents mortels impliquant l’usage de stupéfiants. Il permet de mesurer l’efficacité de l’engagement des unités et celle de leur réactivité opérationnelle au travers de l’impact dissuasif de la répression des conduites sous influence de produits stupéfiants sur les accidents mortels. Lorsque le résultat de l’indice est supérieur à 1, les dépistages de la consommation de stupéfiants opérés par les unités de gendarmerie sont alors effectués de manière pertinente au regard de l’accidentologie observée. A l'inverse, lorsque le résultat est proche de zéro, cette pertinence est moins avérée. En outre, un indice qui tendrait vers l’infini traduirait une réponse non efficiente par rapport aux enjeux de sécurité routière eu égard aux tendances d’accidentologie observées. Mode de calcul : Indice = rapport entre le nombre d’infractions de conduite sous influence de produits stupéfiants relevées en année A et celui en année A-1 / rapport entre le nombre d’accidents mortels impliquant l'usage de stupéfiants de l’année A et celui de l’année A-1. Sources des données : Les données sont alimentées par les unités élémentaires (brigades et pelotons), via les bulletins d’analyse des accidents de la circulation (BAAC) et deux applications métiers pour les infractions relevées (Puls@r et Pve). Ces données sont collationnées au niveau central dans la Base Nationale des Statistiques Routières (BNSR) et la Base Nationale des Statistiques des Infractions (BNSI). Chaque base est renseignée en début de mois par l'intégration des données des bases départementales (BDSR et BDSI) après validation par la direction générale avant d’être diffusées et disponibles dans l’Infocentre gendarmerie. Les données sont nationales (métropole, outre-mer, gendarmeries spécialisées).
 
-<!-- tableau id=p100-t508 pages=100 -->
-| INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes
 
 <!-- tableau id=p100-t544 pages=100 -->
 (du point de vue du citoyen)
