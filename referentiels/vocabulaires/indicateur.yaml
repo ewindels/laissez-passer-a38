@@ -1,0 +1,18 @@
+cle: indicateur
+sens: un indicateur ou sous-indicateur de performance (PAP et RAP)
+absent: valeur qui n'est pas un indicateur de performance
+# Un id par indicateur (ou sous-indicateur) à périmètre constant ; les variantes de rédaction vont dans `motifs`.
+# Un changement de périmètre ouvre un nouvel id.
+valeurs:
+  depenses-de-rd-privee-supplementaires-par-euro-de-cir:
+    nom: Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche
+    motifs:
+    - ^depenses? de r&d privee supplementaires? par euro de credit d impot recherche$
+  indice-de-rotation-des-entreprises-beneficiant-du-cir:
+    nom: Indice de rotation des entreprises bénéficiant du CIR
+    motifs:
+    - ^indice de rotation des entreprises beneficiant du cir$
+  taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands:
+    nom: Taux de croissance de l'intensité en R&D des secteurs marchands
+    motifs:
+    - ^taux de croissance de l intensite en r&d des secteurs marchands$

@@ -12,3 +12,21 @@ valeurs:
   pourcentage:
     nom: Pourcentage
     # la valeur est celle imprimée : 12,5 % s'écrit 12.5
+  pour-mille:
+    nom: Pour mille
+  ratio:
+    nom: Ratio
+  nombre:
+    nom: Nombre
+  jour:
+    nom: Jour
+  mois:
+    nom: Mois
+  annee:
+    nom: Année
+  heure:
+    nom: Heure
+  point:
+    nom: Point
+  indice:
+    nom: Indice

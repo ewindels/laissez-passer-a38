@@ -1,6 +1,7 @@
 cle: grandeur
 sens: la quantité que mesure la valeur
-# Toujours présente. ae et cp sont des sigles officiels de la LOLF, comme plf et lfi. Remplace type, l'ancienne grandeur et mesure : brut, net et remboursements
+absent: la quantité est déjà portée par la clé indicateur
+# ae et cp sont des sigles officiels de la LOLF, comme plf et lfi. Remplace type, l'ancienne grandeur et mesure : brut, net et remboursements
 # n'ont de sens que pour une recette, ce sont donc des grandeurs, pas un axe à part.
 valeurs:
   recette:

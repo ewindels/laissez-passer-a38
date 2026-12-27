@@ -1,0 +1,12 @@
+cle: publication
+sens: le cycle budgétaire dans lequel l'estimation est publiée (avec edition)
+absent: valeur arrêtée par un acte (elle a alors une etape), ou qui n'est pas révisée
+# Accompagne toujours `edition`, jamais `etape`. Distingue les estimations publiées dans le PLF (automne N-1),
+# le PLR / RAP (printemps N+1) ou le PLFSS pour un même millésime `edition`.
+valeurs:
+  plf:
+    nom: Projet de loi de finances
+  plr:
+    nom: Projet de loi de règlement
+  plfss:
+    nom: Projet de loi de financement de la sécurité sociale

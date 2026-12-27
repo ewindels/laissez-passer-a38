@@ -20,8 +20,41 @@ CLES_ENTIERES = {"exercice", "edition"}
 CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 # Le signe peut être suivi d'une espace (« - 0,1 ») : l'imprimé l'espace souvent, l'atelier le lit déjà ainsi.
 NUM_FR = re.compile(r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]? ?\d+(?:,\d+)?$")
+NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
 NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
+NOTE_FIN = re.compile(r"(?:\s*\([^)]*\)|\s*\*+)+$")
+COMPARATEURS = (
+    (re.compile(r"^(?:>=|≥|⩾)\s*"), "superieur-ou-egal"),
+    (re.compile(r"^(?:<=|≤|⩽)\s*"), "inferieur-ou-egal"),
+    (re.compile(r"^>\s*"), "superieur"),
+    (re.compile(r"^<\s*"), "inferieur"),
+)
+
+
+def extraire_valeur(cellule, points=False):
+    """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) »), ou `(None, None)`."""
+    c = (cellule or "").strip()
+    comp = None
+    for motif, nom in COMPARATEURS:
+        m = motif.match(c)
+        if m:
+            comp = nom
+            c = c[m.end():].strip()
+            break
+    c = NOTE_FIN.sub("", c).strip()
+    if c.endswith("%"):
+        c = c[:-1].strip()
+    if c.startswith((r"\+", r"\-")):
+        c = c[1:]
+    if NUM_POINTS.match(c) or (points and NUM_POINT.match(c)):
+        c = c.replace(".", "")
+    elif NUM_DOT.match(c):
+        pass
+    elif not NUM_FR.match(c):
+        return None, None
+    c = c.replace("−", "-").replace("–", "-")
+    return float(re.sub(r"[\s\u00a0\u202f]", "", c).replace(",", ".")), comp
 
 
 def nombre(cellule, points=False):
@@ -364,7 +397,8 @@ def _rattachement(tags, voc):
 
 def tolerance(brut, k):
     """La moitié du dernier chiffre imprimé, dans l'unité canonique."""
-    m = re.search(r"[.,](\d+)\s*%?\s*$", (brut or "").strip())
+    c = NOTE_FIN.sub("", (brut or "").strip()).strip()
+    m = re.search(r"[.,](\d+)\s*%?\s*$", c)
     return 0.5 * 10 ** -(len(m.group(1)) if m else 0) * k
 
 
@@ -409,11 +443,11 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             erreurs.append(f"ligne {n} : cellule hors limites ({p['tableau']} r{r} c{c})")
             continue
         brut = t["lignes"][r][c]
-        val_md = nombre(brut)
+        val_md, comp_md = extraire_valeur(brut)
         if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
-            alt = nombre(brut, points=True)
+            alt, alt_comp = extraire_valeur(brut, points=True)
             if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
-                val_md = alt
+                val_md, comp_md = alt, alt_comp
             else:
                 erreurs.append(
                     f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
@@ -426,11 +460,22 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             for k, v in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
                 tags.setdefault(k, v)
         tags = _reciproques(_impliques(tags, vocs), vocs)
-        if "etape" in tags and "edition" in tags:
-            erreurs.append(f"ligne {n} : etape et edition ensemble (un acte ou une estimation, pas les deux)")
+        if comp_md != tags.get("comparateur"):
+            erreurs.append(
+                f"ligne {n} : comparateur en désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                f"{brut!r} implique {comp_md or 'aucun'}, tag={tags.get('comparateur') or 'aucun'}"
+            )
+            continue
+        if "etape" in tags and ("edition" in tags or "publication" in tags):
+            erreurs.append(
+                f"ligne {n} : etape et edition/publication ensemble (un acte ou une estimation, pas les deux)"
+            )
+            continue
+        if ("edition" in tags) != ("publication" in tags):
+            erreurs.append(f"ligne {n} : edition et publication vont toujours ensemble")
             continue
         if "etape" not in tags and "edition" not in tags and tags.get("statut") in ("prevision", "objectif"):
-            erreurs.append(f"ligne {n} : une prévision ou un objectif sans etape a une edition")
+            erreurs.append(f"ligne {n} : une prévision ou un objectif sans etape a une edition et une publication")
             continue
         hors = _rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}

@@ -1,1198 +1,1198 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p062-t295	*	*			depense-fiscale:100101 edition:2017 grandeur:cout unite:euro
+p062-t295	*	*			depense-fiscale:100101 edition:2017 grandeur:cout publication:plf unite:euro
 p062-t295	0	0	38000000	1000000	exercice:2015 statut:realisation
 p062-t295	0	1	37000000	1000000	exercice:2016 statut:prevision
 p062-t295	0	2	36000000	1000000	exercice:2017 statut:prevision
-p062-t416	*	*			depense-fiscale:100102 edition:2017 grandeur:cout unite:euro
+p062-t416	*	*			depense-fiscale:100102 edition:2017 grandeur:cout publication:plf unite:euro
 p062-t416	0	0	40000000	1000000	exercice:2015 statut:realisation
 p062-t416	0	1	40000000	1000000	exercice:2016 statut:prevision
 p062-t416	0	2	40000000	1000000	exercice:2017 statut:prevision
-p062-t535	*	*			depense-fiscale:100105 edition:2017 grandeur:cout unite:euro
+p062-t535	*	*			depense-fiscale:100105 edition:2017 grandeur:cout publication:plf unite:euro
 p062-t535	0	0	1000000	1000000	exercice:2015 statut:realisation
 p062-t535	0	1	2000000	1000000	exercice:2016 statut:prevision
 p062-t535	0	2	2000000	1000000	exercice:2017 statut:prevision
-p062-t663	*	*			depense-fiscale:100114 edition:2017 grandeur:cout unite:euro
+p062-t663	*	*			depense-fiscale:100114 edition:2017 grandeur:cout publication:plf unite:euro
 p062-t663	0	0	20000000	1000000	exercice:2015 statut:realisation
 p062-t663	0	1	30000000	1000000	exercice:2016 statut:prevision
 p062-t663	0	2	30000000	1000000	exercice:2017 statut:prevision
-p063-t170	*	*			depense-fiscale:100201 edition:2017 grandeur:cout unite:euro
+p063-t170	*	*			depense-fiscale:100201 edition:2017 grandeur:cout publication:plf unite:euro
 p063-t170	0	0	360000000	1000000	exercice:2015 statut:realisation
 p063-t170	0	1	315000000	1000000	exercice:2016 statut:prevision
 p063-t170	0	2	315000000	1000000	exercice:2017 statut:prevision
-p063-t282	*	*			depense-fiscale:100202 edition:2017 grandeur:cout unite:euro
+p063-t282	*	*			depense-fiscale:100202 edition:2017 grandeur:cout publication:plf unite:euro
 p063-t282	0	0	6000000	1000000	exercice:2015 statut:realisation
 p063-t282	0	1	6000000	1000000	exercice:2016 statut:prevision
 p063-t282	0	2	6000000	1000000	exercice:2017 statut:prevision
-p064-t233	*	*			depense-fiscale:110102 edition:2017 grandeur:cout unite:euro
+p064-t233	*	*			depense-fiscale:110102 edition:2017 grandeur:cout publication:plf unite:euro
 p064-t233	0	0	550000000	1000000	exercice:2015 statut:realisation
 p064-t233	0	1	555000000	1000000	exercice:2016 statut:prevision
 p064-t233	0	2	555000000	1000000	exercice:2017 statut:prevision
-p064-t353	*	*			depense-fiscale:110103 edition:2017 grandeur:cout unite:euro
+p064-t353	*	*			depense-fiscale:110103 edition:2017 grandeur:cout publication:plf unite:euro
 p064-t353	0	0	510000000	1000000	exercice:2015 statut:realisation
 p064-t353	0	1	520000000	1000000	exercice:2016 statut:prevision
 p064-t353	0	2	530000000	1000000	exercice:2017 statut:prevision
-p064-t481	*	*			depense-fiscale:110104 edition:2017 grandeur:cout unite:euro
+p064-t481	*	*			depense-fiscale:110104 edition:2017 grandeur:cout publication:plf unite:euro
 p064-t481	0	0	405000000	1000000	exercice:2015 statut:realisation
 p064-t481	0	1	395000000	1000000	exercice:2016 statut:prevision
 p064-t481	0	2	395000000	1000000	exercice:2017 statut:prevision
-p064-t593	*	*			depense-fiscale:110107 edition:2017 grandeur:cout unite:euro
+p064-t593	*	*			depense-fiscale:110107 edition:2017 grandeur:cout publication:plf unite:euro
 p064-t593	0	0	120000000	1000000	exercice:2015 statut:realisation
 p064-t593	0	1	110000000	1000000	exercice:2016 statut:prevision
 p064-t593	0	2	110000000	1000000	exercice:2017 statut:prevision
-p065-t155	*	*			depense-fiscale:110109 edition:2017 grandeur:cout unite:euro
+p065-t155	*	*			depense-fiscale:110109 edition:2017 grandeur:cout publication:plf unite:euro
 p065-t155	0	0	130000000	1000000	exercice:2015 statut:realisation
 p065-t155	0	1	125000000	1000000	exercice:2016 statut:prevision
 p065-t155	0	2	125000000	1000000	exercice:2017 statut:prevision
-p065-t302	*	*			depense-fiscale:110110 edition:2017 grandeur:cout unite:euro
+p065-t302	*	*			depense-fiscale:110110 edition:2017 grandeur:cout publication:plf unite:euro
 p065-t302	0	0	590000000	1000000	exercice:2015 statut:realisation
 p065-t302	0	1	575000000	1000000	exercice:2016 statut:prevision
 p065-t302	0	2	575000000	1000000	exercice:2017 statut:prevision
-p065-t436	*	*			depense-fiscale:110201 edition:2017 grandeur:cout unite:euro
+p065-t436	*	*			depense-fiscale:110201 edition:2017 grandeur:cout publication:plf unite:euro
 p065-t436	0	0	1315000000	1000000	exercice:2015 statut:realisation
 p065-t436	0	1	1370000000	1000000	exercice:2016 statut:prevision
 p065-t436	0	2	1400000000	1000000	exercice:2017 statut:prevision
-p065-t576	*	*			depense-fiscale:110202 edition:2017 grandeur:cout unite:euro
+p065-t576	*	*			depense-fiscale:110202 edition:2017 grandeur:cout publication:plf unite:euro
 p065-t576	0	0	152000000	1000000	exercice:2015 statut:realisation
 p065-t576	0	1	154000000	1000000	exercice:2016 statut:prevision
 p065-t576	0	2	156000000	1000000	exercice:2017 statut:prevision
-p066-t155	*	*			depense-fiscale:110203 edition:2017 grandeur:cout unite:euro
+p066-t155	*	*			depense-fiscale:110203 edition:2017 grandeur:cout publication:plf unite:euro
 p066-t155	0	0	1175000000	1000000	exercice:2015 statut:realisation
 p066-t155	0	1	1205000000	1000000	exercice:2016 statut:prevision
 p066-t155	0	2	1235000000	1000000	exercice:2017 statut:prevision
-p066-t286	*	*			depense-fiscale:110205 edition:2017 grandeur:cout unite:euro
+p066-t286	*	*			depense-fiscale:110205 edition:2017 grandeur:cout publication:plf unite:euro
 p066-t286	0	0	9000000	1000000	exercice:2015 statut:realisation
 p066-t286	0	1	8000000	1000000	exercice:2016 statut:prevision
 p066-t286	0	2	8000000	1000000	exercice:2017 statut:prevision
-p066-t406	*	*			depense-fiscale:110210 edition:2017 grandeur:cout unite:euro
+p066-t406	*	*			depense-fiscale:110210 edition:2017 grandeur:cout publication:plf unite:euro
 p066-t406	0	0	180000000	1000000	exercice:2015 statut:realisation
 p066-t406	0	1	140000000	1000000	exercice:2016 statut:prevision
 p066-t406	0	2	110000000	1000000	exercice:2017 statut:prevision
-p066-t561	*	*			depense-fiscale:110211 edition:2017 grandeur:cout unite:euro
+p066-t561	*	*			depense-fiscale:110211 edition:2017 grandeur:cout publication:plf unite:euro
 p066-t561	0	0	52000000	1000000	exercice:2015 statut:realisation
 p066-t561	0	1	55000000	1000000	exercice:2016 statut:prevision
 p066-t561	0	2	37000000	1000000	exercice:2017 statut:prevision
-p066-t688	*	*			depense-fiscale:110213 edition:2017 grandeur:cout unite:euro
+p066-t688	*	*			depense-fiscale:110213 edition:2017 grandeur:cout publication:plf unite:euro
 p066-t688	0	0	308000000	1000000	exercice:2015 statut:realisation
 p066-t688	0	1	300000000	1000000	exercice:2016 statut:prevision
 p066-t688	0	2	300000000	1000000	exercice:2017 statut:prevision
-p067-t155	*	*			depense-fiscale:110214 edition:2017 grandeur:cout unite:euro
+p067-t155	*	*			depense-fiscale:110214 edition:2017 grandeur:cout publication:plf unite:euro
 p067-t155	0	0	1540000000	1000000	exercice:2015 statut:realisation
 p067-t155	0	1	1495000000	1000000	exercice:2016 statut:prevision
 p067-t155	0	2	1495000000	1000000	exercice:2017 statut:prevision
-p067-t310	*	*			depense-fiscale:110215 edition:2017 grandeur:cout unite:euro
+p067-t310	*	*			depense-fiscale:110215 edition:2017 grandeur:cout publication:plf unite:euro
 p067-t310	0	0	172000000	1000000	exercice:2015 statut:realisation
 p067-t310	0	1	170000000	1000000	exercice:2016 statut:prevision
 p067-t310	0	2	180000000	1000000	exercice:2017 statut:prevision
-p067-t441	*	*			depense-fiscale:110216 edition:2017 grandeur:cout unite:euro
+p067-t441	*	*			depense-fiscale:110216 edition:2017 grandeur:cout publication:plf unite:euro
 p067-t441	0	0	77000000	1000000	exercice:2015 statut:realisation
 p067-t441	0	1	72000000	1000000	exercice:2016 statut:prevision
 p067-t441	0	2	72000000	1000000	exercice:2017 statut:prevision
-p067-t561	*	*			depense-fiscale:110218 edition:2017 grandeur:cout unite:euro
+p067-t561	*	*			depense-fiscale:110218 edition:2017 grandeur:cout publication:plf unite:euro
 p067-t561	0	0	30000000	1000000	exercice:2015 statut:realisation
 p067-t561	0	1	32000000	1000000	exercice:2016 statut:prevision
 p067-t561	0	2	32000000	1000000	exercice:2017 statut:prevision
-p067-t688	*	*			depense-fiscale:110221 edition:2017 grandeur:cout unite:euro
+p067-t688	*	*			depense-fiscale:110221 edition:2017 grandeur:cout publication:plf unite:euro
 p067-t688	0	0	9000000	1000000	exercice:2015 statut:realisation
 p067-t688	0	1	6000000	1000000	exercice:2016 statut:prevision
 p067-t688	0	2	6000000	1000000	exercice:2017 statut:prevision
-p068-t155	*	*			depense-fiscale:110222 edition:2017 grandeur:cout unite:euro
+p068-t155	*	*			depense-fiscale:110222 edition:2017 grandeur:cout publication:plf unite:euro
 p068-t155	0	0	874000000	1000000	exercice:2015 statut:realisation
 p068-t155	0	1	1670000000	1000000	exercice:2016 statut:prevision
 p068-t155	0	2	1670000000	1000000	exercice:2017 statut:prevision
-p068-t286	*	*			depense-fiscale:110223 edition:2017 grandeur:cout unite:euro
+p068-t286	*	*			depense-fiscale:110223 edition:2017 grandeur:cout publication:plf unite:euro
 p068-t286	0	0	40000000	1000000	exercice:2015 statut:realisation
 p068-t286	0	1	43000000	1000000	exercice:2016 statut:prevision
 p068-t286	0	2	43000000	1000000	exercice:2017 statut:prevision
-p068-t406	*	*			depense-fiscale:110224 edition:2017 grandeur:cout unite:euro
+p068-t406	*	*			depense-fiscale:110224 edition:2017 grandeur:cout publication:plf unite:euro
 p068-t406	0	0	297000000	1000000	exercice:2015 statut:realisation
 p068-t406	0	1	285000000	1000000	exercice:2016 statut:prevision
 p068-t406	0	2	285000000	1000000	exercice:2017 statut:prevision
-p068-t526	*	*			depense-fiscale:110226 edition:2017 grandeur:cout unite:euro
+p068-t526	*	*			depense-fiscale:110226 edition:2017 grandeur:cout publication:plf unite:euro
 p068-t526	0	0	5000000	1000000	exercice:2015 statut:realisation
 p068-t526	0	1	5000000	1000000	exercice:2016 statut:prevision
 p068-t526	0	2	5000000	1000000	exercice:2017 statut:prevision
-p068-t653	*	*			depense-fiscale:110227 edition:2017 grandeur:cout unite:euro
+p068-t653	*	*			depense-fiscale:110227 edition:2017 grandeur:cout publication:plf unite:euro
 p068-t653	0	0	2129000000	1000000	exercice:2015 statut:realisation
 p068-t653	0	1	55000000	1000000	exercice:2016 statut:prevision
-p069-t155	*	*			depense-fiscale:110228 edition:2017 grandeur:cout unite:euro
+p069-t155	*	*			depense-fiscale:110228 edition:2017 grandeur:cout publication:plf unite:euro
 p069-t155	0	0	23000000	1000000	exercice:2015 statut:realisation
 p069-t155	0	1	24000000	1000000	exercice:2016 statut:prevision
 p069-t155	0	2	24000000	1000000	exercice:2017 statut:prevision
-p069-t274	*	*			depense-fiscale:110229 edition:2017 grandeur:cout unite:euro
+p069-t274	*	*			depense-fiscale:110229 edition:2017 grandeur:cout publication:plf unite:euro
 p069-t274	0	0	1000000	1000000	exercice:2015 statut:realisation
 p069-t274	0	1	1000000	1000000	exercice:2016 statut:prevision
 p069-t274	0	2	1000000	1000000	exercice:2017 statut:prevision
-p069-t542	*	*			depense-fiscale:110234 edition:2017 grandeur:cout unite:euro
+p069-t542	*	*			depense-fiscale:110234 edition:2017 grandeur:cout publication:plf unite:euro
 p069-t542	0	0	5000000	1000000	exercice:2015 statut:realisation
 p069-t542	0	1	5000000	1000000	exercice:2016 statut:prevision
 p069-t542	0	2	5000000	1000000	exercice:2017 statut:prevision
-p069-t654	*	*			depense-fiscale:110236 edition:2017 grandeur:cout unite:euro
+p069-t654	*	*			depense-fiscale:110236 edition:2017 grandeur:cout publication:plf unite:euro
 p069-t654	0	0	41000000	1000000	exercice:2015 statut:realisation
 p069-t654	0	1	48000000	1000000	exercice:2016 statut:prevision
 p069-t654	0	2	48000000	1000000	exercice:2017 statut:prevision
-p070-t155	*	*			depense-fiscale:110238 edition:2017 grandeur:cout unite:euro
+p070-t155	*	*			depense-fiscale:110238 edition:2017 grandeur:cout publication:plf unite:euro
 p070-t155	0	0	1000000	1000000	exercice:2015 statut:realisation
 p070-t155	0	1	1000000	1000000	exercice:2016 statut:prevision
 p070-t155	0	2	1000000	1000000	exercice:2017 statut:prevision
-p070-t410	*	*			depense-fiscale:110240 edition:2017 grandeur:cout unite:euro
+p070-t410	*	*			depense-fiscale:110240 edition:2017 grandeur:cout publication:plf unite:euro
 p070-t410	0	0	13000000	1000000	exercice:2015 statut:realisation
 p070-t410	0	1	16000000	1000000	exercice:2016 statut:prevision
 p070-t410	0	2	16000000	1000000	exercice:2017 statut:prevision
-p070-t673	*	*			depense-fiscale:110242 edition:2017 grandeur:cout unite:euro
+p070-t673	*	*			depense-fiscale:110242 edition:2017 grandeur:cout publication:plf unite:euro
 p070-t673	0	0	171000000	1000000	exercice:2015 statut:realisation
 p070-t673	0	1	170000000	1000000	exercice:2016 statut:prevision
 p070-t673	0	2	175000000	1000000	exercice:2017 statut:prevision
-p071-t294	*	*			depense-fiscale:110244 edition:2017 grandeur:cout unite:euro
+p071-t294	*	*			depense-fiscale:110244 edition:2017 grandeur:cout publication:plf unite:euro
 p071-t294	0	0	20000000	1000000	exercice:2015 statut:realisation
 p071-t294	0	1	21000000	1000000	exercice:2016 statut:prevision
 p071-t294	0	2	21000000	1000000	exercice:2017 statut:prevision
-p071-t440	*	*			depense-fiscale:110245 edition:2017 grandeur:cout unite:euro
+p071-t440	*	*			depense-fiscale:110245 edition:2017 grandeur:cout publication:plf unite:euro
 p071-t440	0	0	21000000	1000000	exercice:2015 statut:realisation
 p071-t440	0	1	28000000	1000000	exercice:2016 statut:prevision
 p071-t440	0	2	28000000	1000000	exercice:2017 statut:prevision
-p071-t560	*	*			depense-fiscale:110246 edition:2017 grandeur:cout unite:euro
+p071-t560	*	*			depense-fiscale:110246 edition:2017 grandeur:cout publication:plf unite:euro
 p071-t560	0	0	1986000000	1000000	exercice:2015 statut:realisation
 p071-t560	0	1	2025000000	1000000	exercice:2016 statut:prevision
 p071-t560	0	2	2025000000	1000000	exercice:2017 statut:prevision
-p072-t155	*	*			depense-fiscale:110247 edition:2017 grandeur:cout unite:euro
+p072-t155	*	*			depense-fiscale:110247 edition:2017 grandeur:cout publication:plf unite:euro
 p072-t155	0	0	763000000	1000000	exercice:2015 statut:realisation
 p072-t155	0	1	420000000	1000000	exercice:2016 statut:prevision
 p072-t155	0	2	200000000	1000000	exercice:2017 statut:prevision
-p072-t394	*	*			depense-fiscale:110249 edition:2017 grandeur:cout unite:euro
+p072-t394	*	*			depense-fiscale:110249 edition:2017 grandeur:cout publication:plf unite:euro
 p072-t394	0	0	32000000	1000000	exercice:2015 statut:realisation
 p072-t394	0	1	31000000	1000000	exercice:2016 statut:prevision
 p072-t394	0	2	33000000	1000000	exercice:2017 statut:prevision
-p072-t530	*	*			depense-fiscale:110250 edition:2017 grandeur:cout unite:euro
+p072-t530	*	*			depense-fiscale:110250 edition:2017 grandeur:cout publication:plf unite:euro
 p072-t530	0	0	164000000	1000000	exercice:2015 statut:realisation
 p072-t530	0	1	167000000	1000000	exercice:2016 statut:prevision
 p072-t530	0	2	170000000	1000000	exercice:2017 statut:prevision
-p072-t649	*	*			depense-fiscale:110251 edition:2017 grandeur:cout unite:euro
+p072-t649	*	*			depense-fiscale:110251 edition:2017 grandeur:cout publication:plf unite:euro
 p072-t649	0	0	788000000	1000000	exercice:2015 statut:realisation
 p072-t649	0	1	788000000	1000000	exercice:2016 statut:prevision
 p072-t649	0	2	788000000	1000000	exercice:2017 statut:prevision
-p073-t155	*	*			depense-fiscale:110252 edition:2017 grandeur:cout unite:euro
+p073-t155	*	*			depense-fiscale:110252 edition:2017 grandeur:cout publication:plf unite:euro
 p073-t155	0	0	394000000	1000000	exercice:2015 statut:realisation
 p073-t155	0	1	394000000	1000000	exercice:2016 statut:prevision
 p073-t155	0	2	394000000	1000000	exercice:2017 statut:prevision
-p073-t307	*	*			depense-fiscale:110256 edition:2017 grandeur:cout unite:euro
+p073-t307	*	*			depense-fiscale:110256 edition:2017 grandeur:cout publication:plf unite:euro
 p073-t307	0	0	202000000	1000000	exercice:2015 statut:realisation
 p073-t307	0	1	225000000	1000000	exercice:2016 statut:prevision
-p073-t426	*	*			depense-fiscale:110257 edition:2017 grandeur:cout unite:euro
+p073-t426	*	*			depense-fiscale:110257 edition:2017 grandeur:cout publication:plf unite:euro
 p073-t426	0	0	1000000	1000000	exercice:2015 statut:realisation
 p073-t426	0	1	1000000	1000000	exercice:2016 statut:prevision
 p073-t426	0	2	1000000	1000000	exercice:2017 statut:prevision
-p073-t546	*	*			depense-fiscale:110258 edition:2017 grandeur:cout unite:euro
+p073-t546	*	*			depense-fiscale:110258 edition:2017 grandeur:cout publication:plf unite:euro
 p073-t546	0	0	19000000	1000000	exercice:2015 statut:realisation
 p073-t546	0	1	19000000	1000000	exercice:2016 statut:prevision
 p073-t546	0	2	19000000	1000000	exercice:2017 statut:prevision
-p074-t155	*	*			depense-fiscale:110259 edition:2017 grandeur:cout unite:euro
+p074-t155	*	*			depense-fiscale:110259 edition:2017 grandeur:cout publication:plf unite:euro
 p074-t155	0	0	10000000	1000000	exercice:2015 statut:realisation
 p074-t155	0	1	10000000	1000000	exercice:2016 statut:prevision
 p074-t155	0	2	10000000	1000000	exercice:2017 statut:prevision
-p074-t302	*	*			depense-fiscale:110260 edition:2017 grandeur:cout unite:euro
+p074-t302	*	*			depense-fiscale:110260 edition:2017 grandeur:cout publication:plf unite:euro
 p074-t302	0	0	1000000	1000000	exercice:2015 statut:realisation
 p074-t302	0	1	1000000	1000000	exercice:2016 statut:prevision
 p074-t302	0	2	1000000	1000000	exercice:2017 statut:prevision
-p074-t429	*	*			depense-fiscale:110261 edition:2017 grandeur:cout unite:euro
+p074-t429	*	*			depense-fiscale:110261 edition:2017 grandeur:cout publication:plf unite:euro
 p074-t429	0	0	77000000	1000000	exercice:2015 statut:realisation
 p074-t429	0	1	195000000	1000000	exercice:2016 statut:prevision
 p074-t429	0	2	360000000	1000000	exercice:2017 statut:prevision
-p074-t549	*	*			depense-fiscale:110262 edition:2017 grandeur:cout unite:euro
+p074-t549	*	*			depense-fiscale:110262 edition:2017 grandeur:cout publication:plf unite:euro
 p074-t549	0	0	3000000	1000000	exercice:2015 statut:realisation
 p074-t549	0	1	3000000	1000000	exercice:2016 statut:prevision
 p074-t549	0	2	3000000	1000000	exercice:2017 statut:prevision
-p075-t170	*	*			depense-fiscale:110302 edition:2017 grandeur:cout unite:euro
+p075-t170	*	*			depense-fiscale:110302 edition:2017 grandeur:cout publication:plf unite:euro
 p075-t170	0	0	384000000	1000000	exercice:2015 statut:realisation
 p075-t170	0	1	384000000	1000000	exercice:2016 statut:prevision
 p075-t170	0	2	384000000	1000000	exercice:2017 statut:prevision
-p076-t233	*	*			depense-fiscale:120101 edition:2017 grandeur:cout unite:euro
+p076-t233	*	*			depense-fiscale:120101 edition:2017 grandeur:cout publication:plf unite:euro
 p076-t233	0	0	1000000	1000000	exercice:2015 statut:realisation
 p076-t233	0	1	1000000	1000000	exercice:2016 statut:prevision
 p076-t233	0	2	1000000	1000000	exercice:2017 statut:prevision
-p076-t474	*	*			depense-fiscale:120108 edition:2017 grandeur:cout unite:euro
+p076-t474	*	*			depense-fiscale:120108 edition:2017 grandeur:cout publication:plf unite:euro
 p076-t474	0	0	1400000000	1000000	exercice:2015 statut:realisation
 p076-t474	0	1	1470000000	1000000	exercice:2016 statut:prevision
 p076-t474	0	2	1500000000	1000000	exercice:2017 statut:prevision
-p076-t593	*	*			depense-fiscale:120109 edition:2017 grandeur:cout unite:euro
+p076-t593	*	*			depense-fiscale:120109 edition:2017 grandeur:cout publication:plf unite:euro
 p076-t593	0	0	340000000	1000000	exercice:2015 statut:realisation
 p076-t593	0	1	375000000	1000000	exercice:2016 statut:prevision
 p076-t593	0	2	455000000	1000000	exercice:2017 statut:prevision
-p077-t155	*	*			depense-fiscale:120110 edition:2017 grandeur:cout unite:euro
+p077-t155	*	*			depense-fiscale:120110 edition:2017 grandeur:cout publication:plf unite:euro
 p077-t155	0	0	50000000	1000000	exercice:2015 statut:realisation
 p077-t155	0	1	35000000	1000000	exercice:2016 statut:prevision
-p077-t294	*	*			depense-fiscale:120111 edition:2017 grandeur:cout unite:euro
+p077-t294	*	*			depense-fiscale:120111 edition:2017 grandeur:cout publication:plf unite:euro
 p077-t294	0	0	360000000	1000000	exercice:2015 statut:realisation
 p077-t294	0	1	367000000	1000000	exercice:2016 statut:prevision
 p077-t294	0	2	375000000	1000000	exercice:2017 statut:prevision
-p077-t406	*	*			depense-fiscale:120112 edition:2017 grandeur:cout unite:euro
+p077-t406	*	*			depense-fiscale:120112 edition:2017 grandeur:cout publication:plf unite:euro
 p077-t406	0	0	70000000	1000000	exercice:2015 statut:realisation
 p077-t406	0	1	73000000	1000000	exercice:2016 statut:prevision
 p077-t406	0	2	76000000	1000000	exercice:2017 statut:prevision
-p077-t526	*	*			depense-fiscale:120113 edition:2017 grandeur:cout unite:euro
+p077-t526	*	*			depense-fiscale:120113 edition:2017 grandeur:cout publication:plf unite:euro
 p077-t526	0	0	130000000	1000000	exercice:2015 statut:realisation
 p077-t526	0	1	130000000	1000000	exercice:2016 statut:prevision
 p077-t526	0	2	130000000	1000000	exercice:2017 statut:prevision
-p077-t675	*	*			depense-fiscale:120116 edition:2017 grandeur:cout unite:euro
+p077-t675	*	*			depense-fiscale:120116 edition:2017 grandeur:cout publication:plf unite:euro
 p077-t675	0	0	10000000	1000000	exercice:2015 statut:realisation
 p077-t675	0	1	10000000	1000000	exercice:2016 statut:prevision
 p077-t675	0	2	10000000	1000000	exercice:2017 statut:prevision
-p078-t155	*	*			depense-fiscale:120117 edition:2017 grandeur:cout unite:euro
+p078-t155	*	*			depense-fiscale:120117 edition:2017 grandeur:cout publication:plf unite:euro
 p078-t155	0	0	375000000	1000000	exercice:2015 statut:realisation
 p078-t155	0	1	380000000	1000000	exercice:2016 statut:prevision
 p078-t155	0	2	385000000	1000000	exercice:2017 statut:prevision
-p078-t394	*	*			depense-fiscale:120123 edition:2017 grandeur:cout unite:euro
+p078-t394	*	*			depense-fiscale:120123 edition:2017 grandeur:cout publication:plf unite:euro
 p078-t394	0	0	57000000	1000000	exercice:2015 statut:realisation
 p078-t394	0	1	57000000	1000000	exercice:2016 statut:prevision
 p078-t394	0	2	57000000	1000000	exercice:2017 statut:prevision
-p078-t514	*	*			depense-fiscale:120124 edition:2017 grandeur:cout unite:euro
+p078-t514	*	*			depense-fiscale:120124 edition:2017 grandeur:cout publication:plf unite:euro
 p078-t514	0	0	110000000	1000000	exercice:2015 statut:realisation
 p078-t514	0	1	110000000	1000000	exercice:2016 statut:prevision
 p078-t514	0	2	110000000	1000000	exercice:2017 statut:prevision
-p079-t155	*	*			depense-fiscale:120126 edition:2017 grandeur:cout unite:euro
+p079-t155	*	*			depense-fiscale:120126 edition:2017 grandeur:cout publication:plf unite:euro
 p079-t155	0	0	195000000	1000000	exercice:2015 statut:realisation
 p079-t155	0	1	190000000	1000000	exercice:2016 statut:prevision
 p079-t155	0	2	185000000	1000000	exercice:2017 statut:prevision
-p079-t342	*	*			depense-fiscale:120127 edition:2017 grandeur:cout unite:euro
+p079-t342	*	*			depense-fiscale:120127 edition:2017 grandeur:cout publication:plf unite:euro
 p079-t342	0	0	40000000	1000000	exercice:2015 statut:realisation
 p079-t342	0	1	47000000	1000000	exercice:2016 statut:prevision
 p079-t342	0	2	50000000	1000000	exercice:2017 statut:prevision
-p079-t579	*	*			depense-fiscale:120129 edition:2017 grandeur:cout unite:euro
+p079-t579	*	*			depense-fiscale:120129 edition:2017 grandeur:cout publication:plf unite:euro
 p079-t579	0	0	6000000	1000000	exercice:2015 statut:realisation
 p079-t579	0	1	4000000	1000000	exercice:2016 statut:prevision
 p079-t579	0	2	4000000	1000000	exercice:2017 statut:prevision
-p080-t155	0	0	156000000	1000000	depense-fiscale:120131 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p080-t290	*	*			depense-fiscale:120132 edition:2017 grandeur:cout unite:euro
+p080-t155	0	0	156000000	1000000	depense-fiscale:120131 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p080-t290	*	*			depense-fiscale:120132 edition:2017 grandeur:cout publication:plf unite:euro
 p080-t290	0	0	280000000	1000000	exercice:2015 statut:realisation
 p080-t290	0	1	285000000	1000000	exercice:2016 statut:prevision
 p080-t290	0	2	290000000	1000000	exercice:2017 statut:prevision
-p080-t437	*	*			depense-fiscale:120133 edition:2017 grandeur:cout unite:euro
+p080-t437	*	*			depense-fiscale:120133 edition:2017 grandeur:cout publication:plf unite:euro
 p080-t437	0	0	10000000	1000000	exercice:2015 statut:realisation
 p080-t437	0	1	10000000	1000000	exercice:2016 statut:prevision
 p080-t437	0	2	11000000	1000000	exercice:2017 statut:prevision
-p080-t550	*	*			depense-fiscale:120134 edition:2017 grandeur:cout unite:euro
+p080-t550	*	*			depense-fiscale:120134 edition:2017 grandeur:cout publication:plf unite:euro
 p080-t550	0	0	30000000	1000000	exercice:2015 statut:realisation
 p080-t550	0	1	30000000	1000000	exercice:2016 statut:prevision
 p080-t550	0	2	30000000	1000000	exercice:2017 statut:prevision
-p081-t155	*	*			depense-fiscale:120137 edition:2017 grandeur:cout unite:euro
+p081-t155	*	*			depense-fiscale:120137 edition:2017 grandeur:cout publication:plf unite:euro
 p081-t155	0	0	5000000	1000000	exercice:2015 statut:realisation
 p081-t155	0	1	5000000	1000000	exercice:2016 statut:prevision
 p081-t155	0	2	5000000	1000000	exercice:2017 statut:prevision
-p081-t282	*	*			depense-fiscale:120138 edition:2017 grandeur:cout unite:euro
+p081-t282	*	*			depense-fiscale:120138 edition:2017 grandeur:cout publication:plf unite:euro
 p081-t282	0	0	275000000	1000000	exercice:2015 statut:realisation
 p081-t282	0	1	295000000	1000000	exercice:2016 statut:prevision
 p081-t282	0	2	295000000	1000000	exercice:2017 statut:prevision
-p081-t410	*	*			depense-fiscale:120139 edition:2017 grandeur:cout unite:euro
+p081-t410	*	*			depense-fiscale:120139 edition:2017 grandeur:cout publication:plf unite:euro
 p081-t410	0	0	1000000	1000000	exercice:2015 statut:realisation
 p081-t410	0	1	2000000	1000000	exercice:2016 statut:prevision
 p081-t410	0	2	2000000	1000000	exercice:2017 statut:prevision
-p081-t530	*	*			depense-fiscale:120140 edition:2017 grandeur:cout unite:euro
+p081-t530	*	*			depense-fiscale:120140 edition:2017 grandeur:cout publication:plf unite:euro
 p081-t530	0	0	13000000	1000000	exercice:2015 statut:realisation
 p081-t530	0	1	13000000	1000000	exercice:2016 statut:prevision
 p081-t530	0	2	11000000	1000000	exercice:2017 statut:prevision
-p081-t642	*	*			depense-fiscale:120141 edition:2017 grandeur:cout unite:euro
+p081-t642	*	*			depense-fiscale:120141 edition:2017 grandeur:cout publication:plf unite:euro
 p081-t642	0	0	4000000	1000000	exercice:2015 statut:realisation
 p081-t642	0	1	4000000	1000000	exercice:2016 statut:prevision
 p081-t642	0	2	4000000	1000000	exercice:2017 statut:prevision
-p082-t155	*	*			depense-fiscale:120142 edition:2017 grandeur:cout unite:euro
+p082-t155	*	*			depense-fiscale:120142 edition:2017 grandeur:cout publication:plf unite:euro
 p082-t155	0	0	15000000	1000000	exercice:2015 statut:realisation
 p082-t155	0	1	15000000	1000000	exercice:2016 statut:prevision
 p082-t155	0	2	15000000	1000000	exercice:2017 statut:prevision
-p082-t433	*	*			depense-fiscale:120201 edition:2017 grandeur:cout unite:euro
+p082-t433	*	*			depense-fiscale:120201 edition:2017 grandeur:cout publication:plf unite:euro
 p082-t433	0	0	60000000	1000000	exercice:2015 statut:realisation
 p082-t433	0	1	60000000	1000000	exercice:2016 statut:prevision
 p082-t433	0	2	60000000	1000000	exercice:2017 statut:prevision
-p082-t546	*	*			depense-fiscale:120202 edition:2017 grandeur:cout unite:euro
+p082-t546	*	*			depense-fiscale:120202 edition:2017 grandeur:cout publication:plf unite:euro
 p082-t546	0	0	2150000000	1000000	exercice:2015 statut:realisation
 p082-t546	0	1	2060000000	1000000	exercice:2016 statut:prevision
 p082-t546	0	2	1990000000	1000000	exercice:2017 statut:prevision
-p083-t155	*	*			depense-fiscale:120204 edition:2017 grandeur:cout unite:euro
+p083-t155	*	*			depense-fiscale:120204 edition:2017 grandeur:cout publication:plf unite:euro
 p083-t155	0	0	350000000	1000000	exercice:2015 statut:realisation
 p083-t155	0	1	360000000	1000000	exercice:2016 statut:prevision
 p083-t155	0	2	370000000	1000000	exercice:2017 statut:prevision
-p083-t274	*	*			depense-fiscale:120205 edition:2017 grandeur:cout unite:euro
+p083-t274	*	*			depense-fiscale:120205 edition:2017 grandeur:cout publication:plf unite:euro
 p083-t274	0	0	140000000	1000000	exercice:2015 statut:realisation
 p083-t274	0	1	140000000	1000000	exercice:2016 statut:prevision
 p083-t274	0	2	140000000	1000000	exercice:2017 statut:prevision
-p083-t387	*	*			depense-fiscale:120206 edition:2017 grandeur:cout unite:euro
+p083-t387	*	*			depense-fiscale:120206 edition:2017 grandeur:cout publication:plf unite:euro
 p083-t387	0	0	60000000	1000000	exercice:2015 statut:realisation
 p083-t387	0	1	63000000	1000000	exercice:2016 statut:prevision
 p083-t387	0	2	60000000	1000000	exercice:2017 statut:prevision
-p083-t506	*	*			depense-fiscale:120207 edition:2017 grandeur:cout unite:euro
+p083-t506	*	*			depense-fiscale:120207 edition:2017 grandeur:cout publication:plf unite:euro
 p083-t506	0	0	1000000	1000000	exercice:2015 statut:realisation
 p083-t506	0	1	1000000	1000000	exercice:2016 statut:prevision
 p083-t506	0	2	1000000	1000000	exercice:2017 statut:prevision
-p084-t155	*	*			depense-fiscale:120306 edition:2017 grandeur:cout unite:euro
+p084-t155	*	*			depense-fiscale:120306 edition:2017 grandeur:cout publication:plf unite:euro
 p084-t155	0	0	1000000	1000000	exercice:2015 statut:realisation
 p084-t155	0	1	1000000	1000000	exercice:2016 statut:prevision
 p084-t155	0	2	1000000	1000000	exercice:2017 statut:prevision
-p084-t409	*	*			depense-fiscale:120401 edition:2017 grandeur:cout unite:euro
+p084-t409	*	*			depense-fiscale:120401 edition:2017 grandeur:cout publication:plf unite:euro
 p084-t409	0	0	4030000000	1000000	exercice:2015 statut:realisation
 p084-t409	0	1	4090000000	1000000	exercice:2016 statut:prevision
 p084-t409	0	2	4150000000	1000000	exercice:2017 statut:prevision
-p084-t649	*	*			depense-fiscale:120501 edition:2017 grandeur:cout unite:euro
+p084-t649	*	*			depense-fiscale:120501 edition:2017 grandeur:cout publication:plf unite:euro
 p084-t649	0	0	260000000	1000000	exercice:2015 statut:realisation
 p084-t649	0	1	260000000	1000000	exercice:2016 statut:prevision
 p084-t649	0	2	260000000	1000000	exercice:2017 statut:prevision
-p085-t155	0	0	77000000	1000000	depense-fiscale:120503 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p085-t274	*	*			depense-fiscale:120504 edition:2017 grandeur:cout unite:euro
+p085-t155	0	0	77000000	1000000	depense-fiscale:120503 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p085-t274	*	*			depense-fiscale:120504 edition:2017 grandeur:cout publication:plf unite:euro
 p085-t274	0	0	11000000	1000000	exercice:2015 statut:realisation
 p085-t274	0	1	11000000	1000000	exercice:2016 statut:prevision
 p085-t274	0	2	11000000	1000000	exercice:2017 statut:prevision
-p085-t402	0	0	23000000	1000000	depense-fiscale:120506 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p085-t643	*	*			depense-fiscale:120508 edition:2017 grandeur:cout unite:euro
+p085-t402	0	0	23000000	1000000	depense-fiscale:120506 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p085-t643	*	*			depense-fiscale:120508 edition:2017 grandeur:cout publication:plf unite:euro
 p085-t643	0	0	90000000	1000000	exercice:2015 statut:realisation
 p085-t643	0	1	140000000	1000000	exercice:2016 statut:prevision
-p087-t233	0	0	1560000000	1000000	depense-fiscale:130201 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p087-t384	0	0	42000000	1000000	depense-fiscale:130203 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p087-t515	*	*			depense-fiscale:130204 edition:2017 grandeur:cout unite:euro
+p087-t233	0	0	1560000000	1000000	depense-fiscale:130201 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p087-t384	0	0	42000000	1000000	depense-fiscale:130203 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p087-t515	*	*			depense-fiscale:130204 edition:2017 grandeur:cout publication:plf unite:euro
 p087-t515	0	0	45000000	1000000	exercice:2015 statut:realisation
 p087-t515	0	1	45000000	1000000	exercice:2016 statut:prevision
 p087-t515	0	2	45000000	1000000	exercice:2017 statut:prevision
-p087-t634	*	*			depense-fiscale:130207 edition:2017 grandeur:cout unite:euro
+p087-t634	*	*			depense-fiscale:130207 edition:2017 grandeur:cout publication:plf unite:euro
 p087-t634	0	0	5000000	1000000	exercice:2015 statut:realisation
 p087-t634	0	1	5000000	1000000	exercice:2016 statut:prevision
 p087-t634	0	2	5000000	1000000	exercice:2017 statut:prevision
-p088-t155	*	*			depense-fiscale:130208 edition:2017 grandeur:cout unite:euro
+p088-t155	*	*			depense-fiscale:130208 edition:2017 grandeur:cout publication:plf unite:euro
 p088-t155	0	0	260000000	1000000	exercice:2015 statut:realisation
 p088-t155	0	1	210000000	1000000	exercice:2016 statut:prevision
 p088-t155	0	2	130000000	1000000	exercice:2017 statut:prevision
-p088-t294	*	*			depense-fiscale:130209 edition:2017 grandeur:cout unite:euro
+p088-t294	*	*			depense-fiscale:130209 edition:2017 grandeur:cout publication:plf unite:euro
 p088-t294	0	0	17000000	1000000	exercice:2015 statut:realisation
 p088-t294	0	1	14000000	1000000	exercice:2016 statut:prevision
 p088-t294	0	2	10000000	1000000	exercice:2017 statut:prevision
-p088-t421	*	*			depense-fiscale:130211 edition:2017 grandeur:cout unite:euro
+p088-t421	*	*			depense-fiscale:130211 edition:2017 grandeur:cout publication:plf unite:euro
 p088-t421	0	0	10000000	1000000	exercice:2015 statut:realisation
 p088-t421	0	1	10000000	1000000	exercice:2016 statut:prevision
 p088-t421	0	2	10000000	1000000	exercice:2017 statut:prevision
-p088-t661	*	*			depense-fiscale:130214 edition:2017 grandeur:cout unite:euro
+p088-t661	*	*			depense-fiscale:130214 edition:2017 grandeur:cout publication:plf unite:euro
 p088-t661	0	0	50000000	1000000	exercice:2015 statut:realisation
 p088-t661	0	1	50000000	1000000	exercice:2016 statut:prevision
 p088-t661	0	2	50000000	1000000	exercice:2017 statut:prevision
-p089-t155	*	*			depense-fiscale:130215 edition:2017 grandeur:cout unite:euro
+p089-t155	*	*			depense-fiscale:130215 edition:2017 grandeur:cout publication:plf unite:euro
 p089-t155	0	0	44000000	1000000	exercice:2015 statut:realisation
 p089-t155	0	1	44000000	1000000	exercice:2016 statut:prevision
 p089-t155	0	2	44000000	1000000	exercice:2017 statut:prevision
-p089-t285	*	*			depense-fiscale:130217 edition:2017 grandeur:cout unite:euro
+p089-t285	*	*			depense-fiscale:130217 edition:2017 grandeur:cout publication:plf unite:euro
 p089-t285	0	0	3000000	1000000	exercice:2015 statut:realisation
 p089-t285	0	1	3000000	1000000	exercice:2016 statut:prevision
 p089-t285	0	2	3000000	1000000	exercice:2017 statut:prevision
-p089-t428	*	*			depense-fiscale:130302 edition:2017 grandeur:cout unite:euro
+p089-t428	*	*			depense-fiscale:130302 edition:2017 grandeur:cout publication:plf unite:euro
 p089-t428	0	0	43000000	1000000	exercice:2015 statut:realisation
 p089-t428	0	1	43000000	1000000	exercice:2016 statut:prevision
 p089-t428	0	2	43000000	1000000	exercice:2017 statut:prevision
-p090-t233	*	*			depense-fiscale:140101 edition:2017 grandeur:cout unite:euro
+p090-t233	*	*			depense-fiscale:140101 edition:2017 grandeur:cout publication:plf unite:euro
 p090-t233	0	0	696000000	1000000	exercice:2015 statut:realisation
 p090-t233	0	1	711000000	1000000	exercice:2016 statut:prevision
 p090-t233	0	2	792000000	1000000	exercice:2017 statut:prevision
-p090-t346	*	*			depense-fiscale:140102 edition:2017 grandeur:cout unite:euro
+p090-t346	*	*			depense-fiscale:140102 edition:2017 grandeur:cout publication:plf unite:euro
 p090-t346	0	0	435000000	1000000	exercice:2015 statut:realisation
 p090-t346	0	1	328000000	1000000	exercice:2016 statut:prevision
 p090-t346	0	2	272000000	1000000	exercice:2017 statut:prevision
-p090-t458	*	*			depense-fiscale:140103 edition:2017 grandeur:cout unite:euro
+p090-t458	*	*			depense-fiscale:140103 edition:2017 grandeur:cout publication:plf unite:euro
 p090-t458	0	0	49000000	1000000	exercice:2015 statut:realisation
 p090-t458	0	1	37000000	1000000	exercice:2016 statut:prevision
 p090-t458	0	2	30000000	1000000	exercice:2017 statut:prevision
-p090-t571	*	*			depense-fiscale:140104 edition:2017 grandeur:cout unite:euro
+p090-t571	*	*			depense-fiscale:140104 edition:2017 grandeur:cout publication:plf unite:euro
 p090-t571	0	0	194000000	1000000	exercice:2015 statut:realisation
 p090-t571	0	1	150000000	1000000	exercice:2016 statut:prevision
 p090-t571	0	2	125000000	1000000	exercice:2017 statut:prevision
-p091-t155	*	*			depense-fiscale:140105 edition:2017 grandeur:cout unite:euro
+p091-t155	*	*			depense-fiscale:140105 edition:2017 grandeur:cout publication:plf unite:euro
 p091-t155	0	0	53000000	1000000	exercice:2015 statut:realisation
 p091-t155	0	1	37000000	1000000	exercice:2016 statut:prevision
 p091-t155	0	2	33000000	1000000	exercice:2017 statut:prevision
-p091-t267	*	*			depense-fiscale:140106 edition:2017 grandeur:cout unite:euro
+p091-t267	*	*			depense-fiscale:140106 edition:2017 grandeur:cout publication:plf unite:euro
 p091-t267	0	0	24000000	1000000	exercice:2015 statut:realisation
 p091-t267	0	1	21000000	1000000	exercice:2016 statut:prevision
 p091-t267	0	2	19000000	1000000	exercice:2017 statut:prevision
-p091-t477	*	*			depense-fiscale:140109 edition:2017 grandeur:cout unite:euro
+p091-t477	*	*			depense-fiscale:140109 edition:2017 grandeur:cout publication:plf unite:euro
 p091-t477	0	0	290000000	1000000	exercice:2015 statut:realisation
 p091-t477	0	1	290000000	1000000	exercice:2016 statut:prevision
 p091-t477	0	2	290000000	1000000	exercice:2017 statut:prevision
-p092-t155	0	0	195000000	1000000	depense-fiscale:140117 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p092-t267	*	*			depense-fiscale:140119 edition:2017 grandeur:cout unite:euro
+p092-t155	0	0	195000000	1000000	depense-fiscale:140117 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p092-t267	*	*			depense-fiscale:140119 edition:2017 grandeur:cout publication:plf unite:euro
 p092-t267	0	0	1573000000	1000000	exercice:2015 statut:realisation
 p092-t267	0	1	1536000000	1000000	exercice:2016 statut:prevision
 p092-t267	0	2	1513000000	1000000	exercice:2017 statut:prevision
-p092-t387	*	*			depense-fiscale:140120 edition:2017 grandeur:cout unite:euro
+p092-t387	*	*			depense-fiscale:140120 edition:2017 grandeur:cout publication:plf unite:euro
 p092-t387	0	0	10000000	1000000	exercice:2015 statut:realisation
 p092-t387	0	1	10000000	1000000	exercice:2016 statut:prevision
 p092-t387	0	2	10000000	1000000	exercice:2017 statut:prevision
-p092-t612	*	*			depense-fiscale:140122 edition:2017 grandeur:cout unite:euro
+p092-t612	*	*			depense-fiscale:140122 edition:2017 grandeur:cout publication:plf unite:euro
 p092-t612	0	0	8000000	1000000	exercice:2015 statut:realisation
 p092-t612	0	1	11000000	1000000	exercice:2016 statut:prevision
 p092-t612	0	2	11000000	1000000	exercice:2017 statut:prevision
-p093-t155	*	*			depense-fiscale:140123 edition:2017 grandeur:cout unite:euro
+p093-t155	*	*			depense-fiscale:140123 edition:2017 grandeur:cout publication:plf unite:euro
 p093-t155	0	0	319000000	1000000	exercice:2015 statut:realisation
 p093-t155	0	1	260000000	1000000	exercice:2016 statut:prevision
 p093-t155	0	2	189000000	1000000	exercice:2017 statut:prevision
-p093-t395	*	*			depense-fiscale:140125 edition:2017 grandeur:cout unite:euro
+p093-t395	*	*			depense-fiscale:140125 edition:2017 grandeur:cout publication:plf unite:euro
 p093-t395	0	0	4000000	1000000	exercice:2015 statut:realisation
 p093-t395	0	1	3000000	1000000	exercice:2016 statut:prevision
 p093-t395	0	2	2000000	1000000	exercice:2017 statut:prevision
-p093-t507	*	*			depense-fiscale:140126 edition:2017 grandeur:cout unite:euro
+p093-t507	*	*			depense-fiscale:140126 edition:2017 grandeur:cout publication:plf unite:euro
 p093-t507	0	0	4000000	1000000	exercice:2015 statut:realisation
 p093-t507	0	1	4000000	1000000	exercice:2016 statut:prevision
 p093-t507	0	2	4000000	1000000	exercice:2017 statut:prevision
-p094-t170	*	*			depense-fiscale:140308 edition:2017 grandeur:cout unite:euro
+p094-t170	*	*			depense-fiscale:140308 edition:2017 grandeur:cout publication:plf unite:euro
 p094-t170	0	0	1000000	1000000	exercice:2015 statut:realisation
 p094-t170	0	1	1000000	1000000	exercice:2016 statut:prevision
 p094-t170	0	2	1000000	1000000	exercice:2017 statut:prevision
-p094-t289	0	2	1000000	1000000	depense-fiscale:140309 edition:2017 exercice:2017 grandeur:cout statut:prevision unite:euro
-p095-t233	*	*			depense-fiscale:150114 edition:2017 grandeur:cout unite:euro
+p094-t289	0	2	1000000	1000000	depense-fiscale:140309 edition:2017 exercice:2017 grandeur:cout publication:plf statut:prevision unite:euro
+p095-t233	*	*			depense-fiscale:150114 edition:2017 grandeur:cout publication:plf unite:euro
 p095-t233	0	0	10000000	1000000	exercice:2015 statut:realisation
 p095-t233	0	1	10000000	1000000	exercice:2016 statut:prevision
 p095-t233	0	2	10000000	1000000	exercice:2017 statut:prevision
-p095-t361	*	*			depense-fiscale:150117 edition:2017 grandeur:cout unite:euro
+p095-t361	*	*			depense-fiscale:150117 edition:2017 grandeur:cout publication:plf unite:euro
 p095-t361	0	0	10000000	1000000	exercice:2015 statut:realisation
 p095-t361	0	1	10000000	1000000	exercice:2016 statut:prevision
 p095-t361	0	2	10000000	1000000	exercice:2017 statut:prevision
-p095-t481	*	*			depense-fiscale:150118 edition:2017 grandeur:cout unite:euro
+p095-t481	*	*			depense-fiscale:150118 edition:2017 grandeur:cout publication:plf unite:euro
 p095-t481	0	0	10000000	1000000	exercice:2015 statut:realisation
 p095-t481	0	1	10000000	1000000	exercice:2016 statut:prevision
 p095-t481	0	2	10000000	1000000	exercice:2017 statut:prevision
-p096-t155	*	*			depense-fiscale:150120 edition:2017 grandeur:cout unite:euro
+p096-t155	*	*			depense-fiscale:150120 edition:2017 grandeur:cout publication:plf unite:euro
 p096-t155	0	0	35000000	1000000	exercice:2015 statut:realisation
 p096-t155	0	1	35000000	1000000	exercice:2016 statut:prevision
 p096-t155	0	2	40000000	1000000	exercice:2017 statut:prevision
-p096-t403	*	*			depense-fiscale:150201 edition:2017 grandeur:cout unite:euro
+p096-t403	*	*			depense-fiscale:150201 edition:2017 grandeur:cout publication:plf unite:euro
 p096-t403	0	0	10000000	1000000	exercice:2015 statut:realisation
 p096-t403	0	1	20000000	1000000	exercice:2016 statut:prevision
-p096-t539	*	*			depense-fiscale:150203 edition:2017 grandeur:cout statut:prevision unite:euro
+p096-t539	*	*			depense-fiscale:150203 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p096-t539	0	1	40000000	1000000	exercice:2016
 p096-t539	0	2	30000000	1000000	exercice:2017
-p097-t155	*	*			depense-fiscale:150405 edition:2017 grandeur:cout unite:euro
+p097-t155	*	*			depense-fiscale:150405 edition:2017 grandeur:cout publication:plf unite:euro
 p097-t155	0	0	5000000	1000000	exercice:2015 statut:realisation
 p097-t155	0	1	5000000	1000000	exercice:2016 statut:prevision
 p097-t155	0	2	5000000	1000000	exercice:2017 statut:prevision
-p097-t396	0	0	138000000	1000000	depense-fiscale:150515 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p097-t516	*	*			depense-fiscale:150518 edition:2017 grandeur:cout unite:euro
+p097-t396	0	0	138000000	1000000	depense-fiscale:150515 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p097-t516	*	*			depense-fiscale:150518 edition:2017 grandeur:cout publication:plf unite:euro
 p097-t516	0	0	95000000	1000000	exercice:2015 statut:realisation
 p097-t516	0	1	115000000	1000000	exercice:2016 statut:prevision
-p097-t658	*	*			depense-fiscale:150701 edition:2017 grandeur:cout unite:euro
+p097-t658	*	*			depense-fiscale:150701 edition:2017 grandeur:cout publication:plf unite:euro
 p097-t658	0	0	110000000	1000000	exercice:2015 statut:realisation
 p097-t658	0	1	140000000	1000000	exercice:2016 statut:prevision
-p098-t575	0	0	50000000	1000000	depense-fiscale:150708 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p099-t274	*	*			depense-fiscale:150712 edition:2017 grandeur:cout unite:euro
+p098-t575	0	0	50000000	1000000	depense-fiscale:150708 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p099-t274	*	*			depense-fiscale:150712 edition:2017 grandeur:cout publication:plf unite:euro
 p099-t274	0	0	2000000	1000000	exercice:2015 statut:realisation
 p099-t274	0	1	2000000	1000000	exercice:2016 statut:prevision
 p099-t274	0	2	2000000	1000000	exercice:2017 statut:prevision
-p100-t482	*	*			depense-fiscale:160204 edition:2017 grandeur:cout unite:euro
+p100-t482	*	*			depense-fiscale:160204 edition:2017 grandeur:cout publication:plf unite:euro
 p100-t482	0	0	19000000	1000000	exercice:2015 statut:realisation
 p100-t482	0	1	19000000	1000000	exercice:2016 statut:prevision
 p100-t482	0	2	19000000	1000000	exercice:2017 statut:prevision
-p100-t609	*	*			depense-fiscale:160205 edition:2017 grandeur:cout unite:euro
+p100-t609	*	*			depense-fiscale:160205 edition:2017 grandeur:cout publication:plf unite:euro
 p100-t609	0	0	20000000	1000000	exercice:2015 statut:realisation
 p100-t609	0	1	20000000	1000000	exercice:2016 statut:prevision
 p100-t609	0	2	20000000	1000000	exercice:2017 statut:prevision
-p101-t155	*	*			depense-fiscale:160206 edition:2017 grandeur:cout statut:prevision unite:euro
+p101-t155	*	*			depense-fiscale:160206 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p101-t155	0	1	1000000	1000000	exercice:2016
 p101-t155	0	2	1000000	1000000	exercice:2017
-p101-t298	*	*			depense-fiscale:160301 edition:2017 grandeur:cout unite:euro
+p101-t298	*	*			depense-fiscale:160301 edition:2017 grandeur:cout publication:plf unite:euro
 p101-t298	0	0	8000000	1000000	exercice:2015 statut:realisation
 p101-t298	0	1	8000000	1000000	exercice:2016 statut:prevision
 p101-t298	0	2	8000000	1000000	exercice:2017 statut:prevision
-p101-t418	*	*			depense-fiscale:160302 edition:2017 grandeur:cout unite:euro
+p101-t418	*	*			depense-fiscale:160302 edition:2017 grandeur:cout publication:plf unite:euro
 p101-t418	0	0	13000000	1000000	exercice:2015 statut:realisation
 p101-t418	0	1	13000000	1000000	exercice:2016 statut:prevision
 p101-t418	0	2	13000000	1000000	exercice:2017 statut:prevision
-p101-t659	*	*			depense-fiscale:160406 edition:2017 grandeur:cout unite:euro
+p101-t659	*	*			depense-fiscale:160406 edition:2017 grandeur:cout publication:plf unite:euro
 p101-t659	0	0	1000000	1000000	exercice:2015 statut:realisation
 p101-t659	0	1	1000000	1000000	exercice:2016 statut:prevision
 p101-t659	0	2	1000000	1000000	exercice:2017 statut:prevision
-p102-t233	0	0	100000000	1000000	depense-fiscale:170103 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p102-t354	0	0	19000000	1000000	depense-fiscale:170105 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p102-t490	0	0	42000000	1000000	depense-fiscale:170201 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p102-t625	0	0	11000000	1000000	depense-fiscale:170306 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p103-t275	*	*			depense-fiscale:170501 edition:2017 grandeur:cout unite:euro
+p102-t233	0	0	100000000	1000000	depense-fiscale:170103 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p102-t354	0	0	19000000	1000000	depense-fiscale:170105 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p102-t490	0	0	42000000	1000000	depense-fiscale:170201 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p102-t625	0	0	11000000	1000000	depense-fiscale:170306 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p103-t275	*	*			depense-fiscale:170501 edition:2017 grandeur:cout publication:plf unite:euro
 p103-t275	0	0	1000000	1000000	exercice:2015 statut:realisation
 p103-t275	0	1	1000000	1000000	exercice:2016 statut:prevision
-p104-t233	*	*			depense-fiscale:180101 edition:2017 grandeur:cout unite:euro
+p104-t233	*	*			depense-fiscale:180101 edition:2017 grandeur:cout publication:plf unite:euro
 p104-t233	0	0	2000000	1000000	exercice:2015 statut:realisation
 p104-t233	0	1	2000000	1000000	exercice:2016 statut:prevision
 p104-t233	0	2	1000000	1000000	exercice:2017 statut:prevision
-p104-t450	*	*			depense-fiscale:180105 edition:2017 grandeur:cout unite:euro
+p104-t450	*	*			depense-fiscale:180105 edition:2017 grandeur:cout publication:plf unite:euro
 p104-t450	0	0	2000000	1000000	exercice:2015 statut:realisation
 p104-t450	0	1	2000000	1000000	exercice:2016 statut:prevision
 p104-t450	0	2	2000000	1000000	exercice:2017 statut:prevision
-p105-t155	0	0	0	1000000	depense-fiscale:180305 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p105-t310	0	0	14000000	1000000	depense-fiscale:180309 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p106-t253	*	*			depense-fiscale:190208 edition:2017 grandeur:cout unite:euro
+p105-t155	0	0	0	1000000	depense-fiscale:180305 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p105-t310	0	0	14000000	1000000	depense-fiscale:180309 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p106-t253	*	*			depense-fiscale:190208 edition:2017 grandeur:cout publication:plf unite:euro
 p106-t253	0	0	92000000	1000000	exercice:2015 statut:realisation
 p106-t253	0	1	92000000	1000000	exercice:2016 statut:prevision
 p106-t253	0	2	92000000	1000000	exercice:2017 statut:prevision
-p106-t389	*	*			depense-fiscale:190210 edition:2017 grandeur:cout unite:euro
+p106-t389	*	*			depense-fiscale:190210 edition:2017 grandeur:cout publication:plf unite:euro
 p106-t389	0	0	0	1000000	exercice:2015 statut:realisation
 p106-t389	0	1	0	1000000	exercice:2016 statut:prevision
 p106-t389	0	2	0	1000000	exercice:2017 statut:prevision
-p107-t443	*	*			depense-fiscale:200214 edition:2017 grandeur:cout unite:euro
+p107-t443	*	*			depense-fiscale:200214 edition:2017 grandeur:cout publication:plf unite:euro
 p107-t443	0	0	1000000	1000000	exercice:2015 statut:realisation
 p107-t443	0	1	2000000	1000000	exercice:2016 statut:prevision
 p107-t443	0	2	3000000	1000000	exercice:2017 statut:prevision
-p107-t555	0	2	1000000	1000000	depense-fiscale:200215 edition:2017 exercice:2017 grandeur:cout statut:prevision unite:euro
-p107-t675	*	*			depense-fiscale:200216 edition:2017 grandeur:cout unite:euro
+p107-t555	0	2	1000000	1000000	depense-fiscale:200215 edition:2017 exercice:2017 grandeur:cout publication:plf statut:prevision unite:euro
+p107-t675	*	*			depense-fiscale:200216 edition:2017 grandeur:cout publication:plf unite:euro
 p107-t675	0	0	3000000	1000000	exercice:2015 statut:realisation
 p107-t675	0	1	4000000	1000000	exercice:2016 statut:prevision
 p107-t675	0	2	4000000	1000000	exercice:2017 statut:prevision
-p108-t163	0	2	4000000	1000000	depense-fiscale:200217 edition:2017 exercice:2017 grandeur:cout statut:prevision unite:euro
-p108-t314	*	*			depense-fiscale:200302 edition:2017 grandeur:cout unite:euro
+p108-t163	0	2	4000000	1000000	depense-fiscale:200217 edition:2017 exercice:2017 grandeur:cout publication:plf statut:prevision unite:euro
+p108-t314	*	*			depense-fiscale:200302 edition:2017 grandeur:cout publication:plf unite:euro
 p108-t314	0	0	5094000000	1000000	exercice:2015 statut:realisation
 p108-t314	0	1	5420000000	1000000	exercice:2016 statut:prevision
 p108-t314	0	2	5505000000	1000000	exercice:2017 statut:prevision
-p108-t540	*	*			depense-fiscale:200310 edition:2017 grandeur:cout unite:euro
+p108-t540	*	*			depense-fiscale:200310 edition:2017 grandeur:cout publication:plf unite:euro
 p108-t540	0	0	108000000	1000000	exercice:2015 statut:realisation
 p108-t540	0	1	110000000	1000000	exercice:2016 statut:prevision
 p108-t540	0	2	115000000	1000000	exercice:2017 statut:prevision
-p109-t253	0	0	13000000	1000000	depense-fiscale:210102 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p109-t381	*	*			depense-fiscale:210203 edition:2017 grandeur:cout unite:euro
+p109-t253	0	0	13000000	1000000	depense-fiscale:210102 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p109-t381	*	*			depense-fiscale:210203 edition:2017 grandeur:cout publication:plf unite:euro
 p109-t381	0	0	4000000	1000000	exercice:2015 statut:realisation
 p109-t381	0	1	4000000	1000000	exercice:2016 statut:prevision
 p109-t381	0	2	4000000	1000000	exercice:2017 statut:prevision
-p109-t493	*	*			depense-fiscale:210204 edition:2017 grandeur:cout unite:euro
+p109-t493	*	*			depense-fiscale:210204 edition:2017 grandeur:cout publication:plf unite:euro
 p109-t493	0	0	350000000	1000000	exercice:2015 statut:realisation
 p109-t493	0	1	860000000	1000000	exercice:2016 statut:prevision
 p109-t493	0	2	1020000000	1000000	exercice:2017 statut:prevision
-p110-t178	*	*			depense-fiscale:210305 edition:2017 grandeur:cout unite:euro
+p110-t178	*	*			depense-fiscale:210305 edition:2017 grandeur:cout publication:plf unite:euro
 p110-t178	0	0	54000000	1000000	exercice:2015 statut:realisation
 p110-t178	0	1	54000000	1000000	exercice:2016 statut:prevision
 p110-t178	0	2	54000000	1000000	exercice:2017 statut:prevision
-p110-t290	*	*			depense-fiscale:210306 edition:2017 grandeur:cout statut:prevision unite:euro
+p110-t290	*	*			depense-fiscale:210306 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p110-t290	0	1	2000000	1000000	exercice:2016
 p110-t290	0	2	2000000	1000000	exercice:2017
-p110-t508	*	*			depense-fiscale:210308 edition:2017 grandeur:cout unite:euro
+p110-t508	*	*			depense-fiscale:210308 edition:2017 grandeur:cout publication:plf unite:euro
 p110-t508	0	0	83000000	1000000	exercice:2015 statut:realisation
 p110-t508	0	1	83000000	1000000	exercice:2016 statut:prevision
 p110-t508	0	2	83000000	1000000	exercice:2017 statut:prevision
-p110-t639	*	*			depense-fiscale:210309 edition:2017 grandeur:cout unite:euro
+p110-t639	*	*			depense-fiscale:210309 edition:2017 grandeur:cout publication:plf unite:euro
 p110-t639	0	0	676000000	1000000	exercice:2015 statut:realisation
 p110-t639	0	1	680000000	1000000	exercice:2016 statut:prevision
 p110-t639	0	2	680000000	1000000	exercice:2017 statut:prevision
-p111-t163	*	*			depense-fiscale:210311 edition:2017 grandeur:cout unite:euro
+p111-t163	*	*			depense-fiscale:210311 edition:2017 grandeur:cout publication:plf unite:euro
 p111-t163	0	0	278000000	1000000	exercice:2015 statut:realisation
 p111-t163	0	1	280000000	1000000	exercice:2016 statut:prevision
 p111-t163	0	2	280000000	1000000	exercice:2017 statut:prevision
-p111-t283	*	*			depense-fiscale:210312 edition:2017 grandeur:cout unite:euro
+p111-t283	*	*			depense-fiscale:210312 edition:2017 grandeur:cout publication:plf unite:euro
 p111-t283	0	0	22000000	1000000	exercice:2015 statut:realisation
 p111-t283	0	1	22000000	1000000	exercice:2016 statut:prevision
 p111-t283	0	2	22000000	1000000	exercice:2017 statut:prevision
-p111-t396	*	*			depense-fiscale:210313 edition:2017 grandeur:cout unite:euro
+p111-t396	*	*			depense-fiscale:210313 edition:2017 grandeur:cout publication:plf unite:euro
 p111-t396	0	0	1065000000	1000000	exercice:2015 statut:realisation
 p111-t396	0	1	875000000	1000000	exercice:2016 statut:prevision
 p111-t396	0	2	785000000	1000000	exercice:2017 statut:prevision
-p111-t508	*	*			depense-fiscale:210315 edition:2017 grandeur:cout unite:euro
+p111-t508	*	*			depense-fiscale:210315 edition:2017 grandeur:cout publication:plf unite:euro
 p111-t508	0	0	45000000	1000000	exercice:2015 statut:realisation
 p111-t508	0	1	45000000	1000000	exercice:2016 statut:prevision
 p111-t508	0	2	45000000	1000000	exercice:2017 statut:prevision
-p111-t629	*	*			depense-fiscale:210316 edition:2017 grandeur:cout unite:euro
+p111-t629	*	*			depense-fiscale:210316 edition:2017 grandeur:cout publication:plf unite:euro
 p111-t629	0	0	24000000	1000000	exercice:2015 statut:realisation
 p111-t629	0	1	27000000	1000000	exercice:2016 statut:prevision
 p111-t629	0	2	27000000	1000000	exercice:2017 statut:prevision
-p112-t163	*	*			depense-fiscale:210318 edition:2017 grandeur:cout unite:euro
+p112-t163	*	*			depense-fiscale:210318 edition:2017 grandeur:cout publication:plf unite:euro
 p112-t163	0	0	25000000	1000000	exercice:2015 statut:realisation
 p112-t163	0	1	25000000	1000000	exercice:2016 statut:prevision
 p112-t163	0	2	25000000	1000000	exercice:2017 statut:prevision
-p112-t275	*	*			depense-fiscale:210320 edition:2017 grandeur:cout unite:euro
+p112-t275	*	*			depense-fiscale:210320 edition:2017 grandeur:cout publication:plf unite:euro
 p112-t275	0	0	19000000	1000000	exercice:2015 statut:realisation
 p112-t275	0	1	20000000	1000000	exercice:2016 statut:prevision
 p112-t275	0	2	20000000	1000000	exercice:2017 statut:prevision
-p112-t388	*	*			depense-fiscale:210321 edition:2017 grandeur:cout unite:euro
+p112-t388	*	*			depense-fiscale:210321 edition:2017 grandeur:cout publication:plf unite:euro
 p112-t388	0	0	110000000	1000000	exercice:2015 statut:realisation
 p112-t388	0	1	75000000	1000000	exercice:2016 statut:prevision
 p112-t388	0	2	65000000	1000000	exercice:2017 statut:prevision
-p112-t500	*	*			depense-fiscale:210322 edition:2017 grandeur:cout unite:euro
+p112-t500	*	*			depense-fiscale:210322 edition:2017 grandeur:cout publication:plf unite:euro
 p112-t500	0	0	87000000	1000000	exercice:2015 statut:realisation
 p112-t500	0	1	70000000	1000000	exercice:2016 statut:prevision
 p112-t500	0	2	60000000	1000000	exercice:2017 statut:prevision
-p113-t163	*	*			depense-fiscale:210324 edition:2017 grandeur:cout unite:euro
+p113-t163	*	*			depense-fiscale:210324 edition:2017 grandeur:cout publication:plf unite:euro
 p113-t163	0	0	12410000000	1000000	exercice:2015 statut:realisation
 p113-t163	0	1	12610000000	1000000	exercice:2016 statut:prevision
 p113-t163	0	2	15770000000	1000000	exercice:2017 statut:prevision
-p113-t275	0	1	23000000	1000000	depense-fiscale:210325 edition:2017 exercice:2016 grandeur:cout statut:prevision unite:euro
-p114-t253	*	*			depense-fiscale:220101 edition:2017 grandeur:cout unite:euro
+p113-t275	0	1	23000000	1000000	depense-fiscale:210325 edition:2017 exercice:2016 grandeur:cout publication:plf statut:prevision unite:euro
+p114-t253	*	*			depense-fiscale:220101 edition:2017 grandeur:cout publication:plf unite:euro
 p114-t253	0	0	50000000	1000000	exercice:2015 statut:realisation
 p114-t253	0	1	42000000	1000000	exercice:2016 statut:prevision
 p114-t253	0	2	34000000	1000000	exercice:2017 statut:prevision
-p114-t373	*	*			depense-fiscale:220102 edition:2017 grandeur:cout unite:euro
+p114-t373	*	*			depense-fiscale:220102 edition:2017 grandeur:cout publication:plf unite:euro
 p114-t373	0	0	175000000	1000000	exercice:2015 statut:realisation
 p114-t373	0	1	185000000	1000000	exercice:2016 statut:prevision
 p114-t373	0	2	180000000	1000000	exercice:2017 statut:prevision
-p114-t509	*	*			depense-fiscale:220104 edition:2017 grandeur:cout unite:euro
+p114-t509	*	*			depense-fiscale:220104 edition:2017 grandeur:cout publication:plf unite:euro
 p114-t509	0	0	28000000	1000000	exercice:2015 statut:realisation
 p114-t509	0	1	33000000	1000000	exercice:2016 statut:prevision
 p114-t509	0	2	38000000	1000000	exercice:2017 statut:prevision
-p115-t478	*	*			depense-fiscale:230203 edition:2017 grandeur:cout unite:euro
+p115-t478	*	*			depense-fiscale:230203 edition:2017 grandeur:cout publication:plf unite:euro
 p115-t478	0	0	7000000	1000000	exercice:2015 statut:realisation
 p115-t478	0	1	7000000	1000000	exercice:2016 statut:prevision
 p115-t478	0	2	7000000	1000000	exercice:2017 statut:prevision
-p115-t606	*	*			depense-fiscale:230303 edition:2017 grandeur:cout unite:euro
+p115-t606	*	*			depense-fiscale:230303 edition:2017 grandeur:cout publication:plf unite:euro
 p115-t606	0	0	3000000	1000000	exercice:2015 statut:realisation
 p115-t606	0	1	3000000	1000000	exercice:2016 statut:prevision
 p115-t606	0	2	3000000	1000000	exercice:2017 statut:prevision
-p116-t178	0	0	0	1000000	depense-fiscale:230403 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p116-t410	0	0	0	1000000	depense-fiscale:230409 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p116-t530	*	*			depense-fiscale:230410 edition:2017 grandeur:cout unite:euro
+p116-t178	0	0	0	1000000	depense-fiscale:230403 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p116-t410	0	0	0	1000000	depense-fiscale:230409 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p116-t530	*	*			depense-fiscale:230410 edition:2017 grandeur:cout publication:plf unite:euro
 p116-t530	0	0	15000000	1000000	exercice:2015 statut:realisation
 p116-t530	0	1	15000000	1000000	exercice:2016 statut:prevision
 p116-t530	0	2	15000000	1000000	exercice:2017 statut:prevision
-p117-t163	*	*			depense-fiscale:230506 edition:2017 grandeur:cout unite:euro
+p117-t163	*	*			depense-fiscale:230506 edition:2017 grandeur:cout publication:plf unite:euro
 p117-t163	0	0	4000000	1000000	exercice:2015 statut:realisation
 p117-t163	0	1	4000000	1000000	exercice:2016 statut:prevision
-p117-t411	*	*			depense-fiscale:230509 edition:2017 grandeur:cout unite:euro
+p117-t411	*	*			depense-fiscale:230509 edition:2017 grandeur:cout publication:plf unite:euro
 p117-t411	0	0	3000000	1000000	exercice:2015 statut:realisation
 p117-t411	0	1	3000000	1000000	exercice:2016 statut:prevision
 p117-t411	0	2	3000000	1000000	exercice:2017 statut:prevision
-p117-t547	*	*			depense-fiscale:230510 edition:2017 grandeur:cout unite:euro
+p117-t547	*	*			depense-fiscale:230510 edition:2017 grandeur:cout publication:plf unite:euro
 p117-t547	0	0	1000000	1000000	exercice:2015 statut:realisation
 p117-t547	0	1	1000000	1000000	exercice:2016 statut:prevision
 p117-t547	0	2	1000000	1000000	exercice:2017 statut:prevision
-p118-t163	*	*			depense-fiscale:230602 edition:2017 grandeur:cout unite:euro
+p118-t163	*	*			depense-fiscale:230602 edition:2017 grandeur:cout publication:plf unite:euro
 p118-t163	0	0	108000000	1000000	exercice:2015 statut:realisation
 p118-t163	0	1	110000000	1000000	exercice:2016 statut:prevision
 p118-t163	0	2	110000000	1000000	exercice:2017 statut:prevision
-p118-t298	*	*			depense-fiscale:230604 edition:2017 grandeur:cout unite:euro
+p118-t298	*	*			depense-fiscale:230604 edition:2017 grandeur:cout publication:plf unite:euro
 p118-t298	0	0	11000000	1000000	exercice:2015 statut:realisation
 p118-t298	0	1	11000000	1000000	exercice:2016 statut:prevision
 p118-t298	0	2	11000000	1000000	exercice:2017 statut:prevision
-p118-t434	*	*			depense-fiscale:230605 edition:2017 grandeur:cout unite:euro
+p118-t434	*	*			depense-fiscale:230605 edition:2017 grandeur:cout publication:plf unite:euro
 p118-t434	0	0	12000000	1000000	exercice:2015 statut:realisation
 p118-t434	0	1	12000000	1000000	exercice:2016 statut:prevision
 p118-t434	0	2	13000000	1000000	exercice:2017 statut:prevision
-p118-t554	*	*			depense-fiscale:230606 edition:2017 grandeur:cout unite:euro
+p118-t554	*	*			depense-fiscale:230606 edition:2017 grandeur:cout publication:plf unite:euro
 p118-t554	0	0	6000000	1000000	exercice:2015 statut:realisation
 p118-t554	0	1	6000000	1000000	exercice:2016 statut:prevision
 p118-t554	0	2	7000000	1000000	exercice:2017 statut:prevision
-p120-t295	*	*			depense-fiscale:300101 edition:2017 grandeur:cout unite:euro
+p120-t295	*	*			depense-fiscale:300101 edition:2017 grandeur:cout publication:plf unite:euro
 p120-t295	0	0	210000000	1000000	exercice:2015 statut:realisation
 p120-t295	0	1	210000000	1000000	exercice:2016 statut:prevision
 p120-t295	0	2	210000000	1000000	exercice:2017 statut:prevision
-p120-t458	*	*			depense-fiscale:300102 edition:2017 grandeur:cout unite:euro
+p120-t458	*	*			depense-fiscale:300102 edition:2017 grandeur:cout publication:plf unite:euro
 p120-t458	0	0	1000000000	1000000	exercice:2015 statut:realisation
 p120-t458	0	1	1000000000	1000000	exercice:2016 statut:prevision
 p120-t458	0	2	1000000000	1000000	exercice:2017 statut:prevision
-p121-t395	*	*			depense-fiscale:300111 edition:2017 grandeur:cout unite:euro
+p121-t395	*	*			depense-fiscale:300111 edition:2017 grandeur:cout publication:plf unite:euro
 p121-t395	0	0	10000000	1000000	exercice:2015 statut:realisation
 p121-t395	0	1	10000000	1000000	exercice:2016 statut:prevision
 p121-t395	0	2	10000000	1000000	exercice:2017 statut:prevision
-p121-t635	0	0	70000000	1000000	depense-fiscale:300203 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p122-t398	0	0	660000000	1000000	depense-fiscale:300206 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p123-t155	*	*			depense-fiscale:300208 edition:2017 grandeur:cout unite:euro
+p121-t635	0	0	70000000	1000000	depense-fiscale:300203 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p122-t398	0	0	660000000	1000000	depense-fiscale:300206 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p123-t155	*	*			depense-fiscale:300208 edition:2017 grandeur:cout publication:plf unite:euro
 p123-t155	0	0	5000000	1000000	exercice:2015 statut:realisation
 p123-t155	0	1	5000000	1000000	exercice:2016 statut:prevision
 p123-t155	0	2	5000000	1000000	exercice:2017 statut:prevision
-p123-t298	*	*			depense-fiscale:300209 edition:2017 grandeur:cout unite:euro
+p123-t298	*	*			depense-fiscale:300209 edition:2017 grandeur:cout publication:plf unite:euro
 p123-t298	0	0	6000000	1000000	exercice:2015 statut:realisation
 p123-t298	0	1	6000000	1000000	exercice:2016 statut:prevision
 p123-t298	0	2	6000000	1000000	exercice:2017 statut:prevision
-p123-t411	0	0	370000000	1000000	depense-fiscale:300210 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p123-t542	*	*			depense-fiscale:300211 edition:2017 grandeur:cout unite:euro
+p123-t411	0	0	370000000	1000000	depense-fiscale:300210 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p123-t542	*	*			depense-fiscale:300211 edition:2017 grandeur:cout publication:plf unite:euro
 p123-t542	0	0	80000000	1000000	exercice:2015 statut:realisation
 p123-t542	0	1	80000000	1000000	exercice:2016 statut:prevision
 p123-t542	0	2	80000000	1000000	exercice:2017 statut:prevision
-p123-t684	*	*			depense-fiscale:300302 edition:2017 grandeur:cout unite:euro
+p123-t684	*	*			depense-fiscale:300302 edition:2017 grandeur:cout publication:plf unite:euro
 p123-t684	0	0	0	1000000	exercice:2015 statut:realisation
 p123-t684	0	1	0	1000000	exercice:2016 statut:prevision
 p123-t684	0	2	0	1000000	exercice:2017 statut:prevision
-p126-t218	*	*			depense-fiscale:320105 edition:2017 grandeur:cout unite:euro
+p126-t218	*	*			depense-fiscale:320105 edition:2017 grandeur:cout publication:plf unite:euro
 p126-t218	0	0	15000000	1000000	exercice:2015 statut:realisation
 p126-t218	0	1	15000000	1000000	exercice:2016 statut:prevision
 p126-t218	0	2	15000000	1000000	exercice:2017 statut:prevision
-p126-t357	*	*			depense-fiscale:320108 edition:2017 grandeur:cout unite:euro
+p126-t357	*	*			depense-fiscale:320108 edition:2017 grandeur:cout publication:plf unite:euro
 p126-t357	0	0	3000000	1000000	exercice:2015 statut:realisation
 p126-t357	0	1	3000000	1000000	exercice:2016 statut:prevision
 p126-t357	0	2	3000000	1000000	exercice:2017 statut:prevision
-p126-t477	*	*			depense-fiscale:320113 edition:2017 grandeur:cout unite:euro
+p126-t477	*	*			depense-fiscale:320113 edition:2017 grandeur:cout publication:plf unite:euro
 p126-t477	0	0	140000000	1000000	exercice:2015 statut:realisation
 p126-t477	0	1	100000000	1000000	exercice:2016 statut:prevision
-p126-t596	*	*			depense-fiscale:320115 edition:2017 grandeur:cout unite:euro
+p126-t596	*	*			depense-fiscale:320115 edition:2017 grandeur:cout publication:plf unite:euro
 p126-t596	0	0	40000000	1000000	exercice:2015 statut:realisation
 p126-t596	0	1	40000000	1000000	exercice:2016 statut:prevision
 p126-t596	0	2	40000000	1000000	exercice:2017 statut:prevision
-p127-t279	*	*			depense-fiscale:320118 edition:2017 grandeur:cout unite:euro
+p127-t279	*	*			depense-fiscale:320118 edition:2017 grandeur:cout publication:plf unite:euro
 p127-t279	0	0	21000000	1000000	exercice:2015 statut:realisation
 p127-t279	0	1	86000000	1000000	exercice:2016 statut:prevision
 p127-t279	0	2	14000000	1000000	exercice:2017 statut:prevision
-p127-t399	0	0	60000000	1000000	depense-fiscale:320119 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p127-t527	*	*			depense-fiscale:320121 edition:2017 grandeur:cout unite:euro
+p127-t399	0	0	60000000	1000000	depense-fiscale:320119 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p127-t527	*	*			depense-fiscale:320121 edition:2017 grandeur:cout publication:plf unite:euro
 p127-t527	0	0	66000000	1000000	exercice:2015 statut:realisation
 p127-t527	0	1	70000000	1000000	exercice:2016 statut:prevision
 p127-t527	0	2	120000000	1000000	exercice:2017 statut:prevision
-p127-t658	*	*			depense-fiscale:320122 edition:2017 grandeur:cout unite:euro
+p127-t658	*	*			depense-fiscale:320122 edition:2017 grandeur:cout publication:plf unite:euro
 p127-t658	0	0	6000000	1000000	exercice:2015 statut:realisation
 p127-t658	0	1	8000000	1000000	exercice:2016 statut:prevision
 p127-t658	0	2	8000000	1000000	exercice:2017 statut:prevision
-p128-t155	*	*			depense-fiscale:320128 edition:2017 grandeur:cout unite:euro
+p128-t155	*	*			depense-fiscale:320128 edition:2017 grandeur:cout publication:plf unite:euro
 p128-t155	0	0	8000000	1000000	exercice:2015 statut:realisation
 p128-t155	0	1	8000000	1000000	exercice:2016 statut:prevision
 p128-t155	0	2	8000000	1000000	exercice:2017 statut:prevision
-p128-t267	*	*			depense-fiscale:320129 edition:2017 grandeur:cout unite:euro
+p128-t267	*	*			depense-fiscale:320129 edition:2017 grandeur:cout publication:plf unite:euro
 p128-t267	0	0	61000000	1000000	exercice:2015 statut:realisation
 p128-t267	0	1	64000000	1000000	exercice:2016 statut:prevision
 p128-t267	0	2	110000000	1000000	exercice:2017 statut:prevision
-p128-t399	*	*			depense-fiscale:320134 edition:2017 grandeur:cout unite:euro
+p128-t399	*	*			depense-fiscale:320134 edition:2017 grandeur:cout publication:plf unite:euro
 p128-t399	0	0	1000000	1000000	exercice:2015 statut:realisation
 p128-t399	0	1	1000000	1000000	exercice:2016 statut:prevision
 p128-t399	0	2	1000000	1000000	exercice:2017 statut:prevision
-p128-t511	*	*			depense-fiscale:320135 edition:2017 grandeur:cout unite:euro
+p128-t511	*	*			depense-fiscale:320135 edition:2017 grandeur:cout publication:plf unite:euro
 p128-t511	0	0	6000000	1000000	exercice:2015 statut:realisation
 p128-t511	0	1	10000000	1000000	exercice:2016 statut:prevision
 p128-t511	0	2	17000000	1000000	exercice:2017 statut:prevision
-p128-t643	0	1	18000000	1000000	depense-fiscale:320136 edition:2017 exercice:2016 grandeur:cout statut:prevision unite:euro
-p129-t155	*	*			depense-fiscale:320138 edition:2017 grandeur:cout unite:euro
+p128-t643	0	1	18000000	1000000	depense-fiscale:320136 edition:2017 exercice:2016 grandeur:cout publication:plf statut:prevision unite:euro
+p129-t155	*	*			depense-fiscale:320138 edition:2017 grandeur:cout publication:plf unite:euro
 p129-t155	0	0	3000000	1000000	exercice:2015 statut:realisation
 p129-t155	0	1	3000000	1000000	exercice:2016 statut:prevision
 p129-t155	0	2	3000000	1000000	exercice:2017 statut:prevision
-p129-t274	*	*			depense-fiscale:320139 edition:2017 grandeur:cout unite:euro
+p129-t274	*	*			depense-fiscale:320139 edition:2017 grandeur:cout publication:plf unite:euro
 p129-t274	0	0	250000000	1000000	exercice:2015 statut:realisation
 p129-t274	0	1	300000000	1000000	exercice:2016 statut:prevision
-p129-t402	*	*			depense-fiscale:320140 edition:2017 grandeur:cout unite:euro
+p129-t402	*	*			depense-fiscale:320140 edition:2017 grandeur:cout publication:plf unite:euro
 p129-t402	0	0	12000000	1000000	exercice:2015 statut:realisation
 p129-t402	0	1	9000000	1000000	exercice:2016 statut:prevision
 p129-t402	0	2	52000000	1000000	exercice:2017 statut:prevision
-p129-t522	*	*			depense-fiscale:320141 edition:2017 grandeur:cout unite:euro
+p129-t522	*	*			depense-fiscale:320141 edition:2017 grandeur:cout publication:plf unite:euro
 p129-t522	0	0	3000000	1000000	exercice:2015 statut:realisation
 p129-t522	0	1	3000000	1000000	exercice:2016 statut:prevision
 p129-t522	0	2	3000000	1000000	exercice:2017 statut:prevision
-p129-t665	0	2	2000000	1000000	depense-fiscale:320142 edition:2017 exercice:2017 grandeur:cout statut:prevision unite:euro
-p131-t385	*	*			depense-fiscale:400107 edition:2017 grandeur:cout unite:euro
+p129-t665	0	2	2000000	1000000	depense-fiscale:320142 edition:2017 exercice:2017 grandeur:cout publication:plf statut:prevision unite:euro
+p131-t385	*	*			depense-fiscale:400107 edition:2017 grandeur:cout publication:plf unite:euro
 p131-t385	0	0	75000000	1000000	exercice:2015 statut:realisation
 p131-t385	0	1	75000000	1000000	exercice:2016 statut:prevision
 p131-t385	0	2	75000000	1000000	exercice:2017 statut:prevision
-p131-t505	*	*			depense-fiscale:400108 edition:2017 grandeur:cout unite:euro
+p131-t505	*	*			depense-fiscale:400108 edition:2017 grandeur:cout publication:plf unite:euro
 p131-t505	0	0	49000000	1000000	exercice:2015 statut:realisation
 p131-t505	0	1	49000000	1000000	exercice:2016 statut:prevision
 p131-t505	0	2	49000000	1000000	exercice:2017 statut:prevision
-p132-t155	*	*			depense-fiscale:400110 edition:2017 grandeur:cout unite:euro
+p132-t155	*	*			depense-fiscale:400110 edition:2017 grandeur:cout publication:plf unite:euro
 p132-t155	0	0	23000000	1000000	exercice:2015 statut:realisation
 p132-t155	0	1	23000000	1000000	exercice:2016 statut:prevision
 p132-t155	0	2	23000000	1000000	exercice:2017 statut:prevision
-p132-t274	*	*			depense-fiscale:400111 edition:2017 grandeur:cout unite:euro
+p132-t274	*	*			depense-fiscale:400111 edition:2017 grandeur:cout publication:plf unite:euro
 p132-t274	0	0	170000000	1000000	exercice:2015 statut:realisation
 p132-t274	0	1	180000000	1000000	exercice:2016 statut:prevision
 p132-t274	0	2	190000000	1000000	exercice:2017 statut:prevision
-p132-t394	*	*			depense-fiscale:400112 edition:2017 grandeur:cout unite:euro
+p132-t394	*	*			depense-fiscale:400112 edition:2017 grandeur:cout publication:plf unite:euro
 p132-t394	0	0	53000000	1000000	exercice:2015 statut:realisation
 p132-t394	0	1	55000000	1000000	exercice:2016 statut:prevision
 p132-t394	0	2	56000000	1000000	exercice:2017 statut:prevision
-p132-t506	0	0	10000000	1000000	depense-fiscale:400113 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p132-t649	*	*			depense-fiscale:400202 edition:2017 grandeur:cout unite:euro
+p132-t506	0	0	10000000	1000000	depense-fiscale:400113 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p132-t649	*	*			depense-fiscale:400202 edition:2017 grandeur:cout publication:plf unite:euro
 p132-t649	0	0	604000000	1000000	exercice:2015 statut:realisation
 p132-t649	0	1	580000000	1000000	exercice:2016 statut:prevision
 p132-t649	0	2	555000000	1000000	exercice:2017 statut:prevision
-p133-t155	*	*			depense-fiscale:400203 edition:2017 grandeur:cout unite:euro
+p133-t155	*	*			depense-fiscale:400203 edition:2017 grandeur:cout publication:plf unite:euro
 p133-t155	0	0	152000000	1000000	exercice:2015 statut:realisation
 p133-t155	0	1	152000000	1000000	exercice:2016 statut:prevision
 p133-t155	0	2	152000000	1000000	exercice:2017 statut:prevision
-p135-t408	*	*			depense-fiscale:500102 edition:2017 grandeur:cout unite:euro
+p135-t408	*	*			depense-fiscale:500102 edition:2017 grandeur:cout publication:plf unite:euro
 p135-t408	0	0	4000000	1000000	exercice:2015 statut:realisation
 p135-t408	0	1	4000000	1000000	exercice:2016 statut:prevision
 p135-t408	0	2	4000000	1000000	exercice:2017 statut:prevision
-p138-t155	*	*			depense-fiscale:520109 edition:2017 grandeur:cout unite:euro
+p138-t155	*	*			depense-fiscale:520109 edition:2017 grandeur:cout publication:plf unite:euro
 p138-t155	0	0	62000000	1000000	exercice:2015 statut:realisation
 p138-t155	0	1	62000000	1000000	exercice:2016 statut:prevision
 p138-t155	0	2	65000000	1000000	exercice:2017 statut:prevision
-p138-t307	*	*			depense-fiscale:520110 edition:2017 grandeur:cout unite:euro
+p138-t307	*	*			depense-fiscale:520110 edition:2017 grandeur:cout publication:plf unite:euro
 p138-t307	0	0	500000000	1000000	exercice:2015 statut:realisation
 p138-t307	0	1	500000000	1000000	exercice:2016 statut:prevision
 p138-t307	0	2	500000000	1000000	exercice:2017 statut:prevision
-p138-t562	*	*			depense-fiscale:520112 edition:2017 grandeur:cout unite:euro
+p138-t562	*	*			depense-fiscale:520112 edition:2017 grandeur:cout publication:plf unite:euro
 p138-t562	0	0	20000000	1000000	exercice:2015 statut:realisation
 p138-t562	0	1	20000000	1000000	exercice:2016 statut:prevision
 p138-t562	0	2	21000000	1000000	exercice:2017 statut:prevision
-p139-t429	*	*			depense-fiscale:520118 edition:2017 grandeur:cout unite:euro
+p139-t429	*	*			depense-fiscale:520118 edition:2017 grandeur:cout publication:plf unite:euro
 p139-t429	0	0	6000000	1000000	exercice:2015 statut:realisation
 p139-t429	0	1	6000000	1000000	exercice:2016 statut:prevision
 p139-t429	0	2	6000000	1000000	exercice:2017 statut:prevision
-p139-t573	*	*			depense-fiscale:520121 edition:2017 grandeur:cout unite:euro
+p139-t573	*	*			depense-fiscale:520121 edition:2017 grandeur:cout publication:plf unite:euro
 p139-t573	0	0	100000000	1000000	exercice:2015 statut:realisation
 p139-t573	0	1	100000000	1000000	exercice:2016 statut:prevision
 p139-t573	0	2	100000000	1000000	exercice:2017 statut:prevision
-p140-t407	0	0	30000000	1000000	depense-fiscale:520124 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p140-t543	0	0	1000000	1000000	depense-fiscale:520125 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p141-t302	*	*			depense-fiscale:520201 edition:2017 grandeur:cout unite:euro
+p140-t407	0	0	30000000	1000000	depense-fiscale:520124 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p140-t543	0	0	1000000	1000000	depense-fiscale:520125 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p141-t302	*	*			depense-fiscale:520201 edition:2017 grandeur:cout publication:plf unite:euro
 p141-t302	0	0	70000000	1000000	exercice:2015 statut:realisation
 p141-t302	0	1	70000000	1000000	exercice:2016 statut:prevision
 p141-t302	0	2	75000000	1000000	exercice:2017 statut:prevision
-p141-t422	*	*			depense-fiscale:520209 edition:2017 grandeur:cout unite:euro
+p141-t422	*	*			depense-fiscale:520209 edition:2017 grandeur:cout publication:plf unite:euro
 p141-t422	0	0	2000000	1000000	exercice:2015 statut:realisation
 p141-t422	0	1	2000000	1000000	exercice:2016 statut:prevision
 p141-t422	0	2	2000000	1000000	exercice:2017 statut:prevision
-p143-t525	*	*			depense-fiscale:530202 edition:2017 grandeur:cout unite:euro
+p143-t525	*	*			depense-fiscale:530202 edition:2017 grandeur:cout publication:plf unite:euro
 p143-t525	0	0	1000000	1000000	exercice:2015 statut:realisation
 p143-t525	0	1	1000000	1000000	exercice:2016 statut:prevision
 p143-t525	0	2	1000000	1000000	exercice:2017 statut:prevision
-p143-t644	*	*			depense-fiscale:530203 edition:2017 grandeur:cout unite:euro
+p143-t644	*	*			depense-fiscale:530203 edition:2017 grandeur:cout publication:plf unite:euro
 p143-t644	0	0	22000000	1000000	exercice:2015 statut:realisation
 p143-t644	0	1	22000000	1000000	exercice:2016 statut:prevision
 p143-t644	0	2	22000000	1000000	exercice:2017 statut:prevision
-p144-t155	*	*			depense-fiscale:530206 edition:2017 grandeur:cout unite:euro
+p144-t155	*	*			depense-fiscale:530206 edition:2017 grandeur:cout publication:plf unite:euro
 p144-t155	0	0	6000000	1000000	exercice:2015 statut:realisation
 p144-t155	0	1	6000000	1000000	exercice:2016 statut:prevision
 p144-t155	0	2	6000000	1000000	exercice:2017 statut:prevision
-p144-t274	0	0	4000000	1000000	depense-fiscale:530207 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p144-t410	*	*			depense-fiscale:530208 edition:2017 grandeur:cout unite:euro
+p144-t274	0	0	4000000	1000000	depense-fiscale:530207 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p144-t410	*	*			depense-fiscale:530208 edition:2017 grandeur:cout publication:plf unite:euro
 p144-t410	0	0	1000000	1000000	exercice:2015 statut:realisation
 p144-t410	0	1	1000000	1000000	exercice:2016 statut:prevision
 p144-t410	0	2	1000000	1000000	exercice:2017 statut:prevision
-p144-t650	*	*			depense-fiscale:530212 edition:2017 grandeur:cout unite:euro
+p144-t650	*	*			depense-fiscale:530212 edition:2017 grandeur:cout publication:plf unite:euro
 p144-t650	0	0	15000000	1000000	exercice:2015 statut:realisation
 p144-t650	0	1	15000000	1000000	exercice:2016 statut:prevision
 p144-t650	0	2	15000000	1000000	exercice:2017 statut:prevision
-p145-t331	*	*			depense-fiscale:550103 edition:2017 grandeur:cout unite:euro
+p145-t331	*	*			depense-fiscale:550103 edition:2017 grandeur:cout publication:plf unite:euro
 p145-t331	0	0	33000000	1000000	exercice:2015 statut:realisation
 p145-t331	0	1	33000000	1000000	exercice:2016 statut:prevision
 p145-t331	0	2	33000000	1000000	exercice:2017 statut:prevision
-p147-t218	*	*			depense-fiscale:580102 edition:2017 grandeur:cout unite:euro
+p147-t218	*	*			depense-fiscale:580102 edition:2017 grandeur:cout publication:plf unite:euro
 p147-t218	0	0	43000000	1000000	exercice:2015 statut:realisation
 p147-t218	0	1	43000000	1000000	exercice:2016 statut:prevision
 p147-t218	0	2	43000000	1000000	exercice:2017 statut:prevision
-p148-t280	*	*			depense-fiscale:700102 edition:2017 grandeur:cout unite:euro
+p148-t280	*	*			depense-fiscale:700102 edition:2017 grandeur:cout publication:plf unite:euro
 p148-t280	0	0	1000000	1000000	exercice:2015 statut:realisation
 p148-t280	0	1	2000000	1000000	exercice:2016 statut:prevision
 p148-t280	0	2	2000000	1000000	exercice:2017 statut:prevision
-p149-t218	*	*			depense-fiscale:710101 edition:2017 grandeur:cout unite:euro
+p149-t218	*	*			depense-fiscale:710101 edition:2017 grandeur:cout publication:plf unite:euro
 p149-t218	0	0	1000000	1000000	exercice:2015 statut:realisation
 p149-t218	0	1	1000000	1000000	exercice:2016 statut:prevision
 p149-t218	0	2	1000000	1000000	exercice:2017 statut:prevision
-p149-t338	*	*			depense-fiscale:710102 edition:2017 grandeur:cout unite:euro
+p149-t338	*	*			depense-fiscale:710102 edition:2017 grandeur:cout publication:plf unite:euro
 p149-t338	0	0	158000000	1000000	exercice:2015 statut:realisation
 p149-t338	0	1	158000000	1000000	exercice:2016 statut:prevision
 p149-t338	0	2	158000000	1000000	exercice:2017 statut:prevision
-p149-t458	*	*			depense-fiscale:710103 edition:2017 grandeur:cout unite:euro
+p149-t458	*	*			depense-fiscale:710103 edition:2017 grandeur:cout publication:plf unite:euro
 p149-t458	0	0	1300000000	1000000	exercice:2015 statut:realisation
 p149-t458	0	1	1300000000	1000000	exercice:2016 statut:prevision
 p149-t458	0	2	1300000000	1000000	exercice:2017 statut:prevision
-p149-t577	*	*			depense-fiscale:710104 edition:2017 grandeur:cout unite:euro
+p149-t577	*	*			depense-fiscale:710104 edition:2017 grandeur:cout publication:plf unite:euro
 p149-t577	0	0	100000000	1000000	exercice:2015 statut:realisation
 p149-t577	0	1	100000000	1000000	exercice:2016 statut:prevision
 p149-t577	0	2	100000000	1000000	exercice:2017 statut:prevision
-p150-t233	*	*			depense-fiscale:720106 edition:2017 grandeur:cout unite:euro
+p150-t233	*	*			depense-fiscale:720106 edition:2017 grandeur:cout publication:plf unite:euro
 p150-t233	0	0	83000000	1000000	exercice:2015 statut:realisation
 p150-t233	0	1	83000000	1000000	exercice:2016 statut:prevision
 p150-t233	0	2	83000000	1000000	exercice:2017 statut:prevision
-p150-t372	*	*			depense-fiscale:720107 edition:2017 grandeur:cout unite:euro
+p150-t372	*	*			depense-fiscale:720107 edition:2017 grandeur:cout publication:plf unite:euro
 p150-t372	0	0	550000000	1000000	exercice:2015 statut:realisation
 p150-t372	0	1	550000000	1000000	exercice:2016 statut:prevision
 p150-t372	0	2	550000000	1000000	exercice:2017 statut:prevision
-p150-t530	*	*			depense-fiscale:720108 edition:2017 grandeur:cout unite:euro
+p150-t530	*	*			depense-fiscale:720108 edition:2017 grandeur:cout publication:plf unite:euro
 p150-t530	0	0	40000000	1000000	exercice:2015 statut:realisation
 p150-t530	0	1	40000000	1000000	exercice:2016 statut:prevision
 p150-t530	0	2	40000000	1000000	exercice:2017 statut:prevision
-p151-t170	*	*			depense-fiscale:720201 edition:2017 grandeur:cout unite:euro
+p151-t170	*	*			depense-fiscale:720201 edition:2017 grandeur:cout publication:plf unite:euro
 p151-t170	0	0	5000000	1000000	exercice:2015 statut:realisation
 p151-t170	0	1	5000000	1000000	exercice:2016 statut:prevision
 p151-t170	0	2	5000000	1000000	exercice:2017 statut:prevision
-p151-t298	*	*			depense-fiscale:720202 edition:2017 grandeur:cout unite:euro
+p151-t298	*	*			depense-fiscale:720202 edition:2017 grandeur:cout publication:plf unite:euro
 p151-t298	0	0	0	1000000	exercice:2015 statut:realisation
 p151-t298	0	1	0	1000000	exercice:2016 statut:prevision
 p151-t298	0	2	0	1000000	exercice:2017 statut:prevision
-p151-t417	*	*			depense-fiscale:720203 edition:2017 grandeur:cout unite:euro
+p151-t417	*	*			depense-fiscale:720203 edition:2017 grandeur:cout publication:plf unite:euro
 p151-t417	0	0	1000000	1000000	exercice:2015 statut:realisation
 p151-t417	0	1	1000000	1000000	exercice:2016 statut:prevision
 p151-t417	0	2	1000000	1000000	exercice:2017 statut:prevision
-p151-t549	*	*			depense-fiscale:720206 edition:2017 grandeur:cout unite:euro
+p151-t549	*	*			depense-fiscale:720206 edition:2017 grandeur:cout publication:plf unite:euro
 p151-t549	0	0	5000000	1000000	exercice:2015 statut:realisation
 p151-t549	0	1	5000000	1000000	exercice:2016 statut:prevision
 p151-t549	0	2	5000000	1000000	exercice:2017 statut:prevision
-p152-t233	*	*			depense-fiscale:730203 edition:2017 grandeur:cout unite:euro
+p152-t233	*	*			depense-fiscale:730203 edition:2017 grandeur:cout publication:plf unite:euro
 p152-t233	0	0	825000000	1000000	exercice:2015 statut:realisation
 p152-t233	0	1	850000000	1000000	exercice:2016 statut:prevision
 p152-t233	0	2	870000000	1000000	exercice:2017 statut:prevision
-p152-t353	*	*			depense-fiscale:730204 edition:2017 grandeur:cout unite:euro
+p152-t353	*	*			depense-fiscale:730204 edition:2017 grandeur:cout publication:plf unite:euro
 p152-t353	0	0	195000000	1000000	exercice:2015 statut:realisation
 p152-t353	0	1	195000000	1000000	exercice:2016 statut:prevision
 p152-t353	0	2	195000000	1000000	exercice:2017 statut:prevision
-p152-t481	*	*			depense-fiscale:730205 edition:2017 grandeur:cout unite:euro
+p152-t481	*	*			depense-fiscale:730205 edition:2017 grandeur:cout publication:plf unite:euro
 p152-t481	0	0	670000000	1000000	exercice:2015 statut:realisation
 p152-t481	0	1	680000000	1000000	exercice:2016 statut:prevision
 p152-t481	0	2	680000000	1000000	exercice:2017 statut:prevision
-p152-t593	*	*			depense-fiscale:730206 edition:2017 grandeur:cout unite:euro
+p152-t593	*	*			depense-fiscale:730206 edition:2017 grandeur:cout publication:plf unite:euro
 p152-t593	0	0	166000000	1000000	exercice:2015 statut:realisation
 p152-t593	0	1	168000000	1000000	exercice:2016 statut:prevision
 p152-t593	0	2	172000000	1000000	exercice:2017 statut:prevision
-p153-t155	*	*			depense-fiscale:730207 edition:2017 grandeur:cout unite:euro
+p153-t155	*	*			depense-fiscale:730207 edition:2017 grandeur:cout publication:plf unite:euro
 p153-t155	0	0	770000000	1000000	exercice:2015 statut:realisation
 p153-t155	0	1	779000000	1000000	exercice:2016 statut:prevision
 p153-t155	0	2	800000000	1000000	exercice:2017 statut:prevision
-p153-t318	*	*			depense-fiscale:730208 edition:2017 grandeur:cout unite:euro
+p153-t318	*	*			depense-fiscale:730208 edition:2017 grandeur:cout publication:plf unite:euro
 p153-t318	0	0	27000000	1000000	exercice:2015 statut:realisation
 p153-t318	0	1	28000000	1000000	exercice:2016 statut:prevision
 p153-t318	0	2	28000000	1000000	exercice:2017 statut:prevision
-p153-t437	*	*			depense-fiscale:730210 edition:2017 grandeur:cout unite:euro
+p153-t437	*	*			depense-fiscale:730210 edition:2017 grandeur:cout publication:plf unite:euro
 p153-t437	0	0	1800000000	1000000	exercice:2015 statut:realisation
 p153-t437	0	1	1800000000	1000000	exercice:2016 statut:prevision
 p153-t437	0	2	1800000000	1000000	exercice:2017 statut:prevision
-p153-t613	*	*			depense-fiscale:730212 edition:2017 grandeur:cout unite:euro
+p153-t613	*	*			depense-fiscale:730212 edition:2017 grandeur:cout publication:plf unite:euro
 p153-t613	0	0	25000000	1000000	exercice:2015 statut:realisation
 p153-t613	0	1	25000000	1000000	exercice:2016 statut:prevision
 p153-t613	0	2	25000000	1000000	exercice:2017 statut:prevision
-p154-t155	*	*			depense-fiscale:730213 edition:2017 grandeur:cout unite:euro
+p154-t155	*	*			depense-fiscale:730213 edition:2017 grandeur:cout publication:plf unite:euro
 p154-t155	0	0	3410000000	1000000	exercice:2015 statut:realisation
 p154-t155	0	1	3410000000	1000000	exercice:2016 statut:prevision
 p154-t155	0	2	3410000000	1000000	exercice:2017 statut:prevision
-p154-t282	*	*			depense-fiscale:730214 edition:2017 grandeur:cout unite:euro
+p154-t282	*	*			depense-fiscale:730214 edition:2017 grandeur:cout publication:plf unite:euro
 p154-t282	0	0	184000000	1000000	exercice:2015 statut:realisation
 p154-t282	0	1	184000000	1000000	exercice:2016 statut:prevision
 p154-t282	0	2	186000000	1000000	exercice:2017 statut:prevision
-p154-t607	*	*			depense-fiscale:730216 edition:2017 grandeur:cout unite:euro
+p154-t607	*	*			depense-fiscale:730216 edition:2017 grandeur:cout publication:plf unite:euro
 p154-t607	0	0	100000000	1000000	exercice:2015 statut:realisation
 p154-t607	0	1	137000000	1000000	exercice:2016 statut:prevision
 p154-t607	0	2	139000000	1000000	exercice:2017 statut:prevision
-p155-t155	*	*			depense-fiscale:730218 edition:2017 grandeur:cout unite:euro
+p155-t155	*	*			depense-fiscale:730218 edition:2017 grandeur:cout publication:plf unite:euro
 p155-t155	0	0	55000000	1000000	exercice:2015 statut:realisation
 p155-t155	0	1	55000000	1000000	exercice:2016 statut:prevision
 p155-t155	0	2	55000000	1000000	exercice:2017 statut:prevision
-p155-t267	*	*			depense-fiscale:730219 edition:2017 grandeur:cout unite:euro
+p155-t267	*	*			depense-fiscale:730219 edition:2017 grandeur:cout publication:plf unite:euro
 p155-t267	0	0	730000000	1000000	exercice:2015 statut:realisation
 p155-t267	0	1	740000000	1000000	exercice:2016 statut:prevision
 p155-t267	0	2	760000000	1000000	exercice:2017 statut:prevision
-p155-t403	*	*			depense-fiscale:730220 edition:2017 grandeur:cout unite:euro
+p155-t403	*	*			depense-fiscale:730220 edition:2017 grandeur:cout publication:plf unite:euro
 p155-t403	0	0	8000000	1000000	exercice:2015 statut:realisation
 p155-t403	0	1	8000000	1000000	exercice:2016 statut:prevision
 p155-t403	0	2	8000000	1000000	exercice:2017 statut:prevision
-p155-t531	*	*			depense-fiscale:730221 edition:2017 grandeur:cout unite:euro
+p155-t531	*	*			depense-fiscale:730221 edition:2017 grandeur:cout publication:plf unite:euro
 p155-t531	0	0	2309000000	1000000	exercice:2015 statut:realisation
 p155-t531	0	1	2337000000	1000000	exercice:2016 statut:prevision
 p155-t531	0	2	2400000000	1000000	exercice:2017 statut:prevision
-p156-t155	*	*			depense-fiscale:730222 edition:2017 grandeur:cout unite:euro
+p156-t155	*	*			depense-fiscale:730222 edition:2017 grandeur:cout publication:plf unite:euro
 p156-t155	0	0	45000000	1000000	exercice:2015 statut:realisation
 p156-t155	0	1	50000000	1000000	exercice:2016 statut:prevision
 p156-t155	0	2	50000000	1000000	exercice:2017 statut:prevision
-p156-t339	*	*			depense-fiscale:730223 edition:2017 grandeur:cout unite:euro
+p156-t339	*	*			depense-fiscale:730223 edition:2017 grandeur:cout publication:plf unite:euro
 p156-t339	0	0	1080000000	1000000	exercice:2015 statut:realisation
 p156-t339	0	1	1100000000	1000000	exercice:2016 statut:prevision
 p156-t339	0	2	1120000000	1000000	exercice:2017 statut:prevision
-p156-t486	*	*			depense-fiscale:730224 edition:2017 grandeur:cout unite:euro
+p156-t486	*	*			depense-fiscale:730224 edition:2017 grandeur:cout publication:plf unite:euro
 p156-t486	0	0	75000000	1000000	exercice:2015 statut:realisation
 p156-t486	0	1	75000000	1000000	exercice:2016 statut:prevision
-p156-t620	*	*			depense-fiscale:730301 edition:2017 grandeur:cout unite:euro
+p156-t620	*	*			depense-fiscale:730301 edition:2017 grandeur:cout publication:plf unite:euro
 p156-t620	0	0	60000000	1000000	exercice:2015 statut:realisation
 p156-t620	0	1	60000000	1000000	exercice:2016 statut:prevision
 p156-t620	0	2	60000000	1000000	exercice:2017 statut:prevision
-p157-t155	*	*			depense-fiscale:730302 edition:2017 grandeur:cout unite:euro
+p157-t155	*	*			depense-fiscale:730302 edition:2017 grandeur:cout publication:plf unite:euro
 p157-t155	0	0	7000000	1000000	exercice:2015 statut:realisation
 p157-t155	0	1	7000000	1000000	exercice:2016 statut:prevision
 p157-t155	0	2	7000000	1000000	exercice:2017 statut:prevision
-p157-t282	*	*			depense-fiscale:730303 edition:2017 grandeur:cout unite:euro
+p157-t282	*	*			depense-fiscale:730303 edition:2017 grandeur:cout publication:plf unite:euro
 p157-t282	0	0	2495000000	1000000	exercice:2015 statut:realisation
 p157-t282	0	1	2460000000	1000000	exercice:2016 statut:prevision
 p157-t282	0	2	2450000000	1000000	exercice:2017 statut:prevision
-p157-t402	*	*			depense-fiscale:730305 edition:2017 grandeur:cout unite:euro
+p157-t402	*	*			depense-fiscale:730305 edition:2017 grandeur:cout publication:plf unite:euro
 p157-t402	0	0	165000000	1000000	exercice:2015 statut:realisation
 p157-t402	0	1	165000000	1000000	exercice:2016 statut:prevision
 p157-t402	0	2	165000000	1000000	exercice:2017 statut:prevision
-p157-t514	*	*			depense-fiscale:730306 edition:2017 grandeur:cout unite:euro
+p157-t514	*	*			depense-fiscale:730306 edition:2017 grandeur:cout publication:plf unite:euro
 p157-t514	0	0	170000000	1000000	exercice:2015 statut:realisation
 p157-t514	0	1	175000000	1000000	exercice:2016 statut:prevision
 p157-t514	0	2	175000000	1000000	exercice:2017 statut:prevision
-p157-t627	*	*			depense-fiscale:730307 edition:2017 grandeur:cout unite:euro
+p157-t627	*	*			depense-fiscale:730307 edition:2017 grandeur:cout publication:plf unite:euro
 p157-t627	0	0	30000000	1000000	exercice:2015 statut:realisation
 p157-t627	0	1	30000000	1000000	exercice:2016 statut:prevision
-p158-t218	*	*			depense-fiscale:740102 edition:2017 grandeur:cout unite:euro
+p158-t218	*	*			depense-fiscale:740102 edition:2017 grandeur:cout publication:plf unite:euro
 p158-t218	0	0	28000000	1000000	exercice:2015 statut:realisation
 p158-t218	0	1	29000000	1000000	exercice:2016 statut:prevision
 p158-t218	0	2	30000000	1000000	exercice:2017 statut:prevision
-p158-t338	*	*			depense-fiscale:740103 edition:2017 grandeur:cout unite:euro
+p158-t338	*	*			depense-fiscale:740103 edition:2017 grandeur:cout publication:plf unite:euro
 p158-t338	0	0	14000000	1000000	exercice:2015 statut:realisation
 p158-t338	0	1	15000000	1000000	exercice:2016 statut:prevision
 p158-t338	0	2	15000000	1000000	exercice:2017 statut:prevision
-p158-t458	*	*			depense-fiscale:740105 edition:2017 grandeur:cout unite:euro
+p158-t458	*	*			depense-fiscale:740105 edition:2017 grandeur:cout publication:plf unite:euro
 p158-t458	0	0	140000000	1000000	exercice:2015 statut:realisation
 p158-t458	0	1	143000000	1000000	exercice:2016 statut:prevision
 p158-t458	0	2	146000000	1000000	exercice:2017 statut:prevision
-p158-t612	*	*			depense-fiscale:740106 edition:2017 grandeur:cout unite:euro
+p158-t612	*	*			depense-fiscale:740106 edition:2017 grandeur:cout publication:plf unite:euro
 p158-t612	0	0	200000000	1000000	exercice:2015 statut:realisation
 p158-t612	0	1	205000000	1000000	exercice:2016 statut:prevision
 p158-t612	0	2	210000000	1000000	exercice:2017 statut:prevision
-p159-t309	*	*			depense-fiscale:800103 edition:2017 grandeur:cout unite:euro
+p159-t309	*	*			depense-fiscale:800103 edition:2017 grandeur:cout publication:plf unite:euro
 p159-t309	0	0	23000000	1000000	exercice:2015 statut:realisation
 p159-t309	0	1	30000000	1000000	exercice:2016 statut:prevision
 p159-t309	0	2	35000000	1000000	exercice:2017 statut:prevision
-p159-t440	*	*			depense-fiscale:800107 edition:2017 grandeur:cout unite:euro
+p159-t440	*	*			depense-fiscale:800107 edition:2017 grandeur:cout publication:plf unite:euro
 p159-t440	0	0	114000000	1000000	exercice:2015 statut:realisation
 p159-t440	0	1	40000000	1000000	exercice:2016 statut:prevision
-p160-t282	*	*			depense-fiscale:800114 edition:2017 grandeur:cout unite:euro
+p160-t282	*	*			depense-fiscale:800114 edition:2017 grandeur:cout publication:plf unite:euro
 p160-t282	0	0	7000000	1000000	exercice:2015 statut:realisation
 p160-t282	0	1	11000000	1000000	exercice:2016 statut:prevision
 p160-t282	0	2	15000000	1000000	exercice:2017 statut:prevision
-p160-t508	*	*			depense-fiscale:800117 edition:2017 grandeur:cout unite:euro
+p160-t508	*	*			depense-fiscale:800117 edition:2017 grandeur:cout publication:plf unite:euro
 p160-t508	0	0	35000000	1000000	exercice:2015 statut:realisation
 p160-t508	0	1	38000000	1000000	exercice:2016 statut:prevision
 p160-t508	0	2	40000000	1000000	exercice:2017 statut:prevision
-p160-t650	*	*			depense-fiscale:800201 edition:2017 grandeur:cout unite:euro
+p160-t650	*	*			depense-fiscale:800201 edition:2017 grandeur:cout publication:plf unite:euro
 p160-t650	0	0	1783000000	1000000	exercice:2015 statut:realisation
 p160-t650	0	1	1835000000	1000000	exercice:2016 statut:prevision
 p160-t650	0	2	1885000000	1000000	exercice:2017 statut:prevision
-p161-t155	*	*			depense-fiscale:800203 edition:2017 grandeur:cout unite:euro
+p161-t155	*	*			depense-fiscale:800203 edition:2017 grandeur:cout publication:plf unite:euro
 p161-t155	0	0	102000000	1000000	exercice:2015 statut:realisation
 p161-t155	0	1	103000000	1000000	exercice:2016 statut:prevision
 p161-t155	0	2	103000000	1000000	exercice:2017 statut:prevision
-p161-t394	*	*			depense-fiscale:800207 edition:2017 grandeur:cout unite:euro
+p161-t394	*	*			depense-fiscale:800207 edition:2017 grandeur:cout publication:plf unite:euro
 p161-t394	0	0	158000000	1000000	exercice:2015 statut:realisation
 p161-t394	0	1	170000000	1000000	exercice:2016 statut:prevision
 p161-t394	0	2	180000000	1000000	exercice:2017 statut:prevision
-p161-t522	*	*			depense-fiscale:800208 edition:2017 grandeur:cout unite:euro
+p161-t522	*	*			depense-fiscale:800208 edition:2017 grandeur:cout publication:plf unite:euro
 p161-t522	0	0	81000000	1000000	exercice:2015 statut:realisation
 p161-t522	0	1	74000000	1000000	exercice:2016 statut:prevision
 p161-t522	0	2	65000000	1000000	exercice:2017 statut:prevision
-p162-t155	*	*			depense-fiscale:800210 edition:2017 grandeur:cout unite:euro
+p162-t155	*	*			depense-fiscale:800210 edition:2017 grandeur:cout publication:plf unite:euro
 p162-t155	0	0	110000000	1000000	exercice:2015 statut:realisation
 p162-t155	0	1	200000000	1000000	exercice:2016 statut:prevision
 p162-t155	0	2	310000000	1000000	exercice:2017 statut:prevision
-p162-t271	*	*			depense-fiscale:800211 edition:2017 grandeur:cout unite:euro
+p162-t271	*	*			depense-fiscale:800211 edition:2017 grandeur:cout publication:plf unite:euro
 p162-t271	0	0	70000000	1000000	exercice:2015 statut:realisation
 p162-t271	0	1	140000000	1000000	exercice:2016 statut:prevision
 p162-t271	0	2	220000000	1000000	exercice:2017 statut:prevision
-p162-t399	*	*			depense-fiscale:800212 edition:2017 grandeur:cout statut:prevision unite:euro
+p162-t399	*	*			depense-fiscale:800212 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p162-t399	0	1	64000000	1000000	exercice:2016
 p162-t399	0	2	64000000	1000000	exercice:2017
-p162-t558	*	*			depense-fiscale:800302 edition:2017 grandeur:cout unite:euro
+p162-t558	*	*			depense-fiscale:800302 edition:2017 grandeur:cout publication:plf unite:euro
 p162-t558	0	0	1000000	1000000	exercice:2015 statut:realisation
 p162-t558	0	1	1000000	1000000	exercice:2016 statut:prevision
 p162-t558	0	2	1000000	1000000	exercice:2017 statut:prevision
-p162-t685	*	*			depense-fiscale:800401 edition:2017 grandeur:cout unite:euro
+p162-t685	*	*			depense-fiscale:800401 edition:2017 grandeur:cout publication:plf unite:euro
 p162-t685	0	0	940000000	1000000	exercice:2015 statut:realisation
 p162-t685	0	1	1050000000	1000000	exercice:2016 statut:prevision
 p162-t685	0	2	1160000000	1000000	exercice:2017 statut:prevision
-p163-t155	*	*			depense-fiscale:800403 edition:2017 grandeur:cout unite:euro
+p163-t155	*	*			depense-fiscale:800403 edition:2017 grandeur:cout publication:plf unite:euro
 p163-t155	0	0	375000000	1000000	exercice:2015 statut:realisation
 p163-t155	0	1	500000000	1000000	exercice:2016 statut:prevision
 p163-t155	0	2	740000000	1000000	exercice:2017 statut:prevision
-p163-t274	*	*			depense-fiscale:800404 edition:2017 grandeur:cout unite:euro
+p163-t274	*	*			depense-fiscale:800404 edition:2017 grandeur:cout publication:plf unite:euro
 p163-t274	0	0	51000000	1000000	exercice:2015 statut:realisation
 p163-t274	0	1	93000000	1000000	exercice:2016 statut:prevision
 p163-t274	0	2	121000000	1000000	exercice:2017 statut:prevision
-p163-t394	*	*			depense-fiscale:800405 edition:2017 grandeur:cout unite:euro
+p163-t394	*	*			depense-fiscale:800405 edition:2017 grandeur:cout publication:plf unite:euro
 p163-t394	0	0	103000000	1000000	exercice:2015 statut:realisation
 p163-t394	0	1	150000000	1000000	exercice:2016 statut:prevision
 p163-t394	0	2	190000000	1000000	exercice:2017 statut:prevision
-p164-t233	0	0	7000000	1000000	depense-fiscale:820102 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p164-t361	0	0	5000000	1000000	depense-fiscale:820103 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p164-t496	*	*			depense-fiscale:820201 edition:2017 grandeur:cout statut:prevision unite:euro
+p164-t233	0	0	7000000	1000000	depense-fiscale:820102 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p164-t361	0	0	5000000	1000000	depense-fiscale:820103 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p164-t496	*	*			depense-fiscale:820201 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p164-t496	0	1	150000000	1000000	exercice:2016
 p164-t496	0	2	150000000	1000000	exercice:2017
-p164-t623	*	*			depense-fiscale:820202 edition:2017 grandeur:cout statut:prevision unite:euro
+p164-t623	*	*			depense-fiscale:820202 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p164-t623	0	1	85000000	1000000	exercice:2016
 p164-t623	0	2	85000000	1000000	exercice:2017
-p165-t155	*	*			depense-fiscale:820203 edition:2017 grandeur:cout statut:prevision unite:euro
+p165-t155	*	*			depense-fiscale:820203 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p165-t155	0	1	320000000	1000000	exercice:2016
 p165-t155	0	2	320000000	1000000	exercice:2017
-p165-t274	*	*			depense-fiscale:820204 edition:2017 grandeur:cout statut:prevision unite:euro
+p165-t274	*	*			depense-fiscale:820204 edition:2017 grandeur:cout publication:plf statut:prevision unite:euro
 p165-t274	0	1	190000000	1000000	exercice:2016
 p165-t274	0	2	190000000	1000000	exercice:2017
-p167-t218	*	*			depense-fiscale:950101 edition:2017 grandeur:cout unite:euro
+p167-t218	*	*			depense-fiscale:950101 edition:2017 grandeur:cout publication:plf unite:euro
 p167-t218	0	0	470000000	1000000	exercice:2015 statut:realisation
 p167-t218	0	1	575000000	1000000	exercice:2016 statut:prevision
 p167-t218	0	2	533000000	1000000	exercice:2017 statut:prevision
-p167-t331	*	*			depense-fiscale:950102 edition:2017 grandeur:cout unite:euro
+p167-t331	*	*			depense-fiscale:950102 edition:2017 grandeur:cout publication:plf unite:euro
 p167-t331	0	0	47000000	1000000	exercice:2015 statut:realisation
 p167-t331	0	1	17000000	1000000	exercice:2016 statut:prevision
 p167-t331	0	2	14000000	1000000	exercice:2017 statut:prevision
-p170-t295	*	*			depense-fiscale:040101 edition:2017 grandeur:cout unite:euro
+p170-t295	*	*			depense-fiscale:040101 edition:2017 grandeur:cout publication:plf unite:euro
 p170-t295	0	0	2000000	1000000	exercice:2015 statut:realisation
 p170-t295	0	1	1000000	1000000	exercice:2016 statut:prevision
-p170-t423	0	1	0	1000000	depense-fiscale:040105 edition:2017 exercice:2016 grandeur:cout statut:prevision unite:euro
-p170-t550	0	1	0	1000000	depense-fiscale:040106 edition:2017 exercice:2016 grandeur:cout statut:prevision unite:euro
-p171-t155	*	*			depense-fiscale:040107 edition:2017 grandeur:cout unite:euro
+p170-t423	0	1	0	1000000	depense-fiscale:040105 edition:2017 exercice:2016 grandeur:cout publication:plf statut:prevision unite:euro
+p170-t550	0	1	0	1000000	depense-fiscale:040106 edition:2017 exercice:2016 grandeur:cout publication:plf statut:prevision unite:euro
+p171-t155	*	*			depense-fiscale:040107 edition:2017 grandeur:cout publication:plf unite:euro
 p171-t155	0	0	5000000	1000000	exercice:2015 statut:realisation
 p171-t155	0	1	2000000	1000000	exercice:2016 statut:prevision
-p171-t298	*	*			depense-fiscale:040108 edition:2017 grandeur:cout unite:euro
+p171-t298	*	*			depense-fiscale:040108 edition:2017 grandeur:cout publication:plf unite:euro
 p171-t298	0	0	23000000	1000000	exercice:2015 statut:realisation
 p171-t298	0	1	25000000	1000000	exercice:2016 statut:prevision
 p171-t298	0	2	25000000	1000000	exercice:2017 statut:prevision
-p172-t233	*	*			depense-fiscale:050101 edition:2017 grandeur:cout unite:euro
+p172-t233	*	*			depense-fiscale:050101 edition:2017 grandeur:cout publication:plf unite:euro
 p172-t233	0	0	152000000	1000000	exercice:2015 statut:realisation
 p172-t233	0	1	158000000	1000000	exercice:2016 statut:prevision
 p172-t233	0	2	203000000	1000000	exercice:2017 statut:prevision
-p172-t346	*	*			depense-fiscale:050102 edition:2017 grandeur:cout unite:euro
+p172-t346	*	*			depense-fiscale:050102 edition:2017 grandeur:cout publication:plf unite:euro
 p172-t346	0	0	34000000	1000000	exercice:2015 statut:realisation
 p172-t346	0	1	37000000	1000000	exercice:2016 statut:prevision
-p172-t458	*	*			depense-fiscale:050106 edition:2017 grandeur:cout unite:euro
+p172-t458	*	*			depense-fiscale:050106 edition:2017 grandeur:cout publication:plf unite:euro
 p172-t458	0	0	47000000	1000000	exercice:2015 statut:realisation
 p172-t458	0	1	66000000	1000000	exercice:2016 statut:prevision
-p172-t578	*	*			depense-fiscale:050107 edition:2017 grandeur:cout unite:euro
+p172-t578	*	*			depense-fiscale:050107 edition:2017 grandeur:cout publication:plf unite:euro
 p172-t578	0	0	0	1000000	exercice:2015 statut:realisation
 p172-t578	0	1	0	1000000	exercice:2016 statut:prevision
 p172-t578	0	2	0	1000000	exercice:2017 statut:prevision
-p173-t155	*	*			depense-fiscale:050108 edition:2017 grandeur:cout unite:euro
+p173-t155	*	*			depense-fiscale:050108 edition:2017 grandeur:cout publication:plf unite:euro
 p173-t155	0	0	2000000	1000000	exercice:2015 statut:realisation
 p173-t155	0	1	2000000	1000000	exercice:2016 statut:prevision
-p173-t282	*	*			depense-fiscale:050109 edition:2017 grandeur:cout unite:euro
+p173-t282	*	*			depense-fiscale:050109 edition:2017 grandeur:cout publication:plf unite:euro
 p173-t282	0	0	9000000	1000000	exercice:2015 statut:realisation
 p173-t282	0	1	8000000	1000000	exercice:2016 statut:prevision
 p173-t282	0	2	8000000	1000000	exercice:2017 statut:prevision
-p173-t402	*	*			depense-fiscale:050110 edition:2017 grandeur:cout unite:euro
+p173-t402	*	*			depense-fiscale:050110 edition:2017 grandeur:cout publication:plf unite:euro
 p173-t402	0	0	0	1000000	exercice:2015 statut:realisation
 p173-t402	0	1	6000000	1000000	exercice:2016 statut:prevision
-p173-t545	*	*			depense-fiscale:050201 edition:2017 grandeur:cout unite:euro
+p173-t545	*	*			depense-fiscale:050201 edition:2017 grandeur:cout publication:plf unite:euro
 p173-t545	0	0	53000000	1000000	exercice:2015 statut:realisation
 p173-t545	0	1	55000000	1000000	exercice:2016 statut:prevision
 p173-t545	0	2	58000000	1000000	exercice:2017 statut:prevision
-p173-t657	0	0	42000000	1000000	depense-fiscale:050202 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p174-t155	*	*			depense-fiscale:050203 edition:2017 grandeur:cout unite:euro
+p173-t657	0	0	42000000	1000000	depense-fiscale:050202 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p174-t155	*	*			depense-fiscale:050203 edition:2017 grandeur:cout publication:plf unite:euro
 p174-t155	0	0	1000000	1000000	exercice:2015 statut:realisation
 p174-t155	0	1	1000000	1000000	exercice:2016 statut:prevision
 p174-t155	0	2	1000000	1000000	exercice:2017 statut:prevision
-p174-t274	0	0	59000000	1000000	depense-fiscale:050204 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p175-t233	*	*			depense-fiscale:060102 edition:2017 grandeur:cout unite:euro
+p174-t274	0	0	59000000	1000000	depense-fiscale:050204 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p175-t233	*	*			depense-fiscale:060102 edition:2017 grandeur:cout publication:plf unite:euro
 p175-t233	0	0	153000000	1000000	exercice:2015 statut:realisation
 p175-t233	0	1	138000000	1000000	exercice:2016 statut:prevision
 p175-t233	0	2	139000000	1000000	exercice:2017 statut:prevision
-p175-t361	*	*			depense-fiscale:060103 edition:2017 grandeur:cout unite:euro
+p175-t361	*	*			depense-fiscale:060103 edition:2017 grandeur:cout publication:plf unite:euro
 p175-t361	0	0	3000000	1000000	exercice:2015 statut:realisation
 p175-t361	0	1	3000000	1000000	exercice:2016 statut:prevision
-p175-t482	*	*			depense-fiscale:060104 edition:2017 grandeur:cout unite:euro
+p175-t482	*	*			depense-fiscale:060104 edition:2017 grandeur:cout publication:plf unite:euro
 p175-t482	0	0	2000000	1000000	exercice:2015 statut:realisation
 p175-t482	0	1	2000000	1000000	exercice:2016 statut:prevision
 p175-t482	0	2	2000000	1000000	exercice:2017 statut:prevision
-p175-t602	*	*			depense-fiscale:060106 edition:2017 grandeur:cout unite:euro
+p175-t602	*	*			depense-fiscale:060106 edition:2017 grandeur:cout publication:plf unite:euro
 p175-t602	0	0	1000000	1000000	exercice:2015 statut:realisation
 p175-t602	0	1	1000000	1000000	exercice:2016 statut:prevision
-p176-t274	*	*			depense-fiscale:060108 edition:2017 grandeur:cout unite:euro
+p176-t274	*	*			depense-fiscale:060108 edition:2017 grandeur:cout publication:plf unite:euro
 p176-t274	0	0	8000000	1000000	exercice:2015 statut:realisation
 p176-t274	0	1	7000000	1000000	exercice:2016 statut:prevision
 p176-t274	0	2	7000000	1000000	exercice:2017 statut:prevision
-p176-t402	*	*			depense-fiscale:060201 edition:2017 grandeur:cout unite:euro
+p176-t402	*	*			depense-fiscale:060201 edition:2017 grandeur:cout publication:plf unite:euro
 p176-t402	0	0	6000000	1000000	exercice:2015 statut:realisation
 p176-t402	0	1	6000000	1000000	exercice:2016 statut:prevision
 p176-t402	0	2	6000000	1000000	exercice:2017 statut:prevision
-p176-t643	*	*			depense-fiscale:060203 edition:2017 grandeur:cout unite:euro
+p176-t643	*	*			depense-fiscale:060203 edition:2017 grandeur:cout publication:plf unite:euro
 p176-t643	0	0	9000000	1000000	exercice:2015 statut:realisation
 p176-t643	0	1	9000000	1000000	exercice:2016 statut:prevision
 p176-t643	0	2	9000000	1000000	exercice:2017 statut:prevision
-p177-t233	*	*			depense-fiscale:070101 edition:2017 grandeur:cout unite:euro
+p177-t233	*	*			depense-fiscale:070101 edition:2017 grandeur:cout publication:plf unite:euro
 p177-t233	0	0	1595000000	1000000	exercice:2015 statut:realisation
 p177-t233	0	1	1385000000	1000000	exercice:2016 statut:prevision
 p177-t233	0	2	1550000000	1000000	exercice:2017 statut:prevision
-p177-t361	*	*			depense-fiscale:070201 edition:2017 grandeur:cout unite:euro
+p177-t361	*	*			depense-fiscale:070201 edition:2017 grandeur:cout publication:plf unite:euro
 p177-t361	0	0	53000000	1000000	exercice:2015 statut:realisation
 p177-t361	0	1	54000000	1000000	exercice:2016 statut:prevision
 p177-t361	0	2	57000000	1000000	exercice:2017 statut:prevision
-p177-t480	*	*			depense-fiscale:070203 edition:2017 grandeur:cout unite:euro
+p177-t480	*	*			depense-fiscale:070203 edition:2017 grandeur:cout publication:plf unite:euro
 p177-t480	0	0	36000000	1000000	exercice:2015 statut:realisation
 p177-t480	0	1	38000000	1000000	exercice:2016 statut:prevision
 p177-t480	0	2	39000000	1000000	exercice:2017 statut:prevision
-p178-t233	*	*			depense-fiscale:090101 edition:2017 grandeur:cout unite:euro
+p178-t233	*	*			depense-fiscale:090101 edition:2017 grandeur:cout publication:plf unite:euro
 p178-t233	0	0	1000000	1000000	exercice:2015 statut:realisation
 p178-t233	0	1	1000000	1000000	exercice:2016 statut:prevision
 p178-t233	0	2	1000000	1000000	exercice:2017 statut:prevision
-p178-t346	*	*			depense-fiscale:090104 edition:2017 grandeur:cout unite:euro
+p178-t346	*	*			depense-fiscale:090104 edition:2017 grandeur:cout publication:plf unite:euro
 p178-t346	0	0	6000000	1000000	exercice:2015 statut:realisation
 p178-t346	0	1	7000000	1000000	exercice:2016 statut:prevision
 p178-t346	0	2	7000000	1000000	exercice:2017 statut:prevision
-p178-t465	0	0	1000000	1000000	depense-fiscale:090105 edition:2017 exercice:2015 grandeur:cout statut:realisation unite:euro
-p178-t578	*	*			depense-fiscale:090106 edition:2017 grandeur:cout unite:euro
+p178-t465	0	0	1000000	1000000	depense-fiscale:090105 edition:2017 exercice:2015 grandeur:cout publication:plf statut:realisation unite:euro
+p178-t578	*	*			depense-fiscale:090106 edition:2017 grandeur:cout publication:plf unite:euro
 p178-t578	0	0	1000000	1000000	exercice:2015 statut:realisation
 p178-t578	0	1	1000000	1000000	exercice:2016 statut:prevision
-p179-t155	*	*			depense-fiscale:090107 edition:2017 grandeur:cout unite:euro
+p179-t155	*	*			depense-fiscale:090107 edition:2017 grandeur:cout publication:plf unite:euro
 p179-t155	0	0	2000000	1000000	exercice:2015 statut:realisation
 p179-t155	0	1	2000000	1000000	exercice:2016 statut:prevision
-p179-t282	*	*			depense-fiscale:090108 edition:2017 grandeur:cout unite:euro
+p179-t282	*	*			depense-fiscale:090108 edition:2017 grandeur:cout publication:plf unite:euro
 p179-t282	0	0	16000000	1000000	exercice:2015 statut:realisation
 p179-t282	0	1	13000000	1000000	exercice:2016 statut:prevision
 p179-t282	0	2	13000000	1000000	exercice:2017 statut:prevision
-p179-t402	*	*			depense-fiscale:090109 edition:2017 grandeur:cout unite:euro
+p179-t402	*	*			depense-fiscale:090109 edition:2017 grandeur:cout publication:plf unite:euro
 p179-t402	0	0	7000000	1000000	exercice:2015 statut:realisation
 p179-t402	0	1	10000000	1000000	exercice:2016 statut:prevision
-p179-t545	*	*			depense-fiscale:090201 edition:2017 grandeur:cout unite:euro
+p179-t545	*	*			depense-fiscale:090201 edition:2017 grandeur:cout publication:plf unite:euro
 p179-t545	0	0	3000000	1000000	exercice:2015 statut:realisation
 p179-t545	0	1	3000000	1000000	exercice:2016 statut:prevision
 p179-t545	0	2	3000000	1000000	exercice:2017 statut:prevision
