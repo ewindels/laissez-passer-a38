@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p133-t154	*	*			edition:2007 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
+p133-t154	0	2	43		exercice:2005 publication:plr statut:realisation
+p133-t154	0	3	42		exercice:2006 publication:plr statut:realisation
+p133-t154	0	4	45		exercice:2007 publication:plf statut:prevision
+p133-t154	0	5	45		exercice:2007 publication:plr statut:prevision
+p133-t154	0	6	42		exercice:2007 publication:plr statut:realisation
+p133-t154	0	7	50		exercice:2010 publication:plf statut:objectif

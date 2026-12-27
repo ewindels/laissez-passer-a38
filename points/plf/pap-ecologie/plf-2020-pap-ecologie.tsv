@@ -1484,6 +1484,20 @@ p298-t232	5	3	826510608
 p298-t232	5	4	47671569		
 p298-t232	5	5	779017543		
 p298-t232	5	6	826689112		
+p357-t363	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p357-t363	0	2	110.9		edition:2020 exercice:2017 statut:realisation
+p357-t363	0	3	111.8		edition:2020 exercice:2018 statut:realisation
+p357-t363	0	4	109		edition:2019 exercice:2019 statut:prevision
+p357-t363	0	5	112		edition:2020 exercice:2019 statut:prevision
+p357-t363	0	6	95		edition:2020 exercice:2020 statut:prevision
+p357-t363	0	7	95		edition:2020 exercice:2020 statut:objectif
+p361-t734	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p361-t734	0	2	82.9		edition:2020 exercice:2017 statut:realisation
+p361-t734	0	3	78.4		edition:2020 exercice:2018 statut:realisation
+p361-t734	0	4	95		edition:2019 exercice:2019 statut:prevision
+p361-t734	0	5	86		edition:2020 exercice:2019 statut:prevision
+p361-t734	0	6	93		edition:2020 exercice:2020 statut:prevision
+p361-t734	0	7	93		edition:2020 exercice:2020 statut:objectif
 p363-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p363-t262	*	1			titre:t3
 p363-t262	*	2			titre:t6

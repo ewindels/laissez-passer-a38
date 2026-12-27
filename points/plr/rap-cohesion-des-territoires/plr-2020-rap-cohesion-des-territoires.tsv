@@ -1,0 +1,34 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p016-t444	*	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen unite:pourcentage
+p016-t444	8	2	18.7		exercice:2018 publication:plr statut:realisation
+p016-t444	8	3	18.2		exercice:2019 publication:plr statut:realisation
+p016-t444	8	4	18.7		exercice:2020 publication:plf statut:prevision
+p016-t444	8	5	18.9		exercice:2020 publication:plr statut:prevision
+p016-t444	8	7	18.7		exercice:2020 publication:plf statut:objectif
+p065-t286	*	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 unite:pourcentage
+p065-t286	8	2	18.7		exercice:2018 publication:plr statut:realisation
+p065-t286	8	3	18.2		exercice:2019 publication:plr statut:realisation
+p065-t286	8	4	18.7		exercice:2020 publication:plf statut:prevision
+p065-t286	8	5	18.9		exercice:2020 publication:plr statut:prevision
+p065-t286	8	7	18.7		exercice:2020 publication:plf statut:objectif
+p090-t238	*	*			edition:2020 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 unite:pourcentage
+p090-t238	*	2			exercice:2018 publication:plr statut:realisation
+p090-t238	*	3			exercice:2019 publication:plr statut:realisation
+p090-t238	*	4			exercice:2020 publication:plf statut:prevision
+p090-t238	*	5			exercice:2020 publication:plr statut:prevision
+p090-t238	*	6			exercice:2020 publication:plr statut:realisation
+p090-t238	*	7			exercice:2020 publication:plf statut:objectif
+p090-t238	0	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p090-t238	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p090-t238	0	2	14.06		
+p090-t238	0	3	14.2		
+p090-t238	0	4	15.76		
+p090-t238	0	5	15.17		
+p090-t238	0	6	14.2		
+p090-t238	0	7	15.74		
+p090-t238	1	2	17.06		
+p090-t238	1	3	17.4		
+p090-t238	1	4	19.33		
+p090-t238	1	5	18.67		
+p090-t238	1	6	17.56		
+p090-t238	1	7	19.93		

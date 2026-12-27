@@ -1,0 +1,20 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p031-t289	*	*			mission:enseignement-scolaire programme:p140 publication:plf unite:pourcentage
+p031-t289	*	2			edition:2014 exercice:2011 statut:realisation
+p031-t289	*	4			edition:2013 exercice:2013 statut:prevision
+p031-t289	*	5			edition:2014 exercice:2013 statut:prevision
+p031-t289	*	6			edition:2014 exercice:2014 statut:prevision
+p031-t289	*	7			edition:2014 exercice:2015 statut:objectif
+p031-t289	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-total
+p031-t289	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-total
+p031-t289	0	2	78.7		
+p031-t289	0	4	80.5		
+p031-t289	0	5	78		
+p031-t289	0	6	80		
+p031-t289	0	7	82		
+p031-t289	4	2	70.8		
+p031-t289	4	3	67.7		edition:2014 exercice:2012 statut:realisation
+p031-t289	4	4	74		
+p031-t289	4	5	69		
+p031-t289	4	6	71		
+p031-t289	4	7	76		

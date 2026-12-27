@@ -1,0 +1,26 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p113-t543	*	*			mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p113-t543	*	2			edition:2010 exercice:2007 statut:realisation
+p113-t543	*	3			edition:2010 exercice:2008 statut:realisation
+p113-t543	*	5			comparateur:inferieur edition:2010 exercice:2009 statut:prevision
+p113-t543	*	6			comparateur:inferieur edition:2010 exercice:2010 statut:prevision
+p113-t543	*	7			comparateur:inferieur edition:2010 exercice:2012 statut:objectif
+p113-t543	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p113-t543	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p113-t543	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p113-t543	0	2	4620		
+p113-t543	0	3	4275		
+p113-t543	0	5	3915		
+p113-t543	0	6	3580		
+p113-t543	0	7	3000		
+p113-t543	1	2	218		
+p113-t543	1	3	168		
+p113-t543	1	5	165		
+p113-t543	1	6	160		
+p113-t543	1	7	150		
+p113-t543	2	2	4838		
+p113-t543	2	3	4443		
+p113-t543	2	4	4080		comparateur:inferieur edition:2009 exercice:2009 statut:prevision
+p113-t543	2	5	4080		
+p113-t543	2	6	3740		
+p113-t543	2	7	3150		

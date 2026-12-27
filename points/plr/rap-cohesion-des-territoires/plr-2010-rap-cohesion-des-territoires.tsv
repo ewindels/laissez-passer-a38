@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p107-t586	*	*			edition:2010 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
+p107-t586	0	2	42		exercice:2008 publication:plr statut:realisation
+p107-t586	0	3	40		exercice:2009 publication:plr statut:realisation
+p107-t586	0	4	48		exercice:2010 publication:plf statut:prevision
+p107-t586	0	5	44		exercice:2010 publication:plr statut:prevision
+p107-t586	0	6	39		exercice:2010 publication:plr statut:realisation
+p107-t586	0	7	50		exercice:2011 publication:plf statut:objectif

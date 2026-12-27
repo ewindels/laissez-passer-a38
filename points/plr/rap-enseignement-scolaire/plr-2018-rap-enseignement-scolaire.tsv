@@ -1,0 +1,28 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p030-t332	*	*			edition:2018 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 unite:pourcentage
+p030-t332	*	3			exercice:2017 publication:plr statut:realisation
+p030-t332	*	7			exercice:2020 publication:plf statut:objectif
+p030-t332	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p030-t332	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p030-t332	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p030-t332	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p030-t332	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p030-t332	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p030-t332	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p030-t332	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p030-t332	0	3	79.1		
+p030-t332	0	7	89		
+p030-t332	1	3	60.1		
+p030-t332	1	7	80		
+p030-t332	2	3	68.1		
+p030-t332	2	7	85		
+p030-t332	3	3	82.1		
+p030-t332	3	7	90		
+p030-t332	4	3	77.3		
+p030-t332	4	7	89		
+p030-t332	5	3	58.5		
+p030-t332	5	7	80		
+p030-t332	6	3	65.9		
+p030-t332	6	7	85		
+p030-t332	7	3	80.4		
+p030-t332	7	7	90		

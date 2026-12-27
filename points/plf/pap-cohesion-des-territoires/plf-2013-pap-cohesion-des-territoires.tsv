@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p078-t659	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-logement-et-ville point-de-vue:contribuable programme:p135 publication:plf unite:pourcentage
+p078-t659	0	2	36		edition:2013 exercice:2010 statut:realisation
+p078-t659	0	3	30		edition:2013 exercice:2011 statut:realisation
+p078-t659	0	4	12		edition:2012 exercice:2012 statut:prevision
+p078-t659	0	5	33		edition:2013 exercice:2012 statut:prevision
+p078-t659	0	6	33		edition:2013 exercice:2013 statut:prevision
+p078-t659	0	7	33		edition:2013 exercice:2015 statut:objectif

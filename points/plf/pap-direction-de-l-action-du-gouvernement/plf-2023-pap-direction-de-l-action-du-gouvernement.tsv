@@ -461,6 +461,10 @@ p044-t258	8	3	810564737
 p044-t258	8	4	278270124		
 p044-t258	8	5	519658431		
 p044-t258	8	6	797928555		
+p111-t175	*	*			edition:2023 indicateur:delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels mission:direction-de-l-action-du-gouvernement point-de-vue:usager programme:p308 publication:plf statut:objectif unite:jour
+p111-t175	9	5	10		exercice:2023
+p111-t175	9	6	10		exercice:2024
+p111-t175	9	7	10		exercice:2025
 p127-t253	*	*			budget:budget-general grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
 p127-t253	*	2			titre:t2
 p127-t253	*	3			titre:t3

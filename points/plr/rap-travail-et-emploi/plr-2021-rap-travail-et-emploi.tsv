@@ -1,0 +1,18 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p103-t640	*	*			edition:2021 mission:travail-et-emploi point-de-vue:citoyen programme:p103
+p103-t640	*	2			exercice:2019 publication:plr statut:realisation
+p103-t640	*	3			exercice:2020 publication:plr statut:realisation
+p103-t640	*	4			exercice:2021 publication:plf statut:prevision
+p103-t640	*	6			exercice:2021 publication:plr statut:realisation
+p103-t640	0	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre unite:nombre
+p103-t640	1	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 unite:pourcentage
+p103-t640	0	2	369000		
+p103-t640	0	3	526400		
+p103-t640	0	4	352700		
+p103-t640	0	6	731700		
+p103-t640	0	7	388900		exercice:2023 publication:plf statut:objectif
+p103-t640	1	2	59.9		
+p103-t640	1	3	57.4		
+p103-t640	1	4	61		
+p103-t640	1	5	61		exercice:2021 publication:plr statut:prevision
+p103-t640	1	6	48.6		

@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p033-t331	*	*			edition:2007 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante programme:p204 publication:plf unite:pourcentage
+p033-t331	0	2	26.1		exercice:2004 statut:realisation
+p033-t331	0	3	28		exercice:2005 statut:prevision
+p033-t331	0	5	27		exercice:2006 statut:prevision
+p033-t331	0	6	25		exercice:2007 statut:prevision
+p033-t331	0	7	24.3		exercice:2008 statut:objectif

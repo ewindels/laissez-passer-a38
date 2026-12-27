@@ -42,3 +42,5 @@ valeurs:
     nom: Parcelle
   vehicule:
     nom: Véhicule
+  gramme-de-co2-par-kilometre:
+    nom: Gramme de CO2 par kilomètre

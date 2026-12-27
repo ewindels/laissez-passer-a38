@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p061-t527	*	*			edition:2007 indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:transports programme:p207 publication:plf unite:nombre
+p061-t527	0	1	5753		exercice:2004 statut:realisation
+p061-t527	0	2	5521		comparateur:inferieur exercice:2005 statut:prevision
+p061-t527	0	3	5543		exercice:2005 statut:realisation
+p061-t527	0	4	5265		comparateur:inferieur exercice:2006 statut:prevision
+p061-t527	0	5	5002		comparateur:inferieur exercice:2007 statut:prevision
+p061-t527	0	6	4250		comparateur:inferieur exercice:2010 statut:objectif

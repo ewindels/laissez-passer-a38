@@ -374,6 +374,33 @@ p030-t250	122	2	77756863491
 p030-t250	122	5	77791319907		
 p030-t250	123	2	82470687404		
 p030-t250	123	5	82317076350		
+p048-t680	*	*			edition:2023 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p048-t680	*	2			exercice:2020 statut:realisation
+p048-t680	*	5			exercice:2023 statut:objectif
+p048-t680	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p048-t680	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p048-t680	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p048-t680	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p048-t680	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p048-t680	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p048-t680	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p048-t680	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p048-t680	0	2	71.3		
+p048-t680	0	5	89		
+p048-t680	1	2	52.1		
+p048-t680	1	5	80		
+p048-t680	2	2	54.9		
+p048-t680	2	5	85		
+p048-t680	3	2	75.5		
+p048-t680	3	5	90		
+p048-t680	4	2	69		
+p048-t680	4	5	89		
+p048-t680	5	2	51.3		
+p048-t680	5	5	80		
+p048-t680	6	2	52.4		
+p048-t680	6	5	85		
+p048-t680	7	2	73.1		
+p048-t680	7	5	90		
 p057-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p057-t263	*	2			titre:t2
 p057-t263	*	3			titre:t3

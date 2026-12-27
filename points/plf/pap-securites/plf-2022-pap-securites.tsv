@@ -1418,6 +1418,15 @@ p110-t286	15	3	9947261243
 p110-t286	15	4	7815196786		
 p110-t286	15	5	1505938737		
 p110-t286	15	6	9321135523		
+p141-t473	*	*			edition:2022 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p141-t473	*	2			exercice:2019
+p141-t473	*	3			exercice:2020
+p141-t473	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p141-t473	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p141-t473	0	2	3244		
+p141-t473	0	3	2541		
+p141-t473	3	2	162		
+p141-t473	3	3	165		
 p146-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:securites programme:p207 unite:euro
 p146-t262	*	1			titre:t3
 p146-t262	*	2			titre:t5

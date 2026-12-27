@@ -24,6 +24,13 @@ p013-t243	3	1	122000000
 p013-t243	3	2	306000000		
 p013-t243	3	4	122000000		
 p013-t243	3	5	306000000		
+p017-t540	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
+p017-t540	0	2	110.4		edition:2019 exercice:2016 statut:realisation
+p017-t540	0	3	110.9		edition:2019 exercice:2017 statut:realisation
+p017-t540	0	4	105		edition:2018 exercice:2018 statut:prevision
+p017-t540	0	5	112		edition:2019 exercice:2018 statut:prevision
+p017-t540	0	6	109		edition:2019 exercice:2019 statut:prevision
+p017-t540	0	7	95		edition:2019 exercice:2020 statut:objectif
 p018-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:t6 unite:euro
 p018-t260	0	1	264000000		action:p791-01
 p018-t260	1	1	264000000		

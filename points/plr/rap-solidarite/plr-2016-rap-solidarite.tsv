@@ -1,0 +1,13 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p032-t582	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 unite:pourcentage
+p032-t582	0	4	3		edition:2016 exercice:2016 publication:plf statut:prevision
+p032-t582	0	5	3		edition:2017 exercice:2016 publication:plf statut:prevision
+p032-t582	0	6	3.8		edition:2016 exercice:2016 publication:plr statut:realisation
+p032-t582	0	7	3.5		edition:2016 exercice:2017 publication:plf statut:objectif
+p079-t575	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+p079-t575	2	2	1.6		edition:2016 exercice:2014 publication:plr statut:realisation
+p079-t575	2	3	2.1		edition:2016 exercice:2015 publication:plr statut:realisation
+p079-t575	2	4	1.1		edition:2016 exercice:2016 publication:plf statut:prevision
+p079-t575	2	5	1.5		edition:2017 exercice:2016 publication:plf statut:prevision
+p079-t575	2	6	1.7		edition:2016 exercice:2016 publication:plr statut:realisation
+p079-t575	2	7	1		edition:2016 exercice:2017 publication:plf statut:objectif

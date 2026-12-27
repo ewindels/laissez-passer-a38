@@ -1491,6 +1491,20 @@ p286-t286	7	3	1032703466
 p286-t286	7	4	49412485		
 p286-t286	7	5	943229192		
 p286-t286	7	6	992641677		
+p345-t364	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p345-t364	0	2	111.7		edition:2021 exercice:2018 statut:realisation
+p345-t364	0	3	111.5		edition:2021 exercice:2019 statut:realisation
+p345-t364	0	4	95		edition:2020 exercice:2020 statut:prevision
+p345-t364	0	5	95		edition:2021 exercice:2020 statut:prevision
+p345-t364	0	6	95		edition:2021 exercice:2021 statut:prevision
+p345-t364	0	7	95		edition:2021 exercice:2023 statut:objectif
+p349-t652	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p349-t652	0	2	78.4		edition:2021 exercice:2018 statut:realisation
+p349-t652	0	3	79.5		edition:2021 exercice:2019 statut:realisation
+p349-t652	0	4	93		edition:2020 exercice:2020 statut:prevision
+p349-t652	0	5	87		edition:2021 exercice:2020 statut:prevision
+p349-t652	0	6	88		edition:2021 exercice:2021 statut:prevision
+p349-t652	0	7	88		edition:2021 exercice:2023 statut:objectif
 p351-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p351-t262	*	1			titre:t3
 p351-t262	*	2			titre:t6

@@ -143,6 +143,14 @@ p013-t249	16	1	0		etape:lfi exercice:2020 grandeur:ae
 p013-t249	16	2	36358840249		etape:plf exercice:2021 grandeur:ae
 p013-t249	16	4	0		etape:lfi exercice:2020 grandeur:cp
 p013-t249	16	5	21991951290		etape:plf exercice:2021 grandeur:cp
+p020-t158	0	6	80000		edition:2021 exercice:2021 indicateur:nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf statut:prevision unite:nombre
+p022-t620	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf
+p022-t620	0	2	111.7		edition:2021 exercice:2018 statut:realisation
+p022-t620	0	3	111.5		edition:2021 exercice:2019 statut:realisation
+p022-t620	0	4	95		edition:2020 exercice:2020 statut:prevision
+p022-t620	0	5	95		edition:2021 exercice:2020 statut:prevision
+p022-t620	0	6	95		edition:2021 exercice:2021 statut:prevision
+p022-t620	0	7	95		edition:2021 exercice:2023 statut:objectif
 p024-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:plan-de-relance programme:p362 unite:euro
 p024-t262	*	1			titre:t3
 p024-t262	*	2			titre:t5
@@ -494,6 +502,13 @@ p059-t286	6	3	6003599491
 p059-t286	6	4	0		
 p059-t286	6	5	3995677751		
 p059-t286	6	6	3995677751		
+p086-t342	*	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre mission:plan-de-relance point-de-vue:citoyen programme:p364 publication:plf unite:nombre
+p086-t342	0	2	294925		edition:2021 exercice:2018 statut:realisation
+p086-t342	0	3	368000		edition:2021 exercice:2019 statut:realisation
+p086-t342	0	4	325000		edition:2020 exercice:2020 statut:prevision
+p086-t342	0	5	335900		edition:2021 exercice:2020 statut:prevision
+p086-t342	0	6	352700		edition:2021 exercice:2021 statut:prevision
+p086-t342	0	7	388900		edition:2021 exercice:2023 statut:objectif
 p088-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:plan-de-relance programme:p364 unite:euro
 p088-t262	*	1			titre:t2
 p088-t262	*	2			titre:t3

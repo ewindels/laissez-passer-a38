@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p113-t327	*	*			edition:2010 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
+p113-t327	0	2	40		exercice:2007 statut:realisation
+p113-t327	0	3	40		exercice:2008 statut:realisation
+p113-t327	0	5	40		exercice:2009 statut:prevision
+p113-t327	0	6	40		exercice:2010 statut:prevision
+p113-t327	0	7	40		exercice:2011 statut:objectif

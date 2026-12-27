@@ -308,6 +308,42 @@ p029-t249	32	1	72790413473		etape:lfi exercice:2019 grandeur:ae
 p029-t249	32	2	74171520636		etape:plf exercice:2020 grandeur:ae
 p029-t249	32	4	72759794481		etape:lfi exercice:2019 grandeur:cp
 p029-t249	32	5	74033991862		etape:plf exercice:2020 grandeur:cp
+p045-t222	*	*			edition:2020 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p045-t222	*	2			exercice:2017 statut:realisation
+p045-t222	*	6			exercice:2020 statut:prevision
+p045-t222	*	7			exercice:2020 statut:objectif
+p045-t222	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p045-t222	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p045-t222	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p045-t222	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p045-t222	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p045-t222	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p045-t222	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p045-t222	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p045-t222	0	2	79.1		
+p045-t222	0	6	85		
+p045-t222	0	7	89		
+p045-t222	1	2	60.1		
+p045-t222	1	6	75		
+p045-t222	1	7	80		
+p045-t222	2	2	68.1		
+p045-t222	2	6	80		
+p045-t222	2	7	85		
+p045-t222	3	2	82.1		
+p045-t222	3	6	87		
+p045-t222	3	7	90		
+p045-t222	4	2	77.3		
+p045-t222	4	6	84		
+p045-t222	4	7	89		
+p045-t222	5	2	58.5		
+p045-t222	5	6	74		
+p045-t222	5	7	80		
+p045-t222	6	2	65.9		
+p045-t222	6	6	78		
+p045-t222	6	7	85		
+p045-t222	7	2	80.4		
+p045-t222	7	6	86		
+p045-t222	7	7	90		
 p053-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p053-t262	*	1			titre:t2
 p053-t262	*	2			titre:t3

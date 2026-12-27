@@ -1,0 +1,5 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p023-t178	*	*			edition:2023 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plr unite:pourcentage
+p023-t178	0	2	25.3		exercice:2021 statut:realisation
+p023-t178	0	3	24.5		exercice:2022 statut:realisation
+p023-t178	0	4	21		exercice:2023 statut:objectif

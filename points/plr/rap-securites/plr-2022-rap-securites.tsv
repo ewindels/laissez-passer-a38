@@ -1,0 +1,13 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p171-t315	*	*			edition:2022 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p171-t315	*	2			exercice:2020
+p171-t315	*	3			exercice:2021
+p171-t315	*	5			exercice:2022
+p171-t315	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p171-t315	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p171-t315	0	2	2541		
+p171-t315	0	3	2944		
+p171-t315	0	5	3260		
+p171-t315	3	2	165		
+p171-t315	3	3	183		
+p171-t315	3	5	170		

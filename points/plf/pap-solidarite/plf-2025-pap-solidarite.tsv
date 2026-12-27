@@ -1,4 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p011-t209	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen publication:plf unite:pourcentage
+p011-t209	2	2	22		edition:2025 exercice:2022 statut:realisation
+p011-t209	2	3	20		edition:2025 exercice:2023 statut:realisation
+p011-t209	2	4	21.9		edition:2024 exercice:2024 statut:objectif
+p011-t209	2	5	21.7		edition:2025 exercice:2025 statut:objectif
+p011-t209	2	6	21.7		edition:2025 exercice:2026 statut:objectif
+p011-t209	2	7	21.7		edition:2025 exercice:2027 statut:objectif
 p012-t239	*	*			budget:budget-general mission:solidarite-insertion-et-egalite-des-chances unite:euro
 p012-t239	*	2			grandeur:ae
 p012-t239	*	5			grandeur:cp
@@ -156,6 +163,13 @@ p012-t239	64	2	30379215216
 p012-t239	64	5	30477105347		
 p012-t239	65	2	30377240010		
 p012-t239	65	5	30373601344		
+p025-t281	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p025-t281	0	2	5.8		edition:2025 exercice:2022 statut:realisation
+p025-t281	0	3	6.6		edition:2025 exercice:2023 statut:realisation
+p025-t281	0	4	6.8		edition:2024 exercice:2024 statut:objectif
+p025-t281	0	5	6.8		edition:2025 exercice:2025 statut:objectif
+p025-t281	0	6	6.9		edition:2025 exercice:2026 statut:objectif
+p025-t281	0	7	7		edition:2025 exercice:2027 statut:objectif
 p028-t252	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
 p028-t252	*	2			titre:t2
 p028-t252	*	3			titre:t3
@@ -454,6 +468,20 @@ p033-t254	11	3	14261751831
 p033-t254	11	4	3400000		
 p033-t254	11	5	14259513165		
 p033-t254	11	6	14262913165		
+p063-t670	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plf
+p063-t670	0	2	2.1		edition:2025 exercice:2022 statut:realisation
+p063-t670	0	3	2.1		edition:2025 exercice:2023 statut:realisation
+p063-t670	0	4	1.5		edition:2024 exercice:2024 statut:objectif
+p063-t670	0	5	2		edition:2025 exercice:2025 statut:objectif
+p063-t670	0	6	2		edition:2025 exercice:2026 statut:objectif
+p063-t670	0	7	2		edition:2025 exercice:2027 statut:objectif
+p068-t486	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p157 publication:plf unite:pourcentage
+p068-t486	2	2	22		edition:2025 exercice:2022 statut:realisation
+p068-t486	2	3	20		edition:2025 exercice:2023 statut:realisation
+p068-t486	2	4	21.9		edition:2024 exercice:2024 statut:objectif
+p068-t486	2	5	21.7		edition:2025 exercice:2025 statut:objectif
+p068-t486	2	6	21.7		edition:2025 exercice:2026 statut:objectif
+p068-t486	2	7	21.7		edition:2025 exercice:2027 statut:objectif
 p070-t266	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
 p070-t266	*	2			titre:t3
 p070-t266	*	3			titre:t6

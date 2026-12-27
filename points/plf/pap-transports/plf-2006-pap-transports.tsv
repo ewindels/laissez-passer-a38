@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p047-t355	*	*			edition:2006 indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine mission:transports programme:p207 publication:plf unite:nombre
+p047-t355	0	1	6058		exercice:2003 statut:realisation
+p047-t355	0	2	5		exercice:2004 statut:prevision
+p047-t355	0	3	5530		exercice:2004 statut:realisation
+p047-t355	0	4	5250		exercice:2005 statut:prevision
+p047-t355	0	5	5225		exercice:2006 statut:prevision
+p047-t355	0	6	4255		exercice:2010 statut:objectif

@@ -371,6 +371,84 @@ p022-t239	122	2	88653729681
 p022-t239	122	5	88642000013		
 p022-t239	123	2	89623156280		
 p022-t239	123	5	89643976423		
+p034-t191	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p034-t191	*	2			edition:2026 exercice:2023 statut:realisation
+p034-t191	*	3			edition:2026 exercice:2024 statut:realisation
+p034-t191	*	4			edition:2025 exercice:2025 statut:objectif
+p034-t191	*	5			edition:2026 exercice:2026 statut:objectif
+p034-t191	*	6			edition:2026 exercice:2027 statut:objectif
+p034-t191	*	7			edition:2026 exercice:2028 statut:objectif
+p034-t191	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-public
+p034-t191	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep-plus
+p034-t191	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep
+p034-t191	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-hors-rep-et-rep
+p034-t191	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-public
+p034-t191	9	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep-plus
+p034-t191	10	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep
+p034-t191	11	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-hors-rep-et-rep
+p034-t191	0	2	80.5		
+p034-t191	0	3	80.6		
+p034-t191	0	4	87		
+p034-t191	0	5	88		
+p034-t191	0	6	89		
+p034-t191	0	7	90		
+p034-t191	3	2	65.4		
+p034-t191	3	3	65.7		
+p034-t191	4	2	71.2		
+p034-t191	4	3	71.7		
+p034-t191	5	2	83.5		
+p034-t191	5	3	83.5		
+p034-t191	6	2	65.9		
+p034-t191	6	3	66.7		
+p034-t191	6	4	70		
+p034-t191	6	5	72		
+p034-t191	6	6	74		
+p034-t191	6	7	76		
+p034-t191	9	2	46.7		
+p034-t191	9	3	47.8		
+p034-t191	10	2	53.4		
+p034-t191	10	3	54.8		
+p034-t191	11	2	69.9		
+p034-t191	11	3	70.5		
+p035-t556	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p035-t556	*	2			edition:2026 exercice:2023 statut:realisation
+p035-t556	*	3			edition:2026 exercice:2024 statut:realisation
+p035-t556	*	4			edition:2025 exercice:2025 statut:objectif
+p035-t556	*	5			edition:2026 exercice:2026 statut:objectif
+p035-t556	*	6			edition:2026 exercice:2027 statut:objectif
+p035-t556	*	7			edition:2026 exercice:2028 statut:objectif
+p035-t556	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-public
+p035-t556	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep-plus
+p035-t556	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep
+p035-t556	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-hors-rep-et-rep
+p035-t556	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-public
+p035-t556	9	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep-plus
+p035-t556	10	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep
+p035-t556	11	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-hors-rep-et-rep
+p035-t556	0	2	54.6		
+p035-t556	0	3	55.4		
+p035-t556	0	4	60		
+p035-t556	0	5	62		
+p035-t556	0	6	64		
+p035-t556	0	7	66		
+p035-t556	3	2	37.7		
+p035-t556	3	3	37.9		
+p035-t556	4	2	44.9		
+p035-t556	4	3	45.4		
+p035-t556	5	2	57.6		
+p035-t556	5	3	58.5		
+p035-t556	6	2	57.2		
+p035-t556	6	3	58.3		
+p035-t556	6	4	61		
+p035-t556	6	5	63		
+p035-t556	6	6	65		
+p035-t556	6	7	67		
+p035-t556	9	2	36.7		
+p035-t556	9	3	37.8		
+p035-t556	10	2	43.8		
+p035-t556	10	3	44.8		
+p035-t556	11	2	61.1		
+p035-t556	11	3	62.3		
 p043-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p043-t267	*	2			titre:t2
 p043-t267	*	3			titre:t3
@@ -1223,6 +1301,48 @@ p156-t254	7	3	8074529556
 p156-t254	7	4	5631528394		
 p156-t254	7	5	2447231562		
 p156-t254	7	6	8078759956		
+p191-t191	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p191-t191	*	2			edition:2026 exercice:2023 statut:realisation
+p191-t191	*	3			edition:2026 exercice:2024 statut:realisation
+p191-t191	*	4			edition:2025 exercice:2025 statut:objectif
+p191-t191	*	5			edition:2026 exercice:2026 statut:objectif
+p191-t191	*	6			edition:2026 exercice:2027 statut:objectif
+p191-t191	*	7			edition:2026 exercice:2028 statut:objectif
+p191-t191	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-prive-sous-contrat
+p191-t191	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p191-t191	0	2	88.3		
+p191-t191	0	3	88.4		
+p191-t191	0	4	88.5		
+p191-t191	0	5	89		
+p191-t191	0	6	89.5		
+p191-t191	0	7	89.6		
+p191-t191	3	2	76.2		
+p191-t191	3	3	76.7		
+p191-t191	3	4	77		
+p191-t191	3	5	77.2		
+p191-t191	3	6	77.5		
+p191-t191	3	7	77.8		
+p192-t462	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p192-t462	*	2			edition:2026 exercice:2023 statut:realisation
+p192-t462	*	3			edition:2026 exercice:2024 statut:realisation
+p192-t462	*	4			edition:2025 exercice:2025 statut:objectif
+p192-t462	*	5			edition:2026 exercice:2026 statut:objectif
+p192-t462	*	6			edition:2026 exercice:2027 statut:objectif
+p192-t462	*	7			edition:2026 exercice:2028 statut:objectif
+p192-t462	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-prive-sous-contrat
+p192-t462	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p192-t462	0	2	67		
+p192-t462	0	3	68		
+p192-t462	0	4	67.5		
+p192-t462	0	5	68.5		
+p192-t462	0	6	69		
+p192-t462	0	7	70		
+p192-t462	3	2	67.2		
+p192-t462	3	3	68.1		
+p192-t462	3	4	68		
+p192-t462	3	5	69		
+p192-t462	3	6	70		
+p192-t462	3	7	71		
 p206-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
 p206-t267	*	2			titre:t2
 p206-t267	*	3			titre:t3

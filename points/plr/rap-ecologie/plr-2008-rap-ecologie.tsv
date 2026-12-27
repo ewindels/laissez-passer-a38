@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p062-t262	*	*			edition:2008 indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 unite:nombre
+p062-t262	0	2	4942		exercice:2006 publication:plr statut:realisation
+p062-t262	0	3	4838		exercice:2007 publication:plr statut:realisation
+p062-t262	0	4	4400		comparateur:inferieur exercice:2008 publication:plf statut:prevision
+p062-t262	0	5	4400		comparateur:inferieur exercice:2008 publication:plr statut:prevision
+p062-t262	0	6	4444		exercice:2008 publication:plr statut:realisation
+p062-t262	0	7	4250		comparateur:inferieur exercice:2010 publication:plf statut:objectif

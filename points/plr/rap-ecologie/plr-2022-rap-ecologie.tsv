@@ -1,0 +1,13 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p422-t335	*	*			edition:2022 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plr
+p422-t335	0	2	120.5		exercice:2020 statut:realisation
+p422-t335	0	3	108.6		exercice:2021 statut:realisation
+p422-t335	0	4	115		exercice:2022 statut:objectif
+p422-t335	0	5	102.7		exercice:2022 statut:realisation
+p422-t335	0	6	115		exercice:2023 statut:objectif
+p426-t699	*	*			edition:2022 indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plr unite:pourcentage
+p426-t699	0	2	81.3		exercice:2020 statut:realisation
+p426-t699	0	3	81.5		exercice:2021 statut:realisation
+p426-t699	0	4	87.5		exercice:2022 statut:objectif
+p426-t699	0	5	76.3		exercice:2022 statut:realisation
+p426-t699	0	6	88		exercice:2023 statut:objectif

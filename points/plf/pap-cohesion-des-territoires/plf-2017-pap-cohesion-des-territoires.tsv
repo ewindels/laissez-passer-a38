@@ -1,0 +1,36 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p052-t375	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p109 publication:plf unite:pourcentage
+p052-t375	0	2	18.8		edition:2017 exercice:2014 statut:realisation
+p052-t375	0	3	18.9		edition:2017 exercice:2015 statut:realisation
+p052-t375	0	4	19		edition:2016 exercice:2016 statut:prevision
+p052-t375	0	5	19		edition:2017 exercice:2016 statut:prevision
+p052-t375	0	6	19		edition:2017 exercice:2017 statut:prevision
+p052-t375	0	7	18.7		edition:2017 exercice:2017 statut:objectif
+p078-t182	*	*			mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p078-t182	*	2			edition:2017 exercice:2014 statut:realisation
+p078-t182	*	3			edition:2017 exercice:2015 statut:realisation
+p078-t182	*	4			edition:2016 exercice:2016 statut:prevision
+p078-t182	*	5			edition:2017 exercice:2016 statut:prevision
+p078-t182	*	6			edition:2017 exercice:2017 statut:prevision
+p078-t182	*	7			edition:2017 exercice:2017 statut:objectif
+p078-t182	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p078-t182	3	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p078-t182	1	2	13.2		
+p078-t182	1	3	13.2		
+p078-t182	1	4	14.4		
+p078-t182	1	5	13.8		
+p078-t182	1	6	14.56		
+p078-t182	1	7	15.1		
+p078-t182	3	2	16.3		
+p078-t182	3	3	16.35		
+p078-t182	3	4	17.9		
+p078-t182	3	5	17.2		
+p078-t182	3	6	18		
+p078-t182	3	7	18.7		
+p081-t171	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p081-t171	0	2	45		edition:2017 exercice:2014 statut:realisation
+p081-t171	0	3	37		edition:2017 exercice:2015 statut:realisation
+p081-t171	0	4	38		edition:2016 exercice:2016 statut:prevision
+p081-t171	0	5	45		edition:2017 exercice:2016 statut:prevision
+p081-t171	0	6	45		edition:2017 exercice:2017 statut:prevision
+p081-t171	0	7	38		edition:2017 exercice:2017 statut:objectif

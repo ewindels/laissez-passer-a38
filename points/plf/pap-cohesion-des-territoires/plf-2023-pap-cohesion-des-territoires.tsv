@@ -1,4 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p014-t226	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen publication:plf unite:pourcentage
+p014-t226	0	2	18.5		edition:2023 exercice:2020 statut:realisation
+p014-t226	0	3	20		edition:2023 exercice:2021 statut:realisation
+p014-t226	0	4	18.2		edition:2022 exercice:2022 statut:objectif
+p014-t226	0	5	19.9		edition:2023 exercice:2023 statut:objectif
+p014-t226	0	6	19.9		edition:2023 exercice:2024 statut:objectif
+p014-t226	0	7	19.9		edition:2023 exercice:2025 statut:objectif
 p016-t248	*	*			budget:budget-general mission:cohesion-des-territoires unite:euro
 p016-t248	*	2			grandeur:ae
 p016-t248	*	5			grandeur:cp
@@ -303,6 +310,13 @@ p034-t258	3	3	2755658231
 p034-t258	3	4	0		
 p034-t258	3	5	2780411675		
 p034-t258	3	6	2780411675		
+p051-t409	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 publication:plf unite:pourcentage
+p051-t409	0	2	18.5		edition:2023 exercice:2020 statut:realisation
+p051-t409	0	3	20		edition:2023 exercice:2021 statut:realisation
+p051-t409	0	4	18.2		edition:2022 exercice:2022 statut:objectif
+p051-t409	0	5	19.9		edition:2023 exercice:2023 statut:objectif
+p051-t409	0	6	19.9		edition:2023 exercice:2024 statut:objectif
+p051-t409	0	7	19.9		edition:2023 exercice:2025 statut:objectif
 p054-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
 p054-t263	0	2	13070000000		action:p109-01 etape:lfi exercice:2022
 p054-t263	1	2	13362000000		action:p109-01 etape:plf exercice:2023
@@ -344,6 +358,27 @@ p057-t258	2	3	13371300000
 p057-t258	2	4	0		
 p057-t258	2	5	13371300000		
 p057-t258	2	6	13371300000		
+p079-t220	*	*			mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p079-t220	*	2			edition:2023 exercice:2020 statut:realisation
+p079-t220	*	3			edition:2023 exercice:2021 statut:realisation
+p079-t220	*	4			edition:2022 exercice:2022 statut:objectif
+p079-t220	*	5			edition:2023 exercice:2023 statut:objectif
+p079-t220	*	6			edition:2023 exercice:2024 statut:objectif
+p079-t220	*	7			edition:2023 exercice:2025 statut:objectif
+p079-t220	0	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p079-t220	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p079-t220	0	2	14.2		
+p079-t220	0	3	15.03		
+p079-t220	0	4	16.46		
+p079-t220	0	5	15.68		
+p079-t220	0	6	16.29		
+p079-t220	0	7	16.69		
+p079-t220	1	2	17.56		
+p079-t220	1	3	17.73		
+p079-t220	1	4	19.96		
+p079-t220	1	5	19.37		
+p079-t220	1	6	20.07		
+p079-t220	1	7	20.77		
 p089-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
 p089-t263	*	2			titre:t3
 p089-t263	*	3			titre:t6

@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p017-t553	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
+p017-t553	0	2	111.2		edition:2018 exercice:2015 statut:realisation
+p017-t553	0	3	110.4		edition:2018 exercice:2016 statut:realisation
+p017-t553	0	4	106		edition:2017 exercice:2017 statut:prevision
+p017-t553	0	5	109		edition:2018 exercice:2017 statut:prevision
+p017-t553	0	6	105		edition:2018 exercice:2018 statut:prevision
+p017-t553	0	7	95		edition:2018 exercice:2020 statut:objectif

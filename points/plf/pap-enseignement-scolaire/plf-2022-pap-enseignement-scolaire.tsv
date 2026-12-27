@@ -318,6 +318,33 @@ p037-t249	32	1	76036709939		etape:lfi exercice:2021 grandeur:ae
 p037-t249	32	2	77761285458		etape:plf exercice:2022 grandeur:ae
 p037-t249	32	4	75904933210		etape:lfi exercice:2021 grandeur:cp
 p037-t249	32	5	77795741874		etape:plf exercice:2022 grandeur:cp
+p052-t691	*	*			edition:2022 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p052-t691	*	3			exercice:2020 statut:realisation
+p052-t691	*	7			exercice:2023 statut:objectif
+p052-t691	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p052-t691	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p052-t691	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p052-t691	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p052-t691	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p052-t691	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p052-t691	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p052-t691	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p052-t691	0	3	71.3		
+p052-t691	0	7	89		
+p052-t691	1	3	52.1		
+p052-t691	1	7	80		
+p052-t691	2	3	54.9		
+p052-t691	2	7	85		
+p052-t691	3	3	75.5		
+p052-t691	3	7	90		
+p052-t691	4	3	69		
+p052-t691	4	7	89		
+p052-t691	5	3	51.3		
+p052-t691	5	7	80		
+p052-t691	6	3	52.4		
+p052-t691	6	7	85		
+p052-t691	7	3	73.1		
+p052-t691	7	7	90		
 p061-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p061-t262	*	1			titre:t2
 p061-t262	*	2			titre:t3

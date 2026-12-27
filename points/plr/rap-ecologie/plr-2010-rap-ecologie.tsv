@@ -1,0 +1,26 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p115-t280	*	*			edition:2010 mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 unite:nombre
+p115-t280	*	2			exercice:2008 publication:plr statut:realisation
+p115-t280	*	3			exercice:2009 publication:plr statut:realisation
+p115-t280	*	4			comparateur:inferieur exercice:2010 publication:plf statut:prevision
+p115-t280	*	5			comparateur:inferieur exercice:2010 publication:plr statut:prevision
+p115-t280	*	7			comparateur:inferieur exercice:2012 publication:plf statut:objectif
+p115-t280	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p115-t280	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p115-t280	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p115-t280	0	2	4275		
+p115-t280	0	3	4273		
+p115-t280	0	4	3580		
+p115-t280	0	5	3790		
+p115-t280	0	6	3994		exercice:2010 publication:plr statut:realisation
+p115-t280	0	7	3000		
+p115-t280	1	2	168		
+p115-t280	1	3	170		
+p115-t280	1	4	160		
+p115-t280	1	5	160		
+p115-t280	1	7	150		
+p115-t280	2	2	4443		
+p115-t280	2	3	4443		
+p115-t280	2	4	3740		
+p115-t280	2	5	3950		
+p115-t280	2	7	3150		

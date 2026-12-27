@@ -67,6 +67,19 @@ p011-t250	48	5	85197381		action:p364-08 etape:lfi exercice:2022 programme:p364
 p011-t250	50	2	1511259372		
 p011-t250	50	5	13005896116		etape:lfi exercice:2022
 p011-t250	51	5	4397478782		etape:plf exercice:2023
+p021-t487	*	*			indicateur:nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf unite:nombre
+p021-t487	0	3	2200		edition:2023 exercice:2021 statut:realisation
+p021-t487	0	4	20000		edition:2022 exercice:2022 statut:objectif
+p021-t487	0	5	15000		edition:2023 exercice:2023 statut:objectif
+p021-t487	0	6	20000		edition:2023 exercice:2024 statut:objectif
+p021-t487	0	7	25000		edition:2023 exercice:2025 statut:objectif
+p024-t305	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf
+p024-t305	0	2	92.1		edition:2023 exercice:2020 statut:realisation
+p024-t305	0	3	80		edition:2023 exercice:2021 statut:realisation
+p024-t305	0	4	95		edition:2022 exercice:2022 statut:objectif
+p024-t305	0	5	95		edition:2023 exercice:2023 statut:objectif
+p024-t305	0	6	95		edition:2023 exercice:2024 statut:objectif
+p024-t305	0	7	81		edition:2023 exercice:2025 statut:objectif
 p025-t235	*	*			budget:budget-general grandeur:ae mission:plan-de-relance programme:p362 unite:euro
 p025-t235	*	2			titre:t3
 p025-t235	*	3			titre:t5
@@ -626,6 +639,13 @@ p061-t258	6	3	0
 p061-t258	6	4	0		
 p061-t258	6	5	380409638		
 p061-t258	6	6	380409638		
+p074-t194	*	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre mission:plan-de-relance point-de-vue:citoyen programme:p364 publication:plf unite:nombre
+p074-t194	0	2	530400		edition:2023 exercice:2020 statut:realisation
+p074-t194	0	3	733200		edition:2023 exercice:2021 statut:realisation
+p074-t194	0	4	388900		edition:2022 exercice:2022 statut:objectif
+p074-t194	0	5	800000		edition:2023 exercice:2023 statut:objectif
+p074-t194	0	6	850000		edition:2023 exercice:2024 statut:objectif
+p074-t194	0	7	900000		edition:2023 exercice:2025 statut:objectif
 p076-t263	*	*			budget:budget-general grandeur:ae mission:plan-de-relance programme:p364 unite:euro
 p076-t263	*	2			titre:t2
 p076-t263	*	3			titre:t3

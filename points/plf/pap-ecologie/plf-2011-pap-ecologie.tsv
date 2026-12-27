@@ -1,0 +1,29 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p114-t463	*	*			mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p114-t463	*	2			edition:2011 exercice:2008 statut:realisation
+p114-t463	*	3			edition:2011 exercice:2009 statut:realisation
+p114-t463	*	4			comparateur:inferieur edition:2010 exercice:2010 statut:prevision
+p114-t463	*	5			comparateur:inferieur edition:2011 exercice:2010 statut:prevision
+p114-t463	*	6			comparateur:inferieur edition:2011 exercice:2011 statut:prevision
+p114-t463	*	7			comparateur:inferieur edition:2011 exercice:2013 statut:objectif
+p114-t463	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p114-t463	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p114-t463	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p114-t463	0	2	4275		
+p114-t463	0	3	4273		
+p114-t463	0	4	3580		
+p114-t463	0	5	3790		
+p114-t463	0	6	3375		
+p114-t463	0	7	3000		
+p114-t463	1	2	168		
+p114-t463	1	3	170		
+p114-t463	1	4	160		
+p114-t463	1	5	160		
+p114-t463	1	6	155		
+p114-t463	1	7	150		
+p114-t463	2	2	4443		
+p114-t463	2	3	4443		
+p114-t463	2	4	3740		
+p114-t463	2	5	3950		
+p114-t463	2	6	3530		
+p114-t463	2	7	3150		

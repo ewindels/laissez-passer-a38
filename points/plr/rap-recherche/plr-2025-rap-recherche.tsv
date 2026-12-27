@@ -1,4 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p016-t664	*	*			edition:2025 indicateur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup mission:recherche-et-enseignement-superieur point-de-vue:usager publication:plr unite:pourcentage
+p016-t664	0	2	95		exercice:2023 statut:realisation
+p016-t664	0	3	94		exercice:2024 statut:realisation
+p016-t664	0	4	93.5		exercice:2025 statut:objectif
+p016-t664	0	5	93.5		exercice:2025 statut:realisation
+p016-t664	0	7	93		exercice:2026 statut:objectif
 p217-t178	*	*			edition:2025 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plr
 p217-t178	*	2			exercice:2023 statut:realisation
 p217-t178	*	3			exercice:2024 statut:realisation

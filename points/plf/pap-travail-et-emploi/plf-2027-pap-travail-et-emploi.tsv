@@ -743,6 +743,27 @@ p048-t254	14	3	6456723359
 p048-t254	14	4	0		
 p048-t254	14	5	6479147409		
 p048-t254	14	6	6479147409		
+p096-t678	*	*			mission:travail-emploi-et-administration-des-ministeres-sociaux point-de-vue:citoyen programme:p103 publication:plf
+p096-t678	*	2			edition:2027 exercice:2024 statut:realisation
+p096-t678	*	3			edition:2027 exercice:2025 statut:realisation
+p096-t678	*	4			edition:2026 exercice:2026 statut:objectif
+p096-t678	*	5			edition:2027 exercice:2027 statut:objectif
+p096-t678	*	6			edition:2027 exercice:2028 statut:objectif
+p096-t678	*	7			edition:2027 exercice:2029 statut:objectif
+p096-t678	0	*			indicateur:nombre-de-contrats-d-apprentissage-ayant-debute-au-cours-de-l-annee-secteurs-prive-et-public unite:nombre
+p096-t678	1	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 unite:pourcentage
+p096-t678	0	2	890148		
+p096-t678	0	3	847161		
+p096-t678	0	4	849281		
+p096-t678	0	5	788012		
+p096-t678	0	6	788012		
+p096-t678	0	7	788012		
+p096-t678	1	2	39.2		
+p096-t678	1	3	40.9		
+p096-t678	1	4	57		
+p096-t678	1	5	42		
+p096-t678	1	6	42		
+p096-t678	1	7	42		
 p106-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
 p106-t266	*	2			titre:t3
 p106-t266	*	3			titre:t6

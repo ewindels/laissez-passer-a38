@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p116-t274	*	*			edition:2009 indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 unite:nombre
+p116-t274	0	2	4838		exercice:2007 publication:plr statut:realisation
+p116-t274	0	3	4443		exercice:2008 publication:plr statut:realisation
+p116-t274	0	4	4080		comparateur:inferieur exercice:2009 publication:plf statut:prevision
+p116-t274	0	5	4080		comparateur:inferieur exercice:2009 publication:plr statut:prevision
+p116-t274	0	6	4429		exercice:2009 publication:plr statut:realisation
+p116-t274	0	7	3000		comparateur:inferieur exercice:2012 publication:plf statut:objectif

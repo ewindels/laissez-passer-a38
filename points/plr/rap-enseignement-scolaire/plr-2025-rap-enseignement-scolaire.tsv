@@ -1,0 +1,121 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p030-t366	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+p030-t366	*	2			exercice:2023 statut:realisation
+p030-t366	*	3			exercice:2024 statut:realisation
+p030-t366	*	4			exercice:2025 statut:objectif
+p030-t366	*	5			exercice:2025 statut:realisation
+p030-t366	*	7			exercice:2026 statut:objectif
+p030-t366	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-public
+p030-t366	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep-plus
+p030-t366	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep
+p030-t366	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-hors-rep-et-rep
+p030-t366	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-public
+p030-t366	9	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep-plus
+p030-t366	10	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep
+p030-t366	11	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-hors-rep-et-rep
+p030-t366	0	2	80.5		
+p030-t366	0	3	80.6		
+p030-t366	0	4	87		
+p030-t366	0	5	80.1		
+p030-t366	0	7	88		
+p030-t366	3	2	65.4		
+p030-t366	3	3	65.7		
+p030-t366	3	5	65.4		
+p030-t366	4	2	71.2		
+p030-t366	4	3	71.7		
+p030-t366	4	5	71.2		
+p030-t366	5	2	83.5		
+p030-t366	5	3	83.5		
+p030-t366	5	5	82.9		
+p030-t366	6	2	65.9		
+p030-t366	6	3	66.7		
+p030-t366	6	4	70		
+p030-t366	6	5	68.1		
+p030-t366	6	7	72		
+p030-t366	9	2	46.7		
+p030-t366	9	3	47.8		
+p030-t366	9	5	50.2		
+p030-t366	10	2	53.4		
+p030-t366	10	3	54.8		
+p030-t366	10	5	57.2		
+p030-t366	11	2	69.9		
+p030-t366	11	3	70.5		
+p030-t366	11	5	71.6		
+p032-t178	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+p032-t178	*	2			exercice:2023 statut:realisation
+p032-t178	*	3			exercice:2024 statut:realisation
+p032-t178	*	4			exercice:2025 statut:objectif
+p032-t178	*	5			exercice:2025 statut:realisation
+p032-t178	*	7			exercice:2026 statut:objectif
+p032-t178	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-public
+p032-t178	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep-plus
+p032-t178	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep
+p032-t178	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-hors-rep-et-rep
+p032-t178	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-public
+p032-t178	9	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep-plus
+p032-t178	10	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep
+p032-t178	11	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-hors-rep-et-rep
+p032-t178	0	2	54.6		
+p032-t178	0	3	55.4		
+p032-t178	0	4	60		
+p032-t178	0	5	55.8		
+p032-t178	0	7	62		
+p032-t178	3	2	37.7		
+p032-t178	3	3	37.9		
+p032-t178	3	5	38.1		
+p032-t178	4	2	44.9		
+p032-t178	4	3	45.4		
+p032-t178	4	5	46.2		
+p032-t178	5	2	57.6		
+p032-t178	5	3	58.5		
+p032-t178	5	5	59		
+p032-t178	6	2	57.2		
+p032-t178	6	3	58.3		
+p032-t178	6	4	61		
+p032-t178	6	5	59.7		
+p032-t178	6	7	63		
+p032-t178	9	2	36.7		
+p032-t178	9	3	37.8		
+p032-t178	9	5	37.8		
+p032-t178	10	2	43.8		
+p032-t178	10	3	44.8		
+p032-t178	10	5	44.8		
+p032-t178	11	2	61.1		
+p032-t178	11	3	62.3		
+p032-t178	11	5	62.3		
+p194-t366	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
+p194-t366	*	2			exercice:2023 statut:realisation
+p194-t366	*	3			exercice:2024 statut:realisation
+p194-t366	*	4			exercice:2025 statut:objectif
+p194-t366	*	5			exercice:2025 statut:realisation
+p194-t366	*	7			exercice:2026 statut:objectif
+p194-t366	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-prive-sous-contrat
+p194-t366	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p194-t366	0	2	88.3		
+p194-t366	0	3	88.4		
+p194-t366	0	4	88.5		
+p194-t366	0	5	88.1		
+p194-t366	0	7	89		
+p194-t366	3	2	76.2		
+p194-t366	3	3	76.7		
+p194-t366	3	4	77		
+p194-t366	3	5	77.3		
+p194-t366	3	7	77.2		
+p196-t178	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
+p196-t178	*	2			exercice:2023 statut:realisation
+p196-t178	*	3			exercice:2024 statut:realisation
+p196-t178	*	4			exercice:2025 statut:objectif
+p196-t178	*	5			exercice:2025 statut:realisation
+p196-t178	*	7			exercice:2026 statut:objectif
+p196-t178	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-prive-sous-contrat
+p196-t178	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p196-t178	0	2	67		
+p196-t178	0	3	68		
+p196-t178	0	4	67.5		
+p196-t178	0	5	68.9		
+p196-t178	0	7	68.5		
+p196-t178	3	2	67.2		
+p196-t178	3	3	68.1		
+p196-t178	3	4	68		
+p196-t178	3	5	69.7		
+p196-t178	3	7	69		

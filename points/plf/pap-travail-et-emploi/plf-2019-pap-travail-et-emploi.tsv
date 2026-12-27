@@ -328,6 +328,12 @@ p037-t224	7	2	6286156876
 p037-t224	7	3	6286156876		
 p037-t224	7	5	6449788751		
 p037-t224	7	6	6449788751		
+p082-t731	*	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plf unite:pourcentage
+p082-t731	1	2	63		edition:2019 exercice:2016 statut:realisation
+p082-t731	1	4	70		edition:2018 exercice:2018 statut:prevision
+p082-t731	1	5	70		edition:2019 exercice:2018 statut:prevision
+p082-t731	1	6	70		edition:2019 exercice:2019 statut:prevision
+p082-t731	1	7	71		edition:2019 exercice:2020 statut:objectif
 p088-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
 p088-t255	*	1			titre:t3
 p088-t255	*	2			titre:t6

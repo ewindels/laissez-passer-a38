@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p022-t457	*	*			edition:2022 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plr unite:pourcentage
+p022-t457	0	2	25.5		exercice:2020 statut:realisation
+p022-t457	0	3	25.3		exercice:2021 statut:realisation
+p022-t457	0	4	23		exercice:2022 statut:objectif
+p022-t457	0	6	21		exercice:2023 statut:objectif

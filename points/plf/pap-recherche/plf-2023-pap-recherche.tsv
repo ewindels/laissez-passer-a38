@@ -371,6 +371,12 @@ p025-t250	125	2	29247943082
 p025-t250	125	5	29237843107		
 p025-t250	126	2	31212650565		
 p025-t250	126	5	30806185909		
+p047-t359	*	*			edition:2023 indicateur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup mission:recherche-et-enseignement-superieur point-de-vue:usager programme:p150 publication:plf unite:pourcentage
+p047-t359	0	2	93.5		exercice:2020 statut:realisation
+p047-t359	0	3	94.2		exercice:2021 statut:realisation
+p047-t359	0	5	94.2		exercice:2023 statut:objectif
+p047-t359	0	6	94.2		exercice:2024 statut:objectif
+p047-t359	0	7	94.2		exercice:2025 statut:objectif
 p067-t233	*	*			budget:budget-general grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 unite:euro
 p067-t233	*	2			titre:t3
 p067-t233	*	3			titre:t6

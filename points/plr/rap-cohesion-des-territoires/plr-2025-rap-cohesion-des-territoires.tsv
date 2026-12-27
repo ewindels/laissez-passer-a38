@@ -1,0 +1,25 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t634	*	*			edition:2025 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen publication:plr unite:pourcentage
+p013-t634	0	2	19.1		exercice:2023 statut:realisation
+p013-t634	0	3	18.9		exercice:2024 statut:realisation
+p013-t634	0	4	19.1		exercice:2025 statut:objectif
+p013-t634	0	5	18.3		exercice:2025 statut:realisation
+p013-t634	0	7	18.9		exercice:2026 statut:objectif
+p083-t476	*	*			edition:2025 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 publication:plr unite:pourcentage
+p083-t476	*	2			exercice:2023 statut:realisation
+p083-t476	*	3			exercice:2024 statut:realisation
+p083-t476	*	4			exercice:2025 statut:objectif
+p083-t476	*	5			exercice:2025 statut:realisation
+p083-t476	*	7			exercice:2026 statut:objectif
+p083-t476	0	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p083-t476	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p083-t476	0	2	14.6		
+p083-t476	0	3	14.7		
+p083-t476	0	4	16.69		
+p083-t476	0	5	14.7		
+p083-t476	0	7	17.3		
+p083-t476	1	2	18.2		
+p083-t476	1	3	18.6		
+p083-t476	1	4	20.77		
+p083-t476	1	5	18.6		
+p083-t476	1	7	21		

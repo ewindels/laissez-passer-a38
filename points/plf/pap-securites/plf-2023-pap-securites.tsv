@@ -1628,6 +1628,15 @@ p118-t258	15	3	10367449313
 p118-t258	15	4	8354918174		
 p118-t258	15	5	1555168195		
 p118-t258	15	6	9910086369		
+p147-t406	*	*			edition:2023 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p147-t406	*	2			exercice:2020
+p147-t406	*	3			exercice:2021
+p147-t406	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p147-t406	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p147-t406	0	2	2541		
+p147-t406	0	3	2944		
+p147-t406	3	2	165		
+p147-t406	3	3	183		
 p151-t263	*	*			budget:budget-general grandeur:ae mission:securites programme:p207 unite:euro
 p151-t263	*	2			titre:t3
 p151-t263	*	3			titre:t5

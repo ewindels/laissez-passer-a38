@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p087-t522	*	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plf unite:pourcentage
+p087-t522	1	2	64.5		edition:2018 exercice:2015 statut:realisation
+p087-t522	1	4	70		edition:2017 exercice:2017 statut:prevision
+p087-t522	1	6	70		edition:2018 exercice:2018 statut:prevision
+p087-t522	1	7	71		edition:2018 exercice:2020 statut:objectif

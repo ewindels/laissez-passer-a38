@@ -477,6 +477,13 @@ p126-t238	3	3	1080312811
 p126-t238	3	4	0		
 p126-t238	3	5	1009899700		
 p126-t238	3	6	1009899700		
+p182-t204	*	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf unite:pourcentage
+p182-t204	0	2	79		edition:2026 exercice:2023 statut:realisation
+p182-t204	0	3	84		edition:2026 exercice:2024 statut:realisation
+p182-t204	0	4	78		edition:2025 exercice:2025 statut:objectif
+p182-t204	0	5	85		edition:2026 exercice:2026 statut:objectif
+p182-t204	0	6	87		edition:2026 exercice:2027 statut:objectif
+p182-t204	0	7	89		edition:2026 exercice:2028 statut:objectif
 p186-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p361 unite:euro
 p186-t251	*	2			titre:t3
 p186-t251	*	3			titre:t5

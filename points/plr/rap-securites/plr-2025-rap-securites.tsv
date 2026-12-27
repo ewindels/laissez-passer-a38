@@ -1,0 +1,13 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p173-t366	*	*			edition:2025 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p173-t366	*	2			exercice:2023
+p173-t366	*	3			exercice:2024
+p173-t366	*	5			exercice:2025
+p173-t366	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p173-t366	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p173-t366	0	2	3167		
+p173-t366	0	3	3193		
+p173-t366	0	5	3260		
+p173-t366	3	2	135		
+p173-t366	3	3	160		
+p173-t366	3	5	179		

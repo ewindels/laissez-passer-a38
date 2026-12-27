@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p015-t428	*	*			edition:2015 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
+p015-t428	0	2	124		exercice:2012 statut:realisation
+p015-t428	0	3	117		exercice:2013 statut:realisation
+p015-t428	0	5	113		exercice:2014 statut:prevision
+p015-t428	0	6	109		exercice:2015 statut:prevision
+p015-t428	0	7	101		exercice:2017 statut:objectif

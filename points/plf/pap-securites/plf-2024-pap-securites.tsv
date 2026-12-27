@@ -1628,6 +1628,15 @@ p118-t261	15	3	10867308357
 p118-t261	15	4	8906783640		
 p118-t261	15	5	1486194305		
 p118-t261	15	6	10392977945		
+p143-t431	*	*			edition:2024 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p143-t431	*	2			exercice:2021
+p143-t431	*	3			exercice:2022
+p143-t431	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p143-t431	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p143-t431	0	2	2944		
+p143-t431	0	3	3260		
+p143-t431	3	2	183		
+p143-t431	3	3	170		
 p147-t265	*	*			budget:budget-general grandeur:ae mission:securites programme:p207 unite:euro
 p147-t265	*	2			titre:t3
 p147-t265	*	3			titre:t5

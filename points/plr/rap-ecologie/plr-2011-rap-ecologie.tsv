@@ -1,0 +1,26 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p120-t280	*	*			edition:2011 mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 unite:nombre
+p120-t280	*	2			exercice:2009 publication:plr statut:realisation
+p120-t280	*	3			exercice:2010 publication:plr statut:realisation
+p120-t280	*	4			comparateur:inferieur exercice:2011 publication:plf statut:prevision
+p120-t280	*	5			comparateur:inferieur exercice:2011 publication:plr statut:prevision
+p120-t280	*	7			comparateur:inferieur exercice:2013 publication:plf statut:objectif
+p120-t280	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p120-t280	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p120-t280	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p120-t280	0	2	4273		
+p120-t280	0	3	3992		
+p120-t280	0	4	3375		
+p120-t280	0	5	3660		
+p120-t280	0	6	3970		exercice:2011 publication:plr statut:realisation
+p120-t280	0	7	3000		
+p120-t280	1	2	170		
+p120-t280	1	3	180		
+p120-t280	1	4	155		
+p120-t280	1	5	170		
+p120-t280	1	7	150		
+p120-t280	2	2	4443		
+p120-t280	2	3	4172		
+p120-t280	2	4	3530		
+p120-t280	2	5	3830		
+p120-t280	2	7	3150		

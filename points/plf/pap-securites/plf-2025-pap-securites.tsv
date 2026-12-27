@@ -1333,6 +1333,15 @@ p105-t254	15	3	11366321344
 p105-t254	15	4	9006701998		
 p105-t254	15	5	1924137120		
 p105-t254	15	6	10930839118		
+p129-t418	*	*			edition:2025 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p129-t418	*	2			exercice:2022
+p129-t418	*	3			exercice:2023
+p129-t418	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p129-t418	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p129-t418	0	2	3257		
+p129-t418	0	3	3167		
+p129-t418	3	2	172		
+p129-t418	3	3	135		
 p133-t266	*	*			budget:budget-general grandeur:ae mission:securites programme:p207 unite:euro
 p133-t266	*	2			titre:t3
 p133-t266	*	3			titre:t5

@@ -1,0 +1,35 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p059-t308	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p109 unite:pourcentage
+p059-t308	0	2	18.9		edition:2017 exercice:2015 publication:plr statut:realisation
+p059-t308	0	3	18.8		edition:2017 exercice:2016 publication:plr statut:realisation
+p059-t308	0	4	19		edition:2017 exercice:2017 publication:plf statut:prevision
+p059-t308	0	5	18.6		edition:2018 exercice:2017 publication:plf statut:prevision
+p059-t308	0	7	18.7		edition:2017 exercice:2017 publication:plf statut:objectif
+p085-t256	*	*			mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
+p085-t256	*	2			edition:2017 exercice:2015 publication:plr statut:realisation
+p085-t256	*	3			edition:2017 exercice:2016 publication:plr statut:realisation
+p085-t256	*	4			edition:2017 exercice:2017 publication:plf statut:prevision
+p085-t256	*	5			edition:2018 exercice:2017 publication:plf statut:prevision
+p085-t256	*	6			edition:2017 exercice:2017 publication:plr statut:realisation
+p085-t256	*	7			edition:2017 exercice:2017 publication:plf statut:objectif
+p085-t256	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p085-t256	3	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p085-t256	1	2	13.2		
+p085-t256	1	3	13.1		
+p085-t256	1	4	14.56		
+p085-t256	1	5	13.8		
+p085-t256	1	6	13.19		
+p085-t256	1	7	15.1		
+p085-t256	3	2	16.35		
+p085-t256	3	3	16.5		
+p085-t256	3	4	18		
+p085-t256	3	5	17.4		
+p085-t256	3	6	16.89		
+p085-t256	3	7	18.7		
+p087-t580	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
+p087-t580	0	2	37		edition:2017 exercice:2015 publication:plr statut:realisation
+p087-t580	0	3	45		edition:2017 exercice:2016 publication:plr statut:realisation
+p087-t580	0	4	45		edition:2017 exercice:2017 publication:plf statut:prevision
+p087-t580	0	5	45		edition:2018 exercice:2017 publication:plf statut:prevision
+p087-t580	0	6	43		edition:2017 exercice:2017 publication:plr statut:realisation
+p087-t580	0	7	38		edition:2017 exercice:2017 publication:plf statut:objectif
