@@ -1746,39 +1746,13 @@ La cible 2015 est fixée à 3 mois. Il s’agit d’un délai volontariste infé
 <!-- tableau id=p067-t409 pages=67 -->
 (du point de vue de l’usager)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 91 | 90 | N.D. | N.D. | 85 |
-| % | 27 | 24 | 23 | 20 | 17 |
-|  | 1,6 | 1,4 | 1,3 | 1,3 | 1,2 |
-|  | N.D. | 2,6 | N.D. | N.D. | N.D. |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accord sur décision de renouvellement d’AAH - art. L.821.2 | % | 91 | 90 | N.D. | N.D. | 85 | 80 |
+| Taux de réformation par les tribunaux des décisions en matière d’attribution d’AAH ayant fait l’objet d’un recours | % | 27 | 24 | 23 | 20 | 17 | 15 |
+| Écart type des taux départementaux des premiers accords d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans |  | 1,6 | 1,4 | 1,3 | 1,3 | 1,2 | 1 |
+| Ecart type des taux départementaux des accords sur décision de renouvellement d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans |  | N.D. | 2,6 | N.D. | N.D. | N.D. | 2,1 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux d’accord sur décision de
-
-80
-
-renouvellement d’AAH - art. L.821.2
-
-Taux de réformation par les tribunaux des
-
-15
-
-décisions en matière d’attribution d’AAH ayant fait l’objet d’un recours
-
-Écart type des taux départementaux des
-
-1
-
-premiers accords d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans
-
-Ecart type des taux départementaux des
-
-2,1
-
-accords sur décision de renouvellement d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans
 
 Précisions méthodologiques
 

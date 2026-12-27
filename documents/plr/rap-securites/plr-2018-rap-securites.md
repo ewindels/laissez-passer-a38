@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 149
+    tableau: p149-t320
+    cellule: ["Nombre annuel des tués (Départements d'outre-mer)", "2018 Réalisation"]
+    imprime: "244"
+    correct: "148"
+    motif: "périmètre faux : 244 ajoute 96 tués dans les collectivités d'outre-mer et en Nouvelle-Calédonie aux 148 des départements d'outre-mer (p. 150)"
 ---
 
 <!-- p. 1 -->

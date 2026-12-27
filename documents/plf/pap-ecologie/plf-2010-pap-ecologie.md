@@ -3147,32 +3147,12 @@ Ces indicateurs de l’accidentologie donnent un éclairage particulier sur la s
 <!-- tableau id=p113-t543 pages=113 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 4 620 | 4 275 |  | < 3 915 | < 3 580 |
-| Nombre | 218 | 168 |  | < 165 | < 160 |
-| Nombre | 4 838 | 4 443 | < 4 080 | < 4 080 | < 3 740 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre annuel des tués à trente jours (France métropolitaine) | Nombre | 4 620 | 4 275 |  | < 3 915 | < 3 580 | < 3 000 |
+| Nombre annuel des tués à trente jours (Départements d’outre-mer) | Nombre | 218 | 168 |  | < 165 | < 160 | < 150 |
+| Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) | Nombre | 4 838 | 4 443 | < 4 080 | < 4 080 | < 3 740 | < 3 150 |
 <!-- /tableau -->
-
-2012 Cible
-
-Nombre annuel des tués à trente jours
-
-< 3 000
-
-(France métropolitaine)
-
-Nombre annuel des tués à trente jours
-
-< 150
-
-(Départements d’outre-mer)
-
-Nombre annuel des tués à trente jours
-
-< 3 150
-
-(France métropolitaine et départements d’outre-mer)
 
 Précisions méthodologiques
 
