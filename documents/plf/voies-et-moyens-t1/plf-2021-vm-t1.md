@@ -1423,35 +1423,38 @@ La prévision s’établit à 706 M€ en 2020, en hausse de 12 M€ par rapport
 La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapport à la prévision de la LFR III, au regard des encaissements constatés à fin juillet. Cette prévision intègre notamment la rebudgétisation des recettes qui étaient affectées au compte d’affectation spéciale « Services nationaux de transports conventionnés de voyageurs » avant sa rebudgétisation dans le cadre du présent PLF.
 
 <!-- tableau id=p042-t325 pages=42 -->
-| en M€ 2019 Révisé 2020 | PLF 2021 |  |
-| --- | --- | --- |
-| Rendement du plafond des taxes directes 175 162 affectées | 174 |  |
-| Taxe due par les opérateurs de communications 245 227 électroniques | 244 |  |
-| Taxe de risque systémique sur les banques 1 |  |  |
-| Contribution additionnelle à l'IS sur les montants 1 de dividendes distribués |  |  |
-| Ecrêtement CCI (y compris CRMA) 243 182 | 184 |  |
-| Taxe sur le résultat des entreprises ferroviaires | 226 |  |
-| Fraction de la taxe d'aménagement du territoire | 51 |  |
-| Contribution de solidarité territoriale | 16 |  |
-| Autres 133 135 | 148 |  |
-| 1499-Recettes diverses 798 706 | 1043 |  |
-| (en milliers d'euros) |  |  |
-| Évolution spontanée |  | 157 798 |
-| Mesures nouvelles, de périmètre ou de transfert |  | 262 743 |
-| › (Nouvelle) Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat |  | 200 000 |
-| › Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, des entreprises ferroviaires (CAS "TET") | de la taxe sur le résultat | 293 000 |
-| › (Nouvelle) Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP |  | -22 000 |
-| › (Nouvelle) Hausse du plafond de la contribution pour la vie étudiante |  | -10 000 |
-| › (Nouvelle) Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE |  | -87 000 |
-| › (Nouvelle) Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie |  | -111 257 |
-| Mesures antérieures au présent PLF |  | 4 000 |
-| Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises |  | 1 000 |
-| Compensation Pacte 2018 - écrêtement CCI |  | 1 000 |
-| Loi de finances initiale pour 2016 |  | 2 000 |
-| Relèvement du taux de la taxe pour le financement du fonds de soutien aux collectivités territoriales. Taux fixé à 0,0642% de 2016 à 2015 puis à 0,0505% de 2026 à 2028. Affectation de 28 M€ à la CNAMTS de 2016 à 2025 Modification de l'article 235 ter ZE bis du code général des impôts. |  | 2 000 |
-| Loi de finances rectificative pour 2014 (II) |  | 1 000 |
-| Création d'une taxe destinée à financer le fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques". L'assiette de la taxe est identique à celle de la taxe sur les risques systémiques. Son taux est fixé à 0,021%. La taxe n'est pas déductible du résultat fiscal. Création de l'article 235 ter ZE bis du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. |  | 1 000 |
-| Dispositions applicables de 2015 à 2029. |  |  |
+| en M€ | 2019 | Révisé 2020 | PLF 2021 |
+| --- | --- | --- | --- |
+| Rendement du plafond des taxes directes affectées | 175 | 162 | 174 |
+| Taxe due par les opérateurs de communications électroniques | 245 | 227 | 244 |
+| Taxe de risque systémique sur les banques | 1 |  |  |
+| Contribution additionnelle à l'IS sur les montants de dividendes distribués | 1 |  |  |
+| Ecrêtement CCI (y compris CRMA) | 243 | 182 | 184 |
+| Taxe sur le résultat des entreprises ferroviaires |  |  | 226 |
+| Fraction de la taxe d'aménagement du territoire |  |  | 51 |
+| Contribution de solidarité territoriale |  |  | 16 |
+| Autres | 133 | 135 | 148 |
+| 1499-Recettes diverses | 798 | 706 | 1043 |
+<!-- /tableau -->
+
+<!-- tableau id=p042-t516 pages=42 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Évolution spontanée | 157 798 |
+| Mesures nouvelles, de périmètre ou de transfert | 262 743 |
+| › (Nouvelle) Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat | 200 000 |
+| › Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, de la taxe sur le résultat des entreprises ferroviaires (CAS "TET") | 293 000 |
+| › (Nouvelle) Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP | -22 000 |
+| › (Nouvelle) Hausse du plafond de la contribution pour la vie étudiante | -10 000 |
+| › (Nouvelle) Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE | -87 000 |
+| › (Nouvelle) Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie | -111 257 |
+| Mesures antérieures au présent PLF | 4 000 |
+| › Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises | 1 000 |
+| ›› Compensation Pacte 2018 - écrêtement CCI | 1 000 |
+| › Loi de finances initiale pour 2016 | 2 000 |
+| ›› Relèvement du taux de la taxe pour le financement du fonds de soutien aux collectivités territoriales. Taux fixé à 0,0642% de 2016 à 2015 puis à 0,0505% de 2026 à 2028. Affectation de 28 M€ à la CNAMTS de 2016 à 2025 Modification de l'article 235 ter ZE bis du code général des impôts. | 2 000 |
+| › Loi de finances rectificative pour 2014 (II) | 1 000 |
+| ›› Création d'une taxe destinée à financer le fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques". L'assiette de la taxe est identique à celle de la taxe sur les risques systémiques. Son taux est fixé à 0,021%. La taxe n'est pas déductible du résultat fiscal. Création de l'article 235 ter ZE bis du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. Dispositions applicables de 2015 à 2029. | 1 000 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
