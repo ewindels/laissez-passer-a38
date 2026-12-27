@@ -4,8 +4,6 @@ Les problèmes que des détecteurs trouvent dans le corpus, document par documen
 (`a38md.etat`), jamais à la main, et mis à jour dans chaque *pull request* qui le change.
 
 - `resume.md` : les points, et les anomalies par détecteur.
-- `maquettes.md` : les totaux de programme qu'un document redonne autrement pour une année antérieure (tag
-  `maquette`). Ce ne sont pas des anomalies : le plus souvent, le programme a changé de contenu.
 - `documents/<chemin du document>.jsonl` : les anomalies d'un document. Un document sans anomalie n'a pas de fichier.
 
 Une ligne par anomalie, triée : son détecteur (`controle`) et son lieu, un `tableau` (`p042-t122`) ou une `page`.
