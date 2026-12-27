@@ -3572,7 +3572,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Sauvegarde de l'emploi | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 02 – Jeunes |  | -80 458 792 |  | 0 -80 458 792 | 155 169 628 400 965 896 |  | 155 169 628 400 965 896 |
+| 02 – Jeunes | Prévision LFI |  |  | 0 |  | 155 169 628 | 155 169 628 |
+| + | Consommation |  | -80 458 792 | -80 458 792 |  | 400 965 896 | 400 965 896 |
 | 03 – Handicap | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 04 – Formation professionnelle | Prévision LFI |  |  | 0 |  |  | 0 |
@@ -3581,13 +3582,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 06 – Coopération sanitaire | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07 – Cohésion territoriale |  | 1 030 631 |  | 0 1 030 631 | 305 520 000 210 605 529 |  | 305 520 000 210 605 529 |
-| 08 – Soutien aux personnes précaires |  | -11 764 |  | 0 -11 764 | 20 403 646 |  | 0 20 403 646 |
-| Total des crédits prévus en LFI * |  | 0 0 |  | 0 | 0 460 689 628 |  | 460 689 628 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+136 766 699 |  | \+136 766 699 | \+1 040 091 354 |  | \+1 040 091 354 |
-| Total des crédits ouverts |  | 0 136 766 699 |  | 136 766 699 | 0 1 500 780 982 |  | 1 500 780 982 |
-| Total des crédits consommés |  | 0 -79 439 926 |  | -79 439 926 | 0 631 975 071 |  | 631 975 071 |
-| Crédits ouverts - crédits consommés |  | \+216 206 625 |  | \+216 206 625 | \+868 805 911 |  | \+868 805 911 |
+| 07 – Cohésion territoriale | Prévision LFI |  |  | 0 |  | 305 520 000 | 305 520 000 |
+| + | Consommation |  | 1 030 631 | 1 030 631 |  | 210 605 529 | 210 605 529 |
+| 08 – Soutien aux personnes précaires | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -11 764 | -11 764 |  | 20 403 646 | 20 403 646 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 460 689 628 | 460 689 628 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+136 766 699 | \+136 766 699 |  | \+1 040 091 354 | \+1 040 091 354 |
+| Total des crédits ouverts |  | 0 | 136 766 699 | 136 766 699 | 0 | 1 500 780 982 | 1 500 780 982 |
+| Total des crédits consommés |  | 0 | -79 439 926 | -79 439 926 | 0 | 631 975 071 | 631 975 071 |
+| Crédits ouverts - crédits consommés |  |  | \+216 206 625 | \+216 206 625 |  | \+868 805 911 | \+868 805 911 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

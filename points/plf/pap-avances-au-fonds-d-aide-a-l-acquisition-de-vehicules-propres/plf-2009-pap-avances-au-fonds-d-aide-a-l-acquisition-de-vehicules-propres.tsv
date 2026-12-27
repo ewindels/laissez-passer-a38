@@ -44,6 +44,11 @@ p019-t236	0	2	473000000
 p019-t236	0	3	473000000		
 p019-t236	1	2	473000000		
 p019-t236	1	3	473000000		
+p022-t414	*	*			edition:2009 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plf unite:pourcentage
+p022-t414	0	2	24		exercice:2006 statut:realisation
+p022-t414	0	3	24		exercice:2007 statut:realisation
+p022-t414	0	5	15		exercice:2008 statut:prevision
+p022-t414	0	6	17		exercice:2009 statut:prevision
 p023-t221	*	*			budget:budget-general etape:plf exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
 p023-t221	*	3			grandeur:ae titre:hors-t2
 p023-t221	*	4			grandeur:ae

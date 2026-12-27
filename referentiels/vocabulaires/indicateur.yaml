@@ -263,6 +263,11 @@ valeurs:
     nom: Délai moyen de notification par l'Arcom des mesures de blocage de sites sportifs et culturels
     motifs:
     - ^delai moyen de notification des mesures de blocage de sites sportifs( et culturels)? aux fournisseurs d acces internet par l arcom$
+  part-des-vehicules-soumis-au-malus-dans-les-ventes-totales:
+    nom: Part des véhicules soumis au malus dans les ventes totales
+    # le seuil d'émission qui déclenche le malus baisse d'une année à l'autre : l'indicateur suit le barème
+    motifs:
+    - ^part des vehicules soumis au malus dans les ventes totales$
   emissions-moyennes-de-co2-des-vehicules-neufs:
     nom: Émissions moyennes de CO2 des véhicules neufs
     motifs:

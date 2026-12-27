@@ -14,6 +14,11 @@ p011-t226	2	2	27300000
 p011-t226	2	4	11182054		
 p011-t226	3	2	27300000		
 p011-t226	3	4	11182054		
+p017-t397	*	*			edition:2008 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plr unite:pourcentage
+p017-t397	0	2	24		exercice:2006 statut:realisation
+p017-t397	0	3	24		exercice:2007 statut:realisation
+p017-t397	0	5	14.4		exercice:2008 statut:prevision
+p017-t397	0	6	14		exercice:2008 statut:realisation
 p018-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
 p018-t254	*	3			titre:t7
 p018-t254	*	4			etape:lfi fonds-de-concours:inclus
