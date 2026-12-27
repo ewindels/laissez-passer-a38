@@ -1,0 +1,265 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p016-t193	0	2	1845004221		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	0	5	1766727085		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	1	2	1897971865		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	1	5	1723707422		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	2	2	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	2	5	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	3	2	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	3	5	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	4	2	1330198659		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	4	5	1369596949		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	5	2	1526611563		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	5	5	1314956817		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	6	2	419919730		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	6	5	312128203		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	7	2	273867619		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	7	5	314459351		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	8	2	94365832		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	8	5	84481933		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	9	2	96972683		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	9	5	93771254		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p016-t193	10	2	364007933		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	10	5	363857369		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	11	2	363974858		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	11	5	363889193		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	12	2	264292875		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	12	5	264292875		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	13	2	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	13	5	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	14	2	96889799		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	14	5	96760000		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	15	2	105426547		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	15	5	105361647		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	16	2	1491658		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	16	5	1471372		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	17	2	1691658		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	17	5	1671372		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	18	2	1333601		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	18	5	1333122		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	19	2	1333601		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	19	5	1333122		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p016-t193	20	2	2209012154		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration unite:euro
+p016-t193	20	5	2130584454		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration unite:euro
+p016-t193	21	2	2261946723		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration unite:euro
+p016-t193	21	5	2087596615		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration unite:euro
+p034-t267	0	2	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	0	3	0		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	0	4	0		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	0	5	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	1	2	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	1	3	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	1	4	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	1	5	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	2	2	126153014		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	2	3	1875000		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	2	4	1202170645		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	2	5	1330198659		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	3	2	108664384		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	3	3	1875000		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	3	4	1416072179		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	3	5	1526611563		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	4	2	136985667		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	4	3	250839810		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	4	4	32094253		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	4	5	419919730		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	5	2	160073930		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	5	3	70434777		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	5	4	43358912		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	5	5	273867619		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	6	2	50843423		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	6	3	43522409		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	6	4	0		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	6	5	94365832		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	7	2	59233858		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	7	3	37738825		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	7	4	0		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	7	5	96972683		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	8	2	314502104		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	8	3	296237219		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	8	4	1234264898		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	8	5	1845004221		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t267	9	2	328492172		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t267	9	3	110048602		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t267	9	4	1459431091		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t267	9	5	1897971865		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	0	2	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	0	3	0		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	0	4	0		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	0	5	520000		action:p303-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	1	2	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	1	3	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	1	4	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	1	5	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	2	2	126153014		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	2	3	1875000		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	2	4	1241568935		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	2	5	1369596949		action:p303-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	3	2	108664384		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	3	3	1875000		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	3	4	1204417433		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	3	5	1314956817		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	4	2	139563222		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	4	3	140470728		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	4	4	32094253		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	4	5	312128203		action:p303-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	5	2	154157212		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	5	3	117186507		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	5	4	43115632		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	5	5	314459351		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	6	2	46577066		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	6	3	37904867		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	6	4	0		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	6	5	84481933		action:p303-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	7	2	59996359		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	7	3	33774895		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	7	4	0		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	7	5	93771254		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	8	2	312813302		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	8	3	180250595		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	8	4	1273663188		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	8	5	1766727085		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t463	9	2	323337955		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t3 unite:euro
+p034-t463	9	3	152836402		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t5 unite:euro
+p034-t463	9	4	1247533065		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t6 unite:euro
+p034-t463	9	5	1723707422		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	0	1	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	0	2	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	0	3	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	0	4	0		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	0	5	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	0	6	520000		action:p303-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	1	1	0		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	1	2	1526611563		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	1	3	1526611563		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	1	4	0		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	1	5	1314956817		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	1	6	1314956817		action:p303-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	2	1	0		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	2	2	273867619		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	2	3	273867619		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	2	4	0		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	2	5	314459351		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	2	6	314459351		action:p303-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	3	1	0		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	3	2	96972683		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	3	3	96972683		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	3	4	0		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	3	5	93771254		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	3	6	93771254		action:p303-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	4	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	4	2	1897971865		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	4	3	1897971865		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p037-t254	4	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:t2 unite:euro
+p037-t254	4	5	1723707422		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 titre:hors-t2 unite:euro
+p037-t254	4	6	1723707422		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p071-t267	0	2	239045384		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	0	3	9355883		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	0	4	15891608		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	0	5	264292875		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	1	2	228151052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	1	3	9500000		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	1	4	17872000		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	1	5	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	2	2	51996547		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	2	3	0		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	2	4	44893252		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	2	5	96889799		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	3	2	45930000		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	3	3	0		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	3	4	59496547		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	3	5	105426547		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	4	2	1491658		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	4	3	0		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	4	4	0		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	4	5	1491658		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	5	2	1691658		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	5	3	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	5	4	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	5	5	1691658		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	6	2	0		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	6	3	0		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	6	4	1333601		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	6	5	1333601		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	7	2	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	7	3	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	7	4	1333601		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	7	5	1333601		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	8	2	292533589		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	8	3	9355883		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	8	4	62118461		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	8	5	364007933		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t267	9	2	275772710		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t267	9	3	9500000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t267	9	4	78702148		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t267	9	5	363974858		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	0	2	239045384		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	0	3	9355883		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	0	4	15891608		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	0	5	264292875		action:p104-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	1	2	228151052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	1	3	9500000		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	1	4	17872000		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	1	5	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	2	2	51931647		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	2	3	0		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	2	4	44828353		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	2	5	96760000		action:p104-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	3	2	45930000		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	3	3	0		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	3	4	59431647		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	3	5	105361647		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	4	2	1471372		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	4	3	0		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	4	4	0		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	4	5	1471372		action:p104-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	5	2	1671372		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	5	3	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	5	4	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	5	5	1671372		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	6	2	0		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	6	3	0		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	6	4	1333122		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	6	5	1333122		action:p104-16 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	7	2	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	7	3	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	7	4	1333122		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	7	5	1333122		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	8	2	292448403		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	8	3	9355883		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	8	4	62053083		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	8	5	363857369		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p071-t463	9	2	275752424		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t3 unite:euro
+p071-t463	9	3	9500000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t5 unite:euro
+p071-t463	9	4	78636769		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t6 unite:euro
+p071-t463	9	5	363889193		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	0	1	0		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	0	2	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	0	3	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	0	4	0		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	0	5	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	0	6	255523052		action:p104-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	1	1	0		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	1	2	105426547		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	1	3	105426547		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	1	4	0		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	1	5	105361647		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	1	6	105361647		action:p104-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	2	1	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	2	2	1691658		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	2	3	1691658		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	2	4	0		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	2	5	1671372		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	2	6	1671372		action:p104-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	3	1	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	3	2	1333601		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	3	3	1333601		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	3	4	0		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	3	5	1333122		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	3	6	1333122		action:p104-16 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	4	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	4	2	363974858		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	4	3	363974858		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p074-t254	4	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:t2 unite:euro
+p074-t254	4	5	363889193		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 titre:hors-t2 unite:euro
+p074-t254	4	6	363889193		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
