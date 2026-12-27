@@ -28,6 +28,8 @@ valeurs:
   cout:
     nom: Coût
     # le produit auquel on renonce : une exonération de cotisations, une dépense fiscale
+  beneficiaires:
+    nom: Bénéficiaires
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
-  # depense, solde, beneficiaires, emplois (ETPT), schema-d-emplois,
+  # depense, solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.

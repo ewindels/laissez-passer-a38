@@ -1,4 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p048-c01	4	0	131000		depense-fiscale:100101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p048-c02	4	0	7026		depense-fiscale:100102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p048-t258	*	*			depense-fiscale:100101 edition:2026 grandeur:cout publication:plf unite:euro
 p048-t258	0	0	25000000	1000000	exercice:2024 statut:realisation
 p048-t258	0	1	23000000	1000000	exercice:2025 statut:prevision
@@ -7,6 +9,9 @@ p048-t464	*	*			depense-fiscale:100102 edition:2026 grandeur:cout publication:pl
 p048-t464	0	0	24000000	1000000	exercice:2024 statut:realisation
 p048-t464	0	1	29000000	1000000	exercice:2025 statut:prevision
 p048-t464	0	2	30000000	1000000	exercice:2026 statut:prevision
+p049-c01	4	0	6558		depense-fiscale:100105 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p049-c02	4	0	917		depense-fiscale:100114 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p049-c03	4	0	7156531		depense-fiscale:100201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p049-t145	*	*			depense-fiscale:100105 edition:2026 grandeur:cout publication:plf unite:euro
 p049-t145	0	0	3000000	1000000	exercice:2024 statut:realisation
 p049-t145	0	1	3000000	1000000	exercice:2025 statut:prevision
@@ -19,6 +24,9 @@ p049-t527	*	*			depense-fiscale:100201 edition:2026 grandeur:cout publication:pl
 p049-t527	0	0	390000000	1000000	exercice:2024 statut:realisation
 p049-t527	0	1	419000000	1000000	exercice:2025 statut:prevision
 p049-t527	0	2	11000000	1000000	exercice:2026 statut:prevision
+p050-c01	4	0	2323		depense-fiscale:100202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p050-c02	4	0	1339289		depense-fiscale:110102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p050-c03	4	0	782965		depense-fiscale:110103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p050-t145	*	*			depense-fiscale:100202 edition:2026 grandeur:cout publication:plf unite:euro
 p050-t145	0	0	6000000	1000000	exercice:2024 statut:realisation
 p050-t145	0	1	7000000	1000000	exercice:2025 statut:prevision
@@ -31,6 +39,9 @@ p050-t599	*	*			depense-fiscale:110103 edition:2026 grandeur:cout publication:pl
 p050-t599	0	0	493000000	1000000	exercice:2024 statut:realisation
 p050-t599	0	1	475000000	1000000	exercice:2025 statut:prevision
 p050-t599	0	2	475000000	1000000	exercice:2026 statut:prevision
+p051-c01	4	0	1480072		depense-fiscale:110104 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p051-c02	4	0	132147		depense-fiscale:110107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p051-c03	4	0	335071		depense-fiscale:110109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p051-t135	*	*			depense-fiscale:110104 edition:2026 grandeur:cout publication:plf unite:euro
 p051-t135	0	0	523000000	1000000	exercice:2024 statut:realisation
 p051-t135	0	1	538000000	1000000	exercice:2025 statut:prevision
@@ -43,6 +54,9 @@ p051-t507	*	*			depense-fiscale:110109 edition:2026 grandeur:cout publication:pl
 p051-t507	0	0	177000000	1000000	exercice:2024 statut:realisation
 p051-t507	0	1	177000000	1000000	exercice:2025 statut:prevision
 p051-t507	0	2	177000000	1000000	exercice:2026 statut:prevision
+p052-c01	4	0	1714497		depense-fiscale:110110 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p052-c02	4	0	5621930		depense-fiscale:110201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p052-c03	4	0	1297871		depense-fiscale:110202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p052-t145	*	*			depense-fiscale:110110 edition:2026 grandeur:cout publication:plf unite:euro
 p052-t145	0	0	849000000	1000000	exercice:2024 statut:realisation
 p052-t145	0	1	865000000	1000000	exercice:2025 statut:prevision
@@ -55,6 +69,9 @@ p052-t527	*	*			depense-fiscale:110202 edition:2026 grandeur:cout publication:pl
 p052-t527	0	0	149000000	1000000	exercice:2024 statut:realisation
 p052-t527	0	1	156000000	1000000	exercice:2025 statut:prevision
 p052-t527	0	2	156000000	1000000	exercice:2026 statut:prevision
+p053-c01	4	0	1928960		depense-fiscale:110203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p053-c02	4	0	33447		depense-fiscale:110205 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p053-c03	4	0	8048		depense-fiscale:110210 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p053-t135	*	*			depense-fiscale:110203 edition:2026 grandeur:cout publication:plf unite:euro
 p053-t135	0	0	1737000000	1000000	exercice:2024 statut:realisation
 p053-t135	0	1	1799000000	1000000	exercice:2025 statut:prevision
@@ -67,6 +84,9 @@ p053-t518	*	*			depense-fiscale:110210 edition:2026 grandeur:cout publication:pl
 p053-t518	0	0	22000000	1000000	exercice:2024 statut:realisation
 p053-t518	0	1	20000000	1000000	exercice:2025 statut:prevision
 p053-t518	0	2	21000000	1000000	exercice:2026 statut:prevision
+p054-c01	4	0	274148		depense-fiscale:110211 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p054-c02	4	0	430606		depense-fiscale:110213 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p054-c03	4	0	3216467		depense-fiscale:110215 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p054-t135	*	*			depense-fiscale:110211 edition:2026 grandeur:cout publication:plf unite:euro
 p054-t135	0	0	136000000	1000000	exercice:2024 statut:realisation
 p054-t135	0	1	143000000	1000000	exercice:2025 statut:prevision
@@ -77,6 +97,9 @@ p054-t321	0	2	339000000	1000000	exercice:2026 statut:prevision
 p054-t497	*	*			depense-fiscale:110215 edition:2026 grandeur:cout publication:plf unite:euro
 p054-t497	0	0	221000000	1000000	exercice:2024 statut:realisation
 p054-t497	0	1	229000000	1000000	exercice:2025 statut:prevision
+p055-c01	4	0	46495		depense-fiscale:110216 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p055-c02	4	0	29528		depense-fiscale:110218 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p055-c03	4	0	18402		depense-fiscale:110223 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p055-t145	*	*			depense-fiscale:110216 edition:2026 grandeur:cout publication:plf unite:euro
 p055-t145	0	0	76000000	1000000	exercice:2024 statut:realisation
 p055-t145	0	1	52000000	1000000	exercice:2025 statut:prevision
@@ -89,6 +112,9 @@ p055-t527	*	*			depense-fiscale:110223 edition:2026 grandeur:cout publication:pl
 p055-t527	0	0	52000000	1000000	exercice:2024 statut:realisation
 p055-t527	0	1	56000000	1000000	exercice:2025 statut:prevision
 p055-t527	0	2	56000000	1000000	exercice:2026 statut:prevision
+p056-c01	4	0	55898		depense-fiscale:110224 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p056-c02	4	0	12069		depense-fiscale:110228 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p056-c03	4	0	362		depense-fiscale:110229 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p056-t145	*	*			depense-fiscale:110224 edition:2026 grandeur:cout publication:plf unite:euro
 p056-t145	0	0	775000000	1000000	exercice:2024 statut:realisation
 p056-t145	0	1	825000000	1000000	exercice:2025 statut:prevision
@@ -96,6 +122,9 @@ p056-t145	0	2	831000000	1000000	exercice:2026 statut:prevision
 p056-t321	*	*			depense-fiscale:110228 edition:2026 grandeur:cout publication:plf unite:euro
 p056-t321	0	0	17000000	1000000	exercice:2024 statut:realisation
 p056-t321	0	1	9000000	1000000	exercice:2025 statut:prevision
+p057-c01	4	0	60200		depense-fiscale:110236 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p057-c02	4	0	34455		depense-fiscale:110240 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p057-c03	4	0	5006		depense-fiscale:110241 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p057-t135	*	*			depense-fiscale:110236 edition:2026 grandeur:cout publication:plf unite:euro
 p057-t135	0	0	52000000	1000000	exercice:2024 statut:realisation
 p057-t135	0	1	15000000	1000000	exercice:2025 statut:prevision
@@ -107,6 +136,9 @@ p057-t311	0	2	36000000	1000000	exercice:2026 statut:prevision
 p057-t516	*	*			depense-fiscale:110241 edition:2026 grandeur:cout publication:plf statut:prevision unite:euro
 p057-t516	0	1	1000000	1000000	exercice:2025
 p057-t516	0	2	1000000	1000000	exercice:2026
+p058-c01	4	0	1517485		depense-fiscale:110242 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p058-c02	4	0	8738		depense-fiscale:110244 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p058-c03	4	0	2751		depense-fiscale:110245 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p058-t135	*	*			depense-fiscale:110242 edition:2026 grandeur:cout publication:plf unite:euro
 p058-t135	0	0	217000000	1000000	exercice:2024 statut:realisation
 p058-t135	0	1	225000000	1000000	exercice:2025 statut:prevision
@@ -118,6 +150,9 @@ p058-t518	*	*			depense-fiscale:110245 edition:2026 grandeur:cout publication:pl
 p058-t518	0	0	6000000	1000000	exercice:2024 statut:realisation
 p058-t518	0	1	10000000	1000000	exercice:2025 statut:prevision
 p058-t518	0	2	10000000	1000000	exercice:2026 statut:prevision
+p059-c01	4	0	4909243		depense-fiscale:110246 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p059-c02	4	0	756		depense-fiscale:110248 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p059-c03	4	0	5119		depense-fiscale:110249 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p059-t135	*	*			depense-fiscale:110246 edition:2026 grandeur:cout publication:plf unite:euro
 p059-t135	0	0	6420000000	1000000	exercice:2024 statut:realisation
 p059-t135	0	1	7029000000	1000000	exercice:2025 statut:prevision
@@ -130,6 +165,9 @@ p059-t527	*	*			depense-fiscale:110249 edition:2026 grandeur:cout publication:pl
 p059-t527	0	0	37000000	1000000	exercice:2024 statut:realisation
 p059-t527	0	1	44000000	1000000	exercice:2025 statut:prevision
 p059-t527	0	2	45000000	1000000	exercice:2026 statut:prevision
+p060-c01	4	0	25367		depense-fiscale:110250 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p060-c02	4	0	16859		depense-fiscale:110251 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p060-c03	4	0	72945		depense-fiscale:110252 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p060-t145	*	*			depense-fiscale:110250 edition:2026 grandeur:cout publication:plf unite:euro
 p060-t145	0	0	39000000	1000000	exercice:2024 statut:realisation
 p060-t145	0	1	35000000	1000000	exercice:2025 statut:prevision
@@ -142,6 +180,8 @@ p060-t560	*	*			depense-fiscale:110252 edition:2026 grandeur:cout publication:pl
 p060-t560	0	0	189000000	1000000	exercice:2024 statut:realisation
 p060-t560	0	1	169000000	1000000	exercice:2025 statut:prevision
 p060-t560	0	2	176000000	1000000	exercice:2026 statut:prevision
+p061-c01	4	0	891		depense-fiscale:110256 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p061-c03	4	0	15781		depense-fiscale:110259 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p061-t145	*	*			depense-fiscale:110256 edition:2026 grandeur:cout publication:plf unite:euro
 p061-t145	0	0	15000000	1000000	exercice:2024 statut:realisation
 p061-t145	0	1	12000000	1000000	exercice:2025 statut:prevision
@@ -150,6 +190,9 @@ p061-t528	*	*			depense-fiscale:110259 edition:2026 grandeur:cout publication:pl
 p061-t528	0	0	41000000	1000000	exercice:2024 statut:realisation
 p061-t528	0	1	37000000	1000000	exercice:2025 statut:prevision
 p061-t528	0	2	37000000	1000000	exercice:2026 statut:prevision
+p062-c01	4	0	2758		depense-fiscale:110260 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p062-c02	4	0	384000		depense-fiscale:110261 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p062-c03	4	0	19823		depense-fiscale:110262 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p062-t145	*	*			depense-fiscale:110260 edition:2026 grandeur:cout publication:plf unite:euro
 p062-t145	0	0	3000000	1000000	exercice:2024 statut:realisation
 p062-t145	0	1	5000000	1000000	exercice:2025 statut:prevision
@@ -162,6 +205,9 @@ p062-t507	*	*			depense-fiscale:110262 edition:2026 grandeur:cout publication:pl
 p062-t507	0	0	20000000	1000000	exercice:2024 statut:realisation
 p062-t507	0	1	22000000	1000000	exercice:2025 statut:prevision
 p062-t507	0	2	22000000	1000000	exercice:2026 statut:prevision
+p063-c01	4	0	1131		depense-fiscale:110263 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p063-c02	4	0	2091		depense-fiscale:110265 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p063-c03	4	0	6226		depense-fiscale:110266 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p063-t311	*	*			depense-fiscale:110265 edition:2026 grandeur:cout publication:plf unite:euro
 p063-t311	0	0	5000000	1000000	exercice:2024 statut:realisation
 p063-t311	0	1	5000000	1000000	exercice:2025 statut:prevision
@@ -170,6 +216,9 @@ p063-t484	*	*			depense-fiscale:110266 edition:2026 grandeur:cout publication:pl
 p063-t484	0	0	8000000	1000000	exercice:2024 statut:realisation
 p063-t484	0	1	9000000	1000000	exercice:2025 statut:prevision
 p063-t484	0	2	10000000	1000000	exercice:2026 statut:prevision
+p064-c01	4	0	47332		depense-fiscale:110268 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p064-c02	4	0	3947		depense-fiscale:110269 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p064-c03	4	0	0		depense-fiscale:110270 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p064-t122	*	*			depense-fiscale:110268 edition:2026 grandeur:cout publication:plf unite:euro
 p064-t122	0	0	13000000	1000000	exercice:2024 statut:realisation
 p064-t122	0	1	23000000	1000000	exercice:2025 statut:prevision
@@ -181,6 +230,8 @@ p064-t308	0	2	10000000	1000000	exercice:2026 statut:prevision
 p064-t484	*	*			depense-fiscale:110270 edition:2026 grandeur:cout publication:plf statut:prevision unite:euro
 p064-t484	0	1	7000000	1000000	exercice:2025
 p064-t484	0	2	10000000	1000000	exercice:2026
+p065-c01	4	0	0		depense-fiscale:110271 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p065-c02	4	0	594883		depense-fiscale:110302 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p065-t154	*	*			depense-fiscale:110271 edition:2026 grandeur:cout publication:plf statut:prevision unite:euro
 p065-t154	0	1	17000000	1000000	exercice:2025
 p065-t154	0	2	20000000	1000000	exercice:2026
@@ -193,6 +244,7 @@ p066-t413	*	*			depense-fiscale:120101 edition:2026 grandeur:cout publication:pl
 p066-t413	0	0	2000000	1000000	exercice:2024 statut:realisation
 p066-t413	0	1	2000000	1000000	exercice:2025 statut:prevision
 p066-t413	0	2	2000000	1000000	exercice:2026 statut:prevision
+p067-c03	4	0	5400000		depense-fiscale:120111 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p067-t166	*	*			depense-fiscale:120108 edition:2026 grandeur:cout publication:plf unite:euro
 p067-t166	0	0	2890000000	1000000	exercice:2024 statut:realisation
 p067-t166	0	1	2890000000	1000000	exercice:2025 statut:prevision
@@ -205,6 +257,9 @@ p067-t559	*	*			depense-fiscale:120111 edition:2026 grandeur:cout publication:pl
 p067-t559	0	0	519000000	1000000	exercice:2024 statut:realisation
 p067-t559	0	1	555000000	1000000	exercice:2025 statut:prevision
 p067-t559	0	2	555000000	1000000	exercice:2026 statut:prevision
+p068-c01	4	0	4880000		depense-fiscale:120112 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p068-c02	4	0	6100000		depense-fiscale:120113 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p068-c03	4	0	300000		depense-fiscale:120116 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p068-t145	*	*			depense-fiscale:120112 edition:2026 grandeur:cout publication:plf unite:euro
 p068-t145	0	0	87000000	1000000	exercice:2024 statut:realisation
 p068-t145	0	1	88000000	1000000	exercice:2025 statut:prevision
@@ -216,6 +271,7 @@ p068-t332	0	2	250000000	1000000	exercice:2026 statut:prevision
 p068-t516	*	*			depense-fiscale:120116 edition:2026 grandeur:cout publication:plf unite:euro
 p068-t516	0	0	8000000	1000000	exercice:2024 statut:realisation
 p068-t516	0	1	8000000	1000000	exercice:2025 statut:prevision
+p069-c03	4	0	69000		depense-fiscale:120124 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p069-t145	*	*			depense-fiscale:120117 edition:2026 grandeur:cout publication:plf unite:euro
 p069-t145	0	0	521000000	1000000	exercice:2024 statut:realisation
 p069-t145	0	1	533000000	1000000	exercice:2025 statut:prevision
@@ -225,6 +281,7 @@ p069-t321	0	0	79000000	1000000	exercice:2024 statut:realisation
 p069-t321	0	1	79000000	1000000	exercice:2025 statut:prevision
 p069-t321	0	2	79000000	1000000	exercice:2026 statut:prevision
 p069-t497	0	0	369000000	1000000	depense-fiscale:120124 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p070-c01	4	0	1135401		depense-fiscale:120126 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p070-t166	*	*			depense-fiscale:120126 edition:2026 grandeur:cout publication:plf unite:euro
 p070-t166	0	0	93000000	1000000	exercice:2024 statut:realisation
 p070-t166	0	1	79000000	1000000	exercice:2025 statut:prevision
@@ -237,6 +294,8 @@ p070-t537	*	*			depense-fiscale:120128 edition:2026 grandeur:cout publication:pl
 p070-t537	0	0	44000000	1000000	exercice:2024 statut:realisation
 p070-t537	0	1	44000000	1000000	exercice:2025 statut:prevision
 p070-t537	0	2	44000000	1000000	exercice:2026 statut:prevision
+p071-c01	4	0	758		depense-fiscale:120129 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p071-c02	4	0	17574		depense-fiscale:120131 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p071-t362	*	*			depense-fiscale:120131 edition:2026 grandeur:cout publication:plf unite:euro
 p071-t362	0	0	388000000	1000000	exercice:2024 statut:realisation
 p071-t362	0	1	394000000	1000000	exercice:2025 statut:prevision
@@ -245,6 +304,8 @@ p071-t548	*	*			depense-fiscale:120132 edition:2026 grandeur:cout publication:pl
 p071-t548	0	0	312000000	1000000	exercice:2024 statut:realisation
 p071-t548	0	1	314000000	1000000	exercice:2025 statut:prevision
 p071-t548	0	2	320000000	1000000	exercice:2026 statut:prevision
+p072-c01	4	0	13256		depense-fiscale:120133 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p072-c03	4	0	540439		depense-fiscale:120138 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p072-t135	*	*			depense-fiscale:120133 edition:2026 grandeur:cout publication:plf unite:euro
 p072-t135	0	0	8000000	1000000	exercice:2024 statut:realisation
 p072-t135	0	1	9000000	1000000	exercice:2025 statut:prevision
@@ -257,6 +318,8 @@ p072-t516	*	*			depense-fiscale:120138 edition:2026 grandeur:cout publication:pl
 p072-t516	0	0	284000000	1000000	exercice:2024 statut:realisation
 p072-t516	0	1	285000000	1000000	exercice:2025 statut:prevision
 p072-t516	0	2	285000000	1000000	exercice:2026 statut:prevision
+p073-c01	4	0	12532		depense-fiscale:120139 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p073-c03	4	0	25		depense-fiscale:120141 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p073-t156	*	*			depense-fiscale:120139 edition:2026 grandeur:cout publication:plf unite:euro
 p073-t156	0	0	8000000	1000000	exercice:2024 statut:realisation
 p073-t156	0	1	5000000	1000000	exercice:2025 statut:prevision
@@ -265,6 +328,7 @@ p073-t332	*	*			depense-fiscale:120140 edition:2026 grandeur:cout publication:pl
 p073-t332	0	0	2000000	1000000	exercice:2024 statut:realisation
 p073-t332	0	1	3000000	1000000	exercice:2025 statut:prevision
 p073-t332	0	2	3000000	1000000	exercice:2026 statut:prevision
+p074-c02	4	0	173		depense-fiscale:120143 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p074-t156	*	*			depense-fiscale:120142 edition:2026 grandeur:cout publication:plf unite:euro
 p074-t156	0	0	17000000	1000000	exercice:2024 statut:realisation
 p074-t156	0	1	17000000	1000000	exercice:2025 statut:prevision
@@ -277,6 +341,7 @@ p074-t528	*	*			depense-fiscale:120144 edition:2026 grandeur:cout publication:pl
 p074-t528	0	0	12000000	1000000	exercice:2024 statut:realisation
 p074-t528	0	1	8000000	1000000	exercice:2025 statut:prevision
 p074-t528	0	2	8000000	1000000	exercice:2026 statut:prevision
+p075-c01	4	0	25225		depense-fiscale:120145 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p075-t145	*	*			depense-fiscale:120145 edition:2026 grandeur:cout publication:plf unite:euro
 p075-t145	0	0	15000000	1000000	exercice:2024 statut:realisation
 p075-t145	0	1	15000000	1000000	exercice:2025 statut:prevision
@@ -289,6 +354,7 @@ p075-t527	*	*			depense-fiscale:120147 edition:2026 grandeur:cout publication:pl
 p075-t527	0	0	3000000	1000000	exercice:2024 statut:realisation
 p075-t527	0	1	3000000	1000000	exercice:2025 statut:prevision
 p075-t527	0	2	3000000	1000000	exercice:2026 statut:prevision
+p076-c01	4	0	5870000		depense-fiscale:120201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p076-t160	*	*			depense-fiscale:120201 edition:2026 grandeur:cout publication:plf unite:euro
 p076-t160	0	0	60000000	1000000	exercice:2024 statut:realisation
 p076-t160	0	1	61000000	1000000	exercice:2025 statut:prevision
@@ -301,6 +367,8 @@ p076-t512	*	*			depense-fiscale:120203 edition:2026 grandeur:cout publication:pl
 p076-t512	0	0	139000000	1000000	exercice:2024 statut:realisation
 p076-t512	0	1	140000000	1000000	exercice:2025 statut:prevision
 p076-t512	0	2	140000000	1000000	exercice:2026 statut:prevision
+p077-c02	4	0	1364741		depense-fiscale:120205 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p077-c03	4	0	407228		depense-fiscale:120206 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p077-t145	*	*			depense-fiscale:120204 edition:2026 grandeur:cout publication:plf unite:euro
 p077-t145	0	0	597000000	1000000	exercice:2024 statut:realisation
 p077-t145	0	1	621000000	1000000	exercice:2025 statut:prevision
@@ -312,6 +380,8 @@ p077-t507	*	*			depense-fiscale:120206 edition:2026 grandeur:cout publication:pl
 p077-t507	0	0	80000000	1000000	exercice:2024 statut:realisation
 p077-t507	0	1	90000000	1000000	exercice:2025 statut:prevision
 p077-t507	0	2	100000000	1000000	exercice:2026 statut:prevision
+p078-c01	4	0	15085237		depense-fiscale:120401 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p078-c02	4	0	13751		depense-fiscale:120402 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p078-t150	*	*			depense-fiscale:120401 edition:2026 grandeur:cout publication:plf unite:euro
 p078-t150	0	0	4803000000	1000000	exercice:2024 statut:realisation
 p078-t150	0	1	5322000000	1000000	exercice:2025 statut:prevision
@@ -324,6 +394,9 @@ p078-t563	*	*			depense-fiscale:120501 edition:2026 grandeur:cout publication:pl
 p078-t563	0	0	427000000	1000000	exercice:2024 statut:realisation
 p078-t563	0	1	427000000	1000000	exercice:2025 statut:prevision
 p078-t563	0	2	427000000	1000000	exercice:2026 statut:prevision
+p079-c01	4	0	700		depense-fiscale:120503 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p079-c02	4	0	1500		depense-fiscale:120504 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
+p079-c03	4	0	1100		depense-fiscale:120506 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p079-t145	*	*			depense-fiscale:120503 edition:2026 grandeur:cout publication:plf unite:euro
 p079-t145	0	0	5000000	1000000	exercice:2024 statut:realisation
 p079-t145	0	1	6000000	1000000	exercice:2025 statut:prevision
@@ -333,6 +406,9 @@ p079-t372	0	1	62000000	1000000	exercice:2025 statut:prevision
 p079-t567	*	*			depense-fiscale:120506 edition:2026 grandeur:cout publication:plf unite:euro
 p079-t567	0	0	6000000	1000000	exercice:2024 statut:realisation
 p079-t567	0	1	6000000	1000000	exercice:2025 statut:prevision
+p080-c01	4	0	78156		depense-fiscale:120508 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p080-c02	4	0	0		depense-fiscale:120509 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p080-c03	4	0	0		depense-fiscale:120510 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p080-t156	*	*			depense-fiscale:120508 edition:2026 grandeur:cout publication:plf unite:euro
 p080-t156	0	0	328000000	1000000	exercice:2024 statut:realisation
 p080-t156	0	1	365000000	1000000	exercice:2025 statut:prevision
@@ -341,11 +417,16 @@ p080-t351	*	*			depense-fiscale:120509 edition:2026 grandeur:cout publication:pl
 p080-t351	0	0	0	1000000	exercice:2024 statut:realisation
 p080-t351	0	1	1000000	1000000	exercice:2025 statut:prevision
 p080-t351	0	2	0	1000000	exercice:2026 statut:prevision
+p081-c02	4	0	1942000		depense-fiscale:130201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p081-c03	4	0	36000		depense-fiscale:130204 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p081-t376	0	0	1990000000	1000000	depense-fiscale:130201 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
 p081-t571	*	*			depense-fiscale:130204 edition:2026 grandeur:cout publication:plf unite:euro
 p081-t571	0	0	16000000	1000000	exercice:2024 statut:realisation
 p081-t571	0	1	14000000	1000000	exercice:2025 statut:prevision
 p081-t571	0	2	12000000	1000000	exercice:2026 statut:prevision
+p082-c01	4	0	35000		depense-fiscale:130208 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p082-c02	4	0	3500		depense-fiscale:130209 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p082-c03	4	0	9000		depense-fiscale:130211 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p082-t156	*	*			depense-fiscale:130208 edition:2026 grandeur:cout publication:plf unite:euro
 p082-t156	0	0	10000000	1000000	exercice:2024 statut:realisation
 p082-t156	0	1	10000000	1000000	exercice:2025 statut:prevision
@@ -358,6 +439,9 @@ p082-t557	*	*			depense-fiscale:130211 edition:2026 grandeur:cout publication:pl
 p082-t557	0	0	5000000	1000000	exercice:2024 statut:realisation
 p082-t557	0	1	5000000	1000000	exercice:2025 statut:prevision
 p082-t557	0	2	5000000	1000000	exercice:2026 statut:prevision
+p083-c01	4	0	540		depense-fiscale:130213 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p083-c02	4	0	17000		depense-fiscale:130214 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p083-c03	4	0	55000		depense-fiscale:130215 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p083-t135	*	*			depense-fiscale:130213 edition:2026 grandeur:cout publication:plf unite:euro
 p083-t135	0	0	1000000	1000000	exercice:2024 statut:realisation
 p083-t135	0	1	1000000	1000000	exercice:2025 statut:prevision
@@ -370,6 +454,9 @@ p083-t526	*	*			depense-fiscale:130215 edition:2026 grandeur:cout publication:pl
 p083-t526	0	0	46000000	1000000	exercice:2024 statut:realisation
 p083-t526	0	1	43000000	1000000	exercice:2025 statut:prevision
 p083-t526	0	2	41000000	1000000	exercice:2026 statut:prevision
+p084-c01	4	0	3300		depense-fiscale:130217 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p084-c02	4	0	25000		depense-fiscale:130218 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p084-c03	4	0	3900		depense-fiscale:130302 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p084-t145	*	*			depense-fiscale:130217 edition:2026 grandeur:cout publication:plf unite:euro
 p084-t145	0	0	3000000	1000000	exercice:2024 statut:realisation
 p084-t145	0	1	3000000	1000000	exercice:2025 statut:prevision
@@ -382,6 +469,7 @@ p084-t566	*	*			depense-fiscale:130302 edition:2026 grandeur:cout publication:pl
 p084-t566	0	0	55000000	1000000	exercice:2024 statut:realisation
 p084-t566	0	1	55000000	1000000	exercice:2025 statut:prevision
 p084-t566	0	2	55000000	1000000	exercice:2026 statut:prevision
+p085-c01	4	0	7620		depense-fiscale:130304 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p085-t145	*	*			depense-fiscale:130304 edition:2026 grandeur:cout publication:plf unite:euro
 p085-t145	0	0	10000000	1000000	exercice:2024 statut:realisation
 p085-t145	0	1	10000000	1000000	exercice:2025 statut:prevision
@@ -406,6 +494,7 @@ p086-t486	*	*			depense-fiscale:140105 edition:2026 grandeur:cout publication:pl
 p086-t486	0	0	145000000	1000000	exercice:2024 statut:realisation
 p086-t486	0	1	149000000	1000000	exercice:2025 statut:prevision
 p086-t486	0	2	108000000	1000000	exercice:2026 statut:prevision
+p087-c02	4	0	12000000		depense-fiscale:140109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p087-t135	*	*			depense-fiscale:140106 edition:2026 grandeur:cout publication:plf unite:euro
 p087-t135	0	0	11000000	1000000	exercice:2024 statut:realisation
 p087-t135	0	1	12000000	1000000	exercice:2025 statut:prevision
@@ -429,6 +518,8 @@ p088-t518	*	*			depense-fiscale:140122 edition:2026 grandeur:cout publication:pl
 p088-t518	0	0	9000000	1000000	exercice:2024 statut:realisation
 p088-t518	0	1	13000000	1000000	exercice:2025 statut:prevision
 p088-t518	0	2	13000000	1000000	exercice:2026 statut:prevision
+p089-c02	4	0	3795		depense-fiscale:140126 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p089-c03	4	0	0		depense-fiscale:140127 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p089-t135	*	*			depense-fiscale:140123 edition:2026 grandeur:cout publication:plf unite:euro
 p089-t135	0	0	158000000	1000000	exercice:2024 statut:realisation
 p089-t135	0	1	147000000	1000000	exercice:2025 statut:prevision
@@ -462,6 +553,7 @@ p092-t156	*	*			depense-fiscale:150120 edition:2026 grandeur:cout publication:pl
 p092-t156	0	0	35000000	1000000	exercice:2024 statut:realisation
 p092-t156	0	1	40000000	1000000	exercice:2025 statut:prevision
 p092-t156	0	2	40000000	1000000	exercice:2026 statut:prevision
+p093-c01	4	0	0		depense-fiscale:150211 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p093-t381	*	*			depense-fiscale:150403 edition:2026 grandeur:cout publication:plf unite:euro
 p093-t381	0	0	4000000	1000000	exercice:2024 statut:realisation
 p093-t381	0	1	4000000	1000000	exercice:2025 statut:prevision
@@ -470,6 +562,8 @@ p093-t567	*	*			depense-fiscale:150405 edition:2026 grandeur:cout publication:pl
 p093-t567	0	0	7000000	1000000	exercice:2024 statut:realisation
 p093-t567	0	1	7000000	1000000	exercice:2025 statut:prevision
 p093-t567	0	2	7000000	1000000	exercice:2026 statut:prevision
+p094-c02	4	0	3578		depense-fiscale:150515 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
+p094-c03	4	0	7473		depense-fiscale:150518 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p094-t354	*	*			depense-fiscale:150515 edition:2026 grandeur:cout publication:plf unite:euro
 p094-t354	0	0	84000000	1000000	exercice:2024 statut:realisation
 p094-t354	0	1	78000000	1000000	exercice:2025 statut:prevision
@@ -484,15 +578,20 @@ p095-t171	0	1	132000000	1000000	exercice:2025 statut:prevision
 p096-t518	*	*			depense-fiscale:150708 edition:2026 grandeur:cout publication:plf unite:euro
 p096-t518	0	0	100000000	1000000	exercice:2024 statut:realisation
 p096-t518	0	1	101000000	1000000	exercice:2025 statut:prevision
+p097-c02	4	0	1292		depense-fiscale:150712 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p097-c03	4	0	0		depense-fiscale:150714 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p097-t332	*	*			depense-fiscale:150712 edition:2026 grandeur:cout publication:plf unite:euro
 p097-t332	0	0	2000000	1000000	exercice:2024 statut:realisation
 p097-t332	0	1	6000000	1000000	exercice:2025 statut:prevision
 p097-t332	0	2	6000000	1000000	exercice:2026 statut:prevision
 p097-t527	0	0	0	1000000	depense-fiscale:150714 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p098-c03	4	0	10000		depense-fiscale:160204 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p098-t571	*	*			depense-fiscale:160204 edition:2026 grandeur:cout publication:plf unite:euro
 p098-t571	0	0	44000000	1000000	exercice:2024 statut:realisation
 p098-t571	0	1	47000000	1000000	exercice:2025 statut:prevision
 p098-t571	0	2	47000000	1000000	exercice:2026 statut:prevision
+p099-c02	4	0	127000		depense-fiscale:160207 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p099-c03	4	0	44900		depense-fiscale:160301 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p099-t145	*	*			depense-fiscale:160205 edition:2026 grandeur:cout publication:plf unite:euro
 p099-t145	0	0	7000000	1000000	exercice:2024 statut:realisation
 p099-t145	0	1	7000000	1000000	exercice:2025 statut:prevision
@@ -505,6 +604,8 @@ p099-t552	*	*			depense-fiscale:160301 edition:2026 grandeur:cout publication:pl
 p099-t552	0	0	31000000	1000000	exercice:2024 statut:realisation
 p099-t552	0	1	37000000	1000000	exercice:2025 statut:prevision
 p099-t552	0	2	37000000	1000000	exercice:2026 statut:prevision
+p100-c01	4	0	42100		depense-fiscale:160302 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p100-c03	4	0	392		depense-fiscale:160406 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p100-t135	*	*			depense-fiscale:160302 edition:2026 grandeur:cout publication:plf unite:euro
 p100-t135	0	0	61000000	1000000	exercice:2024 statut:realisation
 p100-t135	0	1	73000000	1000000	exercice:2025 statut:prevision
@@ -513,15 +614,21 @@ p100-t516	*	*			depense-fiscale:160406 edition:2026 grandeur:cout publication:pl
 p100-t516	0	0	1000000	1000000	exercice:2024 statut:realisation
 p100-t516	0	1	1000000	1000000	exercice:2025 statut:prevision
 p100-t516	0	2	1000000	1000000	exercice:2026 statut:prevision
+p101-c01	4	0	43739		depense-fiscale:170106 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p101-c02	4	0	228		depense-fiscale:170107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p101-c03	4	0	0		depense-fiscale:170108 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p101-t170	*	*			depense-fiscale:170106 edition:2026 grandeur:cout publication:plf unite:euro
 p101-t170	0	0	301000000	1000000	exercice:2024 statut:realisation
 p101-t170	0	1	73000000	1000000	exercice:2025 statut:prevision
 p101-t549	0	1	46000000	1000000	depense-fiscale:170108 edition:2026 exercice:2025 grandeur:cout publication:plf statut:prevision unite:euro
+p102-c01	4	0	10725		depense-fiscale:170201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p102-c02	4	0	500		depense-fiscale:170306 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p102-t150	*	*			depense-fiscale:170201 edition:2026 grandeur:cout publication:plf unite:euro
 p102-t150	0	0	65000000	1000000	exercice:2024 statut:realisation
 p102-t150	0	1	57000000	1000000	exercice:2025 statut:prevision
 p102-t150	0	2	57000000	1000000	exercice:2026 statut:prevision
 p102-t365	0	0	11000000	1000000	depense-fiscale:170306 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p103-c03	4	0	2700		depense-fiscale:180309 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p103-t380	*	*			depense-fiscale:180105 edition:2026 grandeur:cout publication:plf unite:euro
 p103-t380	0	0	5000000	1000000	exercice:2024 statut:realisation
 p103-t380	0	1	6000000	1000000	exercice:2025 statut:prevision
@@ -530,6 +637,8 @@ p103-t586	*	*			depense-fiscale:180309 edition:2026 grandeur:cout publication:pl
 p103-t586	0	0	5000000	1000000	exercice:2024 statut:realisation
 p103-t586	0	1	5000000	1000000	exercice:2025 statut:prevision
 p103-t586	0	2	5000000	1000000	exercice:2026 statut:prevision
+p104-c01	4	0	23200		depense-fiscale:180310 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p104-c02	4	0	3190		depense-fiscale:190208 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p104-t166	0	0	2000000	1000000	depense-fiscale:180310 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
 p104-t448	*	*			depense-fiscale:190208 edition:2026 grandeur:cout publication:plf unite:euro
 p104-t448	0	0	85000000	1000000	exercice:2024 statut:realisation
@@ -538,10 +647,14 @@ p104-t448	0	2	85000000	1000000	exercice:2026 statut:prevision
 p105-t145	*	*			depense-fiscale:190212 edition:2026 grandeur:cout publication:plf unite:euro
 p105-t145	0	0	41000000	1000000	exercice:2024 statut:realisation
 p105-t145	0	1	41000000	1000000	exercice:2025 statut:prevision
+p106-c01	4	0	17593		depense-fiscale:200302 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p106-t273	*	*			depense-fiscale:200302 edition:2026 grandeur:cout publication:plf unite:euro
 p106-t273	0	0	7800000000	1000000	exercice:2024 statut:realisation
 p106-t273	0	1	8068000000	1000000	exercice:2025 statut:prevision
 p106-t273	0	2	8041000000	1000000	exercice:2026 statut:prevision
+p107-c01	4	0	11387		depense-fiscale:200310 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p107-c02	4	0	308		depense-fiscale:200311 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p107-c03	4	0	81900		depense-fiscale:200401 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p107-t135	*	*			depense-fiscale:200310 edition:2026 grandeur:cout publication:plf unite:euro
 p107-t135	0	0	330000000	1000000	exercice:2024 statut:realisation
 p107-t135	0	1	338000000	1000000	exercice:2025 statut:prevision
@@ -554,6 +667,8 @@ p107-t526	*	*			depense-fiscale:200401 edition:2026 grandeur:cout publication:pl
 p107-t526	0	0	289000000	1000000	exercice:2024 statut:realisation
 p107-t526	0	1	240000000	1000000	exercice:2025 statut:prevision
 p107-t526	0	2	200000000	1000000	exercice:2026 statut:prevision
+p108-c01	4	0	436		depense-fiscale:200402 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p108-c02	4	0	1004		depense-fiscale:200403 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p108-t156	*	*			depense-fiscale:200402 edition:2026 grandeur:cout publication:plf unite:euro
 p108-t156	0	0	9000000	1000000	exercice:2024 statut:realisation
 p108-t156	0	1	13000000	1000000	exercice:2025 statut:prevision
@@ -562,6 +677,8 @@ p108-t351	*	*			depense-fiscale:200403 edition:2026 grandeur:cout publication:pl
 p108-t351	0	0	6000000	1000000	exercice:2024 statut:realisation
 p108-t351	0	1	5000000	1000000	exercice:2025 statut:prevision
 p108-t351	0	2	4000000	1000000	exercice:2026 statut:prevision
+p109-c01	4	0	5253		depense-fiscale:210203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p109-c02	4	0	4560		depense-fiscale:210305 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p109-t194	*	*			depense-fiscale:210203 edition:2026 grandeur:cout publication:plf unite:euro
 p109-t194	0	0	4000000	1000000	exercice:2024 statut:realisation
 p109-t194	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -570,6 +687,9 @@ p109-t399	*	*			depense-fiscale:210305 edition:2026 grandeur:cout publication:pl
 p109-t399	0	0	100000000	1000000	exercice:2024 statut:realisation
 p109-t399	0	1	83000000	1000000	exercice:2025 statut:prevision
 p109-t399	0	2	83000000	1000000	exercice:2026 statut:prevision
+p110-c01	4	0	19540		depense-fiscale:210308 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p110-c02	4	0	157399		depense-fiscale:210309 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p110-c03	4	0	44466		depense-fiscale:210313 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p110-t135	*	*			depense-fiscale:210308 edition:2026 grandeur:cout publication:plf unite:euro
 p110-t135	0	0	209000000	1000000	exercice:2024 statut:realisation
 p110-t135	0	1	223000000	1000000	exercice:2025 statut:prevision
@@ -582,6 +702,9 @@ p110-t486	*	*			depense-fiscale:210313 edition:2026 grandeur:cout publication:pl
 p110-t486	0	0	652000000	1000000	exercice:2024 statut:realisation
 p110-t486	0	1	697000000	1000000	exercice:2025 statut:prevision
 p110-t486	0	2	838000000	1000000	exercice:2026 statut:prevision
+p111-c01	4	0	204912		depense-fiscale:210315 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p111-c02	4	0	34180		depense-fiscale:210316 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p111-c03	4	0	3374		depense-fiscale:210318 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p111-t135	*	*			depense-fiscale:210315 edition:2026 grandeur:cout publication:plf unite:euro
 p111-t135	0	0	98000000	1000000	exercice:2024 statut:realisation
 p111-t135	0	1	109000000	1000000	exercice:2025 statut:prevision
@@ -593,6 +716,9 @@ p111-t505	*	*			depense-fiscale:210318 edition:2026 grandeur:cout publication:pl
 p111-t505	0	0	62000000	1000000	exercice:2024 statut:realisation
 p111-t505	0	1	100000000	1000000	exercice:2025 statut:prevision
 p111-t505	0	2	100000000	1000000	exercice:2026 statut:prevision
+p112-c01	4	0	112632		depense-fiscale:210321 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p112-c02	4	0	9200		depense-fiscale:210322 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p112-c03	4	0	2285		depense-fiscale:210324 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p112-t135	*	*			depense-fiscale:210321 edition:2026 grandeur:cout publication:plf unite:euro
 p112-t135	0	0	102000000	1000000	exercice:2024 statut:realisation
 p112-t135	0	1	178000000	1000000	exercice:2025 statut:prevision
@@ -605,6 +731,9 @@ p112-t497	*	*			depense-fiscale:210324 edition:2026 grandeur:cout publication:pl
 p112-t497	0	0	158000000	1000000	exercice:2024 statut:realisation
 p112-t497	0	1	35000000	1000000	exercice:2025 statut:prevision
 p112-t497	0	2	35000000	1000000	exercice:2026 statut:prevision
+p113-c01	4	0	3510		depense-fiscale:210325 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p113-c02	4	0	1065		depense-fiscale:210326 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p113-c03	4	0	0		depense-fiscale:210327 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p113-t135	*	*			depense-fiscale:210325 edition:2026 grandeur:cout publication:plf unite:euro
 p113-t135	0	0	295000000	1000000	exercice:2024 statut:realisation
 p113-t135	0	1	295000000	1000000	exercice:2025 statut:prevision
@@ -612,6 +741,9 @@ p113-t311	*	*			depense-fiscale:210326 edition:2026 grandeur:cout publication:pl
 p113-t311	0	0	1199000000	1000000	exercice:2024 statut:realisation
 p113-t311	0	1	1258000000	1000000	exercice:2025 statut:prevision
 p113-t486	0	0	0	1000000	depense-fiscale:210327 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p114-c01	4	0	560		depense-fiscale:210328 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p114-c02	4	0	64047		depense-fiscale:210329 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p114-c03	4	0	7210		depense-fiscale:210330 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p114-t133	*	*			depense-fiscale:210328 edition:2026 grandeur:cout publication:plf unite:euro
 p114-t133	0	0	4000000	1000000	exercice:2024 statut:realisation
 p114-t133	0	1	6000000	1000000	exercice:2025 statut:prevision
@@ -622,6 +754,9 @@ p114-t509	*	*			depense-fiscale:210330 edition:2026 grandeur:cout publication:pl
 p114-t509	0	0	18000000	1000000	exercice:2024 statut:realisation
 p114-t509	0	1	13000000	1000000	exercice:2025 statut:prevision
 p114-t509	0	2	13000000	1000000	exercice:2026 statut:prevision
+p115-c01	4	0	26		depense-fiscale:210331 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p115-c02	4	0	5314		depense-fiscale:210332 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p115-c03	4	0	0		depense-fiscale:210333 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p115-t135	*	*			depense-fiscale:210331 edition:2026 grandeur:cout publication:plf statut:prevision unite:euro
 p115-t135	0	1	32000000	1000000	exercice:2025
 p115-t135	0	2	32000000	1000000	exercice:2026
@@ -633,6 +768,9 @@ p115-t514	*	*			depense-fiscale:210333 edition:2026 grandeur:cout publication:pl
 p115-t514	0	0	0	1000000	exercice:2024 statut:realisation
 p115-t514	0	1	140000000	1000000	exercice:2025 statut:prevision
 p115-t514	0	2	140000000	1000000	exercice:2026 statut:prevision
+p116-c01	4	0	0		depense-fiscale:210334 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p116-c02	4	0	13200		depense-fiscale:220102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p116-c03	4	0	50400		depense-fiscale:220104 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p116-t135	*	*			depense-fiscale:210334 edition:2026 grandeur:cout publication:plf unite:euro
 p116-t135	0	0	0	1000000	exercice:2024 statut:realisation
 p116-t135	0	1	0	1000000	exercice:2025 statut:prevision
@@ -645,12 +783,18 @@ p116-t592	*	*			depense-fiscale:220104 edition:2026 grandeur:cout publication:pl
 p116-t592	0	0	411000000	1000000	exercice:2024 statut:realisation
 p116-t592	0	1	430000000	1000000	exercice:2025 statut:prevision
 p116-t592	0	2	376000000	1000000	exercice:2026 statut:prevision
+p117-c02	4	0	0		depense-fiscale:220109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p117-t342	*	*			depense-fiscale:220109 edition:2026 grandeur:cout publication:plf statut:prevision unite:euro
 p117-t342	0	1	5000000	1000000	exercice:2025
 p117-t342	0	2	60000000	1000000	exercice:2026
+p118-c01	4	0	649		depense-fiscale:230102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p118-c03	4	0	21		depense-fiscale:230104 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p118-t145	*	*			depense-fiscale:230102 edition:2026 grandeur:cout publication:plf unite:euro
 p118-t145	0	0	4000000	1000000	exercice:2024 statut:realisation
 p118-t145	0	1	4000000	1000000	exercice:2025 statut:prevision
+p119-c01	4	0	357		depense-fiscale:230105 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p119-c02	4	0	13		depense-fiscale:230106 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p119-c03	4	0	57		depense-fiscale:230303 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p119-t145	*	*			depense-fiscale:230105 edition:2026 grandeur:cout publication:plf unite:euro
 p119-t145	0	0	4000000	1000000	exercice:2024 statut:realisation
 p119-t145	0	1	3000000	1000000	exercice:2025 statut:prevision
@@ -659,6 +803,8 @@ p119-t556	*	*			depense-fiscale:230303 edition:2026 grandeur:cout publication:pl
 p119-t556	0	0	1000000	1000000	exercice:2024 statut:realisation
 p119-t556	0	1	1000000	1000000	exercice:2025 statut:prevision
 p119-t556	0	2	1000000	1000000	exercice:2026 statut:prevision
+p120-c01	4	0	0		depense-fiscale:230403 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p120-c02	4	0	201		depense-fiscale:230409 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p120-t150	*	*			depense-fiscale:230403 edition:2026 grandeur:cout publication:plf unite:euro
 p120-t150	0	0	0	1000000	exercice:2024 statut:realisation
 p120-t150	0	1	1000000	1000000	exercice:2025 statut:prevision
@@ -670,6 +816,9 @@ p120-t336	0	2	4000000	1000000	exercice:2026 statut:prevision
 p121-t135	*	*			depense-fiscale:230411 edition:2026 grandeur:cout publication:plf unite:euro
 p121-t135	0	0	60000000	1000000	exercice:2024 statut:realisation
 p121-t135	0	1	1000000	1000000	exercice:2025 statut:prevision
+p122-c01	4	0	9333		depense-fiscale:230602 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p122-c02	4	0	420		depense-fiscale:230604 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p122-c03	4	0	190		depense-fiscale:230605 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p122-t156	*	*			depense-fiscale:230602 edition:2026 grandeur:cout publication:plf unite:euro
 p122-t156	0	0	48000000	1000000	exercice:2024 statut:realisation
 p122-t156	0	1	42000000	1000000	exercice:2025 statut:prevision
@@ -682,6 +831,8 @@ p122-t537	*	*			depense-fiscale:230605 edition:2026 grandeur:cout publication:pl
 p122-t537	0	0	2000000	1000000	exercice:2024 statut:realisation
 p122-t537	0	1	1000000	1000000	exercice:2025 statut:prevision
 p122-t537	0	2	1000000	1000000	exercice:2026 statut:prevision
+p123-c01	4	0	564		depense-fiscale:230606 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p123-c03	4	0	365		depense-fiscale:230608 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p123-t145	*	*			depense-fiscale:230606 edition:2026 grandeur:cout publication:plf unite:euro
 p123-t145	0	0	5000000	1000000	exercice:2024 statut:realisation
 p123-t145	0	1	4000000	1000000	exercice:2025 statut:prevision
@@ -694,7 +845,10 @@ p123-t518	*	*			depense-fiscale:230608 edition:2026 grandeur:cout publication:pl
 p123-t518	0	0	3000000	1000000	exercice:2024 statut:realisation
 p123-t518	0	1	2000000	1000000	exercice:2025 statut:prevision
 p123-t518	0	2	2000000	1000000	exercice:2026 statut:prevision
+p124-c01	4	0	106		depense-fiscale:230609 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p124-t145	0	0	1000000	1000000	depense-fiscale:230609 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p125-c01	4	0	1032		depense-fiscale:300101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p125-c02	4	0	659		depense-fiscale:300102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p125-t279	*	*			depense-fiscale:300101 edition:2026 grandeur:cout publication:plf unite:euro
 p125-t279	0	0	192000000	1000000	exercice:2024 statut:realisation
 p125-t279	0	1	218000000	1000000	exercice:2025 statut:prevision
@@ -707,9 +861,13 @@ p126-t539	*	*			depense-fiscale:300110 edition:2026 grandeur:cout publication:pl
 p126-t539	0	0	4000000	1000000	exercice:2024 statut:realisation
 p126-t539	0	1	4000000	1000000	exercice:2025 statut:prevision
 p126-t539	0	2	4000000	1000000	exercice:2026 statut:prevision
+p127-c02	4	0	30		depense-fiscale:300203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p127-t336	*	*			depense-fiscale:300203 edition:2026 grandeur:cout publication:plf unite:euro
 p127-t336	0	0	98000000	1000000	exercice:2024 statut:realisation
 p127-t336	0	1	148000000	1000000	exercice:2025 statut:prevision
+p128-c01	4	0	234		depense-fiscale:300206 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p128-c02	4	0	152		depense-fiscale:300208 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p128-c03	4	0	22		depense-fiscale:300209 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p128-t187	*	*			depense-fiscale:300206 edition:2026 grandeur:cout publication:plf unite:euro
 p128-t187	0	0	648000000	1000000	exercice:2024 statut:realisation
 p128-t187	0	1	492000000	1000000	exercice:2025 statut:prevision
@@ -720,6 +878,8 @@ p128-t570	*	*			depense-fiscale:300209 edition:2026 grandeur:cout publication:pl
 p128-t570	0	0	3000000	1000000	exercice:2024 statut:realisation
 p128-t570	0	1	3000000	1000000	exercice:2025 statut:prevision
 p128-t570	0	2	3000000	1000000	exercice:2026 statut:prevision
+p129-c01	4	0	280		depense-fiscale:300210 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p129-c02	4	0	5267		depense-fiscale:300211 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p129-t135	*	*			depense-fiscale:300210 edition:2026 grandeur:cout publication:plf unite:euro
 p129-t135	0	0	600000000	1000000	exercice:2024 statut:realisation
 p129-t135	0	1	556000000	1000000	exercice:2025 statut:prevision
@@ -729,6 +889,9 @@ p129-t321	0	0	151000000	1000000	exercice:2024 statut:realisation
 p129-t321	0	1	151000000	1000000	exercice:2025 statut:prevision
 p129-t321	0	2	151000000	1000000	exercice:2026 statut:prevision
 p129-t527	0	1	0	1000000	depense-fiscale:300303 edition:2026 exercice:2025 grandeur:cout publication:plf statut:prevision unite:euro
+p130-c01	4	0	123		depense-fiscale:310206 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p130-c02	4	0	6030		depense-fiscale:320105 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p130-c03	4	0	952		depense-fiscale:320113 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p130-t168	*	*			depense-fiscale:310206 edition:2026 grandeur:cout publication:plf unite:euro
 p130-t168	0	0	1000000	1000000	exercice:2024 statut:realisation
 p130-t168	0	1	1000000	1000000	exercice:2025 statut:prevision
@@ -749,6 +912,9 @@ p131-t558	*	*			depense-fiscale:320118 edition:2026 grandeur:cout publication:pl
 p131-t558	0	0	1000000	1000000	exercice:2024 statut:realisation
 p131-t558	0	1	14000000	1000000	exercice:2025 statut:prevision
 p131-t558	0	2	0	1000000	exercice:2026 statut:prevision
+p132-c01	4	0	78		depense-fiscale:320119 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p132-c02	4	0	169		depense-fiscale:320121 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p132-c03	4	0	60		depense-fiscale:320122 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p132-t145	*	*			depense-fiscale:320119 edition:2026 grandeur:cout publication:plf unite:euro
 p132-t145	0	0	625000000	1000000	exercice:2024 statut:realisation
 p132-t145	0	1	1435000000	1000000	exercice:2025 statut:prevision
@@ -757,6 +923,8 @@ p132-t330	*	*			depense-fiscale:320121 edition:2026 grandeur:cout publication:pl
 p132-t330	0	0	152000000	1000000	exercice:2024 statut:realisation
 p132-t330	0	1	164000000	1000000	exercice:2025 statut:prevision
 p132-t330	0	2	156000000	1000000	exercice:2026 statut:prevision
+p133-c01	4	0	620		depense-fiscale:320128 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p133-c02	4	0	396		depense-fiscale:320129 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p133-t135	*	*			depense-fiscale:320128 edition:2026 grandeur:cout publication:plf unite:euro
 p133-t135	0	0	30000000	1000000	exercice:2024 statut:realisation
 p133-t135	0	1	31000000	1000000	exercice:2025 statut:prevision
@@ -765,6 +933,9 @@ p133-t311	*	*			depense-fiscale:320129 edition:2026 grandeur:cout publication:pl
 p133-t311	0	0	224000000	1000000	exercice:2024 statut:realisation
 p133-t311	0	1	223000000	1000000	exercice:2025 statut:prevision
 p133-t311	0	2	263000000	1000000	exercice:2026 statut:prevision
+p134-c01	4	0	108		depense-fiscale:320135 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p134-c02	4	0	44		depense-fiscale:320136 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p134-c03	4	0	58		depense-fiscale:320138 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p134-t135	*	*			depense-fiscale:320135 edition:2026 grandeur:cout publication:plf unite:euro
 p134-t135	0	0	66000000	1000000	exercice:2024 statut:realisation
 p134-t135	0	1	75000000	1000000	exercice:2025 statut:prevision
@@ -773,6 +944,9 @@ p134-t321	*	*			depense-fiscale:320136 edition:2026 grandeur:cout publication:pl
 p134-t321	0	0	258000000	1000000	exercice:2024 statut:realisation
 p134-t321	0	1	258000000	1000000	exercice:2025 statut:prevision
 p134-t321	0	2	258000000	1000000	exercice:2026 statut:prevision
+p135-c01	4	0	81		depense-fiscale:320140 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p135-c02	4	0	19		depense-fiscale:320141 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p135-c03	4	0	612		depense-fiscale:320142 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p135-t145	*	*			depense-fiscale:320140 edition:2026 grandeur:cout publication:plf unite:euro
 p135-t145	0	0	212000000	1000000	exercice:2024 statut:realisation
 p135-t145	0	1	117000000	1000000	exercice:2025 statut:prevision
@@ -785,6 +959,9 @@ p135-t549	*	*			depense-fiscale:320142 edition:2026 grandeur:cout publication:pl
 p135-t549	0	0	41000000	1000000	exercice:2024 statut:realisation
 p135-t549	0	1	47000000	1000000	exercice:2025 statut:prevision
 p135-t549	0	2	47000000	1000000	exercice:2026 statut:prevision
+p136-c01	4	0	1262		depense-fiscale:320143 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p136-c02	4	0	77		depense-fiscale:320145 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p136-c03	4	0	66		depense-fiscale:320146 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p136-t135	*	*			depense-fiscale:320143 edition:2026 grandeur:cout publication:plf unite:euro
 p136-t135	0	0	3000000	1000000	exercice:2024 statut:realisation
 p136-t135	0	1	4000000	1000000	exercice:2025 statut:prevision
@@ -797,6 +974,9 @@ p136-t507	*	*			depense-fiscale:320146 edition:2026 grandeur:cout publication:pl
 p136-t507	0	0	31000000	1000000	exercice:2024 statut:realisation
 p136-t507	0	1	31000000	1000000	exercice:2025 statut:prevision
 p136-t507	0	2	31000000	1000000	exercice:2026 statut:prevision
+p137-c01	4	0	5		depense-fiscale:320147 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p137-c02	4	0	53		depense-fiscale:320148 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p137-c03	4	0	0		depense-fiscale:320149 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p137-t145	*	*			depense-fiscale:320147 edition:2026 grandeur:cout publication:plf unite:euro
 p137-t145	0	0	1000000	1000000	exercice:2024 statut:realisation
 p137-t145	0	1	6000000	1000000	exercice:2025 statut:prevision
@@ -810,6 +990,7 @@ p138-t300	*	*			depense-fiscale:430101 edition:2026 grandeur:cout publication:pl
 p138-t300	0	0	5000000	1000000	exercice:2024 statut:realisation
 p138-t300	0	1	0	1000000	exercice:2025 statut:prevision
 p138-t300	0	2	0	1000000	exercice:2026 statut:prevision
+p139-c01	4	0	26087		depense-fiscale:440102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p139-t145	*	*			depense-fiscale:440102 edition:2026 grandeur:cout publication:plf unite:euro
 p139-t145	0	0	46000000	1000000	exercice:2024 statut:realisation
 p139-t145	0	1	49000000	1000000	exercice:2025 statut:prevision
@@ -818,6 +999,7 @@ p139-t351	*	*			depense-fiscale:440103 edition:2026 grandeur:cout publication:pl
 p139-t351	0	0	9000000	1000000	exercice:2024 statut:realisation
 p139-t351	0	1	9000000	1000000	exercice:2025 statut:prevision
 p139-t351	0	2	9000000	1000000	exercice:2026 statut:prevision
+p140-c01	4	0	35010		depense-fiscale:440201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p140-t150	*	*			depense-fiscale:440201 edition:2026 grandeur:cout publication:plf unite:euro
 p140-t150	0	0	150000000	1000000	exercice:2024 statut:realisation
 p140-t150	0	1	160000000	1000000	exercice:2025 statut:prevision
@@ -826,6 +1008,7 @@ p141-t439	*	*			depense-fiscale:500102 edition:2026 grandeur:cout publication:pl
 p141-t439	0	0	8000000	1000000	exercice:2024 statut:realisation
 p141-t439	0	1	8000000	1000000	exercice:2025 statut:prevision
 p141-t439	0	2	8000000	1000000	exercice:2026 statut:prevision
+p142-c01	4	0	0		depense-fiscale:510101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p142-t165	*	*			depense-fiscale:510101 edition:2026 grandeur:cout publication:plf unite:euro
 p142-t165	0	0	0	1000000	exercice:2024 statut:realisation
 p142-t165	0	1	0	1000000	exercice:2025 statut:prevision
@@ -854,6 +1037,7 @@ p145-t342	*	*			depense-fiscale:520114 edition:2026 grandeur:cout publication:pl
 p145-t342	0	0	1000000	1000000	exercice:2024 statut:realisation
 p145-t342	0	1	1000000	1000000	exercice:2025 statut:prevision
 p145-t342	0	2	1000000	1000000	exercice:2026 statut:prevision
+p146-c03	4	0	15		depense-fiscale:520122 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p146-t166	*	*			depense-fiscale:520118 edition:2026 grandeur:cout publication:plf unite:euro
 p146-t166	0	0	12000000	1000000	exercice:2024 statut:realisation
 p146-t166	0	1	12000000	1000000	exercice:2025 statut:prevision
@@ -866,6 +1050,7 @@ p149-t160	*	*			depense-fiscale:520201 edition:2026 grandeur:cout publication:pl
 p149-t160	0	0	100000000	1000000	exercice:2024 statut:realisation
 p149-t160	0	1	100000000	1000000	exercice:2025 statut:prevision
 p149-t160	0	2	100000000	1000000	exercice:2026 statut:prevision
+p152-c03	4	0	29		depense-fiscale:530207 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p152-t168	*	*			depense-fiscale:530203 edition:2026 grandeur:cout publication:plf unite:euro
 p152-t168	0	0	47000000	1000000	exercice:2024 statut:realisation
 p152-t168	0	1	47000000	1000000	exercice:2025 statut:prevision
@@ -874,6 +1059,7 @@ p152-t551	*	*			depense-fiscale:530207 edition:2026 grandeur:cout publication:pl
 p152-t551	0	0	6000000	1000000	exercice:2024 statut:realisation
 p152-t551	0	1	6000000	1000000	exercice:2025 statut:prevision
 p152-t551	0	2	6000000	1000000	exercice:2026 statut:prevision
+p153-c01	4	0	14800		depense-fiscale:530208 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p153-t135	*	*			depense-fiscale:530208 edition:2026 grandeur:cout publication:plf unite:euro
 p153-t135	0	0	2000000	1000000	exercice:2024 statut:realisation
 p153-t135	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -882,10 +1068,13 @@ p157-t433	*	*			depense-fiscale:580102 edition:2026 grandeur:cout publication:pl
 p157-t433	0	0	120000000	1000000	exercice:2024 statut:realisation
 p157-t433	0	1	120000000	1000000	exercice:2025 statut:prevision
 p157-t433	0	2	120000000	1000000	exercice:2026 statut:prevision
+p159-c01	4	0	52		depense-fiscale:710101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p159-t475	*	*			depense-fiscale:710102 edition:2026 grandeur:cout publication:plf unite:euro
 p159-t475	0	0	50000000	1000000	exercice:2024 statut:realisation
 p159-t475	0	1	50000000	1000000	exercice:2025 statut:prevision
 p159-t475	0	2	55000000	1000000	exercice:2026 statut:prevision
+p160-c01	4	0	90911		depense-fiscale:710103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p160-c03	4	0	896000		depense-fiscale:710107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
 p160-t145	*	*			depense-fiscale:710103 edition:2026 grandeur:cout publication:plf unite:euro
 p160-t145	0	0	1180000000	1000000	exercice:2024 statut:realisation
 p160-t145	0	1	1160000000	1000000	exercice:2025 statut:prevision
@@ -902,6 +1091,9 @@ p161-t528	*	*			depense-fiscale:710110 edition:2026 grandeur:cout publication:pl
 p161-t528	0	0	21000000	1000000	exercice:2024 statut:realisation
 p161-t528	0	1	20000000	1000000	exercice:2025 statut:prevision
 p161-t528	0	2	23000000	1000000	exercice:2026 statut:prevision
+p162-c01	4	0	627		depense-fiscale:720106 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p162-c02	4	0	4745		depense-fiscale:720107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p162-c03	4	0	3300		depense-fiscale:720108 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p162-t180	*	*			depense-fiscale:720106 edition:2026 grandeur:cout publication:plf unite:euro
 p162-t180	0	0	37000000	1000000	exercice:2024 statut:realisation
 p162-t180	0	1	37000000	1000000	exercice:2025 statut:prevision
@@ -926,6 +1118,7 @@ p163-t542	*	*			depense-fiscale:720207 edition:2026 grandeur:cout publication:pl
 p163-t542	0	0	2000000	1000000	exercice:2024 statut:realisation
 p163-t542	0	1	1000000	1000000	exercice:2025 statut:prevision
 p163-t542	0	2	2000000	1000000	exercice:2026 statut:prevision
+p164-c01	4	0	43900		depense-fiscale:730205 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p164-t190	*	*			depense-fiscale:730205 edition:2026 grandeur:cout publication:plf unite:euro
 p164-t190	0	0	695000000	1000000	exercice:2024 statut:realisation
 p164-t190	0	1	695000000	1000000	exercice:2025 statut:prevision
@@ -950,6 +1143,7 @@ p165-t507	*	*			depense-fiscale:730212 edition:2026 grandeur:cout publication:pl
 p165-t507	0	0	10000000	1000000	exercice:2024 statut:realisation
 p165-t507	0	1	10000000	1000000	exercice:2025 statut:prevision
 p165-t507	0	2	11000000	1000000	exercice:2026 statut:prevision
+p166-c01	4	0	303850		depense-fiscale:730213 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p166-t156	*	*			depense-fiscale:730213 edition:2026 grandeur:cout publication:plf unite:euro
 p166-t156	0	0	2195000000	1000000	exercice:2024 statut:realisation
 p166-t156	0	1	2205000000	1000000	exercice:2025 statut:prevision
@@ -974,6 +1168,8 @@ p167-t549	*	*			depense-fiscale:730222 edition:2026 grandeur:cout publication:pl
 p167-t549	0	0	225000000	1000000	exercice:2024 statut:realisation
 p167-t549	0	1	275000000	1000000	exercice:2025 statut:prevision
 p167-t549	0	2	385000000	1000000	exercice:2026 statut:prevision
+p168-c01	4	0	100601		depense-fiscale:730223 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p168-c02	4	0	2500		depense-fiscale:730224 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p168-t145	*	*			depense-fiscale:730223 edition:2026 grandeur:cout publication:plf unite:euro
 p168-t145	0	0	935000000	1000000	exercice:2024 statut:realisation
 p168-t145	0	1	940000000	1000000	exercice:2025 statut:prevision
@@ -986,6 +1182,7 @@ p168-t507	*	*			depense-fiscale:730226 edition:2026 grandeur:cout publication:pl
 p168-t507	0	0	78000000	1000000	exercice:2024 statut:realisation
 p168-t507	0	1	78000000	1000000	exercice:2025 statut:prevision
 p168-t507	0	2	88000000	1000000	exercice:2026 statut:prevision
+p169-c03	4	0	8000		depense-fiscale:730230 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p169-t321	*	*			depense-fiscale:730228 edition:2026 grandeur:cout publication:plf unite:euro
 p169-t321	0	0	68000000	1000000	exercice:2024 statut:realisation
 p169-t321	0	1	86000000	1000000	exercice:2025 statut:prevision
@@ -994,6 +1191,8 @@ p169-t507	*	*			depense-fiscale:730230 edition:2026 grandeur:cout publication:pl
 p169-t507	0	0	225000000	1000000	exercice:2024 statut:realisation
 p169-t507	0	1	225000000	1000000	exercice:2025 statut:prevision
 p169-t507	0	2	255000000	1000000	exercice:2026 statut:prevision
+p170-c01	4	0	10000		depense-fiscale:730231 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p170-c03	4	0	88		depense-fiscale:730233 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p170-t145	*	*			depense-fiscale:730231 edition:2026 grandeur:cout publication:plf unite:euro
 p170-t145	0	0	315000000	1000000	exercice:2024 statut:realisation
 p170-t145	0	1	315000000	1000000	exercice:2025 statut:prevision
@@ -1006,6 +1205,9 @@ p170-t506	*	*			depense-fiscale:730233 edition:2026 grandeur:cout publication:pl
 p170-t506	0	0	155000000	1000000	exercice:2024 statut:realisation
 p170-t506	0	1	155000000	1000000	exercice:2025 statut:prevision
 p170-t506	0	2	175000000	1000000	exercice:2026 statut:prevision
+p171-c01	4	0	44900		depense-fiscale:730234 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p171-c02	4	0	15500		depense-fiscale:730235 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p171-c03	4	0	0		depense-fiscale:730236 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p171-t133	*	*			depense-fiscale:730234 edition:2026 grandeur:cout publication:plf unite:euro
 p171-t133	0	0	4000000	1000000	exercice:2024 statut:realisation
 p171-t133	0	1	5000000	1000000	exercice:2025 statut:prevision
@@ -1015,6 +1217,9 @@ p171-t329	0	0	49000000	1000000	exercice:2024 statut:realisation
 p171-t329	0	1	55000000	1000000	exercice:2025 statut:prevision
 p171-t329	0	2	61000000	1000000	exercice:2026 statut:prevision
 p171-t535	0	1	22000000	1000000	depense-fiscale:730236 edition:2026 exercice:2025 grandeur:cout publication:plf statut:prevision unite:euro
+p172-c01	4	0	2360		depense-fiscale:730301 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p172-c02	4	0	1500		depense-fiscale:730302 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p172-c03	4	0	1450		depense-fiscale:730305 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p172-t150	*	*			depense-fiscale:730301 edition:2026 grandeur:cout publication:plf unite:euro
 p172-t150	0	0	41000000	1000000	exercice:2024 statut:realisation
 p172-t150	0	1	42000000	1000000	exercice:2025 statut:prevision
@@ -1027,6 +1232,9 @@ p172-t521	*	*			depense-fiscale:730305 edition:2026 grandeur:cout publication:pl
 p172-t521	0	0	57000000	1000000	exercice:2024 statut:realisation
 p172-t521	0	1	56000000	1000000	exercice:2025 statut:prevision
 p172-t521	0	2	62000000	1000000	exercice:2026 statut:prevision
+p173-c01	4	0	11400		depense-fiscale:730306 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p173-c02	4	0	3440		depense-fiscale:740102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p173-c03	4	0	2640		depense-fiscale:740103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p173-t135	*	*			depense-fiscale:730306 edition:2026 grandeur:cout publication:plf unite:euro
 p173-t135	0	0	219000000	1000000	exercice:2024 statut:realisation
 p173-t135	0	1	198000000	1000000	exercice:2025 statut:prevision
@@ -1037,6 +1245,7 @@ p173-t377	0	1	10000000	1000000	exercice:2025 statut:prevision
 p173-t563	*	*			depense-fiscale:740103 edition:2026 grandeur:cout publication:plf unite:euro
 p173-t563	0	0	6000000	1000000	exercice:2024 statut:realisation
 p173-t563	0	1	4000000	1000000	exercice:2025 statut:prevision
+p174-c02	4	0	38400		depense-fiscale:740107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p174-t156	*	*			depense-fiscale:740105 edition:2026 grandeur:cout publication:plf unite:euro
 p174-t156	0	0	79000000	1000000	exercice:2024 statut:realisation
 p174-t156	0	1	79000000	1000000	exercice:2025 statut:prevision
@@ -1060,6 +1269,7 @@ p176-t525	*	*			depense-fiscale:800201 edition:2026 grandeur:cout publication:pl
 p176-t525	0	0	713000000	1000000	exercice:2024 statut:realisation
 p176-t525	0	1	589000000	1000000	exercice:2025 statut:prevision
 p176-t525	0	2	466000000	1000000	exercice:2026 statut:prevision
+p177-c01	4	0	0		depense-fiscale:800209 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p177-t145	*	*			depense-fiscale:800209 edition:2026 grandeur:cout publication:plf unite:euro
 p177-t145	0	0	0	1000000	exercice:2024 statut:realisation
 p177-t145	0	1	0	1000000	exercice:2025 statut:prevision
@@ -1072,6 +1282,7 @@ p177-t490	*	*			depense-fiscale:800214 edition:2026 grandeur:cout publication:pl
 p177-t490	0	0	2000000	1000000	exercice:2024 statut:realisation
 p177-t490	0	1	2000000	1000000	exercice:2025 statut:prevision
 p177-t490	0	2	2000000	1000000	exercice:2026 statut:prevision
+p178-c03	4	0	29645		depense-fiscale:800220 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p178-t122	*	*			depense-fiscale:800215 edition:2026 grandeur:cout publication:plf unite:euro
 p178-t122	0	0	148000000	1000000	exercice:2024 statut:realisation
 p178-t122	0	1	148000000	1000000	exercice:2025 statut:prevision
@@ -1083,6 +1294,9 @@ p178-t461	*	*			depense-fiscale:800220 edition:2026 grandeur:cout publication:pl
 p178-t461	0	0	59000000	1000000	exercice:2024 statut:realisation
 p178-t461	0	1	59000000	1000000	exercice:2025 statut:prevision
 p178-t461	0	2	59000000	1000000	exercice:2026 statut:prevision
+p179-c01	4	0	33271		depense-fiscale:800221 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p179-c02	4	0	1620		depense-fiscale:800222 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p179-c03	4	0	0		depense-fiscale:800224 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p179-t145	*	*			depense-fiscale:800221 edition:2026 grandeur:cout publication:plf unite:euro
 p179-t145	0	0	1178000000	1000000	exercice:2024 statut:realisation
 p179-t145	0	1	1178000000	1000000	exercice:2025 statut:prevision
@@ -1095,6 +1309,8 @@ p179-t505	*	*			depense-fiscale:800224 edition:2026 grandeur:cout publication:pl
 p179-t505	0	0	0	1000000	exercice:2024 statut:realisation
 p179-t505	0	1	10000000	1000000	exercice:2025 statut:prevision
 p179-t505	0	2	10000000	1000000	exercice:2026 statut:prevision
+p180-c02	4	0	0		depense-fiscale:800226 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p180-c03	4	0	0		depense-fiscale:800227 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p180-t145	*	*			depense-fiscale:800225 edition:2026 grandeur:cout publication:plf unite:euro
 p180-t145	0	0	45000000	1000000	exercice:2024 statut:realisation
 p180-t145	0	1	60000000	1000000	exercice:2025 statut:prevision
@@ -1107,6 +1323,7 @@ p180-t537	*	*			depense-fiscale:800227 edition:2026 grandeur:cout publication:pl
 p180-t537	0	0	0	1000000	exercice:2024 statut:realisation
 p180-t537	0	1	11000000	1000000	exercice:2025 statut:prevision
 p180-t537	0	2	11000000	1000000	exercice:2026 statut:prevision
+p181-c02	4	0	240000		depense-fiscale:800229 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p181-t135	*	*			depense-fiscale:800228 edition:2026 grandeur:cout publication:plf unite:euro
 p181-t135	0	0	1000000	1000000	exercice:2024 statut:realisation
 p181-t135	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -1143,6 +1360,7 @@ p183-t518	*	*			depense-fiscale:820206 edition:2026 grandeur:cout publication:pl
 p183-t518	0	0	31000000	1000000	exercice:2024 statut:realisation
 p183-t518	0	1	48000000	1000000	exercice:2025 statut:prevision
 p183-t518	0	2	28000000	1000000	exercice:2026 statut:prevision
+p184-c03	4	0	0		depense-fiscale:820209 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p184-t354	*	*			depense-fiscale:820208 edition:2026 grandeur:cout publication:plf unite:euro
 p184-t354	0	0	1000000	1000000	exercice:2024 statut:realisation
 p184-t354	0	1	3000000	1000000	exercice:2025 statut:prevision
@@ -1155,6 +1373,7 @@ p185-t616	*	*			depense-fiscale:830201 edition:2026 grandeur:cout publication:pl
 p185-t616	0	0	673000000	1000000	exercice:2024 statut:realisation
 p185-t616	0	1	783000000	1000000	exercice:2025 statut:prevision
 p185-t616	0	2	507000000	1000000	exercice:2026 statut:prevision
+p186-c03	4	0	618		depense-fiscale:830204 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p186-t166	*	*			depense-fiscale:830202 edition:2026 grandeur:cout publication:plf unite:euro
 p186-t166	0	0	116000000	1000000	exercice:2024 statut:realisation
 p186-t166	0	1	157000000	1000000	exercice:2025 statut:prevision
@@ -1179,12 +1398,16 @@ p188-t269	*	*			depense-fiscale:900101 edition:2026 grandeur:cout publication:pl
 p188-t269	0	0	10000000	1000000	exercice:2024 statut:realisation
 p188-t269	0	1	10000000	1000000	exercice:2025 statut:prevision
 p188-t269	0	2	10000000	1000000	exercice:2026 statut:prevision
+p190-c01	4	0	324211		depense-fiscale:940102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
+p190-c02	4	0	144974		depense-fiscale:940103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
 p190-t145	*	*			depense-fiscale:940102 edition:2026 grandeur:cout publication:plf unite:euro
 p190-t145	0	0	1091000000	1000000	exercice:2024 statut:realisation
 p190-t145	0	1	1399000000	1000000	exercice:2025 statut:prevision
 p190-t332	*	*			depense-fiscale:940103 edition:2026 grandeur:cout publication:plf unite:euro
 p190-t332	0	0	1199000000	1000000	exercice:2024 statut:realisation
 p190-t332	0	1	402000000	1000000	exercice:2025 statut:prevision
+p191-c02	4	0	18595		depense-fiscale:940202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p191-c03	4	0	2150		depense-fiscale:940203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
 p191-t171	*	*			depense-fiscale:940201 edition:2026 grandeur:cout publication:plf unite:euro
 p191-t171	0	0	1000000	1000000	exercice:2024 statut:realisation
 p191-t171	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -1195,9 +1418,15 @@ p191-t357	0	1	103000000	1000000	exercice:2025 statut:prevision
 p191-t543	*	*			depense-fiscale:940203 edition:2026 grandeur:cout publication:plf unite:euro
 p191-t543	0	0	13000000	1000000	exercice:2024 statut:realisation
 p191-t543	0	1	4000000	1000000	exercice:2025 statut:prevision
+p192-c01	4	0	641355		depense-fiscale:940204 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
+p192-c02	4	0	0		depense-fiscale:940205 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
+p192-c03	4	0	7		depense-fiscale:970102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
 p192-t135	*	*			depense-fiscale:940204 edition:2026 grandeur:cout publication:plf unite:euro
 p192-t135	0	0	107000000	1000000	exercice:2024 statut:realisation
 p192-t135	0	1	136000000	1000000	exercice:2025 statut:prevision
+p193-c01	4	0	26171		depense-fiscale:970103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
+p193-c02	4	0	2461		depense-fiscale:970104 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:vehicule
+p193-c03	4	0	16807		depense-fiscale:970105 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p193-t143	*	*			depense-fiscale:970103 edition:2026 grandeur:cout publication:plf unite:euro
 p193-t143	0	0	35000000	1000000	exercice:2024 statut:realisation
 p193-t143	0	1	9000000	1000000	exercice:2025 statut:prevision
@@ -1209,10 +1438,14 @@ p193-t340	0	2	22000000	1000000	exercice:2026 statut:prevision
 p193-t537	*	*			depense-fiscale:970105 edition:2026 grandeur:cout publication:plf unite:euro
 p193-t537	0	0	700000000	1000000	exercice:2024 statut:realisation
 p193-t537	0	1	578000000	1000000	exercice:2025 statut:prevision
+p194-c02	4	0	521		depense-fiscale:990101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p194-t415	*	*			depense-fiscale:990101 edition:2026 grandeur:cout publication:plf unite:euro
 p194-t415	0	0	23000000	1000000	exercice:2024 statut:realisation
 p194-t415	0	1	22000000	1000000	exercice:2025 statut:prevision
 p194-t415	0	2	22000000	1000000	exercice:2026 statut:prevision
+p195-c01	4	0	29		depense-fiscale:990201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p195-c02	4	0	7		depense-fiscale:990202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p195-c03	4	0	0		depense-fiscale:990203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p195-t171	*	*			depense-fiscale:990201 edition:2026 grandeur:cout publication:plf unite:euro
 p195-t171	0	0	2000000	1000000	exercice:2024 statut:realisation
 p195-t171	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -1222,10 +1455,13 @@ p195-t369	0	0	21000000	1000000	exercice:2024 statut:realisation
 p195-t369	0	1	20000000	1000000	exercice:2025 statut:prevision
 p195-t369	0	2	22000000	1000000	exercice:2026 statut:prevision
 p195-t545	0	2	2000000	1000000	depense-fiscale:990203 edition:2026 exercice:2026 grandeur:cout publication:plf statut:prevision unite:euro
+p196-c01	4	0	5		depense-fiscale:990301 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p196-t150	*	*			depense-fiscale:990301 edition:2026 grandeur:cout publication:plf unite:euro
 p196-t150	0	0	2000000	1000000	exercice:2024 statut:realisation
 p196-t150	0	1	4000000	1000000	exercice:2025 statut:prevision
 p196-t150	0	2	5000000	1000000	exercice:2026 statut:prevision
+p197-c01	4	0	2350		depense-fiscale:040101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p197-c02	4	0	5840		depense-fiscale:040107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p197-t269	*	*			depense-fiscale:040101 edition:2026 grandeur:cout publication:plf unite:euro
 p197-t269	0	0	1000000	1000000	exercice:2024 statut:realisation
 p197-t269	0	1	1000000	1000000	exercice:2025 statut:prevision
@@ -1234,6 +1470,9 @@ p197-t486	*	*			depense-fiscale:040107 edition:2026 grandeur:cout publication:pl
 p197-t486	0	0	3000000	1000000	exercice:2024 statut:realisation
 p197-t486	0	1	3000000	1000000	exercice:2025 statut:prevision
 p197-t486	0	2	2000000	1000000	exercice:2026 statut:prevision
+p198-c01	4	0	3360		depense-fiscale:040108 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p198-c02	4	0	620		depense-fiscale:040109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p198-c03	4	0	1980		depense-fiscale:040110 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p198-t145	*	*			depense-fiscale:040108 edition:2026 grandeur:cout publication:plf unite:euro
 p198-t145	0	0	5000000	1000000	exercice:2024 statut:realisation
 p198-t145	0	1	5000000	1000000	exercice:2025 statut:prevision
@@ -1242,6 +1481,9 @@ p198-t539	*	*			depense-fiscale:040110 edition:2026 grandeur:cout publication:pl
 p198-t539	0	0	1000000	1000000	exercice:2024 statut:realisation
 p198-t539	0	1	1000000	1000000	exercice:2025 statut:prevision
 p198-t539	0	2	1000000	1000000	exercice:2026 statut:prevision
+p199-c01	4	0	100		depense-fiscale:040111 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p199-c02	4	0	0		depense-fiscale:040112 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p199-c03	4	0	0		depense-fiscale:040113 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p199-t319	*	*			depense-fiscale:040112 edition:2026 grandeur:cout publication:plf unite:euro
 p199-t319	0	0	0	1000000	exercice:2024 statut:realisation
 p199-t319	0	1	0	1000000	exercice:2025 statut:prevision
@@ -1249,6 +1491,9 @@ p199-t319	0	2	0	1000000	exercice:2026 statut:prevision
 p199-t516	*	*			depense-fiscale:040113 edition:2026 grandeur:cout publication:plf unite:euro
 p199-t516	0	0	0	1000000	exercice:2024 statut:realisation
 p199-t516	0	1	0	1000000	exercice:2025 statut:prevision
+p200-c01	4	0	1600000		depense-fiscale:050101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p200-c02	4	0	2640000		depense-fiscale:050102 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p200-c03	4	0	2100000		depense-fiscale:050106 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
 p200-t170	*	*			depense-fiscale:050101 edition:2026 grandeur:cout publication:plf unite:euro
 p200-t170	0	0	31000000	1000000	exercice:2024 statut:realisation
 p200-t170	0	1	31000000	1000000	exercice:2025 statut:prevision
@@ -1261,19 +1506,30 @@ p200-t532	*	*			depense-fiscale:050106 edition:2026 grandeur:cout publication:pl
 p200-t532	0	0	126000000	1000000	exercice:2024 statut:realisation
 p200-t532	0	1	141000000	1000000	exercice:2025 statut:prevision
 p200-t532	0	2	141000000	1000000	exercice:2026 statut:prevision
+p201-c01	4	0	1497		depense-fiscale:050107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p201-c02	4	0	4890		depense-fiscale:050109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p201-c03	4	0	826		depense-fiscale:050110 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
 p201-t311	*	*			depense-fiscale:050109 edition:2026 grandeur:cout publication:plf unite:euro
 p201-t311	0	0	13000000	1000000	exercice:2024 statut:realisation
 p201-t311	0	1	13000000	1000000	exercice:2025 statut:prevision
 p201-t311	0	2	13000000	1000000	exercice:2026 statut:prevision
+p202-c01	4	0	90		depense-fiscale:050111 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p202-c02	4	0	0		depense-fiscale:050112 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
+p202-c03	4	0	27		depense-fiscale:050113 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:local
 p202-t332	*	*			depense-fiscale:050112 edition:2026 grandeur:cout publication:plf unite:euro
 p202-t332	0	0	0	1000000	exercice:2024 statut:realisation
 p202-t332	0	1	0	1000000	exercice:2025 statut:prevision
 p202-t332	0	2	0	1000000	exercice:2026 statut:prevision
+p203-c01	4	0	290355		depense-fiscale:050201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:menage
+p203-c02	4	0	11030		depense-fiscale:050202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p203-c03	4	0	4		depense-fiscale:050203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p203-t150	*	*			depense-fiscale:050201 edition:2026 grandeur:cout publication:plf unite:euro
 p203-t150	0	0	29000000	1000000	exercice:2024 statut:realisation
 p203-t150	0	1	30000000	1000000	exercice:2025 statut:prevision
 p203-t150	0	2	30000000	1000000	exercice:2026 statut:prevision
 p203-t326	0	0	248000000	1000000	depense-fiscale:050202 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p204-c01	4	0	7678		depense-fiscale:050204 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p204-c03	4	0	469000		depense-fiscale:060103 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:parcelle
 p204-t145	*	*			depense-fiscale:050204 edition:2026 grandeur:cout publication:plf unite:euro
 p204-t145	0	0	148000000	1000000	exercice:2024 statut:realisation
 p204-t145	0	1	148000000	1000000	exercice:2025 statut:prevision
@@ -1286,6 +1542,8 @@ p204-t577	*	*			depense-fiscale:060103 edition:2026 grandeur:cout publication:pl
 p204-t577	0	0	1000000	1000000	exercice:2024 statut:realisation
 p204-t577	0	1	1000000	1000000	exercice:2025 statut:prevision
 p204-t577	0	2	1000000	1000000	exercice:2026 statut:prevision
+p205-c02	4	0	0		depense-fiscale:060105 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:parcelle
+p205-c03	4	0	50000		depense-fiscale:060106 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:parcelle
 p205-t135	*	*			depense-fiscale:060104 edition:2026 grandeur:cout publication:plf unite:euro
 p205-t135	0	0	2000000	1000000	exercice:2024 statut:realisation
 p205-t135	0	1	2000000	1000000	exercice:2025 statut:prevision
@@ -1297,11 +1555,16 @@ p205-t483	*	*			depense-fiscale:060106 edition:2026 grandeur:cout publication:pl
 p205-t483	0	0	1000000	1000000	exercice:2024 statut:realisation
 p205-t483	0	1	1000000	1000000	exercice:2025 statut:prevision
 p205-t483	0	2	1000000	1000000	exercice:2026 statut:prevision
+p206-c01	4	0	208500		depense-fiscale:060108 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:parcelle
+p206-c02	4	0	2470000		depense-fiscale:060201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p206-c03	4	0	2374		depense-fiscale:060202 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p206-t135	*	*			depense-fiscale:060108 edition:2026 grandeur:cout publication:plf unite:euro
 p206-t135	0	0	11000000	1000000	exercice:2024 statut:realisation
 p206-t135	0	1	11000000	1000000	exercice:2025 statut:prevision
 p206-t135	0	2	11000000	1000000	exercice:2026 statut:prevision
 p206-t330	0	0	284000000	1000000	depense-fiscale:060201 edition:2026 exercice:2024 grandeur:cout publication:plf statut:realisation unite:euro
+p207-c01	4	0	50735		depense-fiscale:060203 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p207-c02	4	0	13400		depense-fiscale:070201 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p207-t135	*	*			depense-fiscale:060203 edition:2026 grandeur:cout publication:plf unite:euro
 p207-t135	0	0	8000000	1000000	exercice:2024 statut:realisation
 p207-t135	0	1	8000000	1000000	exercice:2025 statut:prevision
@@ -1309,10 +1572,16 @@ p207-t135	0	2	8000000	1000000	exercice:2026 statut:prevision
 p207-t401	*	*			depense-fiscale:070201 edition:2026 grandeur:cout publication:plf unite:euro
 p207-t401	0	0	33000000	1000000	exercice:2024 statut:realisation
 p207-t401	0	1	51000000	1000000	exercice:2025 statut:prevision
+p208-c01	4	0	25131		depense-fiscale:090101 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p208-c02	4	0	30390		depense-fiscale:090104 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p208-c03	4	0	5660		depense-fiscale:090107 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p208-t356	*	*			depense-fiscale:090104 edition:2026 grandeur:cout publication:plf unite:euro
 p208-t356	0	0	8000000	1000000	exercice:2024 statut:realisation
 p208-t356	0	1	8000000	1000000	exercice:2025 statut:prevision
 p208-t356	0	2	8000000	1000000	exercice:2026 statut:prevision
+p209-c01	4	0	9937		depense-fiscale:090108 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p209-c02	4	0	5283		depense-fiscale:090109 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p209-c03	4	0	4976		depense-fiscale:090110 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p209-t135	*	*			depense-fiscale:090108 edition:2026 grandeur:cout publication:plf unite:euro
 p209-t135	0	0	21000000	1000000	exercice:2024 statut:realisation
 p209-t135	0	1	22000000	1000000	exercice:2025 statut:prevision
@@ -1325,7 +1594,11 @@ p209-t518	*	*			depense-fiscale:090110 edition:2026 grandeur:cout publication:pl
 p209-t518	0	0	5000000	1000000	exercice:2024 statut:realisation
 p209-t518	0	1	5000000	1000000	exercice:2025 statut:prevision
 p209-t518	0	2	5000000	1000000	exercice:2026 statut:prevision
+p210-c01	4	0	823		depense-fiscale:090111 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p210-c02	4	0	1873585		depense-fiscale:090112 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
+p210-c03	4	0	5		depense-fiscale:090113 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
 p210-t311	*	*			depense-fiscale:090112 edition:2026 grandeur:cout publication:plf unite:euro
 p210-t311	0	0	306000000	1000000	exercice:2024 statut:realisation
 p210-t311	0	1	339000000	1000000	exercice:2025 statut:prevision
 p210-t311	0	2	339000000	1000000	exercice:2026 statut:prevision
+p211-c01	4	0	22		depense-fiscale:090114 edition:2026 exercice:2024 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
