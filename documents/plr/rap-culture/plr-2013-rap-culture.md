@@ -837,32 +837,12 @@ N2 = montant total des participations financières apportées par le ministère 
 <!-- tableau id=p030-t498 pages=30 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 38,39 | 40,76 | > 37 | > 41 | 42,32 |
-| % | 3,75 | 4,00 | > 4 | > 4 | 3,75 |
-| % | 57,22 | 57,91 | > 56 | > 58 | 60,68 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de ressources propres des musées nationaux provenant des activités | % | 38,39 | 40,76 | > 37 | > 41 | 42,32 | > 37 |
+| Taux de ressources propres des musées nationaux provenant du mécénat financier pour le fonctionnement | % | 3,75 | 4,00 | > 4 | > 4 | 3,75 | > 4 |
+| Taux de ressources propres du Centre des monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) | % | 57,22 | 57,91 | > 56 | > 58 | 60,68 | > 56 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Taux de ressources propres des musées
-
-\> 37
-
-nationaux provenant des activités
-
-Taux de ressources propres des musées
-
-\> 4
-
-nationaux provenant du mécénat financier pour le fonctionnement
-
-Taux de ressources propres du Centre des
-
-\> 56
-
-monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA)
 
 Commentaires techniques
 

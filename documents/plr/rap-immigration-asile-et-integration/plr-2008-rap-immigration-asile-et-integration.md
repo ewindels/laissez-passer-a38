@@ -551,25 +551,11 @@ En 2008, la durée moyenne d'instruction des dossiers de recours s'est maintenue
 <!-- tableau id=p022-t654 pages=22 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 46 | 50,8 | 59 | 52,3 | 48,59 |
-| % | 57,6 | 67,7 | 83 | 68,7 | 72,9 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure, remplissant les conditions d’accès à cet hébergement | % | 46 | 50,8 | 59 | 52,3 | 48,59 | 90 |
+| Pourcentage des demandeurs d’asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat | % | 57,6 | 67,7 | 83 | 68,7 | 72,9 | 90 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Pourcentage d’hébergement en CADA des
-
-90
-
-demandeurs d’asile en cours de procédure, remplissant les conditions d’accès à cet hébergement
-
-Pourcentage des demandeurs d’asile
-
-90
-
-hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat
 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 303 Immigration et asile 23 -->

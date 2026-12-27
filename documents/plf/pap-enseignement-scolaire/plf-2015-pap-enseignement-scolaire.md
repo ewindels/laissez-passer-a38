@@ -2244,32 +2244,12 @@ Il est impératif de lutter plus efficacement contre le poids des déterminismes
 <!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p082-t113 pages=82 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 45,4 (± 3,6) | 51,5 (± 3,4) | 48 | s.o. | 61 |
-| % | 59,9 (± 3,4) | 67,7 (± 2,7) | 64 | s.o. | 72 |
-| % | 75,3 (± 4,2) | 80,4 (± 2,2) | 76 | s.o. | 83 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Compétence 3 (principaux éléments de mathématiques et de culture scientifique et technologique) - en REP + / ECLAIR | % | 45,4 (± 3,6) | 51,5 (± 3,4) | 48 | s.o. | 61 | s.o. |
+| Compétence 3 (principaux éléments de mathématiques et de culture scientifique et technologique) - en RRS (Réseaux de réussite scolaire) | % | 59,9 (± 3,4) | 67,7 (± 2,7) | 64 | s.o. | 72 | s.o. |
+| Compétence 3 (principaux éléments de mathématiques et de culture scientifique et technologique) - hors éducation prioritaire | % | 75,3 (± 4,2) | 80,4 (± 2,2) | 76 | s.o. | 83 | s.o. |
 <!-- /tableau -->
-
-2017 Cible
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques et de culture scientifique et technologique) - en REP + / ECLAIR
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques et de culture scientifique et technologique) - en RRS (Réseaux de réussite scolaire)
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques et de culture scientifique et technologique) - hors éducation prioritaire
 
 Précisions méthodologiques
 
@@ -2295,35 +2275,13 @@ La fixation des prévisions pour les compétences 1 et 3, seules conservées dep
 <!-- tableau id=p083-t160 pages=83 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart entre taux | -11,9 | -11,5 | -11 | -11 | -10,5 |
-| écart entre taux | -7,2 | -7,3 | -6,5 | -7 | -6,5 |
-| % | 72,9 | 72,9 | s.o. | s.o. | s.o. |
-| % | 77,7 | 77,2 | s.o. | s.o. | s.o. |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| écart entre REP + / ECLAIR et hors EP | écart entre taux | -11,9 | -11,5 | -11 | -11 | -10,5 | -10 |
+| écart entre RRS et hors EP | écart entre taux | -7,2 | -7,3 | -6,5 | -7 | -6,5 | -6 |
+| Pour information : taux de réussite au DNB en REP + / ECLAIR | % | 72,9 | 72,9 | s.o. | s.o. | s.o. | s.o. |
+| Pour information : taux de réussite au DNB en RRS | % | 77,7 | 77,2 | s.o. | s.o. | s.o. | s.o. |
 <!-- /tableau -->
-
-2017 Cible
-
-écart entre REP + / ECLAIR et hors EP
-
--10
-
-écart entre RRS et hors EP
-
--6
-
-Pour information : taux de réussite au DNB
-
-s.o.
-
-en REP + / ECLAIR
-
-Pour information : taux de réussite au DNB
-
-s.o.
-
-en RRS
 
 Précisions méthodologiques
 
@@ -2415,32 +2373,12 @@ Cet indicateur de mixité créé au PAP 2014 est complété pour le PAP 2015 de 
 <!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p086-t113 pages=86 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 41,8 | n.d. | 56,8 | 47,5 | 50 |
-| % | 72,2 | 71,6 | 71,7 | 72 | 73,5 |
-| % | 66,8 | n.d. | 65 | 69 | 70 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle - par apprentissage | % | 41,8 | n.d. | 56,8 | 47,5 | 50 | 52 |
+| Taux d’accès au BTS des élèves de première année de BTS - par la voie scolaire | % | 72,2 | 71,6 | 71,7 | 72 | 73,5 | 76 |
+| Taux d’accès au BTS des élèves de première année de BTS - par apprentissage | % | 66,8 | n.d. | 65 | 69 | 70 | 72 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux d’accès au baccalauréat
-
-52
-
-professionnel des élèves de seconde professionnelle - par apprentissage
-
-Taux d’accès au BTS des élèves de
-
-76
-
-première année de BTS - par la voie scolaire
-
-Taux d’accès au BTS des élèves de
-
-72
-
-première année de BTS - par apprentissage
 
 Précisions méthodologiques
 
@@ -2530,46 +2468,14 @@ La proportion d’élèves entrant en troisième avec au moins un an de retard n
 <!-- tableau id=p089-t408 pages=89 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 89,6 | 89,6 | 93 | 90 | 91 |
-| Nombre | 24 596 | 27 561 | s.o. | s.o. | s.o. |
-| % | 2,3 | 2,5 | s.o. | s.o. | s.o. |
-| % | 0,5 | 0,6 | s.o. | s.o. | s.o. |
-| % | 1,7 | 1,9 | s.o. | s.o. | s.o. |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de couverture des notifications d’affectation en ULIS | % | 89,6 | 89,6 | 93 | 90 | 91 | 93 |
+| Pour information : Nombre de notifications d’affectation en ULIS | Nombre | 24 596 | 27 561 | s.o. | s.o. | s.o. | s.o. |
+| Pour information : Proportion d’élèves en situation de handicap parmi les élèves de collège | % | 2,3 | 2,5 | s.o. | s.o. | s.o. | s.o. |
+| Pour information : Proportion d’élèves en situation de handicap parmi les élèves de LEGT | % | 0,5 | 0,6 | s.o. | s.o. | s.o. | s.o. |
+| Pour information : Proportion d’élèves en situation de handicap parmi les élèves de LP | % | 1,7 | 1,9 | s.o. | s.o. | s.o. | s.o. |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de couverture des notifications
-
-93
-
-d’affectation en ULIS
-
-Pour information : Nombre de notifications
-
-s.o.
-
-d’affectation en ULIS
-
-Pour information : Proportion d’élèves en
-
-s.o.
-
-situation de handicap parmi les élèves de collège
-
-Pour information : Proportion d’élèves en
-
-s.o.
-
-situation de handicap parmi les élèves de LEGT
-
-Pour information : Proportion d’élèves en
-
-s.o.
-
-situation de handicap parmi les élèves de LP
 
 Précisions méthodologiques
 
@@ -5078,39 +4984,13 @@ Les prévisions initiales de 2014 de l’ensemble des sous-indicateurs qui const
 <!-- entete-page: 158 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p158-t113 pages=158 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 73,4 | 93,5 | s.o. | s.o. | s.o. |
-| Nombre | 1 987 | 25 120 | s.o. | s.o. | s.o. |
-| % | 86,9 | 89,5 | 92,5 | 92 | 93 |
-| Nombre | 20 348 | 21 640 | s.o. | s.o. | s.o. |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| B - Pour information : taux de couverture des prescriptions d’aide humaine mutualisée | % | 73,4 | 93,5 | s.o. | s.o. | s.o. | s.o. |
+| Pour information : nombre de prescriptions d’aide humaine mutualisée reçues | Nombre | 1 987 | 25 120 | s.o. | s.o. | s.o. | s.o. |
+| 2.3.2 - Taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés | % | 86,9 | 89,5 | 92,5 | 92 | 93 | 95 |
+| Pour information : nombre de prescriptions de mise à disposition de matériels pédagogiques adaptés reçues | Nombre | 20 348 | 21 640 | s.o. | s.o. | s.o. | s.o. |
 <!-- /tableau -->
-
-2017 Cible
-
-B - Pour information : taux de couverture
-
-s.o.
-
-des prescriptions d’aide humaine mutualisée
-
-Pour information : nombre de prescriptions
-
-s.o.
-
-d’aide humaine mutualisée reçues
-
-##### 2.3.2 - Taux de couverture des
-
-95
-
-prescriptions de mise à disposition de matériels pédagogiques adaptés
-
-Pour information : nombre de prescriptions
-
-s.o.
-
-de mise à disposition de matériels pédagogiques adaptés reçues
 
 Précisions méthodologiques
 
@@ -8791,39 +8671,13 @@ Cet objectif vise à rendre compte de l’efficience de la gestion des fonctions
 <!-- tableau id=p261-t568 pages=261 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | 1 169 | 1 136 | 1 038 | < 1 100 | < 1 050 |
-| euro | 1 844 | 1 561 | 1 547 | < 1 500 | < 1 420 |
-| euro | 1 106 | 1 097 | 991 | < 1 050 | < 1 000 |
-| euro | 884 | 870 | 839 | < 870 | < 870 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctionnement courant : moyenne nationale | euro | 1 169 | 1 136 | 1 038 | < 1 100 | < 1 050 | < 1 000 |
+| Fonctionnement courant : administration centrale | euro | 1 844 | 1 561 | 1 547 | < 1 500 | < 1 420 | < 1 350 |
+| Fonctionnement courant : services déconcentrés | euro | 1 106 | 1 097 | 991 | < 1 050 | < 1 000 | < 950 |
+| Fonctionnement immobilier : moyenne nationale | euro | 884 | 870 | 839 | < 870 | < 870 | < 870 |
 <!-- /tableau -->
-
-2017 Cible
-
-Fonctionnement courant : moyenne
-
-< 1 000
-
-nationale
-
-Fonctionnement courant : administration
-
-< 1 350
-
-centrale
-
-Fonctionnement courant : services
-
-< 950
-
-déconcentrés
-
-Fonctionnement immobilier : moyenne
-
-< 870
-
-nationale
 
 Précisions méthodologiques
 

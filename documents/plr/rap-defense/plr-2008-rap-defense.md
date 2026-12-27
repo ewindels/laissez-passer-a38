@@ -4501,37 +4501,15 @@ L’objectif est globalement atteint pour les trois armées. Cependant, certaine
 <!-- tableau id=p115-t646 pages=115 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| jours | 96 (40) | 96 (46) | 96 (46) | 91 | 91 (33) |
-| Heures | 169 | 167 | 160 | 160 | 168 |
-| Heures | 175 | 181 | 180 | 180 | 177 |
-| Heures | 284 | 298 | 320 | 320 | 304 |
-| Heures | 190 | 190 | 200 | 200 | 151 |
-| jours | 92 (109) | 94 (110) | 97 (109) | 97 | 87 (94) |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Terre : Jours d’activité par homme (dont jours avec matériels organiques)(référence LPM:100(50)) | jours | 96 (40) | 96 (46) | 96 (46) | 91 | 91 (33) | 96 (46) |
+| Terre : Heures de vol par pilote d’hélicoptère (référence LPM:180) | Heures | 169 | 167 | 160 | 160 | 168 | 160 |
+| Air : Heures de vol par pilote de chasse | Heures | 175 | 181 | 180 | 180 | 177 | 180 |
+| Air : Heures de vol par pilote de transport | Heures | 284 | 298 | 320 | 320 | 304 | 320 |
+| Air : Heures de vol par pilote d’hélicoptère | Heures | 190 | 190 | 200 | 200 | 151 | 200 |
+| Marine : Jours de mer par bâtiment (bâtiment de haute mer) | jours | 92 (109) | 94 (110) | 97 (109) | 97 | 87 (94) | 97 (109) |
 <!-- /tableau -->
-
-2009 Cible PAP 2008
-
-Terre : Jours d’activité par homme (dont jours avec matériels organiques)(référence LPM:100(50))
-
-Terre : Heures de vol par pilote
-
-160
-
-d’hélicoptère (référence LPM:180)
-
-Air : Heures de vol par pilote de chasse 180
-
-Air : Heures de vol par pilote de transport 320
-
-Air : Heures de vol par pilote d’hélicoptère 200
-
-Marine : Jours de mer par bâtiment (bâtiment de haute mer)
-
-[^96]: 96 (46)
-
-[^97]: 97 (109)
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
@@ -14534,32 +14512,12 @@ L’objectif a été atteint. Le résultat de cet indicateur témoigne d'un nive
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 347 -->
 
 <!-- tableau id=p347-t113 pages=347 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -0,10 | 1,42 | 2 | 2 | 0,27 |
-| % | 0,63 | 0,19 | 2 | 2 | 0,23 |
-| % | -1,84 | -0,25 | 2 | 2 | 0,11 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces projection-mobilité-soutien | % | -0,10 | 1,42 | 2 | 2 | 0,27 | 2 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces engagement et combat | % | 0,63 | 0,19 | 2 | 2 | 0,23 | 2 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces protection et sauvegarde | % | -1,84 | -0,25 | 2 | 2 | 0,11 | 2 |
 <!-- /tableau -->
-
-2008 Cible PAP 2008
-
-Evolution annuelle moyenne des devis à
-
-2
-
-terminaison des opérations d’armement principales du système de forces projection-mobilité-soutien
-
-Evolution annuelle moyenne des devis à
-
-2
-
-terminaison des opérations d’armement principales du système de forces engagement et combat
-
-Evolution annuelle moyenne des devis à
-
-2
-
-terminaison des opérations d’armement principales du système de forces protection et sauvegarde
 
 #### ANALYSE DES RÉSULTATS
 

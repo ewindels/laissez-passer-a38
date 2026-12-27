@@ -955,31 +955,13 @@ Perspectives : œuvrer à une amélioration du fonctionnement du Conseil des dro
 <!-- tableau id=p035-t148 pages=35 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 100 | 82 | 100 | 64 | 100 |
-| % | 5,9 | 5,9 | 5,9 | 6 | 6 |
-| % | 14 | 15 | 15 | 14 | 15 |
-| % | 15 | 11,5 | 12 | 12 | 12 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux d’"élections" remportées par la France ou des Français | % | 100 | 82 | 100 | 64 | 100 | 100 |
+| 2. Encadrement ONU | % | 5,9 | 5,9 | 5,9 | 6 | 6 | 6 |
+| 3. Usage du français à l’ONU | % | 14 | 15 | 15 | 14 | 15 | 15 |
+| 4. Présence d’experts français dans les organisations internationales | % | 15 | 11,5 | 12 | 12 | 12 | 12 |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Taux d’"élections" remportées par la
-
-100
-
-France ou des Français
-
-\2. Encadrement ONU 6
-
-\3. Usage du français à l’ONU 15
-
-\4. Présence d’experts français dans les
-
-12
-
-organisations internationales
 
 Précisions méthodologiques
 
@@ -3209,41 +3191,17 @@ Aussi est-il raisonnable de prévoir un nombre de visites stable pour 2013 sans,
 <!-- tableau id=p092-t396 pages=92 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 1 694 085 | 1 649 738 | 1 710 000 | 1 670 000 | 1 695 000 |
-| Nombre | 908 508 | 955 687 | 920 000 | 980 000 | 1 000 000 |
-| h/élèves | 43 781 349 | 44 011 202 | 48 000 000 | 45 000 000 | 46 000 000 |
-| Nombre | 350 000 | 350 911 | 360 000 | 360 000 | 370 000 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Nombre d’élèves inscrits dans les sections scolaires bilingues | Nombre | 1 694 085 | 1 649 738 | 1 710 000 | 1 670 000 | 1 695 000 | 1 720 000 |
+| 2. Nombre d’élèves inscrits aux cours de langue des établissements culturels français (EAF et AF) | Nombre | 908 508 | 955 687 | 920 000 | 980 000 | 1 000 000 | 1 020 000 |
+| 3. Nombre d’heures/élèves de cours de langue des établissements culturels français (EAF et AF) | h/élèves | 43 781 349 | 44 011 202 | 48 000 000 | 45 000 000 | 46 000 000 | 46 900 000 |
+| 4. Nombre de candidats aux certifications et tests de langue française | Nombre | 350 000 | 350 911 | 360 000 | 360 000 | 370 000 | 385 000 |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Nombre d’élèves inscrits dans les
-
-1 720 000
-
-sections scolaires bilingues
-
-\2. Nombre d’élèves inscrits aux cours de
-
-1 020 000
-
-langue des établissements culturels français (EAF et AF)
-
-\3. Nombre d’heures/élèves de cours de
-
-46 900 000
-
-langue des établissements culturels français (EAF et AF)
-
-\4. Nombre de candidats aux certifications et tests de langue française
 
 Précisions méthodologiques
 
 Précisions méthodologiques Sources des données : MAE/DGM/Services de coopération et d’action culturelle Sous-indicateur 1.2.1 « Élèves inscrits dans les sections scolaires bilingues » Par enseignement bilingue, on entend l’enseignement d'une ou plusieurs disciplines non linguistiques en langue française dans un pays où le français n'est pas la langue officielle d'enseignement. Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015 : Ces sections bilingues constituent le fleuron de l’enseignement du français et un vivier de recrutement des filières francophones universitaires. Elles ont connu un grand essor dans les 20 dernières années et sont entrées depuis peu dans une phase de stabilisation. Leur développement est aujourd’hui plus qualitatif que quantitatif. Ainsi, dans certaines zones (Maghreb, Amérique du Nord), ce sont des établissements privés qui ouvrent des sections bilingues pour répondre à la demande des familles à la recherche de filières d’excellence. Pour renforcer la présence de la France dans le domaine de l’enseignement bilingue, un nouvel instrument a été créé en janvier 2012 : le LabelFrancÉducation. Il s’agit d’un label de qualité qui sera attribué aux établissements d’enseignement scolaire étrangers qui offrent une formation d’excellence en français dans le cadre de leurs programmes nationaux. Le label a pour vocation d’avoir un effet d’entrainement pour l’enseignement bilingue de qualité. L’objectif, à l’horizon 2015, est de labelliser au moins une centaine d’établissements, en priorité en Europe et dans les pays du G20. Les prévisions 2011 et 2012 ont été réévaluées à partir du réalisé 2011 (1 649 738). Ce chiffre est inférieur à celui de 2010 de 44 347 élèves. Ceci résulte essentiellement d’une prise en compte plus restreinte du périmètre de l’enseignement bilingue dans les pays du Maghreb. La prévision actualisée 2012 est portée à 1 670 000 élèves. La prévision 2013 s’élève à 1 695 000 soit une croissance estimée à 1,5 %. La cible 2015 est fixée à 1 720 000 élèves. Sous-indicateur 1.2.2 « Nombre d’élèves inscrits aux cours de langue dans les établissements culturels français » Cet indicateur fait référence au total des inscriptions annuelles (et non aux nombre d’élèves différents). Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015:
-
-[^385]: 385 000
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 93 -->
@@ -3261,29 +3219,15 @@ Compte tenu des réalisations en 2011, les prévisions 2012 et 2013 ont été ac
 
 indicateur de la mission
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 49 | 49 | 50 | 50 | 50 |
-| Nombre | 131 398 | 133 300 | 140 000 | 136 700 | 139 440 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire | % | 49 | 49 | 50 | 50 | 50 | 51 |
+| 2. Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français | Nombre | 131 398 | 133 300 | 140 000 | 136 700 | 139 440 | 143 000 |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Pourcentage de bacheliers étrangers
-
-51
-
-issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire
-
-\2. Nombre d’étudiants étrangers inscrits en
-
-Master et Doctorat de l’enseignement supérieur français
 
 Précisions méthodologiques
 
 Précisions méthodologiques Sous-indicateur 1.3.1 « Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire » Le dispositif « Admission-Postbac » repose sur un traitement informatisé des candidatures permettant un traitement plus fin de l'information avec une définition plus précise du périmètre de calcul. La mise en place de ce dispositif depuis 2009/2010 a permis de fiabiliser le recueil des données, tout en améliorant le taux d'admission des bacheliers de l'étranger dans l'enseignement supérieur français. En effet, le travail du service orientation et enseignement supérieur de l'AEFE a été plus efficace dans l'accompagnement des établissements et des familles grâce aux fonctions de gestion à distance de cette nouvelle application assurée par l’Agence. Il convient toutefois de préciser que «Admission-Postbac » permet de candidater sur la majeure partie des formations en France après le baccalauréat, mais qu’il ne permet pas de candidater à certaines formations très attractives pour les élèves du réseau comme les instituts de sciences politiques, Paris Dauphine et la majorité des écoles de commerce. Certaines inscriptions dans les établissements non gérés par Admission-Postbac ne sont donc pas comptabilisées ici. La réponse des candidats sur Admission-Postbac est déclarative, l'inscription définitive est enregistrée directement auprès des établissements supérieurs. Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015 : La prévision pour 2013 est stabilisée par rapport à 2012. Sur la période du budget triennal, une progression d’un point est attendue. Sous-indicateur 1.3.2« Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français »
-
-[^143]: 143 000
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->

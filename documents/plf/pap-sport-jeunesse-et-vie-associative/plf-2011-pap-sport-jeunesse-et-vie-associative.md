@@ -743,32 +743,12 @@ Le tableau, ci-dessus, indique pour 2009 :
 <!-- tableau id=p032-t522 pages=32 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77,9 | 71,6 | 72 | 71 | 70 |
-| % | 12,0 | 15,4 | 15 | 16 | 16 |
-| % | 10,1 | 13,0 | 13 | 13 | 14 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des subventions du CNDS inférieures à 2 500 € | % | 77,9 | 71,6 | 72 | 71 | 70 | 68 |
+| Part des subventions du CNDS comprises entre 2 500 € et 5 000 € | % | 12,0 | 15,4 | 15 | 16 | 16 | 17 |
+| Part des subventions du CNDS supérieures à 5 000 € | % | 10,1 | 13,0 | 13 | 13 | 14 | 15 |
 <!-- /tableau -->
-
-2013 Cible
-
-Part des subventions du CNDS inférieures
-
-68
-
-à 2 500 €
-
-Part des subventions du CNDS comprises
-
-17
-
-entre 2 500 € et 5 000 €
-
-Part des subventions du CNDS
-
-15
-
-supérieures à 5 000 €
 
 Précisions méthodologiques
 

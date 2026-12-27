@@ -1849,55 +1849,21 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- tableau id=p058-t386 pages=58 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| €/électeur inscrit |  | - |  |  |  |
-| €/électeur inscrit |  | 3,75 |  |  |  |
-| €/électeur inscrit |  | 0,13 |  |  |  |
-| €/électeur inscrit |  | - |  |  |  |
-| €/électeur inscrit |  | - |  |  |  |
-| €/électeur inscrit | 3,11 | - |  |  |  |
-| €/électeur inscrit | 2,13 | - |  |  |  |
-| €/électeur inscrit |  | - | 4,96 | 4,54 |  |
-| €/électeur inscrit |  |  | 3,08 | 2,77 |  |
-| €/électeur inscrit |  | - | 3,85 | 3,90 |  |
-| €/électeur inscrit |  |  | 1,99 | 2,27 |  |
-| €/électeur inscrit |  | - |  |  |  |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Municipales | €/électeur inscrit |  | - |  |  |  |  |
+| Cantonales 2011 | €/électeur inscrit |  | 3,75 |  |  |  |  |
+| Sénatoriales 2011 | €/électeur inscrit |  | 0,13 |  |  |  |  |
+| Européennes 2009 | €/électeur inscrit |  | - |  |  |  |  |
+| Part du coût de la propagande par électeur - Elections européennes | €/électeur inscrit |  | - |  |  |  |  |
+| Régionales 2010 | €/électeur inscrit | 3,11 | - |  |  |  |  |
+| Part du coût de la propagande par électeur - Elections régionales | €/électeur inscrit | 2,13 | - |  |  |  |  |
+| Présidentielles | €/électeur inscrit |  | - | 4,96 | 4,54 |  |  |
+| Part du coût de la propagande par électeur - Elections présidentielles | €/électeur inscrit |  |  | 3,08 | 2,77 |  |  |
+| Législatives | €/électeur inscrit |  | - | 3,85 | 3,90 |  |  |
+| Part du coût de la propagande par électeur - Elections législatives | €/électeur inscrit |  |  | 1,99 | 2,27 |  |  |
+| Référendum | €/électeur inscrit |  | - |  |  |  |  |
 <!-- /tableau -->
-
-2015 Cible
-
-Municipales
-
-Cantonales 2011
-
-Sénatoriales 2011
-
-Européennes 2009
-
-Part du coût de la propagande par électeur
-
-- Elections européennes
-
-Régionales 2010
-
-Part du coût de la propagande par électeur
-
-- Elections régionales
-
-Présidentielles
-
-Part du coût de la propagande par électeur
-
-- Elections présidentielles
-
-Législatives
-
-Part du coût de la propagande par électeur
-
-- Elections législatives
-
-Référendum
 
 Précisions méthodologiques
 

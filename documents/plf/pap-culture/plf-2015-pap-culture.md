@@ -4197,25 +4197,11 @@ La France est aujourd’hui globalement bien équipée en lieux de diffusion. En
 <!-- tableau id=p123-t148 pages=123 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 36 | 36 | >35 | >35 | >35 |
-| % | 86 | 84 | >60 | >75 | >75 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : taux de représentations hors ville siège des structures de production et de diffusion subventionnées | % | 36 | 36 | >35 | >35 | >35 | >35 |
+| Arts plastiques : taux des manifestations hors les murs réalisées par les FRAC | % | 86 | 84 | >60 | >75 | >75 | >75 |
 <!-- /tableau -->
-
-2017 Cible
-
-Spectacle vivant : taux de représentations
-
->35
-
-hors ville siège des structures de production et de diffusion subventionnées
-
-Arts plastiques : taux des manifestations
-
->75
-
-hors les murs réalisées par les FRAC
 
 Précisions méthodologiques
 
@@ -4230,25 +4216,11 @@ Le premier sous-indicateur vise à garantir que plus d’un tiers de l'activité
 <!-- tableau id=p123-t709 pages=123 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Ratio | 20 | 23 | 22 | >22 | >22 |
-| Ratio | 3.26 | 3.21 | >3.50 | >3.50 | >3.70 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre moyen de représentations des créations au siège et en tournée sur trois saisons | Ratio | 20 | 23 | 22 | >22 | >22 | >22 |
+| Nombre moyen de représentations au siège par spectacle et sur une saison | Ratio | 3.26 | 3.21 | >3.50 | >3.50 | >3.70 | >4 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre moyen de représentations des
-
->22
-
-créations au siège et en tournée sur trois saisons
-
-Nombre moyen de représentations au
-
->4
-
-siège par spectacle et sur une saison
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->

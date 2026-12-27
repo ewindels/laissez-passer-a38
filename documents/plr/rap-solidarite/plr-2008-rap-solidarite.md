@@ -2283,17 +2283,11 @@ La mise à jour des taux de retour à l’emploi jusqu’au mois d’août  2008
 <!-- tableau id=p081-t491 pages=81 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Différentiel entre le taux de sortie du RMI des allocataires en territoire expérimental et celui des allocataires hors territoire expérimental | % |  |  |  |  |  |  |
+| Différentiel entre le taux de sortie de l’API des allocataires en territoire expérimental et celui des allocataires de l’API hors territoire expérimental | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible PAP 2008
-
-Différentiel entre le taux de sortie du RMI des allocataires en territoire expérimental et celui des allocataires hors territoire expérimental
-
-Différentiel entre le taux de sortie de l’API des allocataires en territoire expérimental et celui des allocataires de l’API  hors territoire expérimental
 
 Commentaires techniques
 

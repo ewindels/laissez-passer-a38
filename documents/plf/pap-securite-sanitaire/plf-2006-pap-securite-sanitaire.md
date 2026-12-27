@@ -588,12 +588,10 @@ La mesure de la pertinence et de l’efficacité des alertes (délai de réactio
 <!-- tableau id=p019-t097 pages=19 -->
 Indicateur n° 1 : Impact des retours d’expérience sur les procédures
 
-| Unités | 2003 › Réalisation | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  | disponible | 50 | 65 | 75 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de procédures modifiées ou créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience | % |  | Non disponible | 50 | 65 | 75 | 75 |
 <!-- /tableau -->
-
-Pourcentage de procédures modifiées ou créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience
 
 ###### Précisions méthodologiques :
 
@@ -809,13 +807,13 @@ Le nombre de détections d’anomalies rapporté au nombre de contrôles constit
 <!-- tableau id=p023-t097 pages=23 -->
 Indicateur n° 1 : Nombre de détections d’anomalies / nombre de contrôles
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 24 |  |  |  |
-| % |  |  | 12 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Contrôles d’urgence réalisés par l’AFSSAPS | % |  |  | 24 |  |  |  |
+| Contrôles programmés réalisés par l’AFSSAPS | % |  |  | 12 |  |  |  |
 <!-- /tableau -->
 
-Contrôles d’urgence réalisés par l’AFSSAPS Contrôles programmés réalisés par l’AFSSAPS Précisions méthodologiques : Pour les contrôles d’urgence, il est normal que le taux des anomalies soit plus élevé car ils font suite à un signalement de non conformité probable. Sources des données : AFSSAPS et Mission Régionale et Interdépartementale d’Inspection, de Contrôle et d’Evaluation (MRIICE) pour les services déconcentrés.
+Précisions méthodologiques : Pour les contrôles d’urgence, il est normal que le taux des anomalies soit plus élevé car ils font suite à un signalement de non conformité probable. Sources des données : AFSSAPS et Mission Régionale et Interdépartementale d’Inspection, de Contrôle et d’Evaluation (MRIICE) pour les services déconcentrés.
 
 ###### Objectif n° 7 (du point de vue du citoyen) : Améliorer le traitement de la délivrance des autorisations (AMM,...).
 
@@ -826,15 +824,11 @@ L’AFSSAPS, dans le cadre de son projet d’établissement, met en place un cha
 <!-- tableau id=p023-t367 pages=23 -->
 Indicateur n° 1 : Délai de traitement des autorisations de mise sur le marché (AMM,...)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre de jours | 191 |  | 190 | 190 | 160 | 100 |
-| nombre de jours |  |  |  |  |  | 30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFSSAPS : Délai moyen AMM nationale | nombre de jours | 191 |  | 190 | 190 | 160 | 100 |
+| AFSSAPS : délai moyen AMM reconnaissance mutuelle | nombre de jours |  |  |  |  |  | 30 |
 <!-- /tableau -->
-
-AFSSAPS : Délai moyen AMM nationale
-
-AFSSAPS : délai moyen AMM reconnaissance mutuelle
 
 ###### Précisions méthodologiques :
 
@@ -2480,13 +2474,11 @@ Enfin les efforts déployés pour assurer l’éradication ou la surveillance de
 <!-- tableau id=p059-t097 pages=59 -->
 Indicateur n° 1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante caprine.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 11,97 |  | 4,72 | 4 | 3,70 | 3 |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’incidence de l’ESB | % | 11,97 |  | 4,72 | 4 | 3,70 | 3 |
+| Taux d’incidence de la tremblante caprine | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Taux d’incidence de l’ESB Taux d’incidence de la tremblante caprine
 
 ###### Précisions méthodologiques :
 
@@ -2549,14 +2541,14 @@ Il a été retenu :
 <!-- tableau id=p060-t271 pages=60 -->
 Indicateur n° 1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaires dans les domaines :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 0 |  | 0,1 | 0 | 0 | 0 |
-| % | 0,20 |  | 0,34 | 0,30 | <0,30 | <0,30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| de l’identification et de la traçabilité des bovins | % |  |  |  |  |  |  |
+| des résidus d’activateurs de croissance chez les veaux de boucherie et les jeunes bovins | % | 0 |  | 0,1 | 0 | 0 | 0 |
+| des résidus d’antibiotiques chez les porcins | % | 0,20 |  | 0,34 | 0,30 | <0,30 | <0,30 |
 <!-- /tableau -->
 
-de l’identification et de la traçabilité des bovins des résidus d’activateurs de croissance chez les veaux de boucherie et les jeunes bovins des résidus d’antibiotiques chez les porcins Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sous-indicateur 1 (en cours de finalisation) : Courant 2006, chaque compte rendu de contrôle en élevage sera exploité à partir d’une grille de classification de chaque élevage selon une méthode standardisée et automatisée dont l’utilisation va débuter en 2006. Cette classification permettra d’identifier les élevages ne respectant pas les normes dans le domaine de l’identification et de la traçabilité des bovins. Compte tenu de la mise en place de la grille de classification fin 2005, voire début 2006, les premières estimations ne pourront donc être données que fin 1er semestre 2006 et la cible sera fixée dans le PAP 2007.
 
@@ -2593,12 +2585,10 @@ Pour l’instant l’indicateur proposé (identique à celui de l’avant-projet
 <!-- tableau id=p061-t255 pages=61 -->
 Indicateur n° 1 : Taux d’infection à Salmonella entériditis des élevages de poules pondeuses.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 3,22 | 3,50 | 2,70 | 4,5 | 5 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de troupeaux de poules pondeuses d’oeufs de consommation dans lesquels un portage de salmonella a été identifié. | % | 3,22 | 3,50 | 2,70 | 4,5 | 5 | 3 |
 <!-- /tableau -->
-
-Taux de troupeaux de poules pondeuses d’oeufs de consommation dans lesquels un portage de salmonella a été identifié.
 
 ###### Précisions méthodologiques :
 
@@ -2645,12 +2635,10 @@ Dans l’attente de l’indicateur ci-dessus, qui nécessite “ l’opérationn
 <!-- tableau id=p062-t446 pages=62 -->
 Indicateur n° 2 : Performance des contrôles importations en provenance des pays tiers (indicateur transitoire)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,82 |  | 0,76 | >0,70 | >0,64 | >0,58 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’interceptions lors des contrôles à l’importation de produits alimentaires en provenance de pays tiers | % | 0,82 |  | 0,76 | >0,70 | >0,64 | >0,58 |
 <!-- /tableau -->
-
-Taux d’interceptions lors des contrôles à l’importation de produits alimentaires en provenance de pays tiers
 
 ###### Précisions méthodologiques :
 

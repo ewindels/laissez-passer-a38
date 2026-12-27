@@ -469,15 +469,15 @@ Les taux d’intervention des avions (indicateur n°2) dépendent de différents
 <!-- tableau id=p018-t228 pages=18 -->
 Indicateur n° 1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la «saison feux»
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 95 | 95 | 95 | 95 | 95 | 95 |
-| % | 95 | 95 | 95 | 95 | 95 | 95 |
-| % | 95 | 95 | 95 | 95 | 95 | 95 |
-| % | 90 | 90 | 90 | 90 | 90 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Flotille bombardiers d’eau amphibies | % | 95 | 95 | 95 | 95 | 95 | 95 |
+| Flotille bombardiers d’eau non amphibies | % | 95 | 95 | 95 | 95 | 95 | 95 |
+| Flotille avions polyvalents | % | 95 | 95 | 95 | 95 | 95 | 95 |
+| Flotille avions de liaison | % | 90 | 90 | 90 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-Flotille bombardiers d’eau amphibies Flotille bombardiers d’eau non amphibies Flotille avions polyvalents Flotille avions de liaison Précisions méthodologiques :
+Précisions méthodologiques :
 
 Données issues des relevés, flottille par flottille, bi-quotidiens en “ saison feux ”, effectués par la base d’avions de la sécurité civile et le(s) titulaire(s) du(des) marché(s) de maintenance des avions. Données centralisées par le groupement des moyens aériens (GMA) de la sous-direction des services opérationnels.
 
@@ -516,15 +516,15 @@ Cet objectif doit être atteint sans pour autant entraver la marche opérationne
 <!-- tableau id=p019-t097 pages=19 -->
 Indicateur n° 1 : Coût total de l’heure de vol de la flotte de la BASC par flottille
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  |  | 5.912 |  | 6.000 | 6000 |
-| € |  |  | 3.114 |  | 4.100 | 4100 |
-| € |  |  | 4.877 |  | 4.225 | 4225 |
-| € |  |  | 2.182 |  | 2.840 | 2840 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Flotille bombardiers d’eau amphibies | € |  |  | 5.912 |  | 6.000 | 6000 |
+| Flotille bombardiers d’eau non amphibies | € |  |  | 3.114 |  | 4.100 | 4100 |
+| Flotille avions polyvalents | € |  |  | 4.877 |  | 4.225 | 4225 |
+| Flotille avions de liaison | € |  |  | 2.182 |  | 2.840 | 2840 |
 <!-- /tableau -->
 
-Flotille bombardiers d’eau amphibies Flotille bombardiers d’eau non amphibies Flotille avions polyvalents Flotille avions de liaison Précisions méthodologiques :
+Précisions méthodologiques :
 
 Données issues du groupement des moyens aériens (GMA) de la sous-direction des services opérationnels et du bureau des affaires financières et juridiques (BAFJ) de la sous-direction de l’administration et de la logistique (SDAL).
 
@@ -617,13 +617,13 @@ Pour atteindre cet objectif, la DDSC veillera à optimiser le taux de disponibil
 <!-- tableau id=p020-t677 pages=20 -->
 Indicateur n° 1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 81,30 | 83 | 85 | 90 |
-| % |  |  | 92,67 | 93 | 94 | 95 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de disponiblité totale de la flotte | % |  |  | 81,30 | 83 | 85 | 90 |
+| Taux de disponibilité opérationnelle de la flotte | % |  |  | 92,67 | 93 | 94 | 95 |
 <!-- /tableau -->
 
-Taux de disponiblité totale de la flotte Taux de disponibilité opérationnelle de la flotte Précisions méthodologiques :
+Précisions méthodologiques :
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 161 : Intervention des services opérationnels -->
@@ -1596,13 +1596,13 @@ L’indicateur choisi permet d’évaluer la correcte pré-affectation des effec
 <!-- tableau id=p045-t421 pages=45 -->
 Indicateur n° 1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| ratio |  |  | 0.13 | 0.15 | 0.15 | 0.19 |
-| › ratio |  |  | 0.09 | 0.04 | 0.04 | 0.03 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Colonnes prévisionnelles | ratio |  |  | 0.13 | 0.15 | 0.15 | 0.19 |
+| Colonnes curatives | › ratio |  |  | 0.09 | 0.04 | 0.04 | 0.03 |
 <!-- /tableau -->
 
-Colonnes prévisionnelles Colonnes curatives Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sur plusieurs années, il est intéressant d’établir un suivi de ces ratios pour vérifier la pertinence des déclenchements des colonnes de renforts prévisionnelles.
 
@@ -1659,13 +1659,13 @@ La loi de modernisation de la SC fait émerger une logique de mutualisation des 
 <!-- tableau id=p046-t466 pages=46 -->
 Indicateur n° 1 : Accidentologie des sapeurs-pompiers en service commandé
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 0,55 |  | 0,53 | 0,52 |
-| % |  |  | 0,44 |  | 0,42 | 0,41 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’accidents en service commandé / nombre total d’interventions | % |  |  | 0,55 |  | 0,53 | 0,52 |
+| Nombre d’accidents en service commandé ayant entraîné un arrêt de travail/nombre total d’interventions | % |  |  | 0,44 |  | 0,42 | 0,41 |
 <!-- /tableau -->
 
-Nombre d’accidents en service commandé / nombre total d’interventions Nombre d’accidents en service commandé ayant entraîné un arrêt de travail/nombre total d’interventions Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Enquête et recensement annuel auprès des SDIS, portant sur le nombre et la gravité des accidents de sapeurs-pompiers en service commandé.
 

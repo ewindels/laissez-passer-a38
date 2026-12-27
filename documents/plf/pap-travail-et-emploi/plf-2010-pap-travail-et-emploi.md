@@ -6519,27 +6519,13 @@ Cette démarche nouvelle est en cours d’appropriation. Cet indicateur est cons
 <!-- tableau id=p196-t187 pages=196 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| ETPT |  | 10 151 |  | 10 860 | 10 680 |
-| m²/poste de travail |  | 17 |  | 16,2 | 15,9 |
-| €/m² |  | 19 |  | 20 | 20 |
-| Euros (CP)/m² * |  | 13 |  | 14 | 15 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effectifs | ETPT |  | 10 151 |  | 10 860 | 10 680 | 10 502 |
+| Occupation | m²/poste de travail |  | 17 |  | 16,2 | 15,9 | ND |
+| Entretien courant | €/m² |  | 19 |  | 20 | 20 | 20 |
+| Entretien lourd | Euros (CP)/m² * |  | 13 |  | 14 | 15 | 16 |
 <!-- /tableau -->
-
-2011 Cible
-
-Effectifs 10 502
-
-Occupation
-
-ND
-
-Entretien courant 20
-
-Entretien lourd
-
-16
 
 Précisions méthodologiques
 

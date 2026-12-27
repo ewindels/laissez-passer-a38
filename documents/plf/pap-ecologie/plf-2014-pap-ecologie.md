@@ -3456,39 +3456,13 @@ L’amélioration de l’identification des navires à l’origine de rejets ill
 <!-- tableau id=p098-t148 pages=98 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 80 % de l’obligation communautai re | 98,7 % de l’obligation communautai re | 100 | 100 | 100 |
-| Nombre | 1 220 | 1184 | 1345 | 1345 | 1064 |
-| % |  |  |  |  | 95 |
-| % |  |  |  |  | 90 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de navires étrangers contrôlés | % | 80 % de l’obligation communautaire | 98,7 % de l’obligation communautaire | 100 | 100 | 100 | 100 |
+| Nombre de contrôles de navires étrangers au titre de l’Etat du port | Nombre | 1 220 | 1184 | 1345 | 1345 | 1064 | sans objet |
+| Taux de contrôle des navires étrangers à risque élevé à inspection obligatoire | % |  |  |  |  | 95 | 95 |
+| Taux de contrôle des navires étrangers autres qu’à risque élevé à inspection obligatoire | % |  |  |  |  | 90 | 90 |
 <!-- /tableau -->
-
-2015 Cible
-
-Pourcentage de navires étrangers
-
-100
-
-contrôlés
-
-Nombre de contrôles de navires étrangers
-
-sans objet
-
-au titre de l’Etat du port
-
-Taux de contrôle des navires étrangers à
-
-95
-
-risque élevé à inspection obligatoire
-
-Taux de contrôle des navires étrangers
-
-90
-
-autres qu’à risque élevé à inspection obligatoire
 
 Précisions méthodologiques
 
@@ -3656,25 +3630,11 @@ La recherche constante d’un meilleur ciblage des contrôles est de nature à m
 <!-- tableau id=p103-t148 pages=103 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 138 | 124 | 100 | 100 | 100 |
-| % | 147 | 128 | 100 | 100 | 100 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’inspections de navires de pêche en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle | % | 138 | 124 | 100 | 100 | 100 | 100 |
+| Nombre d’inspections à terre réalisées rapporté au nombre de contrôles à terre prévus par le plan de contrôle | % | 147 | 128 | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
-
-2015 Cible
-
-Nombre d’inspections de navires de pêche
-
-100
-
-en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle
-
-Nombre d’inspections à terre réalisées
-
-100
-
-rapporté au nombre de contrôles à terre prévus par le plan de contrôle
 
 Précisions méthodologiques
 
@@ -6525,25 +6485,11 @@ En application du principe de maîtrise des finances publiques, les agences de l
 <!-- tableau id=p188-t148 pages=188 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,15 | 20,96 | 20 | 20 | 20 |
-| Nombre | 63 | 67 | 95 | 77 | 90 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de l’activité consacrée aux contrôles ramenée à l’activité totale des ETP des services de police de l’eau | % | 21,15 | 20,96 | 20 | 20 | 20 | 20 |
+| Nombre de schémas d’aménagement et de gestion des eaux (SAGE) mis en oeuvre | Nombre | 63 | 67 | 95 | 77 | 90 | 105 |
 <!-- /tableau -->
-
-2015 Cible
-
-Pourcentage de l’activité consacrée aux
-
-20
-
-contrôles ramenée à l’activité totale des ETP des services de police de l’eau
-
-Nombre de schémas d’aménagement et de
-
-105
-
-gestion des eaux (SAGE) mis en oeuvre
 
 Précisions méthodologiques
 
@@ -10177,28 +10123,14 @@ Concernant le sous indicateur 3.1.2, les services sont invités à concentrer le
 <!-- tableau id=p300-t375 pages=300 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 20,3 | 26 | 32 | 30 | 32 |
-| % | 90 | 90 | 97 | 93 | 95 |
-| % | 95 | 85 | 85 | 85 | 86 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la population habitant en zone inondable protégée par un projet subventionné par l’Etat | % | 20,3 | 26 | 32 | 30 | 32 | 33 |
+| Sécurité des barrages : taux de surveillance des grands barrages | % | 90 | 90 | 97 | 93 | 95 | 98 |
+| Fiabilité de la carte vigilance crues | % | 95 | 85 | 85 | 85 | 86 | 86 |
 <!-- /tableau -->
 
-2015 Cible
-
-Pourcentage de la population habitant en
-
-33
-
-zone inondable protégée par un projet subventionné par l’Etat
-
-Sécurité des barrages : taux de
-
-98
-
-surveillance des grands barrages
-
-Fiabilité de la carte vigilance crues 86 Précisions méthodologiques
+Précisions méthodologiques
 
 Rappel : l’indicateur relatif aux masses d’eau en bon état, mesurant la qualité des eaux au titre du programme « ressources, territoires et habitats », participe également à l’efficience de la prévention des inondations. Sous-indicateur n°1 : pourcentage de la population en zone inondable protégée par un projet subventionné par l’État.
 
@@ -14727,32 +14659,12 @@ Le sous-indicateur 3.1.3 (nombre moyen de jours de formation suivis par agent) m
 <!-- tableau id=p428-t186 pages=428 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 16,7 | 100 | 80 | 100 | 100 |
-| % | 3,2 | 4,2 | 10 | 5 | 7,5 |
-| jours | 6,5 | 6,1 | 7,5 | 7,5 | 7,5 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio relatif à l’accompagnement des agents en reconversion | % | 16,7 | 100 | 80 | 100 | 100 | 100 |
+| Ratio relatif à la formation des agents en reconversion | % | 3,2 | 4,2 | 10 | 5 | 7,5 | 10 |
+| Nombre moyen de jours de formation suivis par agent | jours | 6,5 | 6,1 | 7,5 | 7,5 | 7,5 | 7,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-Ratio relatif à l’accompagnement des
-
-100
-
-agents en reconversion
-
-Ratio relatif à la formation des agents en
-
-10
-
-reconversion
-
-Nombre moyen de jours de formation
-
-7,5
-
-suivis par agent
 
 Précisions méthodologiques
 

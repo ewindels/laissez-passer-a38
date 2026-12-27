@@ -9704,39 +9704,13 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 <!-- tableau id=p394-t524 pages=394 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 0 | 0 (a) | 0 | 0 (b) | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances ayant donné lieu, au cours de l’année, à renouvellement | Nombre | 0 | 0 (a) | 0 | 0 (b) | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à rééchelonnement | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à constatation d’une perte probable | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2008 Cible
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à renouvellement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à rééchelonnement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à constatation d’une perte probable
 
 (a) : L’avance accordée en 2007 permet notamment au BACEA de payer l'amortissement annuel 2007 (16 millions €) des prêts consentis en 2005 et 2006 à partir du compte de concours financier. (b) : L’avance accordée en 2008 permet notamment au BACEA de payer l'amortissement annuel 2008 des prêts consentis en 2005, 2006 et 2007 à partir du compte de concours financier. Source des données : DGTPE.
 

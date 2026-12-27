@@ -881,42 +881,16 @@ La valeur définitive de la réalisation 2011 s'établit à 41,4 k€ courants p
 <!-- tableau id=p031-t148 pages=31 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 85 | 85 | 84 | 84 | 85 |
-| % | 97 | 96 | 96 | 95 | 96 |
-| % | 86 | 87 | 86,5 | 87 | 88 |
-| % | 92 | 92 | 92 | 92 | 92 |
-| mm | 1,108 | 1,090 | 1,080 | 1,085 | 1,000 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etat des structures de chaussées sur le réseau routier non concédé | % | 85 | 85 | 84 | 84 | 85 | >84 |
+| Etat des structures de chaussées sur le réseau routier concédé | % | 97 | 96 | 96 | 95 | 96 | >96 |
+| Etat des ouvrages d’art sur le réseau routier non concédé | % | 86 | 87 | 86,5 | 87 | 88 | >87,1 |
+| Etat des ouvrages d’art du réseau routier concédé | % | 92 | 92 | 92 | 92 | 92 | >94 |
+| Etat des voies du réseau ferré national | mm | 1,108 | 1,090 | 1,080 | 1,085 | 1,000 | <1,085 |
 <!-- /tableau -->
 
-2013 Cible PAP 2012
-
-Etat des structures de chaussées sur le
-
->84
-
-réseau routier non concédé
-
-Etat des structures de chaussées sur le
-
->96
-
-réseau routier concédé
-
-Etat des ouvrages d’art sur le réseau
-
->87,1
-
-routier non concédé
-
-Etat des ouvrages d’art du réseau routier
-
->94
-
-concédé
-
-Etat des voies du réseau ferré national <1,085 Commentaires techniques
+Commentaires techniques
 
 2.2.1 et 2.2.2 État des structures de chaussées sur le réseau concédé et non concédé Ces sous-indicateurs reflètent l'état structurel des chaussées sur le réseau national non concédé et concédé. La démarche « Image qualité des chaussées du réseau routier national (IQRN) » mise en œuvre depuis 1992 permet d’évaluer tous les ans l’état de dégradation d’environ un tiers du réseau routier national, permettant une évaluation complète sur trois ans. Cette démarche permet notamment, concernant spécifiquement la structure de la chaussée, de calculer, à partir d’un relevé visuel des dégradations et de catalogues de désordre, une note d’état du patrimoine Np s’échelonnant de 0 à 20 (20 pour une chaussée parfaite et 0 pour les chaussées les plus dégradées à reconstruire intégralement). L'indicateur retenu est la proportion de surface de chaussées pouvant être considérée comme en "bon" état structurel, c'est-à-dire pour lesquelles la note Np est supérieure ou égale à la valeur seuil de douze. Champs : réseau routier national non concédé et concédé. Sources des données : système d’information Image Qualité du Réseau National (IQRN) géré par le SETRA (Service d’étude sur les transports, les routes et leurs aménagements) et données des sociétés concessionnaires d’autoroutes. 2.2.3 et 2.2.4 État des ouvrages d’art sur le réseau concédé et non concédé La démarche « Image qualité des ouvrages d’art du réseau routier national (IQOA) », mise en œuvre depuis 1995, permet d’évaluer l’état des ouvrages d’art du réseau routier national à partir de catalogues de désordres permettant de les classer suivant leur état et d’identifier ceux susceptibles de poser des problèmes structurels. Un tiers environ des ouvrages est inspecté chaque année. L’ensemble des données recueillies par la démarche lQOA est traduit par un classement de l’état des ouvrages d’art : 1 - ouvrages en bon état apparent, 2 - ouvrages ayant des défauts mineurs, 2E - ouvrages de type 2 dont les risques d'évolution des désordres peuvent à court terme affecter la structure, 3 - ouvrages dont la structure est altérée et nécessite des travaux de réparation, sans caractère d’urgence, 3U - ouvrages dont la structure est gravement altérée et qui nécessite des travaux de réparation urgents liés à l’insuffisance de capacité portante de l’ouvrage ou à la rapidité d’évolution des désordres. L'indicateur de l'état des ouvrages d'art du réseau routier national représente la proportion de la surface totale des ouvrages d’art dont la structure peut-être considérée en « bon » état (c’est à dire classés en catégorie 1, 2 et 2E), par opposition aux ouvrages dont la structure est qualifiée d’altérée ou de gravement altérée et qui sont classés en catégories 3 ou 3U. Cet indicateur relatif à l’état structurel des ouvrages d’art se limite aux ponts. Seuls les ouvrages d’art inspectés sont pris en compte dans le calcul de l’indicateur. Champs : réseau routier national non concédé et concédé. Sources des données : système d’information Image Qualité des Ouvrages d’Art (IQOA) géré par le SETRA et données des sociétés concessionnaires d’autoroutes. 2.2.5 État des voies du réseau ferré national
 
@@ -1102,55 +1076,17 @@ Sources des données : Direction générale des infrastructures, des transports 
 <!-- tableau id=p037-t613 pages=37 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 15,0 | 14,8 | 17,5 | 14,9 | 14,4 |
-| % | 6,4 | 5,8 | 7,5 | 5,8 | 6,1 |
-| % | 11,8 | 11,6 | 14,0 | 11,6 | 11,0 |
-| % | 6,4 | 5,7 | 7,5 | 5,7 | 5,9 |
-| % | 24,8 | 25,2 | 27,5 | 25,5 | 24,5 |
-| % | 10,1 | 10,4 | 10,0 | 10,7 | 10,0 |
-| % | 19,3 | 19,1 | 22,0 | 19,5 | 19,3 |
-| % | 5,7 | 5,2 | 7,0 | 5,4 | 6,1 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % du trafic total | % | 15,0 | 14,8 | 17,5 | 14,9 | 14,4 | >17,5 |
+| % du trafic conteneurisé | % | 6,4 | 5,8 | 7,5 | 5,8 | 6,1 | >7,5 |
+| % du trafic total sur la façade Manche - Mer du Nord | % | 11,8 | 11,6 | 14,0 | 11,6 | 11,0 | >14,0 |
+| % du trafic conteneurisé sur la façade Manche - Mer du Nord | % | 6,4 | 5,7 | 7,5 | 5,7 | 5,9 | >8,5 |
+| % du trafic total sur la façade Atlantique | % | 24,8 | 25,2 | 27,5 | 25,5 | 24,5 | >26,5 |
+| % du trafic conteneurisé sur la façade Atlantique | % | 10,1 | 10,4 | 10,0 | 10,7 | 10,0 | >9,0 |
+| % du trafic total sur la façade Méditerranée | % | 19,3 | 19,1 | 22,0 | 19,5 | 19,3 | >22,5 |
+| % du trafic conteneurisé sur la façade Méditerranée | % | 5,7 | 5,2 | 7,0 | 5,4 | 6,1 | >5,5 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-% du trafic total >17,5
-
-% du trafic conteneurisé >7,5
-
-% du trafic total sur la façade Manche -
-
->14,0
-
-Mer du Nord
-
-% du trafic conteneurisé sur la façade
-
->8,5
-
-Manche - Mer du Nord
-
-% du trafic total sur la façade Atlantique >26,5
-
-% du trafic conteneurisé sur la façade
-
->9,0
-
-Atlantique
-
-% du trafic total  sur la façade
-
->22,5
-
-Méditerranée
-
-% du trafic conteneurisé sur la façade
-
->5,5
-
-Méditerranée
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
@@ -5314,7 +5250,7 @@ Source des données : direction des affaires maritimes (DAM) à partir des stati
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pourcentage de navires étrangers contrôlés | % | 25,8 | 80 % de l’obligation communautai re | =100 | =100 | 98,7 % de l’obligation communautai re | =100 |
+| Pourcentage de navires étrangers contrôlés | % | 25,8 | 80 % de l’obligation communautaire | =100 | =100 | 98,7 % de l’obligation communautaire | =100 |
 | Nombre de contrôles de navires distincts au titre de l’Etat du port | Nombre | 1520 | 1 220 | sans objet | 1199 | 1184 | sans objet |
 <!-- /tableau -->
 
@@ -7952,32 +7888,12 @@ Concernant la sensibilité de l’indicateur aux pressions extérieures, il est 
 <!-- tableau id=p214-t612 pages=214 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 97 | 100 | 100 | 100 | 100 |
-| % | 95 | 99 | 99 | 99 | 99 |
-| % | 94 | 97 | 99 | 98 | 98 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles | % | 97 | 100 | 100 | 100 | 100 | 100 |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales | % | 95 | 99 | 99 | 99 | 99 | 100 |
+| Taux de conformité aux normes européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH | % | 94 | 97 | 99 | 98 | 98 | 100 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH
 
 Commentaires techniques
 

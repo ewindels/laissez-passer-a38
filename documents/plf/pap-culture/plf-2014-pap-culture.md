@@ -828,25 +828,11 @@ L’objectif visé est que, pour 1 euro engagé par l’État, les partenaires e
 <!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 3,75 | 3,99 | > 4 | > 4 | > 4 |
-| % | 57,22 | 57,93 | > 56 | > 58 | > 59 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de ressources propres des musées nationaux provenant du mécénat financier pour le fonctionnement | % | 3,75 | 3,99 | > 4 | > 4 | > 4 | > 4 |
+| Taux de ressources propres du Centre des monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) | % | 57,22 | 57,93 | > 56 | > 58 | > 59 | > 60 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de ressources propres des musées
-
-\> 4
-
-nationaux provenant du mécénat financier pour le fonctionnement
-
-Taux de ressources propres du Centre des
-
-\> 60
-
-monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA)
 
 Précisions méthodologiques
 
@@ -4180,25 +4166,11 @@ L’équilibre financier des structures s’observe en premier lieu par leur cap
 <!-- tableau id=p125-t148 pages=125 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 40 | 40 | > 36 | >36 | >36 |
-| % | 9 | 9 | 11 | 10 | 10 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : part de la masse salariale artistique dans la masse salariale totale | % | 40 | 40 | > 36 | >36 | >36 | > 36 |
+| Arts plastiques : part des crédits d’acquisition et de commandes versés directement à des artistes dans les budgets des structures | % | 9 | 9 | 11 | 10 | 10 | 10 |
 <!-- /tableau -->
-
-2015 Cible
-
-Spectacle vivant : part de la masse
-
-\> 36
-
-salariale artistique dans la masse salariale totale
-
-Arts plastiques : part des crédits
-
-10
-
-d’acquisition et de commandes versés directement à des artistes dans les budgets des structures
 
 Précisions méthodologiques
 
@@ -4267,25 +4239,11 @@ La France est aujourd’hui globalement bien équipée en lieux de diffusion. En
 <!-- tableau id=p128-t148 pages=128 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 35 | 36 | > 35 | > 35 | >35 |
-| % | 88 | 86 | > 60 | >60 | >60 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : taux de représentations hors ville siège des structures de production et de diffusion subventionnées | % | 35 | 36 | > 35 | > 35 | >35 | > 35 |
+| Arts plastiques : taux des manifestations hors les murs réalisées par les FRAC | % | 88 | 86 | > 60 | >60 | >60 | > 60 |
 <!-- /tableau -->
-
-2015 Cible
-
-Spectacle vivant : taux de représentations
-
-\> 35
-
-hors ville siège des structures de production et de diffusion subventionnées
-
-Arts plastiques : taux des manifestations
-
-\> 60
-
-hors les murs réalisées par les FRAC
 
 Précisions méthodologiques
 
@@ -6843,25 +6801,11 @@ Si le nombre de bénéficiaires des actions d’EAC a significativement augment�
 <!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p208-t113 pages=208 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 8,1 | 21,6 | - | - | - |
-| % | 24,3 | 62,1 | - | - | - |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pour information : Part des établissements d’ESC accessibles selon les termes de la loi de 2005 | % | 8,1 | 21,6 | - | - | - | - |
+| Pour information : Parmi les établissements d’ESC encore non accessibles selon la loi de 2005, part de ceux ayant démarré les travaux de mise en conformité | % | 24,3 | 62,1 | - | - | - | - |
 <!-- /tableau -->
-
-2015 Cible
-
-Pour information : Part des établissements
-
--
-
-d’ESC accessibles selon les termes de la loi de 2005
-
-Pour information : Parmi les
-
--
-
-établissements d’ESC encore non accessibles selon la loi de 2005, part de ceux ayant démarré les travaux de mise en conformité
 
 Précisions méthodologiques
 

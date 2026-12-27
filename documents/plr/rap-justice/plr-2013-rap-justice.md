@@ -6042,46 +6042,14 @@ Les données intègrent les effectifs titulaires, contractuels et vacataires.
 <!-- tableau id=p172-t148 pages=172 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 11,4 | 11 | 12,4 | 11,5 | 11,2 |
-| € | NC | 2 588 | 2684 | 2 630 | 2 615 |
-| € | 536 | 572 | 535 | 538 | 556 |
-| € | 510 | 501 | 480 | 502 | 506 |
-| € | 607 | 587 | 572 | 572 | 600 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert ou d’investigation (secteur public) | € | 11,4 | 11 | 12,4 | 11,5 | 11,2 | 12,7 |
+| Prix d’une mesure judiciaire d’investigation éducative (secteur associatif habilité) | € | NC | 2 588 | 2684 | 2 630 | 2 615 | 2780 |
+| Prix d’une journée en établissement de placement éducatif EPE-UEHC (secteur public) | € | 536 | 572 | 535 | 538 | 556 | 520 |
+| Prix d’une journée de placement CER (secteurs public et associatif habilité) | € | 510 | 501 | 480 | 502 | 506 | 498 |
+| Prix d’une journée de placement CEF (secteurs public et associatif habilité) | € | 607 | 587 | 572 | 572 | 600 | 577 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Prix de journée d’une mesure de milieu
-
-12,7
-
-ouvert ou d’investigation (secteur public)
-
-Prix d’une mesure judiciaire d’investigation
-
-2780
-
-éducative (secteur associatif habilité)
-
-Prix d’une journée en établissement de
-
-520
-
-placement éducatif EPE-UEHC (secteur public)
-
-Prix d’une journée de placement CER
-
-498
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement CEF
-
-577
-
-(secteurs public et associatif habilité)
 
 Commentaires techniques
 

@@ -450,39 +450,13 @@ L’indicateur 1.2 n’est pas repris dans les documents budgétaires à compter
 <!-- tableau id=p021-t275 pages=21 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 4,7 | 4,4 | 5,0 | 5,0 | 5,7 |
-| % | 5,3 | 5,2 | 5,6 | 5,6 | 5,2 |
-| % | 27,1 | 25,3 | 27,5 | 27,5 | 27,6 |
-| % | 33,5 | 34,0 | 35,0 | N.D. | 30,7 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 4,7 | 4,4 | 5,0 | 5,0 | 5,7 | 5,5 |
+| Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés | % | 5,3 | 5,2 | 5,6 | 5,6 | 5,2 | 6,0 |
+| Moyens financiers consacrés à des actions en direction des publics socialement défavorisés / total des moyens mobilisés | % | 27,1 | 25,3 | 27,5 | 27,5 | 27,6 | 28,5 |
+| Moyens financiers consacrés à des actions en direction des jeunes scolarisés / total des moyens mobilisés | % | 33,5 | 34,0 | 35,0 | N.D. | 30,7 | 36,5 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Moyens financiers consacrés à des actions
-
-5,5
-
-en direction des personnes handicapées / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-6,0
-
-en direction des jeunes filles et des femmes / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-28,5
-
-en direction des publics socialement défavorisés / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-36,5
-
-en direction des jeunes scolarisés / total des moyens mobilisés
 
 Commentaires techniques
 

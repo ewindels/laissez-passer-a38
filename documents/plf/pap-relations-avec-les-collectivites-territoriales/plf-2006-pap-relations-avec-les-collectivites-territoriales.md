@@ -395,16 +395,16 @@ Pour illustrer cet objectif, trois indicateurs complémentaires ont été retenu
 <!-- tableau id=p015-t514 pages=15 -->
 Indicateur n° 1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | \+ 8,58% | \+ 6,0% |  | \+ 3,0% | \+ 4,2 % | \+ 4,2% |
-| % | \+ 2,6% | \+ 3,7% | \+ 3,7% | \+ 3% | \+ 4% | \+ 4% |
-| Points | \+ 5,98 | \+ 2,3 |  | 0 | \+ 0,2 | \+ 0,2 |
-| › % | \+ 29,88% | \+ 5,8% |  | \+ 3,0% | \+ 4,2% | \+ 4,2% |
-| Points | \+ 27,28 | \+ 2,1 |  | 0 | \+ 0,2 | \+ 0,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évolution des investissements réalisés grâce à la DGE (a) | % | \+ 8,58% | \+ 6,0% |  | \+ 3,0% | \+ 4,2 % | \+ 4,2% |
+| Taux d’évolution de la FBCF (b) | % | \+ 2,6% | \+ 3,7% | \+ 3,7% | \+ 3% | \+ 4% | \+ 4% |
+| Différentiel (a-b) | Points | \+ 5,98 | \+ 2,3 |  | 0 | \+ 0,2 | \+ 0,2 |
+| Taux d’évolution des investissements réalisés grâce à la DDR (c) | › % | \+ 29,88% | \+ 5,8% |  | \+ 3,0% | \+ 4,2% | \+ 4,2% |
+| Différentiel (c-b) | Points | \+ 27,28 | \+ 2,1 |  | 0 | \+ 0,2 | \+ 0,2 |
 <!-- /tableau -->
 
-Taux d’évolution des investissements réalisés grâce à la DGE (a) Taux d’évolution de la FBCF (b) Différentiel (a-b) Taux d’évolution des investissements réalisés grâce à la DDR (c) Différentiel (c-b) Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe  (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 3 ans.
+Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe  (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 3 ans.
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
@@ -415,13 +415,13 @@ Taux d’évolution des investissements réalisés grâce à la DGE (a) Taux d�
 <!-- tableau id=p016-t097 pages=16 -->
 Indicateur n° 2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 40% | 65% |
-| % |  |  |  |  | 40% | 65% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des projets dont le taux de subvention au titre de la DGE se situe entre 25% et 35% | % |  |  |  |  | 40% | 65% |
+| % des projets dont le taux de subvention au titre de la DDR se situe entre 25% et 35% | % |  |  |  |  | 40% | 65% |
 <!-- /tableau -->
 
-% des projets dont le taux de subvention au titre de la DGE se situe entre 25% et 35% % des projets dont le taux de subvention au titre de la DDR se situe entre 25% et 35% Précisions méthodologiques : Cet indicateur est en cours de construction. Il nécessite en effet un recensement approfondi auprès des préfectures. Les premières données seront disponibles à l’occasion du PLF 2007. Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans par rapport au PLF. Ces informations doivent être complétées par une comptabilisation du nombre de dossiers se situant dans une fourchette de taux de subvention compris entre 25% et 35%.
+Précisions méthodologiques : Cet indicateur est en cours de construction. Il nécessite en effet un recensement approfondi auprès des préfectures. Les premières données seront disponibles à l’occasion du PLF 2007. Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans par rapport au PLF. Ces informations doivent être complétées par une comptabilisation du nombre de dossiers se situant dans une fourchette de taux de subvention compris entre 25% et 35%.
 
 ###### Indicateur n° 3 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -810,14 +810,14 @@ Commentaires  : La seconde part de la DGE des départements (199,4 M€ sur un t
 <!-- tableau id=p027-t377 pages=27 -->
 Indicateur n° 1 : Evolution du volume des investissements des départements soutenus par la seconde part de la DGE comparée à l’évolution de la FBCF.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | \+ 3,47% | \+ 8,2% |  | \+ 3,0% | \+ 4,2% | \+ 4,2% |
-| % | \+ 2,6% | \+ 3,7% | \+ 3,7% | \+ 3,0% | \+ 4% | \+ 4% |
-| Points | \+ 0,6 | \+ 4,5 |  | 0 | \+ 0,2 | \+ 0,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évolution des investissements réalisés grâce à la seconde part de la DGE (a) | % | \+ 3,47% | \+ 8,2% |  | \+ 3,0% | \+ 4,2% | \+ 4,2% |
+| Taux d’évolution de la FBCF (b) | % | \+ 2,6% | \+ 3,7% | \+ 3,7% | \+ 3,0% | \+ 4% | \+ 4% |
+| Différentiel (a-b) | Points | \+ 0,6 | \+ 4,5 |  | 0 | \+ 0,2 | \+ 0,2 |
 <!-- /tableau -->
 
-Taux d’évolution des investissements réalisés grâce à la seconde part de la DGE (a) Taux d’évolution de la FBCF (b) Différentiel (a-b) Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : S’agissant de la DGE, les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement.
+Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : S’agissant de la DGE, les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement.
 
 ##### Action n° 02 : Dotation générale de décentralisation
 
@@ -1530,13 +1530,13 @@ Pour illustrer cet objectif, l’indicateur retenu est le délai moyen de consom
 <!-- tableau id=p051-t279 pages=51 -->
 Indicateur n° 1 : Délai de réalisation des opérations engagées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Années |  |  | 2,9 | 2,8 | 2,6 | 2,5 |
-| % |  |  | 98% | 98% | 99% | 100% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai moyen de réalisation des opérations achevées dans l’année | Années |  |  | 2,9 | 2,8 | 2,6 | 2,5 |
+| Pourcentage des opérations achevées dans le délai de cinq ans | % |  |  | 98% | 98% | 99% | 100% |
 <!-- /tableau -->
 
-Délai moyen de réalisation des opérations achevées dans l’année Pourcentage des opérations achevées dans le délai de cinq ans Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le délai doit être inférieur à 3 ans. Le pourcentage d'opérations non réalisées après trois ans sera précisé.
 
@@ -1667,20 +1667,12 @@ Pour illustrer cet objectif, trois indicateurs ont été retenus :
 <!-- tableau id=p053-t484 pages=53 -->
 Indicateur n° 1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › Moins de | 2006 › cible › Moins de |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 232 | 150 | 200 | 200 |
-|  |  |  |  |  | Moins de 30 | Moins de 30 |
-| € |  |  | 13 562 | 30 000 | 000 | 000 |
-|  |  |  |  |  | Moins de | Moins de |
-| % |  |  | 0,0085% | 0,012% | 0,016% | 0,016% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre |  |  | 232 | 150 | Moins de 200 | Moins de 200 |
+| Montant moyen des rectifications | € |  |  | 13 562 | 30 000 | Moins de 30 000 | Moins de 30 000 |
+| Volume (en % de la DGF et du FSRIF) | % |  |  | 0,0085% | 0,012% | Moins de 0,016% | Moins de 0,016% |
 <!-- /tableau -->
-
-Nombre de rectifications
-
-Montant moyen des rectifications
-
-Volume (en % de la DGF et du FSRIF)
 
 Précisions méthodologiques : cet indicateur prend en compte les rectifications relatives à la DGF (et toutes ses composantes) et au FSRIF au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Les rectifications sans incidence financière ne sont pas comptabilisées.
 
@@ -1741,13 +1733,14 @@ L'objectif que se fixe la DGCL est d'améliorer les taux de réponse aux saisine
 <!-- tableau id=p054-t542 pages=54 -->
 Indicateur n° 1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 40% | 40% |
-| % |  |  |  |  | 80% | 80% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réponses |  |  |  |  |  |  |  |
+| Taux de réponses produites dans un délai d’un mois | % |  |  |  |  | 40% | 40% |
+| Taux de réponses produites dans un délai de trois mois | % |  |  |  |  | 80% | 80% |
 <!-- /tableau -->
 
-Nombre de réponses Taux de réponses produites dans un délai d’un mois Taux de réponses produites dans un délai de trois mois Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : mode de collecte des données de base : à partir du système automatisé “ portail et système d'informations ” (PSI).
 
@@ -1762,13 +1755,13 @@ Cet indicateur est renseigné annuellement.
 <!-- tableau id=p055-t107 pages=55 -->
 Indicateur n° 2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 995 969 |  | 1 075 000 | 1 100 000 |
-| % |  |  | 26% |  | 28% | 30% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de visites |  |  |  | 995 969 |  | 1 075 000 | 1 100 000 |
+| Taux supérieur à une minute | % |  |  | 26% |  | 28% | 30% |
 <!-- /tableau -->
 
-Nombre de visites Taux supérieur à une minute Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : mode de collecte des données de base : à partir du logiciel Webtrend. Cet indicateur est renseigné mensuellement.
 
@@ -2321,13 +2314,11 @@ Pour illustrer cet objectif, un indicateur a été retenu :
 <!-- tableau id=p069-t393 pages=69 -->
 Indicateur n° 1 : Proportion de la population et des communes couvertes par l’intercommunalité.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 81% |  | 86% | 88% | 89% | 90% |
-| % | 79% |  | 82% | 84% | 85% | 86% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de communes couvertes | % | 81% |  | 86% | 88% | 89% | 90% |
+| Proportion de la population couverte | % | 79% |  | 82% | 84% | 85% | 86% |
 <!-- /tableau -->
-
-Proportion de communes couvertes Proportion de la population couverte
 
 Précisions méthodologiques : cet indicateur est renseigné annuellement.
 
@@ -2356,12 +2347,10 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 <!-- tableau id=p070-t091 pages=70 -->
 Indicateur n° 1 Volumes financiers relatifs consacrés à la péréquation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 17,44% |  | 17,83% | 19,10% | 20,00% | 20,00% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En % de la somme de la DGF et du FSRIF | % | 17,44% |  | 17,83% | 19,10% | 20,00% | 20,00% |
 <!-- /tableau -->
-
-En % de la somme de la DGF et du FSRIF
 
 ###### Précisions méthodologiques :
 
@@ -2414,12 +2403,10 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 <!-- tableau id=p071-t091 pages=71 -->
 Indicateur n°1: Volumes financiers relatifs consacrés à la péréquation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 7,21% |  | 7,63% | 9,18% | 9,80% | 9,80% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En % de la DGF | % | 7,21% |  | 7,63% | 9,18% | 9,80% | 9,80% |
 <!-- /tableau -->
-
-En % de la DGF
 
 ###### Précisions méthodologiques :
 
@@ -2470,12 +2457,10 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 <!-- tableau id=p072-t091 pages=72 -->
 Indicateur n°1: Volumes financiers relatifs consacrés à la péréquation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,29% |  | 1,58% | 1,94% | 2,5% | 2,5% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En % de la DGF | % | 1,29% |  | 1,58% | 1,94% | 2,5% | 2,5% |
 <!-- /tableau -->
-
-En % de la DGF
 
 ###### Précisions méthodologiques :
 

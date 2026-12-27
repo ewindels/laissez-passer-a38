@@ -902,29 +902,15 @@ INDICATEUR 3.2 : État des ouvrages d’art.
 <!-- tableau id=p033-t558 pages=33 -->
 INDICATEUR 3.3 : Satisfaction des usagers.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Note/10 |  | 7,30 | 7,30 |  | 7,15 |
-| Note/10 |  | 8,55 | 8,55 |  | 8,35 |
-| Note/10 |  | 9,10 | 9,10 |  | 9,10 |
-| Note/10 |  | 6,80 | 6,80 |  | 6,45 |
-| Note/10 |  | 7,80 | 7,80 |  | 7,65 |
-| Note/10 |  | 8,60 | 9,00 |  | 8,45 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 |  | 7,30 | 7,30 |  | 7,15 |  |
+| Note relative à l’état physique du réseau autoroutier non concédé | Note/10 |  | 8,55 | 8,55 |  | 8,35 |  |
+| Note relative à l’état physique du réseau concédé | Note/10 |  | 9,10 | 9,10 |  | 9,10 |  |
+| Note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 |  | 6,80 | 6,80 |  | 6,45 |  |
+| Note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 |  | 7,80 | 7,80 |  | 7,65 |  |
+| Note relative aux services à l’usager sur le réseau concédé | Note/10 |  | 8,60 | 9,00 |  | 8,45 |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Note relative à l’état physique du réseau non concédé (hors autoroutes)
-
-Note relative à l’état physique du réseau autoroutier non concédé
-
-Note relative à l’état physique du réseau concédé
-
-Note relative aux services à l’usager sur le réseau non concédé (hors autoroutes)
-
-Note relative aux services à l’usager sur le réseau autoroutier non concédé
-
-Note relative aux services à l’usager sur le réseau concédé
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
@@ -1898,32 +1884,12 @@ INDICATEUR 2.1 : Evolution de l’opinion et des comportements (baromètre gouve
 <!-- tableau id=p067-t178 pages=67 -->
 INDICATEUR 2.2 : Evolution de la part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels de la circulation et par rapport à l’ensemble des accidents mortels du travail
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 14,9 |  | 13,7 |  |  |
-| % | ND |  | ND |  |  |
-| % | ND |  | ND |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels de la circulation | % | 14,9 |  | 13,7 |  |  | 13,7 |
+| Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels du travail : - entreprises ayant signé une charte - ensemble des entreprises | % | ND |  | ND |  |  | ND |
+| Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier (rapportée au nombre de salariés concernés) | % | ND |  | ND |  |  | ND |
 <!-- /tableau -->
-
-2006 Cible PAP 2006
-
-Part des accidents mortels du travail liés à
-
-13,7
-
-la route par rapport à l’ensemble des accidents mortels de la circulation
-
-Part des accidents mortels du travail liés à
-
-ND
-
-la route par rapport à l’ensemble des accidents mortels du travail : - entreprises ayant signé une charte  - ensemble des entreprises
-
-Evolution des accidents routiers mortels du
-
-ND
-
-travail dans les entreprises ayant signé une charte de prévention du risque routier (rapportée au nombre de salariés concernés)
 
 Commentaires techniques : Les deux premiers sous-indicateurs de l’indicateur 2.2 ont été abandonnés dans le PLF 2007. Seul a été retenu le sous-indicateur 3 « Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier (rapportée au nombre de salariés concernés) ». Ce sous-indicateur est en cours de construction. En 2007, une expérimentation est lancée permettant la mise en place d’un indicateur totalement opérationnel pour 2008. ANALYSE DES RÉSULTATS
 
@@ -3234,25 +3200,29 @@ Cet indicateur concerne l’ensemble des voies confiées à VNF et toutes les in
 
 #### OBJECTIF n° 3 : Assurer la sécurité et la sûreté des personnes et des biens dans les transports terrestres et fluviaux (du point de vue du citoyen)
 
-<!-- tableau id=p109-t138 pages=109 -->
-OBJECTIF n° 3 : Assurer la sécurité et la sûreté des personnes et des biens dans les transports terrestres et fluviaux (du point de vue du citoyen)
+#### INDICATEUR 3.1 : Nombre d’unités de transport routier transportant des matières dangereuses contrôlées/nombre total d’unités de transport contrôlées
 
-|  |
-| --- |
-| INDICATEUR 3.1 : Nombre d’unités de transport routier transportant des matières dangereuses contrôlées/nombre total d’unités de transport contrôlées |
-| Unité 2004 2005 2006 2006 2006 2007 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 3,3 6 4 6 4 4% ANALYSE DES RÉSULTATS |
+<!-- tableau id=p109-t138 pages=109 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 3,3 | 6 | 4 | 6 | 4 | 4% |
 <!-- /tableau -->
+
+#### ANALYSE DES RÉSULTATS
 
 Les résultats 2006 sont en recul par rapport à ceux de 2005 et inférieurs à la cible retenue. Cette baisse ne correspond pas à un ralentissement de l’activité des services sur ces contrôles prioritaires mais traduit une phase d'adaptation à un double phénomène :
 
 -mise en service, en 2006, des nouveaux chronotachygraphes électroniques qui ont modifié les pratiques du contrôle et allongé le temps nécessaires à leur mise en œuvre. Ce phénomène est transitoire et la productivité des agents devrait rapidement augmenter grâce à cet outil plus moderne ; - renforcement des réglementations de sécurité qui rend les vérifications plus complexes et plus longues. La DGMT propose donc depuis 2006 une formation continue renforcée en ce domaine afin d'améliorer l'efficacité de ses agents. OBJECTIF n° 4 : Veiller à une concurrence loyale et harmonisée dans chaque mode de transport dans un cadre européen (du point de vue du citoyen)
 
+#### INDICATEUR 4.1 : Taux d’établissements ayant évalué les risques professionnels en vue de les prévenir / nombre d’établissements contrôlés (tous secteurs dont le ferroviaire, les remontées mécaniques et le transport de déchets).
+
 <!-- tableau id=p109-t498 pages=109 -->
-|  |
-| --- |
-| INDICATEUR 4.1 : Taux d’établissements ayant évalué les risques professionnels en vue de les prévenir / nombre d’établissements contrôlés (tous secteurs dont le ferroviaire, les remontées mécaniques et le transport de déchets). |
-| Unité 2004 2005 2006 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 75 75 77 75 INDICATEUR 4.2 : Taux d’infractions à la réglementation sociale européenne/ nombre de journées de travail contrôlées. |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % |  |  | 75 | 75 | 77 | 75 |
 <!-- /tableau -->
+
+#### INDICATEUR 4.2 : Taux d’infractions à la réglementation sociale européenne/ nombre de journées de travail contrôlées.
 
 <!-- tableau id=p109-t702 pages=109 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -7355,39 +7325,13 @@ Au cours de l’année 2006, 46 épisodes de vigilance orange se sont déroulés
 <!-- tableau id=p248-t358 pages=248 -->
 INDICATEUR 3.1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 78 | 72 | > 70 | > 70 | 77 |
-| % | 50 | 46 | > 45 | >45 | 50 |
-| % | 17 | 15 | > 15 | > 15 | 18 |
-| % | 7,3 | non disponible | 7,5 | 7,5 | 7,3 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de confiance dans les prévisions du lendemain | % | 78 | 72 | > 70 | > 70 | 77 | 75 |
+| Taux de confiance dans les prévisions pour les 2 ou 3 jours à venir | % | 50 | 46 | > 45 | >45 | 50 | 48 |
+| Taux de confiance dans les prévisions pour les 7 jours à venir | % | 17 | 15 | > 15 | > 15 | 18 | 16 |
+| Note de satisfaction des clients ayant fait appel à Météo-France (note comprise entre 1 et 10) | % | 7,3 | non disponible | 7,5 | 7,5 | 7,3 | 7,5 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Taux de confiance dans les prévisions du
-
-75
-
-lendemain
-
-Taux de confiance dans les prévisions
-
-48
-
-pour les 2 ou 3 jours à venir
-
-Taux de confiance dans les prévisions
-
-16
-
-pour les 7 jours à venir
-
-Note de satisfaction des clients ayant fait
-
-7,5
-
-appel à Météo-France (note comprise entre 1 et 10)
 
 Commentaires techniques : Ces résultats sont issus de l’enquête annuelle complète du CREDOC* réalisée depuis plusieurs années sur les français et les prévisions météorologiques, sauf pour le dernier qui fait l’objet d’une enquête spécifique auprès des clients professionnels de l’établissement par un cabinet spécialisé. À noter que le prestataire retenu pour réaliser les enquêtes en 2006 et en 2007 n’est pas le même que celui qui avait été retenu en 2004. * CRÉDOC : Centre de recherche pour l’étude et l’observation des conditions de vie.
 

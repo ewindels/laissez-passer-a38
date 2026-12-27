@@ -460,35 +460,13 @@ indicateur de la mission
 <!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p022-t113 pages=22 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 98,64 | 98,32 | >= 98,5 | >=98,3 | >=98,3 |
-| % | 98,38 | 98,43 | >= 98 | >=98 | >=98 |
-| % | 78,73 | 76,09 | 78 | 78 | 78 |
-| % | 98,2 | 98,3 | 96 | 96 | 96 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de paiement des impôts des particuliers | % | 98,64 | 98,32 | >= 98,5 | >=98,3 | >=98,3 | >=98,4 |
+| Taux de recouvrement spontané des impôts des professionnels | % | 98,38 | 98,43 | >= 98 | >=98 | >=98 | >=98 |
+| Taux de paiement des amendes | % | 78,73 | 76,09 | 78 | 78 | 78 | 78 |
+| Taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors OPH) | % | 98,2 | 98,3 | 96 | 96 | 96 | 96 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de paiement des impôts des
-
->=98,4
-
-particuliers
-
-Taux de recouvrement spontané des
-
->=98
-
-impôts des professionnels
-
-Taux de paiement des amendes 78
-
-Taux brut de recouvrement des produits
-
-96
-
-locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors OPH)
 
 Précisions méthodologiques
 
@@ -2817,25 +2795,11 @@ Taux de satisfaction du Parlement - Les évolutions introduites dans les documen
 <!-- tableau id=p085-t441 pages=85 -->
 (du point de vue de l’usager)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 56,0 | 66,5 | >= 56 | >= 56 | >= 58 |
-| % | 52 | 57,6 | >= 56 | >= 56 | >= 58 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de reconnaissance des projets ou actions ministériels par le grand public | % | 56,0 | 66,5 | >= 56 | >= 56 | >= 58 | >= 60 |
+| Taux de reconnaissance par les chefs d’entreprises des projets ou actions ministériels en faveur du développement des entreprises | % | 52 | 57,6 | >= 56 | >= 56 | >= 58 | >= 60 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de reconnaissance des projets ou
-
->= 60
-
-actions ministériels par le grand public
-
-Taux de reconnaissance par les chefs
-
->= 60
-
-d’entreprises des projets ou actions ministériels en faveur du développement des entreprises
 
 Précisions méthodologiques
 

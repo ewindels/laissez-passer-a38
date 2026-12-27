@@ -3969,141 +3969,47 @@ Les données chiffrées proviennent des directions des ressources humaines des a
 <!-- tableau id=p110-t512 pages=110 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 60,3 | 58 | 69 | 49 | 46 |
-| % | 72,3 | 61 | 70 | 60 | 62 |
-| % | 49,6 | 36 | 50 | 35 | 31 |
-| % | 59,3 | 57 | 70 | 40 | 40 |
-| % | 60,7 | 82 | 85 | 75 | 94 |
-| % | 76,5 | 52 | 60 | 45 | 43 |
-| % | 61 | 62 | 65 | 58 | 56 |
-| % | 47,7 | 48 | 50 | 45 | 44 |
-| % | 74,2 | 75 | 77 | 70 | 66 |
-| % | (67,8) 51 | 55 | 38 | 30 | 32 |
-| % | (56,1) 56 | 60 | 70 | 58 | 55 |
-| % | 50 | 52 | 58 | 56 | 57 |
-| % | (73,5) 55 | 45 | 53 | 48 | 48 |
-| % | (93,4) 69 | 62 | 76 | 70 | 74 |
-| % | (69,4) 42 | 58 | 57 | 80 | 86 |
-| % | (71) 45 | 46 | 46 | 50 | 50 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels terrestres de l’armée de terre | % | 60,3 | 58 | 69 | 49 | 46 | 72 |
+| Armée de terre Char Leclerc | % | 72,3 | 61 | 70 | 60 | 62 | 72 |
+| Armée de terre AMX 10 RCR | % | 49,6 | 36 | 50 | 35 | 31 | 60 |
+| Armée de terre VAB | % | 59,3 | 57 | 70 | 40 | 40 | 75 |
+| Armée de terre VBCI + AMX 10 P | % | 60,7 | 82 | 85 | 75 | 94 | 85 |
+| Armée de terre Pièces de 155 mm | % | 76,5 | 52 | 60 | 45 | 43 | 60 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | 61 | 62 | 65 | 58 | 56 | 70 |
+| Armée de terre Hélicoptères de manoeuvre | % | 47,7 | 48 | 50 | 45 | 44 | 60 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | 74,2 | 75 | 77 | 70 | 66 | 77 |
+| Marine nationale Porte avions | % | (67,8) 51 | 55 | 38 | 30 | 32 | 60 |
+| Marine nationale SNA | % | (56,1) 56 | 60 | 70 | 58 | 55 | 67 |
+| Synthèse autres bâtiments de la marine | % | 50 | 52 | 58 | 56 | 57 | 60 |
+| Marine nationale Composante frégates | % | (73,5) 55 | 45 | 53 | 48 | 48 | 55 |
+| Marine nationale Composante Guerre des mines | % | (93,4) 69 | 62 | 76 | 70 | 74 | 80 |
+| Marine nationale Bâtiments amphibie | % | (69,4) 42 | 58 | 57 | 80 | 86 | 58 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | (71) 45 | 46 | 46 | 50 | 50 | 41 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Synthèse matériels terrestres de l’armée
-
-72
-
-de terre
-
-Armée de terre Char Leclerc 72
-
-Armée de terre AMX 10 RCR 60
-
-Armée de terre VAB 75
-
-Armée de terre VBCI + AMX 10 P 85
-
-Armée de terre Pièces de 155 mm 60
-
-Synthèse matériels aéronautiques de
-
-70
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 60
-
-Armée de terre Hélicoptères d’attaque ou
-
-77
-
-de reconnaissance
-
-Marine nationale Porte avions 60
-
-Marine nationale SNA 67
-
-Synthèse autres bâtiments de la marine 60
-
-Marine nationale Composante frégates 55
-
-Marine nationale Composante Guerre des
-
-80
-
-mines
-
-Marine nationale Bâtiments amphibie 58
-
-Marine nationale Bâtiments de
-
-41
-
-souveraineté et de présence
 
 <!-- p. 111 -->
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 111 -->
 
 <!-- tableau id=p111-t113 pages=111 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | (73) 63,3 | 50 | 50 | 50 | 49 |
-| % | (66) 60,2 | 47 | 48 | 49 | 49 |
-| % | (75) 69,7 | 51 | 51 | 52 | 50 |
-| % | (71) 50,3 | 39 | 41 | 39 | 36 |
-| % | 94,2 | 64,9 | 64 | 61,7 | 61,1 |
-| % | 100,6 | 66,8 | 63 | 59,9 | 61,8 |
-| % | 85,2 | 54,3 | 56 | 52,9 | 49,7 |
-| % | (93,6) | 42,2 | 45 |  | 44,5 |
-| % | 93,5 | 102,8 | 95 | 90 | 90,8 |
-| % | 82,2 | 70,4 | 72 |  | 69,3 |
-| % | 91,2 | 76 | 76 |  | 69,8 |
-| % | 87,7 | 65,6 | 77 |  | 70,4 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels aéronautiques de la marine | % | (73) 63,3 | 50 | 50 | 50 | 49 | 50 |
+| Marine nationale Aéronefs embarqués | % | (66) 60,2 | 47 | 48 | 49 | 49 | 48 |
+| Marine nationale Hélicoptères (service public et combat) | % | (75) 69,7 | 51 | 51 | 52 | 50 | 51 |
+| Marine nationale Patrouille maritime | % | (71) 50,3 | 39 | 41 | 39 | 36 | 39 |
+| Matériels aéronautiques de l’armée de l’air | % | 94,2 | 64,9 | 64 | 61,7 | 61,1 | 76 |
+| Armée de l’air Avions de combat | % | 100,6 | 66,8 | 63 | 59,9 | 61,8 | 77 |
+| Armée de l’air Avions de transport tactique | % | 85,2 | 54,3 | 56 | 52,9 | 49,7 | 64 |
+| Armée de l’air Avions de transport stratégique | % | (93,6) | 42,2 | 45 |  | 44,5 | 45 |
+| Armée de l’air Avions à usage gouvernemental | % | 93,5 | 102,8 | 95 | 90 | 90,8 | 95 |
+| Armée de l’air Avions spéciaux | % | 82,2 | 70,4 | 72 |  | 69,3 | 80 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 91,2 | 76 | 76 |  | 69,8 | 90 |
+| Armée de l’air Hélicoptères légers | % | 87,7 | 65,6 | 77 |  | 70,4 | 90 |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-Synthèse matériels aéronautiques de la
-
-50
-
-marine
-
-Marine nationale Aéronefs embarqués 48
-
-Marine nationale Hélicoptères (service
-
-51
-
-public et combat)
-
-Marine nationale Patrouille maritime 39
-
-Matériels aéronautiques de l’armée de l’air 76
-
-Armée de l’air Avions de combat 77
-
-Armée de l’air Avions de transport tactique 64
-
-Armée de l’air Avions de transport
-
-45
-
-stratégique
-
-Armée de l’air Avions à usage
-
-95
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 80
-
-Armée de l’air Hélicoptères de manoeuvre 90
-
-Armée de l’air Hélicoptères légers 90 Commentaires techniques
+Commentaires techniques
 
 Indicateur PLF 2013 conservé au PLF 2014 Les indicateurs présentés font référence au contrat opérationnel défini par le Livre blanc de 2008. Les cibles 2015 présentées au PAP 2013 seront revues compte tenu des orientations du Livre blanc sur la défense et la sécurité nationale ainsi que de la LPM. Cet indicateur répond à la nécessité de mettre en cohérence le contrat opérationnel, dont le référentiel n’est plus l’ensemble du parc mais les matériels nécessaires à la satisfaction de ces contrats aux besoins de préparation opérationnelle. Les données figurant entre parenthèses (réalisé 2011) ont été calculées sur la base de l’ancien référentiel. La disponibilité technique opérationnelle (DTO) de la flotte « Avions de transport stratégique » est désormais exprimée par rapport aux besoins du contrat opérationnel et non plus par rapport au format (sous-dimensionné) de l’existant, non représentatif du contrat exigé. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand elle est possible (volume suffisant de matériel). Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport à l’hypothèse d’engagement la plus importante en matière d’activité (activité opérationnelle, activités de préparation d’entraînement et de soutien associées), conditionne l'efficacité d'armées modernes. Mode de calcul : L’indicateur mesure le ratio entre le niveau du matériel effectivement disponible par rapport au besoin généré par les contrats opérationnels les plus dimensionnant et au besoin organique (formation, plastron, essais…). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant maintenance industrielle est exigé pour le déploiement. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 

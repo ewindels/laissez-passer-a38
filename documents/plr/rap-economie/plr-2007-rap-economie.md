@@ -1333,28 +1333,12 @@ Commentaires techniques : La moyenne des taux de variation de la valeur ajoutée
 <!-- tableau id=p042-t580 pages=42 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| points | 26 | 25 | 20 | 25 | 27 |
-| points | 30 | 29 | > 10 | > 30 | 30,7 |
-| % | 80 | 92 | 80 | 85 | 92 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-SOFARIS et le taux de survie à 3 ans des entreprises créées en France | points | 26 | 25 | 20 | 25 | 27 | > 20 |
+| b) Ecart entre le taux de survie à trois ans des entreprises aidées par le FISAC et le taux de survie des entreprises non aidées des secteurs comparables | points | 30 | 29 | > 10 | > 30 | 30,7 | > 10 |
+| c) Taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles | % | 80 | 92 | 80 | 85 | 92 | > 80 |
 <!-- /tableau -->
-
-2010 Cible PAP 2007
-
-a) Ecart entre le taux de pérennité à 3 ans
-
-\> 20
-
-des entreprises nouvelles aidées par OSEO-SOFARIS et le taux de survie à 3 ans des entreprises créées en France b) Ecart entre le taux de survie à trois ans
-
-\> 10
-
-des entreprises aidées par le FISAC et le taux de survie des entreprises non aidées des secteurs comparables c) Taux de survie à 3 ans des entreprises
-
-\> 80
-
-aidées dans le cadre des mutations industrielles
 
 Commentaires techniques : Sous-indicateur 1.2. a) : Le taux de pérennité à trois ans des entreprises aidées en 2002 et créées en 2002 est de 95,7%. Le taux de pérennité à trois ans des entreprises aidées en 2001 et créées en 2001, mesuré au 31 décembre 2006, était de 94,8%. Il n’y a donc pas d’évolution marquante de l’indicateur du taux de pérennité à trois ans des entreprises garanties entre l’exercice 2006 et l’exercice 2007.
 
@@ -1493,28 +1477,12 @@ Il n’est cependant pas prévu que le résultat 2007 soit reconductible chaque 
 <!-- tableau id=p047-t221 pages=47 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | * | * | 30 |  | * |
-| % | * | * | 30 |  | * |
-| % | 35 | 65 | 30 | 30 | -2 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | % | * | * | 30 |  | * | 30 |
+| b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | % | * | * | 30 |  | * | 30 |
+| c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | 35 | 65 | 30 | 30 | -2 | 30 |
 <!-- /tableau -->
-
-2010 Cible PAP 2007
-
-a) Evolution annuelle de la surface de
-
-30
-
-capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) Evolution annuelle de la quantité
-
-30
-
-d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME c) Evolution annuelle du nombre des
-
-30
-
-pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
 
 Source des données : ADEME. Commentaires techniques : A l’occasion de l’élaboration du contrat d’objectifs 2007-2010, le mode de calcul des sous-indicateurs a et b a été modifié pour en améliorer la rigueur. Les deux sous-indicateurs se calculent désormais comme suit : (Valeur cumulée n – valeur cumulée n-1) / valeur cumulée n-1 (Prévision n+1 – Prévision n / Prévision n)  ou  (Prévision actualisée n+1 – Résultat n / Résultat n) (Résultat n+1 – Résultat n / Résultat n)
 

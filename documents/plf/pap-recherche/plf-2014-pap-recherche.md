@@ -934,33 +934,15 @@ Les prévisions actualisées 2013 et les prévisions 2014 sont calculées selon 
 <!-- tableau id=p034-t472 pages=34 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 63,5p | nd | 65,5 | 65,5 | 65,6 |
-| % | 70,5p | ns | ns | ns | ns |
-| % | 50,6p | ns | ns | ns | ns |
-| % | 35,4p | ns | ns | ns | ns |
-| % | 33,3 | nd | 37 | 32,18 | 34 |
-| % | 43,1 | nd | 50 | 42,6 | 44 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des inscrits ayant obtenu leur DUT en 2 ans | % | 63,5p | nd | 65,5 | 65,5 | 65,6 | nd |
+| dont BAC général (en DUT) | % | 70,5p | ns | ns | ns | ns | ns |
+| dont BAC technologique (en DUT) | % | 50,6p | ns | ns | ns | ns | ns |
+| dont BAC professionnel (en DUT) | % | 35,4p | ns | ns | ns | ns | ns |
+| Part des licences obtenues en 3 ans après une première inscription en L1 dans le total des licenciés | % | 33,3 | nd | 37 | 32,18 | 34 | 42 |
+| Part des inscrits en L1 accédant en L2 l’année suivante | % | 43,1 | nd | 50 | 42,6 | 44 | 50 |
 <!-- /tableau -->
-
-2015 Cible
-
-Part des inscrits ayant obtenu leur DUT en
-
-dont BAC général (en DUT) ns dont BAC technologique (en DUT) ns dont BAC professionnel (en DUT) ns
-
-Part des licences obtenues en 3 ans après
-
-42
-
-une première inscription en L1 dans le total des licenciés
-
-Part des inscrits en L1 accédant en L2
-
-50
-
-l’année suivante
 
 Précisions méthodologiques
 
@@ -971,8 +953,6 @@ Mode de calcul : Le champ du premier sous-indicateur « Part des inscrits ayant 
 Le champ du deuxième sous-indicateur « Part des licences obtenues en trois ans après une première inscription en L1 dans le total des licenciés » est celui des étudiants (enseignement public universités et assimilés) inscrits en 1ère année de licence en n-3/n-2.
 
 Le principe est de dénombrer, parmi les étudiants diplômés en licence l'année n, ceux qui étaient inscrits à l'université en L1 l'année N-3 et qui ont donc obtenu leur licence en trois ans (un licencié en 3 ans à la session 2010, inscrit en L3 en 2009-2010 était primo-inscrit en 2007-2008). Le dénombrement n’est donc pas réalisé par le biais d’un suivi de cohortes mais s’effectue par un appariement sur l'identifiant national étudiant (INE) du fichier des diplômés en L3 l'année n avec celui des inscrits en année n-3.
-
-[^2]: 2 ans nd
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 35 -->
@@ -16713,25 +16693,11 @@ Le Pacte national pour la croissance, la compétitivité et l’emploi a placé 
 <!-- tableau id=p491-t417 pages=491 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Points | 0,15 | 0,64 | >0 | >0,64 | >0,64 |
-| Points | 0,23 | 1,02 | >0 | >1,02 | >1,02 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Écart entre le taux de croissance depuis 2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs | Points | 0,15 | 0,64 | >0 | >0,64 | >0,64 | >0,80 |
+| Écart entre le taux de croissance depuis 2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements | Points | 0,23 | 1,02 | >0 | >1,02 | >1,02 | >1,02 |
 <!-- /tableau -->
-
-2015 Cible
-
-Écart entre le taux de croissance depuis
-
->0,80
-
-2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs
-
-Écart entre le taux de croissance depuis
-
->1,02
-
-2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements
 
 Précisions méthodologiques
 

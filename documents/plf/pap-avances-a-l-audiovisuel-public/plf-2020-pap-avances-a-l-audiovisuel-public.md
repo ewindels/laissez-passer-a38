@@ -222,40 +222,18 @@ Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au
 <!-- tableau id=p009-t569 pages=9 -->
 (du point de vue du citoyen)
 
-| Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | - | - | - | - | - |
-| % | 26,9 | 26,8 | 26 | 26 | >=2019 |
-| % | 11,3 | 11,3 | 10,4 | 10,4 | >=2019 |
-| % | 6,8 | 6,7 | 7,8 | 7,8 | >=2019 |
-| % | 8,6 | 8,3 | 8,5 | 8,5 | >=2019 |
-| % | 0,7 | 0,7 | 1,2 | 1,2 | >=2019 |
-| % | 1 | 1 | 1 | 1 | >=2019 |
-| % | 2,3 | 2,4 | 2,1 | 2,1 | >=2019 |
-| % | 1,6 | 1,7 | 1,6 | 1,6 | >=2019 |
+|  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Audience nationale cumulée sur un jour moyen |  | - | - | - | - | - | - |
+| - Radio France | % | 26,9 | 26,8 | 26 | 26 | >=2019 | ND |
+| - France Inter | % | 11,3 | 11,3 | 10,4 | 10,4 | >=2019 | ND |
+| - France Bleu | % | 6,8 | 6,7 | 7,8 | 7,8 | >=2019 | ND |
+| - France Info | % | 8,6 | 8,3 | 8,5 | 8,5 | >=2019 | ND |
+| - Mouv' | % | 0,7 | 0,7 | 1,2 | 1,2 | >=2019 | ND |
+| - FIP | % | 1 | 1 | 1 | 1 | >=2019 | ND |
+| - France Culture | % | 2,3 | 2,4 | 2,1 | 2,1 | >=2019 | ND |
+| - France Musique | % | 1,6 | 1,7 | 1,6 | 1,6 | >=2019 | ND |
 <!-- /tableau -->
-
-2020 Cible
-
-Audience nationale cumulée sur un jour moyen
-
--
-
-- Radio France ND
-
-- France Inter ND
-
-- France Bleu ND
-
-- France Info ND
-
-- Mouv' ND
-
-- FIP ND
-
-- France Culture ND
-
-- France Musique ND
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->

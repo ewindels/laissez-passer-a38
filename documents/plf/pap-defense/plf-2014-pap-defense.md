@@ -441,32 +441,12 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 <!-- tableau id=p019-t342 pages=19 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 41 | 35,6 | 41 | 27,4 | 40 |
-| % | 10,85 | 10,7 | 10 | 10 | 10 |
-| % | 18 | 15,8 | 17 | 17 | 15 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de coopération européenne des études prospectives et stratégiques | % | 41 | 35,6 | 41 | 27,4 | 40 | 40 |
+| Taux de coopération européenne des études opérationnelles et technico - opérationnelles | % | 10,85 | 10,7 | 10 | 10 | 10 | 10 |
+| Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 18 | 15,8 | 17 | 17 | 15 | 15 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de coopération européenne des
-
-40
-
-études prospectives et stratégiques
-
-Taux de coopération européenne des
-
-10
-
-études opérationnelles et technico - opérationnelles
-
-Taux de coopération européenne en
-
-15
-
-matière de recherche et de technologie (études amont et subventions aux organismes de recherche)
 
 Précisions méthodologiques
 
@@ -3684,106 +3664,30 @@ Le volume et le cadencement des réductions d’effectifs, assortis d’un objec
 <!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p100-t113 pages=100 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 76,5 | 52 | 60 | 45 | 45 |
-| % | 61 | 62 | 65 | 58 | 62 |
-| % | 47,7 | 48 | 50 | 45 | 50 |
-| % | 74,2 | 75 | 77 | 70 | 75 |
-| % | (67,8) 51 | 55 | 38 | 30 | 47 |
-| % | (56,1) 56 | 60 | 70 | 58 | 70 |
-| % | 50 | 52 | 58 | 56 | 55 |
-| % | (73,5) 55 | 45 | 53 | 48 | 49 |
-| % | (93,4) 69 | 62 | 76 | 70 | 73 |
-| % | (69,4) 42 | 58 | 57 | 80 | 73 |
-| % | (71) 45 | 46 | 46 | 50 | 46 |
-| % | (73) 63,3 | 50 | 50 | 50 | 50 |
-| % | (66) 60,2 | 47 | 48 | 49 | 48 |
-| % | (75) 69,7 | 51 | 51 | 52 | 51 |
-| % | (71) 50,3 | 39 | 41 | 39 | 41 |
-| % | 94,2 | 64,9 | 64 | 61,7 | 70 |
-| % | 100,6 | 66,8 | 63 | 59,9 | 75,9 |
-| % | 85,2 | 54,3 | 56 | 52,9 | 58,6 |
-| % |  |  |  | S/O | 62 |
-| % | 93,5 | 102,8 | 95 | 90 | 90 |
-| % |  |  |  | S/O | 71 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Armée de terre Pièces de 155 mm | % | 76,5 | 52 | 60 | 45 | 45 | 55 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | 61 | 62 | 65 | 58 | 62 | 65 |
+| Armée de terre Hélicoptères de manoeuvre | % | 47,7 | 48 | 50 | 45 | 50 | 55 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | 74,2 | 75 | 77 | 70 | 75 | 75 |
+| Marine nationale Porte avions | % | (67,8) 51 | 55 | 38 | 30 | 47 | 47 |
+| Marine nationale SNA | % | (56,1) 56 | 60 | 70 | 58 | 70 | 62 |
+| Synthèse autres bâtiments de la marine | % | 50 | 52 | 58 | 56 | 55 | 57 |
+| Marine nationale Composante frégates | % | (73,5) 55 | 45 | 53 | 48 | 49 | 53 |
+| Marine nationale Composante Guerre des mines | % | (93,4) 69 | 62 | 76 | 70 | 73 | 71 |
+| Marine nationale Bâtiments amphibie | % | (69,4) 42 | 58 | 57 | 80 | 73 | 78 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | (71) 45 | 46 | 46 | 50 | 46 | 48 |
+| Synthèse matériels aéronautiques de la marine | % | (73) 63,3 | 50 | 50 | 50 | 50 | 50 |
+| Marine nationale Aéronefs embarqués | % | (66) 60,2 | 47 | 48 | 49 | 48 | 48 |
+| Marine nationale Hélicoptères (service public et combat) | % | (75) 69,7 | 51 | 51 | 52 | 51 | 51 |
+| Marine nationale Patrouille maritime | % | (71) 50,3 | 39 | 41 | 39 | 41 | 42 |
+| Matériels aéronautiques de l’armée de l’air | % | 94,2 | 64,9 | 64 | 61,7 | 70 | 72 |
+| Armée de l’air Avions de combat | % | 100,6 | 66,8 | 63 | 59,9 | 75,9 | 77 |
+| Armée de l’air Avions de transport tactique | % | 85,2 | 54,3 | 56 | 52,9 | 58,6 | 64 |
+| Armée de l’air Avions d’appui opérationnel | % |  |  |  | S/O | 62 | 63 |
+| Armée de l’air Avions à usage gouvernemental | % | 93,5 | 102,8 | 95 | 90 | 90 | 90 |
+| Armée de l’air Hélicoptères de manoeuvre et de combat | % |  |  |  | S/O | 71 | 73 |
 <!-- /tableau -->
-
-2015 Cible
-
-Armée de terre Pièces de 155 mm 55
-
-Synthèse matériels aéronautiques de
-
-65
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 55
-
-Armée de terre Hélicoptères d’attaque ou
-
-75
-
-de reconnaissance
-
-Marine nationale Porte avions 47
-
-Marine nationale SNA 62
-
-Synthèse autres bâtiments de la marine 57
-
-Marine nationale Composante frégates 53
-
-Marine nationale Composante Guerre des
-
-71
-
-mines
-
-Marine nationale Bâtiments amphibie 78
-
-Marine nationale Bâtiments de
-
-48
-
-souveraineté et de présence
-
-Synthèse matériels aéronautiques de la
-
-50
-
-marine
-
-Marine nationale Aéronefs embarqués 48
-
-Marine nationale Hélicoptères (service
-
-51
-
-public et combat)
-
-Marine nationale Patrouille maritime 42
-
-Matériels aéronautiques de l’armée de l’air 72
-
-Armée de l’air Avions de combat 77
-
-Armée de l’air Avions de transport tactique 64
-
-Armée de l’air Avions d’appui opérationnel 63
-
-Armée de l’air Avions à usage
-
-90
-
-gouvernemental
-
-Armée de l’air Hélicoptères de manoeuvre
-
-73
-
-et de combat
 
 Précisions méthodologiques
 
@@ -3893,28 +3797,12 @@ La réussite de la transformation du ministère dans le cadre du nouveau Livre b
 <!-- tableau id=p103-t399 pages=103 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 61,38 | 79,35 | 90 | 95 | 98 |
-| % | 1,78 | 1,66 | 1,57 | 1,56 | 1,44 |
-| € | - | 2 300 | 2 300 | 2 300 | 2 250 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de rationalisation de la fonction RH | % | 61,38 | 79,35 | 90 | 95 | 98 | 100 |
+| Efficience de la fonction organisation des finances | % | 1,78 | 1,66 | 1,57 | 1,56 | 1,44 | 1,40 |
+| Coût moyen de la fonction restauration – hébergement par soutenu | € | - | 2 300 | 2 300 | 2 300 | 2 250 | 2 200 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de rationalisation de la fonction RH 100
-
-Efficience de la fonction organisation des
-
-1,40
-
-finances
-
-Coût moyen de la fonction restauration –
-
-2 200
-
-hébergement par soutenu
 
 Précisions méthodologiques
 

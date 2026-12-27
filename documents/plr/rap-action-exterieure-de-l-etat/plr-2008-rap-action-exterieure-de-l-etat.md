@@ -1007,55 +1007,19 @@ Bilan 2008 : l’année 2008 a donné lieu à des réalisations concrètes en ma
 <!-- tableau id=p041-t470 pages=41 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 6 | 6 | 6 | - | 6 |
-| Tendance | 4,3 | 4 | 4,3 | - | 4 |
-| Tendance | 5 | 4 | 4 | 4 | 4 |
-| Tendance | 3 | 4 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 4 | - | 4 |
-| Tendance | 3 | 3 | 4 | 3 | 3 |
-| Tendance | 5 | 4 | 4 | 4 | 4 |
-| Tendance | 5 | 4 | 5 | 5 | 5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réformes retenues dans le cadre de ce document | Nombre | 6 | 6 | 6 | - | 6 | 6 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5) | Tendance | 4,3 | 4 | 4,3 | - | 4 | 4,8 |
+| 1.Gouvernance internationale de l’environnement | Tendance | 5 | 4 | 4 | 4 | 4 | 5 |
+| 2.Conseil de sécurité | Tendance | 3 | 4 | 4 | 4 | 4 | 5 |
+| 3.Consolidation de la paix | Tendance | 5 | 5 | 4 | - | 4 | 4 |
+| 4.Gouvernance internationale en matière économique et sociale | Tendance | 3 | 3 | 4 | 3 | 3 | 4 |
+| 5.Promotion et protection des droits de l’homme | Tendance | 5 | 4 | 4 | 4 | 4 | 5 |
+| 6.Réforme de l’OCDE | Tendance | 5 | 4 | 5 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-2009 Cible PAP 2008
-
-Nombre de réformes retenues dans le
-
-6
-
-cadre de ce document
-
-Moyenne de l’évaluation de la contribution
-
-4,8
-
-du programme 105 à leur réussite (sur 5)
-
-1.Gouvernance internationale de
-
-5
-
-l’environnement
-
-2.Conseil de sécurité 5
-
-3.Consolidation de la paix 4
-
-4.Gouvernance internationale en matière
-
-4
-
-économique et sociale
-
-5.Promotion et protection des droits de
-
-5
-
-l’homme
-
-6.Réforme de l’OCDE 5 Commentaires techniques
+Commentaires techniques
 
 Nota : les données non renseignées correspondent, dans la colonne "2008 - prévision mi-2008", à une suppression ou une fusion de sous-indicateurs dans le PAP 2009, qui a abouti à une réduction d'un tiers des sous-indicateurs du programme 105. Sous-indicateur 1 - « Gouvernance internationale de l’environnement » : Objectif : renforcer la Gouvernance Internationale de l’Environnement (GIE) en transformant le PNUE en une ONUE. Bilan 2008 : l’approche ouverte adoptée par la France, à l’occasion de sa présidence du Conseil de l’UE, a abouti sur une unification des positions européennes. Elle a également permis d’approfondir le dialogue sur la GIE dans les enceintes internationales. Si la création à terme d’une ONUE reste une option que nous soutenons, ainsi que nos partenaires européens, les réflexions sur le renforcement du dispositif existant ont permis des échanges constructifs avec les acteurs clés (Etats-Unis, grands émergents). L’accord attendu sur le climat à la conférence de Copenhague en 2009 devrait ouvrir des perspectives favorables pour la GIE, en soulignant la nécessité de repenser l’architecture institutionnelle de l’environnement au plan international.
 
@@ -5089,27 +5053,13 @@ En lien avec différents partenaires (agences de voyages, offices du tourisme, g
 <!-- tableau id=p163-t678 pages=163 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Jours | 21 | 21 | 15 | 18 | 17.5 |
-| Jours | 46 | 65 | 45 | 57 | 64 |
-| Jours | 6 | 6 | 6 |  | 5 |
-| % | 83 | 83 | 80 |  | 83 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeports (réseau) | Jours | 21 | 21 | 15 | 18 | 17.5 | 15 |
+| Cartes nationales d’identité (réseau) | Jours | 46 | 65 | 45 | 57 | 64 | 45 |
+| État civil (SCEC) | Jours | 6 | 6 | 6 |  | 5 | 6 |
+| Proportion de décisions en matière de visas de court séjour prises en moins de 11 jours | % | 83 | 83 | 80 |  | 83 | 80 |
 <!-- /tableau -->
-
-2009 Cible PAP 2008
-
-Passeports (réseau) 15
-
-Cartes nationales d’identité (réseau) 45
-
-État civil (SCEC) 6
-
-Proportion de décisions en matière de
-
-80
-
-visas de court séjour prises en moins de 11 jours
 
 <!-- p. 164 -->
 <!-- entete-page: 164 Français à l’étranger, affaires consulaires et sécurité des personnes Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
@@ -5123,47 +5073,19 @@ Passeports et CNIS : les applications informatiques du MAEE ne permettent pas à
 <!-- tableau id=p164-t297 pages=164 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 31 | 35 | 35 |  | 31 |
-| € | 4 | 3 | 3-4 |  | 2.4 |
-| € | 19 | SO | voir nota |  | - |
-| € | 44 | 45 | 45 |  | 40 |
-| € | 5 | 5 | 5 |  | 4 |
-| € | 31 | 46 | 35 |  | 45 |
-| € | 5 | 4 | 5 |  | 4.1 |
-| € | 21 | 23 | voir nota |  | 16 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instruction du passeport (réseau) | € | 31 | 35 | 35 |  | 31 | 35 |
+| Fabrication du passeport (CTDS) | € | 4 | 3 | 3-4 |  | 2.4 | 3-4 |
+| Fabrication du passeport (Imprimerie nationale) | € | 19 | SO | voir nota |  | - | voir nota |
+| Instruction des cartes nationales d’identité sécurisées (réseau) | € | 44 | 45 | 45 |  | 40 | 45 |
+| Transmission des cartes nationales d’identité sécurisées (CTDS) | € | 5 | 5 | 5 |  | 4 | 5 |
+| Actes d’état civil - établissement (SCEC) | € | 31 | 46 | 35 |  | 45 | 35 |
+| Actes d’état civil - exploitation (SCEC) | € | 5 | 4 | 5 |  | 4.1 | 5 |
+| Visas | € | 21 | 23 | voir nota |  | 16 | voir nota |
 <!-- /tableau -->
 
-2009 Cible PAP 2008
-
-Instruction du passeport (réseau) 35
-
-Fabrication du passeport (CTDS) 3-4
-
-Fabrication du passeport (Imprimerie
-
-voir nota
-
-nationale)
-
-Instruction des cartes nationales d’identité
-
-45
-
-sécurisées (réseau)
-
-Transmission des cartes nationales
-
-5
-
-d’identité sécurisées (CTDS)
-
-Actes d’état civil - établissement (SCEC) 35
-
-Actes d’état civil - exploitation (SCEC) 5
-
-Visas voir nota Commentaires techniques
+Commentaires techniques
 
 Instruction des passeports, CNIS et visas (réseau) : ces coûts (en personnel uniquement) sont des moyennes, pondérées par les volumes traités, des coûts observés dans les postes pilotes du contrôle de gestion. Fin 2008, l'expérimentation du contrôle de gestion des activités consulaires était effective dans les 32 postes suivants : AMMAN, BAMAKO, BANGKOK, BARCELONE, BERLIN, BRATISLAVA, BRUXELLES, BUDAPEST, BRASILIA, CANTON, DAKAR, EKATERINBOURG, FRANCFORT, GENEVE, HONG-KONG, LONDRES, MADRID, MEXICO, MOSCOU, MUNICH, NEW-YORK, PEKIN, PONDICHERY, PRAGUE, RABAT, RIO DE JANEIRO, SAO PAULO, SHANGHAI, ST PETERSBOURG, VIENNE, WASHINGTON, WELLINGTON. Fabrication du passeport (CTDS) : Le CTDS n’intervenant plus dans la fabrication proprement dite des passeports, ce coût est le coût en personnel (par passeport) du CTDS consacré aux tâches juridiques et de soutien des postes en matière de passeports. Fabrication du passeport (IN) : il s’agit du coût du livret personnalisé tel que facturé par l’imprimerie nationale au CTDS. Depuis le 1er mars 2007, ce coût est pris en charge par l’Agence Nationale des Titres Sécurisés, ce sous indicateur devenu de ce fait sans objet est abandonné dans l’exercice 2009. Transmission des CNIS (CTDS) : cet indicateur correspond au traitement d’une demande de CNIS par le CTDS, à savoir la saisie des données arrivées sous format papier, la  transmission des demandes de fabrication de CNIS, leur réception et leur envoi aux postes. Ce circuit pourrait être allégé en 2009 avec le transfert de la fabrication des CNIS à l’Imprimerie Nationale (envoi des CNIS alors fabriquées par l’IN dans les mêmes conditions que les passeports). Dans ce domaine également, la tâche du CTDS pourra évoluer vers un rôle plus juridique et de soutien aux postes lorsque la saisie des demandes de CNIS sera établie par les postes et que les données seront télé-transmises. Établissement et exploitation des actes d’État Civil (SCEC) : les coûts des actes d’état civil sont calculés en coûts directs en administration centrale sans prise en compte des coûts supports de l’activité. Afin de recentrer l’indicateur dans le périmètre de l’objectif, il est prévu dans le PAP 2009 de calculer le coût d’établissement des actes d’État Civil au niveau des postes consulaires (à partir des données transmises par les 32 postes participant au contrôle de gestion). Visas : ce coût (en charges de personnel uniquement) correspond à la moyenne pondérée des coûts observés dans les postes pilotes du contrôle de gestion à la DFAE. Il n’intègre pas les coûts d’administration centrale, quels qu’ils soient. Comme l’indiquait la nota du PAP 2007, la mise en place de la biométrie induit une augmentation des coûts complets d’instruction des demandes de visas. Dans le cadre du développement de la comptabilité d’analyse des coûts et de la mise en place progressive du contrôle de gestion dans les postes déjà « biométrisés », il n’est pas encore possible d’établir précisément le coût complet de l’instruction d’une demande de visa.
 

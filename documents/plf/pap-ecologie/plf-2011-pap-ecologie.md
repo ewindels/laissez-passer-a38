@@ -1257,42 +1257,16 @@ Précisions méthodologiques
 <!-- tableau id=p052-t148 pages=52 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 84 | 84 | 86 | 84 | 84 |
-| % | 95 | 95 | 95 | 96 | 96 |
-| % | 86,8 | 86,0 | 86,90 | 86,0 | 86,4 |
-| % | 91,3 | 93 | 93 | 92 | 92 |
-| NL* | 1,083 | 1,085 | 1,085 | 1,087 | 1,089 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etat des structures de chaussées sur le réseau routier non concédé | % | 84 | 84 | 86 | 84 | 84 | >84 |
+| Etat des structures de chaussées sur le réseau routier concédé | % | 95 | 95 | 95 | 96 | 96 | >96 |
+| Etat des ouvrages d’art sur le réseau routier non concédé | % | 86,8 | 86,0 | 86,90 | 86,0 | 86,4 | >87,1 |
+| Etat des ouvrages d’art du réseau routier concédé | % | 91,3 | 93 | 93 | 92 | 92 | >94 |
+| Etat des voies du réseau ferré national | NL* | 1,083 | 1,085 | 1,085 | 1,087 | 1,089 | <1,085 |
 <!-- /tableau -->
 
-2013 Cible
-
-Etat des structures de chaussées sur le
-
->84
-
-réseau routier non concédé
-
-Etat des structures de chaussées sur le
-
->96
-
-réseau routier concédé
-
-Etat des ouvrages d’art sur le réseau
-
->87,1
-
-routier non concédé
-
-Etat des ouvrages d’art du réseau routier
-
->94
-
-concédé
-
-Etat des voies du réseau ferré national <1,085 Précisions méthodologiques
+Précisions méthodologiques
 
 ###### 2.2.1 et 2.2.2 État des structures de chaussées sur le réseau concédé et non concédé
 
@@ -4482,41 +4456,17 @@ L’engagement du responsable de programme sur l’objectif à atteindre porte s
 <!-- tableau id=p153-t148 pages=153 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 7,09 | 9,74 |  | >=10 | >=11 |
-| Nombre | 18 | 19 |  | sans objet | sans objet |
-| Nombre | 254 | 195 |  | sans objet | sans objet |
-| % | 13,31 | 10,29 | >=13 | >=13 | >=13 |
-| Nombre | 42 | 36 | sans objet | sans objet | sans objet |
-| Nombre | 315 | 350 | sans objet | sans objet | sans objet |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’identification des navires à l’origine de rejets hydrocarbures illicites et polluants en mer | % | 7,09 | 9,74 |  | >=10 | >=11 | >=12 |
+| Nombre de POLREP hydrocarbures identifiés | Nombre | 18 | 19 |  | sans objet | sans objet | sans objet |
+| Nombre total de POLREP hydrocarbures | Nombre | 254 | 195 |  | sans objet | sans objet | sans objet |
+| Taux d’identification des navires à l’origine de rejets illicites et polluants en mer | % | 13,31 | 10,29 | >=13 | >=13 | >=13 | >=13 |
+| Nombre de POLREP identifiés | Nombre | 42 | 36 | sans objet | sans objet | sans objet | sans objet |
+| Nombre total de POLREP | Nombre | 315 | 350 | sans objet | sans objet | sans objet | sans objet |
 <!-- /tableau -->
 
-2013 Cible
-
-Taux d’identification des navires à l’origine
-
->=12
-
-de rejets hydrocarbures illicites et polluants en mer
-
-Nombre de POLREP hydrocarbures
-
-sans objet
-
-identifiés
-
-Nombre total de POLREP hydrocarbures sans objet
-
-Taux d’identification des navires à l’origine
-
->=13
-
-de rejets illicites et polluants en mer
-
-Nombre de POLREP identifiés sans objet
-
-Nombre total de POLREP sans objet Précisions méthodologiques
+Précisions méthodologiques
 
 Un navire identifié est un navire en activité auteur confirmé d'une pollution. Une source identifiée est une origine de pollution. Ce terme regroupe les navires, les épaves ou les activités de l'homme maritimes ou terrestres. Une pollution marine est une pollution qui se situe en mer et dont l'origine est maritime (produite par l'activité de l'homme en mer) ou tellurique (produite par l'activité de l'homme à terre). Il existe 3 classifications de messages POLREP (« pollution report ») selon le niveau de fiabilité des informations recueillies : « confirmé », « probable », « douteux ». Un POLREP est « confirmé » lorsqu’un moyen de l’État a vérifié sur zone la nature du polluant. L’indicateur retenu prend en compte les POLREP confirmés et présente en détail les POLREP hydrocarbures. Le taux d'identification des navires pollueurs correspond au nombre des messages POLREP avec identification du navire ou de la source auteur du rejet illicite rapporté au nombre total de messages POLREP confirmés émis par les CROSS. L'identification met en œuvre l'ensemble des composantes de l'action de l'État en mer (AEM). Il n’est pas envisagé de réaliser une prévision sur les nombres de POLREP totaux ou identifiés. En effet, si le nombre de ces messages POLREP diminue avec le renforcement des mesures de répression des auteurs de pollution marine (juridictions spécialisées, déroutement et immobilisation systématique des navires, accroissement considérable des amendes prononcées en nombre comme en montant), ce fait n’est pas directement lié à l’action des services de l’État. Leviers d’actions pour augmenter l’identification des navires qui sont à l’origine de rejets illicites et polluants en mer : afin d'améliorer les capacités de détection des navires, de nuit notamment, l’équipement de certains moyens de l’action de l’État en mer en caméras de vision nocturne est en cours. Par ailleurs, la France bénéficie, depuis juin 2007 du service de détection satellitaire CLEANSEANET mis en œuvre par l'agence européenne de sécurité maritime. Ce système a permis d’accroître le nombre de détections de pollutions par hydrocarbures en mer, mais n’offre pas encore la possibilité de détecter ni d’identifier un navire en infraction. La version 2 qui entrera en service en novembre 2010 doit intégrer la détection de navires par satellite aux systèmes d’identification existants. Cette convergence de technologies permettra, à terme, une meilleure identification des contrevenants. Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
@@ -6756,32 +6706,12 @@ Depuis fin 2006, les réseaux de surveillance de la qualité des eaux demandés 
 <!-- tableau id=p237-t148 pages=237 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 91 | 95 | 99 | 98 | 100 |
-| % | 86 | 91 | 96 | 95 | 99 |
-| % | 92 | 93 | 99 | 95 | 99 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles | % | 91 | 95 | 99 | 98 | 100 | 100 |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales | % | 86 | 91 | 96 | 95 | 99 | 100 |
+| Taux de conformité aux normes européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH | % | 92 | 93 | 99 | 95 | 99 | 100 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH
 
 Précisions méthodologiques
 
@@ -10524,28 +10454,14 @@ Ces sous-indicateurs rendent compte à la fois de l’avancement du programme na
 <!-- tableau id=p358-t148 pages=358 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,4 | 16,1 | 20 | 20 | 26 |
-| % | 54 | 60 | 70 | 70 | 90 |
-| % | 75 | 87 | 83 | 83 | 84 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la population habitant en zone inondable protégée par un projet subventionné | % | 11,4 | 16,1 | 20 | 20 | 26 | 35 |
+| Sécurité des barrages : taux de contrôle des barrages intéressant la sécurité publique | % | 54 | 60 | 70 | 70 | 90 | 100 |
+| Fiabilité de la carte vigilance crues | % | 75 | 87 | 83 | 83 | 84 | 86 |
 <!-- /tableau -->
 
-2013 Cible
-
-Pourcentage de la population habitant en
-
-35
-
-zone inondable protégée par un projet subventionné
-
-Sécurité des barrages : taux de contrôle
-
-100
-
-des barrages intéressant la sécurité publique
-
-Fiabilité de la carte vigilance crues 86 Précisions méthodologiques
+Précisions méthodologiques
 
 Rappel : l’indicateur relatif aux masses d’eau en bon état, mesurant la qualité des eaux au titre du programme « ressources, territoires et habitats », participe également à l’efficience de la prévention des inondations. Sous-indicateur n°1 : Pourcentage de la population en zone inondable protégée par un projet subventionné L’objectif des programmes d’action de prévention des risques liés aux inondations qui comportent des travaux d’aménagement hydraulique ou de protection contre les inondations est de réduire les dommages potentiels aux personnes et aux biens et plus globalement le coût des remises en état pour les particuliers, les entreprises, les collectivités territoriales et l’État. L’État intervient par voie de subvention pour les programmes d’actions de prévention des risques liés aux inondations portant sur des zones regroupant de forts enjeux en termes de population et de dommages potentiels. Le résultat 2009 (16,1%) est conforme à l’objectif 2009 réévalué en cours d’année (16%, contre 21% prévu début 2009), et représente un avancement du programme de 4,7% par rapport à 2008. Il est prévu une accélération de la couverture des zones inondables à partir de 2010, à l’occasion du déploiement, en collaboration avec les collectivités territoriales, d’une nouvelle génération de programmes d’actions de prévention des inondations (PAPI). Précisions méthodologiques : Chaque DREAL réalise un inventaire des opérations engagées depuis le 1er janvier 2004 sur la région. A chaque opération, elle associe le montant total de l’opération, le taux de subvention, le montant de la subvention et le nombre d’habitants en zone inondable devant bénéficier d’une baisse significative de l’aléa du fait de la réalisation de l’opération. Le total de ce nombre d’habitants rapporté à la population nationale résidant en zone inondable fournit le pourcentage recherché. Source des données: La population permanente résidant dans l’enveloppe maximale inondable est une consolidation nationale des estimations des DREAL. Elle a été estimée à 5 millions d’habitants en juillet 2006. Pour chaque opération subventionnée, la population en zone inondable qui bénéficie des travaux est estimée par le maître d’ouvrage et/ou les services de l’État instructeurs de la subvention. Sous-indicateur n°2 : Sécurité des barrages : taux de barrage à jour de leur revue décennale de sûreté Les visites d’inspection des barrages par les services de contrôle ont pour but de contrôler leur niveau d’entretien et vérifier qu’ils ne constituent pas de menace pour la sécurité civile. Ce contrôle s’organise, pour les barrages de classe A, autour de visites d’inspection annuelles, d’une part et de visites d’inspection décennales, d’autre part, qui sont destinées à vérifier la réalisation par le propriétaire du barrage de la revue décennale de sûreté de son ouvrage qui comprend notamment un examen de l’ensemble de l’ouvrage, y compris des parties habituellement noyées. Le recensement des barrages réalisés en 2007 a permis de fiabiliser le nombre de barrages intéressant la sécurité publique. Par ailleurs, le décret 2007-1735 du 11/12/2007 détermine de nouvelles classes de barrage en fonction de leur impact sur la protection de la population et des biens. Seuls les barrages de classe A sont soumis à une revue périodique de sûreté et seront donc pris en compte dans le calcul de l’indicateur. Ils correspondent aux barrages d’une hauteur supérieure à 20 m et à ceux qui, compte tenu de leur impact sur la protection des personnes et des biens, seront sur-classés par le préfet dans cette catégorie. La prévision et la cible ont été recalées pour tenir compte de cette modification. Cette modification permettra de concentrer l’effort des services sur le contrôle sur les ouvrages les plus importants pour la protection des populations. Précisions méthodologiques : Le nombre de barrages classe A placés sous la responsabilité des services de police de l’eau est de 120 au 31/12/2007. Mais ce nombre peut augmenter compte tenu de la possibilité donnée au préfet de sur-classement de certains ouvrages en application du décret 2007-1735 du 11/12/2007.
 

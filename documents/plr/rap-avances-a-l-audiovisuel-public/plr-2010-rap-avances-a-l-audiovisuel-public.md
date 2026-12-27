@@ -602,12 +602,10 @@ Source des données : France Télévisions.
 <!-- tableau id=p025-t448 pages=25 -->
 Indicateur de contexte 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation |
-| --- | --- | --- | --- |
-| % | 2,3 | 2,7 | 2,0 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation |
+| --- | --- | --- | --- | --- |
+| Part des investissements dans la création consacrés à l’écriture et au développement | % | 2,3 | 2,7 | 2,0 |
 <!-- /tableau -->
-
-Part des investissements dans la création consacrés à l’écriture et au développement
 
 Commentaires techniques : part des investissements dans la création audiovisuelle française et européenne consacrée aux conventions de développement. Source des données : France Télévisions. Indicateur de contexte 1-1-2 : Part des programmes français dans les programmes de création diffusés
 

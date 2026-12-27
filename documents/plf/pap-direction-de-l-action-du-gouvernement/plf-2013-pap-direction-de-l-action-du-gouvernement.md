@@ -4117,25 +4117,11 @@ La Commission nationale de l’informatique et des libertés (CNIL), autorité a
 <!-- tableau id=p106-t555 pages=106 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 34 | 37 | 35 | 38 | 39 |
-| % | 96 | 93 | 93 | 94 | 95 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant | % | 34 | 37 | 35 | 38 | 39 | 40 |
+| Pourcentage de citoyens qui se considèrent satisfaits de l’accomplissement de la formalité administrative de déclaration de traitements automatisés de données personnelles auprès de la CNIL | % | 96 | 93 | 93 | 94 | 95 | 95 |
 <!-- /tableau -->
-
-2015 Cible
-
-Pourcentage de citoyens qui s’estiment
-
-40
-
-suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant
-
-Pourcentage de citoyens qui se
-
-95
-
-considèrent satisfaits de l’accomplissement de la formalité administrative de déclaration de traitements automatisés de données personnelles auprès de la CNIL
 
 Précisions méthodologiques
 

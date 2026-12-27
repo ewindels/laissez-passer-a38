@@ -738,13 +738,13 @@ La présence française dans les instances de décision des grandes enceintes mu
 <!-- tableau id=p020-t506 pages=20 -->
 Indicateur n° 1 : Nombre de consultations des sites internet du Département et des postes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 33 850 000 |  | 27 873 602 | 30 900 000 | 34 750 000 | 38 500 000 |
-| Nombre | 2 369 916 |  | 3 582 272 | 4 607126 | 5 000 000 | 5 900 000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Volume de connexions au site de France Diplomatie | Nombre | 33 850 000 |  | 27 873 602 | 30 900 000 | 34 750 000 | 38 500 000 |
+| Volume de connexions aux sites des postes | Nombre | 2 369 916 |  | 3 582 272 | 4 607126 | 5 000 000 | 5 900 000 |
 <!-- /tableau -->
 
-Volume de connexions au site de France Diplomatie Volume de connexions aux sites des postes Précisions :
+Précisions :
 
 Source de données : DCI Sous-indicateur « Volume de connexions au site de France Diplomatie » : - Volume de connexions hors rubriques : « conseils aux voyageurs », « les Français à l’étranger », « mission à l’adoption internationale » et « mission des fonctionnaires internationaux ».
 
@@ -759,17 +759,17 @@ NB : pour des raisons techniques, le nombre de visites en valeur absolue pourrai
 <!-- tableau id=p021-t107 pages=21 -->
 Indicateur n° 2 : Présence des Français et usage du français dans les organisations internationales et l’Union européennne.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  | 4 | 4 | 4 | 4 | - |
-| Nombre |  | 2 | 2 | 2 | 2 | - |
-| % |  |  | 6,16 | 6 | 6 | 6 |
-| % |  |  | 13,11 | 13 | 13 | 13 |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Election de Français | Nombre |  | 4 | 4 | 4 | 4 | - |
+| Election de la France | Nombre |  | 2 | 2 | 2 | 2 | - |
+| Encadrement ONU | % |  |  | 6,16 | 6 | 6 | 6 |
+| Encadrement UE | % |  |  | 13,11 | 13 | 13 | 13 |
+| Usage du français à l’ONU | % |  |  |  |  |  |  |
+| Usage du français à l’Union Européenne | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Election de Français Election de la France Encadrement ONU Encadrement UE Usage du français à l’ONU Usage du français à l’Union Européenne Précisions :
+Précisions :
 
 ###### Source des données : NUOI/MFI, DCE, PESC, ASD
 
@@ -808,12 +808,12 @@ Après le referendum du 29 Mai 2005 sur le traité instituant une constitution p
 <!-- tableau id=p022-t143 pages=22 -->
 Indicateur n° 1 : Principaux dossiers européens pour lesquels les intérêts français ont progressé au sein des instances de l’Union européenne.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  |  | 8 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Définition d’une liste de priorités européennes pour la France, assorties d’objectifs précis | Nombre |  |  |  | 8 |  |  |
 <!-- /tableau -->
 
-Définition d’une liste de priorités européennes pour la France, assorties d’objectifs précis Précisions :
+Précisions :
 
 Source des données : DCE, PESC 1 - Budget de l’Union européenne. Donner à l’Union européenne les moyens de ses politiques dans le respect des intérêts de la France. 2 - Marché intérieur. Poursuivre l’approfondissement du marché intérieur dans des conditions compatibles avec les exigences du modèle européen de développement durable. 3 - Croissance durable. Promouvoir la croissance en France et en Europe dans des conditions de développement durable. 4 - Justice et affaires intérieures. Approfondir l’aspect européen de liberté, de sécurité et de justice pour répondre aux attentes des français en matière de libertés publiques et de sécurité. 5 - Elargissement. Assurer la mise en œuvre des engagements pris par le Conseil européen et le Conseil. 6 - Relations commerciales extérieures. Promouvoir et défendre les intérêts commerciaux de la France et de la CE, dans le respect des règles de l’OMC. 7 - Affirmer le rôle de l‘Union européenne dans le monde. a) Stabilisation de l’environnement immédiat de l’UE :
 
@@ -964,12 +964,12 @@ Cet effort se traduit également par une action dynamique et soucieuse d’effic
 <!-- tableau id=p025-t461 pages=25 -->
 Indicateur n° 1 : Coefficient de gestion.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 5 | 5 | 4,5 | 4,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût des fonctions support (rémunérations + fonctionnement) / Coût global (rémunérations + fonctionnement) du MAE | % |  |  | 5 | 5 | 4,5 | 4,5 |
 <!-- /tableau -->
 
-Coût des fonctions support (rémunérations + fonctionnement)  / Coût global (rémunérations + fonctionnement) du MAE Précisions :
+Précisions :
 
 Source des données : DGA/DAF.
 
@@ -982,13 +982,13 @@ Coût de fonctionnement du ministère des Affaires étrangères (titres II et II
 <!-- tableau id=p025-t662 pages=25 -->
 Indicateur n° 2 : Dispersion immobilière.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 337 | 335 | 333 | 329 |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Locations et propriétés | Nombre |  |  | 337 | 335 | 333 | 329 |
+| Autres ministères | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Locations et propriétés Autres ministères Précisions :
+Précisions :
 
 ###### Source des données : DGA/IMM
 
@@ -2466,14 +2466,12 @@ Le calcul des prévisions et des cibles associées aux indicateurs de l’object
 <!-- tableau id=p061-t406 pages=61 -->
 Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 403 |  |  |  |
-| Nombre |  |  | 51 786 |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sections scolaires bilingues | Nombre |  |  | 403 |  |  |  |
+| Elèves inscrits | Nombre |  |  | 51 786 |  |  |  |
+| Elèves réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Sections scolaires bilingues Elèves inscrits Elèves réinscrits
 
 ###### Précisions méthodologiques :
 
@@ -2484,14 +2482,12 @@ Sections scolaires bilingues Elèves inscrits Elèves réinscrits
 <!-- tableau id=p061-t570 pages=61 -->
 Indicateur n° 2 : Nombre d’étudiants inscrits dans les filières universitaires bilingues
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 58 |  |  |  |
-| Nombre |  |  | 6 209 |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Filières universitaires bilingues | Nombre |  |  | 58 |  |  |  |
+| Etudiants inscrits | Nombre |  |  | 6 209 |  |  |  |
+| Etudiants réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Filières universitaires bilingues Etudiants inscrits Etudiants réinscrits
 
 ###### Précisions méthodologiques :
 
@@ -2506,14 +2502,12 @@ Filières universitaires bilingues Etudiants inscrits Etudiants réinscrits
 <!-- tableau id=p062-t097 pages=62 -->
 Indicateur n° 3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 66 |  |  |  |
-| Nombre |  |  | 68 000 |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etablissements culturels | Nombre |  |  | 66 |  |  |  |
+| Inscrits aux sessions de cours de langue | Nombre |  |  | 68 000 |  |  |  |
+| Réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Etablissements culturels Inscrits aux sessions de cours de langue Réinscrits
 
 ###### Précisions méthodologiques :
 
@@ -2586,13 +2580,13 @@ Source des données : TV France International, Bureau international de l’édit
 <!-- tableau id=p063-t300 pages=63 -->
 Indicateur n° 3 : Audience de TV5 et de RFI.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Millions |  |  | 73 |  |  |  |
-| Millions |  |  | 40 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TV5 : Audience dans le monde (téléspectateurs) | Millions |  |  | 73 |  |  |  |
+| RFI : Audience dans le monde (auditeurs) | Millions |  |  | 40 |  |  |  |
 <!-- /tableau -->
 
-TV5 : Audience dans le monde (téléspectateurs) RFI : Audience dans le monde (auditeurs) Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : TV5 et RFI
 
@@ -2601,13 +2595,13 @@ TV5 : Audience dans le monde (téléspectateurs) RFI : Audience dans le monde (a
 <!-- tableau id=p063-t451 pages=63 -->
 Indicateur n° 4 : Coût annuel par téléspectateur (TV5) et coût de l’heure de première diffusion (RFI)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Euros | 1,45 |  | 1,19 |  |  |  |
-| Euros |  |  |  | 6 769 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TV5 : Coût annuel par téléspectateur | Euros | 1,45 |  | 1,19 |  |  |  |
+| RFI : coût de l’heure de première diffusion | Euros |  |  |  | 6 769 |  |  |
 <!-- /tableau -->
 
-TV5 : Coût annuel par téléspectateur RFI : coût de l’heure de première diffusion Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : TV5 et RFI
 
@@ -2656,12 +2650,12 @@ Le second indicateur, taux d’appels d’offres européens remportés par l’e
 <!-- tableau id=p064-t536 pages=64 -->
 Indicateur n° 1 : Qualité des projets éligibles aux programmes conjoints de recherche
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 16,7 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation | % |  |  | 16,7 |  |  |  |
 <!-- /tableau -->
 
-Nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation Précisions sur l’indicateur n° 1 de l’objectif n° 4 : Quelques pays du programme ne sont pas couverts, ne bénéficiant pas de programmes conjoints de recherche.
+Précisions sur l’indicateur n° 1 de l’objectif n° 4 : Quelques pays du programme ne sont pas couverts, ne bénéficiant pas de programmes conjoints de recherche.
 
 Source des données : Organisations chargées de la gestion des programmes (EGIDE, etc).
 
@@ -2670,12 +2664,10 @@ Source des données : Organisations chargées de la gestion des programmes (EGID
 <!-- tableau id=p064-t685 pages=64 -->
 Indicateur n° 2 : Taux d’appels d’offres européens remportés par l’expertise française
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 10 |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’appels d’offre remportés par l’expertise française / nombre total d’appels d’offre financés sur crédits européens | % | 10 |  |  |  |  |  |
 <!-- /tableau -->
-
-Nombre d’appels d’offre remportés par l’expertise française / nombre total d’appels d’offre financés sur crédits européens
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 185 : Rayonnement culturel et scientifique -->
@@ -3916,12 +3908,12 @@ Il convient également de maintenir une capacité opérationnelle suffisante en 
 <!-- tableau id=p096-t097 pages=96 -->
 Indicateur n° 1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Milliers | 3 161 |  | 3 769 | 4 400 | 4 500 | 4 600 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de visites | Milliers | 3 161 |  | 3 769 | 4 400 | 4 500 | 4 600 |
 <!-- /tableau -->
 
-Nombre de visites Sources des données : Intranet du ministère des Affaires étrangères, rapports mensuels de la direction de la communication et l’information.
+Sources des données : Intranet du ministère des Affaires étrangères, rapports mensuels de la direction de la communication et l’information.
 
 L’indicateur est encore en construction et les hypothèses, modes et périmètres de calcul retenus peuvent être amenés à subir des modifications. La refonte du site prévue pour 2005-2006 permettra d’affiner le comptage statistique (notamment suivi des abonnements).
 
@@ -4043,13 +4035,13 @@ Nombre d’enfants français dans les établissements d’enseignement français
 <!-- tableau id=p099-t254 pages=99 -->
 Indicateur n° 2 : Taux de réussite aux examens.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 93,1 |  | 93,77 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brevet | % |  |  |  |  |  |  |
+| Baccalauréat | % | 93,1 |  | 93,77 |  |  |  |
 <!-- /tableau -->
 
-Brevet Baccalauréat Sources des données : AEFE - DFAE, cellule contrôle de gestion.
+Sources des données : AEFE - DFAE, cellule contrôle de gestion.
 
 L’indicateur est encore en construction et les hypothèses, modes et périmètres de calcul retenus peuvent être amenés à subir des modifications.
 
@@ -4062,16 +4054,16 @@ L’indicateur est encore en construction et les hypothèses, modes et périmèt
 <!-- tableau id=p099-t460 pages=99 -->
 Indicateur n° 3 : Coût pour l’Etat, par élève et par catégorie d’élèves
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 2429 |  | 2456 |  |  |  |
-| € | 3761 |  | 3928 |  |  |  |
-| € | 1840 |  | 1841 |  |  |  |
-| € | 1619 |  | 1602 |  |  |  |
-| € | 2068 |  | 2083 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Elèves Français | € | 2429 |  | 2456 |  |  |  |
+| Dont élèves français boursiers | € | 3761 |  | 3928 |  |  |  |
+| Elèves étrangers nationaux | € | 1840 |  | 1841 |  |  |  |
+| Elèves étrangers tiers | € | 1619 |  | 1602 |  |  |  |
+| Ensemble | € | 2068 |  | 2083 |  |  |  |
 <!-- /tableau -->
 
-Elèves Français Dont élèves français boursiers Elèves étrangers nationaux Elèves étrangers tiers Ensemble Sources des données : AEFE (statistiques et ratios, publication annuelle - données au 1er octobre de l’année de publication) - DFAE, cellule contrôle de gestion. Mode de calcul de l’indicateur : valeur = étape 1 – étape 2 Etape 1 : coût moyen d’un élève Numérateur : (Total des frais de scolarité + subvention de fonctionnement – total des bourses + subventions des pays tiers) Dénominateur : Nombre total d'élèves scolarisés Etape 2 : participation des familles aux frais par élève (Nationaux, Etrangers Tiers) Numérateur : frais de scolarité payés par les familles des élèves français / Nationaux / Etrangers Tiers Dénominateur : Nombre d'élèves français / Nationaux / Etrangers Tiers Indicateur complémentaire : coût d’un élève français boursier Etape 1 inchangée Etape 2  : numérateur : frais de scolarité – montant total des bourses  / Dénominateur : Nombre d'élèves français boursiers
+Sources des données : AEFE (statistiques et ratios, publication annuelle - données au 1er octobre de l’année de publication) - DFAE, cellule contrôle de gestion. Mode de calcul de l’indicateur : valeur = étape 1 – étape 2 Etape 1 : coût moyen d’un élève Numérateur : (Total des frais de scolarité + subvention de fonctionnement – total des bourses + subventions des pays tiers) Dénominateur : Nombre total d'élèves scolarisés Etape 2 : participation des familles aux frais par élève (Nationaux, Etrangers Tiers) Numérateur : frais de scolarité payés par les familles des élèves français / Nationaux / Etrangers Tiers Dénominateur : Nombre d'élèves français / Nationaux / Etrangers Tiers Indicateur complémentaire : coût d’un élève français boursier Etape 1 inchangée Etape 2  : numérateur : frais de scolarité – montant total des bourses  / Dénominateur : Nombre d'élèves français boursiers
 
 Précisions sur l’indicateur n° 3 de l’objectif n° 3 : L’indicateur est en cours de construction et les hypothèses, modes et périmètres de calcul retenus peuvent être amenés à subir des modifications.
 
@@ -4090,15 +4082,15 @@ Précisions sur l’indicateur n° 3 de l’objectif n° 3 : L’indicateur est 
 <!-- tableau id=p100-t182 pages=100 -->
 Indicateur n° 4 : Part des ressources propres dans les ressources des établissements français à l’étranger.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 412 |  | 430 |  |  |  |
-| % | 54,9 |  | 56,4 |  |  |  |
-| M€ | 338 |  | 332 | 325 |  |  |
-| M€ | 750 |  | 762 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des ressources propres | M€ | 412 |  | 430 |  |  |  |
+| Part des ressources propres | % | 54,9 |  | 56,4 |  |  |  |
+| Montant de la subvention de l’Etat | M€ | 338 |  | 332 | 325 |  |  |
+| Total des ressources | M€ | 750 |  | 762 |  |  |  |
 <!-- /tableau -->
 
-Montant des ressources propres Part des ressources propres Montant de la subvention de l’Etat Total des ressources Précisions sur l’indicateur n° 4 de l’objectif n° 3 :
+Précisions sur l’indicateur n° 4 de l’objectif n° 3 :
 
 - établissements pris en compte : établissements en gestion directe de l’AEFE et établissements conventionnés.
 

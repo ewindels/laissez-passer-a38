@@ -3208,95 +3208,21 @@ L’objectif est atteint, le taux de 2,32% reste très faible. Néanmoins, une l
 <!-- tableau id=p098-t282 pages=98 -->
 INDICATEUR 5.1 : Effort de reconversion
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Euro | 7 392 | 6 711 | 6 530 | 6 530 | 4 616 |
-| Euro | 6 991 | 5 398 | 6 392 | 6 392 | 5 502 |
-| Euro | ND | 18 294 | ND | 18 294 | 7 304 |
-| % | 39,3 | 41 | 41 | 41 | 44 |
-| % | 22 | 76 | 27 |  | 69 |
-| % | ND | ND | ND |  | ND |
-| % | 45,8 | 47 | 47 |  | 59 |
-| % | 28 | 60 | 29 |  | 47 |
-| % | NC | NC | NC | NC | NC |
-| % | 43,3 | 47 | 47 |  | 65 |
-| % | 21 | 17 | 23 |  | 54 |
-| % | ND | ND | ND |  | ND |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : armée de terre | Euro | 7 392 | 6 711 | 6 530 | 6 530 | 4 616 | 6 530 |
+| Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : marine | Euro | 6 991 | 5 398 | 6 392 | 6 392 | 5 502 | 6 878 |
+| Coût annuel de reconversion par militaire ayant bénéficié d’une aide : armée de l’air | Euro | ND | 18 294 | ND | 18 294 | 7 304 | ND |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers terre | % | 39,3 | 41 | 41 | 41 | 44 | 44 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers marine | % | 22 | 76 | 27 |  | 69 | 27 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers air | % | ND | ND | ND |  | ND | ND |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers terre | % | 45,8 | 47 | 47 |  | 59 | 49 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers marine | % | 28 | 60 | 29 |  | 47 | 30 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers air | % | NC | NC | NC | NC | NC | NC |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang terre | % | 43,3 | 47 | 47 |  | 65 | 51 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang marine | % | 21 | 17 | 23 |  | 54 | 23 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang air | % | ND | ND | ND |  | ND | ND |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Coût annuel de la reconversion par
-
-6 530
-
-militaire ayant bénéficié d’une aide : armée de terre
-
-Coût annuel de la reconversion par
-
-6 878
-
-militaire ayant bénéficié d’une aide : marine
-
-Coût annuel de reconversion par militaire
-
-ND
-
-ayant bénéficié d’une aide : armée de l’air
-
-Part des militaires ayant bénéficié d’une
-
-44
-
-aide à la reconversion parmi ceux qui y ayant droit : officiers terre
-
-Part des militaires ayant bénéficié d’une
-
-27
-
-aide à la reconversion parmi ceux qui y ayant droit : officiers marine
-
-Part des militaires ayant bénéficié d’une
-
-ND
-
-aide à la reconversion parmi ceux qui y ayant droit : officiers air
-
-Part des militaires ayant bénéficié d’une
-
-49
-
-aide à la reconversion parmi ceux qui y ayant droit : sous-officiers terre
-
-Part des militaires ayant bénéficié d’une
-
-30
-
-aide à la reconversion parmi ceux qui y ayant droit : sous-officiers marine
-
-Part des militaires ayant bénéficié d’une
-
-NC
-
-aide à la reconversion parmi ceux qui y ayant droit : sous-officiers air
-
-Part des militaires ayant bénéficié d’une
-
-51
-
-aide à la reconversion parmi ceux qui y ayant droit : militaires du rang terre
-
-Part des militaires ayant bénéficié d’une
-
-23
-
-aide à la reconversion parmi ceux qui y ayant droit : militaires du rang marine
-
-Part des militaires ayant bénéficié d’une
-
-ND
-
-aide à la reconversion parmi ceux qui y ayant droit : militaires du rang air
 
 Commentaires techniques : Indicateur PLF 2006 modifié en 2007 Seuls les trois premiers sous-indicateurs relatifs au coût annuel de la reconversion par militaire ayant bénéficié d'une aide pour l'armée de terre, la marine et l'armée de l'air sont conservés en 2007. Les autres sous-indicateurs relatifs à la part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux y ayant droit sont abandonnés en 2007 car, à l’usage, ils ne mesuraient pas l’efficacité de la chaîne de reconversion mais faisaient le constat du nombre d’aides accordées. Sources des données : Armée de terre, marine et armée de l'air Précision et fiabilité de l'évaluation de la réalisation de 2006 : Le calcul du coût prend en compte les prestations et les rémunérations et charges sociales (RCS) des militaires en congés de reconversion. Pour l'armée de l'air, cet indicateur présente un biais en construction sur la notion de reclassement et de reconversion. Lors de l'élaboration du PAP 2006, aucune prévision n'avait pu être établie sur le sous-indicateur « Coût annuel de reconversion par militaire ayant bénéficié d'une aide : armée de l'air". A l'occasion du PAP 2007, la donnée « Réalisation 2005 » de ce sous-indicateur a été calculée avec des données établies sur un périmètre plus large que les autres armées. Les données chiffrées « Réalisation 2006 » présentées dans le RAP 2006 ont été calculées sur un périmètre cohérent avec celui utilisé par les autres armées.
 
@@ -3308,81 +3234,19 @@ Commentaires techniques : Indicateur PLF 2006 modifié en 2007 Seuls les trois p
 <!-- tableau id=p099-t183 pages=99 -->
 INDICATEUR 5.2 : Coût annuel de recrutement par personnel ayant été recruté
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 5 263 | 4 632 | 5 131 | 5 131 | 4 621 |
-| nombre de recrutés | 14 512 | 15 133 | 14 500 | 14 500 | 14 676 |
-| € | 5 042 | 5 431 | 5 200 | 5 200 | 4 512 |
-| Nombre de recrutés | 4 236 | 3 649 | 4 000 | 4 000 | 3 566 |
-| € | 5 762 | 4 381 | 5 000 | 4 500 | 3 966 |
-| Nombre de recrutés | 3 311 | 4 396 | 4 500 | 5 000 | 4 844 |
-| € | 3 354 | 3 853 | 3 400 | 3 400 | 1 079 |
-| Nombre de recrutés | 82 | 34 | 85 | 85 | 139 |
-| € | 3 623 | 3 845 | 3 404 | 3 404 | 3 529 |
-| Nombre de recrutés | 621 | 489 | 670 | 670 | 625 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | € | 5 263 | 4 632 | 5 131 | 5 131 | 4 621 | 5 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | nombre de recrutés | 14 512 | 15 133 | 14 500 | 14 500 | 14 676 | 15 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | € | 5 042 | 5 431 | 5 200 | 5 200 | 4 512 | 5 100 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | Nombre de recrutés | 4 236 | 3 649 | 4 000 | 4 000 | 3 566 | 4 100 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | € | 5 762 | 4 381 | 5 000 | 4 500 | 3 966 | 5 000 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | Nombre de recrutés | 3 311 | 4 396 | 4 500 | 5 000 | 4 844 | 4 500 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | € | 3 354 | 3 853 | 3 400 | 3 400 | 1 079 | 3 400 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | Nombre de recrutés | 82 | 34 | 85 | 85 | 139 | 85 |
+| Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA) | € | 3 623 | 3 845 | 3 404 | 3 404 | 3 529 | 3 404 |
+| Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA) | Nombre de recrutés | 621 | 489 | 670 | 670 | 625 | 670 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Coût annuel de recrutement par personne
-
-5 000
-
-ayant été recrutée : terre
-
-Coût annuel de recrutement par personne
-
-15 000
-
-ayant été recrutée : terre
-
-Coût annuel de recrutement par personne
-
-5 100
-
-ayant été recrutée : mer
-
-Coût annuel de recrutement par personne
-
-4 100
-
-ayant été recrutée : mer
-
-Coût annuel de recrutement par pesonne
-
-5 000
-
-ayant été recrutée : air
-
-Coût annuel de recrutement par pesonne
-
-4 500
-
-ayant été recrutée : air
-
-Coût annuel de recrutement par personne
-
-3 400
-
-ayant été recrutée : Service des essences des armées (SEA)
-
-Coût annuel de recrutement par personne
-
-85
-
-ayant été recrutée : Service des essences des armées (SEA)
-
-Coût annuel de reconversion par personne
-
-3 404
-
-recrutée : Service de santé des armées (SSA)
-
-Coût annuel de reconversion par personne
-
-670
-
-recrutée : Service de santé des armées (SSA)
 
 Commentaires techniques : Indicateur PLF 2006 conservé en 2007. Sources des données : Armées et services Précision et fiabilité de l'évaluation de la réalisation de 2006 : Les sous-indicateurs de coût retracent les crédits consacrés à la chaîne recrutement rapportés au nombre prévisionnel de personnel recruté. Remarque : Lorsque l'unité est le nombre de recrutés, l'intitulé des sous-indicateurs doit se lire  « Nombre de recrutements ».
 
@@ -9729,39 +9593,13 @@ ACTION n° 05 : Préparation et  conduite des opérations d’armement
 ### INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées
 
 <!-- tableau id=p265-t274 pages=265 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 80,8 | 85 | 85 | 97,2 |
-| % | ND | -0,53 | 3 | 3 | 0,07 |
-| Mois | ND | 1,4 | 3 | 3 | 0,71 |
-| % | ND | ND | ND | ND | ND |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de la composante interarmées | % | ND | 80,8 | 85 | 85 | 97,2 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées | % | ND | -0,53 | 3 | 3 | 0,07 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de la composante interarmées | Mois | ND | 1,4 | 3 | 3 | 0,71 | 2 |
+| Taux moyen de réalisation des performances des équipements de la composante interarmées | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Progression dans la réalisation des
-
-90
-
-opérations d’armement de la composante interarmées
-
-Évolution annuelle moyenne des devis à
-
-2
-
-terminaison des équipements de la composante interarmées
-
-Évolution annuelle moyenne des délais de
-
-2
-
-réalisation des équipements de la composante interarmées
-
-Taux moyen de réalisation des
-
-ND
-
-performances des équipements de la composante interarmées
 
 Commentaires techniques : Indicateur PLF2006 conservé en 2007 Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». L'évolution des devis concerne les programmes au stade de réalisation. Une erreur matérielle dans la prévision 2006 inscrite dans le PAP 2006 pour le sous-indicateur « Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées » a été corrigée : il convient de lire 3 et non 2.
 

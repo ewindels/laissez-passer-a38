@@ -601,20 +601,20 @@ La qualité des décisions rendues sera appréhendée par un indicateur relatif 
 <!-- tableau id=p018-t365 pages=18 -->
 Indicateur n° 1 : Délai moyen de traitement des procédures, par type de juridiction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mois | 22,92 |  | 21,91 | 20 | 18 | 16 |
-| Mois | 16,1 |  | 15,4 | 15 | 15 | 12 |
-| mois | 13,9 |  | Nd | 13,5 | 13,5 | 12 |
-| Mois | 8,2 |  | 7,2 | 7 | 7 | 6 |
-| mois | 11,9 |  | Nd | 11 | 9 | 6 |
-| Mois | 4,7 |  | 4,7 | 4,5 | 4,5 | 3 |
-| Mois | Nd |  | Nd | Nd | Nd | Nd |
-| Mois | 9,5 |  | 10 | 10 | 10 | 9,5 |
-| Mois | 5,2 | Nd | Nd | 5,2 | 5,2 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | mois | 22,92 |  | 21,91 | 20 | 18 | 16 |
+| Cours d’appel | Mois | 16,1 |  | 15,4 | 15 | 15 | 12 |
+| Dont divorce (CA) | mois | 13,9 |  | Nd | 13,5 | 13,5 | 12 |
+| Tribunaux de grande instance | Mois | 8,2 |  | 7,2 | 7 | 7 | 6 |
+| Dont divorce (TGI) | mois | 11,9 |  | Nd | 11 | 9 | 6 |
+| Tribunaux d’instance | Mois | 4,7 |  | 4,7 | 4,5 | 4,5 | 3 |
+| Justice de proximité | Mois | Nd |  | Nd | Nd | Nd | Nd |
+| Conseils de prud’hommes | Mois | 9,5 |  | 10 | 10 | 10 | 9,5 |
+| Tribunaux de commerce | Mois | 5,2 | Nd | Nd | 5,2 | 5,2 | 5 |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Dont divorce (CA) Tribunaux de grande instance Dont divorce (TGI) Tribunaux d’instance Justice de proximité Conseils de prud’hommes Tribunaux de commerce Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Les données sont issues du Registre Général Civil (TI, Justice de proximité et TC) et des tableaux de bord (CA, TGI et CPH).
 
@@ -641,16 +641,16 @@ L’évolution de la durée moyenne des affaires terminées doit s’interpréte
 <!-- tableau id=p019-t170 pages=19 -->
 Indicateur n° 2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mois | 21,4 |  |  | 21 | 21 | 20 |
-| mois | 10,8 |  |  | 10,8 | 10,8 | 10 |
-| mois | 5,8 |  |  | 5,8 | 5,8 | 5 |
-| mois | 13,1 |  |  | 13,1 | 13,1 | 13 |
-| mois | 5,9 |  |  | 5,9 | 5,9 | 5,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cours d’appel | mois | 21,4 |  |  | 21 | 21 | 20 |
+| Tribunaux de grande instance | mois | 10,8 |  |  | 10,8 | 10,8 | 10 |
+| Tribunaux d’instance | mois | 5,8 |  |  | 5,8 | 5,8 | 5 |
+| Conseils de prud’hommes | mois | 13,1 |  |  | 13,1 | 13,1 | 13 |
+| Tribunaux de commerce | mois | 5,9 |  |  | 5,9 | 5,9 | 5,8 |
 <!-- /tableau -->
 
-Cours d’appel Tribunaux de grande instance Tribunaux d’instance Conseils de prud’hommes Tribunaux de commerce Précisions méthodologiques : cet indicateur mesure la durée maximum, en mois, nécessaire pour évacuer 75% des affaires civiles.
+Précisions méthodologiques : cet indicateur mesure la durée maximum, en mois, nécessaire pour évacuer 75% des affaires civiles.
 
 Source des données : les données sont issues du Registre Général Civil (TI et TC) et des tableaux de bord (CA, TGI et CPH).
 
@@ -661,18 +661,18 @@ Explications sur la construction de l’indicateur : les données sont disponibl
 <!-- tableau id=p019-t390 pages=19 -->
 Indicateur n° 3 : Ancienneté moyenne du stock par type de juridiction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mois | 12,71 |  | 12,09 | 10,7 | 9,4 | 8 |
-| Mois | 14,9 |  | 12 | 12 | 11,8 | 11 |
-| Mois | 15,6 |  | 17,30 | 17,30 | 17 | 16 |
-| Mois | Nd |  | Nd | Nd | Nd | Nd |
-| Mois | Nd |  | Nd | Nd | Nd | Nd |
-| Mois | 12,7 |  | 12,9 | 12,9 | 12,9 | 12 |
-| Mois | Nd |  | Nd | Nd | Nd | Nd |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | mois | 12,71 |  | 12,09 | 10,7 | 9,4 | 8 |
+| Cours d’appel | Mois | 14,9 |  | 12 | 12 | 11,8 | 11 |
+| Tribunaux de grande instance | Mois | 15,6 |  | 17,30 | 17,30 | 17 | 16 |
+| Tribunaux d’instance | Mois | Nd |  | Nd | Nd | Nd | Nd |
+| Justice de proximité | Mois | Nd |  | Nd | Nd | Nd | Nd |
+| Conseils de prud’hommes | Mois | 12,7 |  | 12,9 | 12,9 | 12,9 | 12 |
+| Tribunaux de commerce | Mois | Nd |  | Nd | Nd | Nd | Nd |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Tribunaux de grande instance Tribunaux d’instance Justice de proximité Conseils de prud’hommes Tribunaux de commerce Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Pour la Cour de Cassation, les données sont issues du service informatique de la Cour de Cassation. Pour les autres juridictions, les données sont issues du Registre général civil (TI, justice de proximité et TC) et des tableaux de bord (CA, TGI et CPH).
 
@@ -693,17 +693,17 @@ Cet indicateur mesure l’ancienneté du stock au 31 décembre, par type de juri
 <!-- tableau id=p020-t097 pages=20 -->
 Indicateur n° 4 : Délai moyen de délivrance de la copie revêtue de la formule exécutoire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jours | 28 |  | 28 | 28 | 21 | 12 |
-| Jours | Nd |  | 41 | 40 | 39 | 25 |
-| Jours | Nd |  | 9,8 | 9 | 8 | 5 |
-| Jours | Nd |  | Nd | Nd | Nd | Nd |
-| Jours | Nd |  | 19 | 18 | 17 | 10 |
-| Jours | Nd |  | Nd | Nd | Nd | Nd |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | jours | 28 |  | 28 | 28 | 21 | 12 |
+| Cours d’appel | Jours | Nd |  | 41 | 40 | 39 | 25 |
+| Tribunaux de grande instance | Jours | Nd |  | 9,8 | 9 | 8 | 5 |
+| Tribunaux d’instance | Jours | Nd |  | Nd | Nd | Nd | Nd |
+| Conseils de prud’hommes | Jours | Nd |  | 19 | 18 | 17 | 10 |
+| Tribunaux de commerce | Jours | Nd |  | Nd | Nd | Nd | Nd |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Tribunaux de grande instance Tribunaux d’instance Conseils de prud’hommes Tribunaux de commerce Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Les données sont issues du greffe de la Cour de Cassation, du registre général civil (TI et TC) et des tableaux de bord (CA, TGI et CPH).
 
@@ -718,14 +718,14 @@ L’indicateur ne sera disponible pour les tribunaux d’instance et les tribuna
 <!-- tableau id=p020-t377 pages=20 -->
 Indicateur n° 5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,50 |  | 2,82 | 2,8 | 2,7 | 2,6 |
-| % | 2,30 |  | 2,30 | 2,30 | 2,30 | 2,20 |
-| % | 1,30 |  | 1,45 | 1,45 | 1,35 | 1,30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cours d’appel | % | 2,50 |  | 2,82 | 2,8 | 2,7 | 2,6 |
+| Tribunaux de grande instance | % | 2,30 |  | 2,30 | 2,30 | 2,30 | 2,20 |
+| Conseils de prud’hommes | % | 1,30 |  | 1,45 | 1,45 | 1,35 | 1,30 |
 <!-- /tableau -->
 
-Cours d’appel Tribunaux de grande instance Conseils de prud’hommes Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Les données sont issues des tableaux de bord (CA, TGI et CPH).
 
@@ -760,15 +760,15 @@ Explication sur la construction de l’indicateur : il s’agit du nombre de dé
 <!-- tableau id=p021-t107 pages=21 -->
 Indicateur n° 7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 97 |  | 105 | 127 | 127 | 127 |
-| Nombre |  |  |  |  |  |  |
-| Nombre |  |  |  |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | nombre | 97 |  | 105 | 127 | 127 | 127 |
+| Cours d’appel | Nombre |  |  |  |  |  |  |
+| Tribunaux de grande instance | Nombre |  |  |  |  |  |  |
+| Tribunaux d’instance | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Tribunaux de grande instance Tribunaux d’instance Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’activité des magistrats du Parquet Général de la Cour de Cassation est directement liée à l’activité de la Chambre à laquelle ils sont affectés.
 
@@ -785,15 +785,15 @@ Pour les autres juridictions, le numérateur correspond au nombre total d’affa
 <!-- tableau id=p021-t400 pages=21 -->
 Indicateur n° 8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalent temps plein).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 310 |  | 312 | 312 | 315 | 318 |
-| Nombre |  |  |  |  |  |  |
-| Nombre |  |  |  |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | nombre | 310 |  | 312 | 312 | 315 | 318 |
+| Cours d’appel | Nombre |  |  |  |  |  |  |
+| Tribunaux de grande instance | Nombre |  |  |  |  |  |  |
+| Tribunaux d’instance | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Tribunaux de grande instance Tribunaux d’instance Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Pour le numérateur, les données sont issues du service informatique de la Cour de Cassation, du Registre général civil (TI) et des tableaux de bord (CA et TGI).
 
@@ -818,14 +818,14 @@ La réalisation de cet objectif sera évaluée grâce à l’évolution de l’i
 <!-- tableau id=p022-t153 pages=22 -->
 Indicateur n° 1 : Délai moyen de traitement des procédures pénales.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jours | 136 |  | 131 | 131 | 131 | 131 |
-| Mois | 34,8 | 35 | Nd | 35 | 35 | 35 |
-| Mois | 11,3 | 11,5 | Nd | 11,5 | 11,5 | 11,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | jours | 136 |  | 131 | 131 | 131 | 131 |
+| Autres juridictions: crimes | Mois | 34,8 | 35 | Nd | 35 | 35 | 35 |
+| Autres juridictions: délits | Mois | 11,3 | 11,5 | Nd | 11,5 | 11,5 | 11,5 |
 <!-- /tableau -->
 
-Cour de Cassation Autres juridictions: crimes Autres juridictions: délits Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Cadres du Parquet, répertoire de l’instruction, casier judiciaire national.
 
@@ -920,14 +920,14 @@ Cet indicateur d’efficience paraît avoir atteint un niveau satisfaisant.
 <!-- tableau id=p023-t524 pages=23 -->
 Indicateur n° 6 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 162 |  | 170 | 170 | 170 | 170 |
-| Nombre |  |  |  |  |  |  |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | Nombre | 162 |  | 170 | 170 | 170 | 170 |
+| Cours d’appel | Nombre |  |  |  |  |  |  |
+| Tribunaux de grande instance | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Cour de Cassation Cours d’appel Tribunaux de grande instance Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’activité des magistrats du Parquet Général de la Cour de Cassation est directement liée à l’activité de la Chambre à laquelle ils sont affectés.
 
@@ -996,13 +996,13 @@ La mesure de l’indicateur est annuelle : une mesure évaluative est faite en j
 <!-- tableau id=p024-t671 pages=24 -->
 Indicateur n° 2 : Taux d’alternatives aux poursuites (TGI)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 24,8 | 27,6 | 28,5 | 29,5 | 30 | 32 |
-| % | 12,5 | 13,7 | 14,4 | 14,5 | 14,7 | 16 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avec les mesures de rappel à la loi | % | 24,8 | 27,6 | 28,5 | 29,5 | 30 | 32 |
+| Hors mesures de rappel à la loi | % | 12,5 | 13,7 | 14,4 | 14,5 | 14,7 | 16 |
 <!-- /tableau -->
 
-Avec les mesures de rappel à la loi Hors mesures de rappel à la loi Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Cadres du Parquet et Cassiopée à partir de 2008.
 
@@ -1025,15 +1025,15 @@ Le bureau de l’exécution immédiate des peines évitant toute discontinuité 
 <!-- tableau id=p025-t279 pages=25 -->
 Indicateur n° 1 : Taux de mise à exécution.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 73,1 |  | 76,3 | 77 | 78 | 78 |
-| % | 96 |  | 95,1 | 95 | 95 | 95 |
-| % | 89,6 |  | 94,2 | 95 | 95 | 95 |
-| % | 55,1 |  | 61,6 | 65 | 75 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Emprisonnement ferme | % | 73,1 |  | 76,3 | 77 | 78 | 78 |
+| Travail d’intérêt général | % | 96 |  | 95,1 | 95 | 95 | 95 |
+| Sursis avec mise à l’épreuve | % | 89,6 |  | 94,2 | 95 | 95 | 95 |
+| Amende | % | 55,1 |  | 61,6 | 65 | 75 | 85 |
 <!-- /tableau -->
 
-Emprisonnement ferme Travail d’intérêt général Sursis avec mise à l’épreuve Amende Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Infocentre pénal de la NCP pour les juridictions parisiennes dès aujourd’hui et Cassiopée à partir de 2008 pour l’ensemble des juridictions.
 
@@ -1046,15 +1046,15 @@ Cet indicateur n’est pour l’instant disponible que partiellement, pour les j
 <!-- tableau id=p025-t519 pages=25 -->
 Indicateur n° 2 : Délai moyen de mise à exécution.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mois | 7,8 |  | 7,2 | 7 | 6,8 | 6,5 |
-| Mois | 5,1 |  | 4,4 | 4,2 | 4 | 3,8 |
-| Mois | 5,8 |  | 5,1 | 5 | 4,9 | 4,8 |
-| Mois | 6,9 |  | 6,2 | 6 | 5,8 | 5,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Emprisonnement ferme | Mois | 7,8 |  | 7,2 | 7 | 6,8 | 6,5 |
+| Travail d’intérêt général | Mois | 5,1 |  | 4,4 | 4,2 | 4 | 3,8 |
+| Sursis avec mise à l’épreuve | Mois | 5,8 |  | 5,1 | 5 | 4,9 | 4,8 |
+| Amende | Mois | 6,9 |  | 6,2 | 6 | 5,8 | 5,5 |
 <!-- /tableau -->
 
-Emprisonnement ferme Travail d’intérêt général Sursis avec mise à l’épreuve Amende Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Infocentre pénal de la NCP pour les juridictions parisiennes dès aujourd’hui et Cassiopée à partir de 2008 pour l’ensemble des juridictions.
 
@@ -1136,14 +1136,14 @@ Source des données : Casier judiciaire national.
 <!-- tableau id=p027-t217 pages=27 -->
 Indicateur n° 2 : Taux d’informatisation des demandes de bulletin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 7,2 | 15 | 20 | 50 |
-| % |  |  | 93,3 | 95 | 96 | 98 |
-| % |  |  | 59,2 | 59,2 | 60 | 66 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bulletin n°1 | % |  |  | 7,2 | 15 | 20 | 50 |
+| Bulletin n°2 | % |  |  | 93,3 | 95 | 96 | 98 |
+| Bulletin n°3 | % |  |  | 59,2 | 59,2 | 60 | 66 |
 <!-- /tableau -->
 
-Bulletin n°1 Bulletin n°2 Bulletin n°3 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Casier judiciaire national.
 
@@ -2484,17 +2484,18 @@ La projection sur 2010 est très difficile à fixer compte tenu de la survenance
 <!-- tableau id=p060-t474 pages=60 -->
 Indicateur n° 1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ratio | 3,6 |  | 3,6 | 3,6 | 3,6 | 3,4 |
-| Ratio | 2,2 |  | 0,4 | 1,2 | 1,2 | 1,1 |
-| Ratio | 1,4 |  | 3,2 | 2,4 | 2,4 | 2,3 |
-| Ratio | 17 |  | 35,8 | 35,8 | 35,8 | 35,8 |
-| Ratio | 8 |  | 8,8 | 8,8 | 8,8 | 8,8 |
-| Ratio | 2,02 |  | 3,8 | 3,8 | 3,8 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’évasions sous garde pénitentiaire | Ratio | 3,6 |  | 3,6 | 3,6 | 3,6 | 3,4 |
+| - de détenu particulièrement signalé | Ratio | 2,2 |  | 0,4 | 1,2 | 1,2 | 1,1 |
+| - de détenu autre | Ratio | 1,4 |  | 3,2 | 2,4 | 2,4 | 2,3 |
+| Nombre d’évasions hors établissements |  |  |  |  |  |  |  |
+| - en milieu ouvert | Ratio | 17 |  | 35,8 | 35,8 | 35,8 | 35,8 |
+| - lors d’hospitalisation d’office | Ratio | 8 |  | 8,8 | 8,8 | 8,8 | 8,8 |
+| - sous escorte (extractions hospitalières ou judiciaires) | Ratio | 2,02 |  | 3,8 | 3,8 | 3,8 | 3 |
 <!-- /tableau -->
 
-Nombre d’évasions sous garde pénitentiaire - de détenu particulièrement signalé - de détenu autre Nombre d’évasions hors établissements - en milieu ouvert - lors d’hospitalisation d’office - sous escorte (extractions hospitalières ou judiciaires) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Définition : Nombre d’évasions au cours de l’année considérée pour 10.000 détenus.
 
@@ -2531,15 +2532,16 @@ Sources de données : Sous-direction de l’état major de sécurité.
 <!-- tableau id=p061-t246 pages=61 -->
 Indicateur n° 2 : Taux d’incidents.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ratio | 154,6 |  | 164,4 | 164,4 | 161 | 148 |
-| Ratio | 36,6 |  | 44,8 | 50 | 54 | 54 |
-| Ratio | 154,6 |  | 164,6 | 164,6 | 160 | 140 |
-| Ratio |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’agressions contre un personnel | Ratio | 154,6 |  | 164,4 | 164,4 | 161 | 148 |
+| Nombre d’incidents causés par les détenus |  |  |  |  |  |  |  |
+| - collectifs | Ratio | 36,6 |  | 44,8 | 50 | 54 | 54 |
+| - individuels | Ratio | 154,6 |  | 164,6 | 164,6 | 160 | 140 |
+| - incivilités | Ratio |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Nombre d’agressions contre un personnel Nombre d’incidents causés par les détenus - collectifs - individuels - incivilités Précisions méthodologiques :
+Précisions méthodologiques :
 
 Définition : Nombre d’incidents au cours de l’année considérée pour 10.000 détenus.
 
@@ -2791,14 +2793,14 @@ Le projet de préparation à la sortie est ici plus axé sur les personnes bén�
 <!-- tableau id=p065-t542 pages=65 -->
 Indicateur n° 1 : Pourcentage de détenus bénéficiant d’une formation générale et professionnelle (avec un nombre d’heures plancher).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 26,9 | 27,4 | 27,4 |  |
-| % |  |  | 8,4 |  |  |  |
-| % |  |  | 18,5 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de détenus bénéficiant d’une formation générale et/ ou professionnelle | % |  |  | 26,9 | 27,4 | 27,4 |  |
+| Pourcentage de personnes détenues stagiaires de la formation professionnelle | % |  |  | 8,4 |  |  |  |
+| Pourcentage de personnes détenues scolarisées par l’Education Nationale | % |  |  | 18,5 |  |  |  |
 <!-- /tableau -->
 
-Pourcentage de détenus bénéficiant d’une formation générale et/ ou professionnelle Pourcentage de personnes détenues stagiaires de la formation professionnelle Pourcentage de personnes détenues scolarisées par l’Education Nationale Pour 2004, les données proviennent de l’enquête commune Enseignement - Formation professionnelle de la semaine 49
+Pour 2004, les données proviennent de l’enquête commune Enseignement - Formation professionnelle de la semaine 49
 
 ###### Précisions méthodologiques :
 
@@ -4447,12 +4449,10 @@ Cet objectif répond à l’obligation qu’a la PJJ de développer et de divers
 <!-- tableau id=p099-t660 pages=99 -->
 Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 17 | 62 | 60 | 90 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rapport entre le nombre de places en quartiers mineurs faisant l’objet d’une prise en charge éducative continue et le nombre total de places occupées en quartiers mineurs | % | 17 | 62 | 60 | 90 | 100 | 100 |
 <!-- /tableau -->
-
-Rapport entre le nombre de places en quartiers mineurs faisant l’objet d’une prise en charge éducative continue et le nombre total de places occupées en quartiers mineurs
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
@@ -4471,17 +4471,17 @@ Explications sur la construction de l’indicateur n° 1 : L’objectif de la lo
 <!-- tableau id=p100-t324 pages=100 -->
 Indicateur n° 2 : Délais de prise en charge (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jours |  |  | 21.16 | 19.10 | 12 | 12 |
-| jours |  |  | 21.85 | 13.91 | 12 | 12 |
-| jours |  |  | 15.94 | 15.44 | 12 | 12 |
-| jours |  |  | 28.26 | 18.74 | 20 | 12 |
-| jours |  |  | 1.4 | 0.42 | 1 | 1 |
-| jours |  |  | 1.32 | 0.67 | 1 | 1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mesures d’investigation civil (délais imputables aux services PJJ) | jours |  |  | 21.16 | 19.10 | 12 | 12 |
+| Mesures d’investigation pénal (délais imputables aux services PJJ) | jours |  |  | 21.85 | 13.91 | 12 | 12 |
+| Mesures de milieu ouvert civil (délais imputables aux services PJJ) | jours |  |  | 15.94 | 15.44 | 12 | 12 |
+| Délais de milieu ouvert pénal (délais imputables aux services PJJ) | jours |  |  | 28.26 | 18.74 | 20 | 12 |
+| délais de placement (délais imputables aux servicesPJJ) | jours |  |  | 1.4 | 0.42 | 1 | 1 |
+| Délais de placement pénal (délais imputables aux services PJJ) | jours |  |  | 1.32 | 0.67 | 1 | 1 |
 <!-- /tableau -->
 
-Mesures d’investigation civil (délais imputables aux services PJJ) Mesures d’investigation pénal (délais imputables aux services PJJ) Mesures de milieu ouvert civil (délais imputables aux services PJJ) Délais de milieu ouvert pénal (délais imputables aux services PJJ) délais de placement (délais imputables aux servicesPJJ) Délais de placement pénal (délais imputables aux services PJJ) L’indicateur décrit le délai moyen de prise en charge des mesures judiciaires par les services de la protection judiciaire de la jeunesse.
+L’indicateur décrit le délai moyen de prise en charge des mesures judiciaires par les services de la protection judiciaire de la jeunesse.
 
 Cet indicateur traduit la réactivité des services de la PJJ et son aptitude à exécuter les mesures judiciaires dans les délais prescrits. Il se justifie par des raisons pédagogiques : il convient de réduire au maximum la durée s’écoulant entre les faits à l’origine de la mesure éducative et le début de la mesure tant au pénal qu’au civil faute de quoi la  réponse éducative ne sera pas nécessairement perçue comme directement liée à ces faits. Il est également justifié par la nécessité de mettre rapidement fin à un trouble à l’ordre public (au pénal) ou à une situation de danger pour le mineur (au civil). Il vient en continuité d’un objectif concernant les tribunaux qui consiste à décrire la prise en charge d’un mineur par l’ensemble de la chaîne judiciaire.
 
@@ -4504,12 +4504,12 @@ Précision méthodologique : le réalisé pour l’ année 2003 ne figure pas da
 <!-- tableau id=p101-t138 pages=101 -->
 Indicateur n° 3 : Taux de départements ayant mis en place un dispositif d’accueil d’urgence
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 42 | 55 | 70 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de départements ayant mis en place un dispositif d’accueil d’urgence sur le nombre total de départements | % |  |  | 42 | 55 | 70 | 100 |
 <!-- /tableau -->
 
-Nombre de départements ayant mis en place un dispositif d’accueil d’urgence sur le nombre total de départements L’organisation de la complémentarité des interventions des secteurs public et associatif habilité en matière de protection judiciaire de la jeunesse constitue l’un des objectifs d’un outil de pilotage pluriannuel propre à la DPJJ intitulé « projet départemental ».
+L’organisation de la complémentarité des interventions des secteurs public et associatif habilité en matière de protection judiciaire de la jeunesse constitue l’un des objectifs d’un outil de pilotage pluriannuel propre à la DPJJ intitulé « projet départemental ».
 
 En particulier, l’accueil d’urgence, tant en matière pénale (passage à l’acte délinquant nécessitant un placement immédiat ou en urgence) que civile (situation de danger nécessitant une protection immédiate), constitue une problématique partagée par les services de l’Etat et des conseils généraux dont la résolution nécessite de faire appel à une démarche commune, formalisée et concertée avec les partenaires associatifs concourant à la protection judiciaire de la jeunesse.
 
@@ -4524,13 +4524,13 @@ Mode de calcul : ratio entre le nombre de départements ayant mis en place un pr
 <!-- tableau id=p101-t467 pages=101 -->
 Indicateur n° 4 : Taux de pluridisciplinarité des services et établissements (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 92.27 | 89.78 | 90 | 95 |
-| % |  |  | 57.02 | 54.92 | 57 | 70 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations | % |  |  | 92.27 | 89.78 | 90 | 95 |
+| Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement | % |  |  | 57.02 | 54.92 | 57 | 70 |
 <!-- /tableau -->
 
-Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement La mesure du taux de pluridisciplinarité des services et établissements du secteur public permet de s’assurer que l’efficacité de la gestion ne porte pas que sur une démarche de rationalisation mais sur la qualité de la répartition de la ressource humaine en adéquation avec les missions confiées aux services.
+La mesure du taux de pluridisciplinarité des services et établissements du secteur public permet de s’assurer que l’efficacité de la gestion ne porte pas que sur une démarche de rationalisation mais sur la qualité de la répartition de la ressource humaine en adéquation avec les missions confiées aux services.
 
 Il s’agit dans un premier temps de se donner un objectif minimal de garantie de la pluridisciplinarité (éducateur, psychologue ou assistante sociale), ce qui n’exclut pas la prise en compte d’autres filières professionnelles qui doivent être présentes dans les équipes éducatives et dans l’ensemble des services.
 
@@ -4635,18 +4635,18 @@ En second lieu, il convient de comparer, par l’instauration de normes national
 <!-- tableau id=p104-t097 pages=104 -->
 Indicateur n° 1 : Taux d’occupation des établissements
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 41.10 |  | 54.80 | 56.44 | 58.70 | 75 |
-| % | 36.11 |  | 50.88 | 51.90 | 55 | 75 |
-| % |  |  |  |  |  |  |
-| % | 29.98 |  | 63.6 | 64.87 | 66.16 | 75 |
-| % |  |  |  |  |  |  |
-| % | 39.15 |  | 55.57 | 56.68 | 60 | 80 |
-| % |  |  |  | 65 | 80 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| placement collectif classique (civil, pénal) secteur public | % | 41.10 |  | 54.80 | 56.44 | 58.70 | 75 |
+| Centre de placement immédiat (civil, pénal)secteur public | % | 36.11 |  | 50.88 | 51.90 | 55 | 75 |
+| Centre de placement immédiat (civil, pénal) SAH | % |  |  |  |  |  |  |
+| Centre éducatif renforcé (pénal uniquement) secteur public | % | 29.98 |  | 63.6 | 64.87 | 66.16 | 75 |
+| Centre éducatif renforcé (pénal uniquement) SAH | % |  |  |  |  |  |  |
+| Centre éducatif fermé (pénal uniquement) SP | % | 39.15 |  | 55.57 | 56.68 | 60 | 80 |
+| Centre éducatif fermé (pénal uniquement) SAH | % |  |  |  | 65 | 80 | 80 |
 <!-- /tableau -->
 
-placement collectif classique (civil, pénal) secteur public Centre de placement immédiat (civil, pénal)secteur public Centre de placement immédiat (civil, pénal) SAH Centre éducatif renforcé (pénal uniquement) secteur public Centre éducatif renforcé (pénal uniquement) SAH Centre éducatif fermé (pénal uniquement) SP Centre éducatif fermé (pénal uniquement) SAH Cet indicateur décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement.
+Cet indicateur décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement.
 
 Le taux d’occupation en journées réalisées traduit le taux de présence des jeunes dans les établissements PJJ au regard des capacités théoriques. Il ne peut atteindre 100% afin de garantir la capacité d’accueil d’urgence.
 
@@ -4661,14 +4661,14 @@ Sources des données : Logiciel d’activité PJJ SP (GAME (journées réalisée
 <!-- tableau id=p104-t527 pages=104 -->
 Indicateur n° 2 : Taux d’activité par catégorie de personnel pour chaque type de mesure (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jeunes |  |  | 23 | 25 | 25 | 25 |
-| mesures |  |  | 27.34 | 40 | 47 | 54 |
-| mesures |  |  | 11.03 | 15.33 | 21 | 26 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de jeunes suivis en milieu ouvert / éducateur | jeunes |  |  | 23 | 25 | 25 | 25 |
+| Nombre de mesures d’IOE terminées dans l’année / psychologue | mesures |  |  | 27.34 | 40 | 47 | 54 |
+| Nombre de mesures d’enquêtes sociales terminées dans l’année / assistant de service social | mesures |  |  | 11.03 | 15.33 | 21 | 26 |
 <!-- /tableau -->
 
-Nombre de jeunes suivis en milieu ouvert / éducateur Nombre de mesures d’IOE terminées dans l’année / psychologue Nombre de mesures d’enquêtes sociales terminées dans l’année / assistant de service social Mode de calcul : Nombre de jeunes suivis en milieu ouvert (hors investigations) / Effectif en équivalent temps plein éducatif (éducateurs+CSE non fonctionnel) en milieu ouvert et en placement au 1er janvier de l’année.
+Mode de calcul : Nombre de jeunes suivis en milieu ouvert (hors investigations) / Effectif en équivalent temps plein éducatif (éducateurs+CSE non fonctionnel) en milieu ouvert et en placement au 1er janvier de l’année.
 
 ###### Nombre de mesures d’investigation et orientation éducative (IOE) réalisées dans l’année / Effectif en équivalent temps plein psychologues au 1er janvier de l’année
 
@@ -4687,23 +4687,23 @@ Source de données : Logiciel MICADO, croisement GAME et SIRH.
 <!-- tableau id=p105-t097 pages=105 -->
 Indicateur n° 3 : Coût complet des mesures judiciaires par journée ou par acte
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  |  | 10,02 |  |  |  |
-| € | 15.53 |  | 15.87 | 16.17 | 16.57 |  |
-| € | 1581.30 |  | 1686.72 | 1724.51 | 1767.36 |  |
-| € | 666.72 |  | 699.98 | 740.21 | 758.60 |  |
-| € |  |  | 465,38 |  |  |  |
-| € | 137.62 |  | 143.06 | 151.71 | 155.48 |  |
-| € |  |  | 656.66 |  |  |  |
-| € | 354.77 |  | 376.57 | 396.31 | 406.16 |  |
-| € |  |  | 701 |  |  |  |
-| € | 354.77 |  | 376.57 | 396.31 | 406.16 |  |
-| € |  |  | 728,27 |  |  |  |
-| € |  |  | 683.95 | 597.04 | 598.43 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € |  |  | 10,02 |  |  |  |
+| Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 15.53 |  | 15.87 | 16.17 | 16.57 |  |
+| Dépense d’une mesure d’enquête sociale (secteur associatif habilité) | € | 1581.30 |  | 1686.72 | 1724.51 | 1767.36 |  |
+| Dépense d’une mesure de réparation (secteur associatif habilité) | € | 666.72 |  | 699.98 | 740.21 | 758.60 |  |
+| dépense d’une journée de placement classique FAE (secteur public) | € |  |  | 465,38 |  |  |  |
+| Dépense d’une journée de placement classique MECS (secteur associatif habilité) | € | 137.62 |  | 143.06 | 151.71 | 155.48 |  |
+| Dépense d’une journée de placement CPI (secteur public) | € |  |  | 656.66 |  |  |  |
+| Dépense d’une journée de placement CPI (secteur associatif habilité) | € | 354.77 |  | 376.57 | 396.31 | 406.16 |  |
+| Dépense d’une journée de placement CER (secteur public) | € |  |  | 701 |  |  |  |
+| Dépense d’une journée de placement CER (secteur associatif habilité) | € | 354.77 |  | 376.57 | 396.31 | 406.16 |  |
+| Dépense d’une journée de placement CEF (secteur public) | € |  |  | 728,27 |  |  |  |
+| Dépense d’une journée de placement CEF (secteur associatif habilité) | € |  |  | 683.95 | 597.04 | 598.43 |  |
 <!-- /tableau -->
 
-Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité) Dépense d’une mesure d’enquête sociale (secteur associatif habilité) Dépense d’une mesure de réparation (secteur associatif habilité) dépense d’une journée de placement classique FAE (secteur public) Dépense d’une journée de placement classique MECS (secteur associatif habilité) Dépense d’une journée de placement CPI (secteur public) Dépense d’une journée de placement CPI (secteur associatif habilité) Dépense d’une journée de placement CER (secteur public) Dépense d’une journée de placement CER (secteur associatif habilité) Dépense d’une journée de placement CEF (secteur public) Dépense d’une journée de placement CEF (secteur associatif habilité) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sont intégrés, l’ensemble des dépenses de rémunération, de fonctionnement et d’équipement, quelle que soit leur nature, qui concourent à cet aspect de la politique.
 
@@ -4921,12 +4921,12 @@ Il convient de noter que cet indicateur est interdépendant entre les services j
 <!-- tableau id=p110-t500 pages=110 -->
 Indicateur n° 1 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 21.15 |  | 21.34 | 21.47 | 23 | 30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rapport entre le nombre de jeunes pris en charge dans les services de la PJJ du secteur public au pénal qui ont fait l’objet d’une mesure de réparation, d’un travail d’intérêt général, d’un stage de citoyenneté ou de formation civique, d’un aménagement de peine assorti d’une obligation de réparation et le total des jeunes pris en charge par la PJJ (secteur public) | % | 21.15 |  | 21.34 | 21.47 | 23 | 30 |
 <!-- /tableau -->
 
-Rapport entre le nombre de jeunes pris en charge dans les services de la PJJ du secteur public au pénal qui ont fait l’objet d’une mesure de réparation, d’un travail d’intérêt général, d’un stage de citoyenneté ou de formation civique, d’un aménagement de peine assorti d’une obligation de réparation et le total des jeunes pris en charge par la PJJ (secteur public) Mode de calcul : Nombre de jeunes pris en charge dans les services de la PJJ (SP) au pénal sortis pendant la période considérée qui ont fait l’objet d’une mesure de réparation, d’un TIG, d’un stage de citoyenneté ou de formation civique, d’un aménagement de peine assorti d’une obligation de réparation envers la victime / Total des jeunes pris en charge dans les services de la PJJ (SP, hébergement, milieu ouvert et investigations) au pénal sortis pendant la période considérée *100
+Mode de calcul : Nombre de jeunes pris en charge dans les services de la PJJ (SP) au pénal sortis pendant la période considérée qui ont fait l’objet d’une mesure de réparation, d’un TIG, d’un stage de citoyenneté ou de formation civique, d’un aménagement de peine assorti d’une obligation de réparation envers la victime / Total des jeunes pris en charge dans les services de la PJJ (SP, hébergement, milieu ouvert et investigations) au pénal sortis pendant la période considérée *100
 
 ###### Source des données : GAME.
 
@@ -6189,13 +6189,13 @@ Cet indicateur traduit la performance des CDAD dans la mesure où l’institutio
 <!-- tableau id=p141-t206 pages=141 -->
 Indicateur n° 1 : Enquête de satisfaction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  | 85 |
-| % |  |  |  |  |  | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de personnes se déclarant satisfaites de l’accueil | % |  |  |  |  |  | 85 |
+| Pourcentage de personnes se déclarant satisfaites de la qualité du service | % |  |  |  |  |  | 85 |
 <!-- /tableau -->
 
-Pourcentage de personnes se déclarant satisfaites de l’accueil Pourcentage de personnes se déclarant satisfaites de la qualité du service Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Ministère de la Justice, Service de l’Accès au Droit et à la Justice et de la Politique de la Ville.
 
@@ -6307,13 +6307,13 @@ Cet indicateur est subdivisé en deux sous-indicateurs (nombre de victimes reçu
 <!-- tableau id=p143-t439 pages=143 -->
 Indicateur n° 1 : Evolution N/N-1 du nombre de victimes accueillies par les associations et du nombre de dossiers suivis par les associations.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 9 | nd | 4.5 | nd | nd | 3 |
-| % | 19.65 | nd | 8 | nd | nd | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Victimes accueillies N/N-1 | % | 9 | nd | 4.5 | nd | nd | 3 |
+| Dossiers suivis N/N-1 | % | 19.65 | nd | 8 | nd | nd | 10 |
 <!-- /tableau -->
 
-Victimes accueillies N/N-1 Dossiers suivis N/N-1 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Le questionnaire annuel de la Chancellerie appelé « données locales, données annuelles, agrégées » : la difficulté est le décalage d’un an de l’exploitation des questionnaires.
 
@@ -7360,15 +7360,15 @@ L’objectif de performance s’applique pour les textes d’initiative Chancell
 <!-- tableau id=p169-t097 pages=169 -->
 Indicateur n° 1 : Taux de publication des décrets d’application des lois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33 | 40 | 44 | 45 | 50 | 70 |
-| % |  | 70 | 81 | 80 | 90 | 100 |
-| % |  | 30 | 30 | 40 | 50 | 60 |
-| % |  | 70 | 75 | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au civil, dans le délai de six mois | % | 33 | 40 | 44 | 45 | 50 | 70 |
+| Au civil, dans l’année | % |  | 70 | 81 | 80 | 90 | 100 |
+| Au pénal, dans le délai de six mois | % |  | 30 | 30 | 40 | 50 | 60 |
+| Au pénal, dans l’année | % |  | 70 | 75 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-Au civil, dans le délai de six mois Au civil, dans l’année Au pénal, dans le délai de six mois Au pénal, dans l’année Précisions méthodologiques :
+Précisions méthodologiques :
 
 Pour chaque année de référence N, est calculé le pourcentage de décrets d’application des lois pilotées par la Chancellerie et publiées l’année N qui sont intervenus dans les 6 mois et dans les 12 mois suivant la date de publication de ces lois.
 
@@ -7410,15 +7410,13 @@ L’indicateur choisi permet d’adosser l’objectif à la dépense budgétaire
 <!-- tableau id=p169-t678 pages=169 -->
 Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 126,09 |  | 128,57 | 120,94 | 115 | 100 |
-| € | 179,34 |  | 153,21 | 170,60 | 160 | 140 |
-| € | 153,69 |  | 174,48 | 164,50 | 160 | 140 |
-| € | 459,12 |  | 456,26 | 456,04 | 435 | 380 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestionnaire de catégorie A | € | 126,09 |  | 128,57 | 120,94 | 115 | 100 |
+| Gestionnaire de catégorie B | € | 179,34 |  | 153,21 | 170,60 | 160 | 140 |
+| Gestionnaire de catégorie C | € | 153,69 |  | 174,48 | 164,50 | 160 | 140 |
+| Total | € | 459,12 |  | 456,26 | 456,04 | 435 | 380 |
 <!-- /tableau -->
-
-Gestionnaire de catégorie A Gestionnaire de catégorie B Gestionnaire de catégorie C Total
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
@@ -7441,13 +7439,13 @@ Des d’indicateurs simples et facilement mesurables, au nombre de trois, permet
 <!-- tableau id=p170-t285 pages=170 -->
 Indicateur n° 1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mois | 19 |  | 65 | 73 | 39 | 10 |
-| % | 126,67 |  | 16,17 | 15,60 | 5,28 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépassement de la durée en valeur absolue | Mois | 19 |  | 65 | 73 | 39 | 10 |
+| Dépassement de la durée en pourcentage | % | 126,67 |  | 16,17 | 15,60 | 5,28 | 5 |
 <!-- /tableau -->
 
-Dépassement de la durée en valeur absolue Dépassement de la durée en pourcentage Précisions méthodologiques :
+Précisions méthodologiques :
 
 La référence aux délais retenue est celle qui figure dans la fiche d’opération et les marchés, le point de départ étant la date de validation du programme, hormis pour les opérations initiées par la Délégation générale du programme pluriannuel d'équipement (DGPPE) reprises par l'Agence de maîtrise d'ouvrage des travaux du ministère de la justice (AMOTMJ) et livrées en 2003, 2004 et 2005 pour lesquelles le point de départ en termes de délai et de coût est la date de signature de la convention de mandat.
 
@@ -7464,15 +7462,15 @@ Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) pour un mont
 <!-- tableau id=p170-t617 pages=170 -->
 Indicateur n° 2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 4 143 |  | 1 699 | 3 126 | 1 762 | 1 700 |
-| € | n.s. |  | 1 521 | 1 156 | n.s. | 1 100 |
-| € | n.s. |  | 2 333 | 2 290 | 2 532 | 2 200 |
-| € | n.s. |  | n.s. | n.s. | n.s. | 1 500 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût du m2 construit judiciaire | € | 4 143 |  | 1 699 | 3 126 | 1 762 | 1 700 |
+| Coût du m2 rénové judiciaire | € | n.s. |  | 1 521 | 1 156 | n.s. | 1 100 |
+| Coût du m2 construit pénitentiaire | € | n.s. |  | 2 333 | 2 290 | 2 532 | 2 200 |
+| Coût du m2 rénové pénitentiaire | € | n.s. |  | n.s. | n.s. | n.s. | 1 500 |
 <!-- /tableau -->
 
-Coût du m2 construit judiciaire Coût du m2 rénové judiciaire Coût du m2 construit pénitentiaire Coût du m2 rénové pénitentiaire Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### n.s. = non significatif
 
@@ -7501,13 +7499,13 @@ Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) représentan
 <!-- tableau id=p171-t325 pages=171 -->
 Indicateur n° 3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 900 000 |  | 10 860 000 | 12 332 396 | 19 502 207 | 10 000 000 |
-| % | 45 |  | 4,13 | 8,21 | 12,46 | 8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Opérations maîtrise d’ouvrage publique (MOP) en valeur absolue | € | 900 000 |  | 10 860 000 | 12 332 396 | 19 502 207 | 10 000 000 |
+| Opérations maîtrise d’ouvrage publique (MOP) en pourcentage | % | 45 |  | 4,13 | 8,21 | 12,46 | 8 |
 <!-- /tableau -->
 
-Opérations maîtrise d’ouvrage publique (MOP) en valeur absolue Opérations maîtrise d’ouvrage publique (MOP) en pourcentage Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Sous-direction de l’action immobilière et de la logistique de la direction de l’administration générale et de l’équipement.
 

@@ -10039,45 +10039,15 @@ La stratégie nationale de recherche et d’innovation fixe un cadre de référe
 <!-- tableau id=p271-t233 pages=271 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 210 | 240,04 | n.s. | 244,006 | n.s. |
-| M€ | 106,4 | 97,95 | n.s. | 110,934 | n.s. |
-| M€ | 287,8 | 317,56 | n.s. | 348,05 | n.s. |
-| M€ | 2 486,8 | 2 619,924 | n.s. | 2 670,84 | n.s. |
-| % | 109,9 | 106,43 | 115 | 101,98 | 103 |
-| % | 11,4 | 11,51 | 11 | 11,76 | 11,8 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Financement de l’ANR (A) | M€ | 210 | 240,04 | n.s. | 244,006 | n.s. | n.s. |
+| Financement européen du PCRD (B) | M€ | 106,4 | 97,95 | n.s. | 110,934 | n.s. | n.s. |
+| Dotation de base de fonctionnement des laboratoires sur SCSP (C) | M€ | 287,8 | 317,56 | n.s. | 348,05 | n.s. | n.s. |
+| Rémunérations des personnels de recherche financées en tout ou partie sur SCSP (D) | M€ | 2 486,8 | 2 619,924 | n.s. | 2 670,84 | n.s. | n.s. |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C | % | 109,9 | 106,43 | 115 | 101,98 | 103 | ≥ 110 |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D) | % | 11,4 | 11,51 | 11 | 11,76 | 11,8 | ≥ 12 |
 <!-- /tableau -->
-
-2013 Cible
-
-Financement de l’ANR (A) n.s.
-
-Financement européen du PCRD (B) n.s.
-
-Dotation de base de fonctionnement des
-
-n.s.
-
-laboratoires sur SCSP (C)
-
-Rémunérations des personnels de
-
-n.s.
-
-recherche financées en tout ou partie sur SCSP (D)
-
-Rapport entre le financement sur projets et
-
-≥ 110
-
-le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C
-
-Rapport entre le financement sur projets et
-
-≥ 12
-
-le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D)
 
 Précisions méthodologiques
 
@@ -15345,32 +15315,12 @@ Un programme spatial complet doit associer nos partenaires européens, en partic
 <!-- tableau id=p438-t148 pages=438 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 77 |  | 78 | 83 |
-| % |  | 25 |  | 25 | 26 |
-| % |  | 91 |  | 92 | 93 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion du budget du CNES consacré à des programmes en coopération européenne | % |  | 77 |  | 78 | 83 | ≥ 80 |
+| Part du CNES dans le financement de ces programmes en coopération | % |  | 25 |  | 25 | 26 | 26 |
+| Part, en budget, des programmes spatiaux européens auxquels la France contribue | % |  | 91 |  | 92 | 93 | ≥ 90 |
 <!-- /tableau -->
-
-2013 Cible
-
-Proportion du budget du CNES consacré à
-
-≥ 80
-
-des programmes en coopération européenne
-
-Part du CNES dans le financement de ces
-
-26
-
-programmes en coopération
-
-Part, en budget, des programmes spatiaux
-
-≥ 90
-
-européens auxquels la France contribue
 
 Précisions méthodologiques
 
@@ -16745,53 +16695,15 @@ Sources des données : les programmes de recherche concernés relèvent du MEEDD
 <!-- entete-page: 488 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p488-t113 pages=488 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 49 | 50 | 50 | 47 | 39 |
-| % | 51 | 46 |  | 46 | 33 |
-| % | 23 | 23 | 26 | 14 | 13 |
-| % | 73 | 82 | 64 | 83 | 84 |
-| % | 43,6 | 40,3 |  | 43,2 | 51,6 |
-| % | 13 / 14,1 | 23 / 9,7 |  | 23 / 8,8 | 34 / 9,8 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des industriels et des partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA). | % | 49 | 50 | 50 | 47 | 39 | 33 |
+| Taux de participation des industriels et des partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire | % | 51 | 46 |  | 46 | 33 | 25 |
+| Taux de participation des industriels et des partenaires au financement des systèmes industriels nucléaires du futur (CEA) | % | 23 | 23 | 26 | 14 | 13 | 12 |
+| Taux de participation des industriels et des partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA) | % | 73 | 82 | 64 | 83 | 84 | 84 |
+| Taux de participation des industriels au financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP) | % | 43,6 | 40,3 |  | 43,2 | 51,6 | 54,3 |
+| Taux de participation des industriels au financement des recherches sur les nouvelles technologies de l’énergie (CEA, IFP) | % | 13 / 14,1 | 23 / 9,7 |  | 23 / 8,8 | 34 / 9,8 | 25 / 9,8 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de participation des industriels et des
-
-33
-
-partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA).
-
-Taux de participation des industriels et des
-
-25
-
-partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire
-
-Taux de participation des industriels et des
-
-12
-
-partenaires au financement des systèmes industriels nucléaires du futur (CEA)
-
-Taux de participation des industriels et des
-
-84
-
-partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA)
-
-Taux de participation des industriels au
-
-54,3
-
-financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP)
-
-Taux de participation des industriels au
-
-25 / 9,8
-
-financement des recherches sur les nouvelles technologies de l’énergie (CEA, IFP)
 
 Précisions méthodologiques
 
@@ -16832,39 +16744,13 @@ Choix de l’objectif : Le développement de nouvelles énergies et l'améliorat
 <!-- tableau id=p490-t160 pages=490 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 84 | 142 | 95 | 155 | 170 |
-| Nombre | 94 | 98 | 85-90 | 85-90 | 90-95 |
-| M€ | 0,6 | 1,3 |  | 0,9 | 2,5 |
-| M€ | 14,7 | 10,95 |  | 11,2 | 12,3 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de brevets CEA déposés dans l’année dans le domaine des NTE | Nombre | 84 | 142 | 95 | 155 | 170 | 190 |
+| Nombre de brevets IFP déposés dans l’année dans le domaine des NTE | Nombre | 94 | 98 | 85-90 | 85-90 | 90-95 | 95-100 |
+| Ressources propres tirées de la valorisation de la recherche dans le domaine des NTE par le CEA | M€ | 0,6 | 1,3 |  | 0,9 | 2,5 | ND |
+| Ressources propres tirées de la valorisation de la recherche dans le domaine des NTE par l’IFP | M€ | 14,7 | 10,95 |  | 11,2 | 12,3 | ND |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre de brevets CEA déposés dans
-
-190
-
-l’année dans le domaine des NTE
-
-Nombre de brevets IFP déposés dans
-
-95-100
-
-l’année dans le domaine des NTE
-
-Ressources propres tirées de la
-
-ND
-
-valorisation de la recherche dans le domaine des NTE par le CEA
-
-Ressources propres tirées de la
-
-ND
-
-valorisation de la recherche dans le domaine des NTE par l’IFP
 
 Précisions méthodologiques
 

@@ -2124,73 +2124,31 @@ indicateur de la mission
 <!-- entete-page: 100 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 <!-- tableau id=p100-t113 pages=100 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | n.d. | 57 | augmentation | 69 | 70-80 |
-|  | n.d. | 67 | augmentation | 83 | 80-90 |
-|  | n.d. | 59 | augmentation | 61 | 60-70 |
-|  | n.d. | 19 | augmentation | 18 | >20 |
-| veille |  |  |  |  |  |
-|  | 23 | 20 | augmentation | 28 | 28 |
-|  | 13 | 14 | augmentation | 16 | 17 |
-|  | 23 | 27 | augmentation | 21 | 23 |
-| veille |  |  |  |  |  |
-|  | 4,1 | 4 | augmentation | 4 | 4,5 |
-|  | 0,9 | n.d | augmentation | n.d | 1,5 |
-| / 7 derniers jours |  |  |  |  |  |
-|  | 51 | 50 | augmentation | 58 | 59 |
-|  | 62 |  | augmentation |  |  |
-|  | 49 | 58 | augmentation | 57 | 58 |
-| / 30 derniers jours | 12,4 | 12,3 | augmentation | 11,9 | 12 |
-| / 7 derniers jours | n.d | 13,2 |  | 16,2 | augmentation |
-| / 7 derniers jours | n.d | 0,6 |  | 0,8 | stabilité |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| - Maroc |  | n.d. | 57 | augmentation | 69 | 70-80 | 70-80 |
+| - Algérie |  | n.d. | 67 | augmentation | 83 | 80-90 | 80-90 |
+| - Tunisie |  | n.d. | 59 | augmentation | 61 | 60-70 | 60-70 |
+| - Egypte |  | n.d. | 19 | augmentation | 18 | >20 | >20 |
+| RFI |  |  |  |  |  |  |  |
+| a) Afrique francophone (IMMAR / TNS Sofres) | veille |  |  |  |  |  |  |
+| - Abidjan (Côte d’Ivoire) |  | 23 | 20 | augmentation | 28 | 28 | 28 |
+| - Dakar (Sénégal) |  | 13 | 14 | augmentation | 16 | 17 | 17 |
+| - Kinshasa (RDC) |  | 23 | 27 | augmentation | 21 | 23 | 23 |
+| b) Proche-Orient (Ipsos-Stat) | veille |  |  |  |  |  |  |
+| - Liban |  | 4,1 | 4 | augmentation | 4 | 4,5 | 4,5 |
+| - Arabie Saoudite |  | 0,9 | n.d | augmentation | n.d | 1,5 | 1,5 |
+| TV5 Monde |  |  |  |  |  |  |  |
+| a) Afrique francophone (TNS Sofres) | / 7 derniers jours |  |  |  |  |  |  |
+| - Abidjan (Côte d’Ivoire) |  | 51 | 50 | augmentation | 58 | 59 | 59 |
+| - Dakar (Sénégal) |  | 62 |  | augmentation |  |  | augmentation |
+| - Kinshasa (RDC) |  | 49 | 58 | augmentation | 57 | 58 | 58 |
+| b) Europe (EMS) | / 30 derniers jours | 12,4 | 12,3 | augmentation | 11,9 | 12 | 12 |
+| c) Maghreb, Moyen-Orient |  |  |  |  |  |  |  |
+| - Algérie (IMMAR) | / 7 derniers jours | n.d | 13,2 |  | 16,2 | augmentation | augmentation |
+| d) Asie |  |  |  |  |  |  |  |
+| - Inde (Tam India) | / 7 derniers jours | n.d | 0,6 |  | 0,8 | stabilité | stabilité |
 <!-- /tableau -->
-
-2010 Cible
-
-- Maroc 70-80
-
-- Algérie 80-90
-
-- Tunisie 60-70
-
-- Egypte >20
-
-RFI a) Afrique francophone (IMMAR / TNS
-
-Sofres)
-
-- Abidjan (Côte d’Ivoire) 28
-
-- Dakar (Sénégal) 17
-
-- Kinshasa (RDC) 23 b) Proche-Orient (Ipsos-Stat)
-
-- Liban 4,5
-
-- Arabie Saoudite 1,5
-
-TV5 Monde a) Afrique francophone (TNS Sofres)
-
-- Abidjan (Côte d’Ivoire) 59
-
-- Dakar (Sénégal) augmentation
-
-- Kinshasa (RDC) 58 b) Europe (EMS)
-
-12
-
-c) Maghreb, Moyen-Orient
-
-- Algérie (IMMAR)
-
-augmentation
-
-d) Asie
-
-- Inde (Tam India)
-
-stabilité
 
 Précisions méthodologiques
 

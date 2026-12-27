@@ -1098,53 +1098,15 @@ La lutte contre la pauvreté et la réduction des inégalités sont au centre de
 <!-- tableau id=p052-t289 pages=52 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 36,8 | 37* | 40 | 37 | 37 |
-| % | 28,5 | 27* | s.o. | 27 | 27 |
-| % | 50 | 55 | >60 | >60 | >60 |
-| % | 86 | 91 | 80 | >85 | >85 |
-| % | N.D. | N.D. | s.o. | >30 | >40 |
-| % | 9,34 | 8,62* | 11 | 9,82 | 8,83 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Part des engagements du FED sur les services sociaux et infrastructures | % | 36,8 | 37* | 40 | 37 | 37 | 37 |
+| 2. Part des engagements du FED dans les pays pauvres prioritaires | % | 28,5 | 27* | s.o. | 27 | 27 | 30 |
+| 3. Part des engagements de l’AFD concourant directement à l’atteinte des OMD en matière de lutte contre la pauvreté | % | 50 | 55 | >60 | >60 | >60 | >60 |
+| 4. Part des projets de l’AFD ayant fait l’objet d’un rapport d’achèvement de projets dans les 12 mois, bénéficiant d’une notation qualité au moins satisfaisante | % | 86 | 91 | 80 | >85 | >85 | >85 |
+| 5. Part des autorisations d’engagement de l’AFD en subventions et en prêts dans les Etats étrangers ayant un objectif genre | % | N.D. | N.D. | s.o. | >30 | >40 | >50 |
+| 6. Part de l’APD en santé dans l’APD totale française, hors annulation de dettes | % | 9,34 | 8,62* | 11 | 9,82 | 8,83 | 8,92 |
 <!-- /tableau -->
-
-2017 Cible
-
-\1. Part des engagements du FED sur les
-
-37
-
-services sociaux et infrastructures
-
-\2. Part des engagements du FED dans les
-
-30
-
-pays pauvres prioritaires
-
-\3. Part des engagements de l’AFD
-
->60
-
-concourant directement à l’atteinte des OMD en matière de lutte contre la pauvreté
-
-\4. Part des projets de l’AFD ayant fait
-
->85
-
-l’objet d’un rapport d’achèvement de projets dans les 12 mois, bénéficiant d’une notation qualité au moins satisfaisante
-
-\5. Part des autorisations d’engagement de
-
->50
-
-l’AFD en subventions et en prêts dans les Etats étrangers ayant un objectif genre
-
-\6. Part de l’APD en santé dans l’APD totale
-
-8,92
-
-française, hors annulation de dettes
 
 Précisions méthodologiques
 

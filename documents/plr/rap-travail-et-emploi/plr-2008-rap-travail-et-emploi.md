@@ -756,39 +756,13 @@ Commentaires techniques
 <!-- tableau id=p028-t212 pages=28 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,31 | 0,39 | 0,7 |  | 0,58 |
-| % | 1,07 | 1,24 | 1,5 |  | 1,48 |
-| Nombre |  | 35 | 70 |  | 45 |
-| Nombre |  | 23 | 50 |  | 23 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des demandeurs d’emploi indemnisés par le régime d’assurance chômage contrôlés | % | 0,31 | 0,39 | 0,7 |  | 0,58 | 1 |
+| Pourcentage de demandeurs d’emploi indemnisés par le régime de solidarité contrôlés | % | 1,07 | 1,24 | 1,5 |  | 1,48 | 1,8 |
+| Nombres de contrôles par agent pour le régime assurance chômage (moyenne mensuelle) | Nombre |  | 35 | 70 |  | 45 | 100 |
+| Nombres de contrôles par agent pour le régime de solidarité (moyenne mensuelle) | Nombre |  | 23 | 50 |  | 23 | 60 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Pourcentage des demandeurs d’emploi
-
-1
-
-indemnisés par le régime d’assurance chômage contrôlés
-
-Pourcentage de demandeurs d’emploi
-
-1,8
-
-indemnisés par le régime de solidarité contrôlés
-
-Nombres de contrôles par agent pour le
-
-100
-
-régime assurance chômage (moyenne mensuelle)
-
-Nombres de contrôles par agent pour le
-
-60
-
-régime de solidarité (moyenne mensuelle)
 
 Commentaires techniques
 

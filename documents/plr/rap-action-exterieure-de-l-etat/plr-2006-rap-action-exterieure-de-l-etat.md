@@ -684,12 +684,15 @@ INDICATEUR 2.1 : Principaux dossiers européens pour lesquels les intérêts fra
 
 La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour que se poursuive la construction européenne. L’Union Européenne doit retrouver un élan lui permettant de maintenir et renforcer sa cohésion interne et d’accroître son rôle sur la scène internationale. Elle doit aussi veiller à sa sécurité et organiser ses relations extérieures avec son nouveau voisinage. La France promeut de manière prioritaire l’Europe des projets et des résultats proche des citoyens de manière à favoriser leur adhésion au projet européen en redonnant à celui-ci un sens et une lisibilité. Elle se prépare à assurer la présidence de l’Union Européenne au second semestre 2008. Afin de mieux tenir compte des développements nouveaux de l’actualité européenne et de la dimension internationale de sa politique, les dossiers européens jugés majeurs ont été enrichis de 4 sous-indicateurs, passant ainsi de 8 à 12 dans le PAP 2007. Le débat sur l’avenir institutionnel de l’Union se poursuit pour savoir que décider au niveau de l’UE en ce qui concerne le traité instituant une constitution pour l’Europe, et un sous-indicateur sur l’avenir de l’Union a dès lors été ajouté. Les politiques communes continuent de se développer et il a été estimé que les relations de l’UE avec ses partenaires devaient faire l’objet de sous-indicateurs spécifiques : stabilisation de l’environnement immédiat de l’UE, relation de l’UE avec les États-Unis, relations de l’UE avec ses autres grands partenaires. Les Projets annuels de performance du programme 105 fournissent des bilans détaillés par sous-indicateur des réalisations passées. OBJECTIF n° 3 : Renforcer la sécurité internationale (du point de vue du citoyen)
 
+## INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France.
+
 <!-- tableau id=p026-t372 pages=26 -->
-|  |
-| --- |
-| INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France. |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 Nombre - 9 10 11 11 ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre | - | 9 | 10 | 11 | 11 |  |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 Le monde est aujourd’hui confronté à des menaces qui sont plus variées et moins prévisibles : terrorisme, prolifération des armes de destruction massive, conflits régionaux, déliquescence de certains États, criminalité organisée… Pour répondre à toutes ces menaces et ainsi contribuer au renforcement de la sécurité internationale, notre action s’appuie sur une large palette d’activités, tant au niveau national que régional (Union Européenne, Alliance Atlantique, OSCE, Conseil de l’Europe) et universel (ONU). Afin de tenir compte de l’actualité internationale et de l’action de la diplomatie française, les foyers de crise jugés les plus significatifs sont passés de 9 dans le PAP 2006 à 11 dans le PAP 2007. Ainsi un sous-indicateur sur le processus de Paix au Proche-Orient a complété celui sur la Syrie et le Liban. Un sous-indicateur sur le Haut Karabakh a également été créé, afin de souligner notre contribution à la relance des négociations entre l’Arménie et l’Azerbaïdjan. Les Projets annuels de performance du programme 105 fournissent des bilans détaillés par sous-indicateur des réalisations passées.
 
@@ -698,15 +701,23 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 
 ## OBJECTIF n° 4 : Promouvoir le multilatéralisme (du point de vue du citoyen)
 
-<!-- tableau id=p027-t126 pages=27 -->
-OBJECTIF n° 4 : Promouvoir le multilatéralisme (du point de vue du citoyen)
+## INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
 
-|  |
-| --- |
-| INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France. |
-| › Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 Nombre - 14 8 14 14 INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France. |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 Nombre - 6 6 6 6 ANALYSE DES RÉSULTATS |
+<!-- tableau id=p027-t126 pages=27 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre | - | 14 | 8 | 14 | 14 |  |
 <!-- /tableau -->
+
+## INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
+
+<!-- tableau id=p027-t318 pages=27 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre | - | 6 | 6 | 6 | 6 |  |
+<!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 Conformément à un engagement ancien et profond, la France souhaite contribuer activement à l’avènement d’un monde multipolaire, fondé sur le droit et la justice. Membre fondateur de l’Organisation des Nations Unies (ONU) et de toutes les organisations et agences qui forment la famille des Nations Unies, membre fondateur de l’Union Européenne et de toutes les organisations internationales européennes, notamment le Conseil de l’Europe et l’OSCE, membre fondateur de l’Alliance atlantique et de l’OCDE mais aussi du G7/G8, notre pays a toujours défendu l’idée que la vie internationale doit être organisée de telle sorte que tous les États mais aussi les organisations non-gouvernementales et la société civile puissent participer à l’édification d’un monde sûr, juste et prospère. Dans cette perspective, l’action diplomatique de la France vise notamment à participer activement à toute grande négociation internationale dans quelque domaine que ce soit (politique, économique ou technique) de l’activité internationale, mais aussi à contribuer, par ses propositions et son action diplomatique, à ce que les organisations internationales dont notre pays est membre sachent répondre aux défis de notre temps. Afin de compléter l’évaluation de la performance du programme 105, un sous-indicateur a été ajouté dans chacun des deux indicateurs de l’objectif. Le premier porte sur la lutte contre la prolifération des armes de destruction massive (biologiques, chimiques et nucléaires) et de leurs vecteurs (missiles) qu’il était essentiel de faire figurer, en complément du sous-indicateur sur la dissémination des armes classiques. Le deuxième traite de la réforme de l'OCDE. Il a été ajouté en raison de l’intérêt porté par la France à l’aboutissement de cette réforme comme aux réflexions sur un élargissement à d’autres membres. Les Projets annuels de performance du programme 105 fournissent des bilans détaillés par sous-indicateur des réalisations passées.
 
@@ -2446,23 +2457,13 @@ Commentaires techniques : Ce taux inclut les rémunérations des expatriés affe
 <!-- tableau id=p081-t154 pages=81 -->
 INDICATEUR 5.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| ratio (%) |  |  |  |  | 59,4 |
-| ratio (%) |  |  |  |  | ND |
-| Euros |  |  |  |  | ND |
-| Euros |  |  |  |  | ND |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention sur projets décaissés dans l’année | ratio (%) |  |  |  |  | 59,4 |  |
+| Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention + Montants des cofinancements obtenus sur projets décaissés dans l’année | ratio (%) |  |  |  |  | ND |  |
+| Dont cofinancements obtenus des collectivités locales françaises | Euros |  |  |  |  | ND |  |
+| Dont cofinancements obtenus des bailleurs multilatéraux | Euros |  |  |  |  | ND |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention sur projets décaissés dans l’année
-
-Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention + Montants des cofinancements obtenus sur projets décaissés dans l’année
-
-Dont cofinancements obtenus des collectivités locales françaises
-
-Dont cofinancements obtenus des bailleurs multilatéraux
 
 Commentaires techniques :
 
@@ -2486,32 +2487,18 @@ L’objectif 5 « Assurer un service culturel et de coopération efficient et de
 <!-- tableau id=p082-t211 pages=82 -->
 INDICATEUR 6.1 : Évolution du nombre et de la proportion d’enfants français, étrangers tiers et nationaux dans les établissements d’enseignement français à l’étranger.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Elèves | 70.449* | 71 763** |  | 72 149 | 75 435 |
-| % | 44,55 | 45,2 |  | 45,2 | 46,1 |
-| Elèves | 66 537 | 66 133 |  | 66 488 | 66 272 |
-| % | 42,07 | 41,6 |  | 41,6 | 40,5 |
-| Elèves | 21 146 | 21 050 |  | 21 163 | 21 838 |
-| % | 13,37 | 13,2 |  | 13,2 | 13,3 |
-| Elèves | 158.132 | 158 946 |  | 159 800 | 163 545 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’enfants français dans les établissements d’enseignement français à l’étranger | Elèves | 70.449* | 71 763** |  | 72 149 | 75 435 |  |
+| Part d’enfants français dans les établissements d’enseignement français à l’étranger | % | 44,55 | 45,2 |  | 45,2 | 46,1 |  |
+| Nombre d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | Elèves | 66 537 | 66 133 |  | 66 488 | 66 272 |  |
+| Part d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | % | 42,07 | 41,6 |  | 41,6 | 40,5 |  |
+| Nombre d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | Elèves | 21 146 | 21 050 |  | 21 163 | 21 838 |  |
+| Part d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | % | 13,37 | 13,2 |  | 13,2 | 13,3 |  |
+| Total | Elèves | 158.132 | 158 946 |  | 159 800 | 163 545 |  |
 <!-- /tableau -->
 
-Cible PAP 2006
-
-Nombre d’enfants français dans les établissements d’enseignement français à l’étranger
-
-Part d’enfants français dans les établissements d’enseignement français à l’étranger
-
-Nombre d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger
-
-Part d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger
-
-Nombre d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger
-
-Part d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger
-
-Total Sources des données : AEFE
+Sources des données : AEFE
 
 Nb : inscriptions au premier octobre de l’année n. * dont 16.446 boursiers, soit 23,3% des élèves français. ** dont 16.077 boursiers, soit 22,4% des élèves français. Commentaires techniques :
 

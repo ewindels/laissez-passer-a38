@@ -655,41 +655,17 @@ Source des données : avis publiés par la CPT ; cours de bourse.
 <!-- tableau id=p029-t154 pages=29 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,93 | - | << 1 | 0,7 | 0,7 |
-| % | 0,31 | - | << 1 | 0,7 | 0,7 |
-| % | 1,25 | 2,54 | << 1,8 | - | - |
-| % | 1,2 | 1,46 | << 1,8 | - | - |
-| % | 2,67 | 3,2 | << 3,5 | - | - |
-| % | 3,5 | 3,2 | << 3,5 | - | - |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre | % | 0,93 | - | << 1 | 0,7 | 0,7 | << 1 |
+| Taux pondéré par le produit des cessions | % | 0,31 | - | << 1 | 0,7 | 0,7 | << 1 |
+| Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels | % | 1,25 | 2,54 | << 1,8 | - | - | << 1,5 |
+| Taux pondéré par le produit des cessions | % | 1,2 | 1,46 | << 1,8 | - | - | << 1,5 |
+| Taux moyen des commissions versées lors des opérations de placement auprès des particuliers | % | 2,67 | 3,2 | << 3,5 | - | - | << 3,5 |
+| Taux pondéré par le produit des cessions | % | 3,5 | 3,2 | << 3,5 | - | - | << 3,5 |
 <!-- /tableau -->
 
-2008 Cible PAP 2007
-
-Taux moyen des commissions versées lors
-
-<< 1
-
-des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre
-
-Taux pondéré par le produit des cessions << 1
-
-Taux moyen des commissions versées lors
-
-<< 1,5
-
-des opérations de placement traditionnelles auprès d’investisseurs institutionnels
-
-Taux pondéré par le produit des cessions << 1,5
-
-Taux moyen des commissions versées lors
-
-<< 3,5
-
-des opérations de placement auprès des particuliers
-
-Taux pondéré par le produit des cessions << 3,5 Explications sur la construction de l’indicateur : Les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur. Pour chacun des trois types de placements, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Les opérations qui rentrent dans la construction de l’indicateur sont :
+Explications sur la construction de l’indicateur : Les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur. Pour chacun des trois types de placements, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Les opérations qui rentrent dans la construction de l’indicateur sont :
 
 - pour 2005 : la cession du solde de la participation dans la société Bull (mars), la cession secondaire de titres France Télécom (juin), l’ouverture du capital de Gaz de France (juillet) et celle d’EDF (novembre) ;
 

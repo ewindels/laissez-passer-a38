@@ -428,32 +428,12 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 <!-- tableau id=p019-t160 pages=19 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (7) | 41 | (8) 38 | 35 | 41 |
-| % | 7,56 | 10,85 | 10 | 10 | 10 |
-| % | 17,7 | 18 | 17 | 17 | 17 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de coopération européenne des études prospectives et stratégiques | % | (7) | 41 | (8) 38 | 35 | 41 | 42 |
+| Taux de coopération européenne des études opérationnelles et technico - opérationnelles | % | 7,56 | 10,85 | 10 | 10 | 10 | 10 |
+| Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 17,7 | 18 | 17 | 17 | 17 | 17 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de coopération européenne des
-
-42
-
-études prospectives et stratégiques
-
-Taux de coopération européenne des
-
-10
-
-études opérationnelles et technico - opérationnelles
-
-Taux de coopération européenne en
-
-17
-
-matière de recherche et de technologie (études amont et subventions aux organismes de recherche)
 
 Précisions méthodologiques
 
@@ -3716,131 +3696,37 @@ Les données chiffrées proviennent des directions des ressources humaines des a
 <!-- tableau id=p104-t341 pages=104 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 75 | 60,3 | 72 | 60 | 69 |
-| % | 81 | 72,3 | 85 | 63 | 70 |
-| % | 44 | 49,6 | 65 | 45 | 50 |
-| % | 78 | 59,3 | 70 | 60 | 70 |
-| % | 63 | 60,7 | 75 | 80 | 85 |
-| % | 91 | 76,5 | 95 | 60 | 60 |
-| % | 68 | 61 | 95 | 61 | 65 |
-| % | 52 | 47,7 | 95 | 47 | 50 |
-| % | 82 | 74,2 | 95 | 75 | 77 |
-| % | (70,7) | (67,8) 51 | 46 | 63 | 38 |
-| % | (54) | (56,1) 56 | 60 | 63 | 70 |
-| % | (74) | 50 | 52 | 53 | 58 |
-| % | (67,4) | (73,5) 55 | 60 | 46 | 53 |
-| % | (88,3) | (93,4) 69 | 70 | 66 | 76 |
-| % | (77,4) | (69,4) 42 | 49 | 51 | 57 |
-| % | (75,7) | (71) 45 | 50 | 48 | 46 |
-| % | (74) | (73) 63,3 | 49 | 50 | 50 |
-| % | (65) | (66) 60,2 | 49 | 48 | 48 |
-| % | (76) | (75) 69,7 | 51 | 51 | 51 |
-| % | (67) | (71) 50,3 | 35 | 39 | 41 |
-| % | 91,4 | 94,2 | 76 | 66 | 64 |
-| % | 97,4 | 100,6 | 77 | 69 | 63 |
-| % | 83,7 | 85,2 | 64 | 52 | 56 |
-| % | (94,2) | (93,6) | (95) | 45 | 45 |
-| % | 90,2 | 93,5 | 90 | 97 | 95 |
-| % | 73,3 | 82,2 | 80 | 70 | 72 |
-| % | 86,9 | 91,2 | 90 | 76 | 76 |
-| % | 86,1 | 87,7 | 88 | 72 | 77 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels terrestres de l’armée de terre | % | 75 | 60,3 | 72 | 60 | 69 | 72 |
+| Armée de terre Char Leclerc | % | 81 | 72,3 | 85 | 63 | 70 | 72 |
+| Armée de terre AMX 10 RCR | % | 44 | 49,6 | 65 | 45 | 50 | 60 |
+| Armée de terre VAB | % | 78 | 59,3 | 70 | 60 | 70 | 75 |
+| Armée de terre VBCI + AMX 10 P | % | 63 | 60,7 | 75 | 80 | 85 | 85 |
+| Armée de terre Pièces de 155 mm | % | 91 | 76,5 | 95 | 60 | 60 | 60 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | 68 | 61 | 95 | 61 | 65 | 70 |
+| Armée de terre Hélicoptères de manoeuvre | % | 52 | 47,7 | 95 | 47 | 50 | 60 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | 82 | 74,2 | 95 | 75 | 77 | 77 |
+| Marine nationale Porte avions | % | (70,7) | (67,8) 51 | 46 | 63 | 38 | 60 |
+| Marine nationale SNA | % | (54) | (56,1) 56 | 60 | 63 | 70 | 67 |
+| Synthèse autres bâtiments de la marine | % | (74) | 50 | 52 | 53 | 58 | 60 |
+| Marine nationale Composante frégates | % | (67,4) | (73,5) 55 | 60 | 46 | 53 | 55 |
+| Marine nationale Composante Guerre des mines | % | (88,3) | (93,4) 69 | 70 | 66 | 76 | 80 |
+| Marine nationale Bâtiments amphibie | % | (77,4) | (69,4) 42 | 49 | 51 | 57 | 58 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | (75,7) | (71) 45 | 50 | 48 | 46 | 41 |
+| Synthèse matériels aéronautiques de la marine | % | (74) | (73) 63,3 | 49 | 50 | 50 | 50 |
+| Marine nationale Aéronefs embarqués | % | (65) | (66) 60,2 | 49 | 48 | 48 | 48 |
+| Marine nationale Hélicoptères (service public et combat) | % | (76) | (75) 69,7 | 51 | 51 | 51 | 51 |
+| Marine nationale Patrouille maritime | % | (67) | (71) 50,3 | 35 | 39 | 41 | 39 |
+| Matériels aéronautiques de l’armée de l’air | % | 91,4 | 94,2 | 76 | 66 | 64 | 76 |
+| Armée de l’air Avions de combat | % | 97,4 | 100,6 | 77 | 69 | 63 | 77 |
+| Armée de l’air Avions de transport tactique | % | 83,7 | 85,2 | 64 | 52 | 56 | 64 |
+| Armée de l’air Avions de transport stratégique | % | (94,2) | (93,6) | (95) | 45 | 45 | 45 |
+| Armée de l’air Avions à usage gouvernemental | % | 90,2 | 93,5 | 90 | 97 | 95 | 95 |
+| Armée de l’air Avions spéciaux | % | 73,3 | 82,2 | 80 | 70 | 72 | 80 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 86,9 | 91,2 | 90 | 76 | 76 | 90 |
+| Armée de l’air Hélicoptères légers | % | 86,1 | 87,7 | 88 | 72 | 77 | 90 |
 <!-- /tableau -->
-
-2015 Cible
-
-Synthèse matériels terrestres de l’armée
-
-72
-
-de terre
-
-Armée de terre Char Leclerc 72
-
-Armée de terre AMX 10 RCR 60
-
-Armée de terre VAB 75
-
-Armée de terre VBCI + AMX 10 P 85
-
-Armée de terre Pièces de 155 mm 60
-
-Synthèse matériels aéronautiques de
-
-70
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 60
-
-Armée de terre Hélicoptères d’attaque ou
-
-77
-
-de reconnaissance
-
-Marine nationale Porte avions 60
-
-Marine nationale SNA 67
-
-Synthèse autres bâtiments de la marine 60
-
-Marine nationale Composante frégates 55
-
-Marine nationale Composante Guerre des
-
-80
-
-mines
-
-Marine nationale Bâtiments amphibie 58
-
-Marine nationale Bâtiments de
-
-41
-
-souveraineté et de présence
-
-Synthèse matériels aéronautiques de la
-
-50
-
-marine
-
-Marine nationale Aéronefs embarqués 48
-
-Marine nationale Hélicoptères (service
-
-51
-
-public et combat)
-
-Marine nationale Patrouille maritime 39
-
-Matériels aéronautiques de l’armée de l’air 76
-
-Armée de l’air Avions de combat 77
-
-Armée de l’air Avions de transport tactique 64
-
-Armée de l’air Avions de transport
-
-45
-
-stratégique
-
-Armée de l’air Avions à usage
-
-95
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 80
-
-Armée de l’air Hélicoptères de manoeuvre 90
-
-Armée de l’air Hélicoptères légers 90
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 105 -->
@@ -3976,48 +3862,14 @@ Indicateur PLF 2012 conservé au PLF 2013 Les cibles 2015 seront revues en fonct
 <!-- tableau id=p109-t148 pages=109 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - 10,25 | \+ 3,87 | NC | NC | NC |
-| M€ | 4 365 hors PRE | 4 534 | NC | NC | NC |
-| € | - | - |  | - | NC |
-| € | - | - |  | - | NC |
-| € | - | - | NC | NC | NC |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du coût de la fonction maintien en condition opérationnelle | % | - 10,25 | \+ 3,87 | NC | NC | NC | < indice de construction navale, aéronautique et ferroviaire |
+| Coût de la fonction maintien en condition opérationnelle | M€ | 4 365 hors PRE | 4 534 | NC | NC | NC | NC |
+| Coût moyen de la fonction MCO terrestre à l’heure de fonctionnement | € | - | - |  | - | NC | NC |
+| Coût moyen de la fonction MCO navale à l’heure de fonctionnement | € | - | - |  | - | NC | NC |
+| Coût moyen de la fonction MCO aéronautique à l’heure de fonctionnement | € | - | - | NC | NC | NC | NC |
 <!-- /tableau -->
-
-2015 Cible
-
-Évolution du coût de la fonction maintien
-
-< indice de construction
-
-en condition opérationnelle
-
-navale, aéronautique et ferroviaire
-
-Coût de la fonction maintien en condition
-
-NC
-
-opérationnelle
-
-Coût moyen de la fonction MCO terrestre à
-
-NC
-
-l’heure de fonctionnement
-
-Coût moyen de la fonction MCO navale à
-
-NC
-
-l’heure de fonctionnement
-
-Coût moyen de la fonction MCO
-
-NC
-
-aéronautique à l’heure de fonctionnement
 
 Précisions méthodologiques
 

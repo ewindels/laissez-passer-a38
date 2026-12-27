@@ -591,13 +591,13 @@ Un zoom spécifique est fait sur les ERP de 1ère catégorie. Le nombre total d�
 <!-- tableau id=p018-t586 pages=18 -->
 Indicateur n° 3 : Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 44 * |  | 44 * | 45 * | 48 * | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle | % |  |  |  |  |  |  |
+| Taux d’avis défavorables levés pour les ERP de 1ère catégorie | % | 44 * |  | 44 * | 45 * | 48 * | 50 |
 <!-- /tableau -->
 
-Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle Taux d’avis défavorables levés pour les ERP de 1ère catégorie Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données : Préfectures / SDAT.
 
@@ -624,13 +624,13 @@ L’objectif final doit être la levée de tous les avis défavorables. Or, l’
 <!-- tableau id=p019-t297 pages=19 -->
 Indicateur n° 4 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 36 |  | 47 * | 50 * | 53 * | 55 * |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI | % |  |  |  |  |  |  |
+| Taux d’exercices de sécurité civile réalisés depuis trois ans pour les installations SEVESO seuil haut | % | 36 |  | 47 * | 50 * | 53 * | 55 * |
 <!-- /tableau -->
 
-Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI Taux d’exercices de sécurité civile réalisés depuis trois ans pour les installations SEVESO seuil haut Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Préfectures / SDAT.
 
@@ -708,15 +708,15 @@ Cet indicateur sera intégré dans INFOPREF au cours de l’année 2005. Sans re
 <!-- tableau id=p020-t498 pages=20 -->
 Indicateur n° 2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 64 |  | 75 | 100 |
-| % |  |  | 78 |  | 85 | 100 |
-| % |  |  | 73 |  | 85 | 100 |
-| % |  |  | 89 |  | 95 | 100 * |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de préfectures de strate 1 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % |  |  | 64 |  | 75 | 100 |
+| Proportion de préfectures de strate 2 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % |  |  | 78 |  | 85 | 100 |
+| Proportion de préfectures de strate 3 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % |  |  | 73 |  | 85 | 100 |
+| Proportion de préfectures de strate 4 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % |  |  | 89 |  | 95 | 100 * |
 <!-- /tableau -->
 
-Proportion de préfectures de strate 1 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel Proportion de préfectures de strate 2 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel Proportion de préfectures de strate 3 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel Proportion de préfectures de strate 4 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Préfectures / SDAT.
 
@@ -1949,24 +1949,13 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- tableau id=p048-t361 pages=48 -->
 Indicateur n° 1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision › 0 (pas | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  | 3,33 | 3,36 |  | d’élection) |  |
-|  |  |  |  |  | 0 (pas |  |
-| € |  | 2,97 | 3,04 |  | d’élection) |  |
-|  |  |  |  |  | 0 (pas |  |
-| € |  | 3,03 | 2,26 |  | d’élection) |  |
-|  |  |  |  |  | 0 (pas |  |
-| € |  |  |  | 3,15 | d’élection) |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cantonales | € |  | 3,33 | 3,36 |  | 0 (pas d’élection) |  |
+| Régionales | € |  | 2,97 | 3,04 |  | 0 (pas d’élection) |  |
+| Européennes | € |  | 3,03 | 2,26 |  | 0 (pas d’élection) |  |
+| Référendum | € |  |  |  | 3,15 | 0 (pas d’élection) |  |
 <!-- /tableau -->
-
-Cantonales
-
-Régionales
-
-Européennes
-
-Référendum
 
 ###### Précisions méthodologiques :
 
@@ -2039,12 +2028,10 @@ Les réflexions seront menées dans trois directions : premièrement, le dévelo
 <!-- tableau id=p050-t307 pages=50 -->
 Indicateur n° 1 : Délai de traitement des comptes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mois | 10 | 11 |  |  | 9 | 7 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai séparant la date limite de remise des comptes (30 juin) et la date de transmission des documents à la direction des journaux officiels pour publication | mois | 10 | 11 |  |  | 9 | 7 |
 <!-- /tableau -->
-
-Délai séparant la date limite de remise des comptes (30 juin) et la date de transmission des documents à la direction des journaux officiels pour publication
 
 ###### Précisions méthodologiques :
 
@@ -3038,12 +3025,12 @@ La valeur moyenne de disponibilité calculée sur l’année 2003 est de 99,6 % 
 <!-- tableau id=p074-t536 pages=74 -->
 Indicateur n° 1 : Respect des échéances de livraison des études et des applications.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 60 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de respect des échéances de livraison | % |  |  |  |  | 60 | 80 |
 <!-- /tableau -->
 
-Taux de respect des échéances de livraison Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Numérateur : nombre d’échéances livrées dans l’année respectées à 10% près du délai contractuel
 
@@ -3054,12 +3041,10 @@ Taux de respect des échéances de livraison Précisions méthodologiques :
 <!-- tableau id=p074-t698 pages=74 -->
 Indicateur n° 2 : Disponibilité du réseau général de transport (RGT).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| heure et minute |  |  |  | 10 | 8 | 6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée moyenne d’indisponibilité par site | heure et minute |  |  |  | 10 | 8 | 6 |
 <!-- /tableau -->
-
-Durée moyenne d’indisponibilité par site
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
@@ -3224,13 +3209,11 @@ Source des données : Sous-direction des affaires immobilières.
 <!-- tableau id=p077-t507 pages=77 -->
 Indicateur n° 3 : Coût de la construction au m²
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 1 589 |  | 1 387 | 1 520 | 1 520 |  |
-| € | 1 932 |  | 2 772 | 2 300 | 2 000 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Police nationale | € | 1 589 |  | 1 387 | 1 520 | 1 520 |  |
+| Administration territoriale | € | 1 932 |  | 2 772 | 2 300 | 2 000 |  |
 <!-- /tableau -->
-
-Police nationale Administration territoriale
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->

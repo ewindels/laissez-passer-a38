@@ -3079,36 +3079,17 @@ Le dépassement de la cible s’explique par :
 <!-- tableau id=p094-t370 pages=94 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 27 087 | 24 213 | entre 25 386 et 24 873 | entre 23 507 et 23 032 | 23 030 |
-| Nombre | 4 102 | 3 651 | entre 3 731 et 3 617 | entre 3 506 et 3 399 | 3 537 |
-| Nombre | 36 828 | 33 203 | entre 34 483 | 32 124 et 31 | 31 539 |
-|  |  |  | et 33 438 | 475 |  |
-| % | -5,88 | -10,6 | entre -1 et -3 | entre -1 et -3 | -4,9 |
-| % | -6,16 | -11 | entre -2 et -5 | entre -2 et -5 | -3,1 |
-| % | -6,56 | -9,8 | entre -1 et -4 | entre -1 et -3 | -5 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’accidents | Nombre | 27 087 | 24 213 | entre 25 386 et 24 873 | entre 23 507 et 23 032 | 23 030 | - |
+| Nombre de tués | Nombre | 4 102 | 3 651 | entre 3 731 et 3 617 | entre 3 506 et 3 399 | 3 537 | - |
+| Nombre de blessés | Nombre | 36 828 | 33 203 | entre 34 483 et 33 438 | 32 124 et 31 475 | 31 539 | - |
+| Evolution du nombre d’accidents | % | -5,88 | -10,6 | entre -1 et -3 | entre -1 et -3 | -4,9 | En baisse |
+| Evolution du nombre de tués | % | -6,16 | -11 | entre -2 et -5 | entre -2 et -5 | -3,1 | En baisse |
+| Evolution du nombre de blessés | % | -6,56 | -9,8 | entre -1 et -4 | entre -1 et -3 | -5 | En baisse |
 <!-- /tableau -->
 
-2008 Cible PAP 2007
-
-Nombre d’accidents
-
--
-
-Nombre de tués
-
--
-
-Nombre de blessés
-
--
-
-Evolution du nombre d’accidents En baisse
-
-Evolution du nombre de tués En baisse
-
-Evolution du nombre de blessés En baisse Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les bulletins d’analyse des accidents de la circulation (BAAC) sont collectés et intégrés dans la Base départementale de la Sécurité routière (BDSR). Les données sont nationales (métropole et outre-mer). INFOCENTRE - document d’entreprise R006 - nombre d’accidents/tués/blessés (le document R006 donne le lieu de l’accident et le R005 donne l’unité qui constate l’accident : ces deux documents sont alimentés par les BAAC). Le nombre de tués est comptabilisé à 30 jours. Depuis le 1er janvier 2006, les statistiques ATB prennent en compte les DOM. ANALYSE DES RÉSULTATS
+Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008. Les bulletins d’analyse des accidents de la circulation (BAAC) sont collectés et intégrés dans la Base départementale de la Sécurité routière (BDSR). Les données sont nationales (métropole et outre-mer). INFOCENTRE - document d’entreprise R006 - nombre d’accidents/tués/blessés (le document R006 donne le lieu de l’accident et le R005 donne l’unité qui constate l’accident : ces deux documents sont alimentés par les BAAC). Le nombre de tués est comptabilisé à 30 jours. Depuis le 1er janvier 2006, les statistiques ATB prennent en compte les DOM. ANALYSE DES RÉSULTATS
 
 La lutte contre l’insécurité routière est une priorité gouvernementale qui mobilise l’ensemble des unités de gendarmerie départementale et répond à l’objectif de réduire le nombre d’accidents, de personnes tuées et de personnes blessées. L’indicateur traduit l’évolution de l’insécurité routière constatée par la gendarmerie. Il permet de connaître le nombre de vies épargnées d’une année sur l’autre. Il reflète également la vigueur et la pertinence de l'action menée par la gendarmerie en liaison avec ses partenaires, aussi bien dans le domaine de la prévention que dans le domaine répressif. Avec les autres acteurs, institutionnels ou associatifs, de la lutte contre l'insécurité routière, la gendarmerie s'engage en effet dans des actions éducatives, de communication, ou relatives à l'ingénierie des routes et des véhicules. Cet objectif et cet indicateur sont stratégiques au sein du DPT "sécurité routière". Parmi les nombreux acteurs engagés dans la lutte contre l'insécurité routière, la gendarmerie nationale a participé très activement à l'amélioration des résultats en 2007. Malgré les inquiétudes suscitées par un début d’année difficile, l’année se conclut par un bilan favorable : + 110 vies épargnées en zone gendarmerie (95% du territoire) ; il s’agit de la sixième année de baisse consécutive du nombre de tués sur les routes. Les unités de gendarmerie ont consacré plus de 15% de leur activité missionnelle à la sécurité routière. Après un niveau d'engagement en début d'année identique à celui de 2006, les unités ont augmenté, au cours du second semestre 2007, le temps dédié à la lutte contre l'insécurité routière et obtenu des résultats significatifs :
 

@@ -4859,25 +4859,11 @@ Les comptes financiers des institutions considérées étant arrêtés au deuxi�
 <!-- tableau id=p142-t218 pages=142 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 37 | 36 | 39 | > 36 | > 36 |
-| % | 18 | 15 | > 17 | > 17 | > 17 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : part de la masse salariale artistique dans la masse salariale totale | % | 37 | 36 | 39 | > 36 | > 36 | > 36 |
+| Arts plastiques : part des crédits d’acquisition et de commandes versés directement à des artistes dans les budgets des structures | % | 18 | 15 | > 17 | > 17 | > 17 | > 17 |
 <!-- /tableau -->
-
-2013 Cible
-
-Spectacle vivant : part de la masse
-
-\> 36
-
-salariale artistique dans la masse salariale totale
-
-Arts plastiques : part des crédits
-
-\> 17
-
-d’acquisition et de commandes versés directement à des artistes dans les budgets des structures
 
 Précisions méthodologiques
 

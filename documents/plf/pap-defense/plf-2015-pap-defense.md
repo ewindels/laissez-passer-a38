@@ -439,25 +439,11 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 <!-- tableau id=p019-t463 pages=19 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,7 | 11,18 | 10 | 10 | 10 |
-| % | 15,8 | 15,2 | 15 | 15,6 | 15 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de coopération européenne des études opérationnelles et technico - opérationnelles | % | 10,7 | 11,18 | 10 | 10 | 10 | 10 |
+| Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 15,8 | 15,2 | 15 | 15,6 | 15 | 15 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de coopération européenne des
-
-10
-
-études opérationnelles et technico - opérationnelles
-
-Taux de coopération européenne en
-
-15
-
-matière de recherche et de technologie (études amont et subventions aux organismes de recherche)
 
 Précisions méthodologiques
 
@@ -2547,42 +2533,16 @@ La fonction stratégique de protection est la première des cinq fonctions de no
 <!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p082-t113 pages=82 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (84,5) | (93) | (100) | 100 | 100 |
-| % | (100) | (100) | (100) | 97 | 95 |
-| % | (99,8) | (99,9) | (100) | 99,95 | 99,94 |
-| % | (75/83) | (75/85) | (75/100) | 75/83 | 75/83 |
-| % | (100) | (100) | (100) | 100 | 100 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Niveau de réalisation des contrats pour le SSA | % | (84,5) | (93) | (100) | 100 | 100 | 100 |
+| Niveau de réalisation des contrats pour le SEA | % | (100) | (100) | (100) | 97 | 95 | 91 |
+| Niveau de réalisation des contrats pour la DIRISI | % | (99,8) | (99,9) | (100) | 99,95 | 99,94 | 99,92 |
+| Niveau de réalisation de la couverture des zones de surveillance | % | (75/83) | (75/85) | (75/100) | 75/83 | 75/83 | 75/85 |
+| Niveau de réalisation des interceptions | % | (100) | (100) | (100) | 100 | 100 | 100 |
 <!-- /tableau -->
 
-2017 Cible
-
-Niveau de réalisation des contrats pour le
-
-100
-
-SSA
-
-Niveau de réalisation des contrats pour le
-
-91
-
-SEA
-
-Niveau de réalisation des contrats pour la
-
-99,92
-
-DIRISI
-
-Niveau de réalisation de la couverture des
-
-75/85
-
-zones de surveillance
-
-Niveau de réalisation des interceptions 100 Précisions méthodologiques
+Précisions méthodologiques
 
 Ces sous-indicateurs traduisent la performance des armées, directions et services pour faire face, seuls ou dans un cadre interministériel, aux exigences de sécurité des Français. Ils permettent à la fois de mesurer le respect du contrat opérationnel mais aussi le degré d’implication des armées et leur efficacité dans une mission s’inscrivant dans un cadre interministériel.
 
@@ -2707,31 +2667,15 @@ Marine : l’indisponibilité des moyens mutualisés limite d’autant la tenue 
 <!-- tableau id=p085-t485 pages=85 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (100) | (100) | (100) | 100 | 100 |
-| % | (59/63/30/48) | (42/78/17/48) | (100/100) | 73 | 73 |
-| % | (79/55/66/49) | (65/54/62/73) | (100/100/100/ 100) | 90 | 95 |
-| % | (100) | (100) | (100) | 100 | 100 |
-| % | (100) | (100) | (100) | 84 | 81 |
-| % | (97,8) | (98,8) | (100) | 99,98 | 99,97 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Terre | % | (100) | (100) | (100) | 100 | 100 | 100 |
+| Marine | % | (59/63/30/48) | (42/78/17/48) | (100/100) | 73 | 73 | 80 |
+| Armée de l’air | % | (79/55/66/49) | (65/54/62/73) | (100/100/100/ 100) | 90 | 95 | 95 |
+| SSA | % | (100) | (100) | (100) | 100 | 100 | 100 |
+| SEA | % | (100) | (100) | (100) | 84 | 81 | 77 |
+| DIRISI | % | (97,8) | (98,8) | (100) | 99,98 | 99,97 | 99,95 |
 <!-- /tableau -->
-
-2017 Cible
-
-Terre 100
-
-Marine 80
-
-Armée de l’air
-
-95
-
-SSA 100
-
-SEA 77
-
-DIRISI 99,95
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->

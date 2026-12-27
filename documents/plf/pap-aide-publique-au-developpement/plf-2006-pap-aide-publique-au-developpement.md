@@ -519,26 +519,24 @@ En ce qui concerne la cible sectorielle, l'objectif est de veiller à ce qu'au m
 <!-- tableau id=p018-t153 pages=18 -->
 Indicateur n° 1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 78,5 |  | 74,3 | 74,5 | 75 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des ressources affectées aux secteurs prioritaires pour la France | % | 78,5 |  | 74,3 | 74,5 | 75 | 80 |
 <!-- /tableau -->
-
-Part des ressources affectées aux secteurs prioritaires pour la France
 
 ###### Indicateur n° 2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t271 pages=18 -->
 Indicateur n° 2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 45,8 |  | 40,6 | 41,8 à 43,8 | 45 | 47 |
-| % | 46,8 |  | 46,1 | 47 à 49 | 50 | 50 |
-| % | 52,7 |  | 48,6 | 48,8 à 49,8 | 50 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Afrique subsaharienne | % | 45,8 |  | 40,6 | 41,8 à 43,8 | 45 | 47 |
+| PMA | % | 46,8 |  | 46,1 | 47 à 49 | 50 | 50 |
+| ZSP | % | 52,7 |  | 48,6 | 48,8 à 49,8 | 50 | 50 |
 <!-- /tableau -->
 
-Afrique subsaharienne PMA ZSP Précisions méthodologiques sur les indicateurs 1 et 2 :
+Précisions méthodologiques sur les indicateurs 1 et 2 :
 
 Sources des données : Rapports d'activité des banques multilatérales de développement (Banque mondiale, Banque interaméricaine de développement, Banque africaine de développement, Banque asiatique de développement). Seules les ressources à conditions préférentielles des banques multilatérales de développement (Association internationale de développement, Fonds des opérations spéciales, Fonds africain de développement, Fonds asiatique de développement) sont comptabilisées (en engagements nets). Pour l'évaluation de la concentration géographique des efforts, sont pris en compte en plus des institutions généralistes mentionnées ci-dessus le Fonds pour l'environnement mondial, le Fonds multilatéral du protocole de Montréal relatif aux substances qui appauvrissent la couche d'ozone et le Fonds international de développement agricole.
 
@@ -625,13 +623,13 @@ Montant des engagements totaux bruts de l'AFD sous forme de prêts vers les pays
 <!-- tableau id=p020-t159 pages=20 -->
 Indicateur n° 2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 64 |  | 64 | nd | 65 | 67 |
-| % | 75 |  | 79 | nd | 80 | 82 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFD | % | 64 |  | 64 | nd | 65 | 67 |
+| Banque mondiale | % | 75 |  | 79 | nd | 80 | 82 |
 <!-- /tableau -->
 
-AFD Banque mondiale Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Rapport du bureau de l'évaluation des opérations de la Banque mondiale (OED), Système d'Information Stratégique de l'AFD.
 
@@ -652,13 +650,13 @@ L'indicateur sera mis à jour annuellement dans le cas de la Banque mondiale et 
 <!-- tableau id=p020-t511 pages=20 -->
 Indicateur n° 3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND |  | 75 | ND | 75 | 80 |
-| % | 88 |  | 83 | ND | 85 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFD | % | ND |  | 75 | ND | 75 | 80 |
+| Banque mondiale | % | 88 |  | 83 | ND | 85 | 85 |
 <!-- /tableau -->
 
-AFD Banque mondiale Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Système d'Information Stratégique de l'AFD, rapport annuel de performance des projets (ARPP) de la Banque mondiale.
 
@@ -1986,14 +1984,14 @@ L’amélioration de l’accès à l’éducation de base joue un rôle essentie
 <!-- tableau id=p056-t309 pages=56 -->
 Indicateur n° 1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 50,6 |  |  |  |  |  |
-| % | 44,7 |  |  |  |  |  |
-| % | 68,7 |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Afrique sub-saharienne | % | 50,6 |  |  |  |  |  |
+| PMA | % | 44,7 |  |  |  |  |  |
+| ZSP | % | 68,7 |  |  |  |  |  |
 <!-- /tableau -->
 
-Afrique sub-saharienne PMA ZSP (indicateur figurant également dans le DPT)
+(indicateur figurant également dans le DPT)
 
 ###### Précisions méthodologiques :
 
@@ -2004,21 +2002,21 @@ Afrique sub-saharienne PMA ZSP (indicateur figurant également dans le DPT)
 <!-- tableau id=p056-t480 pages=56 -->
 Indicateur n° 2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 27,8 |  |  |  |  |  |
-| % | 18,4 |  |  |  |  |  |
-| % | 3,5 |  |  |  |  |  |
-| % | 1,1 |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Education (ensemble) | % | 27,8 |  |  |  |  |  |
+| Education (hors post secondaire) | % | 18,4 |  |  |  |  |  |
+| Santé/SIDA | % | 3,5 |  |  |  |  |  |
+| Eau et assainissement | % | 1,1 |  |  |  |  |  |
+| Agriculture et sécurité alimentaire | % |  |  |  |  |  |  |
+| Protection de l’environnement et biodiversité | % |  |  |  |  |  |  |
+| Infrastructures en Afrique subsaharienne | % |  |  |  |  |  |  |
+| Secteur productif | % |  |  |  |  |  |  |
+| Enseignement supérieur et recherche | % |  |  |  |  |  |  |
+| Gouvernance | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Education (ensemble) Education (hors post secondaire) Santé/SIDA Eau et assainissement Agriculture et sécurité alimentaire Protection de l’environnement et biodiversité Infrastructures en Afrique subsaharienne Secteur productif Enseignement supérieur et recherche Gouvernance (indicateur figurant également dans le DPT)
+(indicateur figurant également dans le DPT)
 
 ###### Précisions méthodologiques :
 
@@ -2041,17 +2039,17 @@ Aucune cible n’est arrêtée en termes d’allocation sectorielle.
 <!-- tableau id=p057-t138 pages=57 -->
 Indicateur n° 3 : Amélioration de l’accès à l’éducation de base
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 27 |  | 29 |  |  |  |
-| % | 21 |  | 27 |  |  |  |
-| % | 46 |  |  |  |  |  |
-| % | 41 |  | 52 |  |  |  |
-| % | 60 |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’élèves sortant du cycle primaire/population totale en âge de suivre un cycle primaire : | % |  |  |  |  |  |  |
+| Burkina-Faso | % | 27 |  | 29 |  |  |  |
+| Niger | % | 21 |  | 27 |  |  |  |
+| Mauritanie | % | 46 |  |  |  |  |  |
+| Guinée | % | 41 |  | 52 |  |  |  |
+| Cameroun | % | 60 |  |  |  |  |  |
 <!-- /tableau -->
 
-Nombre d’élèves sortant du cycle primaire/population totale en âge de suivre un cycle primaire : Burkina-Faso Niger Mauritanie Guinée Cameroun Précisions méthodologiques :
+Précisions méthodologiques :
 
 On retient initialement les pays cibles (bénéficiaires de l’initiative « Fast-Track (procédure accélérée) Éducation pour tous ») suivants : Burkina Faso, Niger, Mauritanie, Guinée, Cameroun.
 
@@ -2068,13 +2066,13 @@ Une bonne gouvernance, notamment dans le domaine financier, et un État de droit
 <!-- tableau id=p057-t524 pages=57 -->
 Indicateur n° 1 : Amélioration de la gouvernance de certains pays
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  | 2,9 |  |  |  |  |
-| % |  | 17,5 |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyenne annuelle pour certains pays de la note Banque Mondiale | % |  | 2,9 |  |  |  |  |
+| Crédits consacrés | % |  | 17,5 |  |  |  |  |
 <!-- /tableau -->
 
-Moyenne annuelle pour certains pays de la note Banque Mondiale Crédits consacrés La Banque Mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel (l’Agence internationale de développement – AID) en référence à un indicateur de performance – le CPIA qui comprend quatre composantes. L’indicateur de ce PAP repose sur l’indice « CPIA - gestion publique et institutions », qui prend en compte : a) droits de propriété et règles de gouvernance, b) qualité de la gestion budgétaire et financière ; c) efficience de l’utilisation des recettes ; d) qualité de l’administration publique ; e) transparence, « redevabilité »,  corruption dans le secteur public. L’indicateur donne la moyenne de la note reçue par certains pays. Deux données sont suivies :
+La Banque Mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel (l’Agence internationale de développement – AID) en référence à un indicateur de performance – le CPIA qui comprend quatre composantes. L’indicateur de ce PAP repose sur l’indice « CPIA - gestion publique et institutions », qui prend en compte : a) droits de propriété et règles de gouvernance, b) qualité de la gestion budgétaire et financière ; c) efficience de l’utilisation des recettes ; d) qualité de l’administration publique ; e) transparence, « redevabilité »,  corruption dans le secteur public. L’indicateur donne la moyenne de la note reçue par certains pays. Deux données sont suivies :
 
 1) la moyenne annuelle des indices « CPIA - gestion publique et institutions » des pays de la ZSP parmi les 30 premiers bénéficiaires de l’APD française figurant dans les deux derniers quintiles du classement annuel de la Banque Mondiale (pays à Document Cadre de Partenariat (DCP) dont composante « gouvernance ») – donnée attendue ;
 
@@ -2095,13 +2093,13 @@ Source des données : Banque mondiale et DGCID.
 <!-- tableau id=p058-t207 pages=58 -->
 Indicateur n° 2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 89 |  | 93 | 94 | 94 | 94 |
-| % | 90 |  | 93 | 94 | 94 | 94 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de projets avec des ONG | % | 89 |  | 93 | 94 | 94 | 94 |
+| Taux de projets avec des collectivités territoriales | % | 90 |  | 93 | 94 | 94 | 94 |
 <!-- /tableau -->
 
-Taux de projets avec des ONG Taux de projets avec des collectivités territoriales (indicateur figurant également dans le DPT)
+(indicateur figurant également dans le DPT)
 
 ###### Précisions méthodologiques :
 
@@ -2138,14 +2136,14 @@ Il s’agit de mesurer, d’une part, l’engagement des structures nationales (
 <!-- tableau id=p059-t170 pages=59 -->
 Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 110 |  |  |  |
-| Nombre |  |  | 210 800 | 215 000 |  | 218 000 |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sections scolaires bilingues | Nombre |  |  | 110 |  |  |  |
+| Elèves inscrits | Nombre |  |  | 210 800 | 215 000 |  | 218 000 |
+| Elèves réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Sections scolaires bilingues Elèves inscrits Elèves réinscrits (indicateur figurant également dans le DPT)
+(indicateur figurant également dans le DPT)
 
 ###### Précisions méthodologiques : voir précisions à l’indicateur n°3
 
@@ -2154,14 +2152,14 @@ Sections scolaires bilingues Elèves inscrits Elèves réinscrits (indicateur fi
 <!-- tableau id=p059-t330 pages=59 -->
 Indicateur n° 2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 15 |  |  |  |
-| Nombre |  |  | 1 862 | 1 900 |  | 2 200 |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Filières universitaires bilingues | Nombre |  |  | 15 |  |  |  |
+| Etudiants inscrits | Nombre |  |  | 1 862 | 1 900 |  | 2 200 |
+| Etudiants réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Filières universitaires bilingues Etudiants inscrits Etudiants réinscrits (indicateur figurant également dans le DPT)
+(indicateur figurant également dans le DPT)
 
 ###### Précisions méthodologiques : voir précisions à l’indicateur n°3
 
@@ -2170,14 +2168,14 @@ Filières universitaires bilingues Etudiants inscrits Etudiants réinscrits (ind
 <!-- tableau id=p059-t490 pages=59 -->
 Indicateur n° 3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 82 |  |  |  |
-| Nombre |  |  | 107 000 | 110 000 |  | 115 000 |
-| Nombre |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etablissements culturels | Nombre |  |  | 82 |  |  |  |
+| Inscrits aux sessions de cours de langues | Nombre |  |  | 107 000 | 110 000 |  | 115 000 |
+| Réinscrits | Nombre |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Etablissements culturels Inscrits aux sessions de cours de langues Réinscrits Précisions méthodologiques : sur les indicateurs n°1, n°2, et n°3
+Précisions méthodologiques : sur les indicateurs n°1, n°2, et n°3
 
 Le nombre de réinscriptions (sous-indicateurs en cours de construction) permet de mesurer le taux de satisfaction des utilisateurs (ou de leurs familles dans le cas des sections scolaires). Toutefois il y a des cours de langue dans les établissements culturels pour lesquels la non-réinscription peut correspondre au fait que l’objectif du demandeur est atteint – ex. vocabulaire de l’œnologie, négociations économiques, etc.
 
@@ -2208,13 +2206,11 @@ Source des données : Centre international d’études pédagogiques (CIEP), Cha
 <!-- tableau id=p060-t180 pages=60 -->
 Indicateur n° 5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 174 847 |  | 185 475 |  |  |  |
-| Nombre | 15 563 |  | 18 568 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ressortissants des pays en développement | Nombre | 174 847 |  | 185 475 |  |  |  |
+| Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique) | Nombre | 15 563 |  | 18 568 |  |  |  |
 <!-- /tableau -->
-
-Ressortissants des pays en développement Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique)
 
 ###### Renseigne la participation des futurs cadres des pays en développement (Indicateur DPT)
 
@@ -2289,17 +2285,17 @@ Ceci est indissociable du soutien donné par la France aux initiatives d’inté
 <!-- tableau id=p061-t507 pages=61 -->
 Indicateur n° 1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 38,9 |  |  |  |  |  |
-| % | 35,87 |  |  |  |  |  |
-| % | 42,6 |  |  |  |  |  |
-| % | 36,1 |  |  |  |  |  |
-| % | 41,6 |  |  |  |  |  |
-| % | 42,1 |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Aide européenne : Afrique subsaharienne | % | 38,9 |  |  |  |  |  |
+| Aide européenne : PMA | % | 35,87 |  |  |  |  |  |
+| Aide européenne : ZSP | % | 42,6 |  |  |  |  |  |
+| Aide multilatérale : Afrique subsaharienne | % | 36,1 |  |  |  |  |  |
+| Aide multilatérale : PMA | % | 41,6 |  |  |  |  |  |
+| Aide multilatérale : ZSP | % | 42,1 |  |  |  |  |  |
 <!-- /tableau -->
 
-Aide européenne : Afrique subsaharienne Aide européenne : PMA Aide européenne : ZSP Aide multilatérale : Afrique subsaharienne Aide multilatérale : PMA Aide multilatérale : ZSP Précisions méthodologiques :
+Précisions méthodologiques :
 
 Elaboré à partir des données fournies par les institutions concernées.
 

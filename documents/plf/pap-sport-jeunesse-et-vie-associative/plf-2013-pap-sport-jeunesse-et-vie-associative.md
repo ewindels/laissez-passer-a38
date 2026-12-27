@@ -444,32 +444,12 @@ Sur la base des réponses des 115 fédérations concernées par le recensement, 
 <!-- tableau id=p020-t554 pages=20 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 71,6 | 69,7 | 69 | 69 | 68 |
-| % | 14,9 | 15,6 | 16,5 | 16,3 | 16,8 |
-| % | 13,5 | 14,7 | 14,5 | 14,7 | 15,2 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des subventions du CNDS inférieures à 2 500 € | % | 71,6 | 69,7 | 69 | 69 | 68 | 66 |
+| Part des subventions du CNDS comprises entre 2 500 € et 5 000 € | % | 14,9 | 15,6 | 16,5 | 16,3 | 16,8 | 18 |
+| Part des subventions du CNDS supérieures à 5 000 € | % | 13,5 | 14,7 | 14,5 | 14,7 | 15,2 | 16 |
 <!-- /tableau -->
-
-2015 Cible
-
-Part des subventions du CNDS inférieures
-
-66
-
-à 2 500 €
-
-Part des subventions du CNDS comprises
-
-18
-
-entre 2 500 € et 5 000 €
-
-Part des subventions du CNDS
-
-16
-
-supérieures à 5 000 €
 
 Précisions méthodologiques
 
@@ -732,28 +712,12 @@ Le nombre de sportif(ive)s de haut niveau et de sportif(ive)s classé(e)s « esp
 <!-- tableau id=p029-t347 pages=29 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 607 | 634 | 710 | 638 | 640 |
-| € | 144 | 161 |  | 150 | 153 |
-| € | 463 | 473 |  | 488 | 487 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût moyen global des contrôles et des analyses anti-dopage | € | 607 | 634 | 710 | 638 | 640 | 666 |
+| dont coût moyen global des contrôles anti-dopage | € | 144 | 161 |  | 150 | 153 | 159 |
+| dont coût moyen global des analyses anti-dopage | € | 463 | 473 |  | 488 | 487 | 507 |
 <!-- /tableau -->
-
-2015 Cible
-
-Coût moyen global des contrôles et des
-
-666
-
-analyses anti-dopage dont coût moyen global des contrôles anti-
-
-159
-
-dopage dont coût moyen global des analyses anti-
-
-507
-
-dopage
 
 Précisions méthodologiques
 

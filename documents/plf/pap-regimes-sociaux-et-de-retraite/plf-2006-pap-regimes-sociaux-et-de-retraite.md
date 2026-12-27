@@ -437,14 +437,12 @@ En 2004, le montant de la subvention de l’Etat au financement du CFA, qui ne c
 <!-- tableau id=p016-t583 pages=16 -->
 Indicateur n° 1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 72 |  | 82 | 88 | 93 | 100 |
-| % | 97 |  | 99 | 99 | 100 |  |
-| % | 100 |  | 100 | 100 | - |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A l’échéance | % | 72 |  | 82 | 88 | 93 | 100 |
+| Dans le délai d’un mois suivant l’échéance | % | 97 |  | 99 | 99 | 100 |  |
+| Dans le délai de deux mois suivant l’échéance | % | 100 |  | 100 | 100 | - |  |
 <!-- /tableau -->
-
-A l’échéance Dans le délai d’un mois suivant l’échéance Dans le délai de deux mois suivant l’échéance
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
@@ -455,14 +453,12 @@ A l’échéance Dans le délai d’un mois suivant l’échéance Dans le déla
 <!-- tableau id=p017-t097 pages=17 -->
 Indicateur n° 2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 506 | 559 | 556 |  |
-|  |  |  | 1690 | 1890 | 1880 |  |
-| % |  |  | 30 | 29.5 | 29.5 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de jeunes conducteurs embauchés grâce au CFA (a) |  |  |  | 506 | 559 | 556 |  |
+| Recrutements totaux (b) |  |  |  | 1690 | 1890 | 1880 |  |
+| Ratio a/b | % |  |  | 30 | 29.5 | 29.5 |  |
 <!-- /tableau -->
-
-Nombre de jeunes conducteurs embauchés grâce au CFA (a) Recrutements totaux (b) Ratio a/b
 
 ###### Précisions méthodologiques :
 
@@ -485,14 +481,12 @@ Le montant de la subvention de l’Etat, qui s’est élevée en 2004 à 2,431 m
 <!-- tableau id=p017-t516 pages=17 -->
 Indicateur n° 1 : Dépenses de gestion pour 1 € de prestations servies.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 21,7 |  | 22,2 | 23,2 |  |  |
-| M€ | 4 484 |  | 4 545 | 4 639,1 |  |  |
-| % | 0,48 |  | 0,49 | 0,50 | 0,50 | 0,50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût de gestion (a) | M€ | 21,7 |  | 22,2 | 23,2 |  |  |
+| Volume des prestations servies (b) | M€ | 4 484 |  | 4 545 | 4 639,1 |  |  |
+| Ratio a/b | % | 0,48 |  | 0,49 | 0,50 | 0,50 | 0,50 |
 <!-- /tableau -->
-
-Coût de gestion (a) Volume des prestations servies (b) Ratio a/b
 
 ###### Précisions méthodologiques :
 
@@ -517,14 +511,12 @@ Indicateur n° 2 : Coût unitaire d’une primo liquidation de pensions retraite
 <!-- tableau id=p018-t185 pages=18 -->
 Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 87,8 |  | 93,8 | 95 | 95 | 95 |
-| % |  |  | 98 | 99 | 99 | 99 |
-| % |  |  | 99 | 99.5 | 99.5 | 99.5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au jour du paiement | % | 87,8 |  | 93,8 | 95 | 95 | 95 |
+| Dans le délai d’un mois suivant l’échéance | % |  |  | 98 | 99 | 99 | 99 |
+| Dans le délai de deux mois suivant l’échéance | % |  |  | 99 | 99.5 | 99.5 | 99.5 |
 <!-- /tableau -->
-
-Au jour du paiement Dans le délai d’un mois suivant l’échéance Dans le délai de deux mois suivant l’échéance
 
 ###### Indicateur n° 4 : Taux de récupération des "indus"
 
@@ -1031,13 +1023,11 @@ Enfin, la réponse aux situations de détresse, de fragilité et/ou d’urgence 
 <!-- tableau id=p032-t107 pages=32 -->
 Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 34,15 | 39,95 | 38,33 | 39 | 40 | 50 |
-| % | 53,97 | 55,6 | 53,61 | 54 | 55 | 70 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dans le délai d’un mois suivant l’échéance | % | 34,15 | 39,95 | 38,33 | 39 | 40 | 50 |
+| Dans le délai de deux mois suivant l’échéance | % | 53,97 | 55,6 | 53,61 | 54 | 55 | 70 |
 <!-- /tableau -->
-
-Dans le délai d’un mois suivant l’échéance Dans le délai de deux mois suivant l’échéance
 
 ###### Indicateur n° 2 : Délai moyen de traitement d’une feuille de soins " papier "
 
@@ -1100,25 +1090,23 @@ La mesure de l’efficacité du recouvrement (hors départements d’outre-mer) 
 <!-- tableau id=p033-t180 pages=33 -->
 Indicateur n° 1 : Taux de recouvrement « global ».
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 88 | 89 | 89 | 90 | 91 | 94 |
-| % | 89 | 90 | 91 | 92 | 93 | 96 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Echéance : 3 mois | % | 88 | 89 | 89 | 90 | 91 | 94 |
+| Echéance : 1 an | % | 89 | 90 | 91 | 92 | 93 | 96 |
 <!-- /tableau -->
-
-Echéance : 3 mois Echéance : 1 an
 
 ###### Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
 
 <!-- tableau id=p033-t279 pages=33 -->
 Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 88 | 89 | 89 | 90 | 91 | 94 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Echéance 3 mois | % | 88 | 89 | 89 | 90 | 91 | 94 |
 <!-- /tableau -->
 
-Echéance 3 mois Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : ENIM.
 
@@ -1161,14 +1149,14 @@ Indicateur n° 1 : Coût unitaire d’une primo liquidation de pension retraite.
 <!-- tableau id=p034-t185 pages=34 -->
 Indicateur n° 2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 310,47 | 309,49 | 312,87 | 319,92 | 316,63 | 325,65 |
-| M€ | 21,11 | 24,3 | 21,2 | 27,11 | 22 | 20 |
-|  | 0,068 | 0,078 | 0,068 | 0,08 | 0,07 | 0,061 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de prestations obligatoires (a) | M€ | 310,47 | 309,49 | 312,87 | 319,92 | 316,63 | 325,65 |
+| Coûts de soutien (b) | M€ | 21,11 | 24,3 | 21,2 | 27,11 | 22 | 20 |
+| Ratio (b/a) |  | 0,068 | 0,078 | 0,068 | 0,08 | 0,07 | 0,061 |
 <!-- /tableau -->
 
-Dépenses de prestations obligatoires (a) Coûts de soutien (b) Ratio (b/a) Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : ENIM.
 
@@ -1803,41 +1791,35 @@ Une préoccupation majeure des usagers, au moment de la liquidation de leurs dro
 <!-- tableau id=p050-t290 pages=50 -->
 Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33,4 | ND | 52,7 | ND | ND | ND |
-| % | 74,3 | 83 | 88,3 | 84 | 84 | 88 |
-| % | 87,5 | ND | 94,4 | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % au jour du paiement | % | 33,4 | ND | 52,7 | ND | ND | ND |
+| % à un mois | % | 74,3 | 83 | 88,3 | 84 | 84 | 88 |
+| % à deux mois | % | 87,5 | ND | 94,4 | ND | ND | ND |
 <!-- /tableau -->
-
-% au jour du paiement % à un mois % à deux mois
 
 ###### Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p050-t411 pages=50 -->
 Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 32,9 | ND | 64,1 | ND | ND | ND |
-| % | 88,1 | 92 | 94,3 | 92 | 92 | 95 |
-| % | 95,7 | ND | 98,3 | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % au jour du paiement | % | 32,9 | ND | 64,1 | ND | ND | ND |
+| % à un mois | % | 88,1 | 92 | 94,3 | 92 | 92 | 95 |
+| % à deux mois | % | 95,7 | ND | 98,3 | ND | ND | ND |
 <!-- /tableau -->
-
-% au jour du paiement % à un  mois % à deux mois
 
 ###### Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p050-t532 pages=50 -->
 Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 76,5 | 78 | 71,05 | 75 | 80 | 90 |
-| % | 91,35 | 92 | 84,21 | 90 | 95 | 98 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % à un mois | % | 76,5 | 78 | 71,05 | 75 | 80 | 90 |
+| % à deux mois | % | 91,35 | 92 | 84,21 | 90 | 95 | 98 |
 <!-- /tableau -->
-
-% à un mois % à deux mois
 
 ###### Précisions méthodologiques :
 
@@ -1872,13 +1854,13 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 <!-- tableau id=p051-t343 pages=51 -->
 Indicateur n° 1 : Taux de récupération des indus et trop versés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 51,37 | ND | 54,68 | 56 | 56 | 60 |
-| % | ND | ND | ND | 90 | 95 | 95 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Caisse des Mines | % | 51,37 | ND | 54,68 | 56 | 56 | 60 |
+| SEITA | % | ND | ND | ND | 90 | 95 | 95 |
 <!-- /tableau -->
 
-Caisse des Mines SEITA Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : les données seront issues des applications informatiques de la CDC pour la caisse des mines et fournies par l’APC s’agissant du régime SEITA. L’APC n’a commencé à se doter d’un outil de suivi qu’en 2005.
 
@@ -1897,13 +1879,11 @@ Par ailleurs, le régime des mines et celui de la SEITA ont délégué par conve
 <!-- tableau id=p051-t710 pages=51 -->
 Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | ND | ND | ND | ND | ND | ND |
-| € | ND | 288,76 | 288,76 | 295 | 300 | 325 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Caisse des Mines | € | ND | ND | ND | ND | ND | ND |
+| Régime SEITA | € | ND | 288,76 | 288,76 | 295 | 300 | 325 |
 <!-- /tableau -->
-
-Caisse des Mines Régime SEITA
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
@@ -1920,31 +1900,24 @@ Mode de calcul : montant des rémunérations versées à l’institution gestion
 <!-- tableau id=p052-t208 pages=52 -->
 Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | ND | 29,05 | 29,05 | 28,55 | 27,25 | 19,9 |
-| M€ | ND | 1 810 | 1 890,8 | 1 854,6 | 1 796 | 1 668,2 |
-| % | ND | 1,6 | 1,53 | 1,53 | 1,51 | 1,19 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rémunération de la caisse des dépôts pour la gestion | M€ | ND | 29,05 | 29,05 | 28,55 | 27,25 | 19,9 |
+| Masse des prestations servies | M€ | ND | 1 810 | 1 890,8 | 1 854,6 | 1 796 | 1 668,2 |
+| Ratio % | % | ND | 1,6 | 1,53 | 1,53 | 1,51 | 1,19 |
 <!-- /tableau -->
-
-Rémunération de la caisse des dépôts pour la gestion Masse des prestations servies Ratio %
 
 ###### Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p052-t329 pages=52 -->
 Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 319 000 | 286 000 | 289 000 | 286 000 | 280 000 | 250 000 |
-| € | 151 934 | 153 400 | 150 613 | 153 400 | 160 700 | 135 620 |
-|  | 000 | 000 | 000 | 000 | 000 | 000 |
-| % | 0,21 | 0,19 | 0,19 | 0,19 | 0,17 | 0,18 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rémunération de l’APC pour la gestion | € | 319 000 | 286 000 | 289 000 | 286 000 | 280 000 | 250 000 |
+| Masse des prestations services | € | 151 934 000 | 153 400 000 | 150 613 000 | 153 400 000 | 160 700 000 | 135 620 000 |
+| Ratio % | % | 0,21 | 0,19 | 0,19 | 0,19 | 0,17 | 0,18 |
 <!-- /tableau -->
-
-Rémunération de l’APC pour la gestion Masse des prestations services
-
-Ratio %
 
 ###### Précisions méthodologiques :
 

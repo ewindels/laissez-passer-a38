@@ -2491,39 +2491,13 @@ La formule de calcul de cet indicateur est la suivante :
 <!-- tableau id=p078-t349 pages=78 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 88 | 89 | 90 | 90 | 90 |
-| ratio | 4,6 | 5,3 | 4,8 | 4,8 | 5,32 |
-| Nbre de mois-homme | 172 | 408 | 230 | 400 | 1 171 |
-| Nbre de jours/homme | 1 026 | 1 378 | 1250 | 1 380 | 1 827 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 88 | 89 | 90 | 90 | 90 | 92 |
+| 2. Collectivités locales : effet de levier des financements DGM | ratio | 4,6 | 5,3 | 4,8 | 4,8 | 5,32 | 4,9 |
+| 3. Nombre de mois-experts placés sur financements internationaux | Nbre de mois-homme | 172 | 408 | 230 | 400 | 1 171 | 250 |
+| 4. Nombre de jours d’expertise et de formation effectués par CFI au service des opérateurs médias des pays du sud | Nbre de jours/homme | 1 026 | 1 378 | 1250 | 1 380 | 1 827 | 1350 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-\1. Taux de projets associant des ONG
-
-92
-
-françaises à des partenaires étrangers non gouvernementaux
-
-\2. Collectivités locales : effet de levier des
-
-4,9
-
-financements DGM
-
-\3. Nombre de mois-experts placés sur
-
-250
-
-financements internationaux
-
-\4. Nombre de jours d’expertise et de
-
-1350
-
-formation effectués par CFI au service des opérateurs médias des pays du sud
 
 Commentaires techniques
 

@@ -968,32 +968,12 @@ Cet indicateur n’est plus renseigné depuis l’édition du PAP 2011, afin que
 
 indicateur de la mission
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -6,34 | -1,03 | Non renseigné | -0,5 | -1,70 |
-| nombre | 1 600 173 | 1 583 688 | Non renseigné | 1 575 770 | 1 556 764 |
-| ‰ | 49,78 | 50,60 | Non renseigné | 50 | 49,60 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre de crimes et délits en matière d'atteintes aux biens constatés en zone police | % | -6,34 | -1,03 | Non renseigné | -0,5 | -1,70 | Non renseigné |
+| Nombre de crimes et délits en matière d'atteintes aux biens constatés en zone police | nombre | 1 600 173 | 1 583 688 | Non renseigné | 1 575 770 | 1 556 764 | Non renseigné |
+| Taux de délinquance en matière d'atteintes aux biens en zone police (pour 1000 habitants) | ‰ | 49,78 | 50,60 | Non renseigné | 50 | 49,60 | Non renseigné |
 <!-- /tableau -->
-
-2012 Cible PAP 2010
-
-Évolution du nombre de crimes et délits en
-
-Non renseigné
-
-matière d'atteintes aux biens constatés en zone police
-
-Nombre de crimes et délits en matière
-
-Non renseigné
-
-d'atteintes aux biens constatés en zone police
-
-Taux de délinquance en matière d'atteintes
-
-Non renseigné
-
-aux biens en zone police (pour 1000 habitants)
 
 Commentaires techniques
 
@@ -1034,25 +1014,11 @@ Les données concernent la métropole (hors outre-mer).
 Les atteintes volontaires à l’intégrité physique des personnes, regroupent 31 index de l’état 4001 : les violences physiques non crapuleuses, les violences physiques crapuleuses, les violences sexuelles et les menaces de violences. Évolution du nombre de crimes et délits en matière d'escroqueries et d'infractions économiques et financières constatés en zone police (du point de vue du citoyen)
 
 <!-- tableau id=p033-t481 pages=33 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 5,87 | -1,73 | Non renseigné | -2 | -2,56 |
-| nombre | 250 316 | 245 976 | Non renseigné | 241 056 | 239 678 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution du nombre de crimes et délits en matière d'escroqueries et d'infractions économiques et financières constatés en zone police | % | 5,87 | -1,73 | Non renseigné | -2 | -2,56 | Non renseigné |
+| Nombre de crimes et délits en matière d'escroqueries et d'infractions économiques et financières constatés en zone police | nombre | 250 316 | 245 976 | Non renseigné | 241 056 | 239 678 | Non renseigné |
 <!-- /tableau -->
-
-2012 Cible PAP 2010
-
-Evolution du nombre de crimes et délits en
-
-Non renseigné
-
-matière d'escroqueries et d'infractions économiques et financières constatés en zone police
-
-Nombre de crimes et délits en matière
-
-Non renseigné
-
-d'escroqueries et d'infractions économiques et financières constatés en zone police
 
 Commentaires techniques
 
@@ -3595,32 +3561,12 @@ Cet indicateur permet de mesurer l’évolution du niveau de la délinquance glo
 <!-- tableau id=p104-t616 pages=104 -->
 Indicateur de la mission
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -1,8 | \+0,1 | Non renseigné | -0,5 | -2,5 |
-| Nombre | 643 325 | 643 961 | Non renseigné | 640 741 | 627 696 |
-| Pour mille | 21,36 | 21,38 | Non renseigné | 21,28 | 20,70 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre de crimes et délits en matière d'atteintes aux biens constatés en zone gendarmerie | % | -1,8 | \+0,1 | Non renseigné | -0,5 | -2,5 | Non renseigné |
+| Nombre de crimes et délits en matière d'atteintes aux biens constatés en zone gendarmerie | Nombre | 643 325 | 643 961 | Non renseigné | 640 741 | 627 696 | Non renseigné |
+| Taux de délinquance en matière d'atteintes aux biens en zone gendarmerie (pour 1000 habitants) | Pour mille | 21,36 | 21,38 | Non renseigné | 21,28 | 20,70 | Non renseigné |
 <!-- /tableau -->
-
-2012 Cible PAP 2010
-
-Évolution du nombre de crimes et délits en
-
-Non renseigné
-
-matière d'atteintes aux biens constatés en zone gendarmerie
-
-Nombre de crimes et délits en matière
-
-Non renseigné
-
-d'atteintes aux biens constatés en zone gendarmerie
-
-Taux de délinquance en matière d'atteintes
-
-Non renseigné
-
-aux biens en zone gendarmerie (pour 1000 habitants)
 
 <!-- p. 105 -->
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 105 -->

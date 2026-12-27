@@ -1385,25 +1385,11 @@ Le sous-indicateur “ Délai de paiement par les comptables des dépenses du se
 <!-- tableau id=p058-t246 pages=58 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | * | * | 75 | 75 | 80 |
-| Jours | 5,9 | 6,2 | 7 | 7 | 6,8 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de visa à 15 jours par les comptables des dépenses de l’Etat (sous Chorus) | % | * | * | 75 | 75 | 80 | 85 |
+| Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application HELIOS) | Jours | 5,9 | 6,2 | 7 | 7 | 6,8 | 6,8 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de visa à 15 jours par les comptables
-
-85
-
-des dépenses de l’Etat (sous Chorus)
-
-Délai de paiement par les comptables des
-
-6,8
-
-dépenses du secteur local (collectivités sous l’application HELIOS)
 
 Précisions méthodologiques
 
@@ -1479,32 +1465,12 @@ L’État met en place une véritable politique immobilière, pilotée par Franc
 <!-- tableau id=p061-t148 pages=61 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | * | 21 | 21 | 65 |
-| % | - | - | \+1,2 | \+1,2 | \+1 |
-| % | 93,27 | 94,23 | 93,50 | 93,5 | 93,5 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de proposition à la signature des conventions d’utilisation de l’Etat | % | - | * | 21 | 21 | 65 | 100 |
+| Taux annuel d’augmentation du nombre d’immeubles contrôlés par l’Etat (dans Chorus) évalués sur place | % | - | - | \+1,2 | \+1,2 | \+1 | \+1 |
+| Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires | % | 93,27 | 94,23 | 93,50 | 93,5 | 93,5 | 93,5 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de proposition à la signature des
-
-100
-
-conventions d’utilisation de l’Etat
-
-Taux annuel d’augmentation du nombre
-
-+1
-
-d’immeubles contrôlés par l’Etat (dans Chorus) évalués sur place
-
-Taux de respect du délai d’un mois pour la
-
-93,5
-
-réponse aux demandes d’évaluations réglementaires
 
 Précisions méthodologiques
 
@@ -5723,32 +5689,12 @@ Compte tenu de la diversité de ces prestations et de l’hétérogénéité de 
 <!-- tableau id=p177-t382 pages=177 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 91 | 91 | 92 | 91 | 92 |
-| % | 87,5 | 90,6 | 89 | 91 | 91,5 |
-| % | 87,5 | 92,5 | 89 | 90 | 90 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction des commanditaires des missions de l’IGF (1) | % | 91 | 91 | 92 | 91 | 92 | 93 |
+| Taux de satisfaction des directions partenaires du CGEFI (2) | % | 87,5 | 90,6 | 89 | 91 | 91,5 | 92 |
+| Taux de satisfaction des structures clientes sur les consultations juridiques de la DAJ, tant sur le fond et la forme que sur les délais de traitement (3) | % | 87,5 | 92,5 | 89 | 90 | 90 | 91 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de satisfaction des commanditaires
-
-93
-
-des missions de l’IGF (1)
-
-Taux de satisfaction des directions
-
-92
-
-partenaires du CGEFI (2)
-
-Taux de satisfaction des structures clientes
-
-91
-
-sur les consultations juridiques de la DAJ, tant sur le fond et la forme que sur les délais de traitement (3)
 
 Précisions méthodologiques
 

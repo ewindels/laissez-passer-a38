@@ -1031,31 +1031,13 @@ Source des données : DGPAAT
 <!-- tableau id=p039-t608 pages=39 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 27 | 29 | 35 | 34 | 34 (provisoire) |
-| % | 1.95 | 2 | 10 | 4 | 4 (provisoire) |
-| % | 12,3 | 13 | 25 | 16 | 16 (provisoire) |
-| % | 7,8 | 12 | 10 | 14 | 14 (provisoire) |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Grandes cultures | % | 27 | 29 | 35 | 34 | 34 (provisoire) | 40 |
+| Cultures fruitières | % | 1.95 | 2 | 10 | 4 | 4 (provisoire) | 25 |
+| Vignes | % | 12,3 | 13 | 25 | 16 | 16 (provisoire) | 40 |
+| Maraîchage | % | 7,8 | 12 | 10 | 14 | 14 (provisoire) | 25 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Grandes cultures
-
-40
-
-Cultures fruitières
-
-25
-
-Vignes
-
-40
-
-Maraîchage
-
-25
 
 Commentaires techniques
 
@@ -1085,31 +1067,13 @@ L'augmentation de la participation de l’État, qui prend en charge un maximum 
 <!-- tableau id=p040-t524 pages=40 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 105 | 112 | 105 | - | 103 |
-| Nombre | 2 817 | 3 050 | 3 125 | - | 2 783 |
-| Nombre | 2 625 | 2 597 | 3 075 | - | 2 211 |
-| % | 79,26 | 79 | - | ND | 84 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de salons ou missions auxquels des entreprises françaises ont participé | Nombre | 105 | 112 | 105 | - | 103 | 115 |
+| Nombre d’entreprises françaises ayant participé | Nombre | 2 817 | 3 050 | 3 125 | - | 2 783 | 3 300 |
+| Nombre de PME ayant participé | Nombre | 2 625 | 2 597 | 3 075 | - | 2 211 | ND |
+| Indice de satisfaction des entreprises ayant participé | % | 79,26 | 79 | - | ND | 84 | - |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Nombre de salons ou missions auxquels
-
-115
-
-des entreprises françaises ont participé
-
-Nombre d’entreprises françaises ayant participé
-
-Nombre de PME ayant participé ND
-
-Indice de satisfaction des entreprises ayant
-
--
-
-participé
 
 Commentaires techniques
 
@@ -1118,8 +1082,6 @@ Les informations collectées portent sur les salons ou missions à l’exportati
 Sources des données : données issues des relevés annuels fournis par  la SOPEXA et l’ADEPTA. ANALYSE DES RÉSULTATS
 
 Le contexte de crise économique internationale en 2009 a eu un fort impact sur la participation des entreprises aux actions de promotion. Les budgets des entreprises et notamment des PME consacrés à la prospection de marchés à l'export ont été très réduits, avec l'objectif de se recentrer sur les marchés nationaux. C'est dans ce contexte qu'il faut appréhender les résultats à la baisse par rapport à 2008 de la participation globale des entreprises et plus encore de la proportion de PME qui ont participé. En revanche, on note un taux de satisfaction en hausse, ce qui démontre que le soutien accru de l'État sur ces actions et les efforts spécifiques qui ont été déployés par les opérateurs de l'Etat (SOPEXA, UBIFRANCE, ADEPTA) pour soutenir les entreprises sur les marchés export ont été appréciés. Enfin, pour certaines de ces opérations (les mini-expositions), la SOPEXA a réduit volontairement le nombre de participants afin de créer les meilleures conditions d'échanges possibles face à une assemblée d'acheteurs étrangers elle-même réduite par la crise. Cet indicateur ne permettant pas de mesurer directement la part de marché des entreprises, il a toutefois été supprimé dans le PAP 2010. OBJECTIF n° 4 : Concilier activités économiques et préservation des milieux
-
-[^3]: 3 300
 
 <!-- p. 41 -->
 <!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 41 -->

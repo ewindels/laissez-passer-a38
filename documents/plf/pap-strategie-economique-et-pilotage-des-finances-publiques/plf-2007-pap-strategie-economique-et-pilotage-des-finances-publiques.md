@@ -618,27 +618,15 @@ Le premier indicateur mesure la réduction du flux de directives non transposée
 <!-- tableau id=p032-t265 pages=32 -->
 INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 7 | 3 | 2 | 1 | 1 |
-| % | 100 | 60 | 40 | 25 | 14 |
-| Nombre | 1 | 0 | 0 | 0 | 0 |
-| › % | 100 | 0 | 0 | 0 | 0 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 7 | 3 | 2 | 1 | 1 | 0 |
+| Pourcentage | % | 100 | 60 | 40 | 25 | 14 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 1 | 0 | 0 | 0 | 0 | 0 |
+| Pourcentage | › % | 100 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-0
-
-Pourcentage 0
-
-Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-0
-
-Pourcentage 0 Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
+Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
 
 ## INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée.
 

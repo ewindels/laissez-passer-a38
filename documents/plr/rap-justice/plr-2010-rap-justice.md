@@ -1398,56 +1398,16 @@ Deuxièmement, les juridictions se sont aussi appropriées les mesures alternati
 <!-- tableau id=p047-t148 pages=47 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 88,1 | 80,1 | 89,5 | 85 | ND |
-| % | 89,6 | 89,4 | 91 | 90 | ND |
-| % | 90,6 | 87,1 | 91,5 | 89 | ND |
-| % | 49,4 | 57 | 50,5 | 55 | ND |
-| % | 50 | 42,8 | 51 | 44 | ND |
-| % | 57,1 | 39,4 | 58,3 | 45 | ND |
-| % | 40,5 | 33,7 | 42 | 35 | ND |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Emprisonnement ferme (jugements contradictoires) | % | 88,1 | 80,1 | 89,5 | 85 | ND | 90 |
+| Travail d’intérêt général (jugements contradictoires) | % | 89,6 | 89,4 | 91 | 90 | ND | 92 |
+| Sursis avec mise à l’épreuve (jugements contradictoires) | % | 90,6 | 87,1 | 91,5 | 89 | ND | 92 |
+| Amende (jugements contradictoires) | % | 49,4 | 57 | 50,5 | 55 | ND | 51 |
+| Emprisonnement ferme (jugements contradictoires à signifier) | % | 50 | 42,8 | 51 | 44 | ND | 50 |
+| Sursis avec mise à l’épreuve (jugements contradictoires à signifier) | % | 57,1 | 39,4 | 58,3 | 45 | ND | 60 |
+| Amende (jugements contradictoires à signifier) | % | 40,5 | 33,7 | 42 | 35 | ND | 42 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Emprisonnement ferme (jugements
-
-90
-
-contradictoires)
-
-Travail d’intérêt général (jugements
-
-92
-
-contradictoires)
-
-Sursis avec mise à l’épreuve (jugements
-
-92
-
-contradictoires)
-
-Amende (jugements contradictoires) 51
-
-Emprisonnement ferme (jugements
-
-50
-
-contradictoires à signifier)
-
-Sursis avec mise à l’épreuve (jugements
-
-60
-
-contradictoires à signifier)
-
-Amende (jugements contradictoires à
-
-42
-
-signifier)
 
 Commentaires techniques
 
@@ -6335,53 +6295,15 @@ Source des données : GAME, contrôle de gestion des DIR, Winpaie.
 <!-- tableau id=p182-t159 pages=182 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 10,1 | 10,5 | 10,2 | 10,6 | 11,07 |
-| € | 3 215 | 3 242 | 3 252 | 3 242 | 3 311 |
-| € | 506 | 487 | 480 | 453 | 500 |
-| € | 173 | 177 | 173 | 178 | 181 |
-| € | 490 | 490 | 513 | 484 | 544 |
-| € | 633 | 600 | 636 | 625 | 625 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € | 10,1 | 10,5 | 10,2 | 10,6 | 11,07 | 10,2 |
+| Prix d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 3 215 | 3 242 | 3 252 | 3 242 | 3 311 | 3 252 |
+| Prix d’une journée de placement en établissement de placement éducatif UEHC (secteur public) | € | 506 | 487 | 480 | 453 | 500 | 480 |
+| Prix d’une journée de placement collectif mineurs délinquants hors CER et CEF (secteur associatif habilité) | € | 173 | 177 | 173 | 178 | 181 | 173 |
+| Prix d’une journée de placement CER (secteurs public et associatif habilité) | € | 490 | 490 | 513 | 484 | 544 | 513 |
+| Prix d’une journée de placement CEF (secteurs public et associatif habilité) | € | 633 | 600 | 636 | 625 | 625 | 636 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Prix de journée d’une mesure de milieu
-
-10,2
-
-ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public)
-
-Prix d’une mesure d’investigation et
-
-3 252
-
-orientation éducative (secteur associatif habilité)
-
-Prix d’une journée de placement en
-
-480
-
-établissement de placement éducatif UEHC (secteur public)
-
-Prix d’une journée de placement collectif
-
-173
-
-mineurs délinquants hors CER et CEF (secteur associatif habilité)
-
-Prix d’une journée de placement CER
-
-513
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement CEF
-
-636
-
-(secteurs public et associatif habilité)
 
 Commentaires techniques
 

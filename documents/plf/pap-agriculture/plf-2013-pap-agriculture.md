@@ -471,37 +471,17 @@ L’organisation économique concerne à la fois les filières à travers les in
 <!-- tableau id=p021-t553 pages=21 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % (cumul 2002-2009) | 18,62 | 20,95 | 21,50 | 22,2 | 23 |
-| Nb (cumul 2002-2009) | 60 560 | 77 485 | 72 000 | 80 000 | 80 000 |
-| nombre | 23 | 25 | 20 | 23 | 22 |
-| nombre | 13 | 9 | 10 | 7 | 6 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’organisations de producteurs ayant fait l’objet d’une démarche de regroupement (cumul) | % (cumul 2002-2009) | 18,62 | 20,95 | 21,50 | 22,2 | 23 | 28 |
+| Nombre de producteurs concernés par ces démarches (cumul) | Nb (cumul 2002-2009) | 60 560 | 77 485 | 72 000 | 80 000 | 80 000 | 90 000 |
+| Evolution du nombre d’OP dans les DOM | nombre | 23 | 25 | 20 | 23 | 22 | 26 |
+| Evolution du nombre d’OP pré-reconnues dans le secteur fruits et légumes dans les DOM | nombre | 13 | 9 | 10 | 7 | 6 | NC |
 <!-- /tableau -->
-
-2015 Cible
-
-% d’organisations de producteurs ayant fait
-
-28
-
-l’objet d’une démarche de regroupement (cumul)
-
-Nombre de producteurs concernés par ces démarches (cumul)
-
-Evolution du nombre d’OP dans les DOM 26
-
-Evolution du nombre d’OP pré-reconnues
-
-NC
-
-dans le secteur fruits et légumes dans les DOM
 
 Précisions méthodologiques
 
 Mode de calcul : l’indicateur rapporte le nombre de fusions cumulées de 2002 à l’année N-1 auquel on ajoute le nombre de retraits de reconnaissance suite à fusion absorption (cette opération donne lieu à un arrêté publié au journal officiel) au nombre d’organisations de producteurs reconnues au 1er janvier 2003 (soit 1031). Cet indicateur est alimenté sur la base du recensement des démarches de regroupement d’organisations de producteurs (fusions, unions,…) faisant l’objet d’une demande de reconnaissance officielle. Son évolution reflète ainsi directement la réponse des acteurs concernés à la politique conduite en faveur de l’organisation économique. Afin d’assurer la reproductibilité de la mesure et d’éviter les biais éventuels liés à des dépôts de demandes non finalisées, ne sont comptabilisées que les demandes ayant abouti à une reconnaissance officielle au cours de l’année. La présentation sous forme de ratio a pour objectif de relativiser l’importance du nombre de ces démarches au regard du nombre d’organisations de producteurs (OP). Toutefois, compte tenu du biais lié à l’évolution du dénominateur du fait même de ces regroupements, sa valeur ne sera pas actualisée et est fixée, par convention, au nombre d’OP reconnues, tous secteurs confondus, au 01/01/2003 (soit 1 031 OP). Le nombre de producteurs concernés permet d’apprécier l’ampleur de ces démarches. Une erreur dans les modalités de calcul de cet indicateur en 2009 nécessite de rectifier les résultats de cet indicateur ainsi que la valeur cible. En effet alors que le dénominateur est, par convention toujours le même (à savoir 1 031), ce n'est pas cette valeur qui a été utilisée lors du RAP 2009 mais le nombre total d'OP reconnues au moment du calcul. La valeur cible du PAP 2012 est modifiée en prenant en compte la correction. Source des données : DGPAAT Explication de la prévision : les résultats de l’indicateur n’ont cessé de progresser depuis 2003 témoignant ainsi de l’intérêt croissant des producteurs pour les mesures de concentration en amont des filières. Cette évolution de résultats, associée aux objectifs visés par la Loi de modernisation de l'agriculture et de la pêche de juillet 2010 et à l'élargissement des droits de regroupement des producteurs préconisé par la PAC en cours, justifient un niveau de cible plus optimiste pour l’année 2015 du sous indicateur 2.1.1. Par ailleurs le relèvement des seuils de reconnaissance des OP dans le secteur ovin (entrée en vigueur au 1er janvier 2013) et les perspectives de maintien des opérations de fusion concernant les structures de grande taille, justifient la hausse de la cible du sous indicateur 2.1.2  « nombre de producteurs concernés par ces démarches » Dans les DOM la cible 2015 du sous indicateur « nombre de groupements de producteurs de fruits et légumes » n'est pas définie à ce stade, En effet, la réglementation communautaire vient d'évoluer et les discussions avec la Commission sur l'application de cette évolution se poursuivent. Selon l'interprétation que donnera la Commission sur ces dispositions, on peut supposer que le nombre de groupements puisse être nul en 2015. Par ailleurs, le cadre communautaire pourra de nouveau être modifié suite à la réforme en cours de la PAC post 2013. Il faudrait attendre les résultats de 2012 pour définir une cible 2015 dans le PAP 2014.
-
-[^90]: 90 000
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Économie et développement durable de l’agriculture et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
@@ -5756,41 +5736,17 @@ Sources des données : le ratio intègre au numérateur les dépenses de bureaut
 <!-- entete-page: 170 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p170-t113 pages=170 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,24 | 0,52 | 0,25 | 0,52 | -1,80 |
-| M€ | 0,45 | 0,95 | 0,45 | 1,10 | -3,70 |
-| Nombre | 2 | 3 | 3 | 3 | 6 |
-| % | 18 | 23 | 13 | 23 | 15 |
-| % | 19 | 11 | 11 | 20 | 20 |
-| M€ | 2,1 | 2,1 | 2,1 | 2,8 | 3,6 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’évolution du coût prévisionnel des projets | % | 0,24 | 0,52 | 0,25 | 0,52 | -1,80 | <3 |
+| Dépassement de coût cumulé | M€ | 0,45 | 0,95 | 0,45 | 1,10 | -3,70 | <6 |
+| Nombre de projets informatiques | Nombre | 2 | 3 | 3 | 3 | 6 | 6 |
+| Pourcentage d’évolution de la durée prévisionnelle des projets | % | 18 | 23 | 13 | 23 | 15 | <15 |
+| Pourcentage d’évolution du coût prévisionnel des projets | % | 19 | 11 | 11 | 20 | 20 | <20 |
+| Dépassement de coût cumulé | M€ | 2,1 | 2,1 | 2,1 | 2,8 | 3,6 | <2,4 |
 <!-- /tableau -->
 
-2015 Cible
-
-Pourcentage d’évolution du coût
-
-<3
-
-prévisionnel des projets
-
-Dépassement de coût cumulé <6
-
-Nombre de projets informatiques 6
-
-Pourcentage d’évolution de la durée
-
-<15
-
-prévisionnelle des projets
-
-Pourcentage d’évolution du coût
-
-<20
-
-prévisionnel des projets
-
-Dépassement de coût cumulé <2,4 Précisions méthodologiques
+Précisions méthodologiques
 
 Pour les grands projets immobiliers : conformément aux principes de mise en œuvre de la réforme de l'administration territoriale, le ministère poursuit les opérations engagées sous sa seule responsabilité. Pour les services déconcentrés, les deux grands projets concernent la Guyane et La Réunion, motivés par une situation dégradée des bâtiments, et pour l'administration centrale, le projet de création d'un deuxième pôle parisien à Picpus. La programmation des trois opérations intègre dès l'origine une vision réaliste des coûts et des délais. Une convention entre le service central et les directions d'outre-mer concernées fixe des principes de suivi régulier afin d'assurer le pilotage des projets. De même, le projet Picpus dispose d'une organisation de projet dédiée, renforcée par une maîtrise d'ouvrage déléguée pour la phase opérationnelle. Source des données : bureau du patrimoine immobilier du ministère. Mode de calcul de l'indicateur : nombre de projets : nombre de projets > 1M€ lancés à la date de calcul de l'indicateur. Le pourcentage d'évolution compare la durée (ou le coût) cumulée prévisionnelle des projets à la date du calcul de l'indicateur, à la durée (ou le coût) cumulée prévisionnelle des projets, à la date de lancement des projets. Explication des prévisions : les valeurs cibles sont fixées à 2015. Elles sont calculées dès le premier mois et en M€ de dépassement. Elles intègrent des évolutions prévues à ce jour mais n’intervenant qu’à partir de 2012 ou 2013. Pour les grands projets informatiques : l'indicateur est calculé d’une part, pour les trois grands projets actuellement identifiés constituant le programme Agorha de refonte et de modernisation du système d'information (SIRH) du ministère :
 

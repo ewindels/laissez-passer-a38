@@ -983,25 +983,11 @@ Le ministère de la culture et de la communication a notamment pour mission d'as
 <!-- tableau id=p039-t148 pages=39 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | Chiffres disponibles non significatifs | 33 | 60 | 45 | 60 |
-| % | Chiffres disponibles non significatifs | 13 |  | 20 | 40 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Musées nationaux : suivi du récolement décennal des musées nationaux sans les musées de la préhistoire | % | Chiffres disponibles non significatifs | 33 | 60 | 45 | 60 | 80 |
+| Musées nationaux : suivi du récolement décennal des musées nationaux avec les musées de la préhistoire | % | Chiffres disponibles non significatifs | 13 |  | 20 | 40 | 60 |
 <!-- /tableau -->
-
-2013 Cible
-
-Musées nationaux : suivi du récolement
-
-80
-
-décennal des musées nationaux sans les musées de la préhistoire
-
-Musées nationaux : suivi du récolement
-
-60
-
-décennal des musées nationaux avec les musées de la préhistoire
 
 Précisions méthodologiques
 
@@ -1057,32 +1043,12 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 <!-- tableau id=p040-t148 pages=40 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 95,33 | 87,89 |  | 100 | 100 |
-| % | 107,99 | 113,25 |  | 115 | 115 |
-| % | 87,71 | 88,17 | 90 | 90 | 90 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Respect de la programmation des opérations sous conventions cadre OPPIC terminées dans l’année | % | 95,33 | 87,89 |  | 100 | 100 | 100 |
+| Respect de la programmation des opérations sous convention de mandat de maîtrise d’ouvrage OPPIC | % | 107,99 | 113,25 |  | 115 | 115 | 115 |
+| Part des projets de restauration des MH programmés pour l’année n débutés l’année n | % | 87,71 | 88,17 | 90 | 90 | 90 | 90 |
 <!-- /tableau -->
-
-2013 Cible
-
-Respect de la programmation des
-
-100
-
-opérations sous conventions cadre OPPIC terminées dans l’année
-
-Respect de la programmation des
-
-115
-
-opérations sous convention de mandat de maîtrise d’ouvrage OPPIC
-
-Part des projets de restauration des MH
-
-90
-
-programmés pour l’année n débutés l’année n
 
 Précisions méthodologiques
 
@@ -5100,25 +5066,11 @@ Les comptes financiers des institutions considérées ayant été approuvés au 
 <!-- tableau id=p141-t341 pages=141 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 37 | 38 | > 36 | > 36 | > 36 |
-| % | 16 | 12 | > 17 | 14 | 14 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : part de la masse salariale artistique dans la masse salariale totale | % | 37 | 38 | > 36 | > 36 | > 36 | > 36 |
+| Arts plastiques : part des crédits d’acquisition et de commandes versés directement à des artistes dans les budgets des structures | % | 16 | 12 | > 17 | 14 | 14 | 14 |
 <!-- /tableau -->
-
-2013 Cible
-
-Spectacle vivant : part de la masse
-
-\> 36
-
-salariale artistique dans la masse salariale totale
-
-Arts plastiques : part des crédits
-
-14
-
-d’acquisition et de commandes versés directement à des artistes dans les budgets des structures
 
 Précisions méthodologiques
 
@@ -5155,46 +5107,14 @@ Le ministère de la culture et de la communication entend développer la fréque
 <!-- tableau id=p143-t148 pages=143 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 5 290 738 | 5 366 810 | 5 280 000 | 5 280 000 | 5 330 000 |
-| % | 75 | 76 | 76 | 76 | 76 |
-| % | 17 | 17 | 18 | 18 | 18 |
-| Nombre | 2 308 412 | 2 564 323 | 2 100 000 | 2 100 000 | 2 350 000 |
-| % | 14 | 13 | 18 | 15 | 15 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 290 738 | 5 366 810 | 5 280 000 | 5 280 000 | 5 330 000 | 5 350 000 |
+| Spectacle vivant : Taux de places vendues par rapport à la jauge mise en vente dans les lieux subventionnés | % | 75 | 76 | 76 | 76 | 76 | 77 |
+| Spectacle vivant : Part du public scolaire dans la fréquentation payante des lieux subventionnés | % | 17 | 17 | 18 | 18 | 18 | 19 |
+| Arts plastiques : Fréquentation totale des lieux subventionnés | Nombre | 2 308 412 | 2 564 323 | 2 100 000 | 2 100 000 | 2 350 000 | 2 550 000 |
+| Arts Plastiques : Part du public scolaire dans la fréquentation totale des lieux subventionnés | % | 14 | 13 | 18 | 15 | 15 | 16 |
 <!-- /tableau -->
-
-2013 Cible
-
-Spectacle vivant : Fréquentation payante
-
-5 350 000
-
-des lieux subventionnés
-
-Spectacle vivant : Taux de places vendues
-
-77
-
-par rapport à la jauge mise en vente dans les lieux subventionnés
-
-Spectacle vivant : Part du public scolaire
-
-19
-
-dans la fréquentation payante des lieux subventionnés
-
-Arts plastiques : Fréquentation totale des
-
-2 550 000
-
-lieux subventionnés
-
-Arts Plastiques : Part du public scolaire
-
-16
-
-dans la fréquentation totale des lieux subventionnés
 
 Précisions méthodologiques
 

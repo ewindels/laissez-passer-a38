@@ -1172,35 +1172,27 @@ Précisions méthodologiques : Champ : Etudiants français (enseignement public 
 <!-- tableau id=p047-t709 pages=47 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 73,5 | 74,9 | 77 | 75,4 | 76 |
-| % | 83,8 | 85,1 | 84,5 | 85,5 | 86 |
-| % | 72,5 | 74,3 | 75 | 75 | 75,5 |
-| % | 56,4 | 56,6 | 59 | 56,8 | 57 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réussite en STS | % | 73,5 | 74,9 | 77 | 75,4 | 76 | 77,4 |
+| dont BAC général (en STS) | % | 83,8 | 85,1 | 84,5 | 85,5 | 86 | 88 |
+| dont bac technologique (en STS) | % | 72,5 | 74,3 | 75 | 75 | 75,5 | 77 |
+| dont BAC professionnel (en STS) | % | 56,4 | 56,6 | 59 | 56,8 | 57 | 58 |
 <!-- /tableau -->
-
-2012 Cible
-
-Taux de réussite en STS 77,4 dont BAC général (en STS) 88 dont bac technologique (en STS) 77 dont BAC professionnel (en STS) 58
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p048-t113 pages=48 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 75,4 |  | 76 | 76 | 78 |
-| % | 81,5 |  | 82 | 82 | 83 |
-| % | 66,3 |  | 67 | 67 | 68 |
-| % | 46 |  | 45 | 45 | 46,5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des inscrits ayant obtenu leur DUT en 3 ans et moins | % | 75,4 |  | 76 | 76 | 78 | 81 |
+| dont BAC général (en DUT) | % | 81,5 |  | 82 | 82 | 83 | 86 |
+| dont BAC technologique (en DUT) | % | 66,3 |  | 67 | 67 | 68 | 70 |
+| dont BAC professionnel (en DUT) | % | 46 |  | 45 | 45 | 46,5 | 50 |
 <!-- /tableau -->
 
-2012 Cible
-
-Part des inscrits ayant obtenu leur DUT en
-
-3 ans et moins 81 dont BAC général (en DUT) 86 dont BAC technologique (en DUT) 70 dont BAC professionnel (en DUT) 50 Précisions méthodologiques : Mode de calcul : BTS : Nombre de candidats admis à l’examen parmi les candidats présentés. Un candidat présenté est un candidat ayant participé à au moins une des épreuves. DUT : Premiers inscrits en 1ère année d’IUT une année n suivis durant trois années consécutives (pour les résultats 2005 : cohorte d’inscrits en 2002 en première année d’IUT). Source de données : DEPP Commentaires : Par rapport au PAP 2008, les cibles du sous-indicateur « Taux de réussite en STS » ont été revues pour tenir compte des résultats 2007. Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus propices à faire réussir les bacheliers technologiques et professionnels. Les progressions observées permettent d’envisager une atteinte des cibles fixées. En ce qui concerne les IUT, filière importante au regard de l’objectif de conduire 50% d’une classe d’âge à un diplôme de l’enseignement supérieur, les moyens financiers mis en place au titre du plan pluriannuel pour la réussite en licence et qui sont proportionnels au nombre de bacheliers technologiques et professionnels accueillis, favoriseront un accompagnement pédagogique renforcé des étudiants. Cet effort se traduira par une augmentation des taux de réussite au DUT.
+Précisions méthodologiques : Mode de calcul : BTS : Nombre de candidats admis à l’examen parmi les candidats présentés. Un candidat présenté est un candidat ayant participé à au moins une des épreuves. DUT : Premiers inscrits en 1ère année d’IUT une année n suivis durant trois années consécutives (pour les résultats 2005 : cohorte d’inscrits en 2002 en première année d’IUT). Source de données : DEPP Commentaires : Par rapport au PAP 2008, les cibles du sous-indicateur « Taux de réussite en STS » ont été revues pour tenir compte des résultats 2007. Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus propices à faire réussir les bacheliers technologiques et professionnels. Les progressions observées permettent d’envisager une atteinte des cibles fixées. En ce qui concerne les IUT, filière importante au regard de l’objectif de conduire 50% d’une classe d’âge à un diplôme de l’enseignement supérieur, les moyens financiers mis en place au titre du plan pluriannuel pour la réussite en licence et qui sont proportionnels au nombre de bacheliers technologiques et professionnels accueillis, favoriseront un accompagnement pédagogique renforcé des étudiants. Cet effort se traduira par une augmentation des taux de réussite au DUT.
 
 ###### INDICATEUR 2.5 : Taux d’usage de la procédure du dossier unique
 
@@ -1287,22 +1279,12 @@ L’objectif est maintenant d’améliorer l’accès des usagers à la formatio
 <!-- tableau id=p051-t294 pages=51 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Effectifs |  |  | - |  |  |
-| Effectifs |  |  | - |  |  |
-| › % | 6,9 |  | 7,7 | 7,6 | 7,7 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| numérateur | Effectifs |  |  | - |  |  | - |
+| dénominateur | Effectifs |  |  | - |  |  | - |
+| Pourcentage de diplômés en formation continue par rapport au nombre total de diplômés | › % | 6,9 |  | 7,7 | 7,6 | 7,7 | 10 |
 <!-- /tableau -->
-
-2012 Cible
-
-numérateur - dénominateur -
-
-Pourcentage de diplômés en formation
-
-10
-
-continue par rapport au nombre total de diplômés
 
 Précisions méthodologiques : L’enquête relative au « Bilan des actions de formation continue par les établissements publics d’enseignement supérieur » est désormais utilisée pour les données relatives aux diplômés de formation continue (numérateur), données qui proviennent des services de formation continue des établissements. L’enquête SISE est utilisée pour les données concernant le nombre total de diplômés. Enfin, les diplômes d’université ne sont plus retenus dans ce calcul. Cette modification et ses incidences sur les réalisations ont conduit à revoir à la baisse les pourcentages de prévision. Source des données : DEPP Commentaire : L’augmentation linéaire du pourcentage des diplômés en formation continue devrait se poursuivre au cours des prochaines années malgré un déplacement des usagers vers les formations courtes non diplômantes observé ces dernières années et alors même que les ASSEDIC ne financent plus les formations universitaires (baisse de 12 % des demandeurs d’emplois dans ce type de formations).  Face à cette situation, les établissements d’enseignement supérieur mettent en place un certain nombre de dispositifs visant à dynamiser l’activité de formation continue  : adaptation des parcours au public des salariés (modularisation des formations, aménagements horaires, formations ouvertes à distance), mutualisation des procédures, portails communs aux universités d’une même région, définition des diplômes en compétences, amélioration de l’accueil et développement de l’orientation et de l’accompagnement.
 
@@ -4853,32 +4835,12 @@ Grâce à ses 800 points de restauration (restaurants gérés ou agréés, café
 <!-- tableau id=p166-t455 pages=166 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 30,5 | 32,4 | 32,8 | 32,8 | 33,4 |
-| Nombre | 9 | 7 | 6 | 6 | 5 |
-| Nombre | 6 | 9 | 9 | 9 | 10 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de places pour 100 étudiants boursiers | Nombre | 30,5 | 32,4 | 32,8 | 32,8 | 33,4 | 35 |
+| Nombre d’académies ayant un nombre de places pour 100 boursiers < 30 Nombre | Nombre | 9 | 7 | 6 | 6 | 5 | 4 |
+| Nombre d’académies ayant un nombre de places pour 100 boursiers > 40 | Nombre | 6 | 9 | 9 | 9 | 10 | 12 |
 <!-- /tableau -->
-
-2012 Cible
-
-Nombre de places pour 100 étudiants
-
-35
-
-boursiers
-
-Nombre d’académies ayant un nombre de
-
-4
-
-places pour 100 boursiers < 30 Nombre
-
-Nombre d’académies ayant un nombre de
-
-12
-
-places pour 100 boursiers > 40
 
 Précisions méthodologiques : Cet indicateur permet d’apprécier la progression du taux de couverture des besoins en logement social géré par les CROUS pour les étudiants boursiers. Le calcul résulte du rapport entre le nombre de places disponibles au cours d’une année universitaire et le nombre de boursiers sur critères sociaux de la même année universitaire comptabilisés par la direction de l’évaluation, de la prospective et de la performance. Source des données : CNOUS/CROUS/DEPP Commentaires : Compte tenu des résultats de 2007 qui confirment une progression pour les sous-indicateurs 1 et 3 et une diminution attendue pour le sous-indicateur 2, les cibles 2009 et 2012 sont confirmées. La réalisation du plan Anciaux demeure une des priorités de la ministre. Les moyens nouveaux obtenus en loi de finances 2008  (15,75 M€ sur le programme 231 et 20M€ d’AE et 4 M€ de CP au titre des CPER sur le programme 150) ne peuvent que contribuer à une accélération des constructions et des réhabilitations. Il ne faut pas cependant mésestimer le fait que les opérations de réhabilitation diminuent dans un premier temps l’offre de logement et qu’elles ne se font pas toujours à superficie égale. D’autres difficultés rencontrées dès le lancement du plan subsistent encore : rareté et coût élevé du foncier, surcoûts liés à l’envolée de l’indice des coûts de la construction ou à l’intégration de la Haute qualité environnementale (HQE) dans les opérations immobilières.
 
@@ -13294,53 +13256,15 @@ Le premier indicateur doit être interprété tout en prenant en compte les él�
 <!-- tableau id=p460-t491 pages=460 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,4 | 5 | 6 | 4,6 | 6 |
-| % | 15 | 30,8 | 23 | 36,3 | 40 |
-| Nombre | 41 | 59 | 50 | 65 | 67 |
-| Nombre | 1 | 3 | 3 | 3 | 4 |
-| Nombre | 39 | 52 | 35 | 55 | 55 |
-| Nombre | 6 | 16 | 8 | 20 | 22 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés dans l’année | % | 2,4 | 5 | 6 | 4,6 | 6 | 8 |
+| Nombre de brevets IFP dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés dans l’année | % | 15 | 30,8 | 23 | 36,3 | 40 | 46,7 |
+| Nombre de brevets CEA déposés dans l’année dans le domaine des NTE | Nombre | 41 | 59 | 50 | 65 | 67 | 75 |
+| Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession | Nombre | 1 | 3 | 3 | 3 | 4 | 6 |
+| Nombre de brevets IFP déposés dans l’année dans le domaine des NTE | Nombre | 39 | 52 | 35 | 55 | 55 | 60 |
+| Nombre de brevets IFP dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession | Nombre | 6 | 16 | 8 | 20 | 22 | 28 |
 <!-- /tableau -->
-
-2011 Cible
-
-Nombre de brevets CEA dans le domaine
-
-8
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés dans l’année
-
-Nombre de brevets IFP dans le domaine
-
-46,7
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés dans l’année
-
-Nombre de brevets CEA déposés dans
-
-75
-
-l’année dans le domaine des NTE
-
-Nombre de brevets CEA dans le domaine
-
-6
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession
-
-Nombre de brevets IFP déposés dans
-
-60
-
-l’année dans le domaine des NTE
-
-Nombre de brevets IFP dans le domaine
-
-28
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession
 
 Précisions méthodologiques : Les valeurs absolues prises en compte pour la détermination du ratio ne sont fournies qu’à titre d’information pour éclairer la lecture de l’indicateur. L’engagement en terme de performance ne porte que sur le ratio.
 
@@ -16485,28 +16409,12 @@ Précisions méthodologiques : Sources des données : RGCU, PUCA, PREDIT, PREBAT
 <!-- tableau id=p569-t653 pages=569 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,50 | 12,23 | 11,44 | 13,85 | 13,31 |
-| % | 2,94 | 1,65 | 2,71 | 2,22 | 2,47 |
-| % | 3,06 | 2,65 | 2,35 | 2,59 | 2,76 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| part des contrats de recherche sur les recettes totales des organismes | % | 10,50 | 12,23 | 11,44 | 13,85 | 13,31 | 15,50 |
+| part des contrats des partenaires économiques dans les recettes totales des organismes | % | 2,94 | 1,65 | 2,71 | 2,22 | 2,47 | 3,90 |
+| part des contrats européens dans les recettes totales des organismes | % | 3,06 | 2,65 | 2,35 | 2,59 | 2,76 | 3,80 |
 <!-- /tableau -->
-
-2011 Cible
-
-part des contrats de recherche sur les
-
-15,50
-
-recettes totales des organismes part des contrats des partenaires
-
-3,90
-
-économiques dans les recettes totales des organismes part des contrats européens dans les
-
-3,80
-
-recettes totales des organismes
 
 Précisions méthodologiques : Sources des données : Organismes (CSTB, LCPC, INRETS).
 
@@ -19661,25 +19569,11 @@ L’objectif consistant à mobiliser les connaissances scientifiques et techniqu
 <!-- tableau id=p676-t562 pages=676 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 24,8 | 25,9 | 25 | 25 | 25 |
-| % | 28 | 24,8 | 28 | 25 | 26 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des chercheurs (en ETP) dont les travaux sont consacrés à l’appui aux politiques publiques | % | 24,8 | 25,9 | 25 | 25 | 25 | 25 |
+| Part des publications consacrées au développement | % | 28 | 24,8 | 28 | 25 | 26 | 28 |
 <!-- /tableau -->
-
-2011 Cible
-
-Part des chercheurs (en ETP) dont les
-
-25
-
-travaux sont consacrés à l’appui aux politiques publiques
-
-Part des publications consacrées au
-
-28
-
-développement
 
 Précisions méthodologiques : Sources des données : rapport annuel des opérateurs par thématiques. Explications sur la construction de l’indicateur : l’indicateur comprend deux sous-indicateurs :
 

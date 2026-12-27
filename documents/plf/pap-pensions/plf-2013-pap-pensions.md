@@ -1619,24 +1619,14 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- tableau id=p048-t283 pages=48 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 7,8 | 8,0 | 8,0 | 8,0 | 8,1 |
-| M€ | 1 737 | 1 773 | 1 760 | 1 808 | 1 845 |
-| % | 0,455 | 0,454 | 0,45 | 0,444 | 0,440 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FSPOEIE : rémunération de la Caisse des dépôts et consignations (CDC) au titre de sa gestion | M€ | 7,8 | 8,0 | 8,0 | 8,0 | 8,1 | 8,3 |
+| Masse des prestations servies | M€ | 1 737 | 1 773 | 1 760 | 1 808 | 1 845 | 1 908 |
+| Ratio | % | 0,455 | 0,454 | 0,45 | 0,444 | 0,440 | 0,436 |
 <!-- /tableau -->
 
-2015 Cible
-
-FSPOEIE : rémunération de la Caisse des
-
-8,3
-
-dépôts et consignations (CDC) au titre de sa gestion
-
-Masse des prestations servies 1 908
-
-Ratio 0,436 Précisions méthodologiques
+Précisions méthodologiques
 
 La rémunération de la CDC au titre de sa gestion correspond à la valorisation des moyens humains et matériels (y compris investissements informatiques) mis en œuvre pendant l’année de référence (présentation en droits constatés). Les cibles prévisionnelles 2013 et 2015 intègrent les effets de la hausse des taux de cotisations prévue par le décret n° 2012-847 du 2 juillet 2012 relatif à l'âge d'ouverture du droit à pension de vieillesse. La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense est pour partie corrélée aux volumétries à traiter mais recouvre également les dépenses d’investissements notamment informatiques.
 

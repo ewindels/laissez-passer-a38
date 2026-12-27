@@ -2033,31 +2033,13 @@ Le nombre de réunions de sections et de plénières est déduit de l’indicate
 
 indicateur de la mission
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 12 | 14 | 12 | ND | ND |
-| nombre | 9 | 10 | 9 | ND | ND |
-| nombre |  |  |  | ND | ND |
-| jours |  |  |  | ND | ND |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’auditions des membres du CESE devant le Parlement | nombre | 12 | 14 | 12 | ND | ND | ND |
+| Nombre de parlementaires auditionnés en section au CESE | nombre | 9 | 10 | 9 | ND | ND | ND |
+| Nombre de saisines parlementaires | nombre |  |  |  | ND | ND | ND |
+| Délai moyen de traitement en jours | jours |  |  |  | ND | ND | ND |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre d’auditions des membres du
-
-ND
-
-CESE devant le Parlement
-
-Nombre de parlementaires auditionnés en
-
-ND
-
-section au CESE
-
-Nombre de saisines parlementaires ND
-
-Délai moyen de traitement en jours ND
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 69 -->

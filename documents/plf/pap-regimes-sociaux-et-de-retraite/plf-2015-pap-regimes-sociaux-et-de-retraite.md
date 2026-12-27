@@ -288,32 +288,12 @@ Cet accord renvoie par ailleurs la réforme du congé de fin d'activité à un a
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 17 -->
 
 <!-- tableau id=p017-t113 pages=17 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 298 | 425 | ND | ND | ND |
-| % | 87,5 | 56 | 85 | 85 | 85 |
-| % | 30,5 | 24,3 | 30 | 30 | 30 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de jeunes conducteurs embauchés au titre de l’AGECFA (c) | Nombre | 298 | 425 | ND | ND | ND | ND |
+| Pourcentage de conducteurs embauchés par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a) | % | 87,5 | 56 | 85 | 85 | 85 | >85 |
+| Pourcentage de jeunes conducteurs embauchés par rapport au nombre total de conducteurs embauchés au titre du dispositif de l’AGECFA (ratio c/b) | % | 30,5 | 24,3 | 30 | 30 | 30 | >30 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre de jeunes conducteurs
-
-ND
-
-embauchés au titre de l’AGECFA (c)
-
-Pourcentage de conducteurs embauchés
-
->85
-
-par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a)
-
-Pourcentage de jeunes conducteurs
-
->30
-
-embauchés par rapport au nombre total de conducteurs embauchés au titre du dispositif de l’AGECFA (ratio c/b)
 
 Précisions méthodologiques
 

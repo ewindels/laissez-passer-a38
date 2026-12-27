@@ -490,18 +490,19 @@ INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 ## INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 <!-- tableau id=p025-t148 pages=25 -->
-INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
+| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 740 | - | 723 | 705 | 615 | 570 |
+<!-- /tableau -->
 
-| Unité | 2004 › Réalisation | 2005 › Prévision | Réalisation | 2005 › Réalisation |  | 2006 › Prévision |  |  | 2007 › Prévision |  | 2008 › Cible |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 740 |  | - | 723 |  | 705 |  |  | 615 |  | 570 |  |  |  |  |
-| INDICATEUR 3.3 : Pourcentage de pensions |  |  |  |  | payées aux |  | retraités suivant la date du premier paiement dû : |  |  |  |  |  |  |  |  |
-| au jour du paiement ; dans le délai d’un mois l’échéance |  |  |  |  | suivant l’échéance ; dans |  |  |  |  | le délai de |  | deux mois suivant |  |  |  |
-|  |  |  | Unité |  |  | 2004 |  |  | 2005 |  | 2005 | 2006 | 2007 | 2008 |  |
-|  |  |  |  |  |  | Réalisation |  | Prévision |  | Réalisation |  | Prévision | Prévision | Cible |  |
-| Au jour du paiement |  |  |  | % |  | 100 |  |  | 100 |  | 100 | 100 | 100 |  | 100 |
-| Dans le délai d’un mois suivant |  | l’échéance |  | % |  | 0 |  |  | 0 |  | 0 | 0 | 0 |  | 0 |
-| Dans le délai de deux mois suivant l’échéance |  |  |  | % |  | 0 |  |  | 0 |  | 0 | 0 | 0 |  | 0 |
+## INDICATEUR 3.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
+
+<!-- tableau id=p025-t266 pages=25 -->
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au jour du paiement | % | 100 | 100 | 100 | 100 | 100 | 100 |
+| Dans le délai d’un mois suivant l’échéance | % | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dans le délai de deux mois suivant l’échéance | % | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 NB : Dans le cas de la RATP, la valeur de cet indicateur ne varie pas, car la procédure d’anticipation interne mise en œuvre pour les départs à la retraite ne crée pas de rupture entre le dernier salaire et la première pension. Cet indicateur est présenté par parallélisme avec celui portant sur la Caisse de prévoyance et de retraite de la SNCF.

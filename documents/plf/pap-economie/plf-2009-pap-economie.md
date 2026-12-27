@@ -4198,25 +4198,11 @@ Afin de favoriser le développement du secteur du tourisme et de ses emplois, il
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 223 Tourisme 135 -->
 
 <!-- tableau id=p135-t113 pages=135 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,02 | 1,03 | >1 | >1 | >1 |
-| % | 1,25 | 1,24 | >1 | >1 | >1 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : hôtellerie | % | 1,02 | 1,03 | >1 | >1 | >1 | 1,10 |
+| Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : campings | % | 1,25 | 1,24 | >1 | >1 | >1 | 1,3 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux d’occupation des établissements
-
-1,10
-
-détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : hôtellerie
-
-Taux d’occupation des établissements
-
-1,3
-
-détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : campings
 
 Précisions méthodologiques :
 
@@ -6409,45 +6395,15 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 <!-- tableau id=p206-t435 pages=206 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,2 | 2,2 | 2,0-2,5 | 1,7-2,0 (1) | voir RESF 2008-2009 (2) |
-| Points de % | [-0,2 ;+0,3] | [-0,2 ;+0,3] | voir RESF 2008 | ND (3) | ND (3) |
-| Points de % | -0,4 | -0,2 | voir RESF 2008 | ND (3) | ND (3) |
-| % | 1,6 | 1,5 | 1,6 | 2,2 (1) | voir RESF 2008-2009 (2) |
-| Points de % | 0,2 | 0,3 | voir RESF 2008 | ND (4) | ND (4) |
-| Points de % | 0,1 | 0,2 | voir RESF 2008 | ND (4) | ND (4) |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Croissance du PIB | % | 2,2 | 2,2 | 2,0-2,5 | 1,7-2,0 (1) | voir RESF 2008-2009 (2) | ND |
+| Ecart prévision de croissance du Gouvernement / réalisation | Points de % | [-0,2 ;+0,3] | [-0,2 ;+0,3] | voir RESF 2008 | ND (3) | ND (3) | ND |
+| Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points de % | -0,4 | -0,2 | voir RESF 2008 | ND (3) | ND (3) | ND |
+| Inflation | % | 1,6 | 1,5 | 1,6 | 2,2 (1) | voir RESF 2008-2009 (2) | ND |
+| Ecart prévision d’inflation du Gouvernement / réalisation | Points de % | 0,2 | 0,3 | voir RESF 2008 | ND (4) | ND (4) | ND |
+| Ecart prévisions d’inflation des instituts de conjoncture / réalisation | Points de % | 0,1 | 0,2 | voir RESF 2008 | ND (4) | ND (4) | ND |
 <!-- /tableau -->
-
-2010 Cible
-
-Croissance du PIB ND
-
-Ecart prévision de croissance du
-
-ND
-
-Gouvernement / réalisation
-
-Ecart prévisions de croissance des instituts
-
-ND
-
-de conjoncture /  réalisation
-
-Inflation ND
-
-Ecart prévision d’inflation du
-
-ND
-
-Gouvernement / réalisation
-
-Ecart prévisions d’inflation des instituts de
-
-ND
-
-conjoncture / réalisation
 
 (1) : Prévisions issues des Perspectives économiques publiées en avril 2008 (2) : Le Rapport économique, social et financier est publié début octobre 2008 (3) : Cet indicateur sera disponible lors de la publication des premiers résultats du quatrième trimestre 2008 en février 2009 (4) : Cet indicateur sera disponible lors de la publication du chiffre d’inflation 2008 en janvier 2009
 

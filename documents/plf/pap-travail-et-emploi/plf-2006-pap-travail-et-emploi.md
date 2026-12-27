@@ -522,13 +522,13 @@ L’indicateur fournit une mesure de la situation de l’emploi dans le secteur 
 <!-- tableau id=p018-t263 pages=18 -->
 Indicateur n° 1 : Croissance de l’emploi dans le secteur de la restauration
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Milliers d’emplois | 783 |  | 803 | 825 | 850 |  |
-| Milliers d’emplois | 15 391 |  | 15 431 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Secteurs de la restauration (P1) | Milliers d’emplois | 783 |  | 803 | 825 | 850 |  |
+| Ensemble des secteurs (EB à EP) | Milliers d’emplois | 15 391 |  | 15 431 |  |  |  |
 <!-- /tableau -->
 
-Secteurs de la restauration (P1) Ensemble des secteurs (EB à EP) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Chiffres en fin d'année. Le secteur de la restauration est isolé à partir de la nomenclature détaillée NES36 (nomenclature des emplois salariés).
 
@@ -637,13 +637,13 @@ L’indicateur présente des éléments de contexte sur l’évolution de l’em
 <!-- tableau id=p020-t413 pages=20 -->
 Indicateur n° 1 : Croissance de l’emploi dans le secteur des services à la personne
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Milliers d’emplois | 1 899 |  | 1 933 | 1 972 | 2100 | 2400 |
-| Milliers d’emplois | 15 391 |  | 15 431 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Services à la personne (EP) | Milliers d’emplois | 1 899 |  | 1 933 | 1 972 | 2100 | 2400 |
+| Ensemble des secteurs (EB à EP) | Milliers d’emplois | 15 391 |  | 15 431 |  |  |  |
 <!-- /tableau -->
 
-Services à la personne (EP) Ensemble des secteurs (EB à EP) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Chiffres en fin d’année. Le secteur des services à la personne est isolé à partir de la nomenclature détaillée NES36 (nomenclature des emplois salariés). Le secteur EP comprend les hôtels-restaurants, les activités récréatives, culturelles et sportives, les services personnels, les activités des ménages en tant qu'employeur de personnel domestique, ainsi que les activités indifférenciées des ménages en tant que producteurs de biens pour usage propre.
 
@@ -1445,14 +1445,12 @@ Le service public de l’emploi, ainsi que les organismes qui y participent ou p
 <!-- tableau id=p042-t306 pages=42 -->
 comprenant moins de 2, entre 2 et 6, et plus de 6 partenaires associés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  | Sans objet | 10 | 5 |
-| % |  |  |  | Sans objet | 20 | 15 |
-| % |  |  |  | Sans objet | 70 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moins de 2 partenaires associés | % |  |  |  | Sans objet | 10 | 5 |
+| Entre 2 et 6 partenaires associés | % |  |  |  | Sans objet | 20 | 15 |
+| Plus de 6 partenaires associés | % |  |  |  | Sans objet | 70 | 80 |
 <!-- /tableau -->
-
-Moins de 2 partenaires associés Entre 2 et 6 partenaires associés Plus de 6 partenaires associés
 
 Réalisation : A fin juillet 2005, 41 maisons de l'emploi ont fait l'objet d'une labellisation.
 
@@ -1471,14 +1469,14 @@ Il s’agit de favoriser la reprise d’activité (plus ou moins rapide selon le
 <!-- tableau id=p042-t635 pages=42 -->
 Indicateur n° 1 : Part des allocataires de l’ASS bénéficiant de l’intéressement; de contrats d’avenir; de CI-RMA
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 20 |  | 20 | 22 | 25 | 30 |
-| % |  |  |  |  | 20 | 25 |
-| % |  |  |  |  | 5 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Intéressement | % | 20 |  | 20 | 22 | 25 | 30 |
+| Contrats d’avenir | % |  |  |  |  | 20 | 25 |
+| CI-RMA | % |  |  |  |  | 5 | 5 |
 <!-- /tableau -->
 
-Intéressement Contrats d’avenir CI-RMA Explications sur l’indicateur : Cet indicateur mesure la part des allocataires de l’ASS bénéficiant d’une mesure d’activation.
+Explications sur l’indicateur : Cet indicateur mesure la part des allocataires de l’ASS bénéficiant d’une mesure d’activation.
 
 Précisions méthodologiques : Ratio (nombre d’allocataires bénéficiant d’une mesure d’activation) / (nombre total de bénéficiaires de l’ASS qui ne sont pas dispensés de recherche d’emploi).
 
@@ -1512,13 +1510,13 @@ Indicateur à construire. Les premières données, relatives à l'année 2006, s
 <!-- tableau id=p043-t323 pages=43 -->
 Indicateur n° 3 : Taux de contrôles des demandeurs d’emploi indemnisés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,32 |  | 0,40 | 0,42 | 0,60 | 0,94 |
-| % | 1,31 |  | 1,00 | 0,93 | 1,20 | 2,72 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indemnisés par le régime d’assurance chômage | % | 0,32 |  | 0,40 | 0,42 | 0,60 | 0,94 |
+| Indemnisés par le régime de solidarité | % | 1,31 |  | 1,00 | 0,93 | 1,20 | 2,72 |
 <!-- /tableau -->
 
-Indemnisés par le régime d’assurance chômage Indemnisés par le régime de solidarité Précisions méthodologiques : Ratio (nombre de contrôles effectués en allocation de retour à l’emploi – ARE) / (nombre de demandeurs d’emploi indemnisés en ARE pour 10 000 demandeurs d’emploi indemnisés). Ratio similaire pour l’ASS.
+Précisions méthodologiques : Ratio (nombre de contrôles effectués en allocation de retour à l’emploi – ARE) / (nombre de demandeurs d’emploi indemnisés en ARE pour 10 000 demandeurs d’emploi indemnisés). Ratio similaire pour l’ASS.
 
 ###### Source des données : DDTEFP - Unédic.
 
@@ -1627,14 +1625,14 @@ Indicateur n° 3 : Taux de satisfaction des offres d’emploi à 6 mois
 <!-- tableau id=p045-t217 pages=45 -->
 Indicateur n° 4 : Taux de sorties durables (supérieures à 6 mois) de la liste des demandeurs d’emploi (DE), dont demandeurs d’emploi inscrits depuis 12 mois, 18 mois
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 35,5 | 37 | 38 |  | 41 | 43 |
-| % | 52,5 | 54 | 55 |  | 57 | 59 |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DE inscrits depuis 12 mois | % | 35,5 | 37 | 38 |  | 41 | 43 |
+| DE inscrits depuis 18 mois | % | 52,5 | 54 | 55 |  | 57 | 59 |
+| Total | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-DE inscrits depuis 12 mois DE inscrits depuis 18 mois Total Explications sur l’indicateur : L’indicateur donne une meilleure représentation de la réinsertion durable que ne le fait le taux de sortie brut (il gomme les effets de radiation suivis d’une réinscription immédiate) et devrait jouer un rôle important dans la mesure des effets du PAP-ND.
+Explications sur l’indicateur : L’indicateur donne une meilleure représentation de la réinsertion durable que ne le fait le taux de sortie brut (il gomme les effets de radiation suivis d’une réinscription immédiate) et devrait jouer un rôle important dans la mesure des effets du PAP-ND.
 
 Précisions méthodologiques : Ratio (nombre de demandeurs d’emploi sortis des listes de l’ANPE au cours de l’année et non réinscrits dans les 6 mois qui suivent) / (nombre moyen de demandeurs d’emploi inscrits à l’ANPE). La mesure des sorties est aussi effectuée pour les demandeurs d’emploi entrés en PAP01 12 mois – 18 mois auparavant.
 
@@ -1734,15 +1732,15 @@ La variété des situations individuelles et des possibilités d'embauche condui
 <!-- tableau id=p047-t107 pages=47 -->
 Indicateur n° 1 : Part des demandeurs d’emploi de longue durée (plus de deux ans) et des seniors dans les bénéficiaires des contrats aidés CIE et CAE
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 38 |  | 34 | 37 | 40 | 40 |
-| % | 26 |  | 26 | 23 | 20 | 20 |
-| % | 45 |  | 45 | 27 | 45 | 45 |
-| % | 20 |  | 19 | 10 | 20 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CIE - Demandeurs d’emploi de longue durée (+ de 2 ans) | % | 38 |  | 34 | 37 | 40 | 40 |
+| CIE - Seniors | % | 26 |  | 26 | 23 | 20 | 20 |
+| CAE - Demandeurs d’emploi de longue durée (+ de 2 ans) | % | 45 |  | 45 | 27 | 45 | 45 |
+| CAE - Seniors | % | 20 |  | 19 | 10 | 20 | 20 |
 <!-- /tableau -->
 
-CIE - Demandeurs d’emploi de longue durée (+ de 2 ans) CIE - Seniors CAE - Demandeurs d’emploi de longue durée (+ de 2 ans) CAE - Seniors Précisions méthodologiques :
+Précisions méthodologiques :
 
 L'historique des réalisations 2003-2004 indiquées pour le CIE sont celles de l’ancien CIE, et pour le CAE celles des CES et des CEC, contrats aidés du secteur non marchand antérieurs à l'entrée en vigueur du plan de cohésion sociale.
 
@@ -1757,15 +1755,15 @@ Pour le nouveau CIE, les prévisions 2005-2006 et la cible pour les seniors sont
 <!-- tableau id=p047-t419 pages=47 -->
 Indicateur n° 2 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie des contrats aidés CIE et CAE, pour les demandeurs d’emploi de longue durée et les seniors
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 58 | 65 |
-| % |  |  |  |  | 59 | 65 |
-| % |  |  |  |  | 23 | 35 |
-| % |  |  |  |  | 21 | 35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  |  |  |  | 58 | 65 |
+| CIE : Seniors sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  |  |  |  | 59 | 65 |
+| CAE : Demandeurs d’emploi de longue durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  |  |  |  | 23 | 35 |
+| CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  |  |  |  | 21 | 35 |
 <!-- /tableau -->
 
-CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE CIE : Seniors sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE CAE : Demandeurs d’emploi de longue durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE Précisions méthodologiques : Pour les sortants de CIE ou CAE demandeurs d’emploi de 2 ans ou plus ou seniors à l’entrée en contrat : (Nombre de personnes en CDI ou CDD de plus de 6 mois, 3 mois après la sortie de CIE ou CAE) / (nombre total de sortants de CIE ou CAE).
+Précisions méthodologiques : Pour les sortants de CIE ou CAE demandeurs d’emploi de 2 ans ou plus ou seniors à l’entrée en contrat : (Nombre de personnes en CDI ou CDD de plus de 6 mois, 3 mois après la sortie de CIE ou CAE) / (nombre total de sortants de CIE ou CAE).
 
 ###### Sources de données : CNASEA / DARES
 
@@ -1778,13 +1776,13 @@ CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouv�
 <!-- tableau id=p048-t107 pages=48 -->
 Indicateur n° 3 : Taux d’insertion dans l’emploi durable 18 mois après la sortie des contrats aidés CIE et CAE, pour les demandeurs d’emploi de longue durée et les seniors, comparativement à une population témoin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| En points |  |  |  |  |  | \+10 |
-| En points |  |  |  |  |  | \+ 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart CIE / population témoin | En points |  |  |  |  |  | \+10 |
+| Ecart CAE / population témoin | En points |  |  |  |  |  | \+ 5 |
 <!-- /tableau -->
 
-Ecart CIE / population témoin Ecart CAE / population témoin Précisions méthodologiques : Cet indicateur nécessite une modélisation du processus d’entrée dans le dispositif afin de définir la population témoin pertinente. Une cible précise est difficile à fixer à ce stade. Les données existantes relatives aux anciens contrats CIE/CES permettent d’établir un taux d’insertion dans l’emploi ordinaire comparativement à une population témoin trois ans après leur sortie du dispositif. Le taux à 18 mois sur l’emploi durable (CDI ou CDD de plus de 6 mois) pour la seule population des demandeurs d'emploi de longue durée et des seniors n’est pas connu. Une cible minimale à viser est que le taux de retour à l’emploi durable, après passage en contrat, soit supérieur à celui d’une population témoin.
+Précisions méthodologiques : Cet indicateur nécessite une modélisation du processus d’entrée dans le dispositif afin de définir la population témoin pertinente. Une cible précise est difficile à fixer à ce stade. Les données existantes relatives aux anciens contrats CIE/CES permettent d’établir un taux d’insertion dans l’emploi ordinaire comparativement à une population témoin trois ans après leur sortie du dispositif. Le taux à 18 mois sur l’emploi durable (CDI ou CDD de plus de 6 mois) pour la seule population des demandeurs d'emploi de longue durée et des seniors n’est pas connu. Une cible minimale à viser est que le taux de retour à l’emploi durable, après passage en contrat, soit supérieur à celui d’une population témoin.
 
 ###### Source des données : DARES
 
@@ -1793,14 +1791,14 @@ Ecart CIE / population témoin Ecart CAE / population témoin Précisions métho
 <!-- tableau id=p048-t318 pages=48 -->
 Indicateur n° 4 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie du contrat d’avenir et du CI-RMA, pour les bénéficiaires de l’ASS et du RMI
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 25 | 40 |
-| % |  |  |  |  | 50 | 70 |
-| % |  |  |  |  |  | 70 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ASS+RMI - Contrat d’avenir | % |  |  |  |  | 25 | 40 |
+| ASS - CI-RMA | % |  |  |  |  | 50 | 70 |
+| RMI - CI-RMA | % |  |  |  |  |  | 70 |
 <!-- /tableau -->
 
-ASS+RMI - Contrat d’avenir ASS - CI-RMA RMI - CI-RMA Explications sur l’indicateur : Cf. 4.1 : Même type de données que pour les CIE/CAE.
+Explications sur l’indicateur : Cf. 4.1 : Même type de données que pour les CIE/CAE.
 
 Précisions méthodologiques : Cet indicateur est à construire pour les bénéficiaires du RMI en CI-RMA.
 
@@ -1811,13 +1809,13 @@ Précisions méthodologiques : Cet indicateur est à construire pour les bénéf
 <!-- tableau id=p048-t505 pages=48 -->
 Indicateur n° 5 : Taux d’insertion dans l’emploi durable 18 mois après la sortie des mesures du contrat d’avenir et du CI- RMA, pour les bénéficiaires de l’ASS et du RMI, comparativement à une population témoin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| En points |  |  |  |  |  | \+5 |
-| En points |  |  |  |  |  | \+10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart Contrat d’avenir / population témoin | En points |  |  |  |  |  | \+5 |
+| Ecart CI-RMA / population témoin | En points |  |  |  |  |  | \+10 |
 <!-- /tableau -->
 
-Ecart Contrat d’avenir / population témoin Ecart CI-RMA / population témoin Précisions méthodologiques : Cet indicateur nécessite une modélisation du processus d’entrée dans le dispositif afin de définir la population témoin pertinente. Une cible précise est difficile à fixer à ce stade. Une cible minimale à viser est que le taux de retour à l’emploi durable, après passage en contrat, soit supérieur à celui d’une population témoin.
+Précisions méthodologiques : Cet indicateur nécessite une modélisation du processus d’entrée dans le dispositif afin de définir la population témoin pertinente. Une cible précise est difficile à fixer à ce stade. Une cible minimale à viser est que le taux de retour à l’emploi durable, après passage en contrat, soit supérieur à celui d’une population témoin.
 
 ###### Source des données : DARES
 
@@ -1826,13 +1824,11 @@ Ecart Contrat d’avenir / population témoin Ecart CI-RMA / population témoin 
 <!-- tableau id=p048-t683 pages=48 -->
 Indicateur n° 6 : Taux de rupture des contrats aidés, dont taux de rupture pour reprise d’emploi durable (CDI, CDD)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 20 |  |  |  | 21 |  |
-| % | 7 |  |  |  | 8 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de rupture | % | 20 |  |  |  | 21 |  |
+| Taux de rupture pour reprise d’emploi durable | % | 7 |  |  |  | 8 |  |
 <!-- /tableau -->
-
-Taux de rupture Taux de rupture pour reprise d’emploi durable
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
@@ -1887,13 +1883,13 @@ Ratio entre le nombre de jeunes sans qualification (VI et Vbis) en CIVIS (numér
 <!-- tableau id=p049-t665 pages=49 -->
 Indicateur n° 2 : Taux d’accès à l’emploi durable (sens BIT) à la sortie d’un contrat d’insertion dans la vie sociale ; dont taux d’accès à l’emploi durable des jeunes sans qualification
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Sans objet |  | Sans objet | Sans objet | 60 |  |
-| % | Sans objet |  | Sans objet | Sans objet | 50 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble | % | Sans objet |  | Sans objet | Sans objet | 60 |  |
+| Jeunes sans qualification | % | Sans objet |  | Sans objet | Sans objet | 50 | 100 |
 <!-- /tableau -->
 
-Ensemble Jeunes sans qualification Précisions méthodologiques : Ratio entre le nombre de jeunes (ou de jeunes sans qualification) en CDI ou CDD de plus de 6 mois à la sortie du CIVIS (numérateur) et le nombre total de sortants (dénominateur).
+Précisions méthodologiques : Ratio entre le nombre de jeunes (ou de jeunes sans qualification) en CDI ou CDD de plus de 6 mois à la sortie du CIVIS (numérateur) et le nombre total de sortants (dénominateur).
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
@@ -1906,13 +1902,13 @@ Ensemble Jeunes sans qualification Précisions méthodologiques : Ratio entre le
 <!-- tableau id=p050-t149 pages=50 -->
 Indicateur n° 3 : Part des bénéficiaires du contrat d’insertion dans la vie sociale accédant à un emploi durable dans un délai inférieur à un an ; dont jeunes sans qualification
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Sans objet |  | Sans objet | Sans objet | 50 | 80 |
-| % | Sans objet |  | Sans objet | Sans objet | 40 | 60 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble | % | Sans objet |  | Sans objet | Sans objet | 50 | 80 |
+| Jeunes sans qualification | % | Sans objet |  | Sans objet | Sans objet | 40 | 60 |
 <!-- /tableau -->
 
-Ensemble Jeunes sans qualification Précisions méthodologiques : Rapport entre le nombre de jeunes (ou de jeunes sans qualification) entrés en CIVIS au cours de l'année (n-1) et ayant accédé à un CDI ou CDD de plus de 6 mois avant un an (numérateur) et le nombre total de jeunes entrés en CIVIS au cours de l'année (n-1) (dénominateur).
+Précisions méthodologiques : Rapport entre le nombre de jeunes (ou de jeunes sans qualification) entrés en CIVIS au cours de l'année (n-1) et ayant accédé à un CDI ou CDD de plus de 6 mois avant un an (numérateur) et le nombre total de jeunes entrés en CIVIS au cours de l'année (n-1) (dénominateur).
 
 NB : Les premiers résultats significatifs ne pourront être disponibles que fin 2005, le dispositif ayant été mis en œuvre à compter de mai 2005.
 
@@ -1987,15 +1983,13 @@ Les SIAE sont financièrement dépendantes. Leur viabilité économique et leur 
 <!-- tableau id=p051-t675 pages=51 -->
 Indicateur n° 1 : Taux d’insertion dans l’emploi durable des personnes sortant d’une structure d’insertion, par catégorie de structure (EI, ETTI, AI, ACI)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | nd |  | nd | nd | 30 | 30 |
-| % | nd |  | nd | nd | 40 | 40 |
-| % | nd |  | nd | nd | 40 | 40 |
-| % | nd |  | nd | nd | 20 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Entreprise d’insertion (EI) | % | nd |  | nd | nd | 30 | 30 |
+| Entreprise de travail temporaire d’insertion (ETTI) | % | nd |  | nd | nd | 40 | 40 |
+| Association intermédiaire (AI) | % | nd |  | nd | nd | 40 | 40 |
+| Atelier chantier d’insertion (ACI) | % | nd |  | nd | nd | 20 | 20 |
 <!-- /tableau -->
-
-Entreprise d’insertion (EI) Entreprise de travail temporaire d’insertion (ETTI) Association intermédiaire (AI) Atelier chantier d’insertion (ACI)
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
@@ -2012,22 +2006,20 @@ Pour 2005, aucune prévision ne peut être établie à ce stade : pour les assoc
 <!-- tableau id=p052-t236 pages=52 -->
 Indicateur n° 2 : Ciblage des publics en dispositif d’insertion par l’activité économique (titulaires du RMI, de l’ASS ou de l’API ; demandeurs d’emploi de longue durée (plus de deux ans) ; jeunes non qualifiés)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 34 |  |  |  | 40 | 40 |
-| % | 34 |  |  |  | 25 | 25 |
-| % | nd | nd | nd | nd | 13 | 13 |
-| % | 62 |  | nd |  | 60 | 65 |
-| % | 46 |  | nd |  | 45 | 50 |
-| % | 32 |  | nd |  | 30 | 50 |
-| % | 82 |  | nd |  | 80 | 85 |
-| % | 26 |  |  |  | 25 | 30 |
-| % | 30 |  |  |  | 30 | 35 |
-| % | 35 |  |  |  | 35 | 35 |
-| % | nd |  |  |  | 45 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble des structures : Titulaires d’un minimum social (RMI, ASS, API) | % | 34 |  |  |  | 40 | 40 |
+| Ensemble des structures : CLD+ de 2 ans | % | 34 |  |  |  | 25 | 25 |
+| Ensembles des structures : Jeunes non qualifiés | % | nd | nd | nd | nd | 13 | 13 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : EI | % | 62 |  | nd |  | 60 | 65 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ETTI | % | 46 |  | nd |  | 45 | 50 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : AI | % | 32 |  | nd |  | 30 | 50 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ACI | % | 82 |  | nd |  | 80 | 85 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : EI | % | 26 |  |  |  | 25 | 30 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : ETTI | % | 30 |  |  |  | 30 | 35 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : AI | % | 35 |  |  |  | 35 | 35 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : ACI | % | nd |  |  |  | 45 | 50 |
 <!-- /tableau -->
-
-Ensemble des structures : Titulaires d’un minimum social (RMI, ASS, API) Ensemble des structures : CLD+ de 2 ans Ensembles des structures : Jeunes non qualifiés Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : EI Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ETTI Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : AI Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ACI Part des CLD de plus de deux ans parmi les personnes embauchées : EI Part des CLD de plus de deux ans parmi les personnes embauchées : ETTI Part des CLD de plus de deux ans parmi les personnes embauchées : AI Part des CLD de plus de deux ans parmi les personnes embauchées : ACI
 
 Explications sur l’indicateur : Cet indicateur de ciblage témoigne de l’effort réalisé par les acteurs du SPE pour accueillir en priorité dans les structures les personnes les plus en difficulté.
 
@@ -3993,13 +3985,13 @@ Sources des données : Collecte manuelle des informations à partir des conventi
 <!-- tableau id=p098-t107 pages=98 -->
 Indicateur n° 2 : Part des bas niveaux de qualification (BNQ) et des salariés expérimentés (seniors) dans les publics bénéficiaires de ce dispositif
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | nd |  |  |  | 70 | 80 |
-| % | nd |  |  |  | 30 | 35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BNQ | % | nd |  |  |  | 70 | 80 |
+| Seniors | % | nd |  |  |  | 30 | 35 |
 <!-- /tableau -->
 
-BNQ Seniors Les salariés expérimentés sont désormais considérés comme prioritaires dans le dispositif EDEC. En effet, l'ordonnance de simplification 2005-731 du 30 juin 2005 du droit à la formation professionnelle et de l'emploi parue au Journal officiel du 1er juillet 2005 institue comme objectif prioritaire la prévention des risques d'inadaptation à l'emploi et le maintien dans l'emploi des salariés en deuxième partie de carrière, ce qui n'était pas le cas dans le dispositif EDDF institué par l'article L 951-5 du code du travail qui est abrogé.
+Les salariés expérimentés sont désormais considérés comme prioritaires dans le dispositif EDEC. En effet, l'ordonnance de simplification 2005-731 du 30 juin 2005 du droit à la formation professionnelle et de l'emploi parue au Journal officiel du 1er juillet 2005 institue comme objectif prioritaire la prévention des risques d'inadaptation à l'emploi et le maintien dans l'emploi des salariés en deuxième partie de carrière, ce qui n'était pas le cas dans le dispositif EDDF institué par l'article L 951-5 du code du travail qui est abrogé.
 
 Précisions méthodologiques : Les notions de salariés de bas niveaux de qualification ou vieillissants ne couvrent pas l'ensemble des publics mais sont prioritaires. La définition retenue exclut des salariés plus qualifiés ou plus jeunes, mais dont la situation relève cependant des inadaptations à l'emploi à mi-carrière et légitime l'intervention de l'Etat.
 
@@ -4300,14 +4292,14 @@ Les indicateurs de performance retenus mesurent à la fois l’attractivité de 
 <!-- tableau id=p103-t380 pages=103 -->
 Indicateur n° 1 : Proportion de titres délivrés correspondant à des métiers en tension (service à la personne, ...)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 30,4 |  | nd |  | 34 | 37 |
-| % | 21 |  | nd |  | 25 | nd |
-| % | 57 |  | nd |  | 60 | nd |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 30,4 |  | nd |  | 34 | 37 |
+| dont AFPA | % | 21 |  | nd |  | 25 | nd |
+| dont centres agréés | % | 57 |  | nd |  | 60 | nd |
 <!-- /tableau -->
 
-Total dont AFPA dont centres agréés Précisions méthodologiques : Cette proportion sera calculée par le nombre de personnes ayant acquis un titre professionnel correspondant à des métiers en tension, rapporté au nombre total de personnes ayant acquis un titre professionnel.
+Précisions méthodologiques : Cette proportion sera calculée par le nombre de personnes ayant acquis un titre professionnel correspondant à des métiers en tension, rapporté au nombre total de personnes ayant acquis un titre professionnel.
 
 Sources des données : Système d'information de l'AFPA, à partir de 2006 un nouveau système d'information (application VALCE) permettra de renseigner cet indicateur.
 
@@ -4334,18 +4326,18 @@ Sources des données : Système d'information de l'AFPA, à partir de 2006 une e
 <!-- tableau id=p104-t107 pages=104 -->
 Indicateur n° 3 : Taux d’insertion dans l’emploi durable (CDI ou CDD de plus de 6 mois) des personnes ayant obtenu un titre professionnel correspondant à des métiers en tension
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 70 |  | nd |  | 70 | 75 |
-| % | 75 |  | nd |  |  |  |
-| % | 58 |  | nd |  |  |  |
-| % | 55 |  | nd |  |  |  |
-| % | 72 |  | nd |  |  |  |
-| % | 53 |  | nd |  |  |  |
-| % | 65 |  | nd |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 70 |  | nd |  | 70 | 75 |
+| Conduite | % | 75 |  | nd |  |  |  |
+| Maçons | % | 58 |  | nd |  |  |  |
+| Peintres | % | 55 |  | nd |  |  |  |
+| Aides à domicile | % | 72 |  | nd |  |  |  |
+| Restauration | % | 53 |  | nd |  |  |  |
+| Serveurs | % | 65 |  | nd |  |  |  |
 <!-- /tableau -->
 
-Total Conduite Maçons Peintres Aides à domicile Restauration Serveurs Précisions méthodologiques : Cet indicateur sera calculé au niveau régional et national, et décliné en 6 métiers, il ne concerne que les personnes ayant réalisé leur parcours de formation à l'AFPA. Ce taux de placement est à analyser avec précaution car très sensible à la conjoncture économique.
+Précisions méthodologiques : Cet indicateur sera calculé au niveau régional et national, et décliné en 6 métiers, il ne concerne que les personnes ayant réalisé leur parcours de formation à l'AFPA. Ce taux de placement est à analyser avec précaution car très sensible à la conjoncture économique.
 
 Sources des données : Système d'information de l'AFPA, une enquête de placement auprès des candidats issus des centres agréés devrait être mise au point en 2006 par la DGEFP.
 
@@ -7196,16 +7188,16 @@ Par ailleurs, la mission Travail et emploi est caractérisée par l’importance
 <!-- tableau id=p166-t164 pages=166 -->
 Indicateur n° 1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 65 | 85 |
-| % |  |  |  |  | 65 | 85 |
-| % |  |  |  |  | 65 | 85 |
-| % |  |  |  |  | 65 | 85 |
-| % |  |  |  |  | 65 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prog. 133 Développement de l’emploi | % |  |  |  |  | 65 | 85 |
+| Prog. 102 Accès et retour à l’emploi | % |  |  |  |  | 65 | 85 |
+| Prog. 103 Accompagnement des mutations économiques, sociales et démographiques | % |  |  |  |  | 65 | 85 |
+| Prog. 111 Amélioration de la qualité de l’emploi et des relations du travail | % |  |  |  |  | 65 | 85 |
+| Prog. 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | % |  |  |  |  | 65 | 85 |
 <!-- /tableau -->
 
-Prog. 133 Développement de l’emploi Prog. 102 Accès et retour à l’emploi Prog. 103 Accompagnement des mutations économiques, sociales et démographiques Prog. 111 Amélioration de la qualité de l’emploi et des relations du travail Prog. 155 Conception, gestion et évaluation des politiques de l’emploi et du travail Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : DAGEMO
 

@@ -580,39 +580,13 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p027-t433 pages=27 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 1 (a) | 1 (a) | 1 (a) |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances ayant donné lieu, au cours de l’année, à renouvellement | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à rééchelonnement | Nombre | 0 | 0 | 1 (a) | 1 (a) | 1 (a) | 0 |
+| Avances ayant donné lieu, au cours de l’année, à constatation d’une perte probable | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à renouvellement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à rééchelonnement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à constatation d’une perte probable
 
 Commentaires techniques (a) L’avance accordée en 2009 à l’Agence de financement des infrastructures de transport de France (AFITF) a fait l’objet d’un rééchelonnement en 2012 pour le montant restant à rembourser.
 

@@ -3456,13 +3456,13 @@ Données estimées à partir de l’échantillon national des allocataires de la
 <!-- tableau id=p087-t176 pages=87 -->
 Indicateur n° 2 : Pourcentage de bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, basculant vers le RMI, autres minima, activités, autre...
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 22 |  |  |  | 21 |  |
-| % | 22 |  |  |  | 21 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| API courte | % | 22 |  |  |  | 21 |  |
+| API longue | % | 22 |  |  |  | 21 |  |
 <!-- /tableau -->
 
-API courte API longue Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’indicateur proposé dans le présent PAP circonscrit le suivi des bénéficiaires à leur sortie vers le RMI (appréciée un an après la sortie de l’API), qui indique a contrario les allocataires qui n’ont pas trouvé le chemin de l’autonomie, que ce soit par la fin de l’isolement ou par la reprise d’activité. En effet, aucune source ne fournit actuellement l’information relative à la sortie vers l’activité ou vers d’autres minima sociaux. En tout état de cause, le basculement vers d’autres minima sociaux que le RMI est très marginal.
 
@@ -5747,13 +5747,13 @@ L’évolution des dépenses moyennes par bénéficiaire de la CMUc doit être c
 <!-- tableau id=p143-t543 pages=143 -->
 Indicateur n° 1 : Part des contrôles des bénéficiaires de la CMUc par la Caisse nationale de l’assurance maladie des travailleurs salariés consacrés aux priorités suivantes :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 40 | 100 |
-| % |  |  |  |  | 40 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Contrôle des ressources des bénéficiaires de la CMUc | % |  |  |  |  | 40 | 100 |
+| Contrôle du bon usage de la carte vitale par le(s) seul(s) bénéficiaires(s) de la CMUc | % |  |  |  |  | 40 | 100 |
 <!-- /tableau -->
 
-Contrôle des ressources des bénéficiaires de la CMUc Contrôle du bon usage de la carte vitale par le(s) seul(s) bénéficiaires(s) de la CMUc Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers
+Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers
 
 - Sources des données : CNAMTS.
 
@@ -7021,14 +7021,12 @@ Il s’agit, dans le cadre de dispositions contractuelles à définir avec les a
 <!-- tableau id=p172-t097 pages=172 -->
 Indicateur n° 1 : Taux de réponse des permanences téléphoniques nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 34,8 |  | 38,9 | 40 | 45 | 58,4 |
-| % | 23,6 |  | 33,1 | 35 | 40 | 49,7 |
-| % |  |  | 100 | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FNSF (Fédération nationale solidarité femmes) | % | 34,8 |  | 38,9 | 40 | 45 | 58,4 |
+| CFCV (Collectif féministe contre le viol) | % | 23,6 |  | 33,1 | 35 | 40 | 49,7 |
+| AVFT (Association européenne contre les violences faites aux femmes au travail) | % |  |  | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
-
-FNSF (Fédération nationale solidarité femmes) CFCV (Collectif féministe contre le viol) AVFT (Association européenne contre les violences faites aux femmes au travail)
 
 ###### Précisions méthodologiques :
 
@@ -7770,15 +7768,11 @@ L’activité de contrôle et d’inspection des DRASS et DDASS est une fonction
 <!-- tableau id=p191-t356 pages=191 -->
 Indicateur n° 1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Année de lancement |  | 6 | 10 | 10 |  |
-| % | Non disponible |  | 3,5 | 3 | 3 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prévention de la légionellose dans les établissements de santé : pourcentage des établissements contrôlés | % | Année de lancement |  | 6 | 10 | 10 |  |
+| Lutte contre la maltraitance en institution : pourcentage des établissements contrôlés | % | Non disponible |  | 3,5 | 3 | 3 |  |
 <!-- /tableau -->
-
-Prévention de la légionellose dans les établissements de santé : pourcentage des établissements contrôlés
-
-Lutte contre la maltraitance en institution : pourcentage des établissements contrôlés
 
 ###### Précisions méthodologiques :
 
@@ -7797,15 +7791,11 @@ L’indicateur retenu pour mesurer la progression vers cet objectif est l’indi
 <!-- tableau id=p192-t097 pages=192 -->
 Indicateur n° 1 : Impact des campagnes nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % population cible | 32,5 |  | 34 | 35 | 35 |  |
-| % population cible | 50 |  | 34 | 35 | 35 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Score de reconnaissance de la campagne | % population cible | 32,5 |  | 34 | 35 | 35 |  |
+| Score d’intention de modification de l’opinion ou du comportement | % population cible | 50 |  | 34 | 35 | 35 |  |
 <!-- /tableau -->
-
-Score de reconnaissance de la campagne
-
-Score d’intention de modification de l’opinion ou du comportement
 
 ###### Précisions méthodologiques :
 
@@ -8321,13 +8311,11 @@ L’indicateur sera déterminé pour la première fois au début 2006.
 <!-- tableau id=p201-t630 pages=201 -->
 Indicateur n° 2 : Dépenses de fonctionnement
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| indice |  |  |  | 100 | 100 | 100 |
-| indice |  |  |  | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration centrale | indice |  |  |  | 100 | 100 | 100 |
+| Services déconcentrés | indice |  |  |  | 100 | 100 | 100 |
 <!-- /tableau -->
-
-Administration centrale Services déconcentrés
 
 ###### Précisions méthodologiques :
 

@@ -1050,35 +1050,13 @@ Indicateur PLF 2009 retiré du PLF 2010. Les dossiers d'investissements étrange
 <!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 <!-- tableau id=p034-t113 pages=34 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Unité | 2 | - | 2,2 | - | 2,18 |
-| Unité | 0,9 |  | 1 | - | 0,82 |
-| Unité | 0,324 |  | 0,39 | - | 0,89 |
-| Unité | 1,7 |  | 1,9 | - | 1,64 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de publications par chercheur : ENSTA | Unité | 2 | - | 2,2 | - | 2,18 | 2,4 |
+| Publications par chercheur : ENSIETA | Unité | 0,9 |  | 1 | - | 0,82 | 1,1 |
+| Nombre de publications par chercheur : ISAé | Unité | 0,324 |  | 0,39 | - | 0,89 | 0,5 |
+| Nombre de publications par chercheur : Polytechnique | Unité | 1,7 |  | 1,9 | - | 1,64 | 2,1 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Nombre de publications par chercheur :
-
-2,4
-
-ENSTA
-
-Publications par chercheur : ENSIETA 1,1
-
-Nombre de publications par chercheur :
-
-0,5
-
-ISAé
-
-Nombre de publications par chercheur :
-
-2,1
-
-Polytechnique
 
 Commentaires techniques
 
@@ -5146,73 +5124,19 @@ Les contrats à forte réactivité assignés à l’armée de l’air sont assur
 <!-- tableau id=p130-t346 pages=130 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 4 577 | 4 474 | 5 000 | 5 000 | 4 672 |
-| Nombre de recrutés | 14 975 | 15 142 | 14 100 | 14 100 | 14 091 |
-| € | 4 438 | 4 688 | 4 700 | 4 700 | 4 741 |
-| Nombre de recrutés | 3 596 | 3 377 | 3 050 | 3 050 | 3 463 |
-| € | 5 259 | 5 602 | 4 800 | 7 800 | 4 963 |
-| Nombre de recrutés | 3 322 | 3 106 | 2 800 | 2 800 | 3 276 |
-| € | 1 040 | 1 390 | 1 100 | 1 100 | 1 340 |
-| Nombre de recrutés | 278 | 208 | 260 | 260 | 213 |
-| € | 3 310 | 3 506 | 3 200 | 3 200 | 3 337 |
-| Nombre de recrutés | 528 | 551 | 575 | 575 | 593 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | € | 4 577 | 4 474 | 5 000 | 5 000 | 4 672 | 5 000 |
+| Nombre de personnes ayant été recrutées : terre | Nombre de recrutés | 14 975 | 15 142 | 14 100 | 14 100 | 14 091 | 13 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | € | 4 438 | 4 688 | 4 700 | 4 700 | 4 741 | 4 700 |
+| Nombre de personnes ayant été recrutées : mer | Nombre de recrutés | 3 596 | 3 377 | 3 050 | 3 050 | 3 463 | 3 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : air | € | 5 259 | 5 602 | 4 800 | 7 800 | 4 963 | 4 700 |
+| Nombre de personnes ayant été recrutées : air | Nombre de recrutés | 3 322 | 3 106 | 2 800 | 2 800 | 3 276 | 2 650 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | € | 1 040 | 1 390 | 1 100 | 1 100 | 1 340 | 1 100 |
+| Nombre de personnes ayant été recrutées : Service des essences des armées (SEA) | Nombre de recrutés | 278 | 208 | 260 | 260 | 213 | 260 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA) | € | 3 310 | 3 506 | 3 200 | 3 200 | 3 337 | 3 200 |
+| Nombre de personnes ayant été recrutées : Service de santé des armées (SSA) | Nombre de recrutés | 528 | 551 | 575 | 575 | 593 | 565 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Coût annuel de recrutement par personne
-
-5 000
-
-ayant été recrutée : terre
-
-Nombre de personnes ayant été recrutées
-
-13 000
-
-: terre
-
-Coût annuel de recrutement par personne
-
-4 700
-
-ayant été recrutée : mer
-
-Nombre de personnes ayant été recrutées
-
-3 000
-
-: mer
-
-Coût annuel de recrutement par personne
-
-4 700
-
-ayant été recrutée : air
-
-Nombre de personnes ayant été recrutées
-
-2 650
-
-: air
-
-Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA)
-
-Nombre de personnes ayant été recrutées
-
-260
-
-: Service des essences des armées (SEA)
-
-Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA)
-
-Nombre de personnes ayant été recrutées
-
-565
-
-: Service de santé des armées (SSA)
 
 Commentaires techniques
 
@@ -5221,10 +5145,6 @@ L’indicateur du PLF 2009 est abandonné au PLF 2010. Il est remplacé par « l
 Source des données : les états-majors d'armée, directions et services.
 
 Explications sur la construction de l’indicateur : l’indicateur est le ratio de la somme des coûts de la chaîne de recrutement et des prestations versées aux recrutés sur le nombre de recrutés militaires dans l’année.
-
-[^1]: 1 100
-
-[^3]: 3 200
 
 <!-- p. 131 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 131 -->
@@ -15947,46 +15867,14 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- tableau id=p383-t603 pages=383 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 62 | 70,5 | 85 | 64 | 57,3 |
-| mois | 1,96 | 0,5 | 2,25 | - | 4,36 |
-| % | 100 | 100 | 90 | - | 100 |
-| % | 110 | 95 | 90 | - | 98 |
-| % | ND | ND | 85 | - | 89 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement principales du système de forces | % | 62 | 70,5 | 85 | 64 | 57,3 | 87,5 |
+| Évolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces | mois | 1,96 | 0,5 | 2,25 | - | 4,36 | 1,75 |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | 100 | 100 | 90 | - | 100 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 110 | 95 | 90 | - | 98 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND | 85 | - | 89 | 90 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Progression dans la réalisation des
-
-87,5
-
-opérations d’armement principales du système de forces
-
-Évolution annuelle moyenne des délais de
-
-1,75
-
-réalisation des opérations d’armement principales du système de forces
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 <!-- p. 384 -->
 <!-- entete-page: 384 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
@@ -16045,46 +15933,14 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- tableau id=p385-t467 pages=385 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 64 | 57,5 | 85 | 88,2 | 52,1 |
-| mois | 2,14 | 2 | 2,25 | - | 4,94 |
-| % | 100 | 100 | 90 | - | 99,9 |
-| % | 104 | 67 | 90 | - | 95 |
-| % | ND | ND | 85 | - | 61 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement principales du système de forces | % | 64 | 57,5 | 85 | 88,2 | 52,1 | 87,5 |
+| Évolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces | mois | 2,14 | 2 | 2,25 | - | 4,94 | 1,75 |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | 100 | 100 | 90 | - | 99,9 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 104 | 67 | 90 | - | 95 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND | 85 | - | 61 | 90 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Progression dans la réalisation des
-
-87,5
-
-opérations d’armement principales du système de forces
-
-Évolution annuelle moyenne des délais de
-
-1,75
-
-réalisation des opérations d’armement principales du système de forces
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 Commentaires techniques
 
@@ -16251,46 +16107,14 @@ Cet indicateur est constitué à partir des informations fournies par le contrô
 <!-- tableau id=p390-t336 pages=390 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,19 | 3,55 | 2 | - | 0 |
-| % | -0,98 | -0,62 | 2 | - | -3,35 |
-| % | 1,42 | 0,27 | 2 | - | 0 |
-| % | 0,19 | 0,23 | 2 | - | -0,02 |
-| % | -0,25 | 0,11 | 2 | - | 0,16 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces dissuasion | % | 0,19 | 3,55 | 2 | - | 0 | 1 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces commandement et maîtrise de l’information | % | -0,98 | -0,62 | 2 | - | -3,35 | 1 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces projection-mobilité-soutien | % | 1,42 | 0,27 | 2 | - | 0 | 1 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces engagement et combat | % | 0,19 | 0,23 | 2 | - | -0,02 | 1 |
+| Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du système de forces protection et sauvegarde | % | -0,25 | 0,11 | 2 | - | 0,16 | 1 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Evolution annuelle moyenne des devis à
-
-1
-
-terminaison des opérations d’armement principales du système de forces dissuasion
-
-Evolution annuelle moyenne des devis à
-
-1
-
-terminaison des opérations d’armement principales du système de forces commandement et maîtrise de l’information
-
-Evolution annuelle moyenne des devis à
-
-1
-
-terminaison des opérations d’armement principales du système de forces projection-mobilité-soutien
-
-Evolution annuelle moyenne des devis à
-
-1
-
-terminaison des opérations d’armement principales du système de forces engagement et combat
-
-Evolution annuelle moyenne des devis à
-
-1
-
-terminaison des opérations d’armement principales du système de forces protection et sauvegarde
 
 Commentaires techniques
 

@@ -688,39 +688,13 @@ Le tableau, ci-dessus, indique pour 2008 :
 <!-- tableau id=p033-t531 pages=33 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 33,2 | 29,6 | N.D. | 25 | 15 |
-| % | 43,7 | 48,2 | N.D. | 51 | 57 |
-| % | 12,7 | 12,0 | N.D. | 14 | 15 |
-| % | 10,4 | 10,2 | N.D. | 12 | 13 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des subventions du CNDS inférieures à 750 € | % | 33,2 | 29,6 | N.D. | 25 | 15 | 0 |
+| Part des subventions du CNDS comprises entre 750 € et 2 500 € | % | 43,7 | 48,2 | N.D. | 51 | 57 | 70 |
+| Part des subventions du CNDS comprises entre 2 500 € et 5 000 € | % | 12,7 | 12,0 | N.D. | 14 | 15 | 15 |
+| Part des subventions du CNDS supérieures à 5 000 € | % | 10,4 | 10,2 | N.D. | 12 | 13 | 15 |
 <!-- /tableau -->
-
-2011 Cible
-
-Part des subventions du CNDS inférieures
-
-0
-
-à 750 €
-
-Part des subventions du CNDS comprises
-
-70
-
-entre 750 € et 2 500 €
-
-Part des subventions du CNDS comprises
-
-15
-
-entre 2 500 € et 5 000 €
-
-Part des subventions du CNDS
-
-15
-
-supérieures à 5 000 €
 
 Précisions méthodologiques
 

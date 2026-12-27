@@ -762,33 +762,15 @@ Cet emploi soutenu de la police technique et scientifique doit être mené tant 
 <!-- tableau id=p033-t455 pages=33 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 30,39 | 31,61 | 33,5 | 33,5 | 35 |
-| % | 12,37 | 12,67 | 13,5 | 13,5 | 14 |
-| % | 51,37 | 48,18 | 52 | 52 | 52 |
-| % | 46,13 | 49,57 | 48,5 | 48,5 | 50 |
-| % | 51,96 | 52,37 | 54,1 | 54,1 | 56 |
-| % | 9,70 | 10,17 |  | 10,70 | 12 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux global d’élucidation | % | 30,39 | 31,61 | 33,5 | 33,5 | 35 | 38% en 2009 |
+| dont : vols, y compris recels | % | 12,37 | 12,67 | 13,5 | 13,5 | 14 | en hausse |
+| dont : escroqueries et infractions économiques et financières | % | 51,37 | 48,18 | 52 | 52 | 52 | en hausse |
+| dont : autres infractions dont stupéfiants | % | 46,13 | 49,57 | 48,5 | 48,5 | 50 | en hausse |
+| dont : atteintes volontaires à l’intégrité physique (AVIP) | % | 51,96 | 52,37 | 54,1 | 54,1 | 56 | en hausse |
+| dont : taux d’élucidation de délinquance de voie publique | % | 9,70 | 10,17 |  | 10,70 | 12 | en hausse |
 <!-- /tableau -->
-
-2010 Cible
-
-Taux global d’élucidation 38% en 2009 dont : vols, y compris recels en hausse dont : escroqueries et infractions
-
-en hausse
-
-économiques et financières dont : autres infractions dont stupéfiants en hausse dont : atteintes volontaires à l’intégrité
-
-en hausse
-
-physique (AVIP)
-
-dont : taux d’élucidation de délinquance de
-
-en hausse
-
-voie publique
 
 Précisions méthodologiques : Les prévisions des taux d’élucidation des 4 grandes catégories d’infractions ont été calculées sur la base d’une part constante des catégories dans l’ensemble des faits constatés et d’une répartition également constante des taux d’élucidation des catégories concernées dans le taux global d’élucidation. Il convient, pour une analyse pertinente du taux d’élucidation, de rappeler qu’un fait constaté en 2007 ne sera pas systématiquement élucidé la même année mais peut s’intégrer dans le taux d’élucidation de l’année suivante. Source des données : la collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par la direction centrale de la police judiciaire (DCPJ) et fait l’objet d’une restitution mensuelle, semestrielle et annuelle. Le taux d’élucidation en zone police s’établissait en 2006 globalement à 31,61% et, détaillé par catégories de la délinquance, à 12,67% pour les vols, 48,18% pour les escroqueries et infractions économiques et financières, 52,37% pour les violences contre les personnes , 49,57% pour les autres infractions dont les stupéfiants et 10,17% pour le taux d'élucidation de délinquance de voie publique.
 

@@ -791,32 +791,12 @@ La création d’un nouvel indicateur sur le suivi de la contractualisation entr
 <!-- tableau id=p034-t432 pages=34 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - |  | - | 25 |
-| % | - | - |  | - | 25 |
-| % | 23,9 | 20 | 27 | 27 | 27,5 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des personnes hébergées en CHRS accédant à un logement adapté | % | - | - |  | - | 25 | ≥ 35 |
+| Part des personnes hébergées en CHRS accédant à un logement autonome | % | - | - |  | - | 25 | ≥ 35 |
+| Part des personnes hébergées en CHRS accédant à un emploi | % | 23,9 | 20 | 27 | 27 | 27,5 | ≥ 30 |
 <!-- /tableau -->
-
-2013 Cible
-
-Part des personnes hébergées en CHRS
-
-≥ 35
-
-accédant à un logement adapté
-
-Part des personnes hébergées en CHRS
-
-≥ 35
-
-accédant à un logement autonome
-
-Part des personnes hébergées en CHRS
-
-≥ 30
-
-accédant à un emploi
 
 Précisions méthodologiques
 
@@ -2962,26 +2942,16 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient d’agi
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 107 -->
 
 <!-- tableau id=p107-t113 pages=107 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 9,7 | 9,9 | 10 | 10 | 10,1 |
-| % | 6,15 | 6,4 | 6,5 | 6,5 | 6,5 |
-| % | 9,17 | 9,4 | 9,5 | 9,5 | 9,6 |
-| % | 11,1 | 11,5 | 11,6 | 11,6 | 11,7 |
-| % | 12,38 | 12,7 | 12,8 | 12,8 | 12,9 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1-1-2 Taux de mobilité dans le parc social | % | 9,7 | 9,9 | 10 | 10 | 10,1 | 10,2 |
+| En zone A | % | 6,15 | 6,4 | 6,5 | 6,5 | 6,5 | 6,6 |
+| En zone B1 | % | 9,17 | 9,4 | 9,5 | 9,5 | 9,6 | 9,6 |
+| En zone B2 | % | 11,1 | 11,5 | 11,6 | 11,6 | 11,7 | 11,8 |
+| En zone C | % | 12,38 | 12,7 | 12,8 | 12,8 | 12,9 | 12,9 |
 <!-- /tableau -->
 
-2013 Cible
-
-1-1-2 Taux de mobilité dans le parc social 10,2
-
-En zone A 6,6
-
-En zone B1 9,6
-
-En zone B2 11,8
-
-En zone C 12,9 Précisions méthodologiques
+Précisions méthodologiques
 
 Sous-indicateur 1-1-1 « Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne » :
 
@@ -3248,25 +3218,11 @@ Cet objectif concourt à la politique transversale « lutte contre le changement
 <!-- tableau id=p115-t148 pages=115 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| TWh | 498 | nd | 507 | 507 | 508 |
-| Twh | 342 | nd | 344 | 344 | 342 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consommation énergétique globale des logements, corrigée des variations climatiques | TWh | 498 | nd | 507 | 507 | 508 | 499 |
+| Dont consommation d’énergie pour le chauffage | Twh | 342 | nd | 344 | 344 | 342 | 326 |
 <!-- /tableau -->
-
-2015 Cible
-
-Consommation énergétique globale des
-
-499
-
-logements, corrigée des variations climatiques
-
-Dont consommation d’énergie pour le
-
-326
-
-chauffage
 
 Précisions méthodologiques
 

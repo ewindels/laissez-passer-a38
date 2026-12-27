@@ -4072,26 +4072,16 @@ Mode de calcul : L’indicateur mesure le taux de revues validées positivement 
 <!-- tableau id=p122-t429 pages=122 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | SO | 92 | ND | SO | ND |
-| % | SO | 0 | ND | SO | ND |
-| % | SO | 8 | ND | SO | ND |
-| % | SO | 0 | ND | SO | ND |
-| % | SO | 0 | ND | SO | ND |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de mesures "observées" | % | SO | 92 | ND | SO | ND |  |
+| Taux de mesures "partiellement observées" | % | SO | 0 | ND | SO | ND |  |
+| Taux de mesures "en cours de mise en oeuvre" | % | SO | 8 | ND | SO | ND |  |
+| Taux de mesures "en retard de mise en oeuvre" | % | SO | 0 | ND | SO | ND |  |
+| Taux de mesures "non observées" | % | SO | 0 | ND | SO | ND |  |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-Taux de mesures "observées"
-
-Taux de mesures "partiellement observées"
-
-Taux de mesures "en cours de mise en oeuvre"
-
-Taux de mesures "en retard de mise en oeuvre"
-
-Taux de mesures "non observées" Commentaires techniques
+Commentaires techniques
 
 Source des données : DG Trésor.
 

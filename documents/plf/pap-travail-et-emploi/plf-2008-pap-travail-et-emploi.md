@@ -689,60 +689,16 @@ La variété des situations individuelles et des possibilités d'embauches condu
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 31 -->
 
 <!-- tableau id=p031-t113 pages=31 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 22 | 28 | 26 | 28 |
-| % |  | 20 | 26 | 22 | 24 |
-| % |  |  |  |  | - |
-| % |  | 15 | 26 | 16 | 18 |
-| % |  | 19 | 30 | 20 | 22 |
-| % |  |  |  |  | - |
-| % |  | 22 | 28 | 25 | 27 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAE : Demandeurs d’emploi de longue durée (plus de 2 ans) sortis d’un CAE et ayant retrouvé un emploi durable / total des demandeurs d’emploi de longue durée (plus de 2 ans) sortis du CAE | % |  | 22 | 28 | 26 | 28 | >28 |
+| CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des seniors sortis du CAE | % |  | 20 | 26 | 22 | 24 | >24 |
+| CAE : ensemble des sortants des DOM ayant retrouvé un emploi durable / total des sorties du CAE dans les DOM | % |  |  |  |  | - | - |
+| Contrat d’avenir : bénéficiaires du RMI sortis d’un contrat d’avenir et ayant retrouvé un emploi durable /total des bénéficiaires du RMI sortis du contrat d’avenir | % |  | 15 | 26 | 16 | 18 | >18 |
+| Contrat d’avenir : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable / total des bénéficiaires de l’ASS, de l’API et de l’AAH sortis du contrat d’avenir | % |  | 19 | 30 | 20 | 22 | >22 |
+| Contrat d’avenir : ensemble des sortants des DOM ayant retrouvé un emploi durable / total des sorties du contrat d’avenir dans les DOM | % |  |  |  |  | - | - |
+| CIRMA : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable / total des bénéficiaires de l’ASS, de l’API et de l’AAH sortis du CI-RMA | % |  | 22 | 28 | 25 | 27 | >27 |
 <!-- /tableau -->
-
-2010 Cible
-
-CAE : Demandeurs d’emploi de longue
-
->28
-
-durée (plus de 2 ans) sortis d’un CAE et ayant retrouvé un emploi durable / total des demandeurs d’emploi de longue durée (plus de 2 ans) sortis du CAE
-
-CAE : Seniors sortis d’un CAE et ayant
-
->24
-
-retrouvé un emploi durable / total des seniors sortis du CAE
-
-CAE : ensemble des sortants des DOM
-
--
-
-ayant retrouvé un emploi durable / total des sorties du CAE dans les DOM
-
-Contrat d’avenir : bénéficiaires du RMI
-
->18
-
-sortis d’un contrat d’avenir et ayant retrouvé un emploi durable /total des bénéficiaires du RMI sortis du contrat d’avenir
-
-Contrat d’avenir : bénéficiaires de l’ASS,
-
->22
-
-de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable / total des bénéficiaires de l’ASS, de l’API et de l’AAH sortis du contrat d’avenir
-
-Contrat d’avenir : ensemble des sortants
-
--
-
-des DOM ayant retrouvé un emploi durable / total des sorties du contrat d’avenir dans les DOM
-
-CIRMA : bénéficiaires de l’ASS, de l’API et
-
->27
-
-de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable / total des bénéficiaires de l’ASS, de l’API et de l’AAH sortis du CI-RMA
 
 Précisions méthodologiques : Ratio :
 
@@ -4566,53 +4522,15 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer effic
 <!-- tableau id=p152-t399 pages=152 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 27,9 |  | 29,5 | 32 |
-| % |  | 3,13 |  | 3,5 | 4 |
-| % |  | 10 |  | 10 | 11 |
-| % |  | 2,15 |  | 3 | 3 |
-| % |  | 2,65 |  | 3 | 4 |
-| % |  | 10 |  | 10 | 10 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrôles portant sur 5 priorités de la politique du travail | % |  | 27,9 |  | 29,5 | 32 | 35 |
+| Part des contrôles portant sur la prévention des risques différés (risques cancérogènes, mutagènes et reprotoxiques) | % |  | 3,13 |  | 3,5 | 4 | - |
+| Parts des contrôles portant sur l’évaluation des risques professionnels | % |  | 10 |  | 10 | 11 | - |
+| Part des contrôles portant sur la situation des salariés en CDD ou contrat d’intérim | % |  | 2,15 |  | 3 | 3 | - |
+| Part des contrôles portant sur l’organisation des élections et le fonctionnement des délégués du personnel et délégués uniques du personnel | % |  | 2,65 |  | 3 | 4 | - |
+| Part des contrôles portant sur le travail illégal | % |  | 10 |  | 10 | 10 | - |
 <!-- /tableau -->
-
-2009 Cible
-
-Part des contrôles portant sur 5 priorités de
-
-35
-
-la politique du travail
-
-Part des contrôles portant sur la prévention
-
--
-
-des risques différés (risques cancérogènes, mutagènes et reprotoxiques)
-
-Parts des contrôles portant sur l’évaluation
-
--
-
-des risques professionnels
-
-Part des contrôles portant sur la situation
-
--
-
-des salariés en CDD ou contrat d’intérim
-
-Part des contrôles portant sur
-
--
-
-l’organisation des élections et le fonctionnement des délégués du personnel et délégués uniques du personnel
-
-Part des contrôles portant sur le travail
-
--
-
-illégal
 
 Indicateur de synthèse : Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur les cinq grandes priorités de la politique du travail détaillées par les sous-indicateurs ci après, au regard du nombre total de contrôles effectués. Sous-indicateur 1: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur la prévention des risques à effets différés, au regard du nombre total de contrôles effectués. La notion de « risques à effets différés » recouvre les risques à effets retardés pesant sur la santé des salariés et qui se déclenchent tardivement après une certaine période d’exposition. Sous-indicateur 2: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur l’évaluation des risques professionnels, au regard du nombre total de contrôles effectués. Sous-indicateur 3: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur la situation des salariés en CDD ou contrat d’intérim, au regard du nombre total de contrôles effectués. Sous-indicateur 4: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur l’organisation d’élections et le fonctionnement des délégués du personnel et des délégués uniques du personnel, au regard du nombre total de contrôles effectués.
 

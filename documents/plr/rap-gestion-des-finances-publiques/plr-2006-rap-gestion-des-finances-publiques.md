@@ -905,23 +905,13 @@ Commentaires techniques : Les cibles 2008 ont été réévaluées dans le PAP 20
 <!-- tableau id=p032-t480 pages=32 -->
 INDICATEUR 4.2 : Taux d’intervention sur les dépenses.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,096 | 0,103 | 0,094 | 0,101 | 0,098 |
-| % | 0,167 | 0,180 | 0,163 | 0,177 | 0,176 |
-| M€ | 228,5 | 262 | 231 | 261 | 248 |
-| M€ | 504 | 575 | 509 | 579 | 594 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur les dépenses de l’Etat | % | 0,096 | 0,103 | 0,094 | 0,101 | 0,098 |  |
+| Taux d’intervention sur les dépenses du secteur public local | % | 0,167 | 0,180 | 0,163 | 0,177 | 0,176 |  |
+| Coût de gestion des dépenses de l’Etat | M€ | 228,5 | 262 | 231 | 261 | 248 |  |
+| Coût de gestion des dépenses du secteur public local | M€ | 504 | 575 | 509 | 579 | 594 |  |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Taux d’intervention sur les dépenses de l’Etat
-
-Taux d’intervention sur les dépenses du secteur public local
-
-Coût de gestion des dépenses de l’Etat
-
-Coût de gestion des dépenses du secteur public local
 
 <!-- tableau id=p032-t638 pages=32 -->
 Commentaires techniques : Les cibles 2008 ont été précisées dans le PAP 2007, comme suit :

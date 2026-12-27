@@ -794,53 +794,15 @@ Concernant l’EPIDE (dispositif deuxième chance Défense), 2 456 jeunes volont
 <!-- tableau id=p026-t625 pages=26 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 18,3 | 21 | 30 | 25 | 27 |
-| % | 10,9 | 12,5 | 20 | 15 | 17 |
-| % | 44.1 | 47,9 | 45 | 50 | 52 |
-| % | 23 | 25 | 30 | 30 | 32 |
-| % | 40,3 | 42,5 | 35 | 45 | 47 |
-| % | 21,2 | 22 | 25 | 25 | 27 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’insertion dans l’emploi à la sortie d’une entreprise d’insertion (EI) | % | 18,3 | 21 | 30 | 25 | 27 | 30 |
+| Taux d’insertion dans l’emploi durable à la sortie d’une EI | % | 10,9 | 12,5 | 20 | 15 | 17 | 20 |
+| Taux d’insertion dans l’emploi à la sortie d’une entreprise de travail temporaire d’insertion (ETTI) | % | 44.1 | 47,9 | 45 | 50 | 52 | 55 |
+| Taux d’insertion dans l’emploi durable à la sortie d’une ETTI | % | 23 | 25 | 30 | 30 | 32 | 35 |
+| Taux d’insertion dans l’emploi à la sortie d’une association intermédiaire (AI) | % | 40,3 | 42,5 | 35 | 45 | 47 | 50 |
+| Taux d’insertion dans l’emploi durable à la sortie d’une AI | % | 21,2 | 22 | 25 | 25 | 27 | 30 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux d’insertion dans l’emploi à la sortie
-
-30
-
-d’une entreprise d’insertion (EI)
-
-Taux d’insertion dans l’emploi durable à la
-
-20
-
-sortie d’une EI
-
-Taux d’insertion dans l’emploi à la sortie
-
-55
-
-d’une entreprise de travail temporaire d’insertion (ETTI)
-
-Taux d’insertion dans l’emploi durable à la
-
-35
-
-sortie d’une ETTI
-
-Taux d’insertion dans l’emploi à la sortie
-
-50
-
-d’une association intermédiaire (AI)
-
-Taux d’insertion dans l’emploi durable à la
-
-30
-
-sortie d’une AI
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 27 -->
@@ -895,32 +857,12 @@ Source des données : Agefiph (pour les Cap emploi) et Pôle emploi (SIAD) Mode 
 <!-- entete-page: 28 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p028-t113 pages=28 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 33.5 | 34 | 40 | 35 | nd* |
-| % |  |  |  |  | 80 |
-| % |  |  |  |  | 20 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jeunes résidant en ZUS dans le total des entrées en EPIDe | % | 33.5 | 34 | 40 | 35 | nd* | nd* |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en emploi d’avenir | % |  |  |  |  | 80 | 80 |
+| Jeunes résidant en ZUS dans le total des entrées en emploi d’avenir | % |  |  |  |  | 20 | 30 |
 <!-- /tableau -->
-
-2015 Cible
-
-Jeunes résidant en ZUS dans le total des
-
-nd*
-
-entrées en EPIDe
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-80
-
-V sans diplôme) dans le total des entrées en emploi d’avenir
-
-Jeunes résidant en ZUS dans le total des
-
-30
-
-entrées en emploi d’avenir
 
 Précisions méthodologiques
 

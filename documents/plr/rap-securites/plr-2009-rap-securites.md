@@ -3249,30 +3249,12 @@ La mise en œuvre de mesures préventives, conçues en liaison avec les partenai
 <!-- tableau id=p099-t605 pages=99 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -4,7 | -4,3 | -5 | -5 | -0,3 |
-| Nombre | 423 353 | 405 228 | 382 076 | 384 967 | 404 015 |
-| 0/00 | 15,01 | 14,38 | 12,72 | 12,80 | 13,42 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre de crimes et délits constatés en délinquance de proximité en zone Gendarmerie | % | -4,7 | -4,3 | -5 | -5 | -0,3 | en baisse |
+| Nombre de crimes et délits constatés en délinquance de proximité en zone Gendarmerie | Nombre | 423 353 | 405 228 | 382 076 | 384 967 | 404 015 | en baisse |
+| Taux de délinquance de proximité (pour 1000 habitants) en zone Gendarmerie | 0/00 | 15,01 | 14,38 | 12,72 | 12,80 | 13,42 | en baisse |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Évolution du nombre de crimes et délits
-
-en baisse
-
-constatés en délinquance de proximité en zone Gendarmerie
-
-Nombre de crimes et délits constatés en
-
-en baisse
-
-délinquance de proximité en zone Gendarmerie
-
-Taux de délinquance de proximité (pour
-
-1000 habitants) en zone Gendarmerie en baisse
 
 Commentaires techniques
 

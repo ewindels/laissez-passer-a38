@@ -472,61 +472,27 @@ La réalisation de ce second objectif passe d’abord par une recherche de l’o
 <!-- tableau id=p023-t662 pages=23 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 0 | 0 | > 0 | 60 | > 0 |
-| % | 0 | 0 | > 0 | 7,99 | > 0 |
-| M€ | 0 | 0 | 0 | 20 | 0 |
-| % | 0 | 0 | 0 | 2,66 | 0 |
-| M€ | 0 | 0 | 0 | -14 | 0 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Écart entre les recettes de cessions et leur valeur fixée par la CPT | M€ | 0 | 0 | > 0 | 60 | > 0 | > 0 |
+| Ratio Écart / Recettes de cessions | % | 0 | 0 | > 0 | 7,99 | > 0 | > 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération | M€ | 0 | 0 | 0 | 20 | 0 | 0 |
+| Ratio Écart / Recettes de cessions | % | 0 | 0 | 0 | 2,66 | 0 | 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse suivants chaque opération | M€ | 0 | 0 | 0 | -14 | 0 | 0 |
 <!-- /tableau -->
-
-2015 Cible
-
-Écart entre les recettes de cessions et leur
-
-\> 0
-
-valeur fixée par la CPT
-
-Ratio  Écart / Recettes de cessions > 0
-
-Écart entre les recettes de cessions et la
-
-0
-
-valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération
-
-Ratio  Écart / Recettes de cessions 0
-
-Écart entre les recettes de cessions et la
-
-0
-
-valeur boursière moyenne sur les 30 jours de bourse suivants chaque opération
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p024-t113 pages=24 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0 | 0 | 0 | -1,88 | 0 |
-| M€ | 0 | 0 | 0 | 3 | 0 |
-| % | 0 | 0 | 0 | 0,39 | 0 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio Écart / Recettes de cessions | % | 0 | 0 | 0 | -1,88 | 0 | 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents et suivants chaque opération | M€ | 0 | 0 | 0 | 3 | 0 | 0 |
+| Ratio Écart / Recettes de cessions | % | 0 | 0 | 0 | 0,39 | 0 | 0 |
 <!-- /tableau -->
 
-2015 Cible
-
-Ratio  Écart / Recettes de cessions 0
-
-Écart entre les recettes de cessions et la
-
-0
-
-valeur boursière moyenne sur les 30 jours de bourse précédents et suivants chaque opération
-
-Ratio  Écart / Recettes de cessions 0 Précisions méthodologiques
+Précisions méthodologiques
 
 Explications de la construction de l’indicateur : les deux premiers sous-indicateurs concernent les cessions directes d’entreprises, pour lesquelles un avis de la CPT est requis par les lois de privatisations. Les six autres sous-indicateurs concernent les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées). Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT, pour les deux premiers sous-indicateurs, et à la moyenne des cours de bourse 30 jours avant et/ou après l’opération, pour les six autres sous-indicateurs. Les opérations qui entrent dans la construction des sous-indicateurs sont :
 

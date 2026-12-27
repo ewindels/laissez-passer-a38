@@ -600,14 +600,12 @@ Devant les tribunaux administratifs, l’importance de l’augmentation du conte
 <!-- tableau id=p018-t608 pages=18 -->
 Indicateur n° 2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 8.5 |  | 6 | 6 | 5 | 5 |
-| % | 46 |  | 43 | 35 | 27 | 20 |
-| % | 33 |  | 29 | 28 | 27 | 25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au Conseil d’Etat. | % | 8.5 |  | 6 | 6 | 5 | 5 |
+| Dans les Cours administratives d’appel. | % | 46 |  | 43 | 35 | 27 | 20 |
+| Dans les tribunaux administratifs. | % | 33 |  | 29 | 28 | 27 | 25 |
 <!-- /tableau -->
-
-Au Conseil d’Etat. Dans les Cours administratives d’appel. Dans les tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives.
 
@@ -640,13 +638,11 @@ Indicateur n° 3 : Délai moyen de l’instance pour les affaires en cassation d
 <!-- tableau id=p019-t370 pages=19 -->
 Indicateur n° 4 : Nombre de juridictions pour lesquelles le délai prévisible moyen de jugement des affaires en stock est supérieur à 2 ans.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 5 |  | 3 | 2 | 1 | 0 |
-| Nombre | 7 |  | 5 | 4 | 3 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cours administratives d’appel. | Nombre | 5 |  | 3 | 2 | 1 | 0 |
+| Tribunaux administratifs. | Nombre | 7 |  | 5 | 4 | 3 | 0 |
 <!-- /tableau -->
-
-Cours administratives d’appel. Tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives.
 
@@ -715,14 +711,12 @@ Afin de mesurer les efforts des membres du Conseil d’Etat et des magistrats de
 <!-- tableau id=p020-t466 pages=20 -->
 Indicateur n° 1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nbre | 69 |  | 69 | 72 | 73 | 75 |
-| Nbre | 92 |  | 96 | 97 | 98 | 98 |
-| Nbre | 222 |  | 240 | 240 | 240 | 240 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au Conseil d’Etat | Nbre | 69 |  | 69 | 72 | 73 | 75 |
+| Dans les Cours administratives d’appel. | Nbre | 92 |  | 96 | 97 | 98 | 98 |
+| Dans les tribunaux administratifs. | Nbre | 222 |  | 240 | 240 | 240 | 240 |
 <!-- /tableau -->
-
-Au Conseil d’Etat Dans les Cours administratives d’appel. Dans les tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
@@ -745,18 +739,12 @@ Nombre d’affaires réglées par les tribunaux administratifs au cours de l’a
 <!-- tableau id=p021-t097 pages=21 -->
 Indicateur n° 2 : Nombre d’affaires réglées par agents de greffe.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nbre | non disponible |  | 109 | 115 | 117 | 120 |
-| Nbre | non disponible |  | 76 | 79 | 82 | 85 |
-| Nbre | non disponible |  | 179 | 179 | 180 | 180 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au Conseil d’Etat. | Nbre | non disponible |  | 109 | 115 | 117 | 120 |
+| Dans les cours administratives d’appel. | Nbre | non disponible |  | 76 | 79 | 82 | 85 |
+| Dans les tribunaux administratifs. | Nbre | non disponible |  | 179 | 179 | 180 | 180 |
 <!-- /tableau -->
-
-Au Conseil d’Etat.
-
-Dans les cours administratives d’appel.
-
-Dans les tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
@@ -1706,14 +1694,12 @@ L’association des principales organisations de la société civile est ci-apr�
 <!-- tableau id=p044-t476 pages=44 -->
 Indicateur n° 1 : Avis rendus au gouvernement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 4 |  |  |  |
-| Nombre |  |  | 18 |  |  |  |
-| Nombre |  |  | 4 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’avis produits sur saisine gouvernementale | Nombre |  |  | 4 |  |  |  |
+| Nombre d’avis produits sur auto-saisine | Nombre |  |  | 18 |  |  |  |
+| Nombre d’études | Nombre |  |  | 4 |  |  |  |
 <!-- /tableau -->
-
-Nombre d’avis produits sur saisine gouvernementale Nombre d’avis produits sur auto-saisine Nombre d’études
 
 ###### Précisions méthodologiques :
 
@@ -1728,16 +1714,14 @@ Nombre d’avis produits sur saisine gouvernementale Nombre d’avis produits su
 <!-- tableau id=p045-t097 pages=45 -->
 Indicateur n° 2 : Etre un lieu d’échange et de dialogue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 298 |  |  |  |
-| Nombre |  |  | 16 |  |  |  |
-| Nombre |  |  | 117 |  |  |  |
-| Nombre |  |  | 74 |  |  |  |
-| Nombre |  |  | 21 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réunions de sections | Nombre |  |  | 298 |  |  |  |
+| Nombre de plénières | Nombre |  |  | 16 |  |  |  |
+| Nombre d’auditions de personnalités extérieures en section | Nombre |  |  | 117 |  |  |  |
+| Nombre de colloques tenus au Conseil économique et social | Nombre |  |  | 74 |  |  |  |
+| dont colloques organisés par le Conseil économique et social ou en partenariat | Nombre |  |  | 21 |  |  |  |
 <!-- /tableau -->
-
-Nombre de réunions de sections Nombre de plénières Nombre d’auditions de personnalités extérieures en section Nombre de colloques tenus au Conseil économique et social dont colloques organisés par le Conseil économique et social ou en partenariat
 
 ###### Précisions méthodologiques :
 
@@ -1748,13 +1732,11 @@ Nombre de réunions de sections Nombre de plénières Nombre d’auditions de pe
 <!-- tableau id=p045-t304 pages=45 -->
 Indicateur n° 3 : Diffusion des avis du Conseil économique et social et nombre d’abonnés au site
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 169 517 |  |  |  |
-| Nombre |  |  | 3 148 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’avis téléchargés | Nombre |  |  | 169 517 |  |  |  |
+| Nombre d’abonnés à la lettre d’information "internet" | Nombre |  |  | 3 148 |  |  |  |
 <!-- /tableau -->
-
-Nombre d’avis téléchargés Nombre d’abonnés à la lettre d’information "internet"
 
 ###### Précisions méthodologiques :
 
@@ -1779,12 +1761,10 @@ Pour ce qui concerne la participation des membres aux travaux de l’assemblée,
 <!-- tableau id=p045-t645 pages=45 -->
 Indicateur n° 1 : Délai d’émission des avis
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 100 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’avis rendus dans les délais | % |  |  | 100 |  |  |  |
 <!-- /tableau -->
-
-Pourcentage d’avis rendus dans les délais
 
 ###### Précisions méthodologiques :
 
@@ -1799,13 +1779,11 @@ Pourcentage d’avis rendus dans les délais
 <!-- tableau id=p046-t097 pages=46 -->
 Indicateur n° 2 : Assiduité aux réunions
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 73 |  |  |  |
-| % |  |  | 50 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de présence en plénières | % |  |  | 73 |  |  |  |
+| Taux de présence en section | % |  |  | 50 |  |  |  |
 <!-- /tableau -->
-
-Taux de présence en plénières Taux de présence en section
 
 ###### Précisions méthodologiques :
 
@@ -1818,12 +1796,10 @@ Les données indiquées au titre de 2004 recouvrent la mandature 1999-2004.
 <!-- tableau id=p046-t265 pages=46 -->
 Indicateur n° 3 : Echanges d’expériences avec les institutions étrangères
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 21 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de délégations étrangères et de stagiaires étrangers reçus | Nombre |  |  | 21 |  |  |  |
 <!-- /tableau -->
-
-Nombre de délégations étrangères et de stagiaires étrangers reçus
 
 ###### Précisions méthodologiques :
 
@@ -2179,13 +2155,13 @@ L’appréciation de la performance des juridictions financières au regard des 
 <!-- tableau id=p056-t462 pages=56 -->
 Indicateur n° 1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | S.O. | S.O. | S.O. | S.O. | 15 |  |
-| % | N.S. |  | N.S. |  | 15 | 15-25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etat* | % | S.O. | S.O. | S.O. | S.O. | 15 |  |
+| Collectivités Locales | % | N.S. |  | N.S. |  | 15 | 15-25 |
 <!-- /tableau -->
 
-Etat* Collectivités Locales * hors certification 100 %
+* hors certification 100 %
 
 ###### Précisions méthodologiques :
 
@@ -2220,15 +2196,11 @@ Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publiq
 <!-- tableau id=p057-t357 pages=57 -->
 Indicateur n° 1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre ou % |  |  | 488 | 472 |  | 15-25 |
-| nombre ou % | 14 |  | 13,58 |  | 15 | 15-25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour des comptes | nombre ou % |  |  | 488 | 472 |  | 15-25 |
+| CRTC | nombre ou % | 14 |  | 13,58 |  | 15 | 15-25 |
 <!-- /tableau -->
-
-Cour des comptes
-
-CRTC
 
 ###### Précisions méthodologiques :
 
@@ -2275,13 +2247,13 @@ La Cour veillera à ce que ces tâches n'obèrent pas les tâches de contrôle c
 <!-- tableau id=p058-t318 pages=58 -->
 Indicateur n° 1 : Activité consacrée aux missions de conseil et d’expertise.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jours |  |  | 9 572 | 9 543 | 9 871 |  |
-| jours | 11 755 |  | 10 981 | 10 910 | 10 910 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour des comptes | jours |  |  | 9 572 | 9 543 | 9 871 |  |
+| CRTC | jours | 11 755 |  | 10 981 | 10 910 | 10 910 |  |
 <!-- /tableau -->
 
-Cour des comptes CRTC Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les CRTC ne sont pas maîtresses des saisines budgétaires ainsi que des demandes d’avis sur les marchés et les délégations de service public.
 
@@ -2290,13 +2262,13 @@ Les CRTC ne sont pas maîtresses des saisines budgétaires ainsi que des demande
 <!-- tableau id=p058-t460 pages=58 -->
 Indicateur n° 2 : Réalisation des travaux dans les délais.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  | 90 | 90 | 100 |
-| % |  |  |  | 90 | 90 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour | % |  |  |  | 90 | 90 | 100 |
+| CRTC | % |  |  |  | 90 | 90 | 100 |
 <!-- /tableau -->
 
-Cour CRTC Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : Cour des Comptes.
 
@@ -2323,12 +2295,12 @@ Enfin un outil automatisé de comptabilité de coût et de gestion de masse sala
 <!-- tableau id=p059-t107 pages=59 -->
 Indicateur n° 1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 25 | 19 | 13 | 12 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la masse salariale de la fonction soutien/masse salariale totale | % |  |  | 25 | 19 | 13 | 12 |
 <!-- /tableau -->
 
-Pourcentage de la masse salariale de la fonction soutien/masse salariale totale Précisions méthodologiques :
+Précisions méthodologiques :
 
 A ce stade, les pourcentages sont des estimations, tant en terme de réalisation que de prévision ou  cible.
 
@@ -2341,12 +2313,12 @@ Cet indicateur sera issu des comptabilités de coûts permettant de connaître l
 <!-- tableau id=p059-t289 pages=59 -->
 Indicateur n° 2 : Poids de la fonction soutien.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  | ND | 24 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépense de la fonction soutien / ensemble du budget des juridictions financières | % |  |  |  | ND | 24 |  |
 <!-- /tableau -->
 
-Dépense de la fonction soutien / ensemble du budget des juridictions financières Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : Cour des Comptes.
 

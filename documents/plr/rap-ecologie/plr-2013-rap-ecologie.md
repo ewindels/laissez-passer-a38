@@ -714,32 +714,12 @@ Champs : Opérations de développement du réseau routier national non concédé
 <!-- tableau id=p026-t482 pages=26 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € / € public investi | 1,4 | 2,4 | 0,7 | 0,9 | 0,9 |
-| € / € public investi | 9,2 | 4,1 | 2,0 | 2,5 | 2,6 |
-| € / € public investi | 6,7 | 3,7 | 3,5 | 1,3 | 1,9 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Intérêt socio-économique des opérations ferroviaires, fluviales et portuaires (bénéfice actualisé ramené par euro public investi) | € / € public investi | 1,4 | 2,4 | 0,7 | 0,9 | 0,9 | >1,3 |
+| Intérêt socio-économique des opérations routières mises en service (bénéfice actualisé ramené par euro investi des opérations mises en service dans l’exercice) | € / € public investi | 9,2 | 4,1 | 2,0 | 2,5 | 2,6 | >5,0 |
+| Intérêt socio-économique des opérations routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice) | € / € public investi | 6,7 | 3,7 | 3,5 | 1,3 | 1,9 | >3,0 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Intérêt socio-économique des opérations
-
->1,3
-
-ferroviaires, fluviales et portuaires (bénéfice actualisé ramené par euro public investi)
-
-Intérêt socio-économique des opérations
-
->5,0
-
-routières mises en service (bénéfice actualisé ramené par euro investi des opérations mises en service dans l’exercice)
-
-Intérêt socio-économique des opérations
-
->3,0
-
-routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice)
 
 Commentaires techniques
 
@@ -3875,7 +3855,7 @@ Source des données : direction des affaires maritimes (DAM) à partir des stati
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pourcentage de navires étrangers contrôlés | % | 80 % de l’obligation communautai re | 98,7 % de l’obligation communautai re | =100 | 100 | 94,7 % de l’obligation communautai re | =100 |
+| Pourcentage de navires étrangers contrôlés | % | 80 % de l’obligation communautaire | 98,7 % de l’obligation communautaire | =100 | 100 | 94,7 % de l’obligation communautaire | =100 |
 | Nombre de contrôles de navires distincts au titre de l’Etat du port | Nombre | 1 220 | 1184 | sans objet | 1345 | 1274 | sans objet |
 <!-- /tableau -->
 

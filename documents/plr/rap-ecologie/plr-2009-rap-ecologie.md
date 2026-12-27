@@ -1298,32 +1298,12 @@ Champs : Opérations de développement du réseau routier national non concédé
 <!-- tableau id=p045-t426 pages=45 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Ratio | sans objet | -0,30 | non calculable | 0,6 | 1,3 |
-| €/€ | 3,30 | 7,00 | 4,80 | 5,20 | 8,50 |
-| €/€ | 1,72 | 5,00 | 2,00 | 3,00 | 4,00 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.2.1 Somme des bénéfices actualisés des opérations ferroviaires, fluviales et portuaires par euro public investi | Ratio | sans objet | -0,30 | non calculable | 0,6 | 1,3 | > 0,3 |
+| 1.2.2 Intérêt socio-économique des opérations routières mises en service (bénéfice actualisé ramené à l’euro investi des opérations mises en service dans l’exercice) | €/€ | 3,30 | 7,00 | 4,80 | 5,20 | 8,50 | 5,00 |
+| 1.2.3 Intérêt socio-économique des opérations routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice) | €/€ | 1,72 | 5,00 | 2,00 | 3,00 | 4,00 | 2,00 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-###### 1.2.1 Somme des bénéfices actualisés des
-
-\> 0,3
-
-opérations ferroviaires, fluviales et portuaires par euro public investi
-
-###### 1.2.2 Intérêt socio-économique des
-
-5,00
-
-opérations routières mises en service (bénéfice actualisé ramené à l’euro investi des opérations mises en service dans l’exercice)
-
-###### 1.2.3 Intérêt socio-économique des
-
-2,00
-
-opérations routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice)
 
 Commentaires techniques
 
@@ -1514,53 +1494,15 @@ Commentaires techniques
 <!-- tableau id=p051-t154 pages=51 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Note/10 | 7,80 | 7,70 | 7,80 | 7,80 | 8,00 |
-| Note/10 | 8,65 | 8,45 | 8,90 | 8,50 | 8,25 |
-| minutes/train | 0,94 | 0,91 | 0,94 | 0,94 | 0,91 |
-| minutes/train | 0,45 | 0,46 | 0,45 | 0,45 | 0,46 |
-| % | 90,6 | 91,6 | 92,5 | 91,5 | 91,5 |
-| % | 10 | 9,2 | 11,6 | - | 9,4 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.4.1 Satisfaction des usagers sur le réseau routier : note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 | 7,80 | 7,70 | 7,80 | 7,80 | 8,00 | 7,85 |
+| 2.4.2 Satisfaction des usagers sur le réseau routier : note relative aux services à l’usager sur le réseau concédé | Note/10 | 8,65 | 8,45 | 8,90 | 8,50 | 8,25 | 9,00 |
+| 2.4.3 Taux de disponibilité du réseau ferroviaire : Retards constatés toutes causes confondues | minutes/train | 0,94 | 0,91 | 0,94 | 0,94 | 0,91 | 0,78 |
+| 2.4.4 Taux de disponibilité du réseau ferroviaire : Dont retards constatés imputables au seul gestionnaire de l’infrastructure | minutes/train | 0,45 | 0,46 | 0,45 | 0,45 | 0,46 | 0,38 |
+| 2.4.5 Taux de disponibilité du réseau fluvial (nombre de jours disponibles rapporté au nombre de jours d’ouverture) | % | 90,6 | 91,6 | 92,5 | 91,5 | 91,5 | 93,3 |
+| 2.4.6 Pourcentage de temps gêné sur les corridors principaux de circulation | % | 10 | 9,2 | 11,6 | - | 9,4 | 13,1 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-###### 2.4.1 Satisfaction des usagers sur le
-
-7,85
-
-réseau routier : note relative aux services à l’usager sur le réseau autoroutier non concédé
-
-###### 2.4.2 Satisfaction des usagers sur le
-
-9,00
-
-réseau routier : note relative aux services à l’usager sur le réseau concédé
-
-###### 2.4.3 Taux de disponibilité du réseau
-
-0,78
-
-ferroviaire : Retards constatés toutes causes confondues
-
-###### 2.4.4 Taux de disponibilité du réseau
-
-0,38
-
-ferroviaire : Dont retards constatés imputables au seul gestionnaire de l’infrastructure
-
-###### 2.4.5 Taux de disponibilité du réseau fluvial
-
-93,3
-
-(nombre de jours disponibles rapporté au nombre de jours d’ouverture)
-
-###### 2.4.6 Pourcentage de temps gêné sur les
-
-13,1
-
-corridors principaux de circulation
 
 Commentaires techniques
 
@@ -6975,37 +6917,13 @@ Le dernier sous-indicateur mesure l’évolution de la marge dégagée dans les 
 <!-- tableau id=p197-t432 pages=197 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 85 | 85 | 86 | 85 | 86 |
-| % | 86 | 83 | 85 | 83 | 84 |
-| % | 52 | 54 | 53 | 51 | 49 |
-| % | non disponible | non disponible | 80 | 80 | 82 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de fiabilité des bulletins départementaux pour le lendemain | % | 85 | 85 | 86 | 85 | 86 | 87 |
+| Taux de fiabilité des prévisions sur la France à 3 jours | % | 86 | 83 | 85 | 83 | 84 | 87 |
+| Taux de fiabilité des prévisions sur la France à 7 jours | % | 52 | 54 | 53 | 51 | 49 | 54 |
+| Taux de fiabilité des bulletins marine | % | non disponible | non disponible | 80 | 80 | 82 | 82 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Taux de fiabilité des bulletins
-
-87
-
-départementaux pour le lendemain
-
-Taux de fiabilité des prévisions sur la
-
-87
-
-France à 3 jours
-
-Taux de fiabilité des prévisions sur la
-
-54
-
-France à 7 jours
-
-Taux de fiabilité des bulletins marine
-
-82
 
 Commentaires techniques
 
@@ -14677,38 +14595,14 @@ La prévision des tep économisées sur les années 2008 à 2012 se fonde sur le
 <!-- tableau id=p411-t400 pages=411 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| m2 | 119 000 | 151 000 | 210 000 |  | 211 000 |
-| % | 51 | 27 | 44 |  | 40 |
-| tep | 398 000 | 441 000 | 510 000 |  | 651 000 |
-| % | 25 | 11 | 17 |  | 48 |
-| % | -2 | -6 | n.d. |  | -9 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) surface cumulée de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | m2 | 119 000 | 151 000 | 210 000 |  | 211 000 | 390 000 |
+| b) évolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1) | % | 51 | 27 | 44 |  | 40 | 34 |
+| c) quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | tep | 398 000 | 441 000 | 510 000 |  | 651 000 | 675 000 |
+| d) évolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1) | % | 25 | 11 | 17 |  | 48 | 14 |
+| e) évolution annuelle du nombre de pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | -2 | -6 | n.d. |  | -9 | n.d. |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-a) surface cumulée de capteurs solaires
-
-390 000
-
-thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) évolution annuelle de la surface de
-
-34
-
-capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1)
-
-c) quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME d) évolution annuelle de la quantité
-
-14
-
-d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1)
-
-e) évolution annuelle du nombre de
-
-n.d.
-
-pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
 
 Commentaires techniques
 
@@ -14725,8 +14619,6 @@ Mode de calcul :
 L’énergie solaire thermique (sous-indicateurs a et b) et les chaufferies au bois (sous-indicateurs c et d) font l’objet de programmes pluriannuels de l’ADEME relevant d’une comptabilité particulière.
 
 L’évaluation est faite par sondages auprès des vendeurs et des distributeurs (sous-indicateur e).
-
-[^675]: 675 000
 
 <!-- p. 412 -->
 <!-- entete-page: 412 Énergie et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->

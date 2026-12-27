@@ -1270,26 +1270,16 @@ Cet objectif a été fixé par le secrétaire général du gouvernement en novem
 <!-- tableau id=p059-t148 pages=59 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| m² | - | 0,76 | - | - | 0,76 |
-| m² | - | 10,33 | - | - | n d |
-| € | - | 30,09 | - | - | n d |
-| € | - | 21,07 | - | - | n d |
-| € | - | 700 000 | - | - | n d |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio SUB/SHON | m² | - | 0,76 | - | - | 0,76 | - |
+| Ratio SUN/poste de travail | m² | - | 10,33 | - | - | n d | - |
+| Ratio Entretien courant /SUB | € | - | 30,09 | - | - | n d | - |
+| Ratio Entretien lourd /SUB | € | - | 21,07 | - | - | n d | - |
+| Coût des travaux structurants | € | - | 700 000 | - | - | n d | - |
 <!-- /tableau -->
 
-2010 Cible
-
-Ratio SUB/SHON -
-
-Ratio SUN/poste de travail -
-
-Ratio Entretien courant /SUB -
-
-Ratio Entretien lourd /SUB -
-
-Coût des travaux structurants - Précisions méthodologiques Les surfaces 2008 et les coûts d’entretien ayant servi pour le calcul des ratios sont les suivants : SHON  = 40 961 m² SUB = 31 041 m² SUN bureaux = 9 082 m² Coût d’entretien courant = 934 000 € Coût d’entretien lourd = 654 000 € Coût des travaux structurants  = 700 000 € Seuls les effectifs postés dans les bureaux ont été retenus pour le ratio SUN / poste de travail soit 879 ETPT en 2008. La caractéristique des deux directions est de disposer d’importants locaux industriels pour les activités d’impression et de façonnage, de stockage (matières premières et produits finis), de routage des périodiques, d’expédition des publications et même des espaces couverts de circulation et de livraison pour les véhicules poids lourds. Pour permettre des comparaisons homogènes avec d’autres administrations centrales, les surfaces des locaux industriels ont été écartées pour le calcul du ratio SUN/poste de travail. Commentaires : Le chantier engagé par la DJO et la DDF, suite à la fusion des deux entités, tant sur le plan immobilier que RH rend difficile l’évaluation de l’évolution de ces ratios sur 2009 et 2010. La tendance pour 2009 serait en première analyse une augmentation de ces dépenses du fait du programme de restructuration engagé par la DJO. Ainsi, dès 2009, l’espace librairie sera concentré sur le site de l’actuelle librairie de la documentation française, quai Voltaire. L’espace ainsi libéré rue Desaix permettra de dégager de nouveaux espaces de bureaux et de débuter le regroupement des services. Des déménagements auront lieu en 2010 mais le schéma de la nouvelle implantation immobilière reste à arrêter, c’est pourquoi il n’est pas possible de donner de prévision sur 2010. Pour ce qui est des ratios 2008, les locaux des CIRA de province ne sont pas inclus dans les surfaces ci-dessus et les agents du SG CIRA et du centre de Paris (12 personnes), installés à Aubervilliers depuis novembre 2008, sont comptabilisés dans l’effectif mentionné ci-dessus.
+- Précisions méthodologiques Les surfaces 2008 et les coûts d’entretien ayant servi pour le calcul des ratios sont les suivants : SHON  = 40 961 m² SUB = 31 041 m² SUN bureaux = 9 082 m² Coût d’entretien courant = 934 000 € Coût d’entretien lourd = 654 000 € Coût des travaux structurants  = 700 000 € Seuls les effectifs postés dans les bureaux ont été retenus pour le ratio SUN / poste de travail soit 879 ETPT en 2008. La caractéristique des deux directions est de disposer d’importants locaux industriels pour les activités d’impression et de façonnage, de stockage (matières premières et produits finis), de routage des périodiques, d’expédition des publications et même des espaces couverts de circulation et de livraison pour les véhicules poids lourds. Pour permettre des comparaisons homogènes avec d’autres administrations centrales, les surfaces des locaux industriels ont été écartées pour le calcul du ratio SUN/poste de travail. Commentaires : Le chantier engagé par la DJO et la DDF, suite à la fusion des deux entités, tant sur le plan immobilier que RH rend difficile l’évaluation de l’évolution de ces ratios sur 2009 et 2010. La tendance pour 2009 serait en première analyse une augmentation de ces dépenses du fait du programme de restructuration engagé par la DJO. Ainsi, dès 2009, l’espace librairie sera concentré sur le site de l’actuelle librairie de la documentation française, quai Voltaire. L’espace ainsi libéré rue Desaix permettra de dégager de nouveaux espaces de bureaux et de débuter le regroupement des services. Des déménagements auront lieu en 2010 mais le schéma de la nouvelle implantation immobilière reste à arrêter, c’est pourquoi il n’est pas possible de donner de prévision sur 2010. Pour ce qui est des ratios 2008, les locaux des CIRA de province ne sont pas inclus dans les surfaces ci-dessus et les agents du SG CIRA et du centre de Paris (12 personnes), installés à Aubervilliers depuis novembre 2008, sont comptabilisés dans l’effectif mentionné ci-dessus.
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2010 -->

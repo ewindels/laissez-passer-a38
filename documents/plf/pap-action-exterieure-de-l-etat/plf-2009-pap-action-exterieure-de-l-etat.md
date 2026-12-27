@@ -702,43 +702,17 @@ La France est déterminée à conserver toute sa place dans la construction d’
 <!-- tableau id=p034-t629 pages=34 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | 4 | 5 | 4 | 4 | 4 |
-| Tendance | 3 | 4 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 4 | 5 | 5 |
-| Tendance | - | - | - | 4 | 5 |
-| Tendance | 5 | 4 | 5 | 5 | 5 |
-| Tendance | 5 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 5 | 5 | 5 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Avenir de l’Union | Tendance | 4 | 5 | 4 | 4 | 4 | 4 |
+| 2.Budget de l’Union | Tendance | 3 | 4 | 4 | 4 | 4 | 5 |
+| 3.Marché intérieur | Tendance | 5 | 5 | 4 | 5 | 5 | 5 |
+| 4.Stratégie de Lisbonne | Tendance | - | - | - | 4 | 5 | 5 |
+| 5.Justice et affaires intérieures (JAI) | Tendance | 5 | 4 | 5 | 5 | 5 | 5 |
+| 6.Relations de l’UE avec ses grands partenaires | Tendance | 5 | 4 | 4 | 4 | 4 | 5 |
+| 7.Développement de la PESD et stratégie européenne | Tendance | 4 | 4 | 5 | 5 | 5 | 5 |
+| 8.Relations commerciales extérieures | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
 <!-- /tableau -->
-
-2011 Cible
-
-1.Avenir de l’Union 4
-
-2.Budget de l’Union 5
-
-3.Marché intérieur 5
-
-4.Stratégie de Lisbonne 5
-
-5.Justice et affaires intérieures (JAI) 5
-
-6.Relations de l’UE avec ses grands
-
-5
-
-partenaires
-
-7.Développement de la PESD et stratégie
-
-5
-
-européenne
-
-8.Relations commerciales extérieures 5
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 35 -->
@@ -769,38 +743,14 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 <!-- tableau id=p036-t592 pages=36 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | - | 4 | 4 |
-| Tendance | 4 | 4 | - | 4 | 4 |
-| Tendance | 4 | 4 | - | 4 | 5 |
-| Tendance | 3 | 4 | - | 4 | 4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Afrique: Côte d’Ivoire, Soudan, Grands lacs, Corne de l’Afrique | Tendance | 4 | 4 | 4 | 4 | 4 | 4 |
+| 2.Amériques et Caraïbes: Haïti, Colombie | Tendance | 4 | 4 | - | 4 | 4 | 4 |
+| 3.Asie et Océanie: Afghanistan | Tendance | 4 | 4 | - | 4 | 4 | 4 |
+| 4.Europe centrale et orientale: Kosovo, Haut Karabakh | Tendance | 4 | 4 | - | 4 | 5 | 5 |
+| 5.Moyen-Orient: Iran, Irak, Syrie-Liban, processus de paix | Tendance | 3 | 4 | - | 4 | 4 | 4 |
 <!-- /tableau -->
-
-2011 Cible
-
-1.Afrique: Côte d’Ivoire, Soudan, Grands
-
-4
-
-lacs, Corne de l’Afrique
-
-2.Amériques et Caraïbes: Haïti, Colombie 4
-
-3.Asie et Océanie: Afghanistan 4
-
-4.Europe centrale et orientale: Kosovo,
-
-5
-
-Haut Karabakh
-
-5.Moyen-Orient: Iran, Irak, Syrie-Liban,
-
-4
-
-processus de paix
 
 Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), AS (Direction d’Asie et d’Océanie), DAOI (Direction de l’Afrique et de l’océan indien), AME (Direction des Amériques et des Caraïbes), ANMO (Direction de l’Afrique du nord et du Moyen-Orient), EUC (Direction de l’Europe continentale). Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’une crise, un « 4 » ou un « 5 » est mis dans la case correspondante ; un « 3 » correspond à une absence d’avancées notables ; un « 2 » ou un « 1 » indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les crises principales suivies par le programme 105 ont été regroupées par zones géographiques ; elles sont au nombre de 12.
 
@@ -828,31 +778,15 @@ Sous-indicateur 3 – « Asie et Océanie: Afghanistan » Objectifs : poursuivre
 <!-- tableau id=p039-t144 pages=39 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | - | - | - | 4 | 4 |
-| Tendance | 4 | 4 | - | 4 | 4 |
-| Tendance | 4 | 4 | - | 4 | 4 |
-| Tendance | 4 | 4 | - | 5 | 4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Responsabilité au sein de l’alliance atlantique | Tendance | - | - | - | 4 | 4 | 4 |
+| 2.Prolifération des armes de destruction massive | Tendance | 4 | 4 | - | 4 | 4 | 4 |
+| 3.Terrorisme et criminalité organisée | Tendance | 4 | 4 | - | 4 | 4 | 4 |
+| 4.Dissémination des armes classiques | Tendance | 4 | 4 | - | 5 | 4 | 5 |
 <!-- /tableau -->
 
-2011 Cible
-
-1.Responsabilité au sein de l’alliance
-
-4
-
-atlantique
-
-2.Prolifération des armes de destruction
-
-4
-
-massive
-
-3.Terrorisme et criminalité organisée 4
-
-4.Dissémination des armes classiques 5 Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), ASD (Direction des Affaires Stratégiques, de la Sécurité et du Désarmement). Les principales questions stratégiques et de sécurité suivies par le programme 105 sont les suivantes : Sous-indicateur 1- « Responsabilité au sein de l’Alliance atlantique » Objectif :
+Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), ASD (Direction des Affaires Stratégiques, de la Sécurité et du Désarmement). Les principales questions stratégiques et de sécurité suivies par le programme 105 sont les suivantes : Sous-indicateur 1- « Responsabilité au sein de l’Alliance atlantique » Objectif :
 
 - proposer et défendre les conceptions françaises sur la vocation et le rôle de l’OTAN en matière de défense collective et de gestion des crises ;
 
@@ -902,32 +836,12 @@ Perspectives : les efforts porteront notamment sur :
 <!-- tableau id=p040-t301 pages=40 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | 16 | - | 17 | 18 |
-| % | - | - | - | - | - |
-| Nombre | - | 9 | - | 10 | 12 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Taux des coopérants placés auprès des élites militaires étrangères | % | - | 16 | - | 17 | 18 | 20 |
+| 2.Taux des projets conduits en partenariat multilatéral | % | - | - | - | - | - | 100 |
+| 3.Nombre de projets soutenus par la DCMD prenant en compte les nouveaux enjeux sécuritaires | Nombre | - | 9 | - | 10 | 12 | 15 |
 <!-- /tableau -->
-
-2011 Cible
-
-1.Taux des coopérants placés auprès des
-
-20
-
-élites militaires étrangères
-
-2.Taux des projets conduits en partenariat
-
-100
-
-multilatéral
-
-3.Nombre de projets soutenus par la
-
-15
-
-DCMD prenant en compte les nouveaux enjeux sécuritaires
 
 Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), DCMD (Direction de la Coopération Militaire et de Défense). Sous-indicateur 1- « Taux des coopérants placés auprès des élites militaires étrangères » Objectif : favoriser le positionnement d’un certain nombre de coopérants conseillers auprès de hautes personnalités de la sphère politico-militaire des pays avec lesquelles la France entretient des actions de coopération. Il s’agit d’évaluer l’évolution naturelle du nombre de coopérants placés auprès :
 
@@ -1035,33 +949,15 @@ Précisions méthodologiques : Source des données : LOG (Service de la logistiq
 <!-- tableau id=p044-t537 pages=44 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 145 | 140 | 125 | 133* | 119 |
-| Nombre | 125 | 118 | 132 | 100* | 178 |
-| Nombre | 270 | 257 | 257 | 233* | 297 |
-| Nombre | 840 | 906 | 815 | 726* | 824 |
-| Nombre | 444 | 477 | 460 | 381* | 460 |
-| Nombre | 1284 | 1383 | 1275 | 1107* | 1284 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Propriétés (UE 25 - France) | Nombre | 145 | 140 | 125 | 133* | 119 | 130* |
+| Locations (UE 25 - France) | Nombre | 125 | 118 | 132 | 100* | 178 | 95* |
+| Locations et propriétés (UE 25 - France) | Nombre | 270 | 257 | 257 | 233* | 297 | 225* |
+| Propriétés (reste du monde - France) | Nombre | 840 | 906 | 815 | 726* | 824 | 715* |
+| Locations (reste du monde - France) | Nombre | 444 | 477 | 460 | 381* | 460 | 380* |
+| Locations et propriétés (reste du monde - France) | Nombre | 1284 | 1383 | 1275 | 1107* | 1284 | 1095* |
 <!-- /tableau -->
-
-2011 Cible
-
-Propriétés (UE 25 - France) 130*
-
-Locations (UE 25 - France) 95*
-
-Locations et propriétés (UE 25 - France) 225*
-
-Propriétés (reste du monde - France) 715*
-
-Locations (reste du monde - France) 380*
-
-Locations et propriétés (reste du monde -
-
-1095*
-
-France)
 
 Précisions méthodologiques : Source des données : SAI (Service des affaires immobilières). L'indicateur mesurait jusqu'au 1er janvier 2008 le nombre d’implantations immobilières de l'État à l’étranger :
 
@@ -1083,78 +979,38 @@ Les chiffres relatifs à la Prévision actualisée 2008 et la cible 2011 assorti
 <!-- tableau id=p045-t272 pages=45 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 100 | 100 | 100 | 100 | 100 |
-| % | 55 | 70 | 80 | 80 | 90 |
-| % | 1 | 20 | 50 | 60 | 75 |
-| % | 54 | 60 | 80 | 80 | 90 |
-| % | 10 | 30 | 50 | 50 | 60 |
-| % | 10 | 40 | 60 | 80 | 90 |
-| % | 2 | 50 | 30 | 60 | 80 |
-| % | 0 | 30 | 30 | 40 | 60 |
-| % | 69 | 70 | 100 | 100 | 100 |
-| % | 100 | 100 | 100 | 100 | 100 |
-| % | 25 | 25 | 25 | 25 | 40 |
-| % | 50 | 100 | 100 | 100 | 100 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Télégramme | % | 100 | 100 | 100 | 100 | 100 | 100 |
+| 2.Base d’information unifiée | % | 55 | 70 | 80 | 80 | 90 | 100 |
+| 3.Demande de visa | % | 1 | 20 | 50 | 60 | 75 | 90 |
+| 4.Demande d’actes d’Etat civil | % | 54 | 60 | 80 | 80 | 90 | 100 |
+| 5.Administration des français | % | 10 | 30 | 50 | 50 | 60 | 80 |
+| 6.Prise de rendez-vous en ligne | % | 10 | 40 | 60 | 80 | 90 | 100 |
+| 7.Inscription des étudiants étrangers dans une université française | % | 2 | 50 | 30 | 60 | 80 | 100 |
+| 8.Gestion et circulation du courrier | % | 0 | 30 | 30 | 40 | 60 | 80 |
+| 9.Inscription aux concours | % | 69 | 70 | 100 | 100 | 100 | 100 |
+| 10.Notation | % | 100 | 100 | 100 | 100 | 100 | 100 |
+| 11.Absences et congés | % | 25 | 25 | 25 | 25 | 40 | 60 |
+| 12.Mutations | % | 50 | 100 | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-2011 Cible
-
-1.Télégramme 100
-
-2.Base d’information unifiée 100
-
-3.Demande de visa 90
-
-4.Demande d’actes d’Etat civil 100
-
-5.Administration des français 80
-
-6.Prise de rendez-vous en ligne 100
-
-7.Inscription des étudiants étrangers dans
-
-100
-
-une université française
-
-8.Gestion et circulation du courrier 80
-
-9.Inscription aux concours 100
-
-10.Notation 100
-
-11.Absences et congés 60
-
-12.Mutations 100 Précisions méthodologiques : Sources des données : DSI (Direction des systèmes d’information), DFAE (Direction des français à l’étranger), DGCID (Direction générale de la coopération internationale et du développement), LOG (Service de la logistique diplomatique) et DRH (Direction des Ressources Humaines). Ce ratio intègre l'ensemble des dépenses d'acquisition, d'infrastructures et de maintenance informatiques, ainsi que de logiciels. Mode de calcul : 4 domaines de dématérialisation (diplomatique, consulaire, coopération développement, gestion) sont identifiés, répartis en 12 téléprocédures ou téléservices, dont 7 sont de nature interne aux services du MAEE et 5 de nature externe accessibles au public.
+Précisions méthodologiques : Sources des données : DSI (Direction des systèmes d’information), DFAE (Direction des français à l’étranger), DGCID (Direction générale de la coopération internationale et du développement), LOG (Service de la logistique diplomatique) et DRH (Direction des Ressources Humaines). Ce ratio intègre l'ensemble des dépenses d'acquisition, d'infrastructures et de maintenance informatiques, ainsi que de logiciels. Mode de calcul : 4 domaines de dématérialisation (diplomatique, consulaire, coopération développement, gestion) sont identifiés, répartis en 12 téléprocédures ou téléservices, dont 7 sont de nature interne aux services du MAEE et 5 de nature externe accessibles au public.
 
 ##### INDICATEUR 5.5 : Efficience de la fonction support
 
 <!-- tableau id=p045-t614 pages=45 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,43 | 2,32 | 2,37 | 2,31 | 2,30 |
-| € | 1 130 | 1 330 |  | 1 379 | 1 350 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Efficience de la fonction RH (effectifs gérants sur effectifs gérés) du MAEE | % | 2,43 | 2,32 | 2,37 | 2,31 | 2,30 | 2,30 |
+| Ratio d’efficience bureautique (dépenses informatiques + dépenses affectées à l’administration centrale / nombre de postes de travail) | € | 1 130 | 1 330 |  | 1 379 | 1 350 | 1 320 |
 <!-- /tableau -->
-
-2011 Cible
-
-Efficience de la fonction RH (effectifs
-
-2,30
-
-gérants sur effectifs gérés) du MAEE
-
-Ratio d’efficience bureautique (dépenses informatiques + dépenses affectées à l’administration centrale / nombre de postes de travail)
 
 Précisions méthodologiques : Source des données : DRH (Direction des Ressources Humaines) et DSI (Direction des systèmes d’information). 1. Sous- indicateur « Efficience de la gestion RH » : Cet indicateur, développé dans le cadre d’une méthodologie interministérielle, rapporte :
 
 - au numérateur, le nombre des agents consacrant la majeure partie de leur temps à la gestion de personnels qu’elles n’encadrent pas et les agents affectées à des fonctions support ; soit, compte tenu du caractère centralisé de la gestion du personnel, la totalité des effectifs de la Direction des ressources humaines (DRH),
-
-[^1]: 1 320
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
@@ -4944,30 +4800,14 @@ Les services consulaires accueillent les Français établis hors de France ou de
 <!-- tableau id=p166-t450 pages=166 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 21 | 21 | 15 | 18 | 15 |
-| Jour | 46 | 65 | 45 | 57 | 45 |
-| Jour |  | 20 | 6 |  | 20 |
-| Jour | 6 | 6 |  |  | 6 |
-| Jour | 6 | 6 |  |  | 6 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeports (réseau) | Jour | 21 | 21 | 15 | 18 | 15 | 14 |
+| Cartes nationales d’identité (réseau) | Jour | 46 | 65 | 45 | 57 | 45 | 40 |
+| État Civil - transcription des actes (réseau) | Jour |  | 20 | 6 |  | 20 | 20 |
+| État Civil - exploitation des actes (SCEC) | Jour | 6 | 6 |  |  | 6 | 6 |
+| Délai de délivrance des visas de court séjour | Jour | 6 | 6 |  |  | 6 | 6 |
 <!-- /tableau -->
-
-2011 Cible
-
-Passeports (réseau) 14
-
-Cartes nationales d’identité (réseau) 40
-
-État Civil - transcription des actes (réseau) 20
-
-État Civil - exploitation des actes (SCEC) 6
-
-Délai de délivrance des visas de court
-
-6
-
-séjour
 
 Les délais en poste sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. En administration centrale, les délais sont mesurés entre la réception de la demande et l’envoi des documents, soit directement au demandeur, soit au poste consulaire compétent. Seuls les délais d’exploitation des actes d’état civil sont mesurés en administration centrale (SCEC à Nantes), dans la mesure où la majeure partie de l’exploitation des actes d’état civil destinée aux Français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires en s’adressant directement au SCEC. Conformément aux recommandations du CIAP, et pour tenir compte des impératifs de sécurité, le Département envisage la création d'un sous-indicateur de qualité visant à renforcer la fiabilité des titres délivrés. La méthodologie et les modalités du recueil des données sont en cours d'élaboration afin de pouvoir compléter l'indicateur 151.1.1 dans le PAP 2010. Passeports et CNIS :
 
@@ -5001,40 +4841,16 @@ A terme, l’objectif ambitieux consiste à conserver les mêmes performances de
 <!-- tableau id=p167-t557 pages=167 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 31 | 21 | 35 |  | 25 |
-| € | 4 | 3 | 3-4 |  | 3-4 |
-| € | 44 | 45 | 45 |  | 45 |
-| € | 5 | 5 |  |  | 5 |
-| € | ND | 66 |  |  | 66 |
-| € | 5 | 4 | 5 |  | 4-5 |
-| € | 17 | 18 | voir nota |  | 18 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instruction d’un passeport (réseau*) | € | 31 | 21 | 35 |  | 25 | 25 |
+| Coût du support CTDS par passeport | € | 4 | 3 | 3-4 |  | 3-4 | 3-4 |
+| Instruction d’une carte nationale d’identité sécurisée (réseau*) | € | 44 | 45 | 45 |  | 45 | 45 |
+| Coût du support CTDS par CNIS | € | 5 | 5 |  |  | 5 | 5 |
+| Actes d’état civil - établissement (réseau*) | € | ND | 66 |  |  | 66 | 66 |
+| Actes d’état civil - exploitation (SCEC) | € | 5 | 4 | 5 |  | 4-5 | 4-5 |
+| Instruction d’une demande de visa (réseau*). | € | 17 | 18 | voir nota |  | 18 | 18 |
 <!-- /tableau -->
-
-2011 Cible
-
-Instruction d’un passeport (réseau*) 25
-
-Coût du support CTDS par passeport 3-4
-
-Instruction d’une carte nationale d’identité
-
-45
-
-sécurisée (réseau*)
-
-Coût du support CTDS par CNIS 5
-
-Actes d’état civil - établissement (réseau*) 66
-
-Actes d’état civil - exploitation (SCEC) 4-5
-
-Instruction d’une demande de visa
-
-18
-
-(réseau*).
 
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes appelé à s’étendre et à se diversifier. En 2006, les postes pilotes étaient : Bangkok, Barcelone, Bratislava, Bruxelles, Budapest, Dakar, Genève, Londres, Madrid, Pékin Pondichéry, Prague, Vienne, Wellington. En 2007 se sont ajoutés les postes d’Amman, Mexico et Rabat, et en 2008 les postes de Bamako, Berlin, Francfort, Munich, New York et Washington. Les demandes de passeports, de CNIS et de visas (autorisations administratives d’entrée sur le territoire français) étant instruites dans le réseau, le coût de l’instruction doit être mesuré dans les postes.
 

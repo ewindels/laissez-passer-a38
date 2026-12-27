@@ -789,32 +789,12 @@ Précisions méthodologiques : Les dépistages sont effectués notamment lors d'
 <!-- tableau id=p036-t271 pages=36 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 5,21 | 6,52 | 5,25 | 5,25 | 6,37 |
-| % | 0,95 | 1,09 | 0,95 | 0,95 | 1,1 |
-| % | 15,55 | 17,71 | 15,55 | 15,55 | 18 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice d’efficacité des opérations de contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes | % | 5,21 | 6,52 | 5,25 | 5,25 | 6,37 | 7,07 |
+| Hors systèmes embarqués de contrôle automatisé | % | 0,95 | 1,09 | 0,95 | 0,95 | 1,1 | 1,2 |
+| Avec systèmes embarqués de contrôle automatisé | % | 15,55 | 17,71 | 15,55 | 15,55 | 18 | 20 |
 <!-- /tableau -->
-
-2011 Cible
-
-Indice d’efficacité des opérations de
-
-7,07
-
-contrôle de vitesse sur les infractions à la vitesse relevées dans les zones accidentogènes
-
-Hors systèmes embarqués de contrôle
-
-1,2
-
-automatisé
-
-Avec systèmes embarqués de contrôle
-
-20
-
-automatisé
 
 Précisions méthodologiques Il s'agit de la prise en compte de tous les types de contrôle : systèmes embarqués de contrôle automatisé pour lesquels les résultats sont disponibles dans l'infocentre informatique géré par la délégation  de projet interministériel au contrôle automatisé (DEPICA) ;  systèmes conventionnels dont les données, pour la sécurité publique sont extraites du logiciel "contrôles spécifiques vitesse/alcoolémie (CSPVITAL) Les données relatives aux heures fonctionnaires dédiées à tous les types de contrôle sont exploitables depuis la main courante informatisée (MCI) pour tous les services relevant de la sécurité publique Source de données : DCSP, DCCRS et Préfecture de Police Mode de calcul : Nombre d'infractions vitesse relevées dans les zones accidentogènes par heure fonctionnaire dédiée au contrôle – tout type d'appareils de contrôle hors radars fixes de contrôle automatisé. OBJECTIF n° 8 : Améliorer le taux d’élucidation des crimes et délits
 
@@ -2438,33 +2418,15 @@ L’objectif n°3 et son indicateur associé sont stratégiques au sein du DPT "
 <!-- tableau id=p088-t228 pages=88 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | -10,6 | -4,9 | entre -1 et -3 | -5 | -5 |
-| Nombre | 24 228 | 23 031 | 23 507 et 23 032 | 21 879 | 20 785 |
-| % | -11 | -3 | entre -2 et -5 | -7 | -7 |
-| Nombre | 3 650 | 3 539 | entre 3 506 et 3 399 | 3 291 | 3 061 |
-| % | -10,1 | -4,9 | entre -1 et -3 | -6 | -6 |
-| Nombre | 33 110 | 31 501 | entre 32 124 et 31 475 | 29 611 | 27 834 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre d’accidents | % | -10,6 | -4,9 | entre -1 et -3 | -5 | -5 | en baisse |
+| Nombre d’accidents | Nombre | 24 228 | 23 031 | 23 507 et 23 032 | 21 879 | 20 785 | en baisse |
+| Évolution du nombre de tués | % | -11 | -3 | entre -2 et -5 | -7 | -7 | en baisse |
+| Nombre de tués | Nombre | 3 650 | 3 539 | entre 3 506 et 3 399 | 3 291 | 3 061 | en baisse |
+| Évolution du nombre de blessés | % | -10,1 | -4,9 | entre -1 et -3 | -6 | -6 | en baisse |
+| Nombre de blessés | Nombre | 33 110 | 31 501 | entre 32 124 et 31 475 | 29 611 | 27 834 | en baisse |
 <!-- /tableau -->
-
-2011 Cible
-
-Évolution du nombre d’accidents en baisse
-
-Nombre d’accidents en baisse
-
-Évolution du nombre de tués en baisse
-
-Nombre de tués
-
-en baisse
-
-Évolution du nombre de blessés en baisse
-
-Nombre de blessés
-
-en baisse
 
 Précisions méthodologiques : Cet indicateur, partagé avec la police nationale dans le document de politique transversale "Sécurité Routière", mesure l’évolution, d’une année sur l’autre, du nombre des accidents corporels de la circulation routière, des tués et des blessés constatés par la gendarmerie. Les chiffres indiqués sont ceux publiés par l’Observatoire national interministériel de la sécurité routière (ONISR) après consolidation. Ils diffèrent des chiffres du RAP 2007 car les données de ONISR n’étaient pas encore disponibles. Source des données : Les bulletins d’analyse des accidents de la circulation (BAAC) sont collectés et intégrés dans la Base départementale de la Sécurité routière (BDSR). INFOCENTRE - document d’entreprise R006 - nombre d’accidents/tués/blessés (le document R006 donne le lieu de l’accident et le R005 donne l’unité qui constate l’accident : ces deux documents sont alimentés par les BAAC). OBJECTIF n° 4 : Adapter la présence sur la voie publique aux besoins de la population et à la délinquance
 

@@ -951,39 +951,13 @@ Sources de données : DLPAJ Cet indicateur mesure l’efficacité des contrôles
 <!-- tableau id=p031-t440 pages=31 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 71 | 45 | 75 | 75 | 71 |
-| % | 78 | 83 | 85 | 85 | 80 |
-| % | 60 | 67 | 85 | 85 | 63 |
-| % | 79* | 85 | 95* | 95 | 80 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de préfectures de strate 1 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 71 | 45 | 75 | 75 | 71 | 100 |
+| Proportion de préfectures de strate 2 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 78 | 83 | 85 | 85 | 80 | 100 |
+| Proportion de préfectures de strate 3 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 60 | 67 | 85 | 85 | 63 | 100 |
+| Proportion de préfectures de strate 4 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 79* | 85 | 95* | 95 | 80 | 100* |
 <!-- /tableau -->
-
-2011 Cible PAP 2008
-
-Proportion de préfectures de strate 1 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 2 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 3 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 4  qui
-
-100*
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
 
 Commentaires techniques
 

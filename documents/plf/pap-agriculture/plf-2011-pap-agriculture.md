@@ -7752,30 +7752,16 @@ Précisions méthodologiques
 <!-- tableau id=p227-t170 pages=227 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 3 474 | 3 469 | 3 459 | 3 459 | 3 432 |
-| % | - | 27 |  | 28 | 51 |
-| € | - | 280 |  | 270 | 260 |
-| Nombre | - | 37 |  | 33 | 29 |
-| € | 3 175 | 3 486 | 3 180 | - | 4 130 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration centrale | € | 3 474 | 3 469 | 3 459 | 3 459 | 3 432 | 3 350 |
+| Taux de pénétration des marchés globalisés | % | - | 27 |  | 28 | 51 | 60 |
+| Dépense énergétique par agent | € | - | 280 |  | 270 | 260 | 250 |
+| Nombre de ramettes papier par agent | Nombre | - | 37 |  | 33 | 29 | 20 |
+| Directions régionales | € | 3 175 | 3 486 | 3 180 | - | 4 130 | 4 000 |
 <!-- /tableau -->
 
-2013 Cible
-
-Administration centrale 3 350
-
-Taux de pénétration des marchés
-
-60
-
-globalisés
-
-Dépense énergétique par agent 250
-
-Nombre de ramettes papier par agent 20
-
-Directions régionales 4 000 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : les données sont issues du suivi comptable et budgétaire des différentes activités prises en compte dans le périmètre des moyens de fonctionnement de l’administration centrale et des directions régionales de l’alimentation, de l’agriculture et de la forêt. Mode de calcul de l’indicateur : l'indicateur mesure la dépense moyenne de fonctionnement courant par agent. Pour l’administration centrale, il se compose des dépenses suivantes :
 
@@ -7872,39 +7858,13 @@ Malgré ces difficultés, le MAAP a adopté un plan triennal d’action sur le h
 <!-- tableau id=p229-t633 pages=229 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 63,64 | 88,0 |  | 95 | 80 |
-| mois | 5,6 | 5,4 |  | 6 | 6 |
-| % | 95.2 | 100 |  | 100 | 100 |
-| % | 71,4 | 90,4 |  | 90 | 90 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de publication des textes d’application des lois | % | 63,64 | 88,0 |  | 95 | 80 | 100 |
+| Délai de publication des textes d’application des lois | mois | 5,6 | 5,4 |  | 6 | 6 | 6 |
+| Taux de transposition des directives européennes | % | 95.2 | 100 |  | 100 | 100 | 100 |
+| Respect du délai de transposition des directives européennes | % | 71,4 | 90,4 |  | 90 | 90 | 95 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de publication des textes
-
-100
-
-d’application des lois
-
-Délai de publication des textes
-
-6
-
-d’application des lois
-
-Taux de transposition des directives
-
-100
-
-européennes
-
-Respect du délai de transposition des
-
-95
-
-directives européennes
 
 Précisions méthodologiques
 

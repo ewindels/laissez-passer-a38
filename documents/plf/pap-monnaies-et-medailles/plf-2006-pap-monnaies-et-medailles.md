@@ -1076,13 +1076,13 @@ Dès lors, la direction des Monnaies et médailles attache un intérêt tout par
 <!-- tableau id=p036-t618 pages=36 -->
 Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
-| % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Frappe de monnaies métalliques en euro pour la métropole et les départements d’outre-mer | % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
+| Frappe de monnaies métalliques pour les communautés d’outre-mer | % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
 <!-- /tableau -->
 
-Frappe de monnaies métalliques en euro pour la métropole et les départements d’outre-mer Frappe de monnaies métalliques pour les communautés d’outre-mer Précisions méthodologiques :
+Précisions méthodologiques :
 
 nombre de coupures d’euros produites non délivrées (au numérateur), rapporté au nombre de coupures d’euros commandées (au dénominateur).
 
@@ -2537,13 +2537,11 @@ Aussi, a-t-elle développé depuis plusieurs années la qualité de ses producti
 <!-- tableau id=p066-t694 pages=66 -->
 Indicateur n° 1 : Taux de respect des délais de fabrication
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | 100 | 100 | 100 | 100 | 100 |
-| jours de retard | ND | 5 | 8 | 6 | 5 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a)- Frappe de monnaies métalliques pour le compte d’Etats étrangers | % | ND | 100 | 100 | 100 | 100 | 100 |
+| b)- Frappe de monnaies de collection françaises et étrangères | jours de retard | ND | 5 | 8 | 6 | 5 | 0 |
 <!-- /tableau -->
-
-a)- Frappe de monnaies métalliques pour le compte d’Etats étrangers b)- Frappe de monnaies de collection françaises et étrangères
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
@@ -2570,13 +2568,13 @@ Dès lors, la direction attache un intérêt tout particulier à la réduction d
 <!-- tableau id=p067-t372 pages=67 -->
 Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | NS | 10 | 12 | 15 | 10 | 10 |
-| % | NS | 25 | 29,5 | 20 | 20 | 17 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a)- Frappe de monnaies métalliques pour le compte d’Etats étrangers | % | NS | 10 | 12 | 15 | 10 | 10 |
+| b)- Frappe de monnaie de collection françaises et étrangères | % | NS | 25 | 29,5 | 20 | 20 | 17 |
 <!-- /tableau -->
 
-a)- Frappe de monnaies métalliques pour le compte d’Etats étrangers b)- Frappe de monnaie de collection françaises et étrangères Précisions méthodologiques :
+Précisions méthodologiques :
 
 a)- pour le sous-indicateur relatif à la frappe des monnaies métalliques pour le compte d’Etats étrangers, le taux est déduit du nombre de coupures monnaies métalliques pour le compte d’états étrangers produites non délivrées (au numérateur), rapporté au nombre de coupures monnaies métalliques pour le compte d’états étrangers commandées (au dénominateur).
 
@@ -2615,13 +2613,13 @@ moyenne de l’écart, en nombre de jours, entre la date de livraison réelle pa
 <!-- tableau id=p068-t243 pages=68 -->
 Indicateur n° 2 : Nombre de retours en quantité et en montant
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | ND | 400 | 252 | 375 | 350 | 200 |
-| Euros | * | * | * | * | * | * |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a)- Quantité de retours | Nombre | ND | 400 | 252 | 375 | 350 | 200 |
+| b)- Montant des retours | Euros | * | * | * | * | * | * |
 <!-- /tableau -->
 
-a)- Quantité de retours b)- Montant des retours * Ces données ne sont actuellement pas disponibles mais la direction des Monnaies et médailles va se doter des moyens de les traite.r Précisions méthodologiques :
+* Ces données ne sont actuellement pas disponibles mais la direction des Monnaies et médailles va se doter des moyens de les traite.r Précisions méthodologiques :
 
 a)- pour le sous-indicateur relatif à la quantité de retours, l’indicateur correspond au nombre de retours constatés (moyenne mensuelle) concernant les monnaies de collection françaises et étrangères.
 

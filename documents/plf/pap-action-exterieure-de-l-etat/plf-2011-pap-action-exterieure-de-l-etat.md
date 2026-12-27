@@ -1175,31 +1175,13 @@ Perspectives : œuvrer à une amélioration du fonctionnement du Conseil des dro
 <!-- tableau id=p044-t432 pages=44 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 87 | 93 | 100 | 100 | 100 |
-| % | 5,78 | 5,93 | 5,6 | 5,6 | 5,9 |
-| % | 19,7 | 15 | 14 | 14 | 15 |
-| Nombre | - |  | 13 | 13 | 15 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux d’"élections" remportées par la France ou des Français | % | 87 | 93 | 100 | 100 | 100 | 100 |
+| 2. Encadrement ONU | % | 5,78 | 5,93 | 5,6 | 5,6 | 5,9 | 5,9 |
+| 3. Usage du français à l’ONU | % | 19,7 | 15 | 14 | 14 | 15 | 15 |
+| 4. Nombre d’experts français déployés par le MAEE sur des fonctions politiques | Nombre | - |  | 13 | 13 | 15 | 17 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Taux d’"élections" remportées par la
-
-100
-
-France ou des Français
-
-\2. Encadrement ONU 5,9
-
-\3. Usage du français à l’ONU 15
-
-\4. Nombre d’experts français déployés par
-
-17
-
-le MAEE sur des fonctions politiques
 
 Précisions méthodologiques
 
@@ -1316,29 +1298,13 @@ Explication des valeurs cibles : Le MAEE poursuit sa politique de recrutement de
 <!-- tableau id=p047-t417 pages=47 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,35 | 2,26 | 2,41 | 2,26 | 2,22 |
-| Effectifs physiques | 16 072 | 15 866 |  | 15 866 | 15 219 |
-| €/poste | ND | 1 140 | 1 340 | 1 091 | 1 106 |
-| Nombre de postes | NC | 16 000 |  | 16 000 | 15 800 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ratio d’efficience de la gestion des ressources humaines | % | 2,35 | 2,26 | 2,41 | 2,26 | 2,22 | NC |
+| - Effectifs gérés | Effectifs physiques | 16 072 | 15 866 |  | 15 866 | 15 219 | 14 769 |
+| 2. Ratio d’efficience bureautique | €/poste | ND | 1 140 | 1 340 | 1 091 | 1 106 | 1 102 |
+| - Nombre de postes bureautiques | Nombre de postes | NC | 16 000 |  | 16 000 | 15 800 | 15 550 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Ratio d’efficience de la gestion des
-
-NC
-
-ressources humaines
-
-- Effectifs gérés
-
-14 769
-
-\2. Ratio d’efficience bureautique 1 102
-
-- Nombre de postes bureautiques
 
 Précisions méthodologiques
 
@@ -1351,8 +1317,6 @@ Les moindres performances en prévisions 2011 et 2013 du ratio d’efficience bu
 - au numérateur, la somme des dépenses bureautiques d’acquisition, d’infrastructure, de logiciels, de maintenance, de formation, et des dépenses de personnel ressource en administration centrale et sur l’ensemble du réseau à l’étranger (T2) affecté au support bureautique ;
 
 - au dénominateur, le nombre de postes bureautiques physiques. Le nombre d’ETP est pris en compte si le nombre de postes physiques est supérieur au nombre d’ETP.
-
-[^15]: 15 550
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
@@ -3512,39 +3476,13 @@ Le développement d’une politique d’attractivité de la France en direction 
 <!-- tableau id=p105-t161 pages=105 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 1 428 821 | 1 760 038 | 1 444 000 | 1 781 000 | 1 782 000 |
-| Nombre | 196 264 | 815 544 | 825 000 | 825 000 | 847 000 |
-| h/élèves |  | 40 854 605 |  |  | 53 600 000 |
-| Nombre | 269 164 | 348 996 | 350 000 | 370 000 | 388 000 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Nombre d’élèves inscrits dans les sections scolaires bilingues | Nombre | 1 428 821 | 1 760 038 | 1 444 000 | 1 781 000 | 1 782 000 | 1 785 000 |
+| 2. Nombre d’élèves inscrits aux cours de langue des établissements culturels français (EAF et AF) | Nombre | 196 264 | 815 544 | 825 000 | 825 000 | 847 000 | 877 000 |
+| 3. Nombre d’heures/élèves de cours de langue des établissements culturels français (EAF et AF) | h/élèves |  | 40 854 605 |  |  | 53 600 000 | 57 000 000 |
+| 4. Nombre de candidats aux certifications et tests de langue française | Nombre | 269 164 | 348 996 | 350 000 | 370 000 | 388 000 | 417 000 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Nombre d’élèves inscrits dans les
-
-1 785 000
-
-sections scolaires bilingues
-
-\2. Nombre d’élèves inscrits aux cours de
-
-877 000
-
-langue des établissements culturels français (EAF et AF)
-
-\3. Nombre d’heures/élèves de cours de
-
-57 000 000
-
-langue des établissements culturels français (EAF et AF)
-
-\4. Nombre de candidats aux certifications
-
-417 000
-
-et tests de langue française
 
 Précisions méthodologiques
 
@@ -3638,25 +3576,11 @@ Suite à ces remarques, il est possible de préciser l’évolution de l’indic
 
 indicateur de la mission
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | nd | 48 | 48 | 48,5 | 49 |
-| Nombre | 125 538 | 130 077 | 132 619 | 133 700 | 137 400 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire | % | nd | 48 | 48 | 48,5 | 49 | 50,5 |
+| 2. Nombre d’étudiants étrangers inscrits en Master et Doctorat de l’enseignement supérieur français | Nombre | 125 538 | 130 077 | 132 619 | 133 700 | 137 400 | 145 200 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Pourcentage de bacheliers étrangers
-
-50,5
-
-issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire
-
-\2. Nombre d’étudiants étrangers inscrits en
-
-Master et Doctorat de l’enseignement supérieur français
-
-[^145]: 145 200
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Diplomatie culturelle et d’influence 107 -->

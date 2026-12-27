@@ -1190,49 +1190,17 @@ Précisions méthodologiques : UTI = unité de transport intermodal type contene
 <!-- tableau id=p059-t156 pages=59 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 16,4 | 15,7 |  | 15,7 | 16,5 |
-| % | 6,5 | 6,7 |  | 6,7 | 7 |
-| % | 13,4 | 13,1 | 13,8 | 13,1 | 13,5 |
-| % | 7 | 7,4 | 8 | 7,4 | 8 |
-| % | 25,3 | 24,5 | 26,3 | 24,5 | 26 |
-| % | 8,5 | 8,7 | 8,8 | 8,7 | 8,8 |
-| % | 21,7 | 20,4 | 22,1 | 20,4 | 22 |
-| % | 5,2 | 5,1 | 5,3 | 5,1 | 5,3 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| pour le trafic total | % | 16,4 | 15,7 |  | 15,7 | 16,5 | 17,5 |
+| pour le trafic conteneurisé | % | 6,5 | 6,7 |  | 6,7 | 7 | 7,5 |
+| % trafic total sur la façade Manche - Mer du Nord | % | 13,4 | 13,1 | 13,8 | 13,1 | 13,5 | ≥ 14 |
+| % trafic conteneurisé sur la façade Manche - Mer du Nord | % | 7 | 7,4 | 8 | 7,4 | 8 | ≥ 8,5 |
+| % trafic total sur la façade Atlantique | % | 25,3 | 24,5 | 26,3 | 24,5 | 26 | ≥ 26,5 |
+| % trafic conteneurisé sur la façade Atlantique | % | 8,5 | 8,7 | 8,8 | 8,7 | 8,8 | ≥ 9 |
+| % trafic total sur la façade Méditerranée | % | 21,7 | 20,4 | 22,1 | 20,4 | 22 | ≥ 22,5 |
+| % trafic conteneurisé sur la façade Méditerranée | % | 5,2 | 5,1 | 5,3 | 5,1 | 5,3 | ≥ 5,5 |
 <!-- /tableau -->
-
-2011 Cible
-
-pour le trafic total 17,5 pour le trafic conteneurisé 7,5
-
-% trafic total sur la façade Manche - Mer
-
-≥ 14
-
-du Nord
-
-% trafic conteneurisé sur la façade Manche
-
-≥ 8,5
-
-- Mer du Nord
-
-% trafic total sur la façade Atlantique ≥ 26,5
-
-% trafic conteneurisé sur la façade
-
-≥ 9
-
-Atlantique
-
-% trafic total  sur la façade Méditerranée ≥ 22,5
-
-% trafic conteneurisé sur la façade
-
-≥ 5,5
-
-Méditerranée
 
 Analyses et commentaires : 2006 : les prévisions faites pour l’année 2006 ont été atteintes sur la façade méditerranéenne, le port de Marseille dépassant 100 millions de tonnes, et ont été pratiquement atteintes sur la façade atlantique. Les ports français de la façade Manche - Mer du Nord, ont connu un écart d’un demi-point, imputable à la saturation des terminaux et aux travaux de l’écluse François Ier au Havre, que la mise en service du premier terminal de Port 2000 n’a compensé que partiellement. 2007 :  les prévisions faites pour l’année 2007 ont été atteintes pour les trafics conteneurisés, mais n’ont pas été atteintes pour l’ensemble des autres trafics en raison du conflit social du mois de mars qui a perturbé l’activité à Marseille et du ralentissement de l’économie. 2008 :  les prévisions pour 2008 ont été revues à la baisse en raison des conflits sociaux qui accompagnent la mise en place de la réforme portuaire. 2009 et cible 2011 : elles ont été revues à la hausse en cohérence avec la politique volontariste des investissements contractualisés et un objectif plus ambitieux permis par le plan de relance portuaire. Sources des données : les données proviennent de 32 ports européens et des ports autonomes métropolitains. La fréquence d’obtention des résultats est annuelle
 
@@ -5026,32 +4994,12 @@ Nota : Les résultats atteints par les autres services météorologiques nationa
 <!-- tableau id=p185-t275 pages=185 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 99,6 | 100,2 | 99,1 | 99,1 | 103,6 |
-| Indice | 98,8 | 95,0 | 100,4 | 87,4 | 88,0 |
-| Indice | 125,1 | 154,2 | 133 | 160 | 170 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) | Indice | 99,6 | 100,2 | 99,1 | 99,1 | 103,6 | 108,0 |
+| Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) | Indice | 98,8 | 95,0 | 100,4 | 87,4 | 88,0 | 88,3 |
+| Evolution des gains de productivité réalisés sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100) | Indice | 125,1 | 154,2 | 133 | 160 | 170 | 190 |
 <!-- /tableau -->
-
-2011 Cible
-
-Evolution en euros constants du coût de la
-
-108,0
-
-mission de service public à partir de la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-88,3
-
-sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-190
-
-sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100)
 
 Précisions méthodologiques : Trois sous-indicateurs évaluent l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac. L’accroissement du taux de cotisation pensions des établissements publics augmente de façon mécanique la valeur de cet indicateur. Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. L’accroissement du taux de cotisation pensions des établissements publics réduit de façon mécanique la valeur de cet indicateur. Le dernier évalue l’évolution de la productivité des produits et services échangés par Météo-France avec ses filiales en calculant l’évolution par rapport à la référence de 2005 (indice 100) de la différence entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le terme de filiale est à prendre au sens large en intégrant aussi les sociétés dans lesquelles Météo-France a une participation non majoritaire. Les sociétés concernées par cet indicateur sont les suivantes : Météo-France International, Météorage, Predict Services et Metnext. Ces différents indicateurs sont issus du compte financier et de la comptabilité analytique de l’établissement.
 
@@ -5080,39 +5028,13 @@ Plusieurs événements exceptionnels récents ont contribué à une véritable p
 <!-- tableau id=p186-t618 pages=186 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 25 | 26 | <18 | 25 | <24 |
-| % | 1 | 2 | <5 | 2 | <5 |
-| % | 81 | 80 | >75 | 80 | >80 |
-| % | 79 | 84 | >80 | 80 | >80 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de fausses alarmes au niveau départemental | % | 25 | 26 | <18 | 25 | <24 | <22 |
+| % de non-détections au niveau départemental | % | 1 | 2 | <5 | 2 | <5 | <5 |
+| % d’événements détectés avec une anticipation supérieure à 3 heures | % | 81 | 80 | >75 | 80 | >80 | >82 |
+| % de bulletins marine de sécurité pertinents | % | 79 | 84 | >80 | 80 | >80 | >82 |
 <!-- /tableau -->
-
-2011 Cible
-
-% de fausses alarmes au niveau
-
-<22
-
-départemental
-
-% de non-détections au niveau
-
-<5
-
-départemental
-
-% d’événements détectés avec une
-
->82
-
-anticipation supérieure à 3 heures
-
-% de bulletins marine de sécurité
-
->82
-
-pertinents
 
 Précisions méthodologiques : La pertinence d’une mise en vigilance ou la défaillance de la procédure est appréciée à partir de plusieurs critères : l’occurrence effective de l’événement météorologique, l’estimation correcte de son intensité, sa bonne anticipation sur les zones concernées, la précision de sa localisation géographique et temporelle.
 
@@ -5132,39 +5054,13 @@ L’amélioration continue de la fiabilité et de la précision spatiale et temp
 <!-- tableau id=p187-t621 pages=187 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77 | 77 | >75 | 78 | >78 |
-| % | 50 | 55 | >48 | 55 | >55 |
-| % | 18 | 21 | >16 | 20 | >21 |
-| % | 7,3 | 7.6 | 7,5 | 7.6 | 7.8 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de confiance dans les prévisions du lendemain | % | 77 | 77 | >75 | 78 | >78 | >80 |
+| Taux de confiance dans les prévisions pour les 2 ou 3 jours à venir | % | 50 | 55 | >48 | 55 | >55 | >57 |
+| Taux de confiance dans les prévisions pour les 7 jours à venir | % | 18 | 21 | >16 | 20 | >21 | >22 |
+| Note de satisfaction des clients ayant fait appel à Météo-France (note comprise entre 1 et 10) | % | 7,3 | 7.6 | 7,5 | 7.6 | 7.8 | 8.0 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de confiance dans les prévisions du
-
->80
-
-lendemain
-
-Taux de confiance dans les prévisions
-
->57
-
-pour les 2 ou 3 jours à venir
-
-Taux de confiance dans les prévisions
-
->22
-
-pour les 7 jours à venir
-
-Note de satisfaction des clients ayant fait
-
-8.0
-
-appel à Météo-France (note comprise entre 1 et 10)
 
 Précisions méthodologiques : Les trois premiers résultats sont issus d’une enquête détaillée sur les Français et les prévisions météorologiques, réalisée annuellement au mois de janvier par le Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC). Le dernier résultat est issu d’une enquête réalisée par un institut spécialisé externe à l’établissement auprès des clients de Météo-France.
 
@@ -5996,26 +5892,12 @@ Précisions méthodologiques : Cet indicateur rend compte de l’action de l’�
 <!-- tableau id=p221-t573 pages=221 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre de département |  |  |  | 70 | 75 |
-| % | 19 | 23,21 |  | 25 | 25 |
-| % | 81 | 82 |  | 82 | 83 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2-2-1 Indicateur de respect des délais | Nbre de département |  |  |  | 70 | 75 | 85 |
+| 2-2-2 Indicateur de sécurité juridique | % | 19 | 23,21 |  | 25 | 25 | 25 |
+| 2-2-3 Taux de satisfaction des élus en matière d’instruction des actes pour l’application du droit des sols | % | 81 | 82 |  | 82 | 83 | 85 |
 <!-- /tableau -->
-
-2011 Cible
-
-2-2-1 Indicateur de respect des délais
-
-85
-
-2-2-2 Indicateur de sécurité juridique 25
-
-2-2-3 Taux de satisfaction des élus en
-
-85
-
-matière d’instruction des actes pour l’application du droit des sols
 
 Précisions méthodologiques :
 
@@ -9136,25 +9018,11 @@ En ce qui concerne les substances chimiques et les déchets, le MEEDDAT évalue 
 <!-- tableau id=p322-t579 pages=322 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | disponible en juillet 2008 | disponible en juillet 2009 | 55 | 61 | 66 |
-| % | nd | disponible en juillet 2008 | 28 | 28 | 30 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de recyclage des déchets d’emballage | % | disponible en juillet 2008 | disponible en juillet 2009 | 55 | 61 | 66 | 69 |
+| Taux de collecte sélective de déchets d’équipements électriques et électroniques ménagers | % | nd | disponible en juillet 2008 | 28 | 28 | 30 | 35 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de recyclage des déchets
-
-69
-
-d’emballage
-
-Taux de collecte sélective de déchets
-
-35
-
-d’équipements électriques et électroniques ménagers
 
 Précisions méthodologiques : Le sous-indicateur 1 concerne l’aspect amont : développement du recyclage qui permet d’économiser des matières premières. Le sous-indicateur 2 est le rapport de la quantité de déchets d’équipements électriques et électroniques (DEEE) ménagers collectés sélectivement sur la quantité de DEEE ménagers produits. La quantité de DEEE produits est estimée par la quantité d’EEE ménagers mis sur le marché. Le sous-indicateur 2 recouvre le recyclage de ces équipements et le traitement adapté des substances dangereuses contenues dans ce type de déchets. Source : Sous-indicateur 1 : enquête réalisée annuellement par l’ADEME en liaison avec les sociétés agréées Eco-emballages et Adelphe pour les déchets d’emballages ménagers et les organismes professionnels pour les déchets d’emballages industriels. Résultats disponibles en juillet de l’année n+2. Sous-indicateur 2 : déclaration, au registre tenu par l’ADEME, des producteurs (metteurs sur le marché d’EEE ménagers) responsables de l’enlèvement et du traitement des DEEE ménagers collectés sélectivement. La généralisation de la collecte sélective des DEEE ménagers a commencé à compter du 15 novembre 2006. Résultats disponibles en juillet de l’année n+1.
 
@@ -11511,25 +11379,11 @@ Perspective 2011 : A cette date, les modifications prévisibles de la structure 
 <!-- tableau id=p390-t462 pages=390 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77 | 100 | 80 | 95 | 96 |
-| % | 100 | 100 | 100 | 98 | 99 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.2.1 Pourcentage des bénéficiaires dont les prestations de chauffage (espèces, nature et rachats) ont été mises en paiement dans les 90 jours suivant la réception du dossier complet. | % | 77 | 100 | 80 | 95 | 96 | 99 |
+| 2.2.2 Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont la garantie de ressources a été payée dans les trente jours suivant l’obtention de ce droit. | % | 100 | 100 | 100 | 98 | 99 | 100 |
 <!-- /tableau -->
-
-2011 Cible
-
-###### 2.2.1 Pourcentage des bénéficiaires dont
-
-99
-
-les prestations de chauffage (espèces, nature et rachats) ont été mises en paiement dans les 90 jours suivant la réception du dossier complet.
-
-###### 2.2.2 Pourcentage des personnels entrant
-
-100
-
-en congé charbonnier de fin de carrière dont la garantie de ressources a été payée dans les trente jours suivant l’obtention de ce droit.
 
 Sous-indicateur 2.2.1 : La  valeur 2006 (77 %) a été calculée sur la base de l’ensemble des dossiers arrivant et non pas des seuls dossiers complets car cette information n’était  pas saisie lors de l’enregistrement. Depuis 2007, les valeurs sont calculées  sur la base des seuls dossiers complets. Les évolutions dues à la modification de la base de calcul et à la baisse notable des réquisitions ont conduit à réviser à la hausse la prévision pour 2008. En 2009, il a été tenu compte de l’augmentation ponctuelle et notable du nombre de départs en préretraite ou en retraite directe en sortie de CCFC dans le calcul du taux de progression de l’indicateur. Les prévisions d’entrée en préretraite ou en retraite normale, s’établissent à 980 ayants droit en 2008 et 1090 ayants droit en 2009 Sous-indicateur 2.2.2 : La valeur de cet indicateur doit toujours être égale ou proche de 100 % car la prestation concernée est un salaire qui doit être traité dans les trente jours. Les prévisions de réalisation 2008 et 2009 sont très proches de 100 % pour mesurer les efforts de l’ANGDM dans la reprise en gestion de cette prestation après la dissolution de Charbonnages de France. Le nombre d’agents prévus en CCFC pour 2008 est de 392. Cible 2011 : l’année 2011 amorcera une diminution significative du flux d’entrée.
 
@@ -13641,31 +13495,15 @@ Précisions méthodologiques : À organisation constante pour 2007, l’indicate
 <!-- tableau id=p459-t639 pages=459 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| €/surface utile (m2) (indice) | 161,13 | 147 | 170 | 174 | 177,5 |
-| + | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
-| €/surface utile (m2) (indice) | 55,00 | 55 | 58,00 | 58 | 59 |
-| + | 107,36 | 114,3 | 113 | 115,8 | 117,2 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion immobilière: €/surface utile(m2)en administration centrale | €/surface utile (m2) | 161,13 | 147 | 170 | 174 | 177,5 | 183 |
+| Indice INSEE des loyers au 31/12 | (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,2 | 122 |
+| Gestion immobilière: €/surface utile (m2) en service déconcentré | €/surface utile (m2) | 55,00 | 55 | 58,00 | 58 | 59 | 62,50 |
+| Indice INSEE des loyers au 31/12 | (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,2 | 122 |
 <!-- /tableau -->
 
-2011 Cible
-
-Gestion immobilière: €/surface utile(m2)en
-
-183
-
-administration centrale
-
-Indice INSEE des loyers au 31/12 122
-
-Gestion immobilière: €/surface utile (m2)
-
-62,50
-
-en service déconcentré
-
-Indice INSEE des loyers au 31/12 122 Précisions méthodologiques : Dans un contexte général de tension sur les prix du marché locatif immobilier et de certaines matières premières ainsi que de la main d’œuvre, la performance se situe au niveau de la maîtrise des charges de l’occupant. Elle est mesurée en comparant l’évolution des dépenses d’entretien et d’exploitation immobilière, qui doit rester égale voire inférieure, à celui de l’indice de référence des loyers (IRL) publié chaque trimestre par l’INSEE. La base 100 a été calculée au 2eme trimestre 2004, en concordance avec l’indice IRL. A cette date, les valeurs absolues sont pour l’administration centrale de 150€/m2 de SU et pour les services déconcentrés  de 51.20 €/m2 SU.
+Précisions méthodologiques : Dans un contexte général de tension sur les prix du marché locatif immobilier et de certaines matières premières ainsi que de la main d’œuvre, la performance se situe au niveau de la maîtrise des charges de l’occupant. Elle est mesurée en comparant l’évolution des dépenses d’entretien et d’exploitation immobilière, qui doit rester égale voire inférieure, à celui de l’indice de référence des loyers (IRL) publié chaque trimestre par l’INSEE. La base 100 a été calculée au 2eme trimestre 2004, en concordance avec l’indice IRL. A cette date, les valeurs absolues sont pour l’administration centrale de 150€/m2 de SU et pour les services déconcentrés  de 51.20 €/m2 SU.
 
 <!-- p. 460 -->
 <!-- entete-page: 460 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->

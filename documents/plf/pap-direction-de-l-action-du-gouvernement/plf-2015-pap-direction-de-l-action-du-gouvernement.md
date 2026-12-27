@@ -657,31 +657,15 @@ S’agissant des prévisions relatives aux effectifs gérés au titre de 2015, i
 <!-- tableau id=p025-t148 pages=25 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 1 | 4 | 1 | 2 | 2 |
-| % | 0 | 0 | 0 | 2 | 0 |
-| % | 0 | 0 | 0 | 100 | 0 |
-| M€ | 0 | 0 | 0 | 0,376 | 0 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de projets (coût initial > 1M€) | Nombre | 1 | 4 | 1 | 2 | 2 | 4 |
+| Proportion des projets en retard (retard > 6 mois) | % | 0 | 0 | 0 | 2 | 0 | 0 |
+| Proportion des projets en dépassement (dépassement de coût >5 %) | % | 0 | 0 | 0 | 100 | 0 | 0 |
+| Dépassement de coût cumulé (par projet) | M€ | 0 | 0 | 0 | 0,376 | 0 | 0 |
 <!-- /tableau -->
 
-2017 Cible
-
-Nombre de projets (coût initial > 1M€) 4
-
-Proportion des projets en retard (retard > 6
-
-0
-
-mois)
-
-Proportion des projets en dépassement
-
-0
-
-(dépassement de coût >5 %)
-
-Dépassement de coût cumulé (par projet) 0 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : les données sont fournies par la division du patrimoine et de la logistique (DPL) de la direction des services administratifs et financiers (DSAF) et par le bureau infrastructure du Secrétariat général de la défense et de la sécurité nationale (SGDSN). Mode de calcul : Inventaire des projets immobiliers et informatiques. Les chiffres tiennent compte des opérations réceptionnées pendant l’année considérée.
 
@@ -815,32 +799,12 @@ Le Commissariat général à la stratégie et à la prospective (CGSP) a été c
 <!-- tableau id=p029-t427 pages=29 -->
 (du point de vue de l’usager)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nb | 277 472 | 299 511 | 260 000 | 300 000 | 310 000 |
-| nb | 14 873 | 17 045 | 13 500 | 17 000 | 17 500 |
-| Point | SO | SO | SO | 70 | 72 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes associés à son réseau | nb | 277 472 | 299 511 | 260 000 | 300 000 | 310 000 | 320 000 |
+| Visibilité médiatique des travaux du CGSP et des organismes associés à son réseau | nb | 14 873 | 17 045 | 13 500 | 17 000 | 17 500 | 18 000 |
+| Impact des travaux stratégiques et prospectifs sur les décisions publiques | Point | SO | SO | SO | 70 | 72 | 74 |
 <!-- /tableau -->
-
-2017 Cible
-
-Diffusion des publications du commissariat
-
-320 000
-
-général à la stratégie et à la prospective (CGSP) et des organismes associés à son réseau
-
-Visibilité médiatique des travaux du CGSP
-
-18 000
-
-et des organismes associés à son réseau
-
-Impact des travaux stratégiques et
-
-74
-
-prospectifs sur les décisions publiques
 
 Précisions méthodologiques
 

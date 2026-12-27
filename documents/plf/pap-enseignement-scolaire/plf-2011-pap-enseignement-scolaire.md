@@ -1154,51 +1154,17 @@ Source : MEN – DGESCO Champ : Enseignement public, France métropolitaine + DO
 <!-- tableau id=p046-t160 pages=46 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart |  |  |  |  | -10 |
-| écart |  |  |  |  | -9 |
-| écart |  |  |  |  | -8 |
-| écart |  |  |  |  | -8 |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ecart RAR - hors EP en langue française | écart |  |  |  |  | -10 | -8 |
+| 2. Ecart RAR - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart |  |  |  |  | -9 | -7 |
+| 3. Ecart RRS - hors EP en langue française | écart |  |  |  |  | -8 | -6 |
+| 4. Ecart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart |  |  |  |  | -8 | -6 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR | % |  |  |  |  |  |  |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR | % |  |  |  |  |  |  |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS | % |  |  |  |  |  |  |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Ecart RAR - hors EP en langue
-
--8
-
-française
-
-\2. Ecart RAR - hors EP pour les principaux
-
--7
-
-éléments de mathématiques, culture scientifique et technologique
-
-\3. Ecart RRS - hors EP en langue
-
--6
-
-française
-
-\4. Ecart RRS - hors EP pour les principaux
-
--6
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR
-
-\6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR
-
-\7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS
-
-\8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 Précisions méthodologiques
 
@@ -3432,35 +3398,19 @@ indicateur de la mission
 <!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p122-t113 pages=122 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 86,2 | 85,1 | - | - | - |
-| % | 87,9 | 86,4 | - | - | - |
-| % | 78,2 | 79,3 | - | - | - |
-| % | 74,1 | 73,6 | - | - | - |
-| % | 76,5 | 76,3 | - | - | - |
-| % | 60 | 59,9 | - | - | - |
-| % | 76,2 | 76,6 | - | - | - |
-| % | 87,4 | 87 | - | - | - |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3. Finlande | % | 86,2 | 85,1 | - | - | - | - |
+| 4. Suède | % | 87,9 | 86,4 | - | - | - | - |
+| 5. Royaume-Uni | % | 78,2 | 79,3 | - | - | - | - |
+| 6. Allemagne | % | 74,1 | 73,6 | - | - | - | - |
+| 7. Italie | % | 76,5 | 76,3 | - | - | - | - |
+| 8. Espagne | % | 60 | 59,9 | - | - | - | - |
+| 9. Pays-Bas | % | 76,2 | 76,6 | - | - | - | - |
+| 10. Irlande | % | 87,4 | 87 | - | - | - | - |
 <!-- /tableau -->
 
-2013 Cible
-
-\3. Finlande -
-
-\4. Suède -
-
-\5. Royaume-Uni -
-
-\6. Allemagne -
-
-\7. Italie -
-
-\8. Espagne -
-
-\9. Pays-Bas -
-
-\10. Irlande - Précisions méthodologiques
+- Précisions méthodologiques
 
 Source: estimations DEPP à partir des enquêtes Emploi de l'INSEE (moyennes annuelles depuis 2003). Champ : Enseignements public + privé. Jeunes âgés de 20 à 24 ans. Cet indicateur est l’un des cinq critères de référence chiffrés du suivi de la Stratégie de Lisbonne. 77 % des jeunes âgés de 20 à 24 ans de l’Union Européenne étaient diplômés du second cycle de l’enseignement secondaire en 2005, alors qu’en France, 83 % des jeunes de ces âges (81 % des hommes et 86 % des femmes) déclarent détenir un diplôme de l’enseignement supérieur, un baccalauréat, un BEP, ou un CAP. La cible est d’atteindre 85 % en 2010, dans l’ensemble de l’Union. La France vise 87% en 2013 en s’appuyant notamment sur la réforme du lycée professionnel.
 
@@ -3650,51 +3600,17 @@ EP (hors éducation prioritaire) ;
 <!-- tableau id=p127-t337 pages=127 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart |  |  |  | -30 | -28 |
-| écart |  |  |  | -21 | -19 |
-| écart |  |  |  | -11 | -9 |
-| écart |  |  |  | -9 | -6 |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ecart RAR - hors EP en langue française | écart |  |  |  | -30 | -28 | -24 |
+| 2. Ecart RAR - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart |  |  |  | -21 | -19 | -15 |
+| 3. Ecart RRS - hors EP en langue française | écart |  |  |  | -11 | -9 | -5 |
+| 4. Ecart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart |  |  |  | -9 | -6 | -2 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR (Réseaux ambition réussite) | % |  |  |  |  |  |  |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR | % |  |  |  |  |  |  |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % |  |  |  |  |  |  |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Ecart RAR - hors EP en langue
-
--24
-
-française
-
-\2. Ecart RAR - hors EP pour les principaux
-
--15
-
-éléments de mathématiques, culture scientifique et technologique
-
-\3. Ecart RRS - hors EP en langue
-
--5
-
-française
-
-\4. Ecart RRS - hors EP pour les principaux
-
--2
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR (Réseaux ambition réussite)
-
-\6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR
-
-\7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 Précisions méthodologiques
 
@@ -9615,54 +9531,27 @@ Source : SG-DGRH Champ : France métropolitaine + DOM (enseignement public) Pour
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 307 -->
 
 <!-- tableau id=p307-t113 pages=307 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | 17,3 | 19,4 | - |  |  |
-| euro | 26,3 | 27,6 | 25 | 27 | 26,5 |
-| euro | 38,1 | 40,5 | - |  |  |
-| euro | 49,4 | 45,5 | - |  |  |
-| euro | 59,6 | 57,8 | 85 | 81 | 81,5 |
-| euro | 74,5 | 84,1 | - |  |  |
-| euro | 105,4 | 110,7 | - |  |  |
-| euro | 131,5 | 136,2 | 127 | 135 | 134 |
-| euro | 176,3 | 172 | - |  |  |
-| euro | 171,5 | 156,9 | 160 | 160 | 160 |
-| euro | 217,9 | 237,8 | 209 | 238 | 238 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAP/BEP |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 17,3 | 19,4 | - |  |  | - |
+| Coût moyen | euro | 26,3 | 27,6 | 25 | 27 | 26,5 | < 26,5 |
+| Coût moyen maximum | euro | 38,1 | 40,5 | - |  |  | - |
+| BAC |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 49,4 | 45,5 | - |  |  | - |
+| Coût moyen | euro | 59,6 | 57,8 | 85 | 81 | 81,5 | < 82 |
+| Coût moyen maximum | euro | 74,5 | 84,1 | - |  |  | - |
+| BTS |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 105,4 | 110,7 | - |  |  | - |
+| Coût moyen | euro | 131,5 | 136,2 | 127 | 135 | 134 | < 134 |
+| Coût moyen maximum | euro | 176,3 | 172 | - |  |  | - |
+| Concours des professeurs des écoles |  |  |  |  |  |  |  |
+| Coût moyen | euro | 171,5 | 156,9 | 160 | 160 | 160 | < 160 |
+| Concours des personnels du second degré |  |  |  |  |  |  |  |
+| Coût moyen | euro | 217,9 | 237,8 | 209 | 238 | 238 | < 238 |
 <!-- /tableau -->
 
-2013 Cible
-
-CAP/BEP
-
-Coût moyen minimum -
-
-Coût moyen < 26,5
-
-Coût moyen maximum -
-
-BAC
-
-Coût moyen minimum -
-
-Coût moyen < 82
-
-Coût moyen maximum -
-
-BTS
-
-Coût moyen minimum -
-
-Coût moyen < 134
-
-Coût moyen maximum -
-
-Concours des professeurs des écoles
-
-Coût moyen < 160
-
-Concours des personnels du second degré
-
-Coût moyen < 238 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources : DGESCO / SG-DGRH / SG-SAAM / SG-DEPP Champ : France métropolitaine. Les données relatives aux examens de l’année N concernent la session N-1. Les dépenses constitutives du coût des examens et des concours comprennent l’indemnisation des frais de déplacement, la rémunération des membres de jury et les frais d’organisation. Données de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) pour les examens des élèves et d’enquêtes auprès des académies et de l’administration centrale pour les concours des personnels enseignants. Pour chaque examen et concours, le coût moyen est déterminé en rapportant les coûts de la session aux effectifs de candidats présents à cette session. Pour les concours des personnels du second degré, l’indicateur mesure le coût, rapporté au nombre de candidats présents des concours des personnels enseignants, d’éducation et d’orientation, public et privé. Pour les examens, le coût moyen minimum est calculé à partir des coûts des cinq académies présentant les coûts moyens les moins élevés et le coût moyen maximum est obtenu de la même façon pour les cinq académies ayant les coûts moyens les plus élevés. Pour les concours enseignants, seul un coût moyen est calculé. En effet, l’administration centrale en pilote l’organisation et partage les compétences avec quelques académies. Ces entités supportent donc les dépenses relatives aux concours pour le compte de l’ensemble des académies. Les projections de coûts des examens et des concours 2011-2013 sont estimées en retenant les hypothèses suivantes : DNB : les prévisions tiennent compte des derniers mouvements de mutualisation et de la centralisation de la gestion du DNB dans les services académiques (centralisation de la gestion au rectorat ou mutualisation dans une inspection académique (IA) pour le compte de l’ensemble des IA de l’académie). Le ratio du coût par candidat présent devrait être inférieur à 2,5 € en 2013. CAP/BEP : les prévisions 2010 et 2011 sont légèrement revues à la hausse en raison de la consolidation des données définitives postérieures à l’élaboration du PAP 2010. En 2013, le ratio devrait toutefois être inférieur à 26,5 € par candidat présent en dépit de l’effet de la certification intermédiaire prévue dans le cadre de la réforme de l’enseignement professionnel. Baccalauréat : les prévisions ont été calculées en tenant compte de la généralisation du dispositif dit de « reconquête du mois de juin ». Celui-ci vise à poursuivre les cours et activités pédagogiques le plus tard possible dans de bonnes conditions matérielles grâce à un aménagement de l’emploi du temps des classes qui tienne compte de la disponibilité effective des enseignants. Les calendriers des procédures d’orientation et d’affectation des élèves (conseils de classes) sont retardés et mieux coordonnés avec les calendriers des examens nationaux. Ce dispositif s’est accompagné de la revalorisation du coût de correction d’une copie (5 € contre en moyenne 1,32 € pour les épreuves écrites principales et 1,06 € pour les autres épreuves) pour tenir compte du fait que les enseignants concernés doivent désormais assurer la correction des copies en même temps que la poursuite de leurs activités d’enseignement.  Le coût par candidat présent devrait se situer en dessous de 82 € en 2013. La réforme du lycée entre en application à compter de la rentrée 2010 en classe de seconde générale et technologique, à compter de la rentrée 2011 en classes de première et à compter de la rentrée 2012 en classes terminales. Le baccalauréat 2013 verra la première génération d’élèves ayant bénéficié de la réforme du lycée. La réflexion sur l’adaptation de l’examen au contenu de la réforme des enseignements de la voie générale et de la voie technologique n’est pas encore ouverte. BTS : les cibles 2010 et 2011 sont inférieures au coût constaté en 2009. La prévision prend en compte une augmentation du nombre de candidats (+1,5% en 2010) : elle devrait réduire le poids des charges fixes sur le coût individuel. Concours enseignants du premier et du second degrés : les dépenses ont atteint un niveau de dépenses incompressibles, l’essentiel des efforts de rationalisation des coûts des concours (en matière de formatage des sujets, de composition des commissions d’interrogation à l’oral par exemple) ayant été réalisé. La session 2011 sera marquée par deux innovations majeures :
 

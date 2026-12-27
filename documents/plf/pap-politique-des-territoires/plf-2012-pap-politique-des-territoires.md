@@ -2227,25 +2227,11 @@ Cet indicateur est subdivisé en trois sous-indicateurs relatifs aux denrées v�
 <!-- tableau id=p073-t373 pages=73 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 48 % | 70 % | 95 % | 75 % | 78 % |
-| % | 1 % | 49 % | 100 % | 75 % | 95 % |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux cumulé de foyers enquêtés par rapport à la cible tri-annuelle des foyers à risque d’exposition élevée identifiés | % | 48 % | 70 % | 95 % | 75 % | 78 % | 82 % |
+| Taux cumulé de foyers reconnus en situation de surexposition ayant fait l’objet de mesures d’accompagnement | % | 1 % | 49 % | 100 % | 75 % | 95 % | 100 % |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux cumulé de foyers enquêtés par
-
-82 %
-
-rapport à la cible tri-annuelle des foyers à risque d’exposition élevée identifiés
-
-Taux cumulé de foyers reconnus en
-
-100 %
-
-situation de surexposition ayant fait l’objet de mesures d’accompagnement
 
 Précisions méthodologiques
 

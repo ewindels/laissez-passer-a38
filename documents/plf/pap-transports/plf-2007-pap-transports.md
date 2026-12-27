@@ -1519,31 +1519,13 @@ INDICATEUR 2.1 : Evolution de l’opinion et des comportements (baromètre gouve
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 63 -->
 
 <!-- tableau id=p063-t113 pages=63 -->
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 56 | 56 | 60 | 58 | 60 |
-| % | 90 | 90 | 78 | 90 | 84 |
-| % | 67 | 70 | 72 | 72 | 72 |
-| % | 60 | 64 | 73 | 68 | 73 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des personnes interrogées déclarant ayant connaissance de l’évolution de la réglementation routière | % | 56 | 56 | 60 | 58 | 60 | 63 |
+| % des personnes interrogées déclarant ayant souvenir des campagnes de communication | % | 90 | 90 | 78 | 90 | 84 | 90 |
+| % des personnes interrogées trouvant efficaces les campagnes de communication | % | 67 | 70 | 72 | 72 | 72 | 75 |
+| % des personnes interrogées déclarant avoir adopté un nouveau comportement sur les routes suite aux campagnes de communication sur la sécurité routière vis à vis des règles du code de la route | % | 60 | 64 | 73 | 68 | 73 | 76 |
 <!-- /tableau -->
-
-2010 Cible
-
-% des personnes interrogées déclarant ayant connaissance de l’évolution de la réglementation routière
-
-63
-
-% des personnes interrogées déclarant ayant souvenir des campagnes de communication
-
-90
-
-% des personnes interrogées trouvant efficaces les campagnes de communication
-
-75
-
-% des personnes interrogées déclarant avoir adopté un nouveau comportement sur les routes suite aux campagnes de communication sur la sécurité routière vis à vis des règles du code de la route
-
-76
 
 Précisions méthodologiques : Sources des données : enquête « baromètre gouvernemental » menée par le SIG (octobre 2005). Méthodologie d’enquête : l’enquête se déroule deux fois par an, en février et septembre auprès d’un échantillon de 1000 personnes âgées de plus de quinze ans, interrogées à leur domicile en face à face. Réponses prises en compte pour chaque question :
 

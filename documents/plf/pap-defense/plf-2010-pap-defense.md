@@ -3867,131 +3867,45 @@ La parution du Livre blanc et l’édition des nouveaux contrats opérationnels 
 <!-- tableau id=p118-t530 pages=118 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (72,9) | (73,1) | 75 | 78,75 | 100 |
-| % | NC | NC |  | 75 | 100 |
-| % | NC | NC |  | 80 | 100 |
-| % | NC | NC |  | 80 | 100 |
-| % | NC | NC |  | NC | 100 |
-| % | NC | NC |  | 80 | 100 |
-| % | (54,8) | (54,4) | 65 | 86 | 100 |
-| % | NC | NC |  | 98 | 100 |
-| % | NC | NC |  | 74 | 100 |
-| % | NC | NC |  | 50 | 100 |
-| % | (73,45) | (70,9) | 74 | 100 | 100 |
-| % | NC | 73,65 |  | 100 | 100 |
-| % | NC | 83,90 |  | 100 | 100 |
-| % | NC | 75,94 |  | 100 | 100 |
-| % | NC | 79,58 |  | 100 | 100 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels tactiques de l’armée de terre | % | (72,9) | (73,1) | 75 | 78,75 | 100 | 100 |
+| Armée de terre Char Leclerc | % | NC | NC |  | 75 | 100 | 100 |
+| Armée de terre AMX 10 RCR | % | NC | NC |  | 80 | 100 | 100 |
+| Armée de terre VAB | % | NC | NC |  | 80 | 100 | 100 |
+| Armée de terre VBCI + AMX 10 P | % | NC | NC |  | NC | 100 | 100 |
+| Armée de terre Pièces de 155 mm | % | NC | NC |  | 80 | 100 | 100 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | (54,8) | (54,4) | 65 | 86 | 100 | 100 |
+| Armée de terre Hélicoptères de manoeuvre | % | NC | NC |  | 98 | 100 | 100 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | NC | NC |  | 74 | 100 | 100 |
+| Marine nationale Porte avions | % | NC | NC |  | 50 | 100 | 100 |
+| Synthèse autres bâtiments de la marine | % | (73,45) | (70,9) | 74 | 100 | 100 | 100 |
+| Marine nationale Composante frégates | % | NC | 73,65 |  | 100 | 100 | 100 |
+| Marine nationale Composante Guerre des mines | % | NC | 83,90 |  | 100 | 100 | 100 |
+| Marine nationale Bâtiments amphibie | % | NC | 75,94 |  | 100 | 100 | 100 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | NC | 79,58 |  | 100 | 100 | 100 |
 <!-- /tableau -->
-
-2012 Cible
-
-Synthèse matériels tactiques de l’armée de
-
-100
-
-terre
-
-Armée de terre Char Leclerc 100
-
-Armée de terre AMX 10 RCR 100
-
-Armée de terre VAB 100
-
-Armée de terre VBCI + AMX 10 P 100
-
-Armée de terre Pièces de 155 mm 100
-
-Synthèse matériels aéronautiques de
-
-100
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 100
-
-Armée de terre Hélicoptères d’attaque ou
-
-100
-
-de reconnaissance
-
-Marine nationale Porte avions 100
-
-Synthèse autres bâtiments de la marine 100
-
-Marine nationale Composante frégates 100
-
-Marine nationale Composante Guerre des
-
-100
-
-mines
-
-Marine nationale Bâtiments amphibie 100
-
-Marine nationale Bâtiments de
-
-100
-
-souveraineté et de présence
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 119 -->
 
 <!-- tableau id=p119-t113 pages=119 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (55) | (50,9) | 76 | 100 | 100 |
-| % | 67,86 | 59,23 |  | 100 | 100 |
-| % | 84,09 | 80,36 |  | 100 | 100 |
-| % | (58,8) | (60,6) | 93 | 90,57 | 90,57 |
-| % | 50,12 | 50,69 |  | 93 | 93 |
-| % | 61,14 | 63,99 |  | 85 | 85 |
-| % | 79,59 | 93,33 |  | 92 | 92 |
-| % | 96,05 | 94,87 |  | 100 | 100 |
-| % | 67,19 | 69,12 |  | 72 | 72 |
-| % | 59,33 | 63,99 |  | 97 | 97 |
-| % | 66,01 | 70,98 |  | 95 | 95 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels aéronautiques de la marine | % | (55) | (50,9) | 76 | 100 | 100 | 100 |
+| Marine nationale Aéronefs embarqués | % | 67,86 | 59,23 |  | 100 | 100 | 100 |
+| Marine nationale Patrouille maritime | % | 84,09 | 80,36 |  | 100 | 100 | 100 |
+| Matériels aéronautiques de l’armée de l’air | % | (58,8) | (60,6) | 93 | 90,57 | 90,57 | 100 |
+| Armée de l’air Avions de combat | % | 50,12 | 50,69 |  | 93 | 93 | 100 |
+| Armée de l’air Avions de transport tactique | % | 61,14 | 63,99 |  | 85 | 85 | 100 |
+| Armée de l’air Avions de transport stratégique | % | 79,59 | 93,33 |  | 92 | 92 | 100 |
+| Armée de l’air Avions à usage gouvernemental | % | 96,05 | 94,87 |  | 100 | 100 | 100 |
+| Armée de l’air Avions spéciaux | % | 67,19 | 69,12 |  | 72 | 72 | 100 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 59,33 | 63,99 |  | 97 | 97 | 100 |
+| Armée de l’air Hélicoptères légers | % | 66,01 | 70,98 |  | 95 | 95 | 100 |
 <!-- /tableau -->
 
-2012 Cible
-
-Synthèse matériels aéronautiques de la
-
-100
-
-marine
-
-Marine nationale Aéronefs embarqués 100
-
-Marine nationale Patrouille maritime 100
-
-Matériels aéronautiques de l’armée de l’air 100
-
-Armée de l’air Avions de combat 100
-
-Armée de l’air Avions de transport tactique 100
-
-Armée de l’air Avions de transport
-
-100
-
-stratégique
-
-Armée de l’air Avions à usage
-
-100
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 100
-
-Armée de l’air Hélicoptères de manoeuvre 100
-
-Armée de l’air Hélicoptères légers 100 Précisions méthodologiques
+Précisions méthodologiques
 
 Indicateur PLF 2009 conservé et détaillé au PLF 2010 L’évolution de l’indicateur au PAP 2010 répond à la volonté de mettre en cohérence la démarche de contrat opérationnel dont le référentiel n’est plus l’ensemble du parc mais les matériels nécessaires à la satisfaction de ces contrats et aux besoins de préparation opérationnelle. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand elle est possible (volume suffisant de matériel). Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport aux contrats opérationnels et aux besoins organiques, conditionne l'efficacité d'armées modernes. Le niveau de réalisation du maintien en condition opérationnelle est une composante essentielle de la disponibilité opérationnelle. La définition des cibles à atteindre est le fruit des retours d'expérience. Cet indicateur est rénové dans la logique du fil directeur des contrats opérationnels définis au printemps 2009. Il substitue à l’appréciation ancienne portée sur un parc, une mesure de la disponibilité rapportée aux besoins opérationnels et d’entraînement. Par ailleurs, les périmètres entre armées sont homogénéisés et la définition de la disponibilité, plus précise, limite les biais. Cependant cette évolution de périmètre pour l’année 2009 rend difficile les comparaisons avec les années antérieures (ainsi, les prévisions par catégorie de moyens ne sont pas disponibles pour 2009). Explications sur la construction de l'indicateur : L’indicateur mesure le ratio entre le niveau du matériel effectivement disponible par rapport au besoin généré par les contrats opérationnels les plus dimensionnant et au besoin organique (formation, plastron, essais…). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant maintenance industrielle est exigé pour le déploiement. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 
@@ -4000,50 +3914,18 @@ Indicateur PLF 2009 conservé et détaillé au PLF 2010 L’évolution de l’in
 <!-- tableau id=p119-t616 pages=119 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| j | (96) | 109,9 (91) | 150 | 110 | 120 |
-| h | 167 | 168 | 180 | 174 | 180 |
-| h | 181 | 177 | 180 | 180 | 180 |
-| h | 298 | 304 | 400 | 400 | 400 |
-| h | 190 | 151 | 200 | 200 | 200 |
-| j | 94 (110) | 87 (94) | 100 (110) | 100(110) | 100 |
-| h | 172 (199) | 170 (200) | 180 (220) | 180 (220) | 180 |
-| h | 211 | 193 | 220 | 220 | 220 |
-| h | 339 | 325 | 350 | 350 | 350 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jours d’activités par homme Terre "JPAO" (anc "JA") | j | (96) | 109,9 (91) | 150 | 110 | 120 | 120 |
+| Heures de vol par pilote d’hélicoptère Terre | h | 167 | 168 | 180 | 174 | 180 | 180 |
+| Heures de vol par pilote de chasse Air | h | 181 | 177 | 180 | 180 | 180 | 180 |
+| Heures de vol par pilote de transport Air | h | 298 | 304 | 400 | 400 | 400 | 400 |
+| Heures de vol par pilote d’hélicoptère Air | h | 190 | 151 | 200 | 200 | 200 | 200 |
+| Jours de mer par bâtiment Marine | j | 94 (110) | 87 (94) | 100 (110) | 100(110) | 100 | 100 |
+| Heures de vol par pilote de chasse Marine | h | 172 (199) | 170 (200) | 180 (220) | 180 (220) | 180 | 180 |
+| Heures de vol par pilote d’hélicoptère Marine | h | 211 | 193 | 220 | 220 | 220 | 220 |
+| Heures de vol par pilote de patrouille maritime Marine | h | 339 | 325 | 350 | 350 | 350 | 350 |
 <!-- /tableau -->
-
-2012 Cible
-
-Jours d’activités par homme Terre "JPAO"
-
-120
-
-(anc "JA")
-
-Heures de vol par pilote d’hélicoptère Terre 180
-
-Heures de vol par pilote de chasse Air 180
-
-Heures de vol par pilote de transport Air 400
-
-Heures de vol par pilote d’hélicoptère Air 200
-
-Jours de mer par bâtiment Marine 100
-
-Heures de vol par pilote de chasse Marine 180
-
-Heures de vol par pilote d’hélicoptère
-
-220
-
-Marine
-
-Heures de vol par pilote de patrouille
-
-350
-
-maritime Marine
 
 <!-- p. 120 -->
 <!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
@@ -4104,25 +3986,11 @@ La prévention a pour objectif de détecter et de traiter les crises « embryonn
 <!-- tableau id=p122-t148 pages=122 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 77 | 80 | 80 | 80 |
-| % | ND | 93,33 | 90 | 93 | 95 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux des forces pré positionnées engagées dans les opérations dans un délai inférieur à 5 jours | % | ND | 77 | 80 | 80 | 80 | 85 |
+| Taux de réalisation en matière de formation des forces étrangères par les forces pré positionnées | % | ND | 93,33 | 90 | 93 | 95 | 95 |
 <!-- /tableau -->
-
-2012 Cible
-
-Taux des forces pré positionnées
-
-85
-
-engagées dans les opérations dans un délai inférieur à 5 jours
-
-Taux de réalisation en matière de
-
-95
-
-formation des forces étrangères par les forces pré positionnées
 
 Précisions méthodologiques
 

@@ -1455,25 +1455,11 @@ La cible 2017 est fixée, en cohérence avec la tendance arithmétique calculée
 <!-- tableau id=p051-t148 pages=51 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 1 580 | 1 732 | 1 670 | 1 445 | 1 630 |
-| % | 26,9 | 28,0p | 29 | 28,9 | 30 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse | Nbre | 1 580 | 1 732 | 1 670 | 1 445 | 1 630 | 2 000 |
+| Part des articles co-publiés avec un pays membre de l’Union européenne (U27) dans les articles des opérateurs du programme | % | 26,9 | 28,0p | 29 | 28,9 | 30 | 32 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre d’inscriptions annuelles de
-
-2 000
-
-doctorants en cotutelle internationale de thèse
-
-Part des articles co-publiés avec un pays
-
-32
-
-membre de l’Union européenne (U27) dans les articles des opérateurs du programme
 
 Précisions méthodologiques
 
@@ -1509,25 +1495,11 @@ La cible 2017 du sous-indicateur 5.3.1 est fixée en lien avec l’incitation do
 <!-- tableau id=p052-t330 pages=52 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,46 actualisation 7ème PCRD - 2012 | 1,54 actualisation 7ème PCRD - 2013 | 1,4 | 1,73 | 1,92 |
-| % | 2,30 actualisation 7ème PCRD - 2012 | 3,14 actualisation 7ème PCRD - 2013 | 2,66 | 2,67 | 2,95 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne | % | 1,46 actualisation 7ème PCRD - 2012 | 1,54 actualisation 7ème PCRD - 2013 | 1,4 | 1,73 | 1,92 | 2,3 |
+| Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union Européenne | % | 2,30 actualisation 7ème PCRD - 2012 | 3,14 actualisation 7ème PCRD - 2013 | 2,66 | 2,67 | 2,95 | 3,5 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de participation des opérateurs du
-
-2,3
-
-programme dans les projets financés par les programmes cadres de R&D de l’Union européenne
-
-Taux de coordination des opérateurs du
-
-3,5
-
-programme dans les projets financés par les programmes cadres de R&D de l’Union Européenne
 
 Précisions méthodologiques
 
@@ -6262,25 +6234,11 @@ La présence de la science française au meilleur niveau international se manife
 <!-- entete-page: 188 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 <!-- tableau id=p188-t113 pages=188 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 15,9 | 15,8 (valeur provisoire) | 14,9 | 16,0 | 16,0 |
-| indice | 1,22 | 1,26 (valeur provisoire) |  | 1,30 | 1,29 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part de la production scientifique des opérateurs du programme dans l’espace France-Allemagne-Royaume-Uni | % | 15,9 | 15,8 (valeur provisoire) | 14,9 | 16,0 | 16,0 | 16,0 |
+| Reconnaissance scientifique des opérateurs du programme | indice | 1,22 | 1,26 (valeur provisoire) |  | 1,30 | 1,29 | 1,32 |
 <!-- /tableau -->
-
-2017 Cible
-
-Part de la production scientifique des
-
-16,0
-
-opérateurs du programme dans l’espace France-Allemagne-Royaume-Uni
-
-Reconnaissance scientifique des
-
-1,32
-
-opérateurs du programme
 
 Précisions méthodologiques
 

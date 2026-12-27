@@ -4524,32 +4524,12 @@ Les quatre variables de cet indicateur sont les suivantes :
 <!-- tableau id=p129-t148 pages=129 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,4 | 9,5 | <9,7 | <9,7 | <9,5 |
-| % | 17,7 | 17,1 | <17,4 | <17,4 | <17,1 |
-| % | 24,1 | 23,3 | <24,1 | <24,1 | <23,6 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux des conducteurs ayant leur permis depuis moins d’un an parmi les conducteurs impliqués dans un accident corporel | % | 10,4 | 9,5 | <9,7 | <9,7 | <9,5 | <9 |
+| Taux des conducteurs ayant leur permis depuis moins de deux ans parmi les conducteurs impliqués dans un accident corporel | % | 17,7 | 17,1 | <17,4 | <17,4 | <17,1 | <16,2 |
+| Taux des conducteurs ayant leur permis depuis moins de trois ans parmi les conducteurs impliqués dans un accident corporel | % | 24,1 | 23,3 | <24,1 | <24,1 | <23,6 | <22,3 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux des conducteurs ayant leur permis
-
-<9
-
-depuis moins d’un an parmi les conducteurs impliqués dans un accident corporel
-
-Taux des conducteurs ayant leur permis
-
-<16,2
-
-depuis moins de deux ans parmi les conducteurs impliqués dans un accident corporel
-
-Taux des conducteurs ayant leur permis
-
-<22,3
-
-depuis moins de trois ans parmi les conducteurs impliqués dans un accident corporel
 
 Précisions méthodologiques
 

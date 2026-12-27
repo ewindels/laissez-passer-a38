@@ -1851,37 +1851,13 @@ Les tonnes de CO2 indiquées reflètent les résultats attendus des projets et p
 <!-- tableau id=p067-t676 pages=67 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 88 | 89 | 90 |  | 91 |
-| ratio | 4,6 | 5,3 | 4,8 |  | 4,9 |
-| Nombre de mois/homme | 172 | 408 | 230 | 400 | 420 |
-| Nbre de jours/homme | 1 026 | 1 378 | 1 250 | 1 380 | 1 400 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 88 | 89 | 90 |  | 91 | 92 |
+| 2. Collectivités locales : effet de levier des financements DGM | ratio | 4,6 | 5,3 | 4,8 |  | 4,9 | 5 |
+| 3. Nombre d’experts placés sur financements internationaux | Nombre de mois/homme | 172 | 408 | 230 | 400 | 420 | 450 |
+| 4. Nombre de jours d’expertise et de formation effectués par CFI au service des opérateurs médias des pays du sud | Nbre de jours/homme | 1 026 | 1 378 | 1 250 | 1 380 | 1 400 | 1 400 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Taux de projets associant des ONG
-
-92
-
-françaises à des partenaires étrangers non gouvernementaux
-
-\2. Collectivités locales : effet de levier des
-
-5
-
-financements DGM
-
-\3. Nombre d’experts placés sur
-
-450
-
-financements internationaux
-
-\4. Nombre de jours d’expertise et de formation effectués par CFI au service des opérateurs médias des pays du sud
-
-[^1]: 1 400
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
@@ -1910,25 +1886,11 @@ Afin de renforcer l’efficience dans la gestion des crédits, il convient donc,
 <!-- tableau id=p069-t617 pages=69 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 76 | 82 | > 50 |  | > 50 |
-| % | 36,9 | 32,8 | 45 | 50 | 50 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Part des dons (affectés aux OMD) dans les pays pauvres prioritaires, hors subventions non affectées et subventions dans les pays en crise | % | 76 | 82 | > 50 |  | > 50 | > 80 |
+| 2. Part de l’APD européenne allouée à l’Afrique sub-saharienne. | % | 36,9 | 32,8 | 45 | 50 | 50 | 50 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Part des dons (affectés aux OMD) dans
-
-\> 80
-
-les pays pauvres prioritaires, hors subventions non affectées et subventions dans les pays en crise
-
-\2. Part de l’APD européenne allouée à
-
-50
-
-l’Afrique sub-saharienne.
 
 Précisions méthodologiques
 

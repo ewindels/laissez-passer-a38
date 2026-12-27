@@ -1420,24 +1420,14 @@ Précisions méthodologiques : Sources des données :  CES. Les données 2004 on
 <!-- tableau id=p054-t543 pages=54 -->
 INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 298 | ND | 329 | ND |  |
-| Nombre | 16 | ND | 13 | ND |  |
-| Nombre | 117 | ND | 230 | ND |  |
-| Nombre | 74 | ND | 65 | ND |  |
-| Nombre | 21 | ND | 19 | ND |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réunions de sections | Nombre | 298 | ND | 329 | ND |  |  |
+| Nombre de plénières | Nombre | 16 | ND | 13 | ND |  |  |
+| Nombre d’auditions de personnalités extérieures en section | Nombre | 117 | ND | 230 | ND |  |  |
+| Nombre de colloques tenus au Conseil économique et social | Nombre | 74 | ND | 65 | ND |  |  |
+| dont colloques organisés par le Conseil économique et social ou en partenariat | Nombre | 21 | ND | 19 | ND |  |  |
 <!-- /tableau -->
-
-Cible
-
-Nombre de réunions de sections
-
-Nombre de plénières
-
-Nombre d’auditions de personnalités extérieures en section
-
-Nombre de colloques tenus au Conseil économique et social dont colloques organisés par le Conseil économique et social ou en partenariat
 
 Précisions méthodologiques : Sources des données : CES 2004 est une année de renouvellement de mandature.
 

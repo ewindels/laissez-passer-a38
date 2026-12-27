@@ -1728,20 +1728,12 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 <!-- tableau id=p058-t302 pages=58 -->
 INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre | so | Stable | 10 | 11 | < 150 | < 150 | < 150 |
-| € | so | Stable | 396000 | 165076 | < 30 000 | < 30 000 | 30 000 |
-| % | so | Stable | 0,01 % | 0,01 % | < 0,01 | < 0,01 | < 0,01 |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre | so | Stable | 10 | 11 | < 150 | < 150 | < 150 | < 150 |
+| Montant moyen des rectifications | € | so | Stable | 396000 | 165076 | < 30 000 | < 30 000 | 30 000 | 30 000 |
+| Volume (en % de la DGF et du FSRIF) | % | so | Stable | 0,01 % | 0,01 % | < 0,01 | < 0,01 | < 0,01 | < 0,01 |
 <!-- /tableau -->
-
-2023 cible
-
-Nombre de rectifications < 150
-
-Montant moyen des rectifications 30 000
-
-Volume (en % de la DGF et du FSRIF) < 0,01
 
 Précisions méthodologiques
 

@@ -1929,22 +1929,12 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 <!-- tableau id=p060-t488 pages=60 -->
 INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
-| Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision | 2019 Réalisation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 52 | 30 | 40 | 23 | < 150 | 10 |
-| € | 21 698 | 87 408 | 79 070 | 995000 | < 30 000 | 396000 |
-| % | 0,001 | 0,01 | 0,01 | 0,08 % | < 0,01 | 0,01 % |
+|  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision | 2019 Réalisation | 2019 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre | 52 | 30 | 40 | 23 | < 150 | 10 | < 150 |
+| Montant moyen des rectifications | € | 21 698 | 87 408 | 79 070 | 995000 | < 30 000 | 396000 | < 30 000 |
+| Volume (en % de la DGF, du FPIC et du FSRIF) | % | 0,001 | 0,01 | 0,01 | 0,08 % | < 0,01 | 0,01 % | < 0,01 |
 <!-- /tableau -->
-
-2019 Cible
-
-Nombre de rectifications < 150
-
-Montant moyen des rectifications < 30 000
-
-Volume (en % de la DGF, du FPIC et du FSRIF)
-
-< 0,01
 
 Précisions méthodologiques
 
@@ -1955,17 +1945,11 @@ Mode de calcul  : Cet indicateur prend en compte les rectifications relatives �
 <!-- tableau id=p060-t730 pages=60 -->
 INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
 
-| Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision | 2019 Réalisation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Date | 31 mars | 31 mars | 6 avril | 3 avril | Avant le 31 mars | 3 avril |
-| › Date | 31 mars | 4 avril | 6 avril | 3 avril | Avant le 31 mars | 3 avril |
+|  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision | 2019 Réalisation | 2019 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Date de mise en ligne de la part forfaitaire de la DGF | Date | 31 mars | 31 mars | 6 avril | 3 avril | Avant le 31 mars | 3 avril | Avant le 31 mars |
+| Date de mise en ligne de la part péréquation de la DGF | › Date | 31 mars | 4 avril | 6 avril | 3 avril | Avant le 31 mars | 3 avril | Avant le 31 mars |
 <!-- /tableau -->
-
-2019 Cible
-
-Date de mise en ligne de la part forfaitaire de la DGF Avant le 31 mars
-
-Date de mise en ligne de la part péréquation de la DGF Avant le 31 mars
 
 <!-- p. 61 -->
 <!-- entete-page: PLR 2019 Objectifs et indicateurs de résultats des prélèvements sur recette RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 61 -->

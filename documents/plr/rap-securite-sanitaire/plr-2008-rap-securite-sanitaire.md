@@ -675,25 +675,11 @@ ACTION n° 04 : Information et formation
 <!-- tableau id=p025-t274 pages=25 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 75 | 60 | 80 | 80 | 80 |
-| % | 79 | 80 | 75 | 75 | 75 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de plans sur lesquels il y a eu soit retour d’expérience, soit exercice, au cours des trois dernières années | % | 75 | 60 | 80 | 80 | 80 | 100 |
+| Pourcentage de procédures modifiées ou créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience | % | 79 | 80 | 75 | 75 | 75 | 75 |
 <!-- /tableau -->
-
-2009 Cible PAP 2008
-
-Pourcentage de plans sur lesquels il y a eu
-
-100
-
-soit retour d’expérience, soit exercice, au cours des trois dernières années
-
-Pourcentage de procédures modifiées ou
-
-75
-
-créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience
 
 Commentaires techniques
 

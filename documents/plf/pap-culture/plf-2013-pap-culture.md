@@ -4038,25 +4038,11 @@ Les comptes financiers des institutions considérées ayant été approuvés au 
 <!-- tableau id=p125-t473 pages=125 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 38 | 39 | > 36 | > 36 | > 36 |
-| % | 12 | 9 | 14 | 9 | 11 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : part de la masse salariale artistique dans la masse salariale totale | % | 38 | 39 | > 36 | > 36 | > 36 | > 36 |
+| Arts plastiques : part des crédits d’acquisition et de commandes versés directement à des artistes dans les budgets des structures | % | 12 | 9 | 14 | 9 | 11 | > 12 |
 <!-- /tableau -->
-
-2015 Cible
-
-Spectacle vivant : part de la masse
-
-\> 36
-
-salariale artistique dans la masse salariale totale
-
-Arts plastiques : part des crédits
-
-\> 12
-
-d’acquisition et de commandes versés directement à des artistes dans les budgets des structures
 
 Précisions méthodologiques
 
@@ -4109,46 +4095,14 @@ Pour les réseaux du spectacle vivant, la cible relative à la part du public sc
 <!-- tableau id=p127-t269 pages=127 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 5 378 521 | 5 410 728 | 5 330 000 | 5 350 000 | 5 400 000 |
-| % | 76 | 76 | 76 | 76 | 77 |
-| % | 17 | 17 | 18 | 18 | 18 |
-| Nombre | 2 564 323 | 2 208 893 | 2 350 000 | 2 500 000 | 2 700 000 |
-| % | 13 | 18 | 15 | 15 | 15 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Spectacle vivant : Fréquentation payante des lieux subventionnés | Nombre | 5 378 521 | 5 410 728 | 5 330 000 | 5 350 000 | 5 400 000 | > 5 400 000 |
+| Spectacle vivant : Taux de places vendues par rapport à la jauge mise en vente dans les lieux subventionnés | % | 76 | 76 | 76 | 76 | 77 | > 76 |
+| Spectacle vivant : Part du public scolaire dans la fréquentation payante des lieux subventionnés | % | 17 | 17 | 18 | 18 | 18 | > 18 |
+| Arts plastiques : Fréquentation totale des lieux subventionnés | Nombre | 2 564 323 | 2 208 893 | 2 350 000 | 2 500 000 | 2 700 000 | > 2 700 000 |
+| Arts Plastiques : Part du public scolaire dans la fréquentation totale des lieux subventionnés | % | 13 | 18 | 15 | 15 | 15 | > 15 |
 <!-- /tableau -->
-
-2015 Cible
-
-Spectacle vivant : Fréquentation payante
-
-\> 5 400 000
-
-des lieux subventionnés
-
-Spectacle vivant : Taux de places vendues
-
-\> 76
-
-par rapport à la jauge mise en vente dans les lieux subventionnés
-
-Spectacle vivant : Part du public scolaire
-
-\> 18
-
-dans la fréquentation payante des lieux subventionnés
-
-Arts plastiques : Fréquentation totale des
-
-\> 2 700 000
-
-lieux subventionnés
-
-Arts Plastiques : Part du public scolaire
-
-\> 15
-
-dans la fréquentation totale des lieux subventionnés
 
 Précisions méthodologiques
 

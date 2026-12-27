@@ -697,32 +697,12 @@ La mise en œuvre d’un document de politique transversale pour 2011 relatif à
 <!-- tableau id=p033-t383 pages=33 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,2 | 12 | 21 | 12 | 9 |
-| % | 27,1 | 44 | 25 | 40 | 32 |
-| % | 22,2 | 35 | 20 | 30 | 25 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cours d’appel ayant un délai "seuil" supérieur à 14 mois | % | 21,2 | 12 | 21 | 12 | 9 | 9 |
+| Tribunaux de grande instance ayant un délai "seuil" supérieur à 7,5 mois | % | 27,1 | 44 | 25 | 40 | 32 | 25 |
+| Tribunaux d’instance ayant un délai "seuil" supérieur à 5,5 mois | % | 22,2 | 35 | 20 | 30 | 25 | 16 |
 <!-- /tableau -->
-
-2013 Cible
-
-Cours d’appel ayant un délai "seuil"
-
-9
-
-supérieur à 14 mois
-
-Tribunaux de grande instance ayant un
-
-25
-
-délai "seuil" supérieur à 7,5 mois
-
-Tribunaux d’instance ayant un délai "seuil"
-
-16
-
-supérieur à 5,5 mois
 
 Précisions méthodologiques
 
@@ -935,24 +915,12 @@ Le taux de réponse pénale correspond à la part des affaires faisant l’objet
 <!-- tableau id=p039-t285 pages=39 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 40,4 | 42,4 | 42 | 43,3 | 44 |
-| % | 22,6 | 24 | 26 | 25 | 26,5 |
-| % | 52,1 | 54,1 |  | 54,5 | 55 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avec les mesures de rappel à la loi | % | 40,4 | 42,4 | 42 | 43,3 | 44 | 44,5 |
+| Hors mesures de rappel à la loi | % | 22,6 | 24 | 26 | 25 | 26,5 | 28 |
+| Justice des mineurs (y compris les mesures de rappel à la loi) | % | 52,1 | 54,1 |  | 54,5 | 55 | 56 |
 <!-- /tableau -->
-
-2013 Cible
-
-Avec les mesures de rappel à la loi 44,5
-
-Hors mesures de rappel à la loi 28
-
-Justice des mineurs (y compris les
-
-56
-
-mesures de rappel à la loi)
 
 Précisions méthodologiques
 
@@ -2846,38 +2814,14 @@ La qualité et l’efficacité des dispositifs de sécurité dans les établisse
 <!-- tableau id=p097-t531 pages=97 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Ratio | 0,8 | 3,4 | < 3 | < 3 | < 3 |
-| Ratio | 0 | 0,2 | < 1 | < 1 | < 1 |
-| Ratio | 0,8 | 3,2 | < 2 | < 2 | < 2 |
-| Ratio | 24 | 31,3 | < 36 | < 36 | < 36 |
-| Ratio | 1,1 | 0,6 | < 1 | < 1 | < 1 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évasions sous garde pénitentiaire directe | Ratio | 0,8 | 3,4 | < 3 | < 3 | < 3 | < 3 |
+| - de détenu particulièrement signalé | Ratio | 0 | 0,2 | < 1 | < 1 | < 1 | < 1 |
+| - de détenu autre | Ratio | 0,8 | 3,2 | < 2 | < 2 | < 2 | < 2 |
+| Taux d’évasions hors établissements pénitentiaires : en aménagements de peine | Ratio | 24 | 31,3 | < 36 | < 36 | < 36 | < 36 |
+| Taux d’évasions hors établissements pénitentiaires : en sorties sous escortes pénitentiaires | Ratio | 1,1 | 0,6 | < 1 | < 1 | < 1 | <1 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux d’évasions sous garde pénitentiaire
-
-< 3
-
-directe
-
-- de détenu particulièrement signalé < 1
-
-- de détenu autre < 2
-
-Taux d’évasions hors établissements
-
-< 36
-
-pénitentiaires : en aménagements de peine
-
-Taux d’évasions hors établissements
-
-<1
-
-pénitentiaires : en sorties sous escortes pénitentiaires
 
 Précisions méthodologiques
 
@@ -7192,46 +7136,14 @@ La mesure de la performance porte sur des projets judiciaires et pénitentiaires
 <!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p234-t113 pages=234 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,6 | 1,8 | 0,2 | 1 | <1 |
-| Nbre | 32 | 39 | 50 | 35 | 37 |
-| Nbre | 8 | 8 | 7 | 6 | 1 |
-| Nbre | 3 | 4 | 1 | 3 | 2 |
-| % | 0,3 | 0,4 | 0,1 | 1,2 | < 1 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de surcoût sur l’ensemble des opérations judiciaires (immobilier judiciaire) | % | 2,6 | 1,8 | 0,2 | 1 | <1 | < 1 |
+| Nombre de projets (immobilier pénitentiaire) | Nbre | 32 | 39 | 50 | 35 | 37 | 57 |
+| Nombre de projets en retard (immobilier pénitentiaire) | Nbre | 8 | 8 | 7 | 6 | 1 | < 4 |
+| Nombre de projets en dépassement de coût (immobilier pénitentiaire) | Nbre | 3 | 4 | 1 | 3 | 2 | < 3 |
+| Pourcentage de surcoût sur l’ensemble des opérations pénitentiaires commandées (immobilier pénitentiaire) | % | 0,3 | 0,4 | 0,1 | 1,2 | < 1 | < 2 |
 <!-- /tableau -->
-
-2013 Cible
-
-Pourcentage de surcoût sur l’ensemble
-
-< 1
-
-des opérations judiciaires (immobilier judiciaire)
-
-Nombre de projets (immobilier
-
-57
-
-pénitentiaire)
-
-Nombre de projets en retard (immobilier
-
-< 4
-
-pénitentiaire)
-
-Nombre de projets en dépassement de
-
-< 3
-
-coût (immobilier pénitentiaire)
-
-Pourcentage de surcoût sur l’ensemble
-
-< 2
-
-des opérations pénitentiaires commandées (immobilier pénitentiaire)
 
 Précisions méthodologiques
 

@@ -8426,45 +8426,15 @@ Accroître le dynamisme des équipes de recherche est un objectif essentiel dans
 <!-- tableau id=p237-t148 pages=237 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 159,3 | 210,0 | n.s. | 224,7 | n.s. |
-| M€ | 101,9 | 106,4 | n.s. | 106,5 | n.s. |
-| M€ | 315,8 | 287,8 | n.s. | 290,0 | n.s. |
-| M€ | 2 363,5 | 2 486,8 | n.s. | 2 627,9 | n.s. |
-| % | 82,6 | 109,9 | - | 114,2 | 115 |
-| % | 9,7 | 11,4 | - | 11,4 | 11 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Financement de l’ANR (A) | M€ | 159,3 | 210,0 | n.s. | 224,7 | n.s. | n.s. |
+| Financement européen du PCRD (B) | M€ | 101,9 | 106,4 | n.s. | 106,5 | n.s. | n.s. |
+| Dotation de base de fonctionnement des laboratoires sur SCSP (C) | M€ | 315,8 | 287,8 | n.s. | 290,0 | n.s. | n.s. |
+| Rémunérations des personnels de recherche financées en tout ou partie sur SCSP (D) | M€ | 2 363,5 | 2 486,8 | n.s. | 2 627,9 | n.s. | n.s. |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C | % | 82,6 | 109,9 | - | 114,2 | 115 | 115 |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D) | % | 9,7 | 11,4 | - | 11,4 | 11 | 11 |
 <!-- /tableau -->
-
-2010 Cible
-
-Financement de l’ANR (A) n.s.
-
-Financement européen du PCRD (B) n.s.
-
-Dotation de base de fonctionnement des
-
-n.s.
-
-laboratoires sur SCSP (C)
-
-Rémunérations des personnels de
-
-n.s.
-
-recherche financées en tout ou partie sur SCSP (D)
-
-Rapport entre le financement sur projets et
-
-115
-
-le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C
-
-Rapport entre le financement sur projets et
-
-11
-
-le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D)
 
 Précisions méthodologiques
 
@@ -14662,25 +14632,11 @@ Nombre de chercheurs : totalité des chercheurs du CSTB , du LCPC, de l’INRETS
 <!-- tableau id=p446-t530 pages=446 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,62 | 0,62 | 0,65 | 0,65 | 0,65 |
-| % | 0,51 | 0,45 | 0,55 | 0,55 | 0,58 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Reconnaissance scientifique des opérateurs du programme par l’indice de citations à 2 ans des articles des opérateurs de l’ancien programme 189 | % | 0,62 | 0,62 | 0,65 | 0,65 | 0,65 | 0,65 |
+| Reconnaissance scientifique des instituts de recherche du programme par l’indice de citations à 2 ans des articles des instituts de l’ancien programme n°190 | % | 0,51 | 0,45 | 0,55 | 0,55 | 0,58 | 0,60 |
 <!-- /tableau -->
-
-2011 Cible
-
-Reconnaissance scientifique des
-
-0,65
-
-opérateurs du programme par l’indice de citations à 2 ans des articles des opérateurs de l’ancien programme 189
-
-Reconnaissance scientifique des instituts
-
-0,60
-
-de recherche du programme par l’indice de citations à 2 ans des articles des instituts de l’ancien programme n°190
 
 Précisions méthodologiques
 
@@ -16491,25 +16447,11 @@ Les pôles ont pour objectif, dans une zone géographique et un domaine technolo
 <!-- tableau id=p513-t476 pages=513 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Points | \+0,4 |  |  |  | >0 |
-| Points | \+2,7 |  |  |  | >0 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart entre le taux de croissance depuis 2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs | Points | \+0,4 |  |  |  | >0 | >0 |
+| Ecart entre le taux de croissance depuis 2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements | Points | \+2,7 |  |  |  | >0 | >0 |
 <!-- /tableau -->
-
-2012 Cible
-
-Ecart entre le taux de croissance depuis
-
->0
-
-2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs
-
-Ecart entre le taux de croissance depuis
-
->0
-
-2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements
 
 Précisions méthodologiques
 

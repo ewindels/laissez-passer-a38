@@ -1164,12 +1164,10 @@ Indicateur de contexte 1-1-1 : Part du chiffre d’affaires investi dans la prod
 Précisions méthodologiques : part des ressources (hors prélèvement sur le fonds de roulement) investies dans la production d’œuvres cinématographiques françaises et européennes. Sources des données : ARTE France et COM 2007-2011. Indicateur de contexte 1-1-2 : Part des investissements dans la création consacrés à l’écriture et au développement :
 
 <!-- tableau id=p048-t227 pages=48 -->
-| Unité | 2006 Réalisation | 2007 Réalisation |
-| --- | --- | --- |
-| % | 3,0 | 3,1 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation |
+| --- | --- | --- | --- |
+| Part des investissements dans la création consacrés à l’écriture et au développement | % | 3,0 | 3,1 |
 <!-- /tableau -->
-
-Part des investissements dans la création consacrés à l’écriture et au développement
 
 Précisions méthodologiques : part des investissements dans la création audiovisuelle et cinématographique française et européenne (fiction, cinéma, animation, documentaire, spectacle vivant) consacrés aux conventions de développement. Sources des données : ARTE France. Indicateur de contexte 1-1-3 : Part des programmes de création européenne dans les programmes de création diffusés :
 
@@ -3008,25 +3006,11 @@ Précisions méthodologiques : Cet indicateur est binaire même si l’action es
 <!-- tableau id=p119-t174 pages=119 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | Inconnu |
-| % |  |  |  |  | Inconnu |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Information de la population à l’échelle nationale : pourcentage de la population au niveau national connaissant la date butoir de son passage au tout numérique | % |  |  |  |  | Inconnu | 100 |
+| Information de la population à l’échelle locale : pourcentage de la population au niveau local (située sur les zones à éteindre dans les 12 mois qui suivent) connaissant la date butoir de son passage au tout numérique | % |  |  |  |  | Inconnu | 100 |
 <!-- /tableau -->
-
-2011 Cible
-
-Information de la population à l’échelle
-
-100
-
-nationale : pourcentage de la population au niveau national connaissant la date butoir de son passage au tout numérique
-
-Information de la population à l’échelle
-
-100
-
-locale : pourcentage de la population au niveau local (située sur les zones à éteindre dans les 12 mois qui suivent) connaissant la date butoir de son passage au tout numérique
 
 Précisions méthodologiques : L’information de la population est recueillie grâce à des sondages à raison d’un sondage par semestre portant sur la connaissance de la population de la date d’extinction de la diffusion analogique sur leur région. Cet indicateur sera décliné :
 

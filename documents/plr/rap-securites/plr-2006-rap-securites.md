@@ -781,71 +781,29 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 <!-- tableau id=p030-t187 pages=30 -->
 INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 59 024 | 59 939 |  | [entre 58 140 et 59 639] | 59 158 |
-| nombre | 57 648 | 58 327 |  |  | 57 129 |
-| nombre | 1 376 | 1 612 |  |  | 2 029 |
-| nombre | 1 447 | 1 441 |  | [entre 1 369 et 1 426] | 1 271 |
-| nombre | 1 396 | 1 398 |  |  | 1 223 |
-| nombre | 51 | 43 |  |  | 48 |
-| nombre | 72 328 | 74 855 |  | [entre 72 983 et 74 480] | 69 787 |
-| nombre | 70 587 | 72 570 |  |  | 67 307 |
-| nombre | 1 741 | 2 285 |  |  | 2 480 |
-| % | -2,10 | 1,55 | [-0,5 à - 3,00%] |  | -1,30 |
-| % | -2,69 | 1,18 |  |  | -2,05 |
-| % | 31,05 | 17,15 |  |  | 25,87 |
-| % | 0,59 | -0,41 | [-1,00 à - 4,00%] |  | -11,80 |
-| % | -0,63 | 0,14 |  |  | -12,52 |
-| % | 50,92 | -15,69 |  |  | 11,63 |
-| % | -2,99 | 3,49 | [-0,5 à -2,5 %] |  | -6,77 |
-| % | -3,59 | 2,81 |  |  | -7,25 |
-| % | 29,64 | 31,25 |  |  | 8,53 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre total d’accidents en zone Police | nombre | 59 024 | 59 939 |  | [entre 58 140 et 59 639] | 59 158 | baisse |
+| dont Métropole | nombre | 57 648 | 58 327 |  |  | 57 129 |  |
+| dont Outre-mer | nombre | 1 376 | 1 612 |  |  | 2 029 |  |
+| Nombre total de tués en zone Police | nombre | 1 447 | 1 441 |  | [entre 1 369 et 1 426] | 1 271 | baisse |
+| dont Métropole | nombre | 1 396 | 1 398 |  |  | 1 223 |  |
+| dont Outre-mer | nombre | 51 | 43 |  |  | 48 |  |
+| Nombre total de blessés en zone Police | nombre | 72 328 | 74 855 |  | [entre 72 983 et 74 480] | 69 787 | baisse |
+| dont Métropole | nombre | 70 587 | 72 570 |  |  | 67 307 |  |
+| dont Outre-mer | nombre | 1 741 | 2 285 |  |  | 2 480 |  |
+| Evolution globale du nombre d’accidents en zone Police | % | -2,10 | 1,55 | [-0,5 à - 3,00%] |  | -1,30 | baisse |
+| en Métropole | % | -2,69 | 1,18 |  |  | -2,05 |  |
+| Outre-mer | % | 31,05 | 17,15 |  |  | 25,87 |  |
+| Evolution globale du nombre de tués en zone Police | % | 0,59 | -0,41 | [-1,00 à - 4,00%] |  | -11,80 | baisse |
+| en Métropole | % | -0,63 | 0,14 |  |  | -12,52 |  |
+| Outre-mer | % | 50,92 | -15,69 |  |  | 11,63 |  |
+| Evolution globale du nombre de blessés en zone Police | % | -2,99 | 3,49 | [-0,5 à -2,5 %] |  | -6,77 | baisse |
+| en Métropole | % | -3,59 | 2,81 |  |  | -7,25 |  |
+| Outre-mer | % | 29,64 | 31,25 |  |  | 8,53 |  |
 <!-- /tableau -->
 
-2007 Cible PAP 2006
-
-Nombre total d’accidents en zone Police
-
-baisse
-
-dont Métropole dont Outre-mer
-
-Nombre total de tués en zone Police
-
-baisse
-
-dont Métropole dont Outre-mer
-
-Nombre total de blessés en zone Police
-
-baisse
-
-dont Métropole dont Outre-mer
-
-Evolution globale du nombre d’accidents
-
-baisse
-
-en zone Police en Métropole
-
-Outre-mer
-
-Evolution globale du nombre de tués en
-
-baisse
-
-zone Police en Métropole
-
-Outre-mer
-
-Evolution globale du nombre de blessés en
-
-baisse
-
-zone Police en Métropole
-
-Outre-mer Commentaires techniques : Le décompte des Accidents/Tués/Blessés (ATB) est fourni par les directions centrales et la Préfecture de Police suite au recensement des circonscriptions de sécurité publique et collationné par l'observatoire national interministériel de sécurité routière (ONISR). Pour tout accident corporel de la circulation routière, un BAAC (Bulletin d'Analyse d'Accident corporel de la Circulation) est rempli par le service de police compétent géographiquement. Ces bulletins sont centralisés par les services de police, ils sont ensuite envoyés à l'ONISR pour de nouveaux contrôles s'ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les services de police. Les modalités de décompte des tués et blessés ont été modifiées en octobre 2004. La réforme a été  appliquée à partir du 1er janvier 2005, mais ne s'est traduite concrètement dans la publication des résultats de la sécurité routière qu'au début de l'année 2006. Le décompte des personnes tuées est passé de 30 jours à partir de la date de l'accident à 6 jours et les blessés de 6 jours à 24 heures. Dorénavant, le chiffre définitif à six jours sera recalculé à partir du chiffre définitif à trente jours issu du fichier des accidents (BAAC) avec le nouveau coefficient de passage qui est de 1,069. ANALYSE DES RÉSULTATS
+Commentaires techniques : Le décompte des Accidents/Tués/Blessés (ATB) est fourni par les directions centrales et la Préfecture de Police suite au recensement des circonscriptions de sécurité publique et collationné par l'observatoire national interministériel de sécurité routière (ONISR). Pour tout accident corporel de la circulation routière, un BAAC (Bulletin d'Analyse d'Accident corporel de la Circulation) est rempli par le service de police compétent géographiquement. Ces bulletins sont centralisés par les services de police, ils sont ensuite envoyés à l'ONISR pour de nouveaux contrôles s'ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les services de police. Les modalités de décompte des tués et blessés ont été modifiées en octobre 2004. La réforme a été  appliquée à partir du 1er janvier 2005, mais ne s'est traduite concrètement dans la publication des résultats de la sécurité routière qu'au début de l'année 2006. Le décompte des personnes tuées est passé de 30 jours à partir de la date de l'accident à 6 jours et les blessés de 6 jours à 24 heures. Dorénavant, le chiffre définitif à six jours sera recalculé à partir du chiffre définitif à trente jours issu du fichier des accidents (BAAC) avec le nouveau coefficient de passage qui est de 1,069. ANALYSE DES RÉSULTATS
 
 L'action de la Police nationale a permis, une nouvelle fois en 2006, d'enregistrer des résultats très encourageants en matière de lutte contre la délinquance routière. En particulier, le nombre de blessés et de tués recule, cette année encore, très fortement, au-delà même des objectifs fixés. Ces résultats sont la conséquence directe de l'activité de prévention et de répression accrue de la part de la Police nationale contre les comportements dangereux.
 

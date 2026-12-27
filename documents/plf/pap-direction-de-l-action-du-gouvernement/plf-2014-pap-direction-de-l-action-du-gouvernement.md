@@ -814,34 +814,16 @@ Le Commissariat général à la stratégie et à la prospective (CGSP) a été c
 <!-- tableau id=p027-t460 pages=27 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nb | 143 576 | 277 472 | 170 000 | 250 000 | 260 000 |
-| nb | 10 827 | 14 873 | 11 500 | 12 500 | 13 500 |
-| % | 79 | 78 | 78 | 78 | 78 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes rattachés | nb | 143 576 | 277 472 | 170 000 | 250 000 | 260 000 | 275 000 |
+| Visibilité médiatique des travaux du CGSP et des organismes rattachés | nb | 10 827 | 14 873 | 11 500 | 12 500 | 13 500 | 14 500 |
+| Taux de satisfaction à l’égard des travaux stratégiques et prospectifs | % | 79 | 78 | 78 | 78 | 78 | 80 |
 <!-- /tableau -->
-
-2015 Cible
-
-Diffusion des publications du commissariat
-
-275 000
-
-général à la stratégie et à la prospective (CGSP) et des organismes rattachés
-
-Visibilité médiatique des travaux du CGSP et des organismes rattachés
-
-Taux de satisfaction à l’égard des travaux
-
-80
-
-stratégiques et prospectifs
 
 Précisions méthodologiques
 
 En 2013, année de création du CGSP, le recueil des données relatives aux trois sous-indicateurs est effectué à périmètre constant par rapport à 2012. Sont concernés : le CGSP, le Centre d’études prospectives et d’informations internationales (CEPII), le Conseil d’analyse économique (CAE), le Conseil d’orientation pour l’emploi (COE), le Conseil d’orientation des retraites (COR), et pour la période incluse entre le 1er janvier et le 23 avril 2013 le Conseil d’analyse de la société (CASOC), dissout par décret n° 2013-333 du 22 avril 2013. Sous-indicateur « Diffusion des publications du commissariat général à la stratégie et à la prospective (CGSP) et des organismes rattachés » : Sources des données : le suivi des sous-indicateurs pour le CGSP et les organismes rattachés précités est assuré par le secrétariat général du Commissariat général à la stratégie et à la prospective. Modalités de calcul : ce sous-indicateur retrace le nombre de publications téléchargées annuellement depuis le site Internet du CGSP, et de chacun des organismes rattachés précités. Les données sont issues des statistiques mensuelles de consultation fournies par une société prestataire Sous-indicateur « Visibilité médiatique des travaux du CGSP et des organismes rattachés » Source des données : le suivi des sous-indicateurs pour le CGSP et les organismes rattachés précités est assuré par le secrétariat général du Commissariat général à la stratégie et à la prospective. Modalités de calcul : ce sous-indicateur rend compte, pour une année donnée, du nombre de références au CGSP et aux organismes rattachés précités dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision). Les données sont obtenues mensuellement à partir des restitutions fournies par une société prestataire.
-
-[^14]: 14 500
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
@@ -3752,32 +3734,12 @@ Outre le suivi individualisé des dossiers, la CNCIS réalise des inspections au
 <!-- tableau id=p104-t428 pages=104 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | SO | 468 | 507 | 460 | 460 |
-| Nbre | 651 | 674 | 651 | 888 | 888 |
-| Nbre | 623 | 664 | 600 | 620 | 620 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de saisines traitées par an et par ETP d’agents traitants du Défenseur des droits | Nbre | SO | 468 | 507 | 460 | 460 | 517 |
+| Nombre de saisines traitées par an et par ETP d’agents traitants du CSA | Nbre | 651 | 674 | 651 | 888 | 888 | 888 |
+| Nombre de dossiers traités par an et par un ETP d’agents traitants de la CADA | Nbre | 623 | 664 | 600 | 620 | 620 | 620 |
 <!-- /tableau -->
-
-2015 Cible
-
-Nombre de saisines traitées par an et par
-
-517
-
-ETP d’agents traitants du Défenseur des droits
-
-Nombre de saisines traitées par an et par
-
-888
-
-ETP d’agents traitants du CSA
-
-Nombre de dossiers traités par an et par
-
-620
-
-un ETP d’agents traitants de la CADA
 
 Précisions méthodologiques
 
@@ -4065,32 +4027,12 @@ Les indicateurs ci-dessous reposent sur le nombre de fréquences nouvelles autor
 <!-- tableau id=p112-t160 pages=112 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 6 900 | 786 | 2 318 | 1 662 | 2 176 |
-| Nbre | 4 669 | 2 972 | 1 437 | 1 680 | 1 548 |
-| Nbre | 15 350 | 4 739 | 2 275 | 2 461 | 6 411 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de fréquences nouvelles autorisées et de nouveaux services conventionnés | Nbre | 6 900 | 786 | 2 318 | 1 662 | 2 176 | 575 |
+| Nombre de modifications administratives et de modifications de fréquences réalisées | Nbre | 4 669 | 2 972 | 1 437 | 1 680 | 1 548 | 5 392 |
+| Nombre d’études de planification de fréquences effectuées | Nbre | 15 350 | 4 739 | 2 275 | 2 461 | 6 411 | 9 285 |
 <!-- /tableau -->
-
-2015 Cible
-
-Nombre de fréquences nouvelles
-
-575
-
-autorisées et de nouveaux services conventionnés
-
-Nombre de modifications administratives et
-
-5 392
-
-de modifications de fréquences réalisées
-
-Nombre d’études de planification de
-
-9 285
-
-fréquences effectuées
 
 Précisions méthodologiques
 

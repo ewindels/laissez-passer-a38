@@ -1444,35 +1444,13 @@ Par ailleurs, il est précisé que cet indicateur a été recalculé sur une bas
 <!-- tableau id=p049-t471 pages=49 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,095 | 0,099 | 0,104 | 0,100 | 0,140 |
-| % | 0,170 | 0,169 | 0,169 | 0,173 | 0,166 |
-| M€ | 241 | 252 | 263 | - | 252 |
-| M€ | 606 | 642 | 657 | - | 642 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur les dépenses de l’Etat | % | 0,095 | 0,099 | 0,104 | 0,100 | 0,140 | 0,110 |
+| Taux d’intervention sur les dépenses du secteur public local | % | 0,170 | 0,169 | 0,169 | 0,173 | 0,166 | 0,154 |
+| Coût de gestion des dépenses de l’Etat | M€ | 241 | 252 | 263 | - | 252 | 278 |
+| Coût de gestion des dépenses du secteur public local | M€ | 606 | 642 | 657 | - | 642 | 656 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Taux d’intervention sur les dépenses de
-
-0,110
-
-l’Etat
-
-Taux d’intervention sur les dépenses du
-
-0,154
-
-secteur public local
-
-Coût de gestion des dépenses de l’Etat 278
-
-Coût de gestion des dépenses du secteur
-
-656
-
-public local
 
 Commentaires techniques
 

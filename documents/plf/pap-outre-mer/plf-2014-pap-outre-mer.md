@@ -1731,63 +1731,17 @@ Cet objectif est rattaché à l’action n°03 « Continuité territoriale ». I
 <!-- tableau id=p062-t148 pages=62 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 670 | 625 | 670 | 625 | 625 |
-| € | 1 435,6 | 1 247 | 1200 | 1200 | 1200 |
-| € | 1 370,5 | 1 203,6 | 1200 | 1200 | 1200 |
-| € | 1 063,5 | 956,5 | 970 | 960 | 960 |
-| € | 666,5 | 646,8 | 650 | 650 | 650 |
-| € | 758,3 | 794,3 | 755 | 790 | 790 |
-| € | 1 466,1 | 1 626,2 | 1466 | 1550 | 1550 |
-| € | 734 | 757,2 | 727 | 750 | 750 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeport-mobilité études - Zone Atlantique | € | 670 | 625 | 670 | 625 | 625 | 625 |
+| Passeport-mobilité études - Zone Océan Indien | € | 1 435,6 | 1 247 | 1200 | 1200 | 1200 | 1200 |
+| Passeport-mobilité études - Zone Pacifique | € | 1 370,5 | 1 203,6 | 1200 | 1200 | 1200 | 1200 |
+| Passeport-mobilité études - Total outre-mer | € | 1 063,5 | 956,5 | 970 | 960 | 960 | 960 |
+| Passeport-mobilité formation professionnelle - Zone Atlantique | € | 666,5 | 646,8 | 650 | 650 | 650 | 650 |
+| Passeport-mobilité formation professionnelle - Zone Océan Indien | € | 758,3 | 794,3 | 755 | 790 | 790 | 750 |
+| Passeport-mobilité formation professionnelle - Zone Pacifique | € | 1 466,1 | 1 626,2 | 1466 | 1550 | 1550 | 1500 |
+| Passeport-mobilité formation professionnelle - Total outre-mer | € | 734 | 757,2 | 727 | 750 | 750 | 750 |
 <!-- /tableau -->
-
-2015 Cible
-
-Passeport-mobilité études - Zone
-
-625
-
-Atlantique
-
-Passeport-mobilité études - Zone Océan
-
-1200
-
-Indien
-
-Passeport-mobilité études - Zone Pacifique 1200
-
-Passeport-mobilité études - Total outre-
-
-960
-
-mer
-
-Passeport-mobilité formation
-
-650
-
-professionnelle - Zone Atlantique
-
-Passeport-mobilité formation
-
-750
-
-professionnelle - Zone Océan Indien
-
-Passeport-mobilité formation
-
-1500
-
-professionnelle - Zone Pacifique
-
-Passeport-mobilité formation
-
-750
-
-professionnelle - Total outre-mer
 
 Précisions méthodologiques
 

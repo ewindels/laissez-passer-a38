@@ -3324,63 +3324,21 @@ Près de 70 % des effectifs du ministère sont au sein du programme « Préparat
 <!-- tableau id=p105-t389 pages=105 -->
 INDICATEUR 5.1 : Coût annuel de recrutement par personnel ayant été recruté
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 5 263 | 4 637 | 4 632 | 5 131 | 5 100 |
-| nombre de recrutés | 14 512 | 15 870 | 15 133 | 14 500 | 14 800 |
-| € | 5 042 | 4 985 | 5 431 | 5 200 | 5 300 |
-| Nombre de recrutés | 4 236 | 4 203 | 3 649 | 4 000 | 3 800 |
-| € | 5 762 | 4 158 | 4 381 | 4 500 | 4 800 |
-| Nombre de recrutés | 3 311 | 5 168 | 4 396 | 5 000 | 4 800 |
-| € | 3 354 | 7 857 | 3 853 | 3 400 | 3 400 |
-| Nombre de recrutés | 82 | 35 | 34 | 85 | 85 |
-| € | 3 623 | 3 404 | 3 845 | 3 404 | 3 404 |
-| Nombre de recrutés | 621 | 661 | 489 | 670 | 670 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | € | 5 263 | 4 637 | 4 632 | 5 131 | 5 100 | 5 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | nombre de recrutés | 14 512 | 15 870 | 15 133 | 14 500 | 14 800 | 15 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | € | 5 042 | 4 985 | 5 431 | 5 200 | 5 300 | 5 100 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | Nombre de recrutés | 4 236 | 4 203 | 3 649 | 4 000 | 3 800 | 4 100 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | € | 5 762 | 4 158 | 4 381 | 4 500 | 4 800 | 4 500 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | Nombre de recrutés | 3 311 | 5 168 | 4 396 | 5 000 | 4 800 | 5 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | € | 3 354 | 7 857 | 3 853 | 3 400 | 3 400 | 3 400 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | Nombre de recrutés | 82 | 35 | 34 | 85 | 85 | 85 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA) | € | 3 623 | 3 404 | 3 845 | 3 404 | 3 404 | 3 404 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA) | Nombre de recrutés | 621 | 661 | 489 | 670 | 670 | 670 |
 <!-- /tableau -->
 
-2008 Cible
-
-Coût annuel de recrutement par personne ayant été recrutée : terre
-
-5 000
-
-Coût annuel de recrutement par personne ayant été recrutée : terre
-
-15 000
-
-Coût annuel de recrutement par personne ayant été recrutée : mer
-
-5 100
-
-Coût annuel de recrutement par personne ayant été recrutée : mer
-
-4 100
-
-Coût annuel de recrutement par pesonne ayant été recrutée : air
-
-Coût annuel de recrutement par pesonne ayant été recrutée : air
-
-Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA)
-
-Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA)
-
-85
-
-Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA)
-
-Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA)
-
-670
-
 Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet de montrer, en regard des besoins annuels en recrutement, l’évolution des coûts des recrutés militaires. Partiel, il ne fait pas ressortir aisément une performance : ainsi, les effectifs supplémentaires abaissent mécaniquement le coût per capita. Il garde cependant un intérêt pour suivre ce volet important de la gestion des RH qu'est le recrutement : déjà disponible, il permet de mettre en regard des besoins annuels en recrutement l’évolution des coûts des recrutés militaires, et de mesurer l’efficience de la fonction recrutement. Il sera remplacé par un indicateur mesurant le coût de la fonction RH dès que ce dernier sera disponible. Certains bons résultats obtenus en 2005 proviennent du rattrapage de recrutement mené pour pallier le faible niveau de 2004. Ailleurs, malgré les efforts apportés pour réduire le coût global du recrutement, le coût par recruté est en augmentation du fait de la réduction du plan de recrutement. L'adaptation de la structure ne peut être réalisée que sur un moyen terme et à condition d'avoir une garantie des flux à recruter. Les données 2007 sont encore très grossières et basées sur une dépense globale et des départs prévisionnels similaires à ceux estimés pour 2006. Précisions méthodologiques : Source des données : par armées, par directions.
-
-[^4]: 4 500
-
-[^5]: 5 000
-
-[^3]: 3 400
-
-[^3]: 3 404
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
@@ -10856,31 +10814,13 @@ Les quatre premiers indicateurs traduisent, à partir d’une approche quantitat
 <!-- tableau id=p293-t422 pages=293 -->
 INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 85 | 80,8 | 85 | 87,5 |
-| % | ND | 3 | -0,53 | 3 | 2,5 |
-| Mois | ND | 3 | 1,4 | 3 | 2,5 |
-| % | ND | ND | ND | ND | 90* |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de la composante interarmées | % | ND | 85 | 80,8 | 85 | 87,5 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées | % | ND | 3 | -0,53 | 3 | 2,5 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de la composante interarmées | Mois | ND | 3 | 1,4 | 3 | 2,5 | 2 |
+| Taux moyen de réalisation des performances techniques des équipements de la composante interarmées | % | ND | ND | ND | ND | 90* | ND |
 <!-- /tableau -->
-
-2008 Cible
-
-Progression dans la réalisation des opérations d’armement de la composante interarmées
-
-90
-
-Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées
-
-2
-
-Évolution annuelle moyenne des délais de réalisation des équipements de la composante interarmées
-
-2
-
-Taux moyen de réalisation des performances techniques des équipements de la composante interarmées
-
-ND
 
 *La valeur 2007 est donnée à titre indicatif en vue de la première année de mise en œuvre du contrôle de gestion des performances techniques; les premières données constatées seront obtenues à l'occasion de l'exercice 2007 Les programmes d’armement interarmées concernés sont : Le missile air-sol moyenne portée amélioré, ASMP A Le missile mer-sol balistique stratégique M51, Le satellite de transmission Syracuse III, Le satellite d’observation Hélios II, Le système DNG3D (données numériques géographiques tridimensionnelles), Le réseau de transit interarmées SOCRATE, Le système d’élaboration de transport et de gestion des clefs de chiffrement (SELTIC), Le système DETECBIO (détection au plus tôt d'agression biologique dans l'environnement (terre, air, mer)). Le système de communication des forces spéciales MELCHIOR4. Sous-indicateur 1.1 : Progression dans la réalisation des opérations d’armement de la composante interarmées Précisions méthodologiques : Sources des données : Cet indicateur est établi par le secrétariat commun du programme 146 à partir d’éléments fournis par les responsables de BOP et les officiers de cohérence de programme. Explications sur la construction de l’indicateur : L’indicateur s’appuie sur les données suivies par la DGA et l’EMA, à savoir l’état des commandes et des livraisons prévues et réalisées en cours d’année pour chacune des opérations d'armement choisies, ou à défaut le franchissement d’autres affaires significatives marquant l’avancée des opérations d’armement.
 

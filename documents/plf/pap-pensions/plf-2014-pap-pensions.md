@@ -1542,24 +1542,14 @@ La prévision actualisée 2013 ainsi que la cible 2015 intègrent les impacts de
 <!-- tableau id=p049-t148 pages=49 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 8,0 | 8,1 | 8,1 | 8,2 | 8,2 |
-| M€ | 1 773 | 1 809 | 1 845 | 1 828 | 1 836 |
-| % | 0,451 | 0,448 | 0,439 | 0,449 | 0,447 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FSPOEIE : rémunération de la Caisse des dépôts et consignations (CDC) au titre de sa gestion | M€ | 8,0 | 8,1 | 8,1 | 8,2 | 8,2 | 8,3 |
+| Masse des prestations servies | M€ | 1 773 | 1 809 | 1 845 | 1 828 | 1 836 | 1 860 |
+| Ratio | % | 0,451 | 0,448 | 0,439 | 0,449 | 0,447 | 0,446 |
 <!-- /tableau -->
 
-2015 Cible
-
-FSPOEIE : rémunération de la Caisse des
-
-8,3
-
-dépôts et consignations (CDC) au titre de sa gestion
-
-Masse des prestations servies 1 860
-
-Ratio 0,446 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : Caisse des dépôts et consignations (FSPOEIE).
 

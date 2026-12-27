@@ -748,39 +748,13 @@ Les indicateurs retenus mesurent l’impact des actions mises en œuvre pour per
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 29 -->
 
 <!-- tableau id=p029-t113 pages=29 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 56,5 | 61,7 | s.o | s.o | s.o |
-| % | 58,9 | 62,5 | s.o | s.o | s.o |
-| % | 63,6 | 67,2 | s.o | s.o | s.o |
-| % | 66,3 | 67,7 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en ECLAIR | % | 56,5 | 61,7 | s.o | s.o | s.o | s.o |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques en ECLAIR | % | 58,9 | 62,5 | s.o | s.o | s.o | s.o |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % | 63,6 | 67,2 | s.o | s.o | s.o | s.o |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux élements de mathématiques en RRS | % | 66,3 | 67,7 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-\5. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en ECLAIR
-
-\6. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques en ECLAIR
-
-\7. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux élements de mathématiques en RRS
 
 Précisions méthodologiques
 
@@ -859,46 +833,14 @@ Le programme ECLAIR a remplacé à la rentrée scolaire 2011 les réseaux « amb
 <!-- tableau id=p031-t394 pages=31 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| E/C | -1,8 | -1,9 | -2,3 | -2,2 | -2,3 |
-| E/C | -1,5 | -1,5 | -1,2 | -1,1 | -1 |
-| E/C | 22,2 | 22,2 | s.o | s.o | s.o |
-| E/C | 22,6 | 22,6 | s.o | s.o | s.o |
-| E/C | 24,1 | 24 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart des taux d’encadrement en ECLAIR et hors EP | E/C | -1,8 | -1,9 | -2,3 | -2,2 | -2,3 | -2,5 |
+| Ecart des taux d’encadrement en RRS et hors EP | E/C | -1,5 | -1,5 | -1,2 | -1,1 | -1 | -1 |
+| Pour information : taux d’encadrement en ECLAIR | E/C | 22,2 | 22,2 | s.o | s.o | s.o | s.o |
+| Pour information : taux d’encadrement en RRS | E/C | 22,6 | 22,6 | s.o | s.o | s.o | s.o |
+| Pour information : taux d’encadrement hors EP | E/C | 24,1 | 24 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-Ecart des taux d’encadrement en ECLAIR
-
--2,5
-
-et hors EP
-
-Ecart des taux d’encadrement en RRS et
-
--1
-
-hors EP
-
-Pour information : taux  d’encadrement en
-
-s.o
-
-ECLAIR
-
-Pour information : taux d’encadrement en
-
-s.o
-
-RRS
-
-Pour information : taux d’encadrement hors
-
-s.o
-
-EP
 
 Précisions méthodologiques
 
@@ -2493,41 +2435,21 @@ Les données de l’année N correspondent aux résultats de l’année scolaire
 <!-- tableau id=p075-t498 pages=75 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19,8 | 19,8 | 17 | 18 | 18 |
-| % | 20,6 | 20,6 | - | nd | nd |
-| % | 8,1 | 8,1 | - | nd | nd |
-| % | 17,4 | 17,4 | - | nd | nd |
-| % | 18,4 | 18,4 | - | nd | nd |
-| % | 18,5 | 18,5 | - | nd | nd |
-| % | 21 | 21 | - | nd | nd |
-| % | 19,6 | 19,6 | - | nd | nd |
-| % | 14,3 | 14,3 | - | nd | nd |
-| % | 17,2 | 17,2 | - | nd | nd |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. France | % | 19,8 | 19,8 | 17 | 18 | 18 | 16 |
+| 2. Union Européenne | % | 20,6 | 20,6 | - | nd | nd | nd |
+| 3. Finlande | % | 8,1 | 8,1 | - | nd | nd | nd |
+| 4. Suède | % | 17,4 | 17,4 | - | nd | nd | nd |
+| 5. Royaume-Uni | % | 18,4 | 18,4 | - | nd | nd | nd |
+| 6. Allemagne | % | 18,5 | 18,5 | - | nd | nd | nd |
+| 7. Italie | % | 21 | 21 | - | nd | nd | nd |
+| 8. Espagne | % | 19,6 | 19,6 | - | nd | nd | nd |
+| 9. Pays-Bas | % | 14,3 | 14,3 | - | nd | nd | nd |
+| 10. Irlande | % | 17,2 | 17,2 | - | nd | nd | nd |
 <!-- /tableau -->
 
-2015 Cible
-
-\1. France 16
-
-\2. Union Européenne nd
-
-\3. Finlande nd
-
-\4. Suède nd
-
-\5. Royaume-Uni nd
-
-\6. Allemagne nd
-
-\7. Italie nd
-
-\8. Espagne nd
-
-\9. Pays-Bas nd
-
-\10. Irlande nd Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MEN –DEPP Champ : enseignements public et privé, France métropolitaine + DOM hors académie de la Réunion Mode de calcul La France participe au PISA (Programme international pour le suivi des acquis des élèves), piloté par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est fondée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans 45 langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1993) scolarisés dans les établissements sous tutelle du ministère de l’éducation nationale (sauf EREA, Établissement régional d’enseignement adapté) et du ministère de l’agriculture. La population visée couvre ainsi 96 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 177 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L'indicateur de l'Union européenne est calculé en faisant la moyenne des indicateurs des 25 pays (parmi les 27 États membres de l'Union européenne, y compris la Bulgarie et la Roumanie qui sont devenus membres en 2007) qui ont participé à PISA en 2006 et en 2009 (les deux pays manquants sont Chypre et Malte).
 
@@ -2567,39 +2489,13 @@ France métro + DOM hors Mayotte
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 77 -->
 
 <!-- tableau id=p077-t113 pages=77 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | n.d | 63,2 | 43 | 64 | 64,5 |
-| % | n.d | n.d | s.o | 56 | 56,5 |
-| % | n.d | 70,7 | s.o | 71 | 71,5 |
-| % | 64,1 | n.d | s.o | 65 | 66 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle - par la voie scolaire | % | n.d | 63,2 | 43 | 64 | 64,5 | 65 |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle - par apprentissage | % | n.d | n.d | s.o | 56 | 56,5 | 57 |
+| Taux d’accès au BTS des élèves de première année de BTS - par la voie scolaire | % | n.d | 70,7 | s.o | 71 | 71,5 | 72 |
+| Taux d’accès au BTS des élèves de première année de BTS - par apprentissage | % | 64,1 | n.d | s.o | 65 | 66 | 68 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux d’accès au baccalauréat
-
-65
-
-professionnel des élèves de seconde professionnelle - par la voie scolaire
-
-Taux d’accès au baccalauréat
-
-57
-
-professionnel des élèves de seconde professionnelle - par apprentissage
-
-Taux d’accès au BTS des élèves de
-
-72
-
-première année de BTS - par la voie scolaire
-
-Taux d’accès au BTS des élèves de
-
-68
-
-première année de BTS - par apprentissage
 
 Précisions méthodologiques
 
@@ -2643,18 +2539,16 @@ Source : MEN  – DEPP Champ : enseignement public, France métropolitaine + DOM
 <!-- tableau id=p078-t459 pages=78 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 3,4 | 2,8 | 2 | 2 | 1,5 |
-| % | 1,9 | 1,5 | 1,3 | 1,3 | 1 |
-| % | 2,7 | 2,1 | 1,5 | 1,5 | 1 |
-| % | 4,2 | 3,7 | 2,5 | 3 | 2,5 |
-| % | 10,1 | 8,8 | 6,5 | 7,5 | 7 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| en 6ème | % | 3,4 | 2,8 | 2 | 2 | 1,5 | 1 |
+| en 5ème | % | 1,9 | 1,5 | 1,3 | 1,3 | 1 | 0,5 |
+| en 4ème | % | 2,7 | 2,1 | 1,5 | 1,5 | 1 | 1 |
+| en 3ème | % | 4,2 | 3,7 | 2,5 | 3 | 2,5 | 2 |
+| en 2nde générale et technologique | % | 10,1 | 8,8 | 6,5 | 7,5 | 7 | 6,5 |
 <!-- /tableau -->
 
-2015 Cible
-
-en 6ème 1 en 5ème 0,5 en 4ème 1 en 3ème 2 en 2nde générale et technologique 6,5 Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MEN – DEPP Champ : enseignement public, hors SEGPA (section d’enseignement général et professionnel adapté) pour le collège, France métropolitaine + DOM Mode de calcul L'indicateur porte, d’une part, sur les quatre niveaux du collège, d’autre part sur les secondes générales et technologiques. Il rapporte le nombre de redoublants dans un niveau l’année N à l’effectif de ce niveau, l’année précédente : il ne s’appuie donc pas sur les décisions d’orientation, mais sur les flux constatés. Explication des valeurs cibles : les cibles 2015, volontaristes, traduisent l’ambition forte du système éducatif de recourir le moins possible au redoublement, dont l’efficacité est faible, et de mettre en place, dans le cadre de parcours fluidifiés, des modalités de remédiation et d’accompagnement des élèves en difficulté. En particulier, en 2nde générale et technologique, il a été fait l’hypothèse d’une poursuite de la montée en puissance de l’accompagnement personnalisé dont les premiers signes visibles sur la baisse du taux de redoublement sont très encourageants.
 
@@ -2718,67 +2612,17 @@ Mode de calcul Cet indicateur est destiné à vérifier, dans une optique de dé
 <!-- tableau id=p081-t535 pages=81 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart | s.o | -32 (5,4) | -26 | -31 | -30 |
-| écart | s.o | n.d | -17 | -25 | -24 |
-| écart | s.o | -13,6 (± 7,1) | -7 | -13 | -11 |
-| écart | s.o | n.d | -4 | -11 | -10 |
-| % | s.o | 46,7 | s.o | s.o | s.o |
-| % | s.o | n.d | s.o | s.o | s.o |
-| % | s.o | 65,1 | s.o | s.o | s.o |
-| % | s.o | s.o | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ecart ECLAIR - hors EP en langue française | écart | s.o | -32 (5,4) | -26 | -31 | -30 | -26 |
+| 2. Ecart ECLAIR - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | s.o | n.d | -17 | -25 | -24 | -22 |
+| 3. Ecart RRS - hors EP en langue française | écart | s.o | -13,6 (± 7,1) | -7 | -13 | -11 | -9 |
+| 4. Ecart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | s.o | n.d | -4 | -11 | -10 | -8 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en ECLAIR | % | s.o | 46,7 | s.o | s.o | s.o | s.o |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR | % | s.o | n.d | s.o | s.o | s.o | s.o |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % | s.o | 65,1 | s.o | s.o | s.o | s.o |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % | s.o | s.o | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Ecart ECLAIR - hors EP en langue
-
--26
-
-française
-
-\2. Ecart ECLAIR - hors EP pour les
-
--22
-
-principaux éléments de mathématiques, culture scientifique et technologique
-
-\3. Ecart RRS - hors EP en langue
-
--9
-
-française
-
-\4. Ecart RRS - hors EP pour les principaux
-
--8
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en ECLAIR
-
-\6. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR
-
-\7. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
@@ -2837,46 +2681,14 @@ Source : MEN – DEPP Champ : enseignement public, France métropolitaine + DOM 
 <!-- tableau id=p083-t258 pages=83 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 90* | 92 | 92,5 | 92,5 | 93 |
-| Nombre | s.o | 20 855 | s.o | s.o | s.o |
-| % | 2,1 | 2,1 | s.o | s.o | s.o |
-| % | 0,4 | 0,4 | s.o | s.o | s.o |
-| % | 1,3 | 1,5 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de couverture des notifications d’affectation en ULIS | % | 90* | 92 | 92,5 | 92,5 | 93 | 95 |
+| Pour information : Nombre de notifications d’affectation en ULIS | Nombre | s.o | 20 855 | s.o | s.o | s.o | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de collège | % | 2,1 | 2,1 | s.o | s.o | s.o | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de LEGT | % | 0,4 | 0,4 | s.o | s.o | s.o | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de LP | % | 1,3 | 1,5 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de couverture des notifications
-
-95
-
-d’affectation en ULIS
-
-Pour information : Nombre de notifications
-
-s.o
-
-d’affectation en ULIS
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de collège
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de LEGT
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de LP
 
 Précisions méthodologiques
 
@@ -2950,18 +2762,14 @@ Source: MEN – DEPP, MESR – SIES Champ : enseignements public + privé, Franc
 <!-- tableau id=p085-t704 pages=85 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart | -60,3 | -58.7 | s.o | s.o | s.o |
-| écart | -50,1 | -50,5 | s.o | s.o | s.o |
-| écart | -42,9 | -43,2 | s.o | s.o | s.o |
-| écart | -25,7 | -27,4 | s.o | s.o | s.o |
-| écart | -15,6 | -16,3 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a. Non diplômés | écart | -60,3 | -58.7 | s.o | s.o | s.o | s.o |
+| b. Titulaires du Brevet ou CFG | écart | -50,1 | -50,5 | s.o | s.o | s.o | s.o |
+| c. Titulaires d’un CAP ou BEP | écart | -42,9 | -43,2 | s.o | s.o | s.o | s.o |
+| d. Titulaires d’un Bac Pro | écart | -25,7 | -27,4 | s.o | s.o | s.o | s.o |
+| e. Titulaires d’un BTS | écart | -15,6 | -16,3 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-a. Non diplômés s.o b. Titulaires du Brevet ou CFG s.o c. Titulaires d’un CAP ou BEP s.o d. Titulaires d’un Bac Pro s.o e. Titulaires d’un BTS s.o
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
@@ -2977,33 +2785,13 @@ L’éducation et la formation « tout au long de la vie » sont à la fois une 
 <!-- tableau id=p086-t575 pages=86 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 89,7 | 88,9 | 91 | 90 | 90,5 |
-| % | 66,4 | 64,8 | 69 | 66,5 | 67 |
-| % | 29,9 | 28 | s.o | s.o | s.o |
-| % | 25,3 | 24,8 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux de certification globale (totale + partielle) | % | 89,7 | 88,9 | 91 | 90 | 90,5 | 92 |
+| 2 . Taux de certification totale | % | 66,4 | 64,8 | 69 | 66,5 | 67 | 68 |
+| Pour information : proportion des diplômes de niveau V (CAP et BEP) parmi les diplômes validés par VAE | % | 29,9 | 28 | s.o | s.o | s.o | s.o |
+| Pour information : proportion de demandeurs d’emploi parmi les candidats accédant à un diplôme par VAE | % | 25,3 | 24,8 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Taux de certification globale (totale +
-
-92
-
-partielle)
-
-Pour information : proportion des diplômes
-
-s.o
-
-de niveau V (CAP et BEP) parmi les diplômes validés par VAE
-
-Pour information : proportion de
-
-s.o
-
-demandeurs d’emploi parmi les candidats accédant à un diplôme par VAE
 
 Précisions méthodologiques
 
@@ -3012,8 +2800,6 @@ Source : MEN – DEPP Champ : France métropolitaine + DOM Mode de calcul Les ju
 - a : taux de certification global (totale + partielle) = nombre de personnes ayant obtenu un diplôme complet ou seulement une ou plusieurs parties d’un diplôme par VAE x 100 / nombre total de dossiers examinés par un jury ;
 
 - b : taux de certification totale = nombre de personnes ayant obtenu un diplôme complet par VAE x 100 / nombre total de dossiers examinés par un jury.
-
-[^2]: 2 . Taux de certification totale 68
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 87 -->
@@ -5150,67 +4936,17 @@ Les réalisations 2011 correspondent aux valeurs de l’enquête 2010 (2009-2010
 <!-- tableau id=p142-t299 pages=142 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 90,8 | 92,8 | 92,5 | 93,5 | 94 |
-| Nombre | 66 798 | 75 559 | - | - | - |
-| % |  |  | s.o | - | - |
-| Nombre |  |  | s.o | - | - |
-| › % |  |  | s.o | - | - |
-| Nombre |  |  | s.o | - | - |
-| › % |  | 83,7 | 95 | 84,5 | 85 |
-| Nombre |  | 18 766 | s.o | - | - |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de couverture des prescriptions d’aide humaine | % | 90,8 | 92,8 | 92,5 | 93,5 | 94 | 96 |
+| Pour information : nombre de prescriptions d’aide humaines reçues | Nombre | 66 798 | 75 559 | - | - | - | - |
+| Pour information : taux de couverture des prescriptions d’aide humaine individuelle | % |  |  | s.o | - | - | - |
+| Pour information : nombre de prescriptions d’aide humaine individuelle reçues | Nombre |  |  | s.o | - | - | - |
+| Pour information : taux de couverture des prescriptions d’aide humaine mutualisée | › % |  |  | s.o | - | - | - |
+| Pour information : nombre de prescriptions d’aide humaine mutualisée reçues | Nombre |  |  | s.o | - | - | - |
+| Taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés | › % |  | 83,7 | 95 | 84,5 | 85 | 87 |
+| Pour information : nombre de prescriptions de mise à disposition de matériels pédagogiques adaptés reçues | Nombre |  | 18 766 | s.o | - | - | - |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de couverture des prescriptions
-
-96
-
-d’aide humaine
-
-Pour information : nombre de prescriptions
-
--
-
-d’aide humaines reçues
-
-Pour information : taux de couverture des
-
--
-
-prescriptions d’aide humaine individuelle
-
-Pour information : nombre de prescriptions
-
--
-
-d’aide humaine individuelle reçues
-
-Pour information : taux de couverture des
-
--
-
-prescriptions d’aide humaine mutualisée
-
-Pour information : nombre de prescriptions
-
--
-
-d’aide humaine mutualisée reçues
-
-Taux de couverture des prescriptions de
-
-87
-
-mise à disposition de matériels pédagogiques adaptés
-
-Pour information : nombre de prescriptions
-
--
-
-de mise à disposition de matériels pédagogiques adaptés reçues
 
 Précisions méthodologiques
 
@@ -6693,41 +6429,21 @@ Valeurs 2011 : Comme décidé en 2010, la DEPP a entrepris une démarche de fiab
 <!-- tableau id=p185-t375 pages=185 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19,8 | 19,8 | 17 | 18 | 18 |
-| % | 20,6 | 20,6 | n.d | n.d | n.d |
-| % | 8,1 | 8,1 | n.d | n.d | n.d |
-| % | 17,4 | 17,4 | n.d | n.d | n.d |
-| % | 18,5 | 18,5 | n.d | n.d | n.d |
-| % | 18,4 | 18,4 | n.d | n.d | n.d |
-| % | 21 | 21 | n.d | n.d | n.d |
-| % | 19,6 | 19,6 | n.d | n.d | n.d |
-| % | 14,3 | 14,3 | n.d | n.d | n.d |
-| % | 17,2 | 17,2 | n.d | n.d | n.d |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 19,8 | 19,8 | 17 | 18 | 18 | 16 |
+| Union Européenne | % | 20,6 | 20,6 | n.d | n.d | n.d | n.d |
+| Finlande | % | 8,1 | 8,1 | n.d | n.d | n.d | n.d |
+| Suède | % | 17,4 | 17,4 | n.d | n.d | n.d | n.d |
+| Allemagne | % | 18,5 | 18,5 | n.d | n.d | n.d | n.d |
+| Royaume-Uni | % | 18,4 | 18,4 | n.d | n.d | n.d | n.d |
+| Italie | % | 21 | 21 | n.d | n.d | n.d | n.d |
+| Espagne | % | 19,6 | 19,6 | n.d | n.d | n.d | n.d |
+| Pays-Bas | % | 14,3 | 14,3 | n.d | n.d | n.d | n.d |
+| Irlande | % | 17,2 | 17,2 | n.d | n.d | n.d | n.d |
 <!-- /tableau -->
 
-2015 Cible
-
-France 16
-
-Union Européenne n.d
-
-Finlande n.d
-
-Suède n.d
-
-Allemagne n.d
-
-Royaume-Uni n.d
-
-Italie n.d
-
-Espagne n.d
-
-Pays-Bas n.d
-
-Irlande n.d Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MEN – DEPP Champ : enseignements public + privé, France métropolitaine + DOM hors académie de La Réunion. Mode de calcul : (nombre d’élèves qui se situent dans les niveaux 0 et 1 de PISA en compréhension de l’écrit) / (nombre total d’élèves). La France participe à l’opération PISA (Programme international pour le suivi des acquis des élèves), pilotée par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est basée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans 45 langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans scolarisés dans les établissements sous tutelle du ministère de l’éducation nationale (sauf EREA) et du ministère de l’agriculture. La population visée couvre ainsi 96 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 177 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L’indicateur de l’Union européenne est calculé en faisant la moyenne des indicateurs des 25 pays (parmi les 27 États membres, y compris la Bulgarie et la Roumanie, devenus membres en 2007) qui ont participé à PISA en 2006 et 2009. Les deux pays manquants sont Chypre et Malte. L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de la dernière enquête publiée (2009) ont été reportés pour les exercices 2010 et 2011. La dernière enquête PISA s’est déroulée en mai 2012 et les résultats seront disponibles en décembre 2013. Explication des valeurs cibles : la prévision 2012 et la cible 2013 ont été révisées en fonction des résultats 2011 relatifs à la maîtrise des compétences de base en français dont la réalisation est restée inférieure à l’objectif. En 2015, la valeur correspondra précisément aux tests réalisés en 2015. Il a été tenu compte de la cible relative à la maîtrise de la compétence 1 du socle commun (maîtrise de la langue française) en fin de troisième (indicateur 2.1) qui se rapporte à environ 40 % de la population des jeunes de quinze ans et d’une hypothèse de 13 % des jeunes "ayant d’importantes difficultés de lecture" parmi les 60 % de la population des jeunes de 15 ans qui sont au lycée.
 
@@ -6867,38 +6583,20 @@ Champ : enseignements public + privé, France métropolitaine + DOM Cet indicate
 <!-- tableau id=p188-t524 pages=188 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % | 68,2 | 67,7 |  | 68 | 68,5 |
-| % | 60 | n.d | 63 | 62 | 62,5 |
-| % |  |  |  |  |  |
-| % | n.d | 63,2 | 43 | 64 | 64,5 |
-| % | n.d | n.d | 65 | 56 | 56,5 |
-| % |  |  |  |  |  |
-| % |  | 70,7 |  | 71 | 71,5 |
-| % | 64,1 | n.d | 65 | 65 | 66 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accès au diplôme de CAP des élèves de première année de CAP | % |  |  |  |  |  |  |
+| 1. Par la voie scolaire | % | 68,2 | 67,7 |  | 68 | 68,5 | 69 |
+| 2. Par apprentissage | % | 60 | n.d | 63 | 62 | 62,5 | 63 |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle | % |  |  |  |  |  |  |
+| 1. Par la voie scolaire | % | n.d | 63,2 | 43 | 64 | 64,5 | 65 |
+| 2. Par apprentissage | % | n.d | n.d | 65 | 56 | 56,5 | 57 |
+| Taux d’accès au BTS des élèves de première année de BTS | % |  |  |  |  |  |  |
+| 1. Par la voie scolaire | % |  | 70,7 |  | 71 | 71,5 | 72 |
+| 2. Par apprentissage | % | 64,1 | n.d | 65 | 65 | 66 | 68 |
 <!-- /tableau -->
 
-2015 Cible
-
-Taux d’accès au diplôme de CAP des élèves de première année de CAP
-
-\1. Par la voie scolaire 69
-
-\2. Par apprentissage 63
-
-Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle
-
-\1. Par la voie scolaire 65
-
-\2. Par apprentissage 57
-
-Taux d’accès au BTS des élèves de première année de BTS
-
-\1. Par la voie scolaire 72
-
-\2. Par apprentissage 68 Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MEN – DEPP Champ : Enseignements public + privé, France métropolitaine + DOM Le second cycle professionnel ayant été rénové à la rentrée 2009, la préparation du baccalauréat est devenue la principale orientation à la fin de troisième vers la voie professionnelle, tandis que les BEP ont disparu. Le terme de "seconde professionnelle" a changé de signification et désigne maintenant la première année du baccalauréat professionnel en trois ans et non plus la première année du BEP. Ce contexte de transition a empêché le calcul du taux d'accès de seconde professionnelle au baccalauréat professionnel pour 2010.
 
@@ -6992,67 +6690,17 @@ Mode de calcul : Cet indicateur est destiné à vérifier, dans une optique de d
 <!-- tableau id=p191-t531 pages=191 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | s.o | 90,4 | s.o | 91 | 92 |
-| Nombre | s.o | 2 812 | s.o | s.o | s.o |
-| % | 1,4 | 1,5 | s.o | s.o | s.o |
-| % | s.o | 92,7 | s.o | 93,5 | 94 |
-| Nombre | s.o | 2 472 | s.o | s.o | s.o |
-| % | 1,3 | 1,4 | s.o | s.o | s.o |
-| % | 0,4 | 0,5 | s.o | s.o | s.o |
-| % | 0,9 | 1,2 | s.o | s.o | s.o |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. 1er degré - Taux de couverture des notifications d’affectation en CLIS | % | s.o | 90,4 | s.o | 91 | 92 | 94 |
+| 2. 1er degré - Pour information : Nombre de notifications d’affectation en CLIS | Nombre | s.o | 2 812 | s.o | s.o | s.o | s.o |
+| 3. 1er degré - Pour information : Proportion d’élèves handicapés parmi les élèves de l’école primaire | % | 1,4 | 1,5 | s.o | s.o | s.o | s.o |
+| 4. 2nd degré - Taux de couverture des notifications d’affectation en ULIS | % | s.o | 92,7 | s.o | 93,5 | 94 | 95 |
+| 5. 2nd degré – Pour information : Nombre de notifications d’affectation en ULIS | Nombre | s.o | 2 472 | s.o | s.o | s.o | s.o |
+| 6. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de collège | % | 1,3 | 1,4 | s.o | s.o | s.o | s.o |
+| 7. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de LEGT | % | 0,4 | 0,5 | s.o | s.o | s.o | s.o |
+| 8. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de LP | % | 0,9 | 1,2 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. 1er degré - Taux de couverture des
-
-94
-
-notifications d’affectation en CLIS
-
-\2. 1er degré - Pour information : Nombre
-
-s.o
-
-de notifications d’affectation en CLIS
-
-\3. 1er degré - Pour information : Proportion
-
-s.o
-
-d’élèves handicapés parmi les élèves de l’école primaire
-
-\4. 2nd degré - Taux de couverture des
-
-95
-
-notifications d’affectation en ULIS
-
-\5. 2nd degré – Pour information : Nombre
-
-s.o
-
-de notifications d’affectation en ULIS
-
-\6. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de collège
-
-\7. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de LEGT
-
-\8. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de LP
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->

@@ -862,14 +862,12 @@ Le coût moyen des projets de prévention des inondations est estimé à 1000 �
 <!-- tableau id=p024-t622 pages=24 -->
 Indicateur n° 1 : Sécurité et prévention : taux de conformité des barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 100 | 100 | 100 | 100 | 100 | 100 |
-| % | ns | nd | 60 | 60 | 62 | 100 |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conformité | % | 100 | 100 | 100 | 100 | 100 | 100 |
+| Taux de réalisation des visites | % | ns | nd | 60 | 60 | 62 | 100 |
+| Nombre de contrôles par ETP (disponible à compter de 2007) | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Taux de conformité Taux de réalisation des visites Nombre de contrôles par ETP (disponible à compter de 2007)
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 181 : Prévention des risques et lutte contre les pollutions -->
@@ -904,14 +902,12 @@ La valeur de l’indicateur en 2003 n’est pas significative car la base de don
 <!-- tableau id=p025-t404 pages=25 -->
 Indicateur n° 2 : Sécurité et entretien : mesure de l’impact d’un projet subventionné
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € / hab |  |  |  |  |  |  |
-| › % | nd | nd | 1,5 | 3,1 | 4,2 | 33 |
-| › % | nd | nd | 0,1 | 1,7 | 2,5 | 33 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des dépenses liées à des projets subventionnés sur nombre d’habitants en zone inondable ayant bénéficié d’une baisse d’aléa significative du fait de ces projets | € / hab |  |  |  |  |  |  |
+| Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait de l’engagement depuis le 1er janvier 2004 d’un projet subventionné ramenée à la population résidant en zone inondable | › % | nd | nd | 1,5 | 3,1 | 4,2 | 33 |
+| Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait du solde depuis le 1er janvier 2004 d’opérations d’un projet subventionné ramenée à la population résidant en zone inondable | › % | nd | nd | 0,1 | 1,7 | 2,5 | 33 |
 <!-- /tableau -->
-
-Montant des dépenses liées à des projets subventionnés sur nombre d’habitants en zone inondable ayant bénéficié d’une baisse d’aléa significative du fait de ces projets Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait de l’engagement depuis le 1er janvier 2004 d’un projet subventionné ramenée à la population résidant en zone inondable Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait du solde depuis le 1er janvier 2004 d’opérations d’un projet subventionné ramenée à la population résidant en zone inondable
 
 ###### Précisions méthodologiques :
 
@@ -1126,14 +1122,12 @@ Cependant, afin d’assurer la résorption des retards constatés dans les meill
 <!-- tableau id=p029-t555 pages=29 -->
 Indicateur n° 1 : Taux de conformité aux normes européennes en équipement des stations d’épuration
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 67 | nd | 76 | 86 | 94 | 100 |
-| % | 83 | nd | 86 | 93 | 96 | 100 |
-| % | 79 | nd | 82 | 90 | 94 | nd |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Stations en agglomérations de + de 10000 EH en zones sensibles (350 agglomérations) | % | 67 | nd | 76 | 86 | 94 | 100 |
+| Stations en agglomérations de + de 15000 EH en zones normales (486 agglomérations) | % | 83 | nd | 86 | 93 | 96 | 100 |
+| Stations en autres agglomérations de + de 5000 EH | % | 79 | nd | 82 | 90 | 94 | nd |
 <!-- /tableau -->
-
-Stations en agglomérations de + de 10000 EH en zones sensibles (350 agglomérations) Stations en agglomérations de + de 15000 EH en zones normales (486 agglomérations) Stations en autres agglomérations de + de 5000 EH
 
 ###### Précisions méthodologiques :
 
@@ -1162,16 +1156,13 @@ Les données seront mises à jour tous les ans jusqu’en 2005 et environ tous l
 <!-- tableau id=p030-t225 pages=30 -->
 Indicateur n° 2 : Diminution de la pollution de l’eau par les nitrates
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 17 | 17 | 17 | nd | nd | 0 |
-| % | 2 | 2 | 2 | nd | nd | 0 |
-| % | 20 | 20 | 20 | nd | nd | 0 |
-|  |  |  |  |  |  | entre 2 et 5 |
-| % | nd | nd | 4 | 4 | 4 | % |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de non-conformité des points du réseau nitrates | % | 17 | 17 | 17 | nd | nd | 0 |
+| -dont eaux de surface | % | 2 | 2 | 2 | nd | nd | 0 |
+| -dont eaux souterraines | % | 20 | 20 | 20 | nd | nd | 0 |
+| Taux de contrôle des exploitations agricoles professionnelles situées en zone vulnérable au regard de la directive nitrates | % | nd | nd | 4 | 4 | 4 | entre 2 et 5 % |
 <!-- /tableau -->
-
-Taux de non-conformité des points du réseau nitrates -dont eaux de surface -dont eaux souterraines Taux de contrôle des exploitations agricoles professionnelles situées en zone vulnérable au regard de la directive nitrates
 
 ###### Précisions méthodologiques :
 
@@ -1265,15 +1256,11 @@ Il permettra d'évaluer l'efficience des moyens mobilisés et d'illustrer la qua
 <!-- tableau id=p032-t348 pages=32 -->
 Indicateur n° 1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007URE 2010SoTh cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € / tep évitée | 23 | 16 | 16 | 16 | 16 | 16 |
-| € / tCO2 évitée | 229 | 270 | 270 | 255 | 245 | 200 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007URE 2010SoTh cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Aides publiques à la décision d’utilisation rationnelle de l’énergie (URE) dans les entreprises | € / tep évitée | 23 | 16 | 16 | 16 | 16 | 16 |
+| Aides publiques au solaire thermique dans les logements collectifs | € / tCO2 évitée | 229 | 270 | 270 | 255 | 245 | 200 |
 <!-- /tableau -->
-
-Aides publiques à la décision d’utilisation rationnelle de l’énergie (URE) dans les entreprises
-
-Aides publiques au solaire thermique dans les logements collectifs
 
 ###### Précisions méthodologiques :
 
@@ -3126,13 +3113,11 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 <!-- tableau id=p072-t165 pages=72 -->
 Indicateur n° 2 : Evolution de l’efficacité de la police de l’eau
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | nd | nd | 14 | 14 | 10 | 15 |
-| % | nd | nd | 73 | 90 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de l’activité consacrée aux contrôles ramenée à l’activité totale des ETP des services de police de l’eau | % | nd | nd | 14 | 14 | 10 | 15 |
+| Nombre de suites administratives ou judiciaires données ramenées au nombre de contrôles non conformes effectués par les services de police de l’eau | % | nd | nd | 73 | 90 | 100 | 100 |
 <!-- /tableau -->
-
-Pourcentage de l’activité consacrée aux contrôles ramenée à l’activité totale des ETP des services de police de l’eau Nombre de suites administratives ou judiciaires données ramenées au nombre de contrôles non conformes effectués par les services de police de l’eau
 
 ###### Valeurs cibles
 
@@ -3248,13 +3233,11 @@ C’est donc l’originalité et la complexité de mise en œuvre de la démarch
 <!-- tableau id=p074-t234 pages=74 -->
 approuvés et délai moyen d’approbation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | nd | nd | 17 | 25 | 35 | 100 |
-| Nombre d’années | 5,9 | nd | 5,9 | 5,5 | 5 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2015 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux (SAGE) approuvés ramené au territoire pour lequel des SAGE seraient nécessaires | % | nd | nd | 17 | 25 | 35 | 100 |
+| Délai moyen d’approbation d’un SAGE | Nombre d’années | 5,9 | nd | 5,9 | 5,5 | 5 | 3 |
 <!-- /tableau -->
-
-Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux (SAGE) approuvés ramené au territoire pour lequel des SAGE seraient nécessaires Délai moyen d’approbation d’un SAGE
 
 ###### Source des données site www.sitesage.org
 
@@ -3373,13 +3356,11 @@ L’indicateur n° 1 vise à renseigner les coûts à l’hectare des espaces pr
 <!-- tableau id=p076-t530 pages=76 -->
 Indicateur n° 1 : Coût annuel pour le MEDD de l’hectare (ha) d’espace protégé
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| €/ha |  |  | 69 | 70 |  | baisse |
-| €/ha |  |  | 79 | 82 |  | baisse |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel pour le MEDD de l’hectare de réserves naturelles nationales en métropole | €/ha |  |  | 69 | 70 |  | baisse |
+| Coût annuel pour le MEDD de l’hectare de zone centrale de parcs nationaux | €/ha |  |  | 79 | 82 |  | baisse |
 <!-- /tableau -->
-
-Coût annuel pour le MEDD de l’hectare de réserves naturelles nationales en métropole Coût annuel pour le MEDD de l’hectare de zone centrale de parcs nationaux
 
 ###### Sources des données
 
@@ -5436,13 +5417,11 @@ L’objectif s’inscrit dans la démarche soutenue par le Premier ministre au t
 <!-- tableau id=p120-t097 pages=120 -->
 Indicateur n° 1 : Transposition des directives communautaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 13 | 5 | 2 |  |
-| Nombre |  |  | 7 | 4 | 0 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives restant à transposer et dont la date limite de transposition a été dépassée au 31/12 de l’année | Nombre |  |  | 13 | 5 | 2 |  |
+| Nombre de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition | Nombre |  |  | 7 | 4 | 0 |  |
 <!-- /tableau -->
-
-Nombre de directives restant à transposer et dont la date limite de transposition a été dépassée au 31/12 de l’année Nombre de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition
 
 ###### Précisions méthodologiques :
 
@@ -5747,13 +5726,11 @@ Les indicateurs retenus permettent de mesurer :
 <!-- tableau id=p125-t554 pages=125 -->
 Indicateur n° 1 : Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini, dont taux des équivalents-études publiés/diffusés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  |  | 140 | 125 | 140 +/- 15 |
-| % |  |  |  | 10 | 50 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini | Nombre |  |  |  | 140 | 125 | 140 +/- 15 |
+| Taux des équivalents-études publiés/diffusés | % |  |  |  | 10 | 50 | 90 |
 <!-- /tableau -->
-
-Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini Taux des équivalents-études publiés/diffusés
 
 ###### Précisions méthodologiques :
 

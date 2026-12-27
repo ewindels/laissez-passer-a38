@@ -3442,15 +3442,15 @@ Enfin, la prise en compte des engagements européens est intégrée à travers l
 <!-- tableau id=p071-t394 pages=71 -->
 Indicateur n° 1 : Taux d’accès au baccalauréat
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
-| % | 33,3 |  | 32 |  |  |  |
-| % | 17,8 |  | 17,7 |  |  |  |
-| % | 11,4 |  | 11,7 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
+| Bac général | % | 33,3 |  | 32 |  |  |  |
+| Bac technologique | % | 17,8 |  | 17,7 |  |  |  |
+| Bac professionnel | % | 11,4 |  | 11,7 |  |  |  |
 <!-- /tableau -->
 
-Total Bac général Bac technologique Bac professionnel Précisions méthodologiques :
+Précisions méthodologiques :
 
 -Sources des données : MENESR - DEP.
 
@@ -3666,13 +3666,13 @@ Indicateur n° 8 : Taux de réussite au Brevet
 <!-- tableau id=p075-t231 pages=75 -->
 Indicateur n° 9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 11 | 11 | 9,7 | <6 |
-| % |  |  | 5,2 | 5 | 4,7 | < 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jeunes en difficulté de lecture | % |  |  | 11 | 11 | 9,7 | <6 |
+| dont jeunes en graves difficultés | % |  |  | 5,2 | 5 | 4,7 | < 3 |
 <!-- /tableau -->
 
-Jeunes en difficulté de lecture dont jeunes en graves difficultés Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : MENESR - DEP.
 
@@ -3807,15 +3807,13 @@ Il est calculé en rapportant le nombre de filles inscrites dans les classes aux
 <!-- tableau id=p077-t452 pages=77 -->
 Indicateur n° 15 : Proportion d’élèves apprenant l’allemand
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 16,2 |  | 15,7 | 15,7 | 16,4 | 19,4 |
-| % | 14,1 |  | 14,2 |  |  |  |
-| % | 26,4 |  | 24,5 |  |  |  |
-| % | 4,2 |  | 4,1 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| total | % | 16,2 |  | 15,7 | 15,7 | 16,4 | 19,4 |
+| en collège | % | 14,1 |  | 14,2 |  |  |  |
+| en LEGT | % | 26,4 |  | 24,5 |  |  |  |
+| en LP | % | 4,2 |  | 4,1 |  |  |  |
 <!-- /tableau -->
-
-total en collège en LEGT en LP
 
 ###### Précisions méthodologiques :
 
@@ -3886,14 +3884,12 @@ Pour aider à l'interprétation de cet indicateur, le commentaire présentera l�
 <!-- tableau id=p078-t633 pages=78 -->
 Indicateur n° 2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Point |  |  | -11,6 |  |  |  |
-| % |  |  | 67,6 |  |  |  |
-| % |  |  | 79,2 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart (a-b) | Point |  |  | -11,6 |  |  |  |
+| a (pour information) Taux de réussite au brevet en ZEP-REP | % |  |  | 67,6 |  |  |  |
+| b (pour information) Taux de réussite au brevet hors ZEP-REP | % |  |  | 79,2 |  |  |  |
 <!-- /tableau -->
-
-Ecart (a-b) a (pour information) Taux de réussite au brevet en ZEP-REP b (pour information) Taux de réussite au brevet hors ZEP-REP
 
 ###### Précisions méthodologiques :
 
@@ -3922,14 +3918,12 @@ Les pourcentages a et b ne peuvent  être calculés que pour les seuls candidats
 <!-- tableau id=p079-t300 pages=79 -->
 Indicateur n° 3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| point | -2,5 |  | -2,5 | -2,5 | -2,5 | -2,5 |
-| E/D | 21,4 |  | 21,3 |  |  |  |
-| E/D | 23,9 |  | 23,8 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart de taux d’encadrement en ZEP-REP/hors ZEP/REP | point | -2,5 |  | -2,5 | -2,5 | -2,5 | -2,5 |
+| a (pour information) : taux d’encadrement (E/D) en ZEP-REP | E/D | 21,4 |  | 21,3 |  |  |  |
+| b (pour information) : Taux d’encadrement (E/D) hors ZEP-REP | E/D | 23,9 |  | 23,8 |  |  |  |
 <!-- /tableau -->
-
-Ecart de taux d’encadrement en ZEP-REP/hors ZEP/REP a (pour information) : taux d’encadrement (E/D) en ZEP-REP b (pour information) : Taux d’encadrement (E/D) hors ZEP-REP
 
 ###### Précisions méthodologiques :
 
@@ -4068,14 +4062,12 @@ Indicateur à construire. Il sera disponible à compter du PLF 2008.
 <!-- tableau id=p081-t574 pages=81 -->
 Indicateur n° 3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| point | -2,9 |  | -2 |  |  |  |
-| point | -4,3 |  | -6,2 |  |  |  |
-| point | -9,3 |  | -9,5 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CAP | point | -2,9 |  | -2 |  |  |  |
+| BEP | point | -4,3 |  | -6,2 |  |  |  |
+| BTS | point | -9,3 |  | -9,5 |  |  |  |
 <!-- /tableau -->
-
-CAP BEP BTS
 
 ###### Précisions méthodologiques :
 
@@ -4096,13 +4088,11 @@ CAP BEP BTS
 <!-- tableau id=p082-t149 pages=82 -->
 Indicateur n° 4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 62,6 |  | 68,6 | 70 | 70 | 70 |
-| % | 9,4 |  | 7 | 7 | 8 | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1: Taux de poursuite d’études | % | 62,6 |  | 68,6 | 70 | 70 | 70 |
+| 2: Taux d’accès à l’emploi | % | 9,4 |  | 7 | 7 | 8 | 10 |
 <!-- /tableau -->
-
-1: Taux de poursuite d’études 2: Taux d’accès à l’emploi
 
 ###### Précisions méthodologiques :
 
@@ -4233,13 +4223,13 @@ Le système éducatif, qui participe depuis longtemps à la formation continue d
 <!-- tableau id=p084-t411 pages=84 -->
 Indicateur n° 1 : Taux de certification des bénéficiaires du dispositif VAE.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 49,1 |  | 56,3 | > 55 | > 55 | > 55 |
-| % | 39 |  | 33,5 | > 35 | > 35 | > 35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a: taux de certification totale | % | 49,1 |  | 56,3 | > 55 | > 55 | > 55 |
+| b: taux de certification partielle | % | 39 |  | 33,5 | > 35 | > 35 | > 35 |
 <!-- /tableau -->
 
-a: taux de certification totale b: taux de certification partielle Précisions méthodologiques :
+Précisions méthodologiques :
 
 o Sources des données : MENESR - DEP.
 
@@ -4456,13 +4446,13 @@ en heures selon le rendement horaires des emplois constaté dans les bases acad�
 <!-- tableau id=p088-t149 pages=88 -->
 Indicateur n° 3 : Pourcentage d’heures d’enseignement non assurées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 4,3 |  | 4,4 | 4,4 | 4,3 | < 4 |
-| % | 4,2 |  | 3,2 | 2,5 | < 1 | < 1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : pour indisponibilité des locaux ou des enseignants | % | 4,3 |  | 4,4 | 4,4 | 4,3 | < 4 |
+| b : pour absence d’enseignants | % | 4,2 |  | 3,2 | 2,5 | < 1 | < 1 |
 <!-- /tableau -->
 
-a : pour indisponibilité des locaux ou des enseignants b : pour absence d’enseignants Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : MENESR - DEP.
 
@@ -4487,13 +4477,13 @@ Le taux de réponse passe de 76% en 2003 à 84% en 2004, la structure des répon
 <!-- tableau id=p088-t524 pages=88 -->
 Indicateur n° 4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 6,5 |  | 6,5 | < 6,5 | < 6,5 | < 6,5 |
-| % | 7,9 |  | 8,1 | < 8 | < 8 | < 8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Collèges | % | 6,5 |  | 6,5 | < 6,5 | < 6,5 | < 6,5 |
+| LP | % | 7,9 |  | 8,1 | < 8 | < 8 | < 8 |
 <!-- /tableau -->
 
-Collèges LP Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : MENESR - DEP.
 
@@ -4522,18 +4512,18 @@ b :  Nombre de LP de moins de 200 élèves/ nombre total de LP.
 <!-- tableau id=p089-t208 pages=89 -->
 Indicateur n° 5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,8 |  | 2,8 |  |  |  |
-| % | 37,4 |  | 36,4 |  |  |  |
-| % | 21 |  | 20,3 |  |  |  |
-| % | 6,8 |  | 6,7 |  |  |  |
-| % | 9,8 |  | 9,2 |  |  |  |
-| % | 14,1 |  | 14,5 |  |  |  |
-| % | 8,9 |  | 8,8 | 8,7 | 8,5 | < 8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| collèges | % | 2,8 |  | 2,8 |  |  |  |
+| SEGPA | % | 37,4 |  | 36,4 |  |  |  |
+| LP | % | 21 |  | 20,3 |  |  |  |
+| LEGT (pré-bac) | % | 6,8 |  | 6,7 |  |  |  |
+| CPGE | % | 9,8 |  | 9,2 |  |  |  |
+| STS | % | 14,1 |  | 14,5 |  |  |  |
+| Total | % | 8,9 |  | 8,8 | 8,7 | 8,5 | < 8 |
 <!-- /tableau -->
 
-collèges SEGPA LP LEGT (pré-bac) CPGE STS Total Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources : MENSR – DEP
 
@@ -6185,15 +6175,13 @@ Les indicateurs retenus devraient permettre de vérifier l’évolution de deux 
 <!-- tableau id=p125-t418 pages=125 -->
 Indicateur n° 1 : Taux d’absentéisme des élèves.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % |  |  | 2,2 | 2,6 | 2,5 | < 2 |
-| % |  |  | 4,9 | 4,8 | 4,4 | < 3 |
-| % |  |  | 10,8 | 12,8 | 10,6 | < 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : à l’école élémentaire | % |  |  |  |  |  |  |
+| b : au collège | % |  |  | 2,2 | 2,6 | 2,5 | < 2 |
+| c : au lycée d’enseignement général et technologique | % |  |  | 4,9 | 4,8 | 4,4 | < 3 |
+| d : au lycée professionnel | % |  |  | 10,8 | 12,8 | 10,6 | < 5 |
 <!-- /tableau -->
-
-a : à l’école élémentaire b : au collège c : au lycée d’enseignement général et technologique d : au lycée professionnel
 
 ###### Précisions méthodologiques :
 
@@ -6228,15 +6216,13 @@ Le sous indicateur relatif au premier degré le sera en fonction de l’avanceme
 <!-- tableau id=p126-t186 pages=126 -->
 Indicateur n° 2 : Proportions d’actes de violence grave signalés.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Taux | 7,2 |  | 7,6 | 7,6 | 7 | < 5 |
-| taux | 25,7 |  | 28,6 | 28,6 | 25,1 | < 15 |
-| Taux | 9,8 |  | 10,7 | 10,7 | 10 | < 7 |
-| Taux | 30,5 |  | 32,8 | 32,8 | 29,7 | < 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : à l’école élémentaire (pour 10.000 élèves) | Taux | 7,2 |  | 7,6 | 7,6 | 7 | < 5 |
+| b : au collège (pour 1 000 éléves) | taux | 25,7 |  | 28,6 | 28,6 | 25,1 | < 15 |
+| c : au LEGT (pour 1 000 élèves) | Taux | 9,8 |  | 10,7 | 10,7 | 10 | < 7 |
+| d : au LP (pour 1 000 élèves) | Taux | 30,5 |  | 32,8 | 32,8 | 29,7 | < 20 |
 <!-- /tableau -->
-
-a : à l’école élémentaire (pour 10.000 élèves) b : au collège (pour 1 000 éléves) c : au LEGT (pour 1 000 élèves) d : au LP (pour 1 000 élèves)
 
 ###### Précisions méthodologiques :
 
@@ -6368,14 +6354,12 @@ Pour le PLF 2007, une enquête spécifique, plus exhaustive que l'actuelle pourr
 <!-- tableau id=p128-t480 pages=128 -->
 Indicateur n° 2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 44,08 |  |  |  |
-| % |  |  | 56,87 |  |  |  |
-| % |  |  | 46,77 |  | > 50 | > 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : en LEGT | % |  |  | 44,08 |  |  |  |
+| b: en LP | % |  |  | 56,87 |  |  |  |
+| ensemble | % |  |  | 46,77 |  | > 50 | > 50 |
 <!-- /tableau -->
-
-a : en LEGT b: en LP ensemble
 
 ###### Précisions méthodologiques
 
@@ -6412,15 +6396,13 @@ Une légère augmentation globale des taux de participation aux élections des r
 <!-- tableau id=p129-t281 pages=129 -->
 Indicateur n° 3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 15,50 |  | 15,02 | > 15 | > 15 | > 15 |
-| % | 20,60 |  | 21,22 | 22 | 23 | > 25 |
-| % | 11,22 |  | 11,55 | 12 | 13 | > 15 |
-| % | 9,96 |  | 10,02 | 12 | 13 | > 15 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : à l’école élémentaire | % | 15,50 |  | 15,02 | > 15 | > 15 | > 15 |
+| b : au collège | % | 20,60 |  | 21,22 | 22 | 23 | > 25 |
+| c : au LEGT | % | 11,22 |  | 11,55 | 12 | 13 | > 15 |
+| d : au LP | % | 9,96 |  | 10,02 | 12 | 13 | > 15 |
 <!-- /tableau -->
-
-a : à l’école élémentaire b : au collège c : au LEGT d : au LP
 
 ###### Précisions méthodologiques :
 
@@ -6463,13 +6445,11 @@ Les deux derniers indicateurs sont focalisés sur les ZEP et REP, compte tenu de
 <!-- tableau id=p130-t265 pages=130 -->
 Indicateur n° 1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 16,6 | 15 |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : accompagnement individuel (AVSi) | % |  |  | 16,6 | 15 |  |  |
+| b : accompagnement collectif (AVSco) | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-a : accompagnement individuel (AVSi) b : accompagnement collectif (AVSco)
 
 ###### Précisions méthodologiques :
 
@@ -6492,13 +6472,12 @@ Ces indicateurs pourront être à terme construits à partir des systèmes d’i
 <!-- tableau id=p130-t600 pages=130 -->
 Indicateur n° 2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 14,29 |  | 14,06 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| pourcentage des fonds sociaux utilisés par les établissements en ZEP - REP (a) | % |  |  |  |  |  |  |
+| proportion d’élèves du second degré en ZEP-REP (b) | % | 14,29 |  | 14,06 |  |  |  |
+| Ratio(a/b) |  |  |  |  |  |  |  |
 <!-- /tableau -->
-
-pourcentage des fonds sociaux utilisés par les établissements en ZEP - REP (a) proportion d’élèves du second degré en ZEP-REP (b) Ratio(a/b)
 
 ###### Précisions méthodologiques :
 
@@ -6525,14 +6504,12 @@ Les premières données seront disponibles pour le PLF 2007.
 <!-- tableau id=p131-t260 pages=131 -->
 Indicateur n° 3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 27,73 |  | 27,84 | 27,98 |  |  |
-| % | 14,29 |  | 14,06 |  |  |  |
-|  | 1,94 |  | 1,98 | 1,99 | 2 | > 2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| proportion d’ETPT d’assistance sociale en ZEP-REP (a) | % | 27,73 |  | 27,84 | 27,98 |  |  |
+| proportion d’élèves du second degré en ZEP-REP (b) | % | 14,29 |  | 14,06 |  |  |  |
+| Ratio (a/b) |  | 1,94 |  | 1,98 | 1,99 | 2 | > 2 |
 <!-- /tableau -->
-
-proportion d’ETPT d’assistance sociale en ZEP-REP (a) proportion d’élèves du second degré en ZEP-REP (b) Ratio (a/b)
 
 ###### Précisions méthodologiques :
 
@@ -8066,14 +8043,14 @@ L'interprétation des éventuelles évolutions de l'indicateur devra tenir compt
 <!-- tableau id=p163-t272 pages=163 -->
 Indicateur n° 2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 15,0 |  | 14,4 |  |  |  |
-| % | 14,2 |  | 13,7 |  |  |  |
-| % | 0,7 |  | 0,7 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| total | % | 15,0 |  | 14,4 |  |  |  |
+| dont ayant un an de retard | % | 14,2 |  | 13,7 |  |  |  |
+| dont ayant 2 ans de retard ou plus | % | 0,7 |  | 0,7 |  |  |  |
 <!-- /tableau -->
 
-total dont ayant un an de retard dont ayant 2 ans de retard ou plus Précisions méthodologiques :
+Précisions méthodologiques :
 
 ######  Sources : MENESR-DEP
 
@@ -8196,15 +8173,15 @@ Enfin, la prise en compte des engagements européens est intégrée à travers l
 <!-- tableau id=p165-t610 pages=165 -->
 Indicateur n° 1 : Taux d’accès au baccalauréat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
-| % | 33,3 |  | 32,0 |  |  |  |
-| % | 17,8 |  | 17,7 |  |  |  |
-| % | 11,4 |  | 11,7 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 62,5 |  | 61,4 | 62 | 62,5 | 65 |
+| Bac général | % | 33,3 |  | 32,0 |  |  |  |
+| Bac technologique | % | 17,8 |  | 17,7 |  |  |  |
+| Bac professionnel | % | 11,4 |  | 11,7 |  |  |  |
 <!-- /tableau -->
 
-Total Bac général Bac technologique Bac professionnel Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : MENESR - DEP.
 
@@ -8503,15 +8480,15 @@ Indicateur n° 11 : Proportion d’élèves en classes terminales des filières 
 <!-- tableau id=p170-t582 pages=170 -->
 Indicateur n° 12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 38,2 |  | 39,0 | 39 | 40,4 | 46,8 |
-| % | 42,8 |  | 43,5 |  |  |  |
-| % | 9,3 |  | 10,2 |  |  |  |
-| % | 57,2 |  | 56,8 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 38,2 |  | 39,0 | 39 | 40,4 | 46,8 |
+| pour info : Série S | % | 42,8 |  | 43,5 |  |  |  |
+| pour info : Série STI | % | 9,3 |  | 10,2 |  |  |  |
+| pour info : Série STL | % | 57,2 |  | 56,8 |  |  |  |
 <!-- /tableau -->
 
-Total pour info : Série S pour info : Série STI pour info : Série STL Précisions méthodologiques :
+Précisions méthodologiques :
 
 o Sources des données : MENESR - DEP.
 
@@ -8528,15 +8505,15 @@ o Sources des données : MENESR - DEP.
 <!-- tableau id=p171-t170 pages=171 -->
 Indicateur n° 13 : Proportion d’élèves apprenant l’allemand.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 15,8 |  | 15,4 | 15,4 | 16 | 18,5 |
-| % | 13,8 |  | 13,9 |  |  |  |
-| % | 26,2 |  | 24,4 |  |  |  |
-| % | 3,6 |  | 3,7 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| total | % | 15,8 |  | 15,4 | 15,4 | 16 | 18,5 |
+| en collège | % | 13,8 |  | 13,9 |  |  |  |
+| en LEGT | % | 26,2 |  | 24,4 |  |  |  |
+| en LP | % | 3,6 |  | 3,7 |  |  |  |
 <!-- /tableau -->
 
-total en collège en LEGT en LP Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources : MENSER – DEP
 
@@ -8609,13 +8586,13 @@ L’exploitation du système d’information du 2nd degré tel qu’il existe ac
 <!-- tableau id=p172-t443 pages=172 -->
 Indicateur n° 2 : Proportion d’élèves handicapés intégrés parmi les élèves.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,4 |  | 0,4 | 0,4 | 0,6 | 2 |
-| % | 0,3 |  | 0,3 | 0,3 | 0,4 | 1,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Au niveau primaire | % | 0,4 |  | 0,4 | 0,4 | 0,6 | 2 |
+| Au niveau secondaire | % | 0,3 |  | 0,3 | 0,3 | 0,4 | 1,6 |
 <!-- /tableau -->
 
-Au niveau primaire Au niveau secondaire Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Source : MENSER - DEP.
 
@@ -9970,13 +9947,13 @@ Enfin, pour permettre la réalisation des grands rendez-vous de l’année scola
 <!-- tableau id=p200-t234 pages=200 -->
 Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre nombre |  |  | 158 |  | <250 | <250 |
-| nombre nombre |  |  | 553 |  | <500 | <500 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Postes enseignants du premier degré | nombre |  |  | 158 |  | <250 | <250 |
+| Durée moyenne de vacance de poste premier degré | nombre |  |  |  |  |  |  |
+| Postes enseignants du second degré | nombre |  |  | 553 |  | <500 | <500 |
+| Durée moyenne de vacance de poste second degré | nombre |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Postes enseignants du premier degré Durée moyenne de vacance de poste premier degré Postes enseignants du second degré Durée moyenne de vacance de poste second degré
 
 ###### Précisions méthodologiques :
 
@@ -9991,19 +9968,17 @@ La durée moyenne de vacances de poste, exprimée en nombre de semaines, est le 
 <!-- tableau id=p200-t508 pages=200 -->
 Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre |  |  | nd |  | 0 | 0 |
-| nombre |  |  | nd |  | 0 | 0 |
-| nombre |  |  | nd |  | 0 | 0 |
-| nombre |  |  | nd |  | 0 | 0 |
-| nombre | 0 |  | 0 |  | 0 | 0 |
-| nombre | 0 |  | 0 |  | 0 | 0 |
-| nombre |  |  | 2 |  | 0 | 0 |
-| nombre |  |  | 1915 |  | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Epreuves du baccalauréat | nombre |  |  | nd |  | 0 | 0 |
+| Effectifs de candidats concernés au baccalauréat | nombre |  |  | nd |  | 0 | 0 |
+| Epreuves des concours enseignants du premier degré | nombre |  |  | nd |  | 0 | 0 |
+| Effectifs de candidats concernés aux concours enseignants du premier degré | nombre |  |  | nd |  | 0 | 0 |
+| Epreuves des concours enseignants du second degré | nombre | 0 |  | 0 |  | 0 | 0 |
+| Effectifs de candidats concernés aux concours enseignants du second degré | nombre | 0 |  | 0 |  | 0 | 0 |
+| Epreuves des concours des personnels administratifs | nombre |  |  | 2 |  | 0 | 0 |
+| Effectifs de candidats concernés aux concours de personnels administratifs | nombre |  |  | 1915 |  | 0 | 0 |
 <!-- /tableau -->
-
-Epreuves du baccalauréat Effectifs de candidats concernés au baccalauréat Epreuves des concours enseignants du premier degré Effectifs de candidats concernés aux concours enseignants du premier degré Epreuves des concours enseignants du second degré Effectifs de candidats concernés aux concours enseignants du second degré Epreuves des concours des personnels administratifs Effectifs de candidats concernés aux concours de personnels administratifs
 
 ###### Précisions méthodologiques :
 
@@ -10020,21 +9995,19 @@ Epreuves du baccalauréat Effectifs de candidats concernés au baccalauréat Epr
 <!-- tableau id=p201-t170 pages=201 -->
 Indicateur n° 3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| euro | 2,75 |  |  |  | 2,6 | 2,03 |
-| euro | 30,8 |  |  |  | 29,2 | 22,8 |
-| euro | 61,96 |  |  |  | 58,7 | 45,8 |
-| euro | 141,2 |  |  |  | 133,9 | 104,5 |
-| euro | 144,7 |  |  |  | 137,2 | 107,1 |
-| euro | 224,4 |  |  |  | 212,7 | 166,1 |
-| euro | 26,7 |  |  |  | 25,3 | 19,7 |
-| euro | 24,5 |  |  |  | 23,2 | 18,1 |
-| euro | 44,9 |  |  |  | 42,6 | 33,2 |
-| euro | 50,7 |  |  |  | 48,1 | 37,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brevet des collèges | euro | 2,75 |  |  |  | 2,6 | 2,03 |
+| CAP/BEP | euro | 30,8 |  |  |  | 29,2 | 22,8 |
+| BAC | euro | 61,96 |  |  |  | 58,7 | 45,8 |
+| BTS | euro | 141,2 |  |  |  | 133,9 | 104,5 |
+| Concours des professeurs des écoles | euro | 144,7 |  |  |  | 137,2 | 107,1 |
+| Concours des personnels du second degré | euro | 224,4 |  |  |  | 212,7 | 166,1 |
+| Concours administratifs toutes filières | euro | 26,7 |  |  |  | 25,3 | 19,7 |
+| Concours administratifs Filière administrative | euro | 24,5 |  |  |  | 23,2 | 18,1 |
+| Concours administratifs Filière laboratoire | euro | 44,9 |  |  |  | 42,6 | 33,2 |
+| Concours administratifs Filière médico-social | euro | 50,7 |  |  |  | 48,1 | 37,5 |
 <!-- /tableau -->
-
-Brevet des collèges CAP/BEP BAC BTS Concours des professeurs des écoles Concours des personnels du second degré Concours administratifs toutes filières Concours administratifs Filière administrative Concours administratifs Filière laboratoire Concours administratifs Filière médico-social
 
 ###### Précisions méthodologiques :
 
@@ -10047,14 +10020,12 @@ Brevet des collèges CAP/BEP BAC BTS Concours des professeurs des écoles Concou
 <!-- tableau id=p201-t521 pages=201 -->
 Indicateur n° 4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 230 |  | 213 | 195 | 178 | 98 |
-| nombre | -252 |  | -256 | -252 | -230 | -126 |
-| nombre | 107 |  | 101 | 95 | 87 | 48 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart positif de l’académie la mieux dotée | nombre | 230 |  | 213 | 195 | 178 | 98 |
+| Ecart négatif de l’académie la moins bien dotée | nombre | -252 |  | -256 | -252 | -230 | -126 |
+| Ecart type | nombre | 107 |  | 101 | 95 | 87 | 48 |
 <!-- /tableau -->
-
-Ecart positif de l’académie la mieux dotée Ecart négatif de l’académie la moins bien dotée Ecart type
 
 ###### Précisions méthodologiques :
 
@@ -10091,15 +10062,13 @@ Compte tenu de l’importance, tant du point de vue quantitatif que qualitatif, 
 <!-- tableau id=p202-t490 pages=202 -->
 Indicateur n° 1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 23,50 |  | 23,16 |  | 22 | 20,0 |
-| % | 18,78 |  | 13,17 |  | 13,5 | 15 |
-| % |  |  | nd |  |  |  |
-| % |  |  | nd |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Concours externes du premier degré public | % | 23,50 |  | 23,16 |  | 22 | 20,0 |
+| Concours externes du second degré public | % | 18,78 |  | 13,17 |  | 13,5 | 15 |
+| Concours externes du premier degré privé sous contrat | % |  |  | nd |  |  |  |
+| Concours externes du second degré privé sous contrat | % |  |  | nd |  |  |  |
 <!-- /tableau -->
-
-Concours externes du premier degré public Concours externes du second degré public Concours externes du premier degré privé sous contrat Concours externes du second degré privé sous contrat
 
 ###### Précisions méthodologiques :
 
@@ -10118,14 +10087,12 @@ L’indicateur est en cours de construction pour le privé et sera disponible à
 <!-- tableau id=p203-t107 pages=203 -->
 Indicateur n° 2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | nd |  |  |  |
-| % |  |  | nd |  |  |  |
-| % |  |  | nd |  |  | 6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignants | % |  |  | nd |  |  |  |
+| Non enseignants | % |  |  | nd |  |  |  |
+| Tous personnels | % |  |  | nd |  |  | 6 |
 <!-- /tableau -->
-
-Enseignants Non enseignants Tous personnels
 
 ###### Précisions méthodologiques :
 
@@ -10154,15 +10121,13 @@ Indicateur n° 3 : Stabilité des enseignants en établissement difficile
 <!-- tableau id=p203-t466 pages=203 -->
 Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 202,26 |  |  | nd | 205,8 | 220 |
-| nombre | 92,31 |  |  | nd | 108,6 | 174 |
-| nombre | 266,12 |  |  | nd | 266,1 | 266 |
-| nombre | 39,24 |  |  | nd | 34,7 | 16,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyenne nationale | nombre | 202,26 |  |  | nd | 205,8 | 220 |
+| Moyenne académique minimale | nombre | 92,31 |  |  | nd | 108,6 | 174 |
+| Moyenne académique maximale | nombre | 266,12 |  |  | nd | 266,1 | 266 |
+| Ecart-type | nombre | 39,24 |  |  | nd | 34,7 | 16,6 |
 <!-- /tableau -->
-
-Moyenne nationale Moyenne académique minimale Moyenne académique maximale Ecart-type
 
 ###### Précisions méthodologiques :
 
@@ -10179,16 +10144,14 @@ Moyenne nationale Moyenne académique minimale Moyenne académique maximale Ecar
 <!-- tableau id=p204-t107 pages=204 -->
 Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,86 |  | 2,68 |  | <1 | < 1 |
-| % | 4,46 |  | 6,29 |  | <4 | < 4 |
-| % | 0,76 |  | 0,94 |  | <1 | < 1 |
-| % | 8,62 |  | 7,79 |  | <4 | < 4 |
-| % | 0,77 |  | 1,00 |  | <0,8 | < 0,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignants du premier degré : Public | % | 2,86 |  | 2,68 |  | <1 | < 1 |
+| Enseignants du premier degré : Privé sous contrat | % | 4,46 |  | 6,29 |  | <4 | < 4 |
+| Enseignants du second degré : Public | % | 0,76 |  | 0,94 |  | <1 | < 1 |
+| Enseignants du second degré: Privé sous contrat | % | 8,62 |  | 7,79 |  | <4 | < 4 |
+| ATOS | % | 0,77 |  | 1,00 |  | <0,8 | < 0,8 |
 <!-- /tableau -->
-
-Enseignants du premier degré : Public Enseignants du premier degré : Privé sous contrat Enseignants du second degré : Public Enseignants du second degré: Privé sous contrat ATOS
 
 ###### Précisions méthodologiques :
 
@@ -10201,73 +10164,41 @@ Enseignants du premier degré : Public Enseignants du premier degré : Privé so
 <!-- tableau id=p204-t351 pages=204 -->
 Indicateur n° 6 : Part des surnombres disciplinaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 177,83 |  |  |  |  |  |
-| % nombre % | 0,43 |  |  |  |  |  |
-| + | 18,98 |  |  |  |  |  |
-| + | 0,06 |  |  |  |  |  |
-| nombre % | 309,46 |  |  |  |  |  |
-|  | 4,01 |  |  |  |  |  |
-| nombre | 39,02 |  |  |  |  |  |
-| % nombre % | 0,34 |  |  |  |  |  |
-| + | 0 |  |  |  |  |  |
-| + | 0 |  |  |  |  |  |
-| nombre | 0 |  |  |  |  |  |
-| % nombre | 0 |  |  |  |  |  |
-| + | 20,75 |  |  |  |  |  |
-| % nombre | 0,22 |  |  |  |  |  |
-| + | 0 |  |  |  |  |  |
-| % nombre | 0 |  |  |  |  |  |
-| + | 0 |  |  |  |  |  |
-| % nombre | 0 |  |  |  |  |  |
-| + | 155,08 |  |  |  |  |  |
-| % nombre | 0,52 |  |  |  |  |  |
-| + | 1,14 |  |  |  |  |  |
-| % nombre | 0,01 |  |  |  |  |  |
-| + | 1290,45 |  |  |  |  |  |
-| % nombre | 2,27 |  |  |  |  |  |
-| + | 489,41 |  |  |  |  |  |
-| % nombre | 0,73 |  |  |  |  |  |
-| + | 19,94 |  |  |  |  |  |
-| % nombre | 0,09 |  |  |  |  |  |
-| + | 13,60 |  |  |  |  |  |
-| % nombre | 0,12 |  |  |  |  |  |
-| + | 2535,66 | 3500 | 3800 | <4000 | <3500 | <2500 |
-| % | 0,65 | 0,91 | 0,99 | <1,05 | <0,91 | <0,65 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lettres | nombre | 177,83 |  |  |  |  |  |
+| + | % | 0,43 |  |  |  |  |  |
+| Anglais | nombre | 18,98 |  |  |  |  |  |
+| + | % | 0,06 |  |  |  |  |  |
+| Allemand | nombre | 309,46 |  |  |  |  |  |
+| + | % | 4,01 |  |  |  |  |  |
+| Espagnol | nombre | 39,02 |  |  |  |  |  |
+| + | % | 0,34 |  |  |  |  |  |
+| Histoire-Géographie | nombre | 0 |  |  |  |  |  |
+| + | % | 0 |  |  |  |  |  |
+| Mathématiques | nombre | 0 |  |  |  |  |  |
+| + | % | 0 |  |  |  |  |  |
+| Technologie | nombre | 20,75 |  |  |  |  |  |
+| + | % | 0,22 |  |  |  |  |  |
+| Sciences physiques | nombre | 0 |  |  |  |  |  |
+| + | % | 0 |  |  |  |  |  |
+| Sciences et vie de la terre | nombre | 0 |  |  |  |  |  |
+| + | % | 0 |  |  |  |  |  |
+| Education physique et sportive | nombre | 155,08 |  |  |  |  |  |
+| + | % | 0,52 |  |  |  |  |  |
+| Documentation | nombre | 1,14 |  |  |  |  |  |
+| + | % | 0,01 |  |  |  |  |  |
+| Autres disciplines de l’enseignement général et technique | nombre | 1290,45 |  |  |  |  |  |
+| + | % | 2,27 |  |  |  |  |  |
+| Enseignement professionnel | nombre | 489,41 |  |  |  |  |  |
+| + | % | 0,73 |  |  |  |  |  |
+| Professeurs d’enseignement général de collège | nombre | 19,94 |  |  |  |  |  |
+| + | % | 0,09 |  |  |  |  |  |
+| Conseillers principaux d’éducation | nombre | 13,60 |  |  |  |  |  |
+| + | % | 0,12 |  |  |  |  |  |
+| Total | nombre | 2535,66 | 3500 | 3800 | <4000 | <3500 | <2500 |
+| + | % | 0,65 | 0,91 | 0,99 | <1,05 | <0,91 | <0,65 |
 <!-- /tableau -->
-
-Lettres
-
-Anglais
-
-Allemand
-
-Espagnol
-
-Histoire-Géographie
-
-Mathématiques
-
-Technologie
-
-Sciences physiques
-
-Sciences et vie de la terre
-
-Education physique et sportive
-
-Documentation
-
-Autres disciplines de l’enseignement général et technique
-
-Enseignement professionnel
-
-Professeurs d’enseignement général de collège
-
-Conseillers principaux d’éducation
-
-Total
 
 ###### Précisions méthodologiques :
 
@@ -10316,14 +10247,12 @@ S’agissant des moyens logistiques, l’objectif est d’optimiser leur utilisa
 <!-- tableau id=p205-t546 pages=205 -->
 Indicateur n° 1 : Dépense de fonctionnement par agent
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| euro | 7058 |  | 7058 | 7058 | 7058 | 7058 |
-| euro | 2698 |  | 2663 | 2663 | 2663 | 2663 |
-| % | 25 |  | 23,38 | 23,38 | <20 | <20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration centrale | euro | 7058 |  | 7058 | 7058 | 7058 | 7058 |
+| Services déconcentrés | euro | 2698 |  | 2663 | 2663 | 2663 | 2663 |
+| Ecart-type à la moyenne | % | 25 |  | 23,38 | 23,38 | <20 | <20 |
 <!-- /tableau -->
-
-Administration centrale Services déconcentrés Ecart-type à la moyenne
 
 ###### Précisions méthodologiques :
 
@@ -10346,16 +10275,14 @@ La valeur cible pour les deux premiers sous-indicateurs est donnée en euros con
 <!-- tableau id=p206-t122 pages=206 -->
 Indicateur n° 2 : Disponibilité des applications nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 98,5 |  | 99 |  | 100 | 100 |
-| % | 99,55 |  | 98,5 |  | 100 | 100 |
-| % | 98,5 |  | 98,9 |  | 100 | 100 |
-| % | 99,55 |  | 99,5 |  | 100 | 100 |
-| % | 99,5 |  | 99,4 |  | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Application AGORA | % | 98,5 |  | 99 |  | 100 | 100 |
+| Application EPP | % | 99,55 |  | 98,5 |  | 100 | 100 |
+| Application KHEOPS | % | 98,5 |  | 98,9 |  | 100 | 100 |
+| Application OCEAN | % | 99,55 |  | 99,5 |  | 100 | 100 |
+| Messagerie en administration centrale | % | 99,5 |  | 99,4 |  | 100 | 100 |
 <!-- /tableau -->
-
-Application AGORA Application EPP Application KHEOPS Application OCEAN Messagerie en administration centrale
 
 ###### Précisions méthodologiques :
 
@@ -12520,17 +12447,15 @@ Le renseignement du taux d’efficacité scolaire (nombre de jeunes ayant obtenu
 <!-- tableau id=p251-t297 pages=251 -->
 Indicateur n° 1 : Taux de réussite aux examens
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 73.1 |  | 73.0 | 71.3 |  |  |
-| % | 77.7 |  | 77.6 | 78.4 |  |  |
-| % | 77.6 |  | 78.0 | 80.3 |  |  |
-| % | 78.0 |  | 81.7 | 83.5 |  |  |
-| % | 83.0 |  | 84.3 | 84.2 |  |  |
-| % | 78.8 |  | 78.9 | 79.9 | 80.2 | 81.0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BTSA | % | 73.1 |  | 73.0 | 71.3 |  |  |
+| Bac S Bac Techno | % | 77.7 |  | 77.6 | 78.4 |  |  |
+| Bac Pro BTA | % | 77.6 |  | 78.0 | 80.3 |  |  |
+| BEPA | % | 78.0 |  | 81.7 | 83.5 |  |  |
+| CAPA | % | 83.0 |  | 84.3 | 84.2 |  |  |
+| Moyenne pondérée | % | 78.8 |  | 78.9 | 79.9 | 80.2 | 81.0 |
 <!-- /tableau -->
-
-BTSA Bac S Bac Techno Bac Pro BTA BEPA CAPA Moyenne pondérée
 
 ###### Précisions méthodologiques :
 
@@ -12547,16 +12472,14 @@ BTSA Bac S Bac Techno Bac Pro BTA BEPA CAPA Moyenne pondérée
 <!-- tableau id=p251-t629 pages=251 -->
 Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 93.0 |  | 91.7 |  |  | 93.0 |
-| % | 88.5 |  | 88.5 |  |  | 88.0 |
-| % | 80.2 |  | 78.3 |  |  | 80.0 |
-| % | 65.5 |  | 65.5 |  |  | 70 |
-| % | 85.0 |  | 84.3 |  |  | 85.4 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BTSA | % | 93.0 |  | 91.7 |  |  | 93.0 |
+| Bac Pro BTA | % | 88.5 |  | 88.5 |  |  | 88.0 |
+| BEPA | % | 80.2 |  | 78.3 |  |  | 80.0 |
+| CAPA | % | 65.5 |  | 65.5 |  |  | 70 |
+| Moyenne pondérée | % | 85.0 |  | 84.3 |  |  | 85.4 |
 <!-- /tableau -->
-
-BTSA Bac Pro BTA BEPA CAPA Moyenne pondérée
 
 ###### Précisions méthodologiques :
 
@@ -12579,15 +12502,13 @@ Un taux d’insertion global est calculé par une moyenne des taux relatifs à c
 <!-- tableau id=p252-t262 pages=252 -->
 Indicateur n° 3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 82.3 |  | NS |  |  |  |
-| % | 82.3 |  | 84.0 |  |  |  |
-| % | 78.9 |  | NS |  |  |  |
-| % | 81.9 |  |  |  | 82.0 | 82.0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dont niveau 3 | % | 82.3 |  | NS |  |  |  |
+| Dont niveau 4 | % | 82.3 |  | 84.0 |  |  |  |
+| Dont niveau 5 | % | 78.9 |  | NS |  |  |  |
+| Total | % | 81.9 |  |  |  | 82.0 | 82.0 |
 <!-- /tableau -->
-
-Dont niveau 3 Dont niveau 4 Dont niveau 5 Total
 
 ###### Précisions méthodologiques :
 
@@ -12640,15 +12561,13 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 <!-- tableau id=p253-t345 pages=253 -->
 Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 5,5 |  |  |  |
-| % |  |  | 1,5 |  |  |  |
-| % |  |  | 3,1 |  |  |  |
-| % |  |  | 10,1 | 10.0 | 9.5 | 9.0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| classes | % |  |  | 5,5 |  |  |  |
+| options spécialités | % |  |  | 1,5 |  |  |  |
+| dédoublements | % |  |  | 3,1 |  |  |  |
+| Total | % |  |  | 10,1 | 10.0 | 9.5 | 9.0 |
 <!-- /tableau -->
-
-classes options spécialités dédoublements Total
 
 ###### Précisions méthodologiques :
 

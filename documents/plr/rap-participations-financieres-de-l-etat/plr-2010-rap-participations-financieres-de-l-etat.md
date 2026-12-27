@@ -1318,7 +1318,7 @@ L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’
 <!-- tableau id=p045-t663 pages=45 -->
 Pour information complémentaire, la part des recettes du programme affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
 
-| Unité | Unité | 2008 › Réalisation | 2009 › Réalisation | 2010 › Prévision | 2010 › Réalisation |
+|  | Unité | 2008 › Réalisation | 2009 › Réalisation | 2010 › Prévision | 2010 › Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | Part des recettes du compte affectée au désendettement | % | 7 | 0 | 0 | 0 |
 <!-- /tableau -->

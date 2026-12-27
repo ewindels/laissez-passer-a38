@@ -1619,20 +1619,12 @@ Précisions méthodologiques : Le nombre de réunions de sections ne peut être 
 <!-- entete-page: 58 Conseil économique et social Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 <!-- tableau id=p058-t113 pages=58 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | - | 1 |  |  |  |
-| nombre | - | 3 |  |  |  |
-| nombre | - | 11 |  |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’auditions d’un membre du CES en commission | nombre | - | 1 |  |  |  |  |
+| Nombre d’auditions des membres du CES par un rapporteur de l’Assemblée Nationale ou du Sénat | nombre | - | 3 |  |  |  |  |
+| Nombre de parlementaires auditionnés en section au CES | nombre | - | 11 |  |  |  |  |
 <!-- /tableau -->
-
-2010 Cible
-
-Nombre d’auditions d’un membre du CES en commission
-
-Nombre d’auditions des membres du CES par un rapporteur de l’Assemblée Nationale ou du Sénat
-
-Nombre de parlementaires auditionnés en section au CES
 
 Précisions méthodologiques : Aucune prévision ne peut être établie, pour des données qui, sur les trois premiers sous-indicateurs, échappent totalement au CES. Sources des données : CES
 

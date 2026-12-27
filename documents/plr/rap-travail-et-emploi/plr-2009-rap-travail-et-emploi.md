@@ -983,39 +983,13 @@ La création opérationnelle de Pôle emploi par la loi du 13 février 2008 est 
 <!-- tableau id=p037-t482 pages=37 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 76,5 | 70,4 | 62 | - | 63,9* |
-| % | 67,1 | 61,6 | 52 | - | 54,8* |
-| % | 43,9 | 41,5 | 42 | - | 39,9* |
-| % | 28 | 27,9 | 28 | - | 26,7* |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’insertion dans l’emploi à l’issue d’un contrat aidé dans le secteur marchand | % | 76,5 | 70,4 | 62 | - | 63,9* | >62 |
+| Taux d’insertion dans l’emploi durable à l’issue d’un contrat aidé dans le secteur marchand | % | 67,1 | 61,6 | 52 | - | 54,8* | >52 |
+| Taux d’insertion dans l’emploi à l’issue d’un contrat aidé dans le secteur non marchand | % | 43,9 | 41,5 | 42 | - | 39,9* | >42 |
+| Taux d’insertion dans l’emploi durable à l’issue d’un contrat aidé dans le secteur non marchand | % | 28 | 27,9 | 28 | - | 26,7* | >28 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Taux d’insertion dans l’emploi à l’issue
-
->62
-
-d’un contrat aidé dans le secteur marchand
-
-Taux d’insertion dans l’emploi durable à
-
->52
-
-l’issue d’un contrat aidé dans le secteur marchand
-
-Taux d’insertion dans l’emploi à l’issue
-
->42
-
-d’un contrat aidé dans le secteur non marchand
-
-Taux d’insertion dans l’emploi durable à
-
->28
-
-l’issue d’un contrat aidé dans le secteur non marchand
 
 Commentaires techniques
 
@@ -1128,46 +1102,14 @@ Source des données : Agefiph (pour les Cap emploi) et Pôle emploi
 <!-- tableau id=p040-t591 pages=40 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 56,3 | 55,3 | 56 | 57 | 50 |
-| % | 20,1 | 17,3 | 20 | 20 | nd |
-| % | - | nd | 60 | 60 | nd* |
-| % | - | nd | 40 | 45 | 35** |
-| % | - | Sans objet | 55 |  | 51 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en CIVIS | % | 56,3 | 55,3 | 56 | 57 | 50 | 60 |
+| Jeunes résidant en ZUS dans le total des entrées en CIVIS | % | 20,1 | 17,3 | 20 | 20 | nd | 25 |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en EPIDe | % | - | nd | 60 | 60 | nd* | 70 |
+| Jeunes résidant en ZUS dans le total des entrées en EPIDe | % | - | nd | 40 | 45 | 35** | 50 |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en contrat d’autonomie | % | - | Sans objet | 55 |  | 51 | 60 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-60
-
-V sans diplôme) dans le total des entrées en CIVIS
-
-Jeunes résidant en ZUS dans le total des
-
-25
-
-entrées en CIVIS
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-70
-
-V sans diplôme) dans le total des entrées en EPIDe
-
-Jeunes résidant en ZUS dans le total des
-
-50
-
-entrées en EPIDe
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-60
-
-V sans diplôme) dans le total des entrées en contrat d’autonomie
 
 Commentaires techniques
 

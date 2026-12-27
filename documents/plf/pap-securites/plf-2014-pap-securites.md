@@ -2719,39 +2719,13 @@ Afin de réorienter à la hausse les taux d’élucidation, la gendarmerie natio
 <!-- tableau id=p083-t148 pages=83 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nb | 425 096 | 445 794 | SO | en hausse | en hausse |
-| % | \+7,3 | \+4,9 | SO | en hausse | en hausse |
-| nb | 13 536 | 9 855 | SO | en hausse | en hausse |
-| % | -8,2 | -27,2 | SO | en hausse | en hausse |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de personnes mises en cause (107 index) | nb | 425 096 | 445 794 | SO | en hausse | en hausse | en hausse |
+| Evolution du nombre de personnes mises en cause (107 index) | % | \+7,3 | \+4,9 | SO | en hausse | en hausse | en hausse |
+| Nombre de personnes mises en cause pour trafic ou revente de produits stupéfiants | nb | 13 536 | 9 855 | SO | en hausse | en hausse | en hausse |
+| Evolution du nombre de personnes mises en cause pour trafic ou revente de produits stupéfiants | % | -8,2 | -27,2 | SO | en hausse | en hausse | en hausse |
 <!-- /tableau -->
-
-2015 Cible
-
-Nombre de personnes mises en cause
-
-en hausse
-
-(107 index)
-
-Evolution du nombre de personnes mises
-
-en hausse
-
-en cause (107 index)
-
-Nombre de personnes mises en cause
-
-en hausse
-
-pour trafic ou revente de produits stupéfiants
-
-Evolution du nombre de personnes mises
-
-en hausse
-
-en cause pour trafic ou revente de produits stupéfiants
 
 Précisions méthodologiques
 
@@ -6053,25 +6027,11 @@ L’objectif n°6 reflète le dispositif de performance attaché à l’action 2
 <!-- tableau id=p166-t300 pages=166 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 93,0 | 94,0 | 97,0 | 98,0 | 98,0 |
-| % | 98,5 | 99,0 | 95,0 | 95,0 | 95,0 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Interventions sur objets suspects dans les délais des équipes prépositionnées (<15’) | % | 93,0 | 94,0 | 97,0 | 98,0 | 98,0 | 98,0 |
+| Interventions sur objets suspects dans les délais des équipes non prépositionnées (<3h) | % | 98,5 | 99,0 | 95,0 | 95,0 | 95,0 | 95,0 |
 <!-- /tableau -->
-
-2015 Cible
-
-Interventions sur objets suspects dans les
-
-98,0
-
-délais des équipes prépositionnées (<15’)
-
-Interventions sur objets suspects dans les
-
-95,0
-
-délais des équipes non prépositionnées (<3h)
 
 Précisions méthodologiques
 

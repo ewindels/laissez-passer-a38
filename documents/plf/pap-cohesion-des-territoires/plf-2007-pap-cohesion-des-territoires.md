@@ -528,35 +528,15 @@ La loi du 1er août 2003 d’orientation et de programmation pour la ville et la
 <!-- tableau id=p028-t629 pages=28 -->
 INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| points | 100 | 106,9 | - | 108,7 | - |
-| points | 0 | 2,1 | - | 0,4 | 0,4 |
-| points | 100 | 101,2 | - | 103,6 | - |
-| points | 0 | -3,7 | - | -4,8 | -4,8 |
-| points | 100 | 101,5 | - | 103,7 | - |
-| points | 0 | -3,4 | - | -4,6 | -4,6 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution du coût moyen du m² de logement social construit (indice base 100 en 2004) | points | 100 | 106,9 | - | 108,7 | - | sans objet |
+| Différence | points | 0 | 2,1 | - | 0,4 | 0,4 | < 0 |
+| Evolution du coût moyen du m² de logement social détruit (indice base 100 en 2004) | points | 100 | 101,2 | - | 103,6 | - | sans objet |
+| Différence | points | 0 | -3,7 | - | -4,8 | -4,8 | < 0 |
+| Evolution du coût moyen du m² de logement social réhabilité (indice base 100 en 2004) | points | 100 | 101,5 | - | 103,7 | - | sans objet |
+| Différence | points | 0 | -3,4 | - | -4,6 | -4,6 | < 0 |
 <!-- /tableau -->
-
-2013 Cible
-
-Evolution du coût moyen du m² de logement social construit (indice base 100 en 2004)
-
-sans objet
-
-Différence < 0
-
-Evolution du coût moyen du m² de logement social détruit (indice base 100 en 2004)
-
-sans objet
-
-Différence < 0
-
-Evolution du coût moyen du m² de logement social réhabilité (indice base 100 en 2004)
-
-sans objet
-
-Différence < 0
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 202 Rénovation urbaine 29 -->
@@ -1345,41 +1325,21 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- tableau id=p059-t434 pages=59 -->
 INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des ZUS
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | nd | - | 8,3 | - | - |
-| % | 6,2 | - | 5,8 | - | - |
-| % | 3,3 | - | 2,9 | - | - |
-| points | nd | - | 2,5 | 2,2 | 1,9 |
-| points | 3,0 | 2,7 | 2,9 | 2,4 | 2,5 |
-| % | nd | - | 60,4 | - | - |
-| % | 67,2 | - | 68,3 | - | - |
-| % | 77,1 | - | 80,9 | - | - |
-| points | nd | - | -7,9 | -6,0 | -5,4 |
-| points | -9,9 | -8,9 | -12,6 | -7,9 | -9 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | nd | - | 8,3 | - | - | sans objet |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 6,2 | - | 5,8 | - | - | sans objet |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 3,3 | - | 2,9 | - | - | sans objet |
+| écart (a)-(b) | points | nd | - | 2,5 | 2,2 | 1,9 | 1,2 |
+| écart (b-c) | points | 3,0 | 2,7 | 2,9 | 2,4 | 2,5 | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | nd | - | 60,4 | - | - | sans objet |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 67,2 | - | 68,3 | - | - | sans objet |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 77,1 | - | 80,9 | - | - | sans objet |
+| écart (a’)-(b’) | points | nd | - | -7,9 | -6,0 | -5,4 | -3,0 |
+| écart (b’’)-(c’’) | points | -9,9 | -8,9 | -12,6 | -7,9 | -9 | -5 |
 <!-- /tableau -->
 
-2009 Cible
-
-% d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a)
-
-sans objet
-
-% d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) sans objet
-
-% d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) sans objet écart (a)-(b) 1,2 écart (b-c) 1,5 taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’)
-
-sans objet
-
-taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’)
-
-sans objet
-
-taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’)
-
-sans objet
-
-écart (a’)-(b’) -3,0 écart (b’’)-(c’’) -5 Précisions méthodologiques : Sources des données :
+Précisions méthodologiques : Sources des données :
 
 - retards en 6ème : DEP – ministère de l’Éducation nationale ;
 

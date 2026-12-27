@@ -984,39 +984,13 @@ Les données sont tirées d'une enquête INSEE auprès des ménages, l'enquête 
 <!-- entete-page: 30 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 12,8 | 12,7 | 13,5 |  | 12,5 |
-| % | 3,1 | 2,9 | 3,5 |  | 3,1 |
-| % | 55,6 | 54,9 | 57 |  | 54,5 |
-| % | 68 | 68,8 | 68 |  | 66,1 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| dans les seuls IUT (bacheliers technologiques) | % | 12,8 | 12,7 | 13,5 |  | 12,5 | 15,6 |
+| dans les seuls IUT (bacheliers professionnels) | % | 3,1 | 2,9 | 3,5 |  | 3,1 | 6 |
+| dans les seuls STS (bacheliers technologiques) | % | 55,6 | 54,9 | 57 |  | 54,5 | 63,5 |
+| dans les seuls STS (bacheliers professionnels) | % | 68 | 68,8 | 68 |  | 66,1 | 72 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-dans les seuls IUT (bacheliers
-
-15,6
-
-technologiques)
-
-dans les seuls IUT (bacheliers
-
-6
-
-professionnels)
-
-dans les seuls STS (bacheliers
-
-63,5
-
-technologiques)
-
-dans les seuls STS (bacheliers
-
-72
-
-professionnels)
 
 Commentaires techniques
 
@@ -2133,25 +2107,11 @@ K€
 <!-- tableau id=p052-t160 pages=52 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| k€ | 158 061 | nd | 122 000 | 122 000 | nd |
-| % | 2,5 | nd | > 2,2 | > 2,2 | nd |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des ressources apportées par les contrats de recherche passés avec les entreprises | k€ | 158 061 | nd | 122 000 | 122 000 | nd | 125 000 |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme. | % | 2,5 | nd | > 2,2 | > 2,2 | nd | 2,5 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Montant des ressources apportées par les
-
-125 000
-
-contrats de recherche passés avec les entreprises
-
-Part des contrats de recherche passés
-
-2,5
-
-avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme.
 
 Commentaires techniques
 
@@ -12170,25 +12130,11 @@ La qualité de la science se manifeste notamment par sa capacité à produire de
 <!-- entete-page: PLR 2012 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 253 -->
 
 <!-- tableau id=p253-t113 pages=253 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 132,2 | 132,0 | 115,5 |  | 131,4 |
-| % | 12,7 | 13,6 | 12,2 |  | 12,3 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C | % | 132,2 | 132,0 | 115,5 |  | 131,4 | ≥ 110 |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D) | % | 12,7 | 13,6 | 12,2 |  | 12,3 | ≥ 12 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Rapport entre le financement sur projets et
-
-≥ 110
-
-le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C
-
-Rapport entre le financement sur projets et
-
-≥ 12
-
-le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D)
 
 Commentaires techniques
 
@@ -20144,74 +20090,18 @@ Sources des données : les programmes de recherche concernés relèvent du MEDDE
 <!-- tableau id=p467-t160 pages=467 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 18,26 | 19,03 | 18,83 | 18,36 | 16,79 |
-| % | 8,80 | 9,64 | 7,97 | 9,05 | 6,34 |
-| % | 49 | 53 | 49 | 49 | 50 |
-| % | 42 | 44 | 35 | 35 | 42 |
-| % | 18 | 19 | 17 | 17 | 17 |
-| % | 81 | 83 | 88 | 88 | 83 |
-| % | 42,1 | 54,4 | 53,6 | 53,1 | 49,6 |
-| % | 39 | 25,6 | 49 | 49 | 41 |
-| % | 9,2 | 8,9 | 9,4 | 9,6 | 7,9 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 18,26 | 19,03 | 18,83 | 18,36 | 16,79 | 20,40 |
+| Part des contrats des partenaires économiques dans les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 8,80 | 9,64 | 7,97 | 9,05 | 6,34 | 7,78 |
+| Taux de participation des industriels et des partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA). | % | 49 | 53 | 49 | 49 | 50 | 33 |
+| Taux de participation des industriels et des partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire (CEA) | % | 42 | 44 | 35 | 35 | 42 | 25 |
+| Taux de participation des industriels et des partenaires au financement des systèmes industriels nucléaires du futur (CEA) | % | 18 | 19 | 17 | 17 | 17 | 12 |
+| Taux de participation des industriels et des partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA) | % | 81 | 83 | 88 | 88 | 83 | 84 |
+| Taux de participation des industriels au financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP EN) | % | 42,1 | 54,4 | 53,6 | 53,1 | 49,6 | 54,3 |
+| Taux de participation des industriels au financement des recherches sur les nouvelles technologies de l’énergie (CEA) | % | 39 | 25,6 | 49 | 49 | 41 | 50 |
+| Taux de participation des industriels au financement des recherches sur les nouvelles technologies de l’énergie (IFP EN) | % | 9,2 | 8,9 | 9,4 | 9,6 | 7,9 | 9,8 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Part des contrats de recherche sur les
-
-20,40
-
-recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR)
-
-Part des contrats des partenaires
-
-7,78
-
-économiques dans les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR)
-
-Taux de participation des industriels et des
-
-33
-
-partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA).
-
-Taux de participation des industriels et des
-
-25
-
-partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire (CEA)
-
-Taux de participation des industriels et des
-
-12
-
-partenaires au financement des systèmes industriels nucléaires du futur (CEA)
-
-Taux de participation des industriels et des
-
-84
-
-partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA)
-
-Taux de participation des industriels au
-
-54,3
-
-financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP EN)
-
-Taux de participation des industriels au
-
-50
-
-financement des recherches sur les nouvelles technologies de l’énergie (CEA)
-
-Taux de participation des industriels au
-
-9,8
-
-financement des recherches sur les nouvelles technologies de l’énergie (IFP EN)
 
 Commentaires techniques
 

@@ -7693,33 +7693,15 @@ Les effectifs intégralement gérés inclus dans le plafond d’emplois sont con
 <!-- tableau id=p233-t658 pages=233 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| ETPT | 1086 | 900 | 10 532 | 904 | 903 |
-| m²/poste de travail | 18 | 17,8 |  | 14,9 | 16,38 |
-| €/m² | 22 | 36 | 20 | 31 | 31 |
-| Euros (CP)/m² * | 28 | ND | 0 | ND | ND |
-| › € | 3 217 933 |  |  |  |  |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio SUB / SHON | % |  |  |  |  |  |  |
+| Effectifs ETPT | ETPT | 1086 | 900 | 10 532 | 904 | 903 | 10 457 |
+| Ratio SUN / Poste de travail | m²/poste de travail | 18 | 17,8 |  | 14,9 | 16,38 | ND |
+| Ratio entretien courant / SUB | €/m² | 22 | 36 | 20 | 31 | 31 | 20 |
+| Ratio entretien lourd / SUB | Euros (CP)/m² * | 28 | ND | 0 | ND | ND | 0 |
+| Coût des travaux structurants | › € | 3 217 933 |  |  |  |  |  |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Ratio SUB / SHON
-
-Effectifs ETPT 10 457
-
-Ratio SUN / Poste de travail
-
-ND
-
-Ratio entretien courant / SUB 20
-
-Ratio entretien lourd / SUB
-
-0
-
-Coût des travaux structurants
 
 <!-- p. 234 -->
 <!-- entete-page: 234 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->

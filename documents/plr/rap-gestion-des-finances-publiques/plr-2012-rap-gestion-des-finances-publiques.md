@@ -767,39 +767,13 @@ La volonté de la DGFiP d’offrir à ses partenaires des services plus rapides 
 <!-- tableau id=p028-t460 pages=28 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 98,29 | 98,35 | >= 98 | >=98 | 98,42 |
-| % | 98,79 | 98,71 | 98,5 | - | 98,64 |
-| % | 95,60 | 95,57 | 95,75 | 95,5 | 95,75 |
-| % | 98,15 | 98,36 | >= 98 | >= 98 | 98,38 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’usagers particuliers respectant leurs obligations déclaratives | % | 98,29 | 98,35 | >= 98 | >=98 | 98,42 | >= 98 |
+| Taux de paiement des impôts des particuliers | % | 98,79 | 98,71 | 98,5 | - | 98,64 | >= 98,75 |
+| Taux d’usagers professionnels respectant leurs obligations déclaratives | % | 95,60 | 95,57 | 95,75 | 95,5 | 95,75 | 96 |
+| Taux de paiement des impôts des professionnels | % | 98,15 | 98,36 | >= 98 | >= 98 | 98,38 | >= 98 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Taux d’usagers particuliers respectant
-
->= 98
-
-leurs obligations déclaratives
-
-Taux de paiement des impôts des
-
->= 98,75
-
-particuliers
-
-Taux d’usagers professionnels respectant
-
-96
-
-leurs obligations déclaratives
-
-Taux de paiement des impôts des
-
->= 98
-
-professionnels
 
 Commentaires techniques
 

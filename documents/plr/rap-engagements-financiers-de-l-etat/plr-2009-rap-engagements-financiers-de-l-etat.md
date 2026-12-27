@@ -791,7 +791,7 @@ Afin de limiter au strict minimum l’impact de la trésorerie sur l’endetteme
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Incidents ou infractions au cahier interne de procédures | Nombre d’occurrence s | 0 | 0 | 0 | 0 | 0 | 0 |
+| Incidents ou infractions au cahier interne de procédures | Nombre d’occurrences | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 | 2 | 1 | 1 | 2 | 1 |
 | Notation externe du contrôle interne : Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 | Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |

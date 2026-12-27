@@ -1067,32 +1067,12 @@ La valeur de la prévision 2009 du PAP 2009 correspond à un ancien périmètre.
 <!-- tableau id=p045-t148 pages=45 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 107,06 | 100,10 | 100 | 100 | 100 |
-| % | 20,21 | 19,17 | < 15 | <15 | <15 |
-| % | 86,4 | 86,3 | 90 | 90 | 90 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût réel / coût prévisionnel des opérations terminées dans l’année | % | 107,06 | 100,10 | 100 | 100 | 100 | 100 |
+| Conséquences des modifications de programme des opérations de maîtrise d’ouvrage État | % | 20,21 | 19,17 | < 15 | <15 | <15 | < 15 |
+| Part des projets de restauration des MH programmés pour l’année n débutés l’année n | % | 86,4 | 86,3 | 90 | 90 | 90 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Coût réel / coût prévisionnel des
-
-100
-
-opérations terminées dans l’année
-
-Conséquences des modifications de
-
-< 15
-
-programme des opérations de maîtrise d’ouvrage État
-
-Part des projets de restauration des MH
-
-90
-
-programmés pour l’année n débutés l’année n
 
 Précisions méthodologiques
 
@@ -1204,39 +1184,13 @@ Sources de données : OPUS DRAC. Au 25/05/09 25 DRAC ont renseigné OPUS DRAC po
 <!-- tableau id=p049-t338 pages=49 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 48 | 38 | 36 | 35 | 34 |
-| % | 8 | 6 | 7 | 5 | 5 |
-| % | 13,71 | 13,8 | entre 28 et 30 | entre 18 et 20 | entre 18 et 20 |
-| % | 60,85 | 60,09 | entre 50 et 55 | 53 | 53 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de ressources propres des musées provenant des activités | % | 48 | 38 | 36 | 35 | 34 | 34 |
+| Taux de ressources propres des musées provenant du mécénat, de partenariats et de parrainages | % | 8 | 6 | 7 | 5 | 5 | 5 |
+| Taux de ressources propres de la cinémathèque française | % | 13,71 | 13,8 | entre 28 et 30 | entre 18 et 20 | entre 18 et 20 | entre 18 et 20 |
+| Taux de ressources propres du Centre des monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) | % | 60,85 | 60,09 | entre 50 et 55 | 53 | 53 | 55 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de ressources propres des musées
-
-34
-
-provenant des activités
-
-Taux de ressources propres des musées
-
-5
-
-provenant du mécénat, de partenariats et de parrainages
-
-Taux de ressources propres de la
-
-entre 18 et 20
-
-cinémathèque française
-
-Taux de ressources propres du Centre des
-
-55
-
-monuments nationaux (CMN), du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA)
 
 Précisions méthodologiques
 

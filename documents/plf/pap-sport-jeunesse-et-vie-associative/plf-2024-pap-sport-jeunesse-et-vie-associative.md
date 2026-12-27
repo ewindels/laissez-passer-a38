@@ -262,26 +262,12 @@ TAXES AFFECTÉES PLAFONNÉES
 <!-- tableau id=p011-t198 pages=11 -->
 (du point de vue du citoyen)
 
-| Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) |
-| --- | --- | --- | --- | --- | --- |
-| rang | 8 | 10 | Non déterminé | 5 | Non déterminé |
-| rang | 10 | 9 | Non déterminé | 5 | Non déterminé |
-| rang | 6 | 6 | 5 | 5 | 5 |
+|  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été | rang | 8 | 10 | Non déterminé | 5 | Non déterminé | 5 |
+| Apprécié à partir des résultats des médaillés aux Jeux Paralympiques : hiver + été | rang | 10 | 9 | Non déterminé | 5 | Non déterminé | 5 |
+| Apprécié à partir des résultats des médaillés dans les championnats du monde des sports olympiques | rang | 6 | 6 | 5 | 5 | 5 | 5 |
 <!-- /tableau -->
-
-2026 (Cible)
-
-Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été
-
-5
-
-Apprécié à partir des résultats des médaillés aux Jeux Paralympiques : hiver + été
-
-5
-
-Apprécié à partir des résultats des médaillés dans les championnats du monde des sports olympiques
-
-5
 
 ##### OBJECTIF 3 : Favoriser l'engagement et la mobilité de tous les jeunes (P163)
 
@@ -4495,21 +4481,11 @@ Tous les chantiers respectent les standards environnementaux les plus élevés, 
 <!-- tableau id=p136-t340 pages=136 -->
 (du point de vue du contribuable)
 
-| Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) |
-| --- | --- | --- | --- | --- | --- |
-| % | Sans objet | 100 | Sans objet | 100 | 100 |
-| Nb | Sans objet | 0 | Sans objet | 0 | 0 |
+|  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part d’ouvrages financés ou co-financés par le programme 350 n’ayant pas nécessité de financements additionnels de ce programme par rapport à la maquette avec coûts en euros constants (valeur 2016) par ouvrage présentée au CA de la SOLIDEO du 13 juillet 2021 | % | Sans objet | 100 | Sans objet | 100 | 100 | 100 |
+| Le cas échéant, parmi les ouvrages ayant nécessité un financement complémentaire du programme 350, nombre d’ouvrages avec un dépassement allant au-delà de 10 % du financement envisagé initialement pour ce qui concerne la contribution du programme 350 à cet ouvrage | Nb | Sans objet | 0 | Sans objet | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2026 (Cible)
-
-Part d’ouvrages financés ou co-financés par le programme 350 n’ayant pas nécessité de financements additionnels de ce programme par rapport à la maquette avec coûts en euros constants (valeur 2016) par ouvrage présentée au CA de la SOLIDEO du 13 juillet 2021
-
-100
-
-Le cas échéant, parmi les ouvrages ayant nécessité un financement complémentaire du programme 350, nombre d’ouvrages avec un dépassement allant au-delà de 10 % du financement envisagé initialement pour ce qui concerne la contribution du programme 350 à cet ouvrage
-
-0
 
 Précisions méthodologiques
 

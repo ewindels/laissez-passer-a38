@@ -3122,38 +3122,14 @@ Source des données : MIOMCT / DSIC / SDES / BCPG Mode de calcul : L’indisponi
 <!-- tableau id=p096-t660 pages=96 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 75% | 85% | 80% | 58% | 71% |
-| › % | 88% | 90% | 90% | 64% | 79% |
-| › % | 96% | 91% | 90% | 69% | 89% |
-| › % | 86% |  | - |  | 53% |
-| › nb | 11 483 * |  | - |  | 279 912 * |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations | % | 75% | 85% | 80% | 58% | 71% | 80% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du nombre d’opérations) | › % | 88% | 90% | 90% | 64% | 79% | 90% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du coût des opérations) | › % | 96% | 91% | 90% | 69% | 89% | 90% |
+| Ratio SUB / SHON | › % | 86% |  | - |  | 53% | 53% |
+| Effectif ETPT | › nb | 11 483 * |  | - |  | 279 912 * | 279 912 * |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de livraisons dans les délais prévus,
-
-80%
-
-en indiquant le nombre d’opérations
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du nombre d’opérations)
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du coût des opérations)
-
-Ratio SUB / SHON 53%
-
-Effectif ETPT 279 912 *
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 97 -->

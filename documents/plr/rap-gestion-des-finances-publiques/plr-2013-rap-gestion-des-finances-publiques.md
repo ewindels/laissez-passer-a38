@@ -720,28 +720,12 @@ Source des données : DGFiP Mode de calcul : L’indicateur est la moyenne arith
 <!-- tableau id=p029-t297 pages=29 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 84,92 | 89,42 | 86 | - | 93,17 |
-| Nombre | 12 150 000 | 12 820 000 | 13 000 000 | 13 600 000 | 13 660 000 |
-| % | 50,72 | 52,26 | 55 | 53,5 | 53,19 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des recettes de TVA, d’IS et de TS acquittées par des usagers professionnels ayant adhéré à une téléprocédure pour leur règlement | % | 84,92 | 89,42 | 86 | - | 93,17 | 88 |
+| Nombre de télédéclarations Télé IR | Nombre | 12 150 000 | 12 820 000 | 13 000 000 | 13 600 000 | 13 660 000 | 14 000 000 |
+| Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF) | % | 50,72 | 52,26 | 55 | 53,5 | 53,19 | 55,5 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Part des recettes de TVA, d’IS et de TS
-
-88
-
-acquittées par des usagers professionnels ayant adhéré à une téléprocédure pour leur règlement
-
-Nombre de télédéclarations Télé IR 14 000 000
-
-Taux de paiement dématérialisé des
-
-55,5
-
-impôts des particuliers (IR-TH-TF)
 
 Commentaires techniques
 

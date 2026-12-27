@@ -1193,32 +1193,12 @@ L’indicateur calcule le rapport entre le métrage linéaire des fonds classés
 
 indicateur de la mission
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre en millions | 36,37 | 37,36 | >37 | Modification du périmètre de l’indicateur dans le PAP 2011 | 36,94 |
-| % | 17,49 | 16,40 | >17 | >17 | 17,26 |
-| % | Ratio disponible non significatif | 7,21 | >11 | >8,5 | 8,62 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution de la fréquentation physique payante et gratuite des institutions patrimoniales et architecturales | Nombre en millions | 36,37 | 37,36 | >37 | Modification du périmètre de l’indicateur dans le PAP 2011 | 36,94 | >38 |
+| Part des moins de 18 ans dans la fréquentation totale des institutions patrimoniales et architecturales | % | 17,49 | 16,40 | >17 | >17 | 17,26 | >17 |
+| Part des 18-25 ans provenant de l’Union Européenne dans la fréquentation des collections permanentes des institutions patrimoniales et architecturales | % | Ratio disponible non significatif | 7,21 | >11 | >8,5 | 8,62 | >11 |
 <!-- /tableau -->
-
-2012 Cible PAP 2010
-
-Évolution de la fréquentation physique
-
->38
-
-payante et gratuite des institutions patrimoniales et architecturales
-
-Part des moins de 18 ans dans la
-
->17
-
-fréquentation totale des institutions patrimoniales et architecturales
-
-Part des 18-25 ans provenant de l’Union
-
->11
-
-Européenne dans la fréquentation des collections permanentes des institutions patrimoniales et architecturales
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->

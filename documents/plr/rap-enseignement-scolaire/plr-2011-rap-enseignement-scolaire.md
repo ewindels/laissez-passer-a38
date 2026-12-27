@@ -1005,20 +1005,12 @@ Les valeurs de l’indicateur 1.3 reflètent le niveau d’exigence du socle com
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 39 -->
 
 <!-- tableau id=p039-t113 pages=39 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 58,9 |  |  | 62,5 |
-| % |  | 63,6 |  |  | 67,2 |
-| % |  | 66,3 |  |  | 67,7 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques en RAR | % |  | 58,9 |  |  | 62,5 |  |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % |  | 63,6 |  |  | 67,2 |  |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques en RRS | % |  | 66,3 |  |  | 67,7 |  |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-\6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques en RAR
-
-\7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques en RRS
 
 Commentaires techniques
 
@@ -3291,30 +3283,14 @@ Enfin, l’indicateur 1.11 traduit l’amélioration continue de la fluidité de
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 97 -->
 
 <!-- tableau id=p097-t113 pages=97 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| écart |  |  | -6 | -6 |  |
-| % |  |  |  |  | 46,7 |
-| % |  |  |  |  |  |
-| % |  |  |  | - | 65,1 |
-| % |  |  |  | - |  |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 4. Écart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart |  |  | -6 | -6 |  | -2 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR (Réseaux ambition réussite) | % |  |  |  |  | 46,7 |  |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR | % |  |  |  |  |  |  |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % |  |  |  | - | 65,1 |  |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % |  |  |  | - |  |  |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-\4. Écart RRS - hors EP pour les principaux
-
--2
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves maîtrisant la langue française en RAR (Réseaux ambition réussite)
-
-\6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RAR
-
-\7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 Commentaires techniques
 
@@ -10658,55 +10634,21 @@ Compte tenu de la mise en place récente de cet indicateur et dans l’attente d
 <!-- tableau id=p279-t148 pages=279 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nb |  |  | 3 | 3 | 3 |
-| % | - |  | 0 | 0 | 66 |
-| % | - |  | 0 | 33 | 33 |
-| M€ | - |  | 0 | 40,0 | 39,8 |
-| Nb | - |  | 7 | 7 | 7 |
-| % | - |  | 29 | 29 | 71 |
-| % |  |  | 29 | 29 | 29 |
-| M€ | - |  | 13,7 | 17,8 | 16 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Projets informatiques : |  |  |  |  |  |  |  |
+| Nombre de projets (coût initial>10M€) | Nb |  |  | 3 | 3 | 3 | 3 |
+| Proportion des projets en retard (retard> 6 mois) | % | - |  | 0 | 0 | 66 | 0 |
+| Proportion de projets en dépassement (dépassement de coût>5%) | % | - |  | 0 | 33 | 33 | 0 |
+| Dépassement de coût cumulé | M€ | - |  | 0 | 40,0 | 39,8 | 0 |
+| Projets immobiliers : |  |  |  |  |  |  |  |
+| Nombre de projets structurants | Nb | - |  | 7 | 7 | 7 | 7 |
+| Proportion des projets en retard (retard>6 mois) | % | - |  | 29 | 29 | 71 | 29 |
+| Proportion de projets en dépassement (dépassement de coût>5%) | % |  |  | 29 | 29 | 29 | 29 |
+| Dépassement de coût cumulé | M€ | - |  | 13,7 | 17,8 | 16 | 13,7 |
 <!-- /tableau -->
 
-2013 Cible PAP 2011
-
-Projets informatiques :
-
-Nombre de projets (coût initial>10M€) 3
-
-Proportion des projets en retard (retard> 6
-
-0
-
-mois)
-
-Proportion de projets en dépassement
-
-0
-
-(dépassement de coût>5%)
-
-Dépassement de coût cumulé 0
-
-Projets immobiliers :
-
-Nombre de projets structurants 7
-
-Proportion des projets en retard (retard>6
-
-29
-
-mois)
-
-Proportion de projets en dépassement
-
-29
-
-(dépassement de coût>5%)
-
-Dépassement de coût cumulé 13,7 Commentaires techniques
+Commentaires techniques
 
 Sources : SG-Directions MOA/STSI, SG – SAAM
 

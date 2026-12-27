@@ -597,17 +597,11 @@ Choix de l’objectif : Le rapport de la commission « famille, vulnérabilité,
 <!-- tableau id=p030-t622 pages=30 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Différentiel entre le taux de sortie du RMI des allocataires en territoire expérimental et celui des allocataires hors territoire expérimental | % |  |  |  |  |  |  |
+| Différentiel entre le taux de sortie de l’API des allocataires en territoire expérimental et celui des allocataires de l’API hors territoire expérimental | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible
-
-Différentiel entre le taux de sortie du RMI des allocataires en territoire expérimental et celui des allocataires hors territoire expérimental
-
-Différentiel entre le taux de sortie de l’API des allocataires en territoire expérimental et celui des allocataires de l’API  hors territoire expérimental
 
 Précision méthodologique : Différentiel entre le taux de sortie (du dispositif RMI ou API suivant le sous-indicateur) mesuré par le nombre de bénéficiaires du RSA radiés par rapport au nombre total d’allocataires (du RMI ou de l’API) au début de l’expérimentation, par rapport au taux de sortie du dispositif en zone témoin.
 
@@ -2617,25 +2611,11 @@ Précisions méthodologiques Cet indicateur doit permettre de mesurer la part de
 <!-- tableau id=p101-t567 pages=101 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  | IM (indicateur modifié) | 5,4 |
-| % |  |  |  | Indicateur modifié (IM) | 63 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de conventions de mises à disposition rapporté au nombre de travailleurs handicapés | % |  |  |  | IM (indicateur modifié) | 5,4 | 5,7 |
+| Nombre de travailleurs mis à disposition ou sortis vers le milieu ordinaire rapporté au nombre de travailleurs handicapés entrés dans l’année | % |  |  |  | Indicateur modifié (IM) | 63 | 67 |
 <!-- /tableau -->
-
-2011 Cible
-
-Nombre de conventions de mises à
-
-5,7
-
-disposition rapporté au nombre de travailleurs handicapés
-
-Nombre de travailleurs mis à disposition ou
-
-67
-
-sortis vers le milieu ordinaire rapporté au nombre de travailleurs handicapés entrés dans l’année
 
 Commentaire technique : L’indicateur utilisé en 2008 était statique et ne permettait de mesurer finement l’insertion des travailleurs handicapés selon la proportion de sorties des ESAT vers les entreprises adaptées ou le milieu ordinaire. Il a été modifié au profit de deux indicateurs distinct dont le premier vise à mesurer la part des conventions de mise à disposition par rapport à l’ensemble des travailleurs handicapées et le second la part des travailleurs handicapés par rapport aux entrées de travailleurs en ESAT. Précisions méthodologiques : Ces indicateurs doivent permettre de mesurer la part des travailleurs handicapés des ESAT mis à disposition dans le milieu ordinaire ou les entreprises adaptées, sur la base d’une convention de soutien en application du dispositif mis en place par la loi du 11 février 2005. Mode calcul : Nombre de convention de mise à disposition /Nombre de travailleurs handicapés. Nombre de travailleurs handicapés d’ESAT mis à disposition ou sortis vers le milieu ordinaire /Nombre de travailleurs handicapés entrés dans l’année en ESAT. Source des données : statistiques/ enquêtes DGAS.
 

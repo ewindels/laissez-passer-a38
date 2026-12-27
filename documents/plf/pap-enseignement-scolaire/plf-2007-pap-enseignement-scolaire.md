@@ -1041,25 +1041,17 @@ d : entrants en 6ème, venant d'une école publique hors réseau ambition réuss
 <!-- tableau id=p038-t185 pages=38 -->
 INDICATEUR 2.3 : Ecart des taux d’encadrement (nombre d’élèves par classe) entre ZEP-REP et hors ZEP-REP, et entre réseaux "Ambition Réussite" et hors réseaux "Ambition Réussite"
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| point |  |  |  |  |  |
-| E/C |  |  |  |  |  |
-| E/C |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| - Ecart des taux d’encadrement en ZEP-REP et hors ZEP-REP | point |  |  |  |  |  |  |
+| - (pour information : taux d’encadrement en REP) | E/C |  |  |  |  |  |  |
+| - (pour information : taux d’encadrement hors REP) | E/C |  |  |  |  |  |  |
+| Ecart des taux d’encadrement en réseaux AR / en ZEP-REP hors AR | % |  |  |  |  |  |  |
+| taux d’encadrement en réseaux AR | % |  |  |  |  |  |  |
+| taux d’encadrement hors réseaux AR | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Cible
-
-- Ecart des taux d’encadrement en ZEP-REP et hors ZEP-REP
-
-- (pour information : taux d’encadrement en REP)
-
-- (pour information : taux d’encadrement hors REP)
-
-Ecart des taux d’encadrement en réseaux AR / en ZEP-REP hors AR taux d’encadrement en réseaux AR taux d’encadrement hors réseaux AR Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Source : MENESR-DGESCO - Champ : public, France métropolitaine + DOM - Mode de calcul : Cet indicateur est en cours de développement : il devrait être disponible en 2008 pour le PLF 2009. Il vise à rendre compte de l’effort de compensation fait en direction des élèves des écoles des réseaux « ambition réussite », d’une part, et des ZEP et REP, d’autre part, afin que ceux-ci bénéficient de conditions d’enseignement améliorées, est actuellement indisponible du fait de l'absence jusqu'à présent de système d’information du premier degré.
 
@@ -3149,16 +3141,12 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 <!-- tableau id=p100-t710 pages=100 -->
 INDICATEUR 2.1 : Ecarts ZEP-REP/hors ZEP-REP et réseaux "Ambition Réussite" et hors réseaux "Ambition Réussite" des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Point |  |  |  |  |  |
-| Point |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| écart ZEP-REP/hors ZEP-REP en français | Point |  |  |  |  |  |  |
+| écart ZEP-REP/hors ZEP-REP en mathématiques | Point |  |  |  |  |  |  |
+| écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en français | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible
-
-écart ZEP-REP/hors ZEP-REP en français écart ZEP-REP/hors ZEP-REP en mathématiques écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en français
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 101 -->
@@ -8275,83 +8263,35 @@ Précisions méthodologiques :
 <!-- tableau id=p254-t375 pages=254 -->
 INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro |  |  |  | - | - |
-| euro | 1,38 |  |  |  | (*) |
-| euro | 2,71 |  |  | 2,6 | (*) |
-| euro | 3,55 |  |  |  | (*) |
-| euro |  |  |  | - | - |
-| euro | 21,3 |  |  | 20,9 | 20,7 |
-| euro | 30,04 |  |  | 29,2 | 28,5 |
-| euro | 42,75 |  |  | 37,8 | 35,3 |
-| euro |  |  |  | - | - |
-| euro | 48,88 |  |  | 47,9 | 47,4 |
-| euro | 60,81 |  |  | 58,4 | 57,2 |
-| euro | 74,13 |  |  | 69,2 | 66,7 |
-| euro |  |  |  | - | - |
-| euro | 108,5 |  |  | 106,3 | 105,2 |
-| euro | 133,6 |  |  | 126,9 | 123,6 |
-| euro | 159,7 |  |  | 150,0 | 145,1 |
-| euro |  |  |  | - | - |
-| euro | 115,4 |  |  | 114,2 | 113,6 |
-| euro | 155,1 |  |  | 152,0 | 150,4 |
-| euro | 219,2 |  |  | 202,9 | 194,8 |
-| euro |  |  |  | - | - |
-| euro | 139,68 |  |  | 136,9 | 135,5 |
-| euro | 201,50 |  |  | 191,43 | 186,4 |
-| euro | 288,89 |  |  | 274,4 | 259,9 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brevet | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 1,38 |  |  |  | (*) | (*) |
+| Coût moyen | euro | 2,71 |  |  | 2,6 | (*) | (*) |
+| Coût moyen maximum | euro | 3,55 |  |  |  | (*) | (*) |
+| CAP/BEP | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 21,3 |  |  | 20,9 | 20,7 | 20,1 |
+| Côut moyen | euro | 30,04 |  |  | 29,2 | 28,5 | 25,5 |
+| Coût moyen maximum | euro | 42,75 |  |  | 37,8 | 35,3 | 27,9 |
+| BAC | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 48,88 |  |  | 47,9 | 47,4 | 45,9 |
+| Coût moyen | euro | 60,81 |  |  | 58,4 | 57,2 | 54,1 |
+| Coût moyen maximum | euro | 74,13 |  |  | 69,2 | 66,7 | 59,3 |
+| BTS | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 108,5 |  |  | 106,3 | 105,2 | 102,0 |
+| Coût moyen | euro | 133,6 |  |  | 126,9 | 123,6 | 113,6 |
+| Coût moyen maximum | euro | 159,7 |  |  | 150,0 | 145,1 | 130,6 |
+| Concours des professeurs des écoles | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 115,4 |  |  | 114,2 | 113,6 | 111,9 |
+| Coût moyen | euro | 155,1 |  |  | 152,0 | 150,4 | 145,8 |
+| Coût moyen maximum | euro | 219,2 |  |  | 202,9 | 194,8 | 170,5 |
+| Concours des personnels du second degré | euro |  |  |  | - | - | - |
+| Coût moyen minimum | euro | 139,68 |  |  | 136,9 | 135,5 | 131,3 |
+| Coût moyen | euro | 201,50 |  |  | 191,43 | 186,4 | 171,3 |
+| Coût moyen maximum | euro | 288,89 |  |  | 274,4 | 259,9 | 203,1 |
 <!-- /tableau -->
 
-2010 Cible
-
-Brevet -
-
-Coût moyen minimum (*)
-
-Coût moyen (*)
-
-Coût moyen maximum (*)
-
-CAP/BEP -
-
-Coût moyen minimum 20,1
-
-Côut moyen 25,5
-
-Coût moyen maximum 27,9
-
-BAC -
-
-Coût moyen minimum 45,9
-
-Coût moyen 54,1
-
-Coût moyen maximum 59,3
-
-BTS -
-
-Coût moyen minimum 102,0
-
-Coût moyen 113,6
-
-Coût moyen maximum 130,6
-
-Concours des professeurs des écoles -
-
-Coût moyen minimum 111,9
-
-Coût moyen 145,8
-
-Coût moyen maximum 170,5
-
-Concours des personnels du second degré -
-
-Coût moyen minimum 131,3
-
-Coût moyen 171,3
-
-Coût moyen maximum 203,1 Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : DGESCO/SG/DAF.
 
@@ -8477,109 +8417,45 @@ Précisions méthodologiques :
 <!-- tableau id=p257-t393 pages=257 -->
 INDICATEUR 2.5 : Part des surnombres disciplinaires
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre et | 3806,86 | <4000 | 3418 | <3500 | <3000 |
-| % nombre et | 0,99 | <1,05 | 0,89 | <0,91 | <0,78 |
-| + | 581,12 |  | 565,97 | - | - |
-| % nombre et % | 1,44 |  | 1,40 |  |  |
-| + | 159,76 |  | 34,69 | - | - |
-| + | 0,55 |  | 0,12 |  |  |
-| nombre et % | 377,48 |  | 309,13 | - | - |
-|  | 5,06 |  | 4,20 |  |  |
-| nombre et | 134,32 |  | 46,02 | - | - |
-| % nombre et | 1,15 |  | 0,39 |  |  |
-| + | 157,66 |  | 115,31 | - | - |
-| % nombre et | 4,20 |  | 3,04 |  |  |
-| + | 89,09 |  | 64,05 | - | - |
-| % nombre et | 3,93 |  | 2,86 |  |  |
-| + | 147,87 |  | 179,65 | - | - |
-| % nombre et % | 2,29 |  | 2,76 |  |  |
-| + | 227,87 |  | 182,88 | - | - |
-| + | 15,98 |  | 13,06 |  |  |
-| nombtre et | 96,12 |  | 64,04 | - | - |
-| % nombre et | 4,44 |  | 2,92 |  |  |
-| + | 516,12 |  | 502,60 | - | - |
-| % nombre et | 1,75 |  | 1,70 |  |  |
-| + | 603,09 |  | 712,88 | - | - |
-| % | 0,38 |  | 0,46 |  |  |
-|  |  |  |  | - | - |
-| nombre et % | 225,25 |  | 110,91 | - | - |
-| + | 5,17 |  | 2,50 |  |  |
-| nombre et % | 86,67 |  | 71,23 | - | - |
-| + | 2,20 |  | 1,80 |  |  |
-| nombre et % | 284,26 |  | 318,64 | - | - |
-| + | 0,49 |  | 0,55 |  |  |
-|  |  |  |  | - | - |
-| nombre et % | 23,58 |  | 30,87 | - | - |
-| + | 0,12 |  | 0,16 |  |  |
-| nombre et | 94,58 |  | 109,92 | - | - |
-| % | 0,85 |  | 0,97 |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble | nombre et | 3806,86 | <4000 | 3418 | <3500 | <3000 | <2500 |
+| + | % | 0,99 | <1,05 | 0,89 | <0,91 | <0,78 | <0,65 |
+| Lettres | nombre et | 581,12 |  | 565,97 | - | - | - |
+| + | % | 1,44 |  | 1,40 |  |  |  |
+| Anglais | nombre et | 159,76 |  | 34,69 | - | - | - |
+| + | % | 0,55 |  | 0,12 |  |  |  |
+| Allemand | nombre et | 377,48 |  | 309,13 | - | - | - |
+| + | % | 5,06 |  | 4,20 |  |  |  |
+| Espagnol | nombre et | 134,32 |  | 46,02 | - | - | - |
+| + | % | 1,15 |  | 0,39 |  |  |  |
+| Philosophie | nombre et | 157,66 |  | 115,31 | - | - | - |
+| + | % | 4,20 |  | 3,04 |  |  |  |
+| Physique et électricité appliquée | nombre et | 89,09 |  | 64,05 | - | - | - |
+| + | % | 3,93 |  | 2,86 |  |  |  |
+| Génie mécanique | nombre et | 147,87 |  | 179,65 | - | - | - |
+| + | % | 2,29 |  | 2,76 |  |  |  |
+| Génie électrique | nombre et | 227,87 |  | 182,88 | - | - | - |
+| + | % | 15,98 |  | 13,06 |  |  |  |
+| Electrotechnique | nombtre et | 96,12 |  | 64,04 | - | - | - |
+| + | % | 4,44 |  | 2,92 |  |  |  |
+| Education physique et sportive | nombre et | 516,12 |  | 502,60 | - | - | - |
+| + | % | 1,75 |  | 1,70 |  |  |  |
+| Autre enseignement général et technique | nombre et | 603,09 |  | 712,88 | - | - | - |
+| + | % | 0,38 |  | 0,46 |  |  |  |
+| Enseignement professionnel |  |  |  |  | - | - | - |
+| Lettres anglais | nombre et | 225,25 |  | 110,91 | - | - | - |
+| + | % | 5,17 |  | 2,50 |  |  |  |
+| Génie électrique | nombre et | 86,67 |  | 71,23 | - | - | - |
+| + | % | 2,20 |  | 1,80 |  |  |  |
+| Autre enseignement professionnel | nombre et | 284,26 |  | 318,64 | - | - | - |
+| + | % | 0,49 |  | 0,55 |  |  |  |
+| Autres disciplines "Education" |  |  |  |  | - | - | - |
+| Professeurs d’enseignement général de collège | nombre et | 23,58 |  | 30,87 | - | - | - |
+| + | % | 0,12 |  | 0,16 |  |  |  |
+| Conseillers principaux d’éducation | nombre et | 94,58 |  | 109,92 | - | - | - |
+| + | % | 0,85 |  | 0,97 |  |  |  |
 <!-- /tableau -->
-
-2008 Cible
-
-Ensemble
-
-<2500
-
-<0,65
-
-Lettres
-
--
-
-Anglais -
-
-Allemand -
-
-Espagnol
-
--
-
-Philosophie
-
--
-
-Physique et électricité appliquée
-
--
-
-Génie mécanique
-
--
-
-Génie électrique -
-
-Electrotechnique
-
--
-
-Education physique et sportive
-
--
-
-Autre enseignement général et technique
-
--
-
-Enseignement professionnel -
-
-Lettres anglais -
-
-Génie électrique -
-
-Autre enseignement professionnel -
-
-Autres disciplines "Education" -
-
-Professeurs d’enseignement général de collège
-
--
-
-Conseillers principaux d’éducation
-
--
 
 <!-- p. 258 -->
 <!-- entete-page: 258 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->

@@ -3106,35 +3106,15 @@ Les résultats enregistrés par la gendarmerie traduisent l’engagement des uni
 <!-- tableau id=p093-t574 pages=93 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -10,6 | -4,9 | entre -1 et -3 | -5 | -10,1 |
-| Nombre | 24 228 | 23 031 | entre 23 507 et 23 032 | 21 879 | 20 705 |
-| % | -11 | -3 | entre -2 et -5 | -7 | -7,3 |
-| Nombre | 3 650 | 3 539 | entre 3 506 et 3 399 | 3 291 | 3 281 |
-| % | -9,8 | -4,9 | entre -1 et -3 | -6 | -10,7 |
-| Nombre | 33 110 | 31 501 | entre 32 124 et 31 475 | 29 611 | 28 123 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre d’accidents | % | -10,6 | -4,9 | entre -1 et -3 | -5 | -10,1 | en baisse |
+| Nombre d’accidents | Nombre | 24 228 | 23 031 | entre 23 507 et 23 032 | 21 879 | 20 705 | en baisse |
+| Évolution du nombre de tués | % | -11 | -3 | entre -2 et -5 | -7 | -7,3 | en baisse |
+| Nombre de tués | Nombre | 3 650 | 3 539 | entre 3 506 et 3 399 | 3 291 | 3 281 | en baisse |
+| Évolution du nombre de blessés | % | -9,8 | -4,9 | entre -1 et -3 | -6 | -10,7 | en baisse |
+| Nombre de blessés | Nombre | 33 110 | 31 501 | entre 32 124 et 31 475 | 29 611 | 28 123 | en baisse |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Évolution du nombre d’accidents en baisse
-
-Nombre d’accidents
-
-en baisse
-
-Évolution du nombre de tués en baisse
-
-Nombre de tués
-
-en baisse
-
-Évolution du nombre de blessés en baisse
-
-Nombre de blessés
-
-en baisse
 
 Commentaires techniques
 

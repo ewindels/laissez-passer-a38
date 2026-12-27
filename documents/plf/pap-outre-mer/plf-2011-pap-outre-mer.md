@@ -2086,63 +2086,19 @@ L’objectif 2 « Accompagner les collectivités d’outre-mer dans leur action 
 <!-- tableau id=p076-t346 pages=76 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre décimal | - 3,4 | -4,8 | 2 | -6,7 | -4 |
-| Nombre décimal | 2,4 | 3 | 0 | 0 | 0 |
-| Nombre décimal | 10,8 | 22,9 | 5 | 23 | 15 |
-| Nombre décimal | - 11,5 | -14 | 0 | -5 | -2 |
-| Nombre décimal | 33,3 | 29,1 | 10 | 22 | 15 |
-| Nombre décimal | - 9,7 | -1,9 | 4 | 2 | 0 |
-| Nombre décimal | 0,4 | -0.4 | 0 | 0 | 0 |
-| Nombre décimal | 11,6 | 3,4 | 5 | 1 | 0 |
-| Nombre décimal | _ | _ |  | _ | 0 |
-| Nombre décimal | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | Nombre décimal | - 3,4 | -4,8 | 2 | -6,7 | -4 | 0 |
+| Martinique | Nombre décimal | 2,4 | 3 | 0 | 0 | 0 | 0 |
+| Guyane | Nombre décimal | 10,8 | 22,9 | 5 | 23 | 15 | 0 |
+| Réunion | Nombre décimal | - 11,5 | -14 | 0 | -5 | -2 | 0 |
+| Saint-Pierre-et-Miquelon | Nombre décimal | 33,3 | 29,1 | 10 | 22 | 15 | 0 |
+| Mayotte | Nombre décimal | - 9,7 | -1,9 | 4 | 2 | 0 | 0 |
+| Nouvelle-Calédonie | Nombre décimal | 0,4 | -0.4 | 0 | 0 | 0 | 0 |
+| Polynésie française - Contrat de projets | Nombre décimal | 11,6 | 3,4 | 5 | 1 | 0 | 0 |
+| Polynésie française - Subvention aux investissements prioritaires | Nombre décimal | _ | _ |  | _ | 0 | 0 |
+| Iles Wallis et Futuna | Nombre décimal | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2013 Cible
-
-Guadeloupe
-
-0
-
-Martinique
-
-0
-
-Guyane
-
-0
-
-Réunion
-
-0
-
-Saint-Pierre-et-Miquelon
-
-0
-
-Mayotte
-
-0
-
-Nouvelle-Calédonie
-
-0
-
-Polynésie française - Contrat de projets
-
-0
-
-Polynésie française - Subvention aux
-
-0
-
-investissements prioritaires
-
-Iles Wallis et Futuna
-
-0
 
 Précisions méthodologiques
 
@@ -2205,91 +2161,21 @@ Les prévisions 2011 inscrites au PAP 2010, ainsi que les cibles fixées pour l�
 <!-- tableau id=p078-t246 pages=78 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 997,2 | 1092 | 923,9 | 996,5 | 710 |
-| € | 1123,1 | 1060,3 | 1104,9 | 967,5 | 689 |
-| € | 1591,5 | 1700,6 | 1468,5 | 1551,8 | 1105 |
-| € | 1168,1 | 1199,9 | 1091,7 | 1094,9 | 780 |
-| € | 189,3 | 187,2 | 215,3 | 197,5 | 228 |
-| € | 678,2 | 615,9 | 578,4 | 537,3 | 302 |
-| € | 624,9 | 494,2 | 626,5 | 481 | 442 |
-| € | 354,5 | 306 | 361,2 | 298,9 | 278 |
-| € | 683,2 | 625,4 | 636,8 | 625,4 | 626 |
-| € | 797 | 754,5 | 742,7 | 754,5 | 755 |
-| € | 1668,5 | 1742,5 | 1477,2 | 1742,5 | 1743 |
-| € | 815,3 | 750,5 | 736 | 750,5 | 751 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeport-mobilité études - Zone Atlantique | € | 997,2 | 1092 | 923,9 | 996,5 | 710 | 710 |
+| Passeport-mobilité études - Zone Océan Indien | € | 1123,1 | 1060,3 | 1104,9 | 967,5 | 689 | 689 |
+| Passeport-mobilité études - Zone Pacifique | € | 1591,5 | 1700,6 | 1468,5 | 1551,8 | 1105 | 1105 |
+| Passeport-mobilité études - Total outre-mer | € | 1168,1 | 1199,9 | 1091,7 | 1094,9 | 780 | 780 |
+| Aide à la continuité territoriale - Zone Atlantique | € | 189,3 | 187,2 | 215,3 | 197,5 | 228 | 228 |
+| Aide à la continuité territoriale - Zone Océan Indien | € | 678,2 | 615,9 | 578,4 | 537,3 | 302 | 302 |
+| Aide à la continuité territoriale - Zone Pacifique | € | 624,9 | 494,2 | 626,5 | 481 | 442 | 442 |
+| Aide à la continuité territoriale - Total outre-mer | € | 354,5 | 306 | 361,2 | 298,9 | 278 | 278 |
+| Passeport-mobilité formation professionnelle - Zone Atlantique | € | 683,2 | 625,4 | 636,8 | 625,4 | 626 | 626 |
+| Passeport-mobilité formation professionnelle - Zone Océan Indien | € | 797 | 754,5 | 742,7 | 754,5 | 755 | 755 |
+| Passeport-mobilité formation professionnelle - Zone Pacifique | € | 1668,5 | 1742,5 | 1477,2 | 1742,5 | 1743 | 1743 |
+| Passeport-mobilité formation professionnelle - Total outre-mer | € | 815,3 | 750,5 | 736 | 750,5 | 751 | 751 |
 <!-- /tableau -->
-
-2013 Cible
-
-Passeport-mobilité études - Zone
-
-710
-
-Atlantique
-
-Passeport-mobilité études - Zone Océan
-
-689
-
-Indien
-
-Passeport-mobilité études - Zone Pacifique 1105
-
-Passeport-mobilité études - Total outre-
-
-780
-
-mer
-
-Aide à la continuité territoriale - Zone
-
-228
-
-Atlantique
-
-Aide à la continuité territoriale - Zone
-
-302
-
-Océan Indien
-
-Aide à la continuité territoriale - Zone
-
-442
-
-Pacifique
-
-Aide à la continuité territoriale - Total outre-
-
-278
-
-mer
-
-Passeport-mobilité formation
-
-626
-
-professionnelle - Zone Atlantique
-
-Passeport-mobilité formation
-
-755
-
-professionnelle - Zone Océan Indien
-
-Passeport-mobilité formation
-
-1743
-
-professionnelle - Zone Pacifique
-
-Passeport-mobilité formation
-
-751
-
-professionnelle - Total outre-mer
 
 Précisions méthodologiques
 

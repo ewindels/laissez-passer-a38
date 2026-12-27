@@ -927,17 +927,11 @@ La perte mensuelle moyenne de pension est de l’ordre de 121 € pour les retra
 <!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p032-t113 pages=32 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,03 | 0,54 | 0,8 | 0,6 | 0,67 |
-| % | 0,34 | 0,32 | 0,3 | 0,1 | 0,23 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution hors effet de revalorisation | % | 0,03 | 0,54 | 0,8 | 0,6 | 0,67 |  |
+| Dépenses de pensions civiles et militaires et allocations temporaires d’invalidité : écart entre la prévision et l’exécution hors effets de revalorisation et des changements de comportements de départ | % | 0,34 | 0,32 | 0,3 | 0,1 | 0,23 |  |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution hors effet de revalorisation
-
-Dépenses de pensions civiles et militaires et allocations temporaires d’invalidité : écart entre la prévision et l’exécution hors effets de revalorisation et des changements de comportements de départ
 
 Commentaires techniques
 

@@ -1785,24 +1785,12 @@ Source des données : DIV-ACSE L’indicateur est calculé en rapportant le nomb
 <!-- tableau id=p059-t166 pages=59 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 12 | 34 | 12 | 25 | 11 |
-| % | n.d | 96 |  | 95 | n.d |
-| % | n.d | 24 |  | 16 | 41 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution de la diffusion par la DIV d’informations par NTIC | % | 12 | 34 | 12 | 25 | 11 | 12 |
+| Indice de satisfaction des utilisateurs des informations diffusées par les NTIC de la DIV | % | n.d | 96 |  | 95 | n.d |  |
+| Evolution de la fréquentation des centres de ressources régionaux | % | n.d | 24 |  | 16 | 41 |  |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Evolution de la diffusion par la DIV
-
-12
-
-d’informations par NTIC
-
-Indice de satisfaction des utilisateurs des informations diffusées par les NTIC de la DIV
-
-Evolution de la fréquentation des centres de ressources régionaux
 
 Commentaires techniques
 

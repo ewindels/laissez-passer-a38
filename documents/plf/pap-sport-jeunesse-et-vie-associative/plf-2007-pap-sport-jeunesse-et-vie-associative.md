@@ -1801,23 +1801,13 @@ Précisions méthodologiques : Cet indicateur sera renseigné dans le PLF 2008.
 <!-- tableau id=p073-t573 pages=73 -->
 INDICATEUR 1.2 : Qualité de service rendu par le réseau d’information jeunesse
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion des usagers du réseau d’information jeunesse satisfaits des informations délivrées (accueil ou information dématérialisée) | % |  |  |  |  |  |  |
+| Proportion des jeunes accueillis dans le réseau d’information jeunesse orientés vers une structure du même type hors MJSVA | % |  |  |  |  |  |  |
+| Proportion des jeunes accueillis dans le réseau information jeunesse s’étant déjà adressé à une structure de même type hors MJSVA | % |  |  |  |  |  |  |
+| Nombre de connexions internet unique sur les sites du réseau d’information jeunesse/nombre de jeunes accueillis physiquement dans le réseau | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2008 Cible
-
-Proportion des usagers du réseau d’information jeunesse satisfaits des informations délivrées (accueil ou information dématérialisée)
-
-Proportion des jeunes accueillis dans le réseau d’information jeunesse orientés vers une structure du même type hors MJSVA
-
-Proportion des jeunes accueillis dans le réseau information jeunesse s’étant déjà adressé à une structure de même type hors MJSVA
-
-Nombre de connexions internet unique sur les sites du réseau d’information jeunesse/nombre de jeunes accueillis physiquement dans le réseau
 
 Précisions méthodologiques L’Indicateur étant en cours de construction, il sera renseigné en 2008.
 

@@ -3548,44 +3548,20 @@ Les valeurs indiquées dans ce tableau correspondent au pourcentage d’allocata
 <!-- tableau id=p121-t138 pages=121 -->
 A partir du PAP 2007, l’indicateur précise les différents devenirs, de manière à distinguer le maintien en API des sorties vers le  RMI et des sorties des minima sociaux. (voir tableau ci-dessous).
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 24 | 23,8 | 23,5 | 22 ,6 | * |
-| % | 47 | 47,9 | 47 | 47 | * |
-| % | 1 | 1,0 | 1 | 1 | * |
-| % | 28 | 27,3 | 28,5 | 28,8 | * |
-| % | 44 | 46,5 | 43,6 | 43,2 | * |
-| % | 8 | 4,5 | 8 | 8 | * |
-| % | 3 | 3,0 | 3 | 3 | * |
-| % | 45 | 46,0 | 45,4 | 45,8 | * |
-| % | 18 | 18,4 | 17,8 | 17,4 | * |
-| % | 57 | 58,3 | 57 | 57 | * |
-| % | 1 | 1,0 | 1 | 1 | * |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur n°2.2.a : Pourcentage de sortie vers le RMI | % | 24 | 23,8 | 23,5 | 22 ,6 | * |  |
+| Indicateur n°2.2.b : Pourcentage toujours à l’API | % | 47 | 47,9 | 47 | 47 | * |  |
+| Indicateur n°2.2.c : Pourcentage de sortie vers les autres minima sociaux | % | 1 | 1,0 | 1 | 1 | * |  |
+| Indicateur n°2.2.d : Pourcentage de sortie des minima sociaux | % | 28 | 27,3 | 28,5 | 28,8 | * |  |
+| Indicateur n°2.2.e : API courte : Pourcentage de sortie vers le RMI | % | 44 | 46,5 | 43,6 | 43,2 | * |  |
+| Indicateur n°2.2.f : API courte : Pourcentage toujours à l’API | % | 8 | 4,5 | 8 | 8 | * |  |
+| Indicateur n°2.2.g : API courte : Pourcentage de sortie vers les autres minima sociaux | % | 3 | 3,0 | 3 | 3 | * |  |
+| Indicateur n°2.2.h : API courte : Pourcentage de sortie des minima sociaux | % | 45 | 46,0 | 45,4 | 45,8 | * |  |
+| Indicateur n°2.2.i : API longue : Pourcentage de sortie vers le RMI | % | 18 | 18,4 | 17,8 | 17,4 | * |  |
+| Indicateur n°2.2.j : API longue : Pourcentage toujours à l’API | % | 57 | 58,3 | 57 | 57 | * |  |
+| Indicateur n°2.2.k : API longue : Pourcentage de sortie vers les autres minima sociaux | % | 1 | 1,0 | 1 | 1 | * |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Indicateur n°2.2.a : Pourcentage de sortie vers le RMI
-
-Indicateur n°2.2.b : Pourcentage toujours à l’API
-
-Indicateur n°2.2.c : Pourcentage de sortie vers les autres minima sociaux
-
-Indicateur n°2.2.d : Pourcentage de sortie des minima sociaux
-
-Indicateur n°2.2.e : API courte : Pourcentage de sortie vers le RMI
-
-Indicateur n°2.2.f : API courte : Pourcentage toujours à l’API
-
-Indicateur n°2.2.g : API courte : Pourcentage de sortie vers les autres minima sociaux
-
-Indicateur n°2.2.h : API courte : Pourcentage de sortie des minima sociaux
-
-Indicateur n°2.2.i : API longue : Pourcentage de sortie vers le RMI
-
-Indicateur n°2.2.j : API longue : Pourcentage toujours à l’API
-
-Indicateur n°2.2.k : API longue : Pourcentage de sortie vers les autres minima sociaux
 
 (*) Attente chiffres CNAF (fin avril 2007) Commentaire : Ce nouvel indicateur, proposé pour le PAP 2007, suit le devenir des bénéficiaires de l’API, courte et longue, au bout d’un an, notamment ceux qui se retrouvent au RMI. Données estimées à partir de l’échantillon national inter-régimes des allocataires de minima sociaux de la DREES. Les données relatives aux transitions entre l’année n et l’année n+1 sont disponibles à l’automne N+2. L’indicateur est scindé en deux sous-indicateurs (un pour l’API longue, l’autre pour l’API courte) pour permettre son interprétation et éliminer les effets de structure. L’indicateur décrit le devenir, au 31 décembre de l’année n, de l’ensemble des personnes qui étaient au 31 décembre n – 1 bénéficiaires de l’API. ANALYSE DES RÉSULTATS
 
@@ -3649,17 +3625,18 @@ Objectif rattaché à l’action n° 03 : Protection des enfants et des familles
 ## INDICATEUR 7.1 : Pourcentage des établissements pour lesquels il y a eu signalement de maltraitance contrôlés dans les 2 mois suivant le signalement.
 
 <!-- tableau id=p123-t526 pages=123 -->
-INDICATEUR 7.1 : Pourcentage des établissements pour lesquels il y a eu signalement de maltraitance contrôlés dans les 2 mois suivant le signalement.
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 19 | 18 | 25 | 25 | 14 | 30 |
+<!-- /tableau -->
 
-| Unité | 2004 › Réalisation | 2005 › Réalisation | 2006 › Prévision › PAP 2006 |  | 2006 › Prévision › PAP 2007 |  | 2006 › Réalisation |  | PAP 2006 | 2009 › Cible › PAP 2006 | PAP 2006 |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| % | 19 | 18 |  | 25 |  | 25 | 14 |  |  |  | 30 |  |  |  |
-| INDICATEUR 7.2 : Ciblage des contrôles sur |  |  |  | les établissements à risque. |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | Unité |  | 2004 |  | 2005 |  | 2006 |  |  | 2006 | 2006 |  |
-|  |  |  |  |  | Réalisation | Réalisation |  | Prévision |  |  |  | Prévision | Réalisation | Cible |
-|  |  |  |  |  |  |  |  | PAP 2006 |  |  |  | PAP 2007 |  | PAP 2006 |
-| 2a : inspections suite à signalement |  |  | % |  |  |  |  |  |  |  |  |  |  |  |
-| 2b : inspections à titre préventif |  |  | % |  |  |  |  |  |  |  |  |  |  |  |
+## INDICATEUR 7.2 : Ciblage des contrôles sur les établissements à risque.
+
+<!-- tableau id=p123-t629 pages=123 -->
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2a : inspections suite à signalement | % |  |  |  |  |  |  |
+| 2b : inspections à titre préventif | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Commentaires techniques : Les données relatives au nombre d’inspections menées après signalement ayant donné lieu à injonctions ne sont pas disponibles , car le volet « VIGIE » (données « inspections et suites ») du système d’information « PRISME » ne sera mis en place que dans le courant du second semestre 2007 dans le cadre d’un marché qui vient d’être passé avec un prestataire.  Cet indicateur sera renseigné pour le PLF 2009, avec toutefois des données partielles (vraisemblablement sur la période d’octobre 2007 à février 2008).
@@ -8028,9 +8005,9 @@ Objectif rattaché à l’action n° 01 : État-major de l’administration sani
 <!-- tableau id=p267-t222 pages=267 -->
 INDICATEUR 3.1 : Effet de levier de la subvention au GIP Esther auprès des partenaires (hôpitaux, ONG et autres partenaires nationaux et internationaux)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation Cible PAP 2006 |
-| --- | --- | --- | --- | --- | --- |
-| % | 9,7 | 29,6 | 20 | 20 | 25,12 |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 9,7 | 29,6 | 20 | 20 | 25,12 |  |
 <!-- /tableau -->
 
 Commentaires techniques : L’effet de levier est le rapport entre :

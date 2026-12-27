@@ -748,32 +748,12 @@ Les prévisions et valeurs cible du PAP 2012 sont plus favorables que celles ret
 <!-- tableau id=p033-t543 pages=33 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 71,6 | 71,6 | 70 | 69,5 | 69 |
-| % | 15,4 | 14,9 | 16 | 16,5 | 16,5 |
-| % | 12.8 | 13,5 | 14 | 14 | 14,5 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des subventions du CNDS inférieures à 2 500 € | % | 71,6 | 71,6 | 70 | 69,5 | 69 | 68 |
+| Part des subventions du CNDS comprises entre 2 500 € et 5 000 € | % | 15,4 | 14,9 | 16 | 16,5 | 16,5 | 17 |
+| Part des subventions du CNDS supérieures à 5 000 € | % | 12.8 | 13,5 | 14 | 14 | 14,5 | 15 |
 <!-- /tableau -->
-
-2013 Cible
-
-Part des subventions du CNDS inférieures
-
-68
-
-à 2 500 €
-
-Part des subventions du CNDS comprises
-
-17
-
-entre 2 500 € et 5 000 €
-
-Part des subventions du CNDS
-
-15
-
-supérieures à 5 000 €
 
 Précisions méthodologiques
 
@@ -837,25 +817,11 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 <!-- tableau id=p035-t288 pages=35 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 6 | 5 | 6 | 6 | 6 |
-| nombre | 12 | 9 | 10 | 8 | 7 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de fédérations sportives présentant une situation financière fragile | nombre | 6 | 5 | 6 | 6 | 6 | 6 |
+| Nombre de fédérations sportives présentant une situation financière dégradée | nombre | 12 | 9 | 10 | 8 | 7 | 7 |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre de fédérations sportives
-
-6
-
-présentant une situation financière fragile
-
-Nombre de fédérations sportives
-
-7
-
-présentant une situation financière dégradée
 
 Précisions méthodologiques
 

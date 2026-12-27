@@ -1203,42 +1203,16 @@ Précisions méthodologiques et commentaires : Les calculs prennent en compte, c
 <!-- tableau id=p053-t148 pages=53 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 85 | 84 | 86 | 85 | 86 |
-| % | 95 | 95 | 95 | 95 | 95 |
-| % | 86,70 | 86,80 | 86,90 | 86,80 | 86,90 |
-| % | 91 | 91,30 | 93 | 93 | 93 |
-| NL* | non calculé | 1,083 |  | 1,085 | 1,085 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etat des structures de chaussées sur le réseau routier non concédé | % | 85 | 84 | 86 | 85 | 86 | 88 |
+| Etat des structures de chaussées sur le réseau routier concédé | % | 95 | 95 | 95 | 95 | 95 | 96 |
+| Etat des ouvrages d’art sur le réseau routier non concédé | % | 86,70 | 86,80 | 86,90 | 86,80 | 86,90 | 87,10 |
+| Etat des ouvrages d’art du réseau routier concédé | % | 91 | 91,30 | 93 | 93 | 93 | 94 |
+| Etat des voies du réseau ferré national | NL* | non calculé | 1,083 |  | 1,085 | 1,085 | 1,085 |
 <!-- /tableau -->
 
-2011 Cible
-
-Etat des structures de chaussées sur le
-
-88
-
-réseau routier non concédé
-
-Etat des structures de chaussées sur le
-
-96
-
-réseau routier concédé
-
-Etat des ouvrages d’art sur le réseau
-
-87,10
-
-routier non concédé
-
-Etat des ouvrages d’art du réseau routier
-
-94
-
-concédé
-
-Etat des voies du réseau ferré national 1,085 Précisions méthodologiques
+Précisions méthodologiques
 
 ###### 2.2.1 et 2.2.2 État des structures de chaussées sur le réseau concédé et non concédé
 
@@ -3259,37 +3233,15 @@ L’indicateur de coût qui figurait dans les précédents documents budgétaire
 <!-- tableau id=p116-t161 pages=116 -->
 Le tableau ci-dessous présente les valeurs connues et prévisionnelles permettant le calcul de l’indicateur 2.2.
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € (1)+(2)+(3) | 48 562 256 € | 51 567 935 € |  | 55 660 000 € | 58 340 000 € |
-| (1) | 29 342 555 € | 30 588 376 € |  | 31 970 000 € | 33 050 000 € |
-| (2) | 10 339 904 € | 11 744 799 € |  | 13 150 000 € | 14 550 000 € |
-| (3) | 8 879 798 € | 9 234 761 € |  | 10 540 000 € | 10 740 000 € |
-| Nombre | 879 436 | 920 984 |  | 940 000 | 971 000 |
-| € / Permis | 55,2 | 56,0 |  | 59,2 | 60,1 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Numérateur = Coût total d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la Sécurité Routière | € (1)+(2)+(3) | 48 562 256 € | 51 567 935 € |  | 55 660 000 € | 58 340 000 € | 59 980 000 € |
+| Masse salariale correspondant aux activités d’examens hors CAS Pension | (1) | 29 342 555 € | 30 588 376 € |  | 31 970 000 € | 33 050 000 € | 33 680 000 € |
+| Masse salariale correspondant aux activités d’examens – part CAS Pension | (2) | 10 339 904 € | 11 744 799 € |  | 13 150 000 € | 14 550 000 € | 15 870 000 € |
+| Frais de fonctionnement | (3) | 8 879 798 € | 9 234 761 € |  | 10 540 000 € | 10 740 000 € | 10 430 000 € |
+| Dénominateur = Nombre de permis délivrés par l’administration relevant du ministère chargé de la Sécurité Routière | Nombre | 879 436 | 920 984 |  | 940 000 | 971 000 | 1 017 000 |
+| Indicateur = Numérateur / Dénominateur | € / Permis | 55,2 | 56,0 |  | 59,2 | 60,1 | 59,0 |
 <!-- /tableau -->
-
-2011 Cible
-
-Numérateur = Coût total d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la Sécurité Routière
-
-59 980 000 €
-
-Masse salariale correspondant aux activités d’examens hors CAS Pension
-
-33 680 000 €
-
-Masse salariale correspondant aux activités d’examens – part CAS Pension
-
-15 870 000 €
-
-Frais de fonctionnement 10 430 000 €
-
-Dénominateur = Nombre de permis délivrés par l’administration relevant du ministère chargé de la Sécurité Routière
-
-1 017 000
-
-Indicateur  = Numérateur / Dénominateur 59,0
 
 Le coût unitaire d’obtention du permis de conduire pour l’administration augmente sensiblement entre 2008 et 2010 en raison de la mise en œuvre de la réforme du Permis de conduire engagée par le Gouvernement. En effet, des moyens humains et financiers supplémentaires seront mis en place pour la réforme qui vise à améliorer le service public rendu aux administrés dans le cadre du passage du permis de conduire. Cette réforme vise aussi à permettre à l’administration de maîtriser le coût unitaire d’obtention du permis qui ne ferait que croître si le système restait en l’état. En effet, le graphique ci-dessous indique que le coût d’obtention du permis progresserait de manière linéaire d’ici 2012 pour atteindre un montant proche de 64 €. La réforme doit permettre une certaine stabilisation de ce coût aux alentours de 60 € sur la période 2008-2012 alors même que les coûts liés aux pensions civiles devraient s’accroître fortement sur la période.
 
@@ -10057,28 +10009,14 @@ Le sous-indicateur 2 traduit la capacité des services à mener le programme nat
 <!-- tableau id=p339-t327 pages=339 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,4 | 11,4 | 21 | 16 | 20 |
-| % | 62 | 54 | 80 | 65 | 70 |
-| % | 74 | 75 | 81 | 79 | 83 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la population habitant en zone inondable protégée par un projet subventionné | % | 11,4 | 11,4 | 21 | 16 | 20 | 32 |
+| Sécurité des barrages : taux de contrôle des barrages intéressant la sécurité publique | % | 62 | 54 | 80 | 65 | 70 | 90 |
+| Fiabilité de la carte vigilance crues | % | 74 | 75 | 81 | 79 | 83 | 88 |
 <!-- /tableau -->
 
-2012 Cible
-
-Pourcentage de la population habitant en
-
-32
-
-zone inondable protégée par un projet subventionné
-
-Sécurité des barrages : taux de contrôle
-
-90
-
-des barrages intéressant la sécurité publique
-
-Fiabilité de la carte vigilance crues 88 Précisions méthodologiques
+Précisions méthodologiques
 
 Rappel : l’indicateur relatif aux masses d’eau en bon état, mesurant la qualité des eaux au titre du programme « ressources, territoires et habitats », participe également à l’efficience de la prévention des inondations. Sous-indicateur n°1 : Pourcentage de la population en zone inondable protégée par un projet subventionné L’objectif des programmes d’action de prévention des risques liés aux inondations qui comportent des travaux d’aménagement hydraulique ou de protection contre les inondations est de réduire les dommages potentiels aux personnes et aux biens et plus globalement le coût des remises en état pour les particuliers, les entreprises, les collectivités territoriales et l’État. L’État intervient par voie de subvention pour les programmes d’actions de prévention des risques liés aux inondations portant sur des zones regroupant de forts enjeux en termes de population et de dommages potentiels. Les prévisions pour l’année 2009 et la cible 2012 ont été réactualisées afin de tenir compte du résultat obtenu en 2008.
 

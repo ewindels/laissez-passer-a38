@@ -1636,29 +1636,17 @@ Ainsi, la très bonne réalisation observée en 2011 (6,6 %, meilleur résultat 
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 162 Interventions territoriales de l’État 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0 % | 0 % |  | 5 % | 10 % |
-| % | 0 % | 0 % |  | 2 % | 5 % |
-| % | 0 % | 0 % |  | 0 % | 5 % |
-| % | 0 % | 0 % |  | 0 % | 5 % |
-| % | 0 % | 0 % |  | 0 % | 5 % |
-| % | 0 % | 0 % |  | 0 % | 5 % |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Baie de Concarneau | % | 0 % | 0 % |  | 5 % | 10 % | 100 % |
+| Baie de Douarnenez | % | 0 % | 0 % |  | 2 % | 5 % | 100 % |
+| Baie de la Fresnayes | % | 0 % | 0 % |  | 0 % | 5 % | 100 % |
+| Baie de Locquirec | % | 0 % | 0 % |  | 0 % | 5 % | 100 % |
+| Baie de l’Horn-Guillec | % | 0 % | 0 % |  | 0 % | 5 % | 100 % |
+| Baie de Guisseny | % | 0 % | 0 % |  | 0 % | 5 % | 100 % |
 <!-- /tableau -->
 
-2015 Cible
-
-Baie de Concarneau 100 %
-
-Baie de Douarnenez 100 %
-
-Baie de la Fresnayes 100 %
-
-Baie de Locquirec 100 %
-
-Baie de l’Horn-Guillec 100 %
-
-Baie de Guisseny 100 % Précisions méthodologiques
+% Précisions méthodologiques
 
 Mode de calcul : Dans le cadre de la mise en œuvre du plan de lutte contre les algues vertes en Bretagne, chaque baie « algues vertes » identifiée par le schéma départemental d’aménagement et de gestion des eaux fait l’objet d’un appel à « projet de territoire » lancé par l’État, qui fixe un objectif de réduction de la teneur en nitrates par baie à l’horizon 2015 (valeur déterminée par le Conseil scientifique ad hoc). Chaque sous-indicateur présente ainsi la moyenne du pourcentage d’atteinte de la réduction des teneurs en nitrates par baie prévue à l’horizon 2015 par le « projet de territoire » (formalisé par une « charte » de territoire) de la baie concernée, enregistrée sur l’ensemble des cours d’eau. L’atteinte de cet objectif passe notamment par une évolution de l’agriculture vers des systèmes de production à très basses fuites d’azote. Les outils mobilisés sont définis dans la charte de territoire : accompagnement pour l’élaboration d’un projet individuel d’évolution par les agriculteurs, accompagnement technique individuel et collectif, développement des systèmes herbagers, aides aux investissements. Le taux enregistré sur chaque cours d’eau se calcule par la formule suivante : (Xi - Xi0) / (XiC - Xi0) Dans laquelle : Xi0  Est la valeur de référence prise pour le cours d’eau considéré avant la mise en œuvre des mesures ; XiC Est la valeur cible fixée pour 2015 par la charte de territoire ; Xi  Est la valeur observée en année n. Enfin, il convient de noter que les appels à « projet de territoire » sont déployés par vagues successives, ce qui explique les prévisions différentes pour l’année 2012 selon la baie considérée. En effet, les chartes de territoire  ont été signées fin 2011 pour les baies de Saint-Brieuc et Saint-Michel-en-Grève, et début 2012 pour celles de Concarneau et Douarnenez. Source des données : Direction régionale de l’environnement, de l’aménagement et du logement (DREAL) de Bretagne.
 
@@ -1728,24 +1716,12 @@ Compte tenu de l’atteinte en 2012 des objectifs initiaux du programme « jardi
 <!-- tableau id=p057-t614 pages=57 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,8 % | 0,6 % | 0,6 % | 0,6 % | 0,5 % |
-| % | 7,9 % | 5,2 % | 6 % | 5 % | 4,5 % |
-| % | 31,3 %* | 29,3 % | 18 % | 25 % | 18 % |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées végétales | % | 0,8 % | 0,6 % | 0,6 % | 0,6 % | 0,5 % | 0,4 % |
+| Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées animales d’origine terrestre | % | 7,9 % | 5,2 % | 6 % | 5 % | 4,5 % | 3 % |
+| Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance de la production halieutique | % | 31,3 %* | 29,3 % | 18 % | 25 % | 18 % | 12 % |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de non-conformité des analyses
-
-0,4 %
-
-réalisées dans le cadre des plans de surveillance des denrées végétales
-
-Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées animales d’origine terrestre
-
-Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance de la production halieutique
 
 Précisions méthodologiques
 
@@ -1754,10 +1730,6 @@ Mode de calcul :
 - au numérateur : nombre d’analyses réalisées non conformes aux limites maximales de résidus de chlordécone ;
 
 - au dénominateur : nombre d’analyses réalisées dans le cadre des plans de surveillance des denrées végétales, animales d’origine terrestre ou issues de la production halieutique.
-
-[^3]: 3 %
-
-[^12]: 12 %
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Interventions territoriales de l’État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->

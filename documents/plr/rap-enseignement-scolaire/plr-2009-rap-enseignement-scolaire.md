@@ -2716,41 +2716,19 @@ Commentaires techniques
 <!-- tableau id=p085-t612 pages=85 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 82,4 | 83,7 | 85 | 85 |  |
-| % | 78,1 | 78,5 | - |  |  |
-| % | 86,5 | 86,2 | - |  |  |
-| % | 87,2 | 87,9 | - |  |  |
-| % | 78,1 | 78,2 | - |  |  |
-| % | 72,5 | 74,1 | - |  |  |
-| % | 76,3 | 76,5 | - |  |  |
-| % | 61,1 | 60 | - |  |  |
-| % | 76,2 | 76,2 | - |  |  |
-| % | 86,7 | 87,4 | - |  |  |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. France | % | 82,4 | 83,7 | 85 | 85 |  | 85 |
+| 2. Union Européenne | % | 78,1 | 78,5 | - |  |  | - |
+| 3. Finlande | % | 86,5 | 86,2 | - |  |  | - |
+| 4. Suède | % | 87,2 | 87,9 | - |  |  | - |
+| 5. Royaume-Uni | % | 78,1 | 78,2 | - |  |  | - |
+| 6. Allemagne | % | 72,5 | 74,1 | - |  |  | - |
+| 7. Italie | % | 76,3 | 76,5 | - |  |  | - |
+| 8. Espagne | % | 61,1 | 60 | - |  |  | - |
+| 9. Pays-Bas | % | 76,2 | 76,2 | - |  |  | - |
+| 10. Irlande | % | 86,7 | 87,4 | - |  |  | - |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-\1. France 85
-
-\2. Union Européenne -
-
-\3. Finlande -
-
-\4. Suède -
-
-\5. Royaume-Uni -
-
-\6. Allemagne -
-
-\7. Italie -
-
-\8. Espagne -
-
-\9. Pays-Bas -
-
-\10. Irlande -
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
@@ -2831,41 +2809,21 @@ Commentaires techniques
 <!-- tableau id=p087-t490 pages=87 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,7 | 21,7 | 20 | 20 |  |
-| % | 22,5 | 22,5 | - |  |  |
-| % | 4,8 | 4,8 | - |  |  |
-| % | 15,3 | 15,3 | - |  |  |
-| % | 19 | 19 | - |  |  |
-| % | 20 | 20 | - |  |  |
-| % | 26,4 | 26,4 | - |  |  |
-| % | 25,7 | 25,7 | - |  |  |
-| % | 15,1 | 15,1 | - |  |  |
-| % | 12,1 | 12,1 | - |  |  |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. France | % | 21,7 | 21,7 | 20 | 20 |  | - |
+| 2. Union Européenne | % | 22,5 | 22,5 | - |  |  | - |
+| 3. Finlande | % | 4,8 | 4,8 | - |  |  | - |
+| 4. Suède | % | 15,3 | 15,3 | - |  |  | - |
+| 5. Royaume-Uni | % | 19 | 19 | - |  |  | - |
+| 6. Allemagne | % | 20 | 20 | - |  |  | - |
+| 7. Italie | % | 26,4 | 26,4 | - |  |  | - |
+| 8. Espagne | % | 25,7 | 25,7 | - |  |  | - |
+| 9. Pays-Bas | % | 15,1 | 15,1 | - |  |  | - |
+| 10. Irlande | % | 12,1 | 12,1 | - |  |  | - |
 <!-- /tableau -->
 
-2010 Cible PAP 2009
-
-\1. France -
-
-\2. Union Européenne -
-
-\3. Finlande -
-
-\4. Suède -
-
-\5. Royaume-Uni -
-
-\6. Allemagne -
-
-\7. Italie -
-
-\8. Espagne -
-
-\9. Pays-Bas -
-
-\10. Irlande - Commentaires techniques
+- Commentaires techniques
 
 Source des données : MEN. DEPP Mode de calcul En mars 2006, la France a participé, aux côtés de 56 pays (dont 30 de l’OCDE), à la troisième phase de l’opération PISA (Programme International pour le Suivi des Acquis des élèves), pilotée par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est basée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans vingt langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1990) scolarisés dans les établissements sous tutelle du Ministère de l’éducation nationale (sauf EREA) et du Ministère de l’agriculture. La population visée couvre ainsi 95 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 187 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement.
 
@@ -6942,41 +6900,21 @@ Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de
 <!-- tableau id=p195-t166 pages=195 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,7 | 21,7 | 20 | 20 |  |
-| % | 22,5 | 22,5 | - |  |  |
-| % | 4,8 | 4,8 | - |  |  |
-| % | 15,3 | 15,3 | - |  |  |
-| % | 19 | 19 | - |  |  |
-| % | 20 | 20 | - |  |  |
-| % | 26,4 | 26,4 | - |  |  |
-| % | 25,7 | 25,7 | - |  |  |
-| % | 15,1 | 15,1 | - |  |  |
-| % | 12,1 | 12,1 | - |  |  |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 21,7 | 21,7 | 20 | 20 |  | - |
+| Union Européenne | % | 22,5 | 22,5 | - |  |  | - |
+| Finlande | % | 4,8 | 4,8 | - |  |  | - |
+| Suède | % | 15,3 | 15,3 | - |  |  | - |
+| Royaume-Uni | % | 19 | 19 | - |  |  | - |
+| Allemagne | % | 20 | 20 | - |  |  | - |
+| Italie | % | 26,4 | 26,4 | - |  |  | - |
+| Espagne | % | 25,7 | 25,7 | - |  |  | - |
+| Pays-Bas | % | 15,1 | 15,1 | - |  |  | - |
+| Irlande | % | 12,1 | 12,1 | - |  |  | - |
 <!-- /tableau -->
 
-2012 Cible PAP 2009
-
-France -
-
-Union Européenne -
-
-Finlande -
-
-Suède -
-
-Royaume-Uni -
-
-Allemagne -
-
-Italie -
-
-Espagne -
-
-Pays-Bas -
-
-Irlande - Commentaires techniques
+- Commentaires techniques
 
 - Source: MEN. DEPP - Champ : Public + privé sous contrat - Mode de calcul : En mars 2006, la France a participé, aux côtés de 56 pays (dont 30 de l’OCDE), à la troisième phase de l’opération PISA (Programme International pour le Suivi des Acquis des élèves), pilotée par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est basée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans vingt langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1990) scolarisés dans les établissements sous tutelle du Ministère de l’éducation nationale (sauf EREA) et du Ministère de l’agriculture. La population visée couvre ainsi 95 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 187 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de la dernière enquête publiée (2006) sont reportés pour les deux exercices suivants (2007 et 2008). La prochaine valeur concernera l’année 2009 et sera publiée par l’OCDE en fin d’année 2010.
 
@@ -9046,103 +8984,39 @@ Source des données :
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 251 -->
 
 <!-- tableau id=p251-t113 pages=251 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 196,43 | 102,05 | - |  | 61,03 |
-| % | 2,73 | 1,46 |  |  | 0,84 |
-| nombre | 54,57 | 79,01 | - |  | 188,12 |
-| % | 0,46 | 0,66 |  |  | 1,48 |
-| nombre | 77,94 | 39,61 | - |  | 63,61 |
-| % | 2,06 | 1,06 |  |  | 1,61 |
-| nombre | 43,56 | 38,75 | - |  | 39,21 |
-| % | 1,97 | 1,82 |  |  | 1,84 |
-| nombre | 192,21 | 193,04 | - |  | 194,88 |
-| % | 3,05 | 3,22 |  |  | 3,16 |
-| nombre | 153,32 | 140,17 | - |  | 134,65 |
-| % | 11,17 | 10,65 |  |  | 9,02 |
-| nombre | 50,12 | 76,30 | - |  | 61,72 |
-| % | 2,32 | 3,64 |  |  | 2,83 |
-| nombre | 300,54 | 121,23 | - |  | 44,88 |
-| % | 1,02 | 0,41 |  |  | 0,15 |
-| nombre | 548,64 | 416,51 | - |  | 472,56 |
-| % | 0,36 | 0,29 |  |  | 0,32 |
-| - | - |  | - |  |  |
-| › nombre | 46,64 | 20,31 | - |  | 18,36 |
-| › % | 1,04 | 0,45 |  |  | 0,39 |
-| › nombre | 49,81 | 25,18 | - |  | 19,75 |
-| › % | 1,27 | 0,65 |  |  | 0,59 |
-| › nombre | 251,82 | 156,61 | - |  | 159,67 |
-| › % | 0,43 | 0,27 |  |  | 0,28 |
-| - | - |  | - |  |  |
-| › nombre | 31,34 |  | - |  |  |
-| › % | 0,18 |  |  |  |  |
-| › nombre | 65,91 |  | - |  |  |
-| › % | 0,58 |  |  |  |  |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Allemand | nombre | 196,43 | 102,05 | - |  | 61,03 | - |
+| + | % | 2,73 | 1,46 |  |  | 0,84 |  |
+| Espagnol | nombre | 54,57 | 79,01 | - |  | 188,12 | - |
+| + | % | 0,46 | 0,66 |  |  | 1,48 |  |
+| Philosophie | nombre | 77,94 | 39,61 | - |  | 63,61 | - |
+| + | % | 2,06 | 1,06 |  |  | 1,61 |  |
+| Physique et électricité appliquée | nombre | 43,56 | 38,75 | - |  | 39,21 | - |
+| + | % | 1,97 | 1,82 |  |  | 1,84 |  |
+| Génie mécanique | nombre | 192,21 | 193,04 | - |  | 194,88 | - |
+| + | % | 3,05 | 3,22 |  |  | 3,16 |  |
+| Génie électrique | nombre | 153,32 | 140,17 | - |  | 134,65 | - |
+| + | % | 11,17 | 10,65 |  |  | 9,02 |  |
+| Electrotechnique | nombre | 50,12 | 76,30 | - |  | 61,72 | - |
+| + | % | 2,32 | 3,64 |  |  | 2,83 |  |
+| Education physique et sportive | nombre | 300,54 | 121,23 | - |  | 44,88 | - |
+| + | % | 1,02 | 0,41 |  |  | 0,15 |  |
+| Autre enseignement général et technique | nombre | 548,64 | 416,51 | - |  | 472,56 | - |
+| + | % | 0,36 | 0,29 |  |  | 0,32 |  |
+| Enseignement professionnel | - | - |  | - |  |  | - |
+| Lettres anglais | nombre | 46,64 | 20,31 | - |  | 18,36 | - |
+| + | % | 1,04 | 0,45 |  |  | 0,39 |  |
+| Génie électrique | nombre | 49,81 | 25,18 | - |  | 19,75 | - |
+| + | % | 1,27 | 0,65 |  |  | 0,59 |  |
+| Autre enseignement professionnel | nombre | 251,82 | 156,61 | - |  | 159,67 | - |
+| + | % | 0,43 | 0,27 |  |  | 0,28 |  |
+| Autres disciplines "Education" | - | - |  | - |  |  | - |
+| Professeurs d’enseignement général de collège | nombre | 31,34 |  | - |  |  | - |
+| + | % | 0,18 |  |  |  |  |  |
+| Conseillers principaux d’éducation | nombre | 65,91 |  | - |  |  | - |
+| + | % | 0,58 |  |  |  |  |  |
 <!-- /tableau -->
-
-2010 Cible PAP 2009
-
-Allemand
-
--
-
-Espagnol
-
--
-
-Philosophie
-
--
-
-Physique et électricité appliquée
-
--
-
-Génie mécanique
-
--
-
-Génie électrique
-
--
-
-Electrotechnique
-
--
-
-Education physique et sportive
-
--
-
-Autre enseignement général et technique
-
--
-
-Enseignement professionnel -
-
-Lettres anglais
-
--
-
-Génie électrique
-
--
-
-Autre enseignement professionnel
-
--
-
-Autres disciplines "Education" -
-
-Professeurs d’enseignement général de
-
--
-
-collège
-
-Conseillers principaux d’éducation
-
--
 
 Commentaires techniques
 
@@ -9250,39 +9124,13 @@ Concernant l’écart-type, seules les données hors COM sont prises en compte.
 <!-- tableau id=p254-t255 pages=254 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 3 800 | 3 750 | 3 650 | 3 750 | 3 650 |
-| euros | 1 141 | 1 140 | 1 070 | 1 080 | 1 041 |
-| nombre | 26 000 | 25 600 | 25 400 | 25 400 | 33 000 |
-| euros | 692 | 685 | 685 | 685 | 600 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration centrale : Nombre de postes de travail | nombre | 3 800 | 3 750 | 3 650 | 3 750 | 3 650 | 3 700 |
+| Administration centrale : Ratio d’efficience bureautique | euros | 1 141 | 1 140 | 1 070 | 1 080 | 1 041 | 1 050 |
+| Services déconcentrés : Nombre de postes de travail | nombre | 26 000 | 25 600 | 25 400 | 25 400 | 33 000 | 25 600 |
+| Services déconcentrés : Ratio d’efficience bureautique | euros | 692 | 685 | 685 | 685 | 600 | 675 |
 <!-- /tableau -->
-
-2010 Cible PAP 2009
-
-Administration centrale : Nombre de postes
-
-3 700
-
-de travail
-
-Administration centrale : Ratio d’efficience
-
-1 050
-
-bureautique
-
-Services déconcentrés : Nombre de postes
-
-25 600
-
-de travail
-
-Services déconcentrés : Ratio d’efficience
-
-675
-
-bureautique
 
 Commentaires techniques
 
@@ -12085,29 +11933,15 @@ Le conventionnement pour l’animation des territoires et l’expérimentation a
 <!-- tableau id=p323-t166 pages=323 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,2 | 11,6 | 10,9 | 11,3 | 10,0 |
-| % | 4,5 | 4,5 | - |  | 3,5 |
-| % | 2,8 | 3,2 | - |  | 3,1 |
-| % | 3,9 | 3,9 | - |  | 3,4 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’heures devant 10 élèves ou moins (lycées publics) | % | 11,2 | 11,6 | 10,9 | 11,3 | 10,0 | 10,7 |
+| dont classes entières | % | 4,5 | 4,5 | - |  | 3,5 | - |
+| dont enseignements spécialisés (options ou spécialités) | % | 2,8 | 3,2 | - |  | 3,1 | - |
+| dont enseignement dédoublés | % | 3,9 | 3,9 | - |  | 3,4 | - |
 <!-- /tableau -->
 
-2011 Cible PAP 2009
-
-Pourcentage d’heures devant 10 élèves ou
-
-10,7
-
-moins (lycées publics)
-
-dont classes entières - dont enseignements spécialisés (options
-
--
-
-ou spécialités)
-
-dont enseignement dédoublés - ANALYSE DES RÉSULTATS
+- ANALYSE DES RÉSULTATS
 
 L’année 2009 est la deuxième année où ont été conduites des évolutions importantes pour mieux adapter l’offre de formation à l’évolution de l’effectif élèves et à celle du plafond d’emploi. Ainsi en 2008 l’indicateur portant sur les groupes à très faible effectif avait encore marqué une hausse, liée principalement au fait que les adaptations avaient été conduites au niveau des options et des spécialités, mesure qui n’a pas forcément d’impact dans un premier temps sur l’indicateur global. En 2009 l’évolution de l’effectif élèves, qui a connu une nouvelle baisse dans le secteur public, a conduit à limiter le nombre de classes à très faible effectif, dont on sait par ailleurs qu’elles ne sont pas celles qui présentent les situations les plus favorables pour aider à la réussite scolaire des jeunes. L’indicateur est ainsi en baisse significative en 2009. Pour autant, les secteurs de formation qui se situent au cœur des politiques du ministère (secteurs « production agricole » et « transformation agricole et agroalimentaire ») sont maintenues dans des proportions constantes car, bien qu’elles connaissent des problèmes d’attractivité, elles offrent des débouchés sur des secteurs où l’offre d’emploi reste plus dynamique que dans les autres secteurs d’activité économique. Ils représentent ainsi pour l’année scolaire 2009/2010 dans l’enseignement public, 45 % des groupes de formation (quel que soit l’effectif élèves) et 66 % des groupes de formation à 10 élèves et moins (respectivement 46,2 % et 65,7 % en 2008). Ces dispositions expliquent également l’évolution du coût unitaire de formation, qui est dans l’ordre de grandeur des prévisions. Un des aspects de la conduite du programme a en effet cherché à mieux adapter l’offre de formation à l’effectif élèves, pour assurer l’optimisation du coût unitaire de formation. Il est en outre possible de calculer l’indicateur 2009, mais en appliquant pour cette année des coûts moyens de rémunération des personnels identiques aux coûts moyens 2008. Dans ce cas, l’indicateur serait stable par rapport à 2008 (moins deux euros en 2009 par rapport à 2008), ce qui indique que l’augmentation constatée entre 2008 et 2009 est du fait de l’augmentation des coûts moyens de rémunération des personnels, une composante du coût sur laquelle le responsable de programme n’a pas ou peu de prise.
 

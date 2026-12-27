@@ -571,14 +571,14 @@ La sensibilisation du public à la culture de la défense est un axe moteur du r
 <!-- tableau id=p018-t591 pages=18 -->
 Indicateur n° 1 : Ressources propres des 3 musées rapportées à leur coût de fonctionnement
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 50,2 |  | 65 | 67 | 65 | 58 |
-| % | 34,4 |  | 25 | 33 | 30 | 34 |
-| % | 22,8 |  | 20 | 26 | 23 | 24 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Musée de l’Armée | % | 50,2 |  | 65 | 67 | 65 | 58 |
+| Musée national de la Marine | % | 34,4 |  | 25 | 33 | 30 | 34 |
+| Musée de l’air et de l’espace | % | 22,8 |  | 20 | 26 | 23 | 24 |
 <!-- /tableau -->
 
-Musée de l’Armée Musée national de la Marine Musée de l’air et de l’espace Précisions méthodologiques :
+Précisions méthodologiques :
 
 La DMPA assure la synthèse des comptes de résultat de chacun des trois musées.
 

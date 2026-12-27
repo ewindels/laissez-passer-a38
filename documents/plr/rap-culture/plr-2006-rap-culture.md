@@ -852,38 +852,14 @@ L’amélioration de la connaissance et de la conservation des patrimoines passe
 <!-- tableau id=p032-t199 pages=32 -->
 INDICATEUR 2.1 : Mise à disposition d’outils de connaissance (inventaires, catalogues)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 20 227 | 16 146 | 16 000 |  | 38 000 |
-| % |  |  | 35 |  | Nd |
-| % |  |  |  |  | Nd |
-| % |  |  |  |  | Nd |
-| % | 0 |  | 20 |  | 20 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Patrimoine : nombre de notices informatiques inventaire validées scientifiquement et mises en ligne en année n | Nombre | 20 227 | 16 146 | 16 000 |  | 38 000 | 17.000 |
+| Musées nationaux : nombre de notices informatiques validées scientifiquement et mises en ligne / nombre total de notices informatiques | % |  |  | 35 |  | Nd | 50 |
+| Archives : nombre d’instruments de recherche mis en ligne dans l’année / nombre d’instruments de recherche réalisés dans l’année | % |  |  |  |  | Nd |  |
+| Livre et lecture : nombre de notices BMR intégrées au catalogue collectif de France dans l’année / nombre total de notices BMR restant à intégrer en 2005 | % |  |  |  |  | Nd |  |
+| Cinéma : nombre de films inventoriés et catalogués dont les fiches sont rendues accessibles en ligne dans l’année parmi les films conservés par les trois principales institutions cinématographiques | % | 0 |  | 20 |  | 20 | 34 |
 <!-- /tableau -->
-
-2007 Cible PAP 2006
-
-Patrimoine : nombre de notices
-
-17.000
-
-informatiques inventaire validées scientifiquement et mises en ligne en année n
-
-Musées nationaux : nombre de notices
-
-50
-
-informatiques validées scientifiquement et mises en ligne / nombre total de notices informatiques
-
-Archives : nombre d’instruments de recherche mis en ligne dans l’année / nombre d’instruments de recherche réalisés dans l’année
-
-Livre et lecture : nombre de notices BMR intégrées au catalogue collectif de France dans l’année / nombre total de notices BMR restant à intégrer en 2005
-
-Cinéma : nombre de films inventoriés et
-
-34
-
-catalogués dont les fiches sont rendues accessibles en ligne dans l’année parmi les films conservés par les trois principales institutions cinématographiques
 
 Commentaires techniques : L’indicateur a été supprimé en 2007 suite à la conférence de performance du 5/05/06. Si les directions sectorielles ne suivent pas spécifiquement les sous-indicateurs évoqués dans le PAP2006, elles n’en restent pas moins concernées par l’enjeu majeur de développer l’enrichissement des différentes bases de données et de les partager. D’ailleurs, pour le domaine muséal et le domaine patrimonial et architectural, le nombre croissant des notices et d’images mises en ligne, notamment sur le site de certains musées et sur les sites de l’Inventaire, entraîne un accroissement considérable des consultations comme le témoigne l’indicateur 2.5.
 
@@ -892,49 +868,15 @@ Commentaires techniques : L’indicateur a été supprimé en 2007 suite à la c
 <!-- tableau id=p032-t548 pages=32 -->
 INDICATEUR 2.2 : Accessibilité physique des collections au public
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 85,48 | 86,67 | 88 | 88 | 94,98 |
-| €/m² | 382 | 381,38 | 383 | 385 | 250,77 |
-| % |  | 92,42 | 72 | 95,5 | 93,81 |
-| % | 116,7 | 115,52 | 116 | 116 | 108,31 |
-| semaines | 8 | 7 | 6 | 6 | 7 |
-| % | 90 | 104,6 | 90 | 90 | 103,4 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Musées nationaux : taux d’ouverture des salles | % | 85,48 | 86,67 | 88 | 88 | 94,98 | 90 |
+| Musées nationaux : coût de la surveillance par m2 de salles ouvertes | €/m² | 382 | 381,38 | 383 | 385 | 250,77 |  |
+| Archives : part des fonds accessibles par rapport au nombre total des fonds conservés | % |  | 92,42 | 72 | 95,5 | 93,81 | 75 |
+| Livre et lecture : rapport entre le dépôt légal et la production éditoriale | % | 116,7 | 115,52 | 116 | 116 | 108,31 | 110 |
+| Livre et lecture : délai moyen de catalogage des ouvrages reçus en dépôt légal | semaines | 8 | 7 | 6 | 6 | 7 | 6 |
+| Cinéma : rapport entre le dépôt légal et la production cinématographique | % | 90 | 104,6 | 90 | 90 | 103,4 | 92 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Musées nationaux : taux d’ouverture des
-
-90
-
-salles
-
-Musées nationaux : coût de la surveillance par m2 de salles ouvertes
-
-Archives : part des fonds accessibles par
-
-75
-
-rapport au nombre total des fonds conservés
-
-Livre et lecture : rapport entre le dépôt
-
-110
-
-légal et la production éditoriale
-
-Livre et lecture : délai moyen de
-
-6
-
-catalogage des ouvrages reçus en dépôt légal
-
-Cinéma : rapport entre le dépôt légal et la
-
-92
-
-production cinématographique
 
 Commentaires techniques : 1ère ligne : La valeur de l’indicateur correspond à la moyenne des taux d’ouverture quotidiens pondérés par la surface (le taux d’ouverture quotidien correspond au rapport entre les surfaces ouvertes au public et les surfaces totales de présentation des collections permanentes). La direction des musées de France a constaté des interprétations différentes de la méthodologie définie qui entraîne des calculs différents d’un musée à l’autre sur les surfaces de présentation des collections permanentes et sur les pourcentages d’ouverture. Un important travail a été réalisé pour stabiliser les données 2006.
 
@@ -5172,33 +5114,15 @@ ACTION n° 07 : Fonctions soutien communes aux trois programmes
 ## INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme.
 
 <!-- tableau id=p167-t298 pages=167 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 73,3 | 73,3 | non chiffré | 73,5 | estimation 73,5% |
-| % | 80 | 80 | non chiffré | 82 | Données dispo fin 2007/2008, (dès résultats concours CNFPT) |
-| % | 90 | 90 | non chiffré | 90 | données dispo en mai 2007 |
-| % | 57,9 | 57,9 | non chiffré | 58 | 68,4 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecoles d’architecture | % | 73,3 | 73,3 | non chiffré | 73,5 | estimation 73,5% | \+ |
+| Enseignants, titulaires du diplôme d’Etat de professeur de musique ou du certificat d’aptitude aux fonctions de professeur de musique (temps partiel ou complet) | % | 80 | 80 | non chiffré | 82 | Données dispo fin 2007/2008, (dès résultats concours CNFPT) | \+ |
+| Ecole de danse de l’Opéra national de Paris et CNSMD de Paris | % | 90 | 90 | non chiffré | 90 | données dispo en mai 2007 | \+ |
+| Ecole du Louvre | % | 57,9 | 57,9 | non chiffré | 58 | 68,4 | \+ |
 <!-- /tableau -->
 
-2007 Cible PAP 2006
-
-Ecoles d’architecture
-
-+
-
-Enseignants, titulaires du diplôme d’Etat de
-
-+
-
-professeur de musique ou du certificat d’aptitude aux fonctions de professeur de musique (temps partiel ou complet)
-
-Ecole de danse de l’Opéra national de
-
-+
-
-Paris et CNSMD de Paris
-
-Ecole du Louvre + Commentaires techniques : NB : entre le PLF 2006 et le PLF 2007, l’indicateur a été enrichi de la contribution de la FEMIS et des écoles d’Art Pour les écoles d’architecture, en 1998 et 2004 a été menée une enquête basée sur un questionnaire standard adressé chaque année à 4 promotions sorties au cours de la décennie écoulée. Les informations ainsi collectées par les écoles nationales supérieures d'architecture (ENSA) ont été agrégées au niveau national afin de permettre une exploitation statistique centrale. Les taux qui figurent dans le tableau correspondent à des architectes qui pratiquent la maîtrise d’œuvre, notamment de la conception architecturale. L'inscription des 20 écoles nationales supérieures d'architecture dans un nouveau régime d'études (LMD) explique que l'enquête telle qu’elle avait été faite ne sera pas menée avant 2009 : en effet, les DPLG (architectes diplômés par le gouvernement) ne seront plus délivrés après fin 2007 et les premiers diplômés à la nouvelle manière ne pourront plus être pris en compte que courant 2009 (cf. les premiers diplômes d'Etat d'architecte ont été délivrés en 2006). Cette enquête portera alors sur les diplômes d'Etat d'architecte (DEA conférant le grade de master, bac + 5) et les habilitations à exercer la maîtrise d'oeuvre en nom propre (DEA + 1 année). En ce qui concerne le champ du spectacle vivant, les établissements d’enseignement supérieur mettent en place progressivement des dispositifs permettant de suivre le parcours professionnel des étudiants à l’issue des cursus d’études. Pour les interprètes, une étude pilotée par la DMDTS en collaboration avec le DEPS, portant sur les étudiants des CNSMD de Paris et de Lyon et sur les élèves de 14 conservatoires nationaux de région répartis équitablement sur le territoire national, est en cours. Cette étude a permis en 2006 de repérer les processus d'entrée dans le secteur professionnel. Sur la base de ces travaux, une  enquête quantitative est programmée en 2007 dont les résultats seront connus fin 2007/début 2008. En ce qui concerne le taux d’insertion des titulaires du DE ou CA musique dans les postes d’enseignants dans les ENM et CNR affiché en 2005, il ne comprend pas uniquement des diplômés de l’année 2002 mais également des années antérieures ou postérieures. Pour l’école du Louvre. La précédente enquête avait été réalisée en 02/2004 sur les élèves de 4ème année (1ère année de 2ème cycle) – titulaires du diplôme d’études supérieures-, et portait sur les promotions de 1999 à 2002. En raison du faible laps du temps entre l’obtention du diplôme (2002) et la réalisation de l’enquête, ont été retenus pour l’indicateur les diplômés de 2001. Ine nouvelle enquête a été réalisée en 2006, consacrée à tous les diplômés 2003 (premier et deuxième cycle). 408 questionnaires ont été envoyés et 212 ont pu être traitées, soit 52%. 160  élèves déclaraient exercer ou avoir exercé une activité professionnelle et 145 dans le domaine culturel, soit 68,4%. Pour la FEMIS, sont comptabilisés comme insérés, parmi l’ensemble des élèves d’une promotion, la part des diplômés en n ayant travaillé sur au moins un film au cours des années n+1, n+2, n+3 ; ce taux est inscrit en valeur n+3. Pour les écoles d'art, des études scientifiques conduites par le CNRS (IREDU) sur les diplômés 2003 à 36 mois de leur sortie des études donnent des indications significatives. Le taux global d’emploi  est de 80% pour les DNSEP 2003. Sources des données : A ce stade, cet indicateur est renseigné par les directions centrales en lien avec les établissements d’enseignement supérieur relevant de la culture. Cet indicateur suppose la mise en place d'un dispositif d'observation sur l'insertion professionnelle, piloté par la DDAI, alimenté par les établissements d’enseignement et traité pour chaque secteur par la direction de tutelle concernée (DAPA,  DAP,  DMDTS,  CNC,  DMF) sur la base d’études d’insertion  coordonnées par la DDAI et les directions de tutelle. Ce projet est en cours au ministère, notamment via l'élaboration d'un questionnaire sur l'insertion dont les résultats seront mentionnés dans la future  base de données enseignement supérieur Culture. L’étude menée tous les 3 ans par le CEREQ sur l’enseignement supérieur (« Génération 2001, 2004 »...) sera, dans l’édition 2007, élargie à l’enseignement supérieur artistique et culturel.
++ Commentaires techniques : NB : entre le PLF 2006 et le PLF 2007, l’indicateur a été enrichi de la contribution de la FEMIS et des écoles d’Art Pour les écoles d’architecture, en 1998 et 2004 a été menée une enquête basée sur un questionnaire standard adressé chaque année à 4 promotions sorties au cours de la décennie écoulée. Les informations ainsi collectées par les écoles nationales supérieures d'architecture (ENSA) ont été agrégées au niveau national afin de permettre une exploitation statistique centrale. Les taux qui figurent dans le tableau correspondent à des architectes qui pratiquent la maîtrise d’œuvre, notamment de la conception architecturale. L'inscription des 20 écoles nationales supérieures d'architecture dans un nouveau régime d'études (LMD) explique que l'enquête telle qu’elle avait été faite ne sera pas menée avant 2009 : en effet, les DPLG (architectes diplômés par le gouvernement) ne seront plus délivrés après fin 2007 et les premiers diplômés à la nouvelle manière ne pourront plus être pris en compte que courant 2009 (cf. les premiers diplômes d'Etat d'architecte ont été délivrés en 2006). Cette enquête portera alors sur les diplômes d'Etat d'architecte (DEA conférant le grade de master, bac + 5) et les habilitations à exercer la maîtrise d'oeuvre en nom propre (DEA + 1 année). En ce qui concerne le champ du spectacle vivant, les établissements d’enseignement supérieur mettent en place progressivement des dispositifs permettant de suivre le parcours professionnel des étudiants à l’issue des cursus d’études. Pour les interprètes, une étude pilotée par la DMDTS en collaboration avec le DEPS, portant sur les étudiants des CNSMD de Paris et de Lyon et sur les élèves de 14 conservatoires nationaux de région répartis équitablement sur le territoire national, est en cours. Cette étude a permis en 2006 de repérer les processus d'entrée dans le secteur professionnel. Sur la base de ces travaux, une  enquête quantitative est programmée en 2007 dont les résultats seront connus fin 2007/début 2008. En ce qui concerne le taux d’insertion des titulaires du DE ou CA musique dans les postes d’enseignants dans les ENM et CNR affiché en 2005, il ne comprend pas uniquement des diplômés de l’année 2002 mais également des années antérieures ou postérieures. Pour l’école du Louvre. La précédente enquête avait été réalisée en 02/2004 sur les élèves de 4ème année (1ère année de 2ème cycle) – titulaires du diplôme d’études supérieures-, et portait sur les promotions de 1999 à 2002. En raison du faible laps du temps entre l’obtention du diplôme (2002) et la réalisation de l’enquête, ont été retenus pour l’indicateur les diplômés de 2001. Ine nouvelle enquête a été réalisée en 2006, consacrée à tous les diplômés 2003 (premier et deuxième cycle). 408 questionnaires ont été envoyés et 212 ont pu être traitées, soit 52%. 160  élèves déclaraient exercer ou avoir exercé une activité professionnelle et 145 dans le domaine culturel, soit 68,4%. Pour la FEMIS, sont comptabilisés comme insérés, parmi l’ensemble des élèves d’une promotion, la part des diplômés en n ayant travaillé sur au moins un film au cours des années n+1, n+2, n+3 ; ce taux est inscrit en valeur n+3. Pour les écoles d'art, des études scientifiques conduites par le CNRS (IREDU) sur les diplômés 2003 à 36 mois de leur sortie des études donnent des indications significatives. Le taux global d’emploi  est de 80% pour les DNSEP 2003. Sources des données : A ce stade, cet indicateur est renseigné par les directions centrales en lien avec les établissements d’enseignement supérieur relevant de la culture. Cet indicateur suppose la mise en place d'un dispositif d'observation sur l'insertion professionnelle, piloté par la DDAI, alimenté par les établissements d’enseignement et traité pour chaque secteur par la direction de tutelle concernée (DAPA,  DAP,  DMDTS,  CNC,  DMF) sur la base d’études d’insertion  coordonnées par la DDAI et les directions de tutelle. Ce projet est en cours au ministère, notamment via l'élaboration d'un questionnaire sur l'insertion dont les résultats seront mentionnés dans la future  base de données enseignement supérieur Culture. L’étude menée tous les 3 ans par le CEREQ sur l’enseignement supérieur (« Génération 2001, 2004 »...) sera, dans l’édition 2007, élargie à l’enseignement supérieur artistique et culturel.
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->

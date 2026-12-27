@@ -2015,12 +2015,15 @@ ARH Bourgogne : 8 objectifs sur 13 du contrat ont été pleinement atteints (62%
 
 Au-delà des chiffres qui témoignent d’une bonne appropriation de la démarche par les ARH, l’expérimentation a permis, d’un point de vue méthodologique, d’améliorer la procédure d’élaboration et de négociation des contrats et, sur le fond, d’en renforcer la dimension stratégique par une densification des objectifs. - La généralisation des contrats à l’ensemble des agences, du fait de l’ampleur de la démarche, s’est étagée entre juin 2006 et février 2007. La DHOS dispose donc désormais d’un outil complet qui la conforte dans le pilotage et l’évaluation du système de soins mais dont les effets ne se déploieront véritablement qu’en 2007 en raison du calendrier indiqué précédemment. Les dialogues de gestion qui se dérouleront à la fin de l’année 2007 permettront d’évaluer les résultats de la première année de généralisation de la contractualisation Etat-ARH et le degré d’atteinte des objectifs dont le contenu a été, au demeurant, rehaussé (renforcement des objectifs liés à la maîtrise des dépenses hospitalières et à l’efficience des établissements en particulier). OBJECTIF n° 2 : Améliorer l’impact de l’évaluation du système de santé (du point de vue du citoyen)
 
+## INDICATEUR 2.1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies
+
 <!-- tableau id=p075-t307 pages=75 -->
-|  |
-| --- |
-| INDICATEUR 2.1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % Sans objet 85 86 87 86 ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | Sans objet | 85 | 86 | 87 | 86 |  |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 Les résultats du taux de suivi des recommandations de la Haute autorité de santé ont été conformes, en 2006, aux objectifs figurant au PAP 2006. Toutefois, pour des raisons tenant à la pertinence de l’indicateur et à l’indépendance de le Haute autorité de santé, il est prévu, dans le cadre du PAP 2008, de supprimer le présent objectif. Ce dernier sera remplacé par un objectif afférent à l’année-recherche. OBJECTIF n° 3 :  Répondre aux besoins de formation des étudiants en médecine (du point de vue de l’usager)
 

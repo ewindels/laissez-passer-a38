@@ -839,25 +839,11 @@ Source des données : Pôle emploi / DARES
 <!-- entete-page: 34 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p034-t113 pages=34 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - | 80 | 80 | 80 |
-| % | nd | nd | 100 | 100 | 100 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de recevabilité des dossiers de radiation ou signalement des demandeurs d’emploi indemnisés transmis par Pôle emploi. | % | - | - | 80 | 80 | 80 | 90 |
+| Taux de traitement par les services déconcentrés de l’Etat des dossiers de radiation ou de signalement des demandeurs d’emploi indemnisés. | % | nd | nd | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de recevabilité des dossiers de
-
-90
-
-radiation ou signalement des demandeurs d’emploi indemnisés transmis par Pôle emploi.
-
-Taux de traitement par les services
-
-100
-
-déconcentrés de l’Etat des dossiers de radiation ou de signalement des demandeurs d’emploi indemnisés.
 
 Précisions méthodologiques
 
@@ -1080,46 +1066,14 @@ Sources des données : ASP / DARES (enquête sortants de contrats aidés).
 <!-- entete-page: 38 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19 | 18 | 20 | 19 | 20 |
-| % | - | 35 |  | 35 | 40 |
-| % | 25* | 28 | 35 | 25 | 30 |
-| % | - | 34 |  | 40 | - |
-| % | - | 22 |  | 27 | 30 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’insertion dans l’emploi durable moins d’un an après l’entrée en CIVIS | % | 19 | 18 | 20 | 19 | 20 | 25 |
+| Taux d’insertion dans l’emploi à la sortie d’un EPIDe** | % | - | 35 |  | 35 | 40 | 50 |
+| Dont taux d’insertion dans l’emploi durable à la sortie d’un EPIDe** | % | 25* | 28 | 35 | 25 | 30 | 35 |
+| Taux de sortie positive à la sortie d’un contrat d’autonomie | % | - | 34 |  | 40 | - | - |
+| Dont taux d’insertion dans l’emploi durable à la sortie d’un contrat autonomie | % | - | 22 |  | 27 | 30 | - |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux d’insertion dans l’emploi durable
-
-25
-
-moins d’un an après l’entrée en CIVIS
-
-Taux d’insertion dans l’emploi à la sortie
-
-50
-
-d’un EPIDe**
-
-Dont taux d’insertion dans l’emploi durable
-
-35
-
-à la sortie d’un EPIDe**
-
-Taux de sortie positive à la sortie d’un
-
--
-
-contrat d’autonomie
-
-Dont taux d’insertion dans l’emploi durable
-
--
-
-à la sortie d’un contrat autonomie
 
 Précisions méthodologiques
 
@@ -6752,33 +6706,17 @@ Les effectifs intégralement gérés inclus dans le plafond d’emplois sont con
 <!-- tableau id=p195-t476 pages=195 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| ETPT | 10 151 | 10 603 | 10 680 | 10 680 | 10 532 |
-| m²/poste de travail | 17 | 16,2 | 15,9 | 15,9 |  |
-| €/m² | 19 | 20 | 20 | 20 | 20 |
-| Euros (CP)/m² * | 13 | 11 | 15 | 15 | 0 |
-| € | 2 244 754 | 3 217 933 |  | 1 502 521 |  |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio SUB / SHON | % |  |  |  |  |  |  |
+| Effectifs ETPT | ETPT | 10 151 | 10 603 | 10 680 | 10 680 | 10 532 | 10 457 |
+| Ratio SUN / Poste de travail | m²/poste de travail | 17 | 16,2 | 15,9 | 15,9 |  | ND |
+| Ratio entretien courant / SUB | €/m² | 19 | 20 | 20 | 20 | 20 | 20 |
+| Ratio entretien lourd / SUB | Euros (CP)/m² * | 13 | 11 | 15 | 15 | 0 | 0 |
+| Coût des travaux structurants | € | 2 244 754 | 3 217 933 |  | 1 502 521 |  |  |
 <!-- /tableau -->
 
-2013 Cible
-
-Ratio SUB / SHON
-
-Effectifs ETPT 10 457
-
-Ratio SUN / Poste de travail
-
-ND
-
-Ratio entretien courant / SUB 20
-
-Ratio entretien lourd / SUB
-
-0
-
-Coût des travaux structurants Précisions méthodologiques
+Précisions méthodologiques
 
 Le déploiement de CHORUS Immobilier nécessite un travail systématique de fiabilisation des données physiques. Cette opération n’est pas encore achevée et les données issues de Chorus immobilier dont dispose le programme pour analyser l’efficience de sa gestion s’avèrent incomplètes et insuffisamment actualisées. Les ratios d’efficience immobilière sont construits à partir des éléments suivants :
 

@@ -1011,47 +1011,15 @@ Les résultats de ces deux indicateurs relatifs à l’accidentologie sont extra
 <!-- tableau id=p031-t448 pages=31 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Note/10 | 7,10 | 7,10 | 7,30 | 7,30 | 6,95 |
-| Note/10 | 8,35 | 8,45 | 8,50 | 8,50 | 8,30 |
-| Note/10 | 9,10 | 9,30 | 9,20 | 9,20 | 9,05 |
-| Note/10 | 6,45 | 6,35 | 6,50 | 6,50 | 6,25 |
-| Note/10 | 7,65 | 7,80 | 7,80 | 7,80 | 7,70 |
-| Note/10 | 8,45 | 8,65 | 8,80 | 8,80 | 8,45 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 | 7,10 | 7,10 | 7,30 | 7,30 | 6,95 | 7,30 |
+| note relative à l’état physique du réseau autoroutier non concédé | Note/10 | 8,35 | 8,45 | 8,50 | 8,50 | 8,30 | 8,55 |
+| note relative à l’état physique du réseau concédé | Note/10 | 9,10 | 9,30 | 9,20 | 9,20 | 9,05 | 9,20 |
+| note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 | 6,45 | 6,35 | 6,50 | 6,50 | 6,25 | 6,80 |
+| note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 | 7,65 | 7,80 | 7,80 | 7,80 | 7,70 | 7,80 |
+| note relative aux services à l’usager sur le réseau concédé | Note/10 | 8,45 | 8,65 | 8,80 | 8,80 | 8,45 | 9,00 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-note relative à l’état physique du réseau
-
-7,30
-
-non concédé (hors autoroutes)
-
-note relative à l’état physique du réseau
-
-8,55
-
-autoroutier non concédé note relative à l’état physique du réseau
-
-9,20
-
-concédé note relative aux services à l’usager sur le
-
-6,80
-
-réseau non concédé (hors autoroutes)
-
-note relative aux services à l’usager sur le
-
-7,80
-
-réseau autoroutier non concédé note relative aux services à l’usager sur le
-
-9,00
-
-réseau concédé
 
 Commentaires techniques
 
@@ -3858,45 +3826,15 @@ Le dispositif d’aide au transport combiné ferroviaire et au transport combin�
 <!-- tableau id=p109-t166 pages=109 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 13,4 | 12,2 | 13,8 | 13,1 | 13,0 |
-| % | 7,0 | 7,4 | 8 | 7,4 | 6,8 |
-| % | 25,9 | 24,5 | 26,3 | 24,5 | 24,9 |
-| % | 8,5 | 8,7 | 8,8 | 8,7 | 8,6 |
-| % | 21,9 | 20,4 | 22,1 | 20,4 | 20,5 |
-| % | 5,1 | 5,1 | 5,3 | 5,1 | 4,4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % trafic total sur la façade Manche - Mer du Nord | % | 13,4 | 12,2 | 13,8 | 13,1 | 13,0 | ≥ 14 |
+| % trafic conteneurisé sur la façade Manche - Mer du Nord | % | 7,0 | 7,4 | 8 | 7,4 | 6,8 | ≥ 8,5 |
+| % trafic total sur la façade Atlantique | % | 25,9 | 24,5 | 26,3 | 24,5 | 24,9 | ≥ 26,3 |
+| % trafic conteneurisé sur la façade Atlantique | % | 8,5 | 8,7 | 8,8 | 8,7 | 8,6 | ≥ 8,8 |
+| % trafic total sur la façade Méditerranée | % | 21,9 | 20,4 | 22,1 | 20,4 | 20,5 | ≥ 22,1 |
+| % trafic conteneurisé sur la façade Méditerranée | % | 5,1 | 5,1 | 5,3 | 5,1 | 4,4 | ≥ 5,5 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-% trafic total sur la façade Manche - Mer
-
-≥ 14
-
-du Nord
-
-% trafic conteneurisé sur la façade Manche
-
-≥ 8,5
-
-- Mer du Nord
-
-% trafic total sur la façade Atlantique ≥ 26,3
-
-% trafic conteneurisé sur la façade
-
-≥ 8,8
-
-Atlantique
-
-% trafic total  sur la façade Méditerranée ≥ 22,1
-
-% trafic conteneurisé sur la façade
-
-≥ 5,5
-
-Méditerranée
 
 Commentaires techniques
 
@@ -8078,32 +8016,12 @@ Cet indicateur a été défini par l’Organisation Météorologique Mondiale (O
 <!-- tableau id=p248-t607 pages=248 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 99,6 | 100,2 | 99,1 | 99,1 | 104,02 |
-| Indice | 98,8 | 95 | 100,4 | 87,4 | 87,1 |
-| Indice | 125,1 | 154,2 | 133 | 160 | 161,48 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) | Indice | 99,6 | 100,2 | 99,1 | 99,1 | 104,02 | 99,1 |
+| Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) | Indice | 98,8 | 95 | 100,4 | 87,4 | 87,1 | 100,6 |
+| Evolution des gains de productivité réalisés sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100) | Indice | 125,1 | 154,2 | 133 | 160 | 161,48 | 106 |
 <!-- /tableau -->
-
-2008 Cible PAP 2008
-
-Evolution en euros constants du coût de la
-
-99,1
-
-mission de service public à partir de la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-100,6
-
-sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-106
-
-sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100)
 
 Commentaires techniques
 
@@ -11391,32 +11309,12 @@ Ne pouvant être mesuré que tous les 4 ans, à l’occasion d’une campagne de
 <!-- tableau id=p350-t342 pages=350 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 79,6 | 87 | 94 | 92 | 91 |
-| % | nd | 83 | 91 | 88 | 86 |
-| % | nd | 89 | 90 | 92 | 92 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles | % | 79,6 | 87 | 94 | 92 | 91 | 100 |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales | % | nd | 83 | 91 | 88 | 86 | 96 |
+| Taux de conformité aux normes européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH | % | nd | 89 | 90 | 92 | 92 | 95 |
 <!-- /tableau -->
-
-2011 Cible PAP 2008
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles
-
-Taux de conformité aux normes
-
-96
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales
-
-Taux de conformité aux normes
-
-95
-
-européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH
 
 Commentaires techniques
 
@@ -17110,31 +17008,15 @@ Commentaires des résultats de l’indicateur 4.1 : L'indicateur ne porte que su
 <!-- tableau id=p511-t166 pages=511 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| €/surface utile (m2) (indice) | 161,13 | 147 | 170 | 174 | 137,76 |
-| + | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
-| €/surface utile (m2) (indice) | 55,00 | 55 | 58,00 | 58 | 58 |
-| + | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion immobilière: €/surface utile(m2)en administration centrale | €/surface utile (m2) | 161,13 | 147 | 170 | 174 | 137,76 | 183 |
+| Indice INSEE des loyers au 31/12 | (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,5 | 122 |
+| Gestion immobilière: €/surface utile (m2) en service déconcentré | €/surface utile (m2) | 55,00 | 55 | 58,00 | 58 | 58 | 62,50 |
+| Indice INSEE des loyers au 31/12 | (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,5 | 122 |
 <!-- /tableau -->
 
-2011 Cible PAP 2008
-
-Gestion immobilière: €/surface utile(m2)en
-
-183
-
-administration centrale
-
-Indice INSEE des loyers au 31/12 122
-
-Gestion immobilière: €/surface utile (m2)
-
-62,50
-
-en service déconcentré
-
-Indice INSEE des loyers au 31/12 122 Commentaires techniques
+Commentaires techniques
 
 L’indicateur de performance 5.2 du programme CPPEDAD se compose de deux natures de dépenses :
 

@@ -690,56 +690,22 @@ L’année 2008 sera toute entière marquée par la préparation puis l’exerci
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 29 -->
 
 <!-- tableau id=p029-t113 pages=29 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | 5 | 3 | 3 | 3 | 4 |
-| Tendance | 5 | 5 | 5 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 5 | 5 |
-| Tendance | 5 | 5 | 5 | 4 | 5 |
-| Tendance | 5 | 5 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 5 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 5 |
-| Tendance | 4 | 2 | 4 | 3 | 4 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.Budget | Tendance | 5 | 3 | 3 | 3 | 4 | 4 |
+| 3.Marché intérieur | Tendance | 5 | 5 | 5 | 4 | 4 | 4 |
+| 4.Croissance durable | Tendance | 4 | 4 | 4 | 5 | 5 | 5 |
+| 5.Justice et affaires intérieures (JAI) | Tendance | 5 | 5 | 5 | 4 | 5 | 5 |
+| 6.Elargissement | Tendance | 5 | 5 | 4 | 4 | 4 | 4 |
+| 7.Stabilisation environnement immédiat de l’UE | Tendance | 4 | 4 | 4 | 4 | 4 | 4 |
+| 8.Relation de l’UE avec les Etats-Unis | Tendance | 4 | 4 | 4 | 4 | 4 | 4 |
+| 9.Relations de l’UE avec ses autres grands partenaires | Tendance | 4 | 4 | 4 | 4 | 4 | 4 |
+| 10.Affirmation du rôle de l’UE dans le monde | Tendance | 4 | 4 | 5 | 4 | 4 | 4 |
+| 11.Développement de la PESD | Tendance | 4 | 4 | 4 | 4 | 5 | 5 |
+| 12.Relations commerciales extérieures | Tendance | 4 | 2 | 4 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-2009 Cible
-
-2.Budget 4
-
-3.Marché intérieur 4
-
-4.Croissance durable 5
-
-5.Justice et affaires intérieures (JAI) 5
-
-6.Elargissement 4
-
-7.Stabilisation environnement immédiat de
-
-4
-
-l’UE
-
-8.Relation de l’UE avec les Etats-Unis 4
-
-9.Relations de l’UE avec ses autres grands
-
-4
-
-partenaires
-
-10.Affirmation du rôle de l’UE dans le
-
-4
-
-monde
-
-11.Développement de la PESD 5
-
-12.Relations commerciales extérieures 4 Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), DCE (Direction de la coopération européenne), PESC (Service de la politique européenne de sécurité et de défense) et ASD (Direction des affaires stratégiques, de sécurité et du désarmement). Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’un dossier européen, un 4 ou un 5  est mis dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les priorités principales suivies par le programme 105 et retenues dans le cadre de ce document sont : Sous indicateur 1 – « Avenir de l’Union » :
+Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), DCE (Direction de la coopération européenne), PESC (Service de la politique européenne de sécurité et de défense) et ASD (Direction des affaires stratégiques, de sécurité et du désarmement). Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’un dossier européen, un 4 ou un 5  est mis dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les priorités principales suivies par le programme 105 et retenues dans le cadre de ce document sont : Sous indicateur 1 – « Avenir de l’Union » :
 
 Objectif : Permettre à l’Union européenne de répondre aux interrogations qui, lors du processus de ratification du traité constitutionnel, se sont exprimées sur le sens et les développements du projet européen. Bilan 2006 – 2007 : 1/ Le Conseil européen de juin 2006 avait donné mandat à la présidence allemande pour faire le point sur l‘état des débats relatifs au projet de traité constitutionnel et explorer les évolutions futures possibles. Sur cette base, les présidences suivantes ont poursuivi le travail. Les décisions concrètes devraient être prises au plus tard au second semestre 2008, c’est-à-dire sous présidence française. 2/ La déclaration du 25 mars 2007, marquant le 50ème anniversaire des traités de Rome, a été adoptée à Berlin. 3/ Sans attendre les échéances, le Conseil européen de juin 2006 a décidé, sur proposition française, d’améliorer, sans modifier les traités, le fonctionnement des institutions par des mesures pragmatiques : transparence des travaux du Conseil, études d’impact en matière sociale, meilleure association des parlements nationaux au processus de décision. Les travaux se poursuivent pour faciliter la prise de décision en matière de justice et d’affaires intérieures, mais se heurtent à de fortes oppositions de certains États membres. 4/ A la demande du Président de la République, des initiatives ont été prises pour sensibiliser et mieux associer les Français à l’action de l’Europe. Les parlementaires nationaux, les partenaires sociaux, les élus locaux sont désormais mieux associés aux processus de décision européens. Les financements européens contribuant aux projets d’un coût total supérieur à 500 000 € sont désormais signalés par des panneaux. Le site Internet « www.touteleurope.fr », lancé en partenariat avec la Commission européenne, est actuellement consulté par plus de 10.000 visiteurs chaque jour. La géographie, l’histoire, les institutions et l’action concrète de l’Union européenne ont été intégrés dans le « socle commun des connaissances » partagé par tous les jeunes élèves. Un cycle des Hautes études européennes rassemblant des jeunes décideurs de tous les horizons a été créé. 5/ Le Conseil européen des 21 et 22 juin 2007 est parvenu à un accord sur les dispositions d'un traité modificatif et a adopté un mandat précis pour la conférence intergouvernementale (CIG) qui doit procéder à la modification des traités existants. La CIG s'est ouverte le 23 juillet. Ainsi que la France l'a souhaité, les principales innovations institutionnelles agréées en 2004 seront insérées dans les traités modifiés afin d’améliorer le fonctionnement de l’Union, de renforcer sa place sur la scène internationale et de mieux prendre en compte la démocratie européenne. Cet exercice devrait pouvoir être conduit rapidement et s’achever avant la fin de l’année, pour une adoption du texte au Conseil européen de décembre. Le « concept constitutionnel », qui consistait à abroger tous les traités actuels pour les remplacer par une « constitution », est donc abandonné. Évaluation : Contribution importante du programme 105, en particulier en ce qui concerne la capacité d’absorption de l’UE (voir sous-indicateur 6), la prise en compte du rejet du projet de traité constitutionnel par les Français dans le cadre des directives fixées par le Chef de l’Etat et le Premier Ministre, la réflexion institutionnelle et l’amélioration de l’implication de la société civile dans les enjeux européens. Perspectives : Le débat sur l’avenir de l’Union est appelé à se poursuivre, compte-tenu également du rendez-vous fixé en 2008-2009 par le Conseil européen en décembre 2005 (voir point 2). La préparation à la présidence française du Conseil de l’Union, qui se tiendra au second semestre 2008, se poursuit, désormais en étroite coopération avec le Secrétariat général de la présidence créé en juin 2007.
 
@@ -920,68 +886,26 @@ Conformément à un engagement ancien et profond, la France souhaite contribuer 
 <!-- tableau id=p039-t156 pages=39 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 14 | 14 | 14 | 13 | 13 |
-| Tendance | 4,1 | 4 | 4 | 4,1 | 4,1 |
-| Tendance | 5 | 4 | 3 | 4 | 4 |
-| Tendance | 2 | 3 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 4 | 4 | 4 |
-| Tendance | 5 | 4 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 4 | 5 | 5 |
-| Tendance | 3 | 4 | 4 | 4 | 5 |
-| Tendance | 5 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 3 | 5 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
-| Tendance | 4 | 4 | 4 | 4 | 4 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de négociations retenues dans le cadre de ce document | Nombre | 14 | 14 | 14 | 13 | 13 | 14 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5) | Tendance | 4,1 | 4 | 4 | 4,1 | 4,1 | 5 |
+| 1.Bioéthique | Tendance | 5 | 4 | 3 | 4 | 4 | 5 |
+| 2.Diversité biologique | Tendance | 2 | 3 | 4 | 4 | 4 | 5 |
+| 3.Règlement sanitaire international | Tendance | 5 | 5 | 4 | 4 | 4 | 5 |
+| 4.Diversité culturelle | Tendance | 5 | 4 | 4 | 4 | 4 | 5 |
+| 5.Disparitions forcées | Tendance | 5 | 5 | 4 | 5 | 5 | 5 |
+| 6.Populations autochtones | Tendance | 3 | 4 | 4 | 4 | 5 | 5 |
+| 7.Dopage dans le sport | Tendance | 5 | 4 | 4 | 4 | 4 | 5 |
+| 8.Société de l’information | Tendance | 4 | 3 | 5 | 4 | 4 | 5 |
+| 9.Financement innovant du développement | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
+| 10.Négociation climat | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
+| 11.Prolifération des armes de destruction massive | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
+| 12.Terrorisme et criminalité organisée | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
+| 13.Dissémination classique | Tendance | 4 | 4 | 4 | 4 | 4 | 5 |
 <!-- /tableau -->
 
-2009 Cible
-
-Nombre de négociations retenues dans le
-
-14
-
-cadre de ce document
-
-Moyenne de l’évaluation de la contribution
-
-5
-
-du programme 105 à leur réussite (sur 5)
-
-1.Bioéthique 5
-
-2.Diversité biologique 5
-
-3.Règlement sanitaire international 5
-
-4.Diversité culturelle 5
-
-5.Disparitions forcées 5
-
-6.Populations autochtones 5
-
-7.Dopage dans le sport 5
-
-8.Société de l’information 5
-
-9.Financement innovant du développement 5
-
-10.Négociation climat 5
-
-11.Prolifération des armes de destruction
-
-5
-
-massive
-
-12.Terrorisme et criminalité organisée 5
-
-13.Dissémination classique 5 Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), NUOI (Direction des Nations unies et organisations internationales), DE (Direction des affaires économiques et financières), ASD (Direction des affaires stratégiques, de sécurité et du désarmement). Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une négociation, un 4 ou un 5 est mis dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les principales négociations suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 – « la bioéthique » :
+Précisions méthodologiques : Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), NUOI (Direction des Nations unies et organisations internationales), DE (Direction des affaires économiques et financières), ASD (Direction des affaires stratégiques, de sécurité et du désarmement). Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une négociation, un 4 ou un 5 est mis dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les principales négociations suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 – « la bioéthique » :
 
 Objectif : Disposer d’une Déclaration fixant un ensemble de principes universels en matière de bioéthique relatifs aux êtres humains et ouvrant la voie à une convention. Bilan 2006-2007 : La Déclaration Universelle sur la bioéthique et les droits de l'Homme a été adoptée par les États membres de l'UNESCO en 2005. Elle fixe, dans son champ d'application, une large gamme de principes, tels que : dignité humaine et droits de l'Homme ; maximisation des effets bénéfiques ; autonomie et responsabilité individuelle ; consentement ; respect de la vulnérabilité humaine et de l'intégrité personnelle, vie privée et confidentialité, égalité, justice et équité ; non-discrimination et non-stigmatisation ; partage des bienfaits ; protection des générations futures ; protection de l'environnement, de la biosphère et de la biodiversité. Perspectives : Nous comptons maintenir à l’ordre du jour de notre diplomatie les questions traitées par la Déclaration, afin de favoriser, éventuellement, l’élaboration d’instruments contraignants fondés sur les principes qu’elle a établis. Sous-indicateur 2- « la promotion de la diversité biologique » :
 
@@ -1042,55 +966,19 @@ Objectif : Veiller à l’application des instruments d’interdiction (Conventi
 <!-- tableau id=p043-t156 pages=43 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 6 | 6 | 6 | 6 | 6 |
-| Tendance | 4,2 | 4,3 | 4,3 | 4,3 | 4,3 |
-| Tendance | 3 | 5 | 5 | 4 | 4 |
-| Tendance | 3 | 3 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 5 | 5 | 4 |
-| Tendance | 4 | 3 | 4 | 3 | 4 |
-| Tendance | 5 | 5 | 4 | 4 | 4 |
-| Tendance | 5 | 5 | 4 | 4 | 5 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réformes retenues dans le cadre de ce document | Nombre | 6 | 6 | 6 | 6 | 6 | 6 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5) | Tendance | 4,2 | 4,3 | 4,3 | 4,3 | 4,3 | 4,8 |
+| 1.Gouvernance internationale de l’environnement | Tendance | 3 | 5 | 5 | 4 | 4 | 5 |
+| 2.Conseil de sécurité | Tendance | 3 | 3 | 4 | 4 | 4 | 5 |
+| 3.Consolidation de la paix | Tendance | 5 | 5 | 5 | 5 | 4 | 4 |
+| 4.Gouvernance internationale en matière économique et sociale | Tendance | 4 | 3 | 4 | 3 | 4 | 4 |
+| 5.Promotion et protection des droits de l’homme | Tendance | 5 | 5 | 4 | 4 | 4 | 5 |
+| 6.Réforme de l’OCDE | Tendance | 5 | 5 | 4 | 4 | 5 | 5 |
 <!-- /tableau -->
 
-2009 Cible
-
-Nombre de réformes retenues dans le
-
-6
-
-cadre de ce document
-
-Moyenne de l’évaluation de la contribution
-
-4,8
-
-du programme 105 à leur réussite (sur 5)
-
-1.Gouvernance internationale de
-
-5
-
-l’environnement
-
-2.Conseil de sécurité 5
-
-3.Consolidation de la paix 4
-
-4.Gouvernance internationale en matière
-
-4
-
-économique et sociale
-
-5.Promotion et protection des droits de
-
-5
-
-l’homme
-
-6.Réforme de l’OCDE 5 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : SP105 (Secrétariat du programme 105), MMCG (Mission ministérielle de contrôle de gestion), NUOI (Direction des Nations unies et organisations internationales),  et DE (Direction des affaires économiques et financières).
 
@@ -3460,56 +3348,18 @@ Nos établissements scolaires à travers le monde, animés par l’Agence pour l
 <!-- tableau id=p106-t340 pages=106 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 71 763 | 75 435 | 72 510 | 76 127 | 76 819 |
-| % | 45,2 | 46,1 | 45,2 | 46,1 | 46,1 |
-| Nombre | 66 133 | 66 272 | 66 821 | 66 880 | 67 488 |
-| % | 41,6 | 40,5 | 41,6 | 40,5 | 40,5 |
-| Nombre | 21 050 | 21 838 | 21 269 | 22 038 | 22 238 |
-| % | 13,2 | 13,3 | 13,2 | 13,3 | 13,3 |
-| Nombre | 158 946 | 163 545 | 160 600 | 165 045 | 166 545 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’enfants français dans les établissements d’enseignement français à l’étranger | Nombre | 71 763 | 75 435 | 72 510 | 76 127 | 76 819 | 78 000 |
+| Part d’enfants français dans les établissements d’enseignement français à l’étranger | % | 45,2 | 46,1 | 45,2 | 46,1 | 46,1 | 46 |
+| Nombre d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | Nombre | 66 133 | 66 272 | 66 821 | 66 880 | 67 488 | 68 500 |
+| Part d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | % | 41,6 | 40,5 | 41,6 | 40,5 | 40,5 | 41 |
+| Nombre d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | Nombre | 21 050 | 21 838 | 21 269 | 22 038 | 22 238 | 22 045 |
+| Part d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | % | 13,2 | 13,3 | 13,2 | 13,3 | 13,3 | 13 |
+| Total | Nombre | 158 946 | 163 545 | 160 600 | 165 045 | 166 545 | 169 545 |
 <!-- /tableau -->
 
-2010 Cible
-
-Nombre d’enfants français dans les
-
-78 000
-
-établissements d’enseignement français à l’étranger
-
-Part d’enfants français dans les
-
-46
-
-établissements d’enseignement français à l’étranger
-
-Nombre d’enfants étrangers nationaux
-
-68 500
-
-dans les établissements d’enseignement français à l’étranger
-
-Part d’enfants étrangers nationaux dans
-
-41
-
-les établissements d’enseignement français à l’étranger
-
-Nombre d’enfants étrangers tiers dans les
-
-22 045
-
-établissements d’enseignement français à l’étranger
-
-Part d’enfants étrangers tiers dans les
-
-13
-
-établissements d’enseignement français à l’étranger
-
-Total 169 545 Précisions méthodologiques : Sources des données : AEFE. L’indicateur rend compte de l’évolution du nombre d’élèves scolarisés dans les établissements d’enseignement français à l’étranger. Dans la mesure où l’inscription à nos établissements résulte d’un libre choix, la connaissance des effectifs scolarisés permet d’apprécier l’attractivité du système éducatif français. Pour une année N, sont comptabilisées les inscriptions de la rentrée scolaire N/N+1 dans les établissements à gestion directe (EGD) et les sections homologuées des établissements conventionnés (CONV) et pour tous les cycles à l'exception du post-bac. Le nombre d'établissements entrant dans le périmètre de l'indicateur peut donc varier d'une année sur l'autre. La liste des établissements est publiée au Journal Officiel autant que de besoin. La publication prise en compte pour ce PAP est celle de juillet 2006 : 253 établissements dont 73 EGD et 180 CONV. Hypothèses retenues : Augmentation de + de 4 500 élèves 2005/2006. Évolution de la répartition entre nationalités à compter de 2006 (sources « stats et ratios » au 1er janvier 2007) : la forte augmentation des élèves en 2006 profite essentiellement aux familles françaises et la limitation de la capacité d’accueil conduit au refus de nationaux étrangers. Le risque, à terme, est de limiter fortement la capacité du réseau à être un instrument de rayonnement efficace dans le pays d’accueil mais le rééquilibrage peut passer par une extension maîtrisée du réseau portant sur les moyens matériels et humains, immobiliers, ainsi que, lorsque localement les conditions le permettent, le relais par d’autres dispositifs spécialisés (Mission laïque française par exemple).
+Précisions méthodologiques : Sources des données : AEFE. L’indicateur rend compte de l’évolution du nombre d’élèves scolarisés dans les établissements d’enseignement français à l’étranger. Dans la mesure où l’inscription à nos établissements résulte d’un libre choix, la connaissance des effectifs scolarisés permet d’apprécier l’attractivité du système éducatif français. Pour une année N, sont comptabilisées les inscriptions de la rentrée scolaire N/N+1 dans les établissements à gestion directe (EGD) et les sections homologuées des établissements conventionnés (CONV) et pour tous les cycles à l'exception du post-bac. Le nombre d'établissements entrant dans le périmètre de l'indicateur peut donc varier d'une année sur l'autre. La liste des établissements est publiée au Journal Officiel autant que de besoin. La publication prise en compte pour ce PAP est celle de juillet 2006 : 253 établissements dont 73 EGD et 180 CONV. Hypothèses retenues : Augmentation de + de 4 500 élèves 2005/2006. Évolution de la répartition entre nationalités à compter de 2006 (sources « stats et ratios » au 1er janvier 2007) : la forte augmentation des élèves en 2006 profite essentiellement aux familles françaises et la limitation de la capacité d’accueil conduit au refus de nationaux étrangers. Le risque, à terme, est de limiter fortement la capacité du réseau à être un instrument de rayonnement efficace dans le pays d’accueil mais le rééquilibrage peut passer par une extension maîtrisée du réseau portant sur les moyens matériels et humains, immobiliers, ainsi que, lorsque localement les conditions le permettent, le relais par d’autres dispositifs spécialisés (Mission laïque française par exemple).
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 185 Rayonnement culturel et scientifique 107 -->
@@ -4986,47 +4836,19 @@ La cible fixée est le maintien de cet indicateur pour les années 2008 et 2009.
 <!-- tableau id=p154-t544 pages=154 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 35 | 31 | 35 | 35 | 35 |
-| € | 8 | 4 | 5 | 3-4 | 3-4 |
-| € | ND | 19 | 16 | voir nota | voir nota |
-| € | 45 | 44 | 45 | 45 | 45 |
-| € | 5 | 5 | 5 | 5 | 5 |
-| € | 45 | 31 | 45 | 35 | 35 |
-| € | 5 | 5 | 5 | 5 | 5 |
-| € | 20 | 21 | voir nota | voir nota | voir nota |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instruction du passeport (réseau) | € | 35 | 31 | 35 | 35 | 35 | 35 |
+| Fabrication du passeport (CTDS) | € | 8 | 4 | 5 | 3-4 | 3-4 | 3-4 |
+| Fabrication du passeport (Imprimerie nationale) | € | ND | 19 | 16 | voir nota | voir nota | voir nota |
+| Instruction des cartes nationales d’identité sécurisées (réseau) | € | 45 | 44 | 45 | 45 | 45 | 45 |
+| Transmission des cartes nationales d’identité sécurisées (CTDS) | € | 5 | 5 | 5 | 5 | 5 | 5 |
+| Actes d’état civil - établissement (SCEC) | € | 45 | 31 | 45 | 35 | 35 | 35 |
+| Actes d’état civil - exploitation (SCEC) | € | 5 | 5 | 5 | 5 | 5 | 5 |
+| Visas | € | 20 | 21 | voir nota | voir nota | voir nota | voir nota |
 <!-- /tableau -->
 
-2009 Cible
-
-Instruction du passeport (réseau) 35
-
-Fabrication du passeport (CTDS) 3-4
-
-Fabrication du passeport (Imprimerie
-
-voir nota
-
-nationale)
-
-Instruction des cartes nationales d’identité
-
-45
-
-sécurisées (réseau)
-
-Transmission des cartes nationales
-
-5
-
-d’identité sécurisées (CTDS)
-
-Actes d’état civil - établissement (SCEC) 35
-
-Actes d’état civil - exploitation (SCEC) 5
-
-Visas voir nota Les demandes de passeports, CNIS et de visas (autorisations administratives d’entrée sur le territoire français) sont instruites dans le réseau : par conséquent, le coût de l’instruction dans les postes doit être le cœur de l’analyse. Cet indicateur est renseigné sur la base des postes pilotes du contrôle de gestion (2005 : Barcelone, Bratislava, Budapest, Dakar, Londres, Madrid, Pékin, Prague et Vienne ; 2006 : Bangkok, Barcelone, Bratislava, Bruxelles, Budapest, Dakar, Genève, Londres, Madrid, Pékin, Pondichéry, Prague, Vienne et Wellington). En 2006, les postes pilotes couvrent : 29% des délivrances de passeports, 32% des délivrances de CNIS et 13% des délivrances de visas. Ces prestations sont donc calculées en coût direct réseau, c’est à dire avec les seules charges de personnel, sans prise en compte des coûts immobiliers ou de fonctionnement tant du programme 105 que du programme 151. Les éléments liés à la comptabilité d’analyse des coûts ne sont pas pris en compte.
+Les demandes de passeports, CNIS et de visas (autorisations administratives d’entrée sur le territoire français) sont instruites dans le réseau : par conséquent, le coût de l’instruction dans les postes doit être le cœur de l’analyse. Cet indicateur est renseigné sur la base des postes pilotes du contrôle de gestion (2005 : Barcelone, Bratislava, Budapest, Dakar, Londres, Madrid, Pékin, Prague et Vienne ; 2006 : Bangkok, Barcelone, Bratislava, Bruxelles, Budapest, Dakar, Genève, Londres, Madrid, Pékin, Pondichéry, Prague, Vienne et Wellington). En 2006, les postes pilotes couvrent : 29% des délivrances de passeports, 32% des délivrances de CNIS et 13% des délivrances de visas. Ces prestations sont donc calculées en coût direct réseau, c’est à dire avec les seules charges de personnel, sans prise en compte des coûts immobiliers ou de fonctionnement tant du programme 105 que du programme 151. Les éléments liés à la comptabilité d’analyse des coûts ne sont pas pris en compte.
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et étrangers en France 155 -->

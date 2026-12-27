@@ -2112,31 +2112,15 @@ L’objectif d’accessibilité et de clarté de la norme fiscale ainsi que de l
 <!-- tableau id=p063-t310 pages=63 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 0 | 2 | 0 | 1 | 1 |
-| % | 0 | 22 | 0 | 50 | 50 |
-| Nombre | 0 | 2 | 0 | 1 | 1 |
-| % | 0 | 22 | 0 | 50 | 50 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 0 | 2 | 0 | 1 | 1 | 0 |
+| Pourcentage | % | 0 | 22 | 0 | 50 | 50 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 0 | 2 | 0 | 1 | 1 | 0 |
+| Pourcentage | % | 0 | 22 | 0 | 50 | 50 | 0 |
 <!-- /tableau -->
 
-2008 Cible PAP 2008
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-Pourcentage 0 Commentaires techniques
+Commentaires techniques
 
 Les données de base de l’indicateur sont les directives non encore transposées et rentrant dans le périmètre de compétence des directions participant au programme, la Direction générale du trésor et de la politique économique (DGTPE) étant plus spécifiquement concernée. L’indicateur dénombre en flux les directives qui devraient être transposées pendant l’année et qui ne l’ont pas été. L’échéance de transposition prise en compte est celle fixée par chaque directive. Il est par ailleurs fait une distinction selon que la transposition implique des mesures de nature législative (sous-indicateur 1) ou réglementaire (sous-indicateur 2). En pourcentage, l’indicateur exprime un rapport entre d’une part au numérateur, le nombre de directives dont la date limite de transposition a été atteinte au cours de l’année de référence et pour lesquelles aucune mesure de transposition n’est intervenue, et d’autre part au dénominateur, le nombre de directives arrivées à échéance entre le 1er janvier et le 31 décembre de l’année de référence et pour lesquelles la transposition est intervenue. Le traitement des données de base revient à la DGTPE en liaison avec le Secrétariat général des affaires européennes (SGAE) qui recense les différents textes restant à transposer selon qu’ils impliquent l’adoption de dispositions de nature législative ou réglementaire. Deux limites méritent d’être signalées. D’une part, le recensement des directives non transposées ne rend pas compte des difficultés juridiques de transposition propres à chaque texte, et d’autre part, l’ensemble du calendrier de transposition n’est pas sous la maîtrise entière des services concernés ; notamment, s’agissant des transpositions par voie législative, certaines peuvent être retardées à défaut de véhicule législatif approprié, et par voie de conséquence l’adoption des textes réglementaires d’application. L’indicateur rend néanmoins compte de la performance globale de l’Etat à respecter ses engagements européens et internationaux. Il peut utilement être mis en perspective avec le second indicateur propre à cet objectif. Ils traduisent conjointement la performance de l’Etat à faire face aux chantiers de transposition de l’année et à rattraper les éventuels retards de transposition des années antérieures.
 

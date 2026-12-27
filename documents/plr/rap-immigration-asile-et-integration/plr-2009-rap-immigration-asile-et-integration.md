@@ -806,53 +806,15 @@ Source des données : Ministère de l'Intérieur, de l'Outre-mer et des collecti
 <!-- tableau id=p031-t420 pages=31 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 103 556 | 111 692 | 110 000 | 105 700 | 96 109 |
-| Nbre | 32 310 | 30 225 | 40 000 | 32 493 | 35 088 |
-| % | 31,51 | 31,30 | - |  | 27,57 |
-| % | 29,48 | 22,83 | - |  | 19,01 |
-| % | 51,28 | 54,21 | - |  | 53,96 |
-| % | 25,00 | 19,94 | - |  | 26,59 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de personnes mises en cause au titre de l’index 69 de l’état 4001 | Nbre | 103 556 | 111 692 | 110 000 | 105 700 | 96 109 | >120 000 |
+| Nombre de personnes mises en cause au titre de l’index 69 de l’état 4001 dans les DOM et à Mayotte | Nbre | 32 310 | 30 225 | 40 000 | 32 493 | 35 088 | 40 000 |
+| Proportion d’étrangers mis en cause pour travail dissimulé | % | 31,51 | 31,30 | - |  | 27,57 | - |
+| Proportion d’étrangers mis en cause pour travail dissimulé dans les DOM-COM | % | 29,48 | 22,83 | - |  | 19,01 | - |
+| Proportion d’étrangers mis en cause pour emploi d’étrangers sans titre | % | 51,28 | 54,21 | - |  | 53,96 | - |
+| Proportion d’étrangers mis en cause pour emploi d’étrangers sans titre dans les DOM-COM | % | 25,00 | 19,94 | - |  | 26,59 | - |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Nombre de personnes mises en cause au
-
->120 000
-
-titre de l’index 69 de l’état 4001
-
-Nombre de personnes mises en cause au
-
-40 000
-
-titre de l’index 69 de l’état 4001 dans les DOM et à Mayotte
-
-Proportion d’étrangers mis en cause pour
-
--
-
-travail dissimulé
-
-Proportion d’étrangers mis en cause pour
-
--
-
-travail dissimulé dans les DOM-COM
-
-Proportion d’étrangers mis en cause pour
-
--
-
-emploi d’étrangers sans titre
-
-Proportion d’étrangers mis en cause pour
-
--
-
-emploi d’étrangers sans titre dans les DOM-COM
 
 Commentaires techniques
 

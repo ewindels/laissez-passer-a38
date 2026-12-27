@@ -5257,32 +5257,12 @@ Source des données : le nombre de doses unités (NODU) de pesticides est calcul
 <!-- tableau id=p164-t664 pages=164 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 18,6 | 14 | 18 | 18 | 17 |
-| % | 0,04 | 0,14 | <0,05 | <0,05 | <0,05 |
-| % |  | 38 |  | 55 | 65 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’élevages ne respectant pas les normes de santé publique vétérinaire dans le domaine de l’identification et de la traçabilité des bovins | % | 18,6 | 14 | 18 | 18 | 17 | 16 |
+| Taux d’élevage ne respectant pas les normes de santé publique vétérinaire dans le domaine des résidus d’antibiotiques chez les porcins | % | 0,04 | 0,14 | <0,05 | <0,05 | <0,05 | <0,05 |
+| Taux d’identification par repères électroniques des populations ovine et caprine | % |  | 38 |  | 55 | 65 | 70 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux d’élevages ne respectant pas les
-
-16
-
-normes de santé publique vétérinaire dans le domaine de l’identification et de la traçabilité des bovins
-
-Taux d’élevage ne respectant pas les
-
-<0,05
-
-normes de santé publique vétérinaire dans le domaine des résidus d’antibiotiques chez les porcins
-
-Taux d’identification par repères
-
-70
-
-électroniques des populations ovine et caprine
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 165 -->

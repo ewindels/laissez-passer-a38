@@ -1096,32 +1096,12 @@ Comme c’était déjà le cas en 2006, année de préparation de la première c
 <!-- tableau id=p034-t589 pages=34 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Jours | 32,22 | 41,5 | 30,0 | 30,0 | 23,87 |
-| Jours | 4,74 | 5,20 | 4,60 | 4,60 | 4,60 |
-| Jours | ND | ND | ND | ND | ND |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai global de paiement des dépenses de l’Etat. | Jours | 32,22 | 41,5 | 30,0 | 30,0 | 23,87 | 28,0 |
+| Délai moyen de paiement par les comptables des dépenses de l’Etat. | Jours | 4,74 | 5,20 | 4,60 | 4,60 | 4,60 | 4,50 |
+| Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application Hélios) | Jours | ND | ND | ND | ND | ND | 9,0 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Délai global de paiement des dépenses de
-
-28,0
-
-l’Etat.
-
-Délai moyen de paiement par les
-
-4,50
-
-comptables des dépenses de l’Etat.
-
-Délai de paiement par les comptables des
-
-9,0
-
-dépenses du secteur local (collectivités sous l’application Hélios)
 
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales. La pertinence statistique du délai moyen de paiement des dépenses du secteur public local par les comptables du Trésor, qui sera pour sa part calculé à partir de fin 2008, dépendra du plan de déploiement de l’application Helios, et notamment de la date d’intégration des postes gérant des grandes collectivités.
 

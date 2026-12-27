@@ -1049,25 +1049,11 @@ L’indicateur retenu relatif au taux de participation des associations aux inst
 <!-- tableau id=p048-t445 pages=48 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 76 | 71 | 80 | 75 | 80 |
-| % | 73 | 68 | 80 | 70 | 75 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des associations aux instances nationales auxquelles elles doivent participer | % | 76 | 71 | 80 | 75 | 80 | 85 |
+| Taux de participation des associations aux instances régionales auxquelles elles doivent participer | % | 73 | 68 | 80 | 70 | 75 | 85 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de participation des associations aux
-
-85
-
-instances nationales auxquelles elles doivent participer
-
-Taux de participation des associations aux
-
-85
-
-instances régionales auxquelles elles doivent participer
 
 Précisions méthodologiques
 

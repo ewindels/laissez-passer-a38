@@ -4470,141 +4470,47 @@ Les données chiffrées proviennent des directions des ressources humaines des a
 <!-- tableau id=p137-t465 pages=137 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (76) | 75 | 95 | 71 | 72 |
-| % | 65 | 81 | 90 | 85 | 85 |
-| % | 39 | 44 | 95 | 60 | 65 |
-| % | 79 | 78 | 95 | 70 | 70 |
-| % | NC | 63 | 95 | 70 | 75 |
-| % | 77 | 91 | 95 | 95 | 95 |
-| % | (58) 67 | 68 | 95 | 93 | 95 |
-| % | 49 | 52 | 95 | 90 | 95 |
-| % | 76 | 82 | 95 | 95 | 95 |
-| % | 49,5 | 70,7 | 75 | (75) 75 | 46 |
-| % | 63 | 54 | 60 | (61) 60 | 60 |
-| % | 73,4 | 74 | 80 | (85) 54 | 52 |
-| % | 67 | 67,4 | 80 | (79) 58 | 60 |
-| % | 97,3 | 88,3 | 100 | (98) 72 | 70 |
-| % | 85,25 | 77,4 | 75 | (79) 47 | 49 |
-| % | 79 | 75,7 | 85 | (76) 52 | 50 |
-| % | 76 | 74 | 76 | (75) 50 | 49 |
-| % | 72 | 65 | 75 | (70) 49 | 49 |
-| % | 64 | 76 | 79 | (73) 51 | 51 |
-| % | 63,3 | 67 | 75 | (73) 36 | 35 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels tactiques de l’armée de terre | % | (76) | 75 | 95 | 71 | 72 | 87 |
+| Armée de terre Char Leclerc | % | 65 | 81 | 90 | 85 | 85 | 85 |
+| Armée de terre AMX 10 RCR | % | 39 | 44 | 95 | 60 | 65 | 65 |
+| Armée de terre VAB | % | 79 | 78 | 95 | 70 | 70 | 90 |
+| Armée de terre VBCI + AMX 10 P | % | NC | 63 | 95 | 70 | 75 | 80 |
+| Armée de terre Pièces de 155 mm | % | 77 | 91 | 95 | 95 | 95 | 90 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | (58) 67 | 68 | 95 | 93 | 95 | 90 |
+| Armée de terre Hélicoptères de manoeuvre | % | 49 | 52 | 95 | 90 | 95 | 90 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | 76 | 82 | 95 | 95 | 95 | 90 |
+| Marine nationale Porte avions | % | 49,5 | 70,7 | 75 | (75) 75 | 46 | 75 |
+| Marine nationale SNA | % | 63 | 54 | 60 | (61) 60 | 60 | 60 |
+| Synthèse autres bâtiments de la marine | % | 73,4 | 74 | 80 | (85) 54 | 52 | 51 |
+| Marine nationale Composante frégates | % | 67 | 67,4 | 80 | (79) 58 | 60 | 60 |
+| Marine nationale Composante Guerre des mines | % | 97,3 | 88,3 | 100 | (98) 72 | 70 | 68 |
+| Marine nationale Bâtiments amphibie | % | 85,25 | 77,4 | 75 | (79) 47 | 49 | 50 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | 79 | 75,7 | 85 | (76) 52 | 50 | 50 |
+| Synthèse matériels aéronautiques de la marine | % | 76 | 74 | 76 | (75) 50 | 49 | 48 |
+| Marine nationale Aéronefs embarqués | % | 72 | 65 | 75 | (70) 49 | 49 | 49 |
+| Marine nationale Hélicoptères (service public et combat) | % | 64 | 76 | 79 | (73) 51 | 51 | 49 |
+| Marine nationale Patrouille maritime | % | 63,3 | 67 | 75 | (73) 36 | 35 | 34 |
 <!-- /tableau -->
-
-2013 Cible
-
-Synthèse matériels tactiques de l’armée de
-
-87
-
-terre
-
-Armée de terre Char Leclerc 85
-
-Armée de terre AMX 10 RCR 65
-
-Armée de terre VAB 90
-
-Armée de terre VBCI + AMX 10 P 80
-
-Armée de terre Pièces de 155 mm 90
-
-Synthèse matériels aéronautiques de
-
-90
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 90
-
-Armée de terre Hélicoptères d’attaque ou
-
-90
-
-de reconnaissance
-
-Marine nationale Porte avions 75
-
-Marine nationale SNA 60
-
-Synthèse autres bâtiments de la marine 51
-
-Marine nationale Composante frégates 60
-
-Marine nationale Composante Guerre des
-
-68
-
-mines
-
-Marine nationale Bâtiments amphibie 50
-
-Marine nationale Bâtiments de
-
-50
-
-souveraineté et de présence
-
-Synthèse matériels aéronautiques de la
-
-48
-
-marine
-
-Marine nationale Aéronefs embarqués 49
-
-Marine nationale Hélicoptères (service
-
-49
-
-public et combat)
-
-Marine nationale Patrouille maritime 34
 
 <!-- p. 138 -->
 <!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 <!-- tableau id=p138-t113 pages=138 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 93,4 | 91,4 | 93 | (97) 77 | 76 |
-| % | 95,7 | 97,4 | 95 | (100) 87 | 77 |
-| % | 84,7 | 83,7 | 85 | (87) 65 | 64 |
-| % | 97,7 | 94,2 | 95 | (98) 95 | 95 |
-| % | 106 | 90,2 | 90 | (100) 96 | 90 |
-| % | 79 | 73,3 | 72 | (87) 78 | 80 |
-| % | 90,6 | 86,9 | 97 | (86) 86 | 90 |
-| % | 97,6 | 86,1 | 95 | (87) 87 | 88 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Matériels aéronautiques de l’armée de l’air | % | 93,4 | 91,4 | 93 | (97) 77 | 76 | 76 |
+| Armée de l’air Avions de combat | % | 95,7 | 97,4 | 95 | (100) 87 | 77 | 77 |
+| Armée de l’air Avions de transport tactique | % | 84,7 | 83,7 | 85 | (87) 65 | 64 | 67 |
+| Armée de l’air Avions de transport stratégique | % | 97,7 | 94,2 | 95 | (98) 95 | 95 | 95 |
+| Armée de l’air Avions à usage gouvernemental | % | 106 | 90,2 | 90 | (100) 96 | 90 | 90 |
+| Armée de l’air Avions spéciaux | % | 79 | 73,3 | 72 | (87) 78 | 80 | 80 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 90,6 | 86,9 | 97 | (86) 86 | 90 | 90 |
+| Armée de l’air Hélicoptères légers | % | 97,6 | 86,1 | 95 | (87) 87 | 88 | 90 |
 <!-- /tableau -->
 
-2013 Cible
-
-Matériels aéronautiques de l’armée de l’air 76
-
-Armée de l’air Avions de combat 77
-
-Armée de l’air Avions de transport tactique 67
-
-Armée de l’air Avions de transport
-
-95
-
-stratégique
-
-Armée de l’air Avions à usage
-
-90
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 80
-
-Armée de l’air Hélicoptères de manoeuvre 90
-
-Armée de l’air Hélicoptères légers 90 Précisions méthodologiques
+Précisions méthodologiques
 
 Indicateur 3.1 PLF 2011 conservé au PLF 2012 Cet indicateur répond à la volonté de mettre en cohérence la démarche de contrat opérationnel, dont le référentiel n’est plus l’ensemble du parc mais les matériels nécessaires à la satisfaction de ces contrats aux besoins de préparation opérationnelle. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand elle est possible (volume suffisant de matériel). Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport à l’hypothèse d’engagement la plus importante en matière d’activité (activité opérationnelle, activités de préparation d’entraînement et de soutien associées), conditionne l'efficacité d'armées modernes. Pour le milieu aérien, les travaux menés en 2011 ont permis d’harmoniser les critères de définition du besoin opérationnel (dénominateur de l’indicateur : disponibilité des matériels nécessaire à la réalisation des contrats opérationnels et la préparation opérationnelle associée). Pour l’armée de terre : la baisse de disponibilité technique opérationnelle (DTO) enregistrée entre 2010 et 2011 provient d'abord d'un changement de périmètre (ex: les systèmes d'information et de communication, dont la DTO était bonne, sont exclus du nouveau périmètre). Elle est aussi la conséquence de la phase d'adaptation de la politique d'emploi et de gestion des parcs (PEGP) et de son système d'information. La situation actuelle est liée au soutien des OPEX qui mobilisent les ressources consacrées au MCO et aux opérations de rénovation-modernisation immobilisant certains matériels terrestres (Leclerc, AMX 10 RCR, VCI et VAB). Cela conduit à baisser les prévisions de disponibilité en 2013. La disponibilité des hélicoptères de manœuvre connait aussi une baisse en raison de l’ancienneté du parc PUMA et du retard industriel en matière de visites périodiques. Une amélioration est attendue en 2012. Pour la marine : les prévisions de réalisation 2012 et les cibles 2013 sont en baisse par rapport aux prévisions du PAP 2011 en raison de la refonte de l’indicateur « disponibilité par rapport aux exigences des contrats opérationnels ». Son calcul intègre désormais la disponibilité des équipements majeurs (sonars, radars, artillerie, diesels de propulsion, systèmes missiles…) des bâtiments disponibles et son impact sur la capacité du bâtiment à remplir sa mission principale. Pour les aéronefs, cet indicateur a été également rénové pour harmoniser les approches entre armées. La baisse enregistrée est plus marquée pour les bâtiments amphibies (parc réduit de 25% momentanément) et les bâtiments de souveraineté et de présence (évolution du parc des bâtiments en charge de la surveillance maritime). Les tensions financières sur l’entretien programmé des matériels entraînent non une baisse de l’activité des moyens navals à court terme, mais une baisse de leur disponibilité. Pour l’armée de l’air : l’amélioration globale de la disponibilité en 2011 est à mettre au compte de certaines flottes (Mirage 2000, Rafale) traduisant notamment les résultats d’efforts particuliers portés depuis 2010. Cette situation conjoncturelle est fragile : la demande opérationnelle très forte requise tout au long de l’année 2011 se traduira en 2012 par une activité de maintenance aéronautique soutenue dans un contexte budgétaire contraint. Les travaux menés en 2011 d’harmonisation des critères de définition du besoin opérationnel ont conduit à la baisse globale des prévisions 2012 et des cibles 2013. Cette baisse est particulièrement marquée pour la flotte de transport tactique ; elle traduit le déficit capacitaire de la composante. Explications sur la construction de l'indicateur : Cet indicateur, rénové lors du PLF 2010, substitue à l’appréciation ancienne portée sur un parc une mesure de la disponibilité rapportée aux besoins opérationnels et d’entraînement. Par ailleurs, les périmètres entre armées ont été homogénéisés cette année et la définition de la disponibilité, plus précise, limite désormais les biais pour l'armée de l'air et la marine. Cependant, cette évolution de périmètre rend difficile les comparaisons avec les années antérieures. Les données entre parenthèses présentées dans la colonne « prévision actualisée 2011 » sont calculées sur les références des séries antérieures. Les chiffres qui figurent à côté s’inscrivent ainsi en cohérence avec les prévisions 2012 et cibles 2013. L’indicateur mesure le ratio entre le niveau du matériel effectivement disponible par rapport au besoin généré par les contrats opérationnels les plus dimensionnant et au besoin organique (formation, plastron, essais…). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant maintenance industrielle est exigé pour le déploiement. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 

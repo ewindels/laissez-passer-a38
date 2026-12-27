@@ -1135,7 +1135,7 @@ L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’
 <!-- tableau id=p041-t685 pages=41 -->
 Pour information complémentaire, la part des recettes du compte spécial affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
 
-| Unité | Unité | 2009 › Réalisation | 2010 › Réalisation | 2011 › Prévision | 2011 › Réalisation |
+|  | Unité | 2009 › Réalisation | 2010 › Réalisation | 2011 › Prévision | 2011 › Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | Part des recettes du compte affectée au désendettement | % | 0 | 0 | 0 | 0 |
 <!-- /tableau -->

@@ -1792,25 +1792,11 @@ Cet indicateur permet de mesurer l’impact international des publications des o
 <!-- tableau id=p058-t429 pages=58 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 7,96 | 7,80 | 7,9 |  |  |
-| % | 2,77 | 2,69 | 2,5 à 2,7 |  |  |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2012 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25) | % | 7,96 | 7,80 | 7,9 |  |  | 8 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale | % | 2,77 | 2,69 | 2,5 à 2,7 |  |  | 2,5 |
 <!-- /tableau -->
-
-2012 Cible PAP 2008
-
-Part des publications de référence
-
-8
-
-internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25)
-
-Part des publications de référence
-
-2,5
-
-internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale
 
 Commentaires techniques
 
@@ -8452,25 +8438,11 @@ Calculé au PAP 2008 par la Direction de l’évaluation, de la prospective et d
 <!-- tableau id=p219-t166 pages=219 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,4 | 1,79 | 2,2 |  | 1,5 |
-| % | 12,6 | 15,5 | 10 |  | 18,4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST) | % | 1,4 | 1,79 | 2,2 |  | 1,5 | 3 |
+| Part des contrats de recherche passés avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements) | % | 12,6 | 15,5 | 10 |  | 18,4 | 10 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Part des contrats de recherche passés
-
-3
-
-avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST)
-
-Part des contrats de recherche passés
-
-10
-
-avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements)
 
 Commentaires techniques
 

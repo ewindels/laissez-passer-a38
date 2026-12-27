@@ -3355,52 +3355,18 @@ Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : Une extracti
 
 indicateur transversal
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 85% | 62% | 71% | 52% | 67% |
-| % | 90% | 62% | 79% | 76% | 80% |
-| % | 91% | 78% | 89% | 83% | 85% |
-| % | - | 41,50% | 53% | 73% | 73% |
-| nb |  | 276 603 | 279 912 * | 275 783 | 273 891 |
-| m² / poste |  | 8,60 | 8,48 ** | 8,53 | 8,72 |
-| € / m² |  | 11,79 | 12,89 | 10,26 | 9,65 |
-| € / m² |  | 13,92 | 21,18 | 14,47 | 14,47 |
-| € |  | 52 599 311 | 23 227 657 (hors GN) | 22 783 463 | 6 843 603 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations | % | 85% | 62% | 71% | 52% | 67% | 75% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du nombre d’opérations) | % | 90% | 62% | 79% | 76% | 80% | 90% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du coût des opérations) | % | 91% | 78% | 89% | 83% | 85% | 90% |
+| Ratio SUB / SHON | % | - | 41,50% | 53% | 73% | 73% | 73% |
+| Effectif ETPT | nb |  | 276 603 | 279 912 * | 275 783 | 273 891 | 271 462 |
+| Ratio SUN / Poste de travail | m² / poste |  | 8,60 | 8,48 ** | 8,53 | 8,72 | 9 |
+| Ratio entretien lourd / SUB | € / m² |  | 11,79 | 12,89 | 10,26 | 9,65 | 10 |
+| Ratio entretien courant / SUB | € / m² |  | 13,92 | 21,18 | 14,47 | 14,47 | 14 |
+| Coût des travaux structurants | € |  | 52 599 311 | 23 227 657 (hors GN) | 22 783 463 | 6 843 603 | 7 000 000 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de livraisons dans les délais prévus,
-
-75%
-
-en indiquant le nombre d’opérations
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du nombre d’opérations)
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du coût des opérations)
-
-Ratio SUB / SHON 73%
-
-Effectif ETPT 271 462
-
-Ratio SUN / Poste de travail 9
-
-Ratio entretien lourd / SUB 10
-
-Ratio entretien courant / SUB 14
-
-Coût des travaux structurants
-
-7 000 000
 
 Précisions méthodologiques
 

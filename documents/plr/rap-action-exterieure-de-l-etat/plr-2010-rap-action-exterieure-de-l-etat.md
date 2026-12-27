@@ -6560,30 +6560,14 @@ ACTION n° 03 : Instruction des demandes de visa
 <!-- tableau id=p177-t256 pages=177 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 17,5 | 11,2 | 14 | <15 | 11,3 |
-| Jour | 64 | 69 | 45 | 60 | 49 |
-| Jour | ND | 22 | 20 | 21 | 23 |
-| Jour | 5 | 5 | 5-6 | ND | 5 |
-| Jour | 5 | 4,9 | 5-6 | ND | 4,9 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeports (réseau) | Jour | 17,5 | 11,2 | 14 | <15 | 11,3 | 14 |
+| Cartes nationales d’identité (réseau) | Jour | 64 | 69 | 45 | 60 | 49 | 40 |
+| État Civil - transcription des actes (réseau) | Jour | ND | 22 | 20 | 21 | 23 | 20 |
+| État Civil - exploitation des actes (SCEC) | Jour | 5 | 5 | 5-6 | ND | 5 | 6 |
+| Délai de délivrance des visas de court séjour | Jour | 5 | 4,9 | 5-6 | ND | 4,9 | 6 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Passeports (réseau) 14
-
-Cartes nationales d’identité (réseau) 40
-
-État Civil - transcription des actes (réseau) 20
-
-État Civil - exploitation des actes (SCEC) 6
-
-Délai de délivrance des visas de court
-
-6
-
-séjour
 
 Commentaires techniques
 

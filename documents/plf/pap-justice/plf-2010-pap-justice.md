@@ -4591,53 +4591,15 @@ Sources de données : Croisement GAME et Winpaie. Mode de calcul : Nombre de jeu
 <!-- tableau id=p152-t235 pages=152 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 9,9 | 10,1 | 10,41 | 10,4 | 10,2 |
-| € | 3 042 | 3 215 | 3 087 | 3 304 | 3 252 |
-| € | 467 | 506 | 456 | 482 | 480 |
-| € | 193 | 173 | 194 | 173 | 173 |
-| € | 465 | 490 | 488 | 516 | 513 |
-| € | 642 | 633 | 622 | 637 | 636 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € | 9,9 | 10,1 | 10,41 | 10,4 | 10,2 | 10,2 |
+| Prix d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 3 042 | 3 215 | 3 087 | 3 304 | 3 252 | 3 252 |
+| Prix d’une journée de placement en établissement de placement éducatif UEHC (secteur public) | € | 467 | 506 | 456 | 482 | 480 | 480 |
+| Prix d’une journée de placement collectif mineurs délinquants hors CER et CEF (secteur associatif habilité) | € | 193 | 173 | 194 | 173 | 173 | 173 |
+| Prix d’une journée de placement CER (secteurs public et associatif habilité) | € | 465 | 490 | 488 | 516 | 513 | 513 |
+| Prix d’une journée de placement CEF (secteurs public et associatif habilité) | € | 642 | 633 | 622 | 637 | 636 | 636 |
 <!-- /tableau -->
-
-2011 Cible
-
-Prix de journée d’une mesure de milieu
-
-10,2
-
-ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public)
-
-Prix d’une mesure d’investigation et
-
-3 252
-
-orientation éducative (secteur associatif habilité)
-
-Prix d’une journée de placement en
-
-480
-
-établissement de placement éducatif UEHC (secteur public)
-
-Prix d’une journée de placement collectif
-
-173
-
-mineurs délinquants hors CER et CEF (secteur associatif habilité)
-
-Prix d’une journée de placement CER
-
-513
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement CEF
-
-636
-
-(secteurs public et associatif habilité)
 
 Précisions méthodologiques
 

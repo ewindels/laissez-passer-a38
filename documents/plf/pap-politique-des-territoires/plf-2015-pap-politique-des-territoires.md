@@ -2398,39 +2398,13 @@ Les conditions de salubrité des logements sont moindres en ZUS que hors ZUS : p
 <!-- tableau id=p093-t148 pages=93 -->
 (du point de vue de l’usager)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 112 | 111 | 114 | 114 | 109 |
-| % | 95 | 95 | 94 | 94 | 89 |
-| % | 68 | 68 | 74 | 74 | 72 |
-| % | 59 | 56 | 57 | 57 | 57 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de couverture des démolitions par des reconstructions en flux cumulé en zone A | % | 112 | 111 | 114 | 114 | 109 | 109 |
+| Taux de couverture des démolitions par des reconstructions en flux cumulé en zone B | % | 95 | 95 | 94 | 94 | 89 | 89 |
+| Taux de couverture des démolitions par des reconstructions en flux cumulé en zone C | % | 68 | 68 | 74 | 74 | 72 | 72 |
+| Nombre de plus-cd engagés par rapport au total des engagements | % | 59 | 56 | 57 | 57 | 57 | 57 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de couverture des démolitions par
-
-109
-
-des reconstructions en flux cumulé en zone A
-
-Taux de couverture des démolitions par
-
-89
-
-des reconstructions en flux cumulé en zone B
-
-Taux de couverture des démolitions par
-
-72
-
-des reconstructions en flux cumulé en zone C
-
-Nombre de plus-cd engagés par rapport au
-
-57
-
-total des engagements
 
 Précisions méthodologiques
 

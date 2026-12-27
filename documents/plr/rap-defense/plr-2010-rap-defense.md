@@ -4621,121 +4621,37 @@ L'objectif annuel fixé à la DIRISI a été atteint avec un taux de satisfactio
 <!-- tableau id=p121-t251 pages=121 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | (73,1) | (76) 75 | 100 | 100 | 75 |
-| % | NC | (93,55) 65 | 100 | 100 | 81 |
-| % | NC | (53,88) 39 | 100 | 100 | 44 |
-| % | NC | (100) 79 | 100 | 100 | 78 |
-| % | NC | (80,02) NC | 100 | 100 | 63 |
-| % | NC | 77 | 100 | 100 | 91 |
-| % | (54,4) | (58) 67 | 100 | 100 | 68 |
-| % | NC | 49 | 100 | 100 | 52 |
-| % | NC | 76 | 100 | 100 | 82 |
-| % | NC | 49,5 | 100 | 73 | 70,7 |
-| % | (70,9) | (74) 73,4 | 100 | 80 | 74 |
-| % | 73,65 | 67 | 100 | 80 | 67,4 |
-| % | 83,90 | 97,3 | 100 | 100 | 88,3 |
-| % | 75,94 | 85,25 | 100 | 75 | 77,4 |
-| % | 79,58 | 79 | 100 | 80 | 75,7 |
-| % | (50,9) | 76 | 100 | 76 | 74 |
-| % | 59,23 | 72 | 100 | 75 | 65 |
-| % | 80,36 | 63,3 | 100 | 75 | 67 |
-| % | (60,6) | 93,4 | 90,57 | 93 | 91,4 |
-| % | 50,69 | 95,7 | 93 | 95 | 97,4 |
-| % | 63,99 | 84,7 | 85 | 85 | 83,7 |
-| % | 93,33 | 97,7 | 92 | 96 | 94,2 |
-| % | 94,87 | 95,8 | 100 | 85 | 90,2 |
-| % | 69,12 | 79 | 72 | 72 | 73,3 |
-| % | 63,99 | 90,6 | 97 | 97 | 86,9 |
-| % | 70,98 | 97,6 | 95 | 95 | 86,1 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels tactiques de l’armée de terre | % | (73,1) | (76) 75 | 100 | 100 | 75 | 100 |
+| Armée de terre Char Leclerc | % | NC | (93,55) 65 | 100 | 100 | 81 | 100 |
+| Armée de terre AMX 10 RCR | % | NC | (53,88) 39 | 100 | 100 | 44 | 100 |
+| Armée de terre VAB | % | NC | (100) 79 | 100 | 100 | 78 | 100 |
+| Armée de terre VBCI + AMX 10 P | % | NC | (80,02) NC | 100 | 100 | 63 | 100 |
+| Armée de terre Pièces de 155 mm | % | NC | 77 | 100 | 100 | 91 | 100 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | (54,4) | (58) 67 | 100 | 100 | 68 | 100 |
+| Armée de terre Hélicoptères de manoeuvre | % | NC | 49 | 100 | 100 | 52 | 100 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | NC | 76 | 100 | 100 | 82 | 100 |
+| Marine nationale Porte avions | % | NC | 49,5 | 100 | 73 | 70,7 | 100 |
+| Synthèse autres bâtiments de la marine | % | (70,9) | (74) 73,4 | 100 | 80 | 74 | 100 |
+| Marine nationale Composante frégates | % | 73,65 | 67 | 100 | 80 | 67,4 | 100 |
+| Marine nationale Composante Guerre des mines | % | 83,90 | 97,3 | 100 | 100 | 88,3 | 100 |
+| Marine nationale Bâtiments amphibie | % | 75,94 | 85,25 | 100 | 75 | 77,4 | 100 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | 79,58 | 79 | 100 | 80 | 75,7 | 100 |
+| Synthèse matériels aéronautiques de la marine | % | (50,9) | 76 | 100 | 76 | 74 | 100 |
+| Marine nationale Aéronefs embarqués | % | 59,23 | 72 | 100 | 75 | 65 | 100 |
+| Marine nationale Patrouille maritime | % | 80,36 | 63,3 | 100 | 75 | 67 | 100 |
+| Matériels aéronautiques de l’armée de l’air | % | (60,6) | 93,4 | 90,57 | 93 | 91,4 | 100 |
+| Armée de l’air Avions de combat | % | 50,69 | 95,7 | 93 | 95 | 97,4 | 100 |
+| Armée de l’air Avions de transport tactique | % | 63,99 | 84,7 | 85 | 85 | 83,7 | 100 |
+| Armée de l’air Avions de transport stratégique | % | 93,33 | 97,7 | 92 | 96 | 94,2 | 100 |
+| Armée de l’air Avions à usage gouvernemental | % | 94,87 | 95,8 | 100 | 85 | 90,2 | 100 |
+| Armée de l’air Avions spéciaux | % | 69,12 | 79 | 72 | 72 | 73,3 | 100 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 63,99 | 90,6 | 97 | 97 | 86,9 | 100 |
+| Armée de l’air Hélicoptères légers | % | 70,98 | 97,6 | 95 | 95 | 86,1 | 100 |
 <!-- /tableau -->
 
-2012 Cible PAP 2010
-
-Synthèse matériels tactiques de l’armée de
-
-100
-
-terre
-
-Armée de terre Char Leclerc 100
-
-Armée de terre AMX 10 RCR 100
-
-Armée de terre VAB 100
-
-Armée de terre VBCI + AMX 10 P 100
-
-Armée de terre Pièces de 155 mm 100
-
-Synthèse matériels aéronautiques de
-
-100
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 100
-
-Armée de terre Hélicoptères d’attaque ou
-
-100
-
-de reconnaissance
-
-Marine nationale Porte avions 100
-
-Synthèse autres bâtiments de la marine 100
-
-Marine nationale Composante frégates 100
-
-Marine nationale Composante Guerre des
-
-100
-
-mines
-
-Marine nationale Bâtiments amphibie 100
-
-Marine nationale Bâtiments de
-
-100
-
-souveraineté et de présence
-
-Synthèse matériels aéronautiques de la
-
-100
-
-marine
-
-Marine nationale Aéronefs embarqués 100
-
-Marine nationale Patrouille maritime 100
-
-Matériels aéronautiques de l’armée de l’air 100
-
-Armée de l’air Avions de combat 100
-
-Armée de l’air Avions de transport tactique 100
-
-Armée de l’air Avions de transport
-
-100
-
-stratégique
-
-Armée de l’air Avions à usage
-
-100
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 100
-
-Armée de l’air Hélicoptères de manoeuvre 100
-
-Armée de l’air Hélicoptères légers 100 Commentaires techniques
+Commentaires techniques
 
 Indicateur PLF 2010 conservé et détaillé au PLF 2011
 
@@ -5002,35 +4918,13 @@ L’armée de l’air continue d’assurer ses contrats à forte réactivité : 
 <!-- tableau id=p130-t390 pages=130 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 4,21 | 3,68 | 3,62 | - | 3,59 |
-| % | 26,07 | 23,98 | 24,24 | 24,24 | 22 |
-| % | (1,78) 1,96 | 1,92 | 1,79 | 1,90 | 1,87 |
-| % | 5,41 | 5,39 | 5,23 | 5,11 | 5,16 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Efficience de la fonction gestion des ressources humaines | % | 4,21 | 3,68 | 3,62 | - | 3,59 | 3,39 |
+| Efficience de la fonction formation | % | 26,07 | 23,98 | 24,24 | 24,24 | 22 | 24,96 |
+| Efficience de la fonction organisation des finances | % | (1,78) 1,96 | 1,92 | 1,79 | 1,90 | 1,87 | 1,74 |
+| Efficience de la fonction restauration - hébergement | % | 5,41 | 5,39 | 5,23 | 5,11 | 5,16 | 5,21 |
 <!-- /tableau -->
-
-2012 Cible PAP 2010
-
-Efficience de la fonction gestion des
-
-3,39
-
-ressources humaines
-
-Efficience de la fonction formation 24,96
-
-Efficience de la fonction organisation des
-
-1,74
-
-finances
-
-Efficience de la fonction restauration -
-
-5,21
-
-hébergement
 
 Commentaires techniques
 

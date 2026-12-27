@@ -604,15 +604,19 @@ INDICATEUR 6.2 : Rémunération des opérations de pensions livrées réalisées
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p025-t466 pages=25 -->
-ANALYSE DES RÉSULTATS
+Le très léger écart -de 0,7 points de base- entre la cible et la rémunération des opérations de pensions livrées d’une maturité supérieure à un jour ouvré résultent de la concentration de 14 Mds€ de recettes exceptionnelles sur la première partie de l’année 2006. Ces recettes, issues notamment de cessions d’actifs, ont porté les placements de l’Etat à un niveau pesant sur l’intérêt du marché et sur sa capacité à livrer en collatéral des titres d’Etat.
 
-|  |
-| --- |
-| Le très léger écart -de 0,7 points de base- entre la cible et la rémunération des opérations de pensions livrées d’une maturité supérieure à un jour ouvré résultent de la concentration de 14 Mds€ de recettes exceptionnelles sur la première partie de l’année 2006. Ces recettes, issues notamment de cessions d’actifs, ont porté les placements de l’Etat à un niveau pesant sur l’intérêt du marché et sur sa capacité à livrer en collatéral des titres d’Etat. OBJECTIF n° 7 : Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor (du point de vue du citoyen) |
-| INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor. |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 91 91 95 95 92 95 ANALYSE DES RÉSULTATS |
+### OBJECTIF n° 7 : Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor (du point de vue du citoyen)
+
+### INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
+
+<!-- tableau id=p025-t466 pages=25 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 91 | 91 | 95 | 95 | 92 | 95 |
 <!-- /tableau -->
+
+### ANALYSE DES RÉSULTATS
 
 Le taux d’annonce des collectivités territoriales est en légère hausse, mais reste en-deçà de la cible, en dépit d’une forte mobilisation des comptables par la DGCP. Il est à noter que deux incidents ont, à eux seuls, contribué à une dégradation de cet indicateur de 2 %. Pour 2007, l’adoption par voie de circulaire interministérielle d’un dispositif de versement à dates fixes ou pré-annoncées des dotations de l’Etat aux collectivités territoriales devrait réduire les infractions à la règle d’annonce obligatoire. OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents (du point de vue du citoyen)
 
@@ -624,56 +628,16 @@ Le taux d’annonce des collectivités territoriales est en légère hausse, mai
 <!-- tableau id=p026-t245 pages=26 -->
 INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’occurences | 0 | 0 | 0 | 0 | 1 |
-| › % |  |  |  |  |  |
-| Note entre 1 et 4 | 2 | 2 | 2 | 2 | 2 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents ou infractions au cahier interne de procédures. | Nombre d’occurences | 0 | 0 | 0 | 0 | 1 | 0 |
+| Notation externe du contrôle interne : | › % |  |  |  |  |  |  |
+| Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 | 2 | 2 | 2 | 2 | 1 |
+| Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Système de surveillance et de maîtrise des risques | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Système de documentation et d’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Incidents ou infractions au cahier interne
-
-0
-
-de procédures.
-
-Notation externe du contrôle interne :
-
-Système de contrôle des opérations et des
-
-1
-
-procédures internes
-
-Organisation comptable et traitement de
-
-1
-
-l’information
-
-Système de mesure des risques et des
-
-1
-
-résultats
-
-Système de surveillance et de maîtrise des
-
-1
-
-risques
-
-Système de documentation et
-
-1
-
-d’information
 
 ### INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 

@@ -1621,31 +1621,15 @@ La qualité du droit passe également par son accessibilité et sa visibilité. 
 <!-- tableau id=p077-t148 pages=77 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 3 025 | 2 706 | 2 600 | 2 600 | 2 600 |
-| % | 68% | 77% | 75% | 75% | 75% |
-| % | 80% | 72% | 80% | 80% | 80% |
-| Nombre | 3 663 | 3 522 | 3 000 | 3 000 | 3 000 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réponses | Nombre | 3 025 | 2 706 | 2 600 | 2 600 | 2 600 | 2 600 |
+| Taux de réponses produites dans un délai d’un mois | % | 68% | 77% | 75% | 75% | 75% | 75% |
+| Taux de réponses produites dans un délai de trois mois | % | 80% | 72% | 80% | 80% | 80% | 80% |
+| Nombre de questions posées | Nombre | 3 663 | 3 522 | 3 000 | 3 000 | 3 000 | 3 000 |
 <!-- /tableau -->
 
-2013 Cible
-
-Nombre de réponses 2 600
-
-Taux de réponses produites dans un délai
-
-75%
-
-d’un mois
-
-Taux de réponses produites dans un délai
-
-80%
-
-de trois mois
-
-Nombre de questions posées 3 000 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : mode de collecte des données de base : à partir du système automatisé “ portail et système d'informations ” (PSI). Cet indicateur est renseigné annuellement. A compter du 1er janvier 2007, sont inclues les réponses aux pouvoirs publics (principalement aux préfectures et aux sous-préfectures) élaborées par le Pôle interrégional d’appui au contrôle de légalité de Lyon.
 

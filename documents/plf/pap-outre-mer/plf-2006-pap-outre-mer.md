@@ -1722,16 +1722,16 @@ Pour améliorer les résultats de cet indicateur, les services de l’État acce
 <!-- tableau id=p044-t390 pages=44 -->
 Indicateur n° 1 : Taux de logements neufs livrés dans un délai de 3 ans
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | 60 | 95 |
-| % | ND | ND | ND | ND | 70 | 95 |
-| % | ND | ND | ND | ND | 90 | 95 |
-| % | ND | ND | ND | ND | 50 | 95 |
-| % | ND | ND | ND | ND | 70 | 95 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | % | ND | ND | ND | ND | 60 | 95 |
+| Guyane | % | ND | ND | ND | ND | 70 | 95 |
+| Martinique | % | ND | ND | ND | ND | 90 | 95 |
+| La Réunion | % | ND | ND | ND | ND | 50 | 95 |
+| Mayotte | % | ND | ND | ND | ND | 70 | 95 |
 <!-- /tableau -->
 
-Guadeloupe Guyane Martinique La Réunion Mayotte Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Directions départementales de l’équipement.
 
@@ -1742,16 +1742,16 @@ Source des données : Directions départementales de l’équipement.
 <!-- tableau id=p044-t584 pages=44 -->
 Indicateur n° 2 : Taux de logements réhabilités dans un délai d’un an
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | 50 | 85 |
-| % | ND | ND | ND | ND | 50 | 85 |
-| % | ND | ND | ND | ND | 80 | 85 |
-| % | ND | ND | ND | ND | 50 | 85 |
-| % | ND | ND | ND | ND | 80 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | % | ND | ND | ND | ND | 50 | 85 |
+| Guyane | % | ND | ND | ND | ND | 50 | 85 |
+| Martinique | % | ND | ND | ND | ND | 80 | 85 |
+| La Réunion | % | ND | ND | ND | ND | 50 | 85 |
+| Mayotte | % | ND | ND | ND | ND | 80 | 85 |
 <!-- /tableau -->
 
-Guadeloupe Guyane Martinique La Réunion Mayotte Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : DDE
 

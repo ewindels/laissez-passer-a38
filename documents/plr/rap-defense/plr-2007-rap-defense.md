@@ -4885,30 +4885,16 @@ En ce qui concerne l’armée de l’air :
 <!-- tableau id=p131-t618 pages=131 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 62,6 | 61,4 | 64 | 64 | 54,8 |
-| % | 73,1 | 72,2 | 74 | 74 | 72,9 |
-| % | 53 | 55 | 65.0 | 65 | 55 |
-| % | 70,9 | 74,3 | 73 | 73 | 73,45 |
-| % | 62,4 | 61,4 | 70 | 70 | 58,8 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Matériels aéronautiques de l’armée de terre | % | 62,6 | 61,4 | 64 | 64 | 54,8 | 75 |
+| Matériels tactiques de l’armée de terre | % | 73,1 | 72,2 | 74 | 74 | 72,9 | 75 |
+| Matériels aéronautiques de la marine | % | 53 | 55 | 65.0 | 65 | 55 | 70 |
+| Bâtiments de la marine | % | 70,9 | 74,3 | 73 | 73 | 73,45 | 75 |
+| Matériels aéronautiques de l’armée de l’air | % | 62,4 | 61,4 | 70 | 70 | 58,8 | 75 |
 <!-- /tableau -->
 
-2008 Cible PAP 2007
-
-Matériels aéronautiques de l’armée de
-
-75
-
-terre
-
-Matériels tactiques de l’armée de terre 75
-
-Matériels aéronautiques de la marine 70
-
-Bâtiments de la marine 75
-
-Matériels aéronautiques de l’armée de l’air 75 Commentaires techniques : indicateur PLF 2007 conservé au PLF 2008 (ind 8.1) portant la même dénomination. Précis et assez fiable mais la synthèse nécessaire d’un nombre considérable de matériels peut masquer des problématiques sur des équipements clés. Sources des données : États-majors d’armées.
+Commentaires techniques : indicateur PLF 2007 conservé au PLF 2008 (ind 8.1) portant la même dénomination. Précis et assez fiable mais la synthèse nécessaire d’un nombre considérable de matériels peut masquer des problématiques sur des équipements clés. Sources des données : États-majors d’armées.
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
@@ -15010,39 +14996,13 @@ Commentaires techniques : indicateur PLF 2007 adapté en 2008 à la nouvelle nom
 <!-- tableau id=p389-t154 pages=389 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 71,2 | 65,3 | 87,5 |  | 68 |
-| % | 0,03 | 0,15 | 2,5 |  | -0,08 |
-| Mois | 4,1 | 5,36 | 2,5 |  | 0,48 |
-| % | ND | ND | 90 |  | 100 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de la marine | % | 71,2 | 65,3 | 87,5 |  | 68 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de la marine | % | 0,03 | 0,15 | 2,5 |  | -0,08 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de la marine | Mois | 4,1 | 5,36 | 2,5 |  | 0,48 | 2 |
+| Taux moyen de réalisation des performances techniques des équipements de la marine | % | ND | ND | 90 |  | 100 | ND |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Progression dans la réalisation des
-
-90
-
-opérations d’armement de la marine
-
-Évolution annuelle moyenne des devis à
-
-2
-
-terminaison des équipements de la marine
-
-Évolution annuelle moyenne des délais de
-
-2
-
-réalisation des équipements de la marine
-
-Taux moyen de réalisation des
-
-ND
-
-performances techniques des équipements de la marine
 
 Commentaires techniques : indicateur PLF 2007 adapté en 2008 à la nouvelle nomenclature par systèmes de forces. Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». Le calcul de la progression dans la réalisation prend également en compte les jalons non franchis en 2006 et mentionnés dans le RAP 2006.
 
@@ -15051,39 +15011,13 @@ Commentaires techniques : indicateur PLF 2007 adapté en 2008 à la nouvelle nom
 <!-- tableau id=p389-t374 pages=389 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 76,5 | 77,1 | 87,5 |  | 80,8 |
-| % | 0,07 | 0,53 | 2,5 |  | 0,23 |
-| Mois | 7,6 | 2,96 | 2,5 |  | 3,25 |
-| % | ND | ND | 90 |  | 99,5 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de l’armée de l’air | % | 76,5 | 77,1 | 87,5 |  | 80,8 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de l’armée de l’air | % | 0,07 | 0,53 | 2,5 |  | 0,23 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de l’armée de l’air | Mois | 7,6 | 2,96 | 2,5 |  | 3,25 | 2 |
+| Taux moyen de réalisation des performances techniques des équipements de l’armée de l’air | % | ND | ND | 90 |  | 99,5 | ND |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Progression dans la réalisation des
-
-90
-
-opérations d’armement de l’armée de l’air
-
-Évolution annuelle moyenne des devis à
-
-2
-
-terminaison des équipements de l’armée de l’air
-
-Évolution annuelle moyenne des délais de
-
-2
-
-réalisation des équipements de l’armée de l’air
-
-Taux moyen de réalisation des
-
-ND
-
-performances techniques des équipements de l’armée de l’air
 
 Commentaires techniques : indicateur PLF 2007 adapté en 2008 à la nouvelle nomenclature par systèmes de forces. Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 « Équipement des forces ». Le calcul de la progression dans la réalisation prend également en compte les jalons non franchis en 2006 et mentionnés dans le RAP 2006.
 

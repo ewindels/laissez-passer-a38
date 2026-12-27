@@ -1557,26 +1557,16 @@ Avertissement : L’indicateur porte, à compter du PAP 2009, sur le dispositif 
 <!-- tableau id=p063-t156 pages=63 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 74 | 74 | 74 |
-| % | 66.3 | ND | 69 | 69 | 69 |
-| % | 81.9 | ND | 69 | 69 | 69 |
-| % | 85.5 | ND | 71 | 71 | 71 |
-| % | 81.7 | ND | 74 | 74 | 74 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | % | ND | ND | 74 | 74 | 74 | 75 |
+| Martinique | % | 66.3 | ND | 69 | 69 | 69 | 75 |
+| Guyane | % | 81.9 | ND | 69 | 69 | 69 | 75 |
+| Réunion | % | 85.5 | ND | 71 | 71 | 71 | 75 |
+| Moyenne DOM | % | 81.7 | ND | 74 | 74 | 74 | 75 |
 <!-- /tableau -->
 
-2011 Cible
-
-Guadeloupe 75
-
-Martinique 75
-
-Guyane 75
-
-Réunion 75
-
-Moyenne DOM 75 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : Enquête sur l’occupation du parc locatif social et son évolution (OPS) réalisée tous les trois ans, en application de la loi du 4 mars 1996 relative au supplément de loyer de solidarité. Quatre enquêtes ont été effectuées à ce jour (1997, 2000, 2003 et 2006). La prochaine enquête aura lieu en 2009. Les résultats sont disponibles auprès de la Direction générale de l'urbanisme, de l'habitat et de la construction (DGUHC) et des Directions Départementales de l'Equipement (DDE). Explications sur la construction de l’indicateur : L’indicateur est triennal. L’indicateur rapporte le nombre de ménages ayant répondu à l’enquête OPS dont les ressources sont inférieures à 60% du plafond (PLUS pour la Métropole et LLS pour les DOM) au nombre total de ménages ayant répondu à l’enquête OPS.
 
@@ -1608,56 +1598,18 @@ Au regard de l’affirmation de sa mission de coordination interministérielle, 
 <!-- tableau id=p064-t426 pages=64 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre décimal | ND | - 7,27 | 0 | -6 | -4 |
-| Nombre décimal | ND | 0,67 | 0 | 0 | 0 |
-| Nombre décimal | ND | - 58,7 | 0 | - 40 | - 20 |
-| Nombre décimal | ND | ND | 0 | 0 | 0 |
-| Nombre décimal | ND | ND | 0 | 0 | 0 |
-| Nombre décimal | ND | - 0,3 | 0 | 0 | 0 |
-| Nombre décimal | ND | ND | 0 | 0 | 0 |
-| Nombre décimal | ND | 15,3 | 0 | 25 | 10 |
-| Nombre décimal | ND | 0 | 0 | 0 | 0 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | Nombre décimal | ND | - 7,27 | 0 | -6 | -4 | 0 |
+| Martinique | Nombre décimal | ND | 0,67 | 0 | 0 | 0 | 0 |
+| Guyane | Nombre décimal | ND | - 58,7 | 0 | - 40 | - 20 | 0 |
+| Réunion | Nombre décimal | ND | ND | 0 | 0 | 0 | 0 |
+| Mayotte | Nombre décimal | ND | ND | 0 | 0 | 0 | 0 |
+| Nouvelle-Calédonie | Nombre décimal | ND | - 0,3 | 0 | 0 | 0 | 0 |
+| Polynésie française | Nombre décimal | ND | ND | 0 | 0 | 0 | 0 |
+| Saint-Pierre-et-Miquelon | Nombre décimal | ND | 15,3 | 0 | 25 | 10 | 0 |
+| Iles Wallis et Futuna | Nombre décimal | ND | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2013 Cible
-
-Guadeloupe
-
-0
-
-Martinique
-
-0
-
-Guyane
-
-0
-
-Réunion
-
-0
-
-Mayotte
-
-0
-
-Nouvelle-Calédonie
-
-0
-
-Polynésie française
-
-0
-
-Saint-Pierre-et-Miquelon
-
-0
-
-Iles Wallis et Futuna
-
-0
 
 Précisions méthodologiques : Source des données : Préfectures, hauts commissariats, administrations supérieures. Explications sur la construction de l’indicateur : L’indicateur se mesure chaque année, en cumulé à partir de la première année du contrat. Est calculée, pour chaque dispositif contractualisé, la différence entre le taux de cofinancement de l’Etat sur les opérations engagées depuis le début de l’exécution du contrat et le taux de cofinancement moyen de l’Etat prévu sur le contrat. Interprétation de la donnée : Une valeur nulle signifie que l’Etat respecte le taux de cofinancement théorique prévu au contrat, une valeur positive indique que la participation de l’Etat est supérieure à celle attendue et une valeur négative correspond à la situation inverse.
 

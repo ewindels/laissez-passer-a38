@@ -2207,24 +2207,12 @@ Ils se voient néanmoins appliquer un dispositif de mesure de la performance ada
 <!-- tableau id=p067-t316 pages=67 -->
 INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2020 réalisation | 2021 réalisation | 2022 prévision PAP 2022 | 2022 prévision actualisée |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | so | Stable | 11 | 5 | < 150 | < 150 |
-| € | so | Stable | 165 076 | 145 233 | < 30 000 | < 30 000 |
-| % | so | Stable | 0,01 % | 0,003 % | < 0,01 | < 0,01 |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2020 réalisation | 2021 réalisation | 2022 prévision PAP 2022 | 2022 prévision actualisée | 2022 réalisation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre | so | Stable | 11 | 5 | < 150 | < 150 | 4 |
+| Montant moyen des rectifications | € | so | Stable | 165 076 | 145 233 | < 30 000 | < 30 000 | 894 197 |
+| Volume total (en % de la DGF et du FSRIF) | % | so | Stable | 0,01 % | 0,003 % | < 0,01 | < 0,01 | 0,01 % |
 <!-- /tableau -->
-
-2022 réalisation
-
-Nombre de rectifications 4
-
-Montant moyen des rectifications
-
-894 197
-
-Volume total (en % de la DGF et du FSRIF)
-
-0,01 %
 
 Précisions méthodologiques
 

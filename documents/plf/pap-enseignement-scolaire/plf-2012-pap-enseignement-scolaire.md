@@ -1156,18 +1156,16 @@ Cet indicateur apprécie globalement la « fluidité » des parcours scolaires e
 <!-- tableau id=p045-t580 pages=45 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 3,7 | 3,5 | 1 | 2,5 | 1,5 |
-| % | 4,4 | 4,2 | 1 | 3 | 2 |
-| % | 1,8 | 1,8 | 1 | 1,5 | 1 |
-| % | 1,2 | 1,3 | 1 | 1 | 0,8 |
-| % | 1,5* | 1,6* | 1 | 1,4 | 1,2 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| en CP | % | 3,7 | 3,5 | 1 | 2,5 | 1,5 | 0,5 |
+| en CE1 | % | 4,4 | 4,2 | 1 | 3 | 2 | 1 |
+| en CE2 | % | 1,8 | 1,8 | 1 | 1,5 | 1 | 0,5 |
+| en CM1 | % | 1,2 | 1,3 | 1 | 1 | 0,8 | 0,5 |
+| en CM2 | % | 1,5* | 1,6* | 1 | 1,4 | 1,2 | 1 |
 <!-- /tableau -->
 
-2013 Cible
-
-en CP 0,5 en CE1 1 en CE2 0,5 en CM1 0,5 en CM2 1 Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MENJVA - DEPP Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Ces données sont extraites du système automatisé de gestion et d'information des élèves du premier degré : « Base élèves 1er degré ».
 
@@ -4278,18 +4276,16 @@ Explication des cibles : la prévision actualisée 2011 pour le taux de poursuit
 <!-- tableau id=p135-t160 pages=135 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart | -55,5 | -60,3 |  | - | - |
-| écart | -44,4 | -50,1 |  | - | - |
-| écart | -38,5 | -42,9 |  | - | - |
-| écart | -21,2 | -25,7 |  | - | - |
-| écart | -9,2 | -15,6 |  | - | - |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a. Non diplômés | écart | -55,5 | -60,3 |  | - | - | - |
+| b. Titulaires du Brevet ou CFG | écart | -44,4 | -50,1 |  | - | - | - |
+| c. Titulaires d’un CAP ou BEP | écart | -38,5 | -42,9 |  | - | - | - |
+| d. Titulaires d’un Bac Pro | écart | -21,2 | -25,7 |  | - | - | - |
+| e. Titulaires d’un BTS | écart | -9,2 | -15,6 |  | - | - | - |
 <!-- /tableau -->
 
-2013 Cible
-
-a. Non diplômés - b. Titulaires du Brevet ou CFG - c. Titulaires d’un CAP ou BEP - d. Titulaires d’un Bac Pro - e. Titulaires d’un BTS - Précisions méthodologiques
+- Précisions méthodologiques
 
 Source : MENJVA – DEPP (numérateur) et INSEE (dénominateur)
 
@@ -6427,43 +6423,19 @@ Des conditions favorables d’apprentissage contribuent à la réussite et à l�
 <!-- tableau id=p202-t497 pages=202 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 80,9 | 83,6 |  | 83,6 | 85 |
-| % | 82,1 | 69,6 |  | 69,6 | 85 |
-| % | 8,8 | 16,3 |  | 16,3 | 20 |
-| % | 21,6 | 21,5 |  | 21,5 | 20 |
-| % | 29,4 | 30,9 |  | 30,9 | 25 |
-| % | 51,7 | 52,2 |  | 52,5 | 25 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
+| a : élèves ne se déclarant pas porteurs de handicap | % | 80,9 | 83,6 |  | 83,6 | 85 | 85 |
+| b : élèves se déclarant handicapés | % | 82,1 | 69,6 |  | 69,6 | 85 | 85 |
+| Proportion d’élèves déclarant aimer beaucoup leur collège | % | 8,8 | 16,3 |  | 16,3 | 20 | 20 |
+| Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21,6 | 21,5 |  | 21,5 | 20 | 20 |
+| Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
+| a : élèves ne se déclarant pas porteurs de handicap | % | 29,4 | 30,9 |  | 30,9 | 25 | 25 |
+| b : élèves se déclarant handicapés | % | 51,7 | 52,2 |  | 52,5 | 25 | 25 |
 <!-- /tableau -->
 
-2013 Cible
-
-Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril)
-
-a : élèves ne se déclarant pas porteurs de
-
-85
-
-handicap b : élèves se déclarant handicapés 85
-
-Proportion d’élèves déclarant aimer
-
-20
-
-beaucoup leur collège
-
-Proportion d’élèves qui trouvent les
-
-20
-
-exigences scolaires excessives
-
-Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois a : élèves ne se déclarant pas porteurs de
-
-25
-
-handicap b : élèves se déclarant handicapés 25 Précisions méthodologiques
+Précisions méthodologiques
 
 Source : Enquête internationale quadriennale Health Behaviour in School-aged children – HSBC (Organisation mondiale de la santé) réalisée tous les 4 ans (2006, 2010).
 
@@ -8443,18 +8415,16 @@ Proportion d’élèves venant du privé en entrant en 6ème avec un an de retar
 <!-- tableau id=p265-t631 pages=265 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  | 1 |  | 1,5 |
-| % |  |  | 1 |  | 2 |
-| % |  |  | 1 |  | 1 |
-| % |  |  | 1 |  | 0,8 |
-| % |  |  | 1 |  | 1,2 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| en CP | % |  |  | 1 |  | 1,5 | 0,5 |
+| en CE1 | % |  |  | 1 |  | 2 | 1 |
+| en CE2 | % |  |  | 1 |  | 1 | 0,5 |
+| en CM1 | % |  |  | 1 |  | 0,8 | 0,5 |
+| en CM2 | % |  |  | 1 |  | 1,2 | 1 |
 <!-- /tableau -->
 
-2013 Cible
-
-en CP 0,5 en CE1 1 en CE2 0,5 en CM1 0,5 en CM2 1 Précisions méthodologiques
+Précisions méthodologiques
 
 Source : MENJVA-DEPP Champ : Enseignement privé sous contrat, France métropolitaine + DOM
 
@@ -8651,29 +8621,15 @@ Explication des valeurs cibles : Pour la France, l’indicateur s’élevait à 
 
 indicateur de la mission
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 65,3 | 65,5 | 66,5 | 71,6 | 72 |
-| % | 34,9 | 34,8 |  | 36,5 |  |
-| % | 15,9 | 16,4 |  | 16,2 |  |
-| % | 14,5 | 14,3 |  | 18,9 |  |
-| % | 70,6 | 70,5 |  |  |  |
-| % | 60,2 | 60,6 |  |  |  |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 65,3 | 65,5 | 66,5 | 71,6 | 72 | 68 |
+| Bac général | % | 34,9 | 34,8 |  | 36,5 |  | - |
+| Bac technologique | % | 15,9 | 16,4 |  | 16,2 |  | - |
+| Bac professionnel | % | 14,5 | 14,3 |  | 18,9 |  | - |
+| Taux d’accès au baccalauréat des filles | % | 70,6 | 70,5 |  |  |  | - |
+| Taux d’accès au baccalauréat des garçons | % | 60,2 | 60,6 |  |  |  | - |
 <!-- /tableau -->
-
-2013 Cible
-
-Total 68
-
-Bac général -
-
-Bac technologique -
-
-Bac professionnel -
-
-Taux d’accès au baccalauréat des filles -
-
-Taux d’accès au baccalauréat des garçons -
 
 <!-- p. 271 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 271 -->
@@ -10674,55 +10630,21 @@ S’agissant de l’administration centrale, de nombreux travaux lourds sont en 
 <!-- tableau id=p324-t326 pages=324 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nb |  |  | 3 | 3 | 3 |
-| % | - |  | 0 | 0 | 0 |
-| % | - |  | 0 | 33 | 33 |
-| M€ | - |  | 0 | 40,0 | 40,0 |
-| Nb | - |  | 7 | 7 | 7 |
-| % | - |  | 29 | 29 | 29 |
-| % |  |  | 29 | 29 | 29 |
-| M€ | - |  | 13,7 | 17,8 | 17,8 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Projets informatiques : |  |  |  |  |  |  |  |
+| Nombre de projets (coût initial>10M€) | Nb |  |  | 3 | 3 | 3 | 3 |
+| Proportion des projets en retard (retard> 6 mois) | % | - |  | 0 | 0 | 0 | 0 |
+| Proportion de projets en dépassement (dépassement de coût>5%) | % | - |  | 0 | 33 | 33 | 0 |
+| Dépassement de coût cumulé | M€ | - |  | 0 | 40,0 | 40,0 | 0 |
+| Projets immobiliers : |  |  |  |  |  |  |  |
+| Nombre de projets structurants | Nb | - |  | 7 | 7 | 7 | 7 |
+| Proportion des projets en retard (retard>6 mois) | % | - |  | 29 | 29 | 29 | 29 |
+| Proportion de projets en dépassement (dépassement de coût>5%) | % |  |  | 29 | 29 | 29 | 29 |
+| Dépassement de coût cumulé | M€ | - |  | 13,7 | 17,8 | 17,8 | 13,7 |
 <!-- /tableau -->
 
-2013 Cible
-
-Projets informatiques :
-
-Nombre de projets (coût initial>10M€) 3
-
-Proportion des projets en retard (retard> 6
-
-0
-
-mois)
-
-Proportion de projets en dépassement
-
-0
-
-(dépassement de coût>5%)
-
-Dépassement de coût cumulé 0
-
-Projets immobiliers :
-
-Nombre de projets structurants 7
-
-Proportion des projets en retard (retard>6
-
-29
-
-mois)
-
-Proportion de projets en dépassement
-
-29
-
-(dépassement de coût>5%)
-
-Dépassement de coût cumulé 13,7 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources : SG-Directions MOA/STSI, SG – SAAM Cet indicateur répond à la définition de la circulaire budgétaire n°DF-2MPAP-11-3066 du 07 avril 2011 (annexe 7). Cet indicateur a été calculé à partir d’un panel de projets informatiques et immobiliers prioritaires dont la description est présentée ci-après :
 

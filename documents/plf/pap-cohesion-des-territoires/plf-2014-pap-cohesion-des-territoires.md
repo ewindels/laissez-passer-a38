@@ -439,32 +439,12 @@ La stratégie de prévention de l’exclusion et d’insertion des personnes vul
 <!-- tableau id=p020-t464 pages=20 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 16 | 32 | 19 | 22 |
-| % | ND | 36 | 23 | 39 | 42 |
-| % | 18,9 | 20 | 21 | 21 | 22 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des personnes sortant de CHRS qui accèdent à un logement accompagné | % | ND | 16 | 32 | 19 | 22 | 25 |
+| Part des personnes sortant de CHRS qui accèdent à un logement autonome | % | ND | 36 | 23 | 39 | 42 | 45 |
+| Part des personnes sortant de CHRS qui accèdent à un emploi | % | 18,9 | 20 | 21 | 21 | 22 | 23 |
 <!-- /tableau -->
-
-2015 Cible
-
-Part des personnes sortant de CHRS qui
-
-25
-
-accèdent à un logement accompagné
-
-Part des personnes sortant de CHRS qui
-
-45
-
-accèdent à un logement autonome
-
-Part des personnes sortant de CHRS qui
-
-23
-
-accèdent à un emploi
 
 Précisions méthodologiques
 
@@ -2198,52 +2178,20 @@ L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solid
 <!-- tableau id=p079-t172 pages=79 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | 69 | 65 | >=100 | >=100 | >=100 |
-| % | 69 | 65 | >=100 | >=100 | >=100 |
-| % | 115 | 107 | >=100 | >=100 | >=100 |
-| % | 191 | 158 | >=100 | >=100 | >=100 |
-| % | 429 | 487 | >=100 | >=100 | >=100 |
-| % | - | - | >=100 | >=100 | >=100 |
-| % |  |  | s. o. | s. o. | s. o. |
-| % | 13,6 | 14 | - | 13 | 13,6 |
-| % | - | - | - | 15,7 | 16,4 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.1.1 - Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |  | 69 | 65 | >=100 | >=100 | >=100 | >=100 |
+| a) Communes ayant entre 0 et 5 % de logements locatifs sociaux | % | 69 | 65 | >=100 | >=100 | >=100 | >=100 |
+| b) Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 115 | 107 | >=100 | >=100 | >=100 | >=100 |
+| c) Communes ayant entre 10 et 15 % de logements locatifs sociaux | % | 191 | 158 | >=100 | >=100 | >=100 | >=100 |
+| d) Communes ayant entre 15 et 20 % de logements locatifs sociaux | % | 429 | 487 | >=100 | >=100 | >=100 | >=100 |
+| e) Communes ayant entre 20 et 25 % de logements locatifs sociaux | % | - | - | >=100 | >=100 | >=100 | >=100 |
+| 2.1.2 - Taux de logements locatifs sociaux des communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU), selon le taux légal (20% ou 25%) applicable | % |  |  | s. o. | s. o. | s. o. | s. o. |
+| a) Communes soumises au taux de 20 % | % | 13,6 | 14 | - | 13 | 13,6 | 14,2 |
+| b) Communes soumises au taux de 25 % | % | - | - | - | 15,7 | 16,4 | 17,2 |
 <!-- /tableau -->
 
-2015 Cible
-
-##### 2.1.1 - Pourcentage de logements locatifs
-
->=100
-
-sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches a) Communes ayant entre 0 et 5 % de
-
->=100
-
-logements locatifs sociaux b) Communes ayant entre 5 et 10 % de
-
->=100
-
-logements locatifs sociaux c) Communes ayant entre 10 et 15 % de
-
->=100
-
-logements locatifs sociaux d) Communes ayant entre 15 et 20 % de
-
->=100
-
-logements locatifs sociaux e) Communes ayant entre 20 et 25 % de
-
->=100
-
-logements locatifs sociaux
-
-##### 2.1.2 - Taux de logements locatifs sociaux
-
-s. o.
-
-des communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU), selon le taux légal (20% ou 25%) applicable a) Communes soumises au taux de 20 % 14,2 b) Communes soumises au taux de 25 % 17,2 Précisions méthodologiques
+Précisions méthodologiques
 
 Sous-indicateur 2.1.1 : « Pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches » Source des données : Ministère de l'égalité des territoires et du logement / DGALN. Le nombre de LLS (logement locatif social) financé dans les communes provient de l’infocentre SISAL alimenté par les directions départementales des territoires et les délégataires. Les données relatives aux inventaires sont recueillies auprès des DDT. Mode de calcul : Les communes soumises à l’article 55 de la loi SRU sont réparties chaque année en 4 (jusqu’en 2012) ou 5 (suite à la loi du 18 janvier 2013) tranches au regard de leur taux de logements locatifs sociaux (LLS) de l’année précédente (inventaire LLS de l’année N-1 / résidences principales de l’année N-1). Le nombre de LLS financé par commune représente la somme des financements PLUS, PLAI, PLS et ANAH conventionné. L’échéancier de réalisation des LLS est découpé par période triennale à partir du 1er janvier 2002. Chaque période triennale est assortie d’un objectif de réalisation actualisé en tenant compte de l’évolution du parc de résidences principales et du parc de LLS existants au terme de la période triennale. L’objectif triennal est déterminé en application des dispositions de l’article L. 302-8 du code de la construction et de l’habitation, en fonction du déficit de la commune soumise et en regard de l’échéance de 2025 fixée par loi du 18 janvier 2013 pour atteindre le taux légal de LLS dans toutes les communes soumises à l’article 55. Il est décliné en objectifs annuels.
 

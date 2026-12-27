@@ -798,46 +798,14 @@ Commentaires : Cet indicateur livre une image à court terme de la situation vis
 <!-- tableau id=p026-t486 pages=26 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 40,1 | 40 | 42 | 42 | 40 |
-| % | 25,9 | 24,4 | 27 | 27 | 25,4 |
-| % | 19 | nd | nd | 21 | nd |
-| % | 44 | 44 | nd | nd | nd |
-| % | 22 | nd | nd | nd | nd |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’insertion dans l’emploi à la sortie d’un CIVIS | % | 40,1 | 40 | 42 | 42 | 40 | 44 |
+| Dont taux d’insertion dans l’emploi durable à la sortie d’un CIVIS | % | 25,9 | 24,4 | 27 | 27 | 25,4 | 29 |
+| Taux d’insertion dans l’emploi durable moins d’un an après l’entrée en CIVIS | % | 19 | nd | nd | 21 | nd | nd |
+| Taux d’insertion dans l’emploi à la sortie d’un EPIDe** | % | 44 | 44 | nd | nd | nd | nd |
+| Dont taux d’insertion dans l’emploi durable à la sortie d’un EPIDe** | % | 22 | nd | nd | nd | nd | nd |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Taux d’insertion dans l’emploi à la sortie
-
-44
-
-d’un CIVIS
-
-Dont taux d’insertion dans l’emploi durable
-
-29
-
-à la sortie d’un CIVIS
-
-Taux d’insertion dans l’emploi durable
-
-nd
-
-moins d’un an après l’entrée en CIVIS
-
-Taux d’insertion dans l’emploi à la sortie
-
-nd
-
-d’un EPIDe**
-
-Dont taux d’insertion dans l’emploi durable
-
-nd
-
-à la sortie d’un EPIDe**
 
 Commentaires techniques
 
@@ -3104,29 +3072,15 @@ Les employeurs de 10 salariés et plus ainsi que tous les prestataires de format
 <!-- tableau id=p089-t519 pages=89 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | nd | nd | 17 000 | nd | nd |
-| nombre | 74 000 | 60 000 | 50 000 | 50 000 | 50 000 (estimation) |
-| nombre | 18 000 | 17 000 | 17 000 | 16 000 | 16 000 |
-| nombre | nd | nd |  | nd | nd |
-| nombre | 196 000 | 550 000 | 700 000 | 500 000 | 900 000 (estimation) |
-| nombre | 52 000 | 88 000 | 60 000 | 60 000 | 40 000 (estimation) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de bénéficiaires directs | nombre | nd | nd | 17 000 | nd | nd | 18 000 |
+| Dont salariés | nombre | 74 000 | 60 000 | 50 000 | 50 000 | 50 000 (estimation) | 52 000 |
+| Dont entreprises | nombre | 18 000 | 17 000 | 17 000 | 16 000 | 16 000 | 18 000 |
+| Nombre de bénéficiaires indirects | nombre | nd | nd |  | nd | nd |  |
+| Dont salariés | nombre | 196 000 | 550 000 | 700 000 | 500 000 | 900 000 (estimation) | 750 000 |
+| Dont entreprises | nombre | 52 000 | 88 000 | 60 000 | 60 000 | 40 000 (estimation) | 65 000 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Nombre de bénéficiaires directs 18 000
-
-Dont salariés
-
-Dont entreprises 18 000
-
-Nombre de bénéficiaires indirects
-
-Dont salariés
-
-Dont entreprises
 
 Commentaires techniques
 
@@ -3141,12 +3095,6 @@ Nombre de salariés directs : nombre de salariés bénéficiant d’une action d
 Nombre d’entreprises directes : nombre d’entreprises engagées dans une démarche relevant d’une ADEC ou d’un appui conseil GPEC. L’appui conseil GPEC fera partie intégrante des actions de l’ADEC à partir de 2013.
 
 Les bénéficiaires indirects : nombre de salariés et d’entreprises appartenant à une branche qui a réalisé un contrat d’études prospectives (CEP).
-
-[^52]: 52 000
-
-[^750]: 750 000
-
-[^65]: 65 000
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
@@ -3294,26 +3242,12 @@ Commentaires : Le taux d’insertion dans l’emploi est mesuré 7 mois après l
 <!-- tableau id=p093-t171 pages=93 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | nd | 58,8 | 66 | 66 | 57,2 (données provisoires) |
-| % | nd | 67,5 | 66 | 66 | 67,4 (données provisoires) |
-| % | nd | 57,7 | 66 | 66 | 59,6 (données provisoires) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moins de 26 ans | % | nd | 58,8 | 66 | 66 | 57,2 (données provisoires) | 69 |
+| De 26 à 45 ans | % | nd | 67,5 | 66 | 66 | 67,4 (données provisoires) | 69 |
+| Plus de 45 ans | % | nd | 57,7 | 66 | 66 | 59,6 (données provisoires) | 69 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Moins de 26 ans
-
-69
-
-De 26 à 45 ans
-
-69
-
-Plus de 45 ans
-
-69
 
 Commentaires techniques
 

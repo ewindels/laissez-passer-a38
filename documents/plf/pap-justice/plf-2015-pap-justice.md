@@ -3870,39 +3870,13 @@ Cet indicateur d’efficience décrit l’utilisation des équipements des servi
 <!-- tableau id=p136-t148 pages=136 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 11 | 11,2 | 11,8 | 11,4 | 11,6 |
-| € | 533 | 548 | 545 | 541 | 514 |
-| € | 501 | 506 | 508 | 509 | 506 |
-| € | 587 | 600 | 580 | 602 | 604 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert ou d’investigation (secteur public) | € | 11 | 11,2 | 11,8 | 11,4 | 11,6 | 12 |
+| Prix d’une journée en établissement de placement éducatif EPE-UEHC (secteur public et secteur associatif habilité) | € | 533 | 548 | 545 | 541 | 514 | 500 |
+| Prix d’une journée de placement CER (secteurs public et associatif habilité) | € | 501 | 506 | 508 | 509 | 506 | 510 |
+| Prix d’une journée de placement CEF (secteurs public et associatif habilité) | € | 587 | 600 | 580 | 602 | 604 | 602 |
 <!-- /tableau -->
-
-2017 Cible
-
-Prix de journée d’une mesure de milieu
-
-12
-
-ouvert ou d’investigation (secteur public)
-
-Prix d’une journée en établissement de
-
-500
-
-placement éducatif EPE-UEHC (secteur public et secteur associatif habilité)
-
-Prix d’une journée de placement CER
-
-510
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement CEF
-
-602
-
-(secteurs public et associatif habilité)
 
 Précisions méthodologiques
 
@@ -5784,63 +5758,17 @@ Cet objectif vise à mesurer l’optimisation des grands projets menés par le m
 <!-- tableau id=p192-t518 pages=192 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 25 | 22 | 23 | 22 | 20 |
-| Nbre | 3 | 8 | 3 | 7 | 7 |
-| Nbre | 8 | 7 | 6 | 6 | 6 |
-| % | 2,5 | 1,8 | 2 | 1,8 | 2 |
-| Nbre | 29 | 18 | 16 | 17 | 15 |
-| Nbre | 16 | 10 | 10 | 8 | 5 |
-| Nbre | 8 | 7 | 5 | 7 | 5 |
-| % | 3 | 2,9 | 3 | 3 | 2,9 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de projets (immobilier judiciaire) | Nbre | 25 | 22 | 23 | 22 | 20 | 9 |
+| Nombre de projets en retard (immobilier judiciaire) | Nbre | 3 | 8 | 3 | 7 | 7 | 1 |
+| Nombre de projets en dépassement de coût (immobilier judiciaire) | Nbre | 8 | 7 | 6 | 6 | 6 | 3 |
+| Pourcentage de surcoût sur l’ensemble des opérations judiciaires (immobilier judiciaire) | % | 2,5 | 1,8 | 2 | 1,8 | 2 | 2,5 |
+| Nombre de projets (immobilier pénitentiaire) | Nbre | 29 | 18 | 16 | 17 | 15 | 7 |
+| Nombre de projets en retard (immobilier pénitentiaire) | Nbre | 16 | 10 | 10 | 8 | 5 | 0 |
+| Nombre de projets en dépassement de coût (immobilier pénitentiaire) | Nbre | 8 | 7 | 5 | 7 | 5 | 3 |
+| Pourcentage de surcoût sur l’ensemble des opérations pénitentiaires commandées (immobilier pénitentiaire) | % | 3 | 2,9 | 3 | 3 | 2,9 | 10,2 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre de projets (immobilier judiciaire) 9
-
-Nombre de projets en retard (immobilier
-
-1
-
-judiciaire)
-
-Nombre de projets en dépassement de
-
-3
-
-coût (immobilier judiciaire)
-
-Pourcentage de surcoût sur l’ensemble
-
-2,5
-
-des opérations judiciaires (immobilier judiciaire)
-
-Nombre de projets (immobilier
-
-7
-
-pénitentiaire)
-
-Nombre de projets en retard (immobilier
-
-0
-
-pénitentiaire)
-
-Nombre de projets en dépassement de
-
-3
-
-coût (immobilier pénitentiaire)
-
-Pourcentage de surcoût sur l’ensemble
-
-10,2
-
-des opérations pénitentiaires commandées (immobilier pénitentiaire)
 
 Précisions méthodologiques
 

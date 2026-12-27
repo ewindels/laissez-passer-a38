@@ -192,42 +192,16 @@ La qualité de la gestion des ressources humaines est un facteur clef de la mise
 <!-- tableau id=p013-t219 pages=13 -->
 OBJECTIF : Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 78,7 (± 2,9) | 76,9 (± 3,2) | 80,5 | 78 | 78,6 (+ou-1,8) |
-| % | 78,3 (± 5,4) | 79,2 (± 3,2) | 64 | so | 78,1 (± 2,7) |
-| % | 70,8 (± 3,1) | 67,7 (± 3,6) | 74 | 69 | 69,6 (± 3,5) |
-| % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | so | 87,1 (±6,3) |
-| % | 87,5 (± 3,5) | 69,3 (± 2,4) | 82 | so | 70,6 (±3,4) |
-| % | 93,8 (± 2,1) | 94,7 (± 1,6) | 94,5 | so | 92,7 (± 2,1) |
-| % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | so | 88,6 (±2,7) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| compétence 1 : "maîtrise de la langue française" | % | 78,7 (± 2,9) | 76,9 (± 3,2) | 80,5 | 78 | 78,6 (+ou-1,8) | 82 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 78,3 (± 5,4) | 79,2 (± 3,2) | 64 | so | 78,1 (± 2,7) | 66 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 70,8 (± 3,1) | 67,7 (± 3,6) | 74 | 69 | 69,6 (± 3,5) | 76 |
+| compétence 4 : "brevet informatique et internet école" | % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | so | 87,1 (±6,3) | 92 |
+| compétence 5 : "culture humaniste" | % | 87,5 (± 3,5) | 69,3 (± 2,4) | 82 | so | 70,6 (±3,4) | 83 |
+| compétence 6 : "compétences sociales et civiques" | % | 93,8 (± 2,1) | 94,7 (± 1,6) | 94,5 | so | 92,7 (± 2,1) | 95 |
+| compétence 7 : "autonomie et initiative" | % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | so | 88,6 (±2,7) | 93 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-compétence 1 : "maîtrise de la langue française"
-
-82
-
-compétence 2 : "pratique d’une langue vivante étrangère"
-
-66
-
-compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique"
-
-76
-
-compétence 4 : "brevet informatique et internet école"
-
-92
-
-compétence 5 : "culture humaniste" 83 compétence 6 : "compétences sociales et civiques"
-
-95
-
-compétence 7 : "autonomie et initiative"
-
-93
 
 La maîtrise des connaissances et compétences du socle commun à l’issue de l’école élémentaire demeure un objectif majeur. Les valeurs de réalisation en 2013 sont en légère progression s’agissant des compétences 1 (+1,7 point en maîtrise de la langue française) et 3 (près de 2 points en plus pour les principaux éléments de mathématiques et culture scientifique et technologique). Cependant, les résultats demeurent inférieurs à la cible. En langue française, 21 % des élèves ne maîtrisent donc pas encore les compétences du socle. En mathématiques, ce sont 30 % des élèves qui n’ont pas acquis cette compétence en fin de CM2. Les dispositions de la loi d’orientation et de programmation pour la refondation de l’école de la République du 8 juillet 2013, qui donne clairement la priorité à l’enseignement primaire, visent à réduire le nombre d’élèves qui ne maîtrisent pas ces compétences. Indicateurs 139-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
@@ -249,33 +223,15 @@ La maîtrise des connaissances et compétences du socle commun à l’issue de l
 La maîtrise de la langue française par les élèves scolarisés dans l’enseignement privé sous contrat est restée stable entre 2012 et 2013 : un peu moins de 13 % des élèves des classes sous contrat de CM2 ne maîtrisent pas les compétences du socle en langue française. La maîtrise des principaux éléments de mathématiques et culture scientifique et technologique a progressé de plus de 2 points. Toutefois, 20 % environ des élèves en fin de CM2 ne maîtrisent pas les compétences du socle dans ce domaine. OBJECTIF : Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants Indicateur 141-1.1 et indicateur 139-2.6 : Taux d’accès au baccalauréat (champs public et privé)
 
 <!-- tableau id=p014-t264 pages=14 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 71 | 77,2 | 72 | 73 | 73,7 |
-| % | 35,8 | 37,4 | s.o | s.o. | 38 |
-| % | 16,1 | 15,8 | s.o | s.o. | 15,6 |
-| % | 19,1 | 24 | s.o | s.o. | 20,1 |
-| % | 75,9 | 79,8 | s.o | s.o. | 77,6 |
-| % | 66,1 | 74,8 | s.o | s.o. | 70,1 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 71 | 77,2 | 72 | 73 | 73,7 | 73 |
+| Bac général | % | 35,8 | 37,4 | s.o | s.o. | 38 | s.o |
+| Bac technologique | % | 16,1 | 15,8 | s.o | s.o. | 15,6 | s.o |
+| Bac professionnel | % | 19,1 | 24 | s.o | s.o. | 20,1 | s.o |
+| Taux d’accès au baccalauréat des filles | % | 75,9 | 79,8 | s.o | s.o. | 77,6 | s.o |
+| Taux d’accès au baccalauréat des garçons | % | 66,1 | 74,8 | s.o | s.o. | 70,1 | s.o |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Total 73
-
-Bac général s.o
-
-Bac technologique s.o
-
-Bac professionnel s.o
-
-Taux d’accès au baccalauréat des filles
-
-s.o
-
-Taux d’accès au baccalauréat des garçons
-
-s.o
 
 L’année 2013 est marquée par un taux de réussite au baccalauréat élevé : 86,9 % des 678 000 candidats qui se sont présentés en juin 2013 à l’examen ont été reçus, ce qui représente une hausse de 2,4 % du nombre de diplômés par rapport à 2012. Cependant, la session 2013 se caractérise aussi par une baisse de la proportion de bacheliers dans une génération : 73,7 % contre 77,2 % en 2012. La diminution sensible du nombre de candidats dans la voie professionnelle (-17 %) explique cette baisse qui marque la fin de la phase de transition consécutive à la réforme de la voie professionnelle. Entre 2008 et 2013, la proportion de bacheliers dans une génération a augmenté de 11,4 points (dont 8,7 sont imputables à l'évolution dans la voie professionnelle).
 
@@ -286,41 +242,19 @@ Ainsi, l’objectif reformulé en 2005 de conduire 80 % d’une génération au 
 <!-- tableau id=p014-t629 pages=14 -->
 Indicateur 141-1.2 et indicateur 139-2.5 : Proportion de jeunes âgées de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs publics et privé)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,9 | 11,4 | 11,4 | 11,4 | n.d |
-| % | 13,5 | 12,8 | n.d | s.o | n.d |
-| % | 9,8 | 8,9 | n.d | s.o | n.d |
-| % | 6,6 | 7,5 | n.d | s.o | n.d |
-| % | 15 | 13,5 | n.d | s.o | n.d |
-| % | 11,7 | 10,5 | n.d | s.o | n.d |
-| % | 18,2 | 17,6 | n.d | s.o | n.d |
-| % | 26,5 | 24,9 | n.d | s.o | n.d |
-| % | 9,1 | 8,8 | n.d | s.o | n.d |
-| % | 10,8 | 9,7 | n.d | s.o | n.d |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. France | % | 11,9 | 11,4 | 11,4 | 11,4 | n.d | 10,8 |
+| 2. Union européenne | % | 13,5 | 12,8 | n.d | s.o | n.d | n.d |
+| 3. Finlande | % | 9,8 | 8,9 | n.d | s.o | n.d | n.d |
+| 4. Suède | % | 6,6 | 7,5 | n.d | s.o | n.d | n.d |
+| 5. Royaume-Uni | % | 15 | 13,5 | n.d | s.o | n.d | n.d |
+| 6. Allemagne | % | 11,7 | 10,5 | n.d | s.o | n.d | n.d |
+| 7. Italie | % | 18,2 | 17,6 | n.d | s.o | n.d | n.d |
+| 8. Espagne | % | 26,5 | 24,9 | n.d | s.o | n.d | n.d |
+| 9. Pays-Bas | % | 9,1 | 8,8 | n.d | s.o | n.d | n.d |
+| 10. Irlande | % | 10,8 | 9,7 | n.d | s.o | n.d | n.d |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-\1. France 10,8
-
-\2. Union européenne n.d
-
-\3. Finlande n.d
-
-\4. Suède n.d
-
-\5. Royaume-Uni n.d
-
-\6. Allemagne n.d
-
-\7. Italie n.d
-
-\8. Espagne n.d
-
-\9. Pays-Bas n.d
-
-\10. Irlande n.d
 
 <!-- p. 15 -->
 <!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Enseignement scolaire 15 -->
@@ -763,25 +697,15 @@ indicateur de la mission
 <!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | s.o | 87,1 (±6,3) |
-| % | 87,5 (± 3,5) | 69,3 (± 2,4) | 82 | s.o | 70,6 (±3,4) |
-| % | 93,8 (± 2,1) | 94,7 (± 1,6) | 94,5 | s.o | 92,7 (± 2,1) |
-| % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | s.o | 88,6 (±2,7) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| compétence 4 : "brevet informatique et internet école" | % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | s.o | 87,1 (±6,3) | 92 |
+| compétence 5 : "culture humaniste" | % | 87,5 (± 3,5) | 69,3 (± 2,4) | 82 | s.o | 70,6 (±3,4) | 83 |
+| compétence 6 : "compétences sociales et civiques" | % | 93,8 (± 2,1) | 94,7 (± 1,6) | 94,5 | s.o | 92,7 (± 2,1) | 95 |
+| compétence 7 : "autonomie et initiative" | % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | s.o | 88,6 (±2,7) | 93 |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-compétence 4 : "brevet informatique et
-
-92
-
-internet école" compétence 5 : "culture humaniste" 83 compétence 6 : "compétences sociales et
-
-95
-
-civiques" compétence 7 : "autonomie et initiative" 93 Commentaires techniques
+Commentaires techniques
 
 Source des données : MEN – DEPP
 
@@ -911,67 +835,17 @@ Il a été décidé qu’à partir du PAP 2014, l’évaluation de chaque niveau
 <!-- tableau id=p034-t160 pages=34 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| écart | -21,6 (±5,4) | -19,5 (±4,8) | -19,5 | s.o | -19,3 (±4,4) |
-| écart | -28,8 (±6,1) | -26 (±5,3) | -26 | s.o | -26,9 (±4,6) |
-| écart | -17,1 (±5) | - 10,4 (±4,6) | -15 | s.o | -11,9 (±3,5) |
-| écart | -23,9 (±5,1) | - 20 (±5,3) | -22 | s.o | -17,7 (±4,4) |
-| % | 59,9 (±4,6) | 59,6 (±4) | s.o | 62 | 62,5 (±3,8) |
-| % | 45,8 (±5) | 45,3 (±3,1) | s.o | 47 | 47,3 (±3,8) |
-| % | 64,3 (±4) | 68,7 (±2,7) | s.o | 70 | 69,8 (±2,8) |
-| % | 50,7 (±3,7) | 51,3 (±3,1) | s.o | 52 | 56,5 (± 4,8) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ecart ECLAIR - hors EP en langue française | écart | -21,6 (±5,4) | -19,5 (±4,8) | -19,5 | s.o | -19,3 (±4,4) | -17,5 |
+| 2. Ecart ECLAIR - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | -28,8 (±6,1) | -26 (±5,3) | -26 | s.o | -26,9 (±4,6) | -24 |
+| 3. Ecart RRS - hors EP en langue française | écart | -17,1 (±5) | - 10,4 (±4,6) | -15 | s.o | -11,9 (±3,5) | -13 |
+| 4. Ecart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | -23,9 (±5,1) | - 20 (±5,3) | -22 | s.o | -17,7 (±4,4) | -20 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en ECLAIR | % | 59,9 (±4,6) | 59,6 (±4) | s.o | 62 | 62,5 (±3,8) | s.o |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR | % | 45,8 (±5) | 45,3 (±3,1) | s.o | 47 | 47,3 (±3,8) | s.o |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS | % | 64,3 (±4) | 68,7 (±2,7) | s.o | 70 | 69,8 (±2,8) | s.o |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % | 50,7 (±3,7) | 51,3 (±3,1) | s.o | 52 | 56,5 (± 4,8) | s.o |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-\1. Ecart ECLAIR - hors EP en langue
-
--17,5
-
-française
-
-\2. Ecart ECLAIR - hors EP pour les
-
--24
-
-principaux éléments de mathématiques, culture scientifique et technologique
-
-\3. Ecart RRS - hors EP en langue
-
--13
-
-française
-
-\4. Ecart RRS - hors EP pour les principaux
-
--20
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en ECLAIR
-
-\6. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR
-
-\7. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en RRS
-
-\8. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 Commentaires techniques
 
@@ -1046,46 +920,14 @@ Le programme ÉCLAIR a remplacé à la rentrée scolaire 2011 les « réseaux am
 <!-- tableau id=p035-t575 pages=35 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| E/C | -1,4 | -1,5 | -2,3 | -1,7 | -1,6 |
-| E/C | -1,3 | -1,5 | -1 | -1,3 | -1,4 |
-| E/C | 22,5 | 22,6 | s.o | s.o | 22,6 |
-| E/C | 22,6 | 22,7 | s.o | s.o | 22,8 |
-| E/C | 23,9 | 24,2 | s.o | s.o | 24,2 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart des taux d’encadrement en ECLAIR et hors EP | E/C | -1,4 | -1,5 | -2,3 | -1,7 | -1,6 | -2,5 |
+| Ecart des taux d’encadrement en RRS et hors EP | E/C | -1,3 | -1,5 | -1 | -1,3 | -1,4 | -1 |
+| Pour information : taux d’encadrement en ECLAIR | E/C | 22,5 | 22,6 | s.o | s.o | 22,6 | s.o |
+| Pour information : taux d’encadrement en RRS | E/C | 22,6 | 22,7 | s.o | s.o | 22,8 | s.o |
+| Pour information : taux d’encadrement hors EP | E/C | 23,9 | 24,2 | s.o | s.o | 24,2 | s.o |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Ecart des taux d’encadrement en ECLAIR
-
--2,5
-
-et hors EP
-
-Ecart des taux d’encadrement en RRS et
-
--1
-
-hors EP
-
-Pour information : taux  d’encadrement en
-
-s.o
-
-ECLAIR
-
-Pour information : taux d’encadrement en
-
-s.o
-
-RRS
-
-Pour information : taux d’encadrement hors
-
-s.o
-
-EP
 
 Commentaires techniques
 
@@ -2764,18 +2606,16 @@ L'indicateur 1.8. a été supprimé au PAP 2014 car il vient désormais en contr
 <!-- tableau id=p083-t658 pages=83 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,8 | 2,6 | 1,5 | 2 | 1,9 |
-| % | 1,5 | 1,4 | 1 | 1,2 | 0,9 |
-| % | 2,1 | 1,8 | 1 | 1,5 | 1,3 |
-| % | 3,7 | 3,5 | 2,5 | 3 | 3 |
-| % | 8,8 | 8,3 | 7 | 7,8 | 7,5 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| en 6ème | % | 2,8 | 2,6 | 1,5 | 2 | 1,9 | 1 |
+| en 5ème | % | 1,5 | 1,4 | 1 | 1,2 | 0,9 | 0,5 |
+| en 4ème | % | 2,1 | 1,8 | 1 | 1,5 | 1,3 | 1 |
+| en 3ème | % | 3,7 | 3,5 | 2,5 | 3 | 3 | 2 |
+| en 2nde générale et technologique | % | 8,8 | 8,3 | 7 | 7,8 | 7,5 | 6,5 |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-en 6ème 1 en 5ème 0,5 en 4ème 1 en 3ème 2 en 2nde générale et technologique 6,5 Commentaires techniques
+Commentaires techniques
 
 Source des données : MEN – DEPP
 
@@ -2845,67 +2685,17 @@ Source des données : MEN – DEPP (et MESR – SIES pour le sous-indicateur 2) 
 <!-- tableau id=p088-t172 pages=88 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| écart | -32 (±5,4) | -27,1 (± 5,5) | -30 | s.o | -23,9 (± 4) |
-| écart | n.d | -29,9 (± 5,5) | -24 | s.o | -28,9 (± 4) |
-| écart | -13,6 (± 7,1) | -10,6 (± 4,8) | -11 | s.o | -10,4 (± 3,3) |
-| écart | n.d | -15,4 (± 5,4) | -10 | s.o | -12,7 (± 3,5) |
-| % | 46,7 (± 5,4) | 51,8 (± 4) | s.o | 53 | 56,7 (± 3,5) |
-| % | n.d | 45,4 (± 3,6) | s.o | 46 | 51,5 (± 3,4) |
-| % | 65,1 (± 5,6) | 68,3 (± 3) | s.o | 70 | 70,1 (± 2,6) |
-| % | n.d | 59,9 (± 3,4) | s.o | 62 | 67,7 (± 2,7) |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Ecart ECLAIR - hors EP en langue française | écart | -32 (±5,4) | -27,1 (± 5,5) | -30 | s.o | -23,9 (± 4) | -26 |
+| 2. Ecart ECLAIR - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | n.d | -29,9 (± 5,5) | -24 | s.o | -28,9 (± 4) | -22 |
+| 3. Ecart RRS - hors EP en langue française | écart | -13,6 (± 7,1) | -10,6 (± 4,8) | -11 | s.o | -10,4 (± 3,3) | -9 |
+| 4. Ecart RRS - hors EP pour les principaux éléments de mathématiques, culture scientifique et technologique | écart | n.d | -15,4 (± 5,4) | -10 | s.o | -12,7 (± 3,5) | -8 |
+| 5. Pour information : pourcentage d’élèves maîtrisant la langue française en ECLAIR | % | 46,7 (± 5,4) | 51,8 (± 4) | s.o | 53 | 56,7 (± 3,5) | s.o |
+| 6. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR | % | n.d | 45,4 (± 3,6) | s.o | 46 | 51,5 (± 3,4) | s.o |
+| 7. Pour information : pourcentage d’élèves maîtrisant la langue française en RRS (Réseaux de réussite scolaire) | % | 65,1 (± 5,6) | 68,3 (± 3) | s.o | 70 | 70,1 (± 2,6) | s.o |
+| 8. Pour information : pourcentage d’élèves maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS | % | n.d | 59,9 (± 3,4) | s.o | 62 | 67,7 (± 2,7) | s.o |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-\1. Ecart ECLAIR - hors EP en langue
-
--26
-
-française
-
-\2. Ecart ECLAIR - hors EP pour les
-
--22
-
-principaux éléments de mathématiques, culture scientifique et technologique
-
-\3. Ecart RRS - hors EP en langue
-
--9
-
-française
-
-\4. Ecart RRS - hors EP pour les principaux
-
--8
-
-éléments de mathématiques, culture scientifique et technologique
-
-\5. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en ECLAIR
-
-\6. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en ECLAIR
-
-\7. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant la langue française en RRS (Réseaux de réussite scolaire)
-
-\8. Pour information : pourcentage d’élèves
-
-s.o
-
-maîtrisant les principaux éléments de mathématiques, culture scientifique et technologique, en RRS
 
 Commentaires techniques
 
@@ -2956,46 +2746,14 @@ Source des données : MEN – DEPP Mode de calcul : Champ : Enseignement public,
 <!-- tableau id=p090-t148 pages=90 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 92,1 | 89,6 | 93 | 91 | 89,6 |
-| Nombre | 20 855 | 24 596 | s.o | s.o. | 27 561 |
-| % | 2,1 | 2,3 | s.o | s.o. | 2,5 |
-| % | 0,4 | 0,5 | s.o | s.o. | 0,6 |
-| % | 1,5 | 1,7 | s.o | s.o. | 1,9 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de couverture des notifications d’affectation en ULIS | % | 92,1 | 89,6 | 93 | 91 | 89,6 | 95 |
+| Pour information : Nombre de notifications d’affectation en ULIS | Nombre | 20 855 | 24 596 | s.o | s.o. | 27 561 | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de collège | % | 2,1 | 2,3 | s.o | s.o. | 2,5 | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de LEGT | % | 0,4 | 0,5 | s.o | s.o. | 0,6 | s.o |
+| Pour information : Proportion d’élèves handicapés parmi les élèves de LP | % | 1,5 | 1,7 | s.o | s.o. | 1,9 | s.o |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Taux de couverture des notifications
-
-95
-
-d’affectation en ULIS
-
-Pour information : Nombre de notifications
-
-s.o
-
-d’affectation en ULIS
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de collège
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de LEGT
-
-Pour information : Proportion d’élèves
-
-s.o
-
-handicapés parmi les élèves de LP
 
 Commentaires techniques
 

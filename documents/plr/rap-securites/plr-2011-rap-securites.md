@@ -3809,25 +3809,11 @@ Ces données incluent également les faits enregistrés par la gendarmerie marit
 <!-- tableau id=p110-t460 pages=110 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | -4,6 | -7,8 | -2,5 | -1,5 | \+3,1 |
-| Nombre | 124 752 | 114 978 | 115 551 | 113 253 | 118 512 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie | % | -4,6 | -7,8 | -2,5 | -1,5 | \+3,1 | en baisse |
+| Nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie | Nombre | 124 752 | 114 978 | 115 551 | 113 253 | 118 512 | en baisse |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Évolution du nombre de crimes et délits en
-
-en baisse
-
-matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
-
-Nombre de crimes et délits en matière
-
-en baisse
-
-d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
 
 Commentaires techniques
 

@@ -3061,51 +3061,23 @@ Précisions méthodologiques : Données estimées à partir de l’échantillon 
 <!-- tableau id=p127-t372 pages=127 -->
 INDICATEUR 2.2 : Devenir des bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, au bout d’un an
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 24 | 24 |  | 23,5 | 22,6 |
-| % | 47 | 47 |  | 47 | 47 |
-| % | 1 | 1 |  | 1 | 1 |
-| % | 28 | 28 |  | 28,5 | 28,8 |
-| % | 44 | 44 |  | 43,6 | 43,2 |
-| % | 8 | 8 |  | 8 | 8 |
-| % | 3 | 3 |  | 3 | 3 |
-| % | 45 | 45 |  | 45,4 | 45,8 |
-| % | 18 | 18 |  | 17,8 | 17,4 |
-| % | 57 | 57 |  | 57 | 57 |
-| % | 1 | 1 |  | 1 | 1 |
-| % | 24 | 24 |  | 24,2 | 24,6 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sortie vers le RMI | % | 24 | 24 |  | 23,5 | 22,6 | 22,6 |
+| Toujours à l’API | % | 47 | 47 |  | 47 | 47 | 47 |
+| Sortie vers les autres minima sociaux | % | 1 | 1 |  | 1 | 1 | 1 |
+| Sortie des minima sociaux | % | 28 | 28 |  | 28,5 | 28,8 | 28,8 |
+| API courte : Sortie vers le RMI | % | 44 | 44 |  | 43,6 | 43,2 | 43,2 |
+| API courte : Toujours à l’API | % | 8 | 8 |  | 8 | 8 | 8 |
+| API courte : Sortie vers les autres minima sociaux | % | 3 | 3 |  | 3 | 3 | 3 |
+| API courte : Sortie des minima sociaux | % | 45 | 45 |  | 45,4 | 45,8 | 45,8 |
+| API longue : Sortie vers le RMI | % | 18 | 18 |  | 17,8 | 17,4 | 17,4 |
+| API longue : Toujours à l’API | % | 57 | 57 |  | 57 | 57 | 57 |
+| API longue : Sortie vers les autres minima sociaux | % | 1 | 1 |  | 1 | 1 | 1 |
+| API longue : Sortie des minima sociaux | % | 24 | 24 |  | 24,2 | 24,6 | 24,6 |
 <!-- /tableau -->
 
-2007 Cible
-
-Sortie vers le RMI 22,6
-
-Toujours à l’API 47
-
-Sortie vers les autres minima sociaux 1
-
-Sortie des minima sociaux 28,8
-
-API courte : Sortie vers le RMI 43,2
-
-API courte : Toujours à l’API 8
-
-API courte : Sortie vers les autres minima sociaux
-
-3
-
-API courte : Sortie des minima sociaux 45,8
-
-API longue : Sortie vers le RMI 17,4
-
-API longue : Toujours à l’API 57
-
-API longue : Sortie vers les autres minima sociaux
-
-1
-
-API longue : Sortie des minima sociaux 24,6 Précisions méthodologiques : L’indicateur proposé dans le présent PAP suit le devenir des bénéficiaires de l’API, courte et longue, au bout d’un an, notamment ceux qui se retrouvent au RMI , ce qui indique a contrario les allocataires qui n’ont pas trouvé le chemin de l’autonomie, que ce soit par la fin de l’isolement ou par la reprise d’activité. En effet, aucune source ne fournit actuellement l’information relative à la sortie vers l’activité . En tout état de cause, le basculement vers d’autres minima sociaux que le RMI est très marginal. Données estimées à partir de l’échantillon national inter-régimes des allocataires de minima sociaux de la DREES. Les données relatives aux transitions entre l’année n et l’année n+1 sont disponibles à l’automne N+2. L’indicateur doit être scindé en deux sous-indicateurs (un pour l’API longue, l’autre pour l’API courte) pour permettre son interprétation et éliminer les effets de structure. L’indicateur décrit le devenir, au 31 décembre de l’année n, de l’ensemble des personnes qui étaient au 31 décembre n – 1 bénéficiaires de l’API. La construction d’un indicateur basé sur des données de cohortes fait l’objet d’un examen de faisabilité. Sous réserve d’une expertise concernant la fiabilité des données de transition à trois ans, il est envisagé de faire évoluer l’indicateur concernant l’API longue vers un horizon de trois ans. A première vue, l’indicateur semble se détériorer en 2004 par rapport à 2002 et 2003, le pourcentage d’allocataires de l’API basculant un an après au RMI augmentant. Cependant, il convient de nuancer ce propos : entre 2003 et 2004, la proportion de “ basculement vers le RMI ” est stable pour l’API courte (44 %) ainsi que pour l’API longue (18 %). L’évolution de l’indicateur est donc due à une modification de la structure des allocataires, l’API courte ayant plus progressé que l’API longue en 2003. Sources des données : DREES.
+Précisions méthodologiques : L’indicateur proposé dans le présent PAP suit le devenir des bénéficiaires de l’API, courte et longue, au bout d’un an, notamment ceux qui se retrouvent au RMI , ce qui indique a contrario les allocataires qui n’ont pas trouvé le chemin de l’autonomie, que ce soit par la fin de l’isolement ou par la reprise d’activité. En effet, aucune source ne fournit actuellement l’information relative à la sortie vers l’activité . En tout état de cause, le basculement vers d’autres minima sociaux que le RMI est très marginal. Données estimées à partir de l’échantillon national inter-régimes des allocataires de minima sociaux de la DREES. Les données relatives aux transitions entre l’année n et l’année n+1 sont disponibles à l’automne N+2. L’indicateur doit être scindé en deux sous-indicateurs (un pour l’API longue, l’autre pour l’API courte) pour permettre son interprétation et éliminer les effets de structure. L’indicateur décrit le devenir, au 31 décembre de l’année n, de l’ensemble des personnes qui étaient au 31 décembre n – 1 bénéficiaires de l’API. La construction d’un indicateur basé sur des données de cohortes fait l’objet d’un examen de faisabilité. Sous réserve d’une expertise concernant la fiabilité des données de transition à trois ans, il est envisagé de faire évoluer l’indicateur concernant l’API longue vers un horizon de trois ans. A première vue, l’indicateur semble se détériorer en 2004 par rapport à 2002 et 2003, le pourcentage d’allocataires de l’API basculant un an après au RMI augmentant. Cependant, il convient de nuancer ce propos : entre 2003 et 2004, la proportion de “ basculement vers le RMI ” est stable pour l’API courte (44 %) ainsi que pour l’API longue (18 %). L’évolution de l’indicateur est donc due à une modification de la structure des allocataires, l’API courte ayant plus progressé que l’API longue en 2003. Sources des données : DREES.
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->

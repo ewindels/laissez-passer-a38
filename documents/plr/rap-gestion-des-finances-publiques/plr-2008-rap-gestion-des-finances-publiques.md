@@ -1139,35 +1139,13 @@ La précision et la fiabilité des données relatives aux réalisations 2006, 20
 <!-- tableau id=p038-t546 pages=38 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,098 | 0,095 | 0,099 | 0,101 | 0,100 |
-| % | 0,176 | 0,170 | 0,170 | 0,172 | 0,175 |
-| M€ | 248 | 241 | 255 | 256 | 256 |
-| M€ | 594 | 606 | 606,5 | 641 | 639 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur les dépenses de l’Etat | % | 0,098 | 0,095 | 0,099 | 0,101 | 0,100 | 0,100 |
+| Taux d’intervention sur les dépenses du secteur public local | % | 0,176 | 0,170 | 0,170 | 0,172 | 0,175 | 0,170 |
+| Coût de gestion des dépenses de l’Etat | M€ | 248 | 241 | 255 | 256 | 256 | 258,5 |
+| Coût de gestion des dépenses du secteur public local | M€ | 594 | 606 | 606,5 | 641 | 639 | 576,5 |
 <!-- /tableau -->
-
-2008 Cible PAP 2008
-
-Taux d’intervention sur les dépenses de
-
-0,100
-
-l’Etat
-
-Taux d’intervention sur les dépenses du
-
-0,170
-
-secteur public local
-
-Coût de gestion des dépenses de l’Etat 258,5
-
-Coût de gestion des dépenses du secteur
-
-576,5
-
-public local
 
 Commentaires techniques
 
@@ -1253,32 +1231,12 @@ Pour la seconde année consécutive, les comptes de l’État ont été certifi�
 <!-- tableau id=p041-t433 pages=41 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Jours | 41,5 | 23,87 | 28,0 | 28,0 | 19,46 |
-| Jours | 5,20 | 4,60 | 4,50 | - | 4,56 |
-| Jours | ND | ND | 9,0 | 9,0 | 5,7* |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai global de paiement des dépenses de l’Etat. | Jours | 41,5 | 23,87 | 28,0 | 28,0 | 19,46 | 28,0 |
+| Délai moyen de paiement par les comptables des dépenses de l’Etat. | Jours | 5,20 | 4,60 | 4,50 | - | 4,56 | 4,50 |
+| Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application Hélios) | Jours | ND | ND | 9,0 | 9,0 | 5,7* | 9,0 |
 <!-- /tableau -->
-
-2008 Cible PAP 2008
-
-Délai global de paiement des dépenses de
-
-28,0
-
-l’Etat.
-
-Délai moyen de paiement par les
-
-4,50
-
-comptables des dépenses de l’Etat.
-
-Délai de paiement par les comptables des
-
-9,0
-
-dépenses du secteur local (collectivités sous l’application Hélios)
 
 Commentaires techniques
 

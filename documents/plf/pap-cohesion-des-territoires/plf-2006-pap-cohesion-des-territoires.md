@@ -480,14 +480,12 @@ Jusqu’à la livraison des premières opérations, seront considérés comme é
 <!-- tableau id=p017-t465 pages=17 -->
 Indicateur n° 2 : différentiel entre le taux de vacance des logements sociaux en ZUS et celui observé dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  | 9 |  |  |  |  |
-| % |  | 5 |  |  |  |  |
-| points |  | 4 |  | 5,6 | 6,9 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| taux de vacance des logements sociaux constaté dans les ZUS (a) | % |  | 9 |  |  |  |  |
+| taux de vacance des logements sociaux constaté dans les unités urbaines (b) | % |  | 5 |  |  |  |  |
+| différentiel du taux de vacance des logements sociaux (a-b) | points |  | 4 |  | 5,6 | 6,9 | 0 |
 <!-- /tableau -->
-
-taux de vacance des logements sociaux constaté dans les ZUS (a) taux de vacance des logements sociaux constaté dans les unités urbaines (b) différentiel du taux de vacance des logements sociaux (a-b)
 
 ###### Précisions méthodologiques :
 
@@ -548,13 +546,12 @@ La finalité est de rendre, aux yeux des habitants, l’environnement aussi agr�
 <!-- tableau id=p018-t607 pages=18 -->
 Indicateur n° 1 : différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| points |  | n.d. | n.d. |  |  |  |
-| › points points |  | n.d. | n.d. |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| indice de satisfaction constaté en ZUS (a) | points |  | n.d. | n.d. |  |  |  |
+| indice de satisfaction constaté dans les unités urbaines correspondantes (b) | points |  | n.d. | n.d. |  |  |  |
+| différentiel entre ces deux scores (a-b) | points |  |  |  |  |  |  |
 <!-- /tableau -->
-
-indice de satisfaction constaté en ZUS (a) indice de satisfaction constaté dans les unités urbaines correspondantes (b) différentiel entre ces deux scores (a-b)
 
 ###### Précisions méthodologiques :
 
@@ -587,14 +584,12 @@ Parmi les 751 zones urbaines sensibles et les quartiers ayant obtenu une déroga
 <!-- tableau id=p019-t458 pages=19 -->
 Indicateur n° 1 : part des crédits mobilisés pour la rénovation urbaine des 188 zones prioritaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  | 74,46 |  |  |  | 70 |
-| % |  | 21,53 |  |  |  | 20 |
-| % |  | 4,01 |  |  |  | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| part des crédits réservés aux 188 sites prioritaires | % |  | 74,46 |  |  |  | 70 |
+| part des crédits consacrés aux sites relevant du 2ème cercle de priorité | % |  | 21,53 |  |  |  | 20 |
+| part des crédits consacrés aux autres ZUS et sites dérogatoires | % |  | 4,01 |  |  |  | 10 |
 <!-- /tableau -->
-
-part des crédits réservés aux 188 sites prioritaires part des crédits consacrés aux sites relevant du 2ème cercle de priorité part des crédits consacrés aux autres ZUS et sites dérogatoires
 
 ###### Précisions méthodologiques :
 
@@ -631,14 +626,12 @@ L’objectif sera de mener à bien l’ensemble des projets validés sans dépas
 <!-- tableau id=p020-t280 pages=20 -->
 Indicateur n° 1 : coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| €/m² |  | 1.195 |  | 1.215 | 1.236 | 1.345 |
-| €/m² |  | 251 |  | 255 | 260 | 282 |
-| €/m² |  | 134 |  | 136 | 139 | 151 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| coût moyen du m² de logement social construit | €/m² |  | 1.195 |  | 1.215 | 1.236 | 1.345 |
+| coût moyen du m² de logement social détruit | €/m² |  | 251 |  | 255 | 260 | 282 |
+| coût moyen du m² de logement social réhabilité | €/m² |  | 134 |  | 136 | 139 | 151 |
 <!-- /tableau -->
-
-coût moyen du m² de logement social construit coût moyen du m² de logement social détruit coût moyen du m² de logement social réhabilité
 
 ###### Précisions méthodologiques :
 
@@ -1452,27 +1445,15 @@ Par l’ouverture de 41 nouvelles zones franches urbaines, la loi du 1er août 2
 <!-- tableau id=p044-t464 pages=44 -->
 Indicateur n° 1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (nombre d’établissements pour 1 000 habitants) et celle constatée dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre étab./1000h | 36,44 |  |  |  |  |  |
-| nombre étab./1000h | 7,73 |  |  |  |  |  |
-| nombre étab./1000h | 57,63 |  |  |  |  |  |
-| nombre étab./1000h | 16,51 |  |  |  |  |  |
-| nombre étab./1000h | -21,19 | -21 |  | -20 | -18 | -12 |
-| nombre étab./1000h | -8,78 | -8,25 |  | -7,5 | -7 | -5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 36,44 |  |  |  |  |  |
+| dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 7,73 |  |  |  |  |  |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 57,63 |  |  |  |  |  |
+| dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 16,51 |  |  |  |  |  |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -21,19 | -21 |  | -20 | -18 | -12 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -8,78 | -8,25 |  | -7,5 | -7 | -5 |
 <!-- /tableau -->
-
-toutes catégories confondues dans les ZFU (a)
-
-dont commerces de détail et services aux particuliers (a’)
-
-toutes catégories confondues dans les unités urbaines ayant une ZFU (b)
-
-dont commerces de détail et services aux particuliers (b’)
-
-écart toutes catégories confondues (a-b)
-
-écart commerces et services (a’-b’)
 
 ###### Précisions méthodologiques :
 
@@ -1497,14 +1478,12 @@ dont commerces de détail et services aux particuliers (b’)
 <!-- tableau id=p045-t218 pages=45 -->
 Indicateur n° 2 : écart entre le taux cumulé d’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,7 |  |  |  |  |  |
-| % | 0,2 |  |  |  |  |  |
-| points | 0,5 | 9,6 |  | 9,6 | 11,6 | 62 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| dans les ZFU (a) | % | 0,7 |  |  |  |  |  |
+| dans les unités urbaines ayant une ZFU (b) | % | 0,2 |  |  |  |  |  |
+| écart (b-a) | points | 0,5 | 9,6 |  | 9,6 | 11,6 | 62 |
 <!-- /tableau -->
-
-dans les ZFU (a) dans les unités urbaines ayant une ZFU (b) écart (b-a)
 
 ###### Précisions méthodologiques :
 
@@ -1527,14 +1506,12 @@ dans les ZFU (a) dans les unités urbaines ayant une ZFU (b) écart (b-a)
 <!-- tableau id=p045-t636 pages=45 -->
 Indicateur n° 3 : écart entre le taux d’évolution annuelle du nombre de demandeurs d’emploi résidant dans les ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté dans ces unités urbaines
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,7 |  |  |  |  |  |
-| % | 8,2 |  |  |  |  |  |
-| points | 5,5 | 5,5 |  | 5,5 | 6 | 7 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| dans les ZUS des unités urbaines dotées d’au moins une ZFU (a) | % | 2,7 |  |  |  |  |  |
+| dans les unités urbaines dotées d’au moins une ZFU (b) | % | 8,2 |  |  |  |  |  |
+| écart (b-a) | points | 5,5 | 5,5 |  | 5,5 | 6 | 7 |
 <!-- /tableau -->
-
-dans les ZUS des unités urbaines dotées d’au moins une ZFU (a) dans les unités urbaines dotées d’au moins une ZFU (b) écart (b-a)
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 147 : Équité sociale et territoriale et soutien -->
@@ -1579,20 +1556,20 @@ Une intervention éducative, culturelle, sociale et sanitaire est souvent néces
 <!-- tableau id=p047-t097 pages=47 -->
 Indicateur n° 1 : évolution des chances de "réussite scolaire" des élèves des ZUS
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 6,23 |  |  |  |
-| % |  |  | 3,26 |  |  |  |
-| points |  |  | 2,97 | 2,68 | 2,39 | 1,5 |
-| % |  |  | 67,20 |  |  |  |
-| % |  |  | 77,10 |  |  |  |
-| points |  |  | -9,90 | -8,92 | -7,94 | -5 |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % points points |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (a) | % |  |  | 6,23 |  |  |  |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (b) | % |  |  | 3,26 |  |  |  |
+| écart (a)-(b) | points |  |  | 2,97 | 2,68 | 2,39 | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (a’) | % |  |  | 67,20 |  |  |  |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (b’) | % |  |  | 77,10 |  |  |  |
+| écart (a’)-(b’) | points |  |  | -9,90 | -8,92 | -7,94 | -5 |
+| taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels intervient une ERE (a’’) | % |  |  |  |  |  |  |
+| taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels n’intervient aucune ERE (b’’) | % |  |  |  |  |  |  |
+| taux d’interruptions prématurées de scolarité dans les collèges situés hors ZUS (c’’) | % |  |  |  |  |  |  |
+| écart (a’’)-(b’’) | points |  |  |  |  |  |  |
+| écart (b’’)-(c’’) | points |  |  |  |  |  |  |
 <!-- /tableau -->
-
-% d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (a) % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (b) écart (a)-(b) taux de réussite au brevet des collèges des élèves scolarisés en ZUS (a’) taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (b’) écart (a’)-(b’) taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels intervient une ERE (a’’) taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels n’intervient aucune ERE (b’’) taux d’interruptions prématurées de scolarité dans les collèges situés hors ZUS (c’’) écart (a’’)-(b’’) écart (b’’)-(c’’)
 
 ###### Précisions méthodologiques :
 
@@ -1703,13 +1680,11 @@ part des demandeurs d’emploi pris en charge par les EEI ayant accédé au droi
 <!-- tableau id=p049-t588 pages=49 -->
 Indicateur n° 4 : taux d’évolution du nombre de documents téléchargés à partir des sites internet de la DIV et du nombre d’abonnés à la lettre électronique de la DIV
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | \+359,35 |  | \+26,78 | \+14 | \+12 | \+80 |
-| % | \+61,53 |  | \+32,60 | \+20 | \+15 | \+140 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| téléchargements depuis les sites internet de la DIV | % | \+359,35 |  | \+26,78 | \+14 | \+12 | \+80 |
+| abonnés à la lettre électronique | % | \+61,53 |  | \+32,60 | \+20 | \+15 | \+140 |
 <!-- /tableau -->
-
-téléchargements depuis les sites internet de la DIV abonnés à la lettre électronique
 
 ###### Précisions méthodologiques :
 
@@ -1738,12 +1713,10 @@ Dans le cadre du programme « équité sociale et territoriale », sont considé
 <!-- tableau id=p050-t285 pages=50 -->
 Indicateur n° 1 : part des crédits consacrés au financement des quatre priorités du programme (hors compensation des exonérations de charges sociales)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 46,35 | 48 |  | 60 | 62 | 62 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| part des crédits consacrés au financement des quatre principales priorités du programme | % | 46,35 | 48 |  | 60 | 62 | 62 |
 <!-- /tableau -->
-
-part des crédits consacrés au financement des quatre principales priorités du programme
 
 ###### Précisions méthodologiques :
 
@@ -2721,17 +2694,20 @@ Les aides personnelles au logement sont conçues de façon à être distribuées
 <!-- tableau id=p074-t328 pages=74 -->
 Indicateur n° 1 : taux d’effort brut moyen et taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 81,1 |  | 82,1 | 83,9 | 83,9 |  |
-| % | 15,7 |  | 17,7 | 20,2 | 20,2 | 20,2 |
-| % | 38,7 |  | 39 | 40,5 | 40,5 |  |
-| % | 25 |  | 25,7 | 27,6 | 27,6 | 27,6 |
-| % | 46,2 |  | 47,4 | 48,4 | 48,4 |  |
-| % | 23,8 |  | 24,8 | 26,3 | 26,3 | 26,3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bénéficiaires de minima sociaux : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % | 81,1 |  | 82,1 | 83,9 | 83,9 |  |
+| Taux d’effort net moyen | % | 15,7 |  | 17,7 | 20,2 | 20,2 | 20,2 |
+| Salariés : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % | 38,7 |  | 39 | 40,5 | 40,5 |  |
+| Taux d’effort net moyen | % | 25 |  | 25,7 | 27,6 | 27,6 | 27,6 |
+| Étudiants : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % | 46,2 |  | 47,4 | 48,4 | 48,4 |  |
+| Taux d’effort net moyen | % | 23,8 |  | 24,8 | 26,3 | 26,3 | 26,3 |
 <!-- /tableau -->
 
-Bénéficiaires de minima sociaux : Taux d’effort brut moyen Taux d’effort net moyen Salariés : Taux d’effort brut moyen Taux d’effort net moyen Étudiants : Taux d’effort brut moyen Taux d’effort net moyen Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les calculs sont faits à partir de cas-types :
 
@@ -2752,14 +2728,12 @@ Sources des données : ministère de l’emploi, de la cohésion sociale et du l
 <!-- tableau id=p074-t688 pages=74 -->
 Indicateur n° 2 : part des crédits d’aides personnelles affectée à chacune de ces catégories
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33 | 33 |  | 33 | 33 |  |
-| % | 29 | 29 |  | 29 | 29 |  |
-| % | 9 | 9 |  | 9 | 9 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bénéficiaires de minima sociaux | % | 33 | 33 |  | 33 | 33 |  |
+| Salariés | % | 29 | 29 |  | 29 | 29 |  |
+| Etudiants | % | 9 | 9 |  | 9 | 9 |  |
 <!-- /tableau -->
-
-Bénéficiaires de minima sociaux Salariés Etudiants
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 109 : Aide à l’accès au logement -->
@@ -3642,14 +3616,14 @@ Il n’en demeure pas moins que, dans les zones tendues, il convient d’agir su
 <!-- tableau id=p096-t328 pages=96 -->
 Indicateur n° 1 : pourcentage des demandeurs de logement social dont l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 22,5 | 22,5 | 22,5 | 21 |
-| % |  |  | 20 | 20 | 20 | 20 |
-| % |  |  | 18,2 | 18,2 | 18,2 | 18,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En zone tendue | % |  |  | 22,5 | 22,5 | 22,5 | 21 |
+| En zone moyennement tendue | % |  |  | 20 | 20 | 20 | 20 |
+| En zone détendue | % |  |  | 18,2 | 18,2 | 18,2 | 18,2 |
 <!-- /tableau -->
 
-En zone tendue En zone moyennement tendue En zone détendue Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les données permettant de renseigner cet indicateur sont issues du fichier du « numéro unique d’enregistrement des demandes de logement social » instauré par la loi du 29 juillet 1998 relative à la lutte contre l’exclusion.
 
@@ -3662,14 +3636,14 @@ Sources des données : ministère de l’emploi, de la cohésion sociale et du l
 <!-- tableau id=p096-t535 pages=96 -->
 Indicateur n° 2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 27 |  | 24 | 26 | 28 | 30 |
-| % | 45 |  | 46 | 45 | 45 | 45 |
-| % | 28 |  | 30 | 28 | 26 | 25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En zone tendue | % | 27 |  | 24 | 26 | 28 | 30 |
+| En zone moyennement tendue | % | 45 |  | 46 | 45 | 45 | 45 |
+| En zone détendue | % | 28 |  | 30 | 28 | 26 | 25 |
 <!-- /tableau -->
 
-En zone tendue En zone moyennement tendue En zone détendue Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les zones tendues, moyennement tendues et détendues auxquelles l’indicateur fait référence correspondent respectivement aux zones A, B et C du dispositif dit « amortissement Robien » institué par la loi du 2 juillet 2003 urbanisme et habitat.
 
@@ -3686,14 +3660,14 @@ Source des données : ministère de l’emploi, de la cohésion sociale et du lo
 <!-- tableau id=p097-t117 pages=97 -->
 Indicateur n° 3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale pour l’amélioration de l’habitat (ANAH) par rapport au nombre total de logements locatifs aidés par l’agence en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 30 |  | 32 | 40 | 42 | 57 |
-| % | 11 |  | 28 | 36 | 40 | 54 |
-| % | 18 |  | 25 | 32 | 36 | 51 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| En zone tendue | % | 30 |  | 32 | 40 | 42 | 57 |
+| En zone moyennement tendue | % | 11 |  | 28 | 36 | 40 | 54 |
+| En zone détendue | % | 18 |  | 25 | 32 | 36 | 51 |
 <!-- /tableau -->
 
-En zone tendue En zone moyennement tendue En zone détendue Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les zones tendues, moyennement tendues et détendues auxquelles l’indicateur fait référence correspondent respectivement aux zones A, B et C du dispositif dit « amortissement Robien » institué par la loi du 2 juillet 2003 urbanisme et habitat.
 
@@ -3712,16 +3686,16 @@ Cet objectif doit, en toute logique, conduire l’État - et, depuis la loi du 1
 <!-- tableau id=p097-t455 pages=97 -->
 Indicateur n° 1 : pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi SRU par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 38 | 40 | 45 | 100 |
-| % |  |  | 59 | 63 | 70 | 100 |
-| % |  |  | 98 | 110 | 100 | 100 |
-| % |  |  | 283 | 256 | 249 | 100 |
-| % |  |  | 99,8 | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communes ayant entre 0 et 5 % de logements locatifs sociaux | % |  |  | 38 | 40 | 45 | 100 |
+| Communes ayant entre 5 et 10 % de logements locatifs sociaux | % |  |  | 59 | 63 | 70 | 100 |
+| Communes ayant entre 10 et 15% de logements locatifs sociaux | % |  |  | 98 | 110 | 100 | 100 |
+| Communes ayant entre 15 et 20 % de logements locatifs sociaux | % |  |  | 283 | 256 | 249 | 100 |
+| Ensemble des communes | % |  |  | 99,8 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-Communes ayant entre 0 et 5 % de logements locatifs sociaux Communes ayant entre 5 et 10 % de logements locatifs sociaux Communes ayant entre 10 et 15% de logements locatifs sociaux Communes ayant entre 15 et 20 % de logements locatifs sociaux Ensemble des communes Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les communes soumises à l’article 55 de la loi SRU sont réparties chaque année en 4 tranches au regard de leur taux de loge-ments locatifs sociaux de l’année précédente. L’échéancier de réalisation des logements locatifs sociaux est découpé par période triennale à partir du 1er janvier 2002. Chaque période triennale est assortie d’un objectif de réalisation actualisé en tenant compte de l’évolution du parc de résidences principales et des logements locatifs sociaux mis en service au terme de la période triennale. L’objectif triennal donne lieu à des objectifs annuels moyens.
 
@@ -3823,14 +3797,12 @@ Les mesures prises par les pouvoirs publics pour enrayer l’évolution tendanci
 <!-- tableau id=p099-t579 pages=99 -->
 Indicateur n° 1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage et consommation d’énergie pour l’eau chaude sanitaire
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Twh | 452 | 472 |  | 467 | 473 | 482 |
-| Twh | 316 | 319 |  | 320 | 320 | 321 |
-| Twh | 44 | 51 |  | 53 | 54 | 58 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Twh | 452 | 472 |  | 467 | 473 | 482 |
+| Dont chauffage | Twh | 316 | 319 |  | 320 | 320 | 321 |
+| Dont eau chaude sanitaire | Twh | 44 | 51 |  | 53 | 54 | 58 |
 <!-- /tableau -->
-
-Total Dont chauffage Dont eau chaude sanitaire
 
 ###### Précisions méthodologiques :
 

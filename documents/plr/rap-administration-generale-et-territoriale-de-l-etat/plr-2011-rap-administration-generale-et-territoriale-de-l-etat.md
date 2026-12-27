@@ -4240,54 +4240,22 @@ Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : l’indispon
 <!-- tableau id=p117-t406 pages=117 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 85% | 62% | 71% | 52% | 50% |
-| % | 90% | 62% | 79% | 76% | 70% |
-| % | 91% | 78% | 89% | 83% | 82% |
-| % | - | 41,50% | 53% | 73% | 73% |
-| nb | - | 276 603 | 279 912 * | 275 783 | 275557 |
-| m² / poste | - | 8,60 | 8,48 ** | 8,53 | 8,47 |
-| € / m² | - | 11,79 | 12,89 | 10,26 | 7,53 |
-| € / m² | - | 13,92 | 21,18 | 14,47 | 14,36 |
-| € | - | 52 599 311 | 23 227 657 (hors GN) | 22 783 463 | 25 808 795 (hors GN) |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations | % | 85% | 62% | 71% | 52% | 50% | 80% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du nombre d’opérations) | % | 90% | 62% | 79% | 76% | 70% | 90% |
+| Taux de livraisons ne dépassant pas le budget prévu (en % du coût des opérations) | % | 91% | 78% | 89% | 83% | 82% | 90% |
+| Ratio SUB / SHON | % | - | 41,50% | 53% | 73% | 73% | 53% |
+| Effectif ETPT | nb | - | 276 603 | 279 912 * | 275 783 | 275557 | 279 912 * |
+| Ratio SUN / Poste de travail | m² / poste | - | 8,60 | 8,48 ** | 8,53 | 8,47 | 9 ** |
+| Ratio entretien lourd / SUB | € / m² | - | 11,79 | 12,89 | 10,26 | 7,53 | 14 |
+| Ratio entretien courant / SUB | € / m² | - | 13,92 | 21,18 | 14,47 | 14,36 | 18 |
+| Coût des travaux structurants | € | - | 52 599 311 | 23 227 657 (hors GN) | 22 783 463 | 25 808 795 (hors GN) | 54 000 000 (yc GN) |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Taux de livraisons dans les délais prévus,
-
-80%
-
-en indiquant le nombre d’opérations
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du nombre d’opérations)
-
-Taux de livraisons ne dépassant pas le
-
-90%
-
-budget prévu (en % du coût des opérations)
-
-Ratio SUB / SHON 53%
-
-Effectif ETPT 279 912 *
-
-Ratio SUN / Poste de travail 9 **
-
-Ratio entretien lourd / SUB 14
-
-Ratio entretien courant / SUB 18
-
-Coût des travaux structurants
 
 3.3.1 : Taux de livraisons dans les délais prévus Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC, BAIGN) Mode de calcul : nombre de livraisons effectuées dans les délais / nombre total de livraisons effectuées dans l’année. Le délai prévu est inscrit dans les tableaux de suivi de chaque bureau des affaires immobilières suite aux dialogues de gestion menés avec les personnes responsables des marchés. Les opérations prises en compte ont un budget supérieur ou égal à 2 M€ et sont visées par le contrôleur budgétaire. Les opérations relatives à l’immobilier de l’administration centrale ne permettant pas d’atteindre ce seuil, celles retenues dans le périmètre, ont un budget supérieur ou égal à 1 M€. 3.3.2 : Taux de livraisons ne dépassant pas le budget prévu (en nombre d’opérations) Source des données : MIOMCTI / DEPAFI /SDAI (BAIAT, BAIPN, BAIAC, BAIGN). Mode de calcul : nombre de livraisons effectuées dans l’année et respectant le budget prévu / nombre total de livraisons effectuées dans l’année. L’indicateur porte sur le même échantillon d’opérations que celui de l’indicateur 3.3.1.
 
-[^54]: 54 000 000 (yc GN) Commentaires techniques
+Commentaires techniques
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->

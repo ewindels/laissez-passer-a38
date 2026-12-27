@@ -692,16 +692,16 @@ L’objectif premier de la politique en faveur du cinéma est d’assurer à la 
 <!-- tableau id=p028-t636 pages=28 -->
 Indicateur n° 1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 34,6 |  | 39 | 39 | 40 | > = 38 |
-| % | 21,8 |  | 20,3 |  |  |  |
-| % | 10,2 |  | 23,6 |  |  |  |
-| % | 16,7 |  | 23,8 |  |  |  |
-| % | 15,8 |  | 13,4 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 34,6 |  | 39 | 39 | 40 | > = 38 |
+| Italie | % | 21,8 |  | 20,3 |  |  |  |
+| Royaume-uni | % | 10,2 |  | 23,6 |  |  |  |
+| Allemagne | % | 16,7 |  | 23,8 |  |  |  |
+| Espagne | % | 15,8 |  | 13,4 |  |  |  |
 <!-- /tableau -->
 
-France Italie Royaume-uni Allemagne Espagne Source des données : CNC / Service des études, des statistiques et de la prospective.
+Source des données : CNC / Service des études, des statistiques et de la prospective.
 
 <!-- p. 29 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
@@ -724,28 +724,28 @@ Indicateur n° 2 : Nombre de films français montrés en salle à l’étranger
 <!-- tableau id=p029-t210 pages=29 -->
 Indicateur n° 3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 20 |  | 20 |  |  |  |
-| Nombre | 106 |  | 126 |  |  |  |
-| % | 19 |  | 16 | 18 | 19-21 | 20-22 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Films français sélectionnés | Nombre | 20 |  | 20 |  |  |  |
+| Films sélectionnés | Nombre | 106 |  | 126 |  |  |  |
+| Ratio | % | 19 |  | 16 | 18 | 19-21 | 20-22 |
 <!-- /tableau -->
 
-Films français sélectionnés Films sélectionnés Ratio Source des données : CNC. Précision méthodologique : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
+Source des données : CNC. Précision méthodologique : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
 
 ###### Indicateur n° 4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
 
 <!-- tableau id=p029-t357 pages=29 -->
 Indicateur n° 4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 123,6 |  | n.d. |  |  |  |
-| M€ | 938,65 |  |  |  |  |  |
-| % | 13 |  |  | 13-15 | 14-16 | 15-17 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chiffre d’affaires à l’étranger | M€ | 123,6 |  | n.d. |  |  |  |
+| Chiffre d’affaires total | M€ | 938,65 |  |  |  |  |  |
+| Ratio | % | 13 |  |  | 13-15 | 14-16 | 15-17 |
 <!-- /tableau -->
 
-Chiffre d’affaires à l’étranger Chiffre d’affaires total Ratio Source des données : CNC : Direction des affaires européennes et internationales / Service des études, des statistiques et de la prospective.
+Source des données : CNC : Direction des affaires européennes et internationales / Service des études, des statistiques et de la prospective.
 
 ###### Objectif n° 2 (du point de vue du citoyen et du contribuable) : Oeuvrer à la qualité et à la diversité de la création cinématographique.
 
@@ -766,27 +766,27 @@ Le soutien au renouvellement de la création est un gage de qualité de la produ
 <!-- tableau id=p030-t107 pages=30 -->
 Indicateur n° 1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 38 |  | 38 | 31 | 34 | 34 |
-| Nombre | 73 |  | 64 | 52 | 54 | 54 |
-| % | 52 |  | 59 | 60 | 63 | 63 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Projets de premiers et deuxièmes films | Nombre | 38 |  | 38 | 31 | 34 | 34 |
+| Ensemble des films | Nombre | 73 |  | 64 | 52 | 54 | 54 |
+| Ratio | % | 52 |  | 59 | 60 | 63 | 63 |
 <!-- /tableau -->
 
-Projets de premiers et deuxièmes films Ensemble des films Ratio Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explications : cet indicateur mesure la part des premiers et deuxièmes films ayant reçu un avis favorable de la commission de l’avance sur recettes avant réalisation par rapport au nombre total de films ayant reçu un tel avis favorable.
+Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explications : cet indicateur mesure la part des premiers et deuxièmes films ayant reçu un avis favorable de la commission de l’avance sur recettes avant réalisation par rapport au nombre total de films ayant reçu un tel avis favorable.
 
 ###### Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
 
 <!-- tableau id=p030-t274 pages=30 -->
 Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 19 |  | 13 | 15 | 16 | 16-20 |
-| Nombre | 3 |  | 0 | 1 | 2 | 3-5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de films sélectionnés | Nombre | 19 |  | 13 | 15 | 16 | 16-20 |
+| Nombre de prix obtenus | Nombre | 3 |  | 0 | 1 | 2 | 3-5 |
 <!-- /tableau -->
 
-Nombre de films sélectionnés Nombre de prix obtenus Source des données : CNC / Direction du cinéma. Explications : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
+Source des données : CNC / Direction du cinéma. Explications : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
 
 ###### Indicateur n° 3 : Part des séances de projection de films recommandés "art et essai" dans les salles classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement
 
@@ -805,13 +805,13 @@ Source des données : CNC : Direction du cinéma / Service des études, des stat
 <!-- tableau id=p030-t595 pages=30 -->
 Indicateur n° 4 : Part des films d’animation, documentaires ou expérimentaux parmi les films de court métrage soutenus
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 119 |  | 115 | 110 | 110 | 110 |
-| % | 16 |  | 33 | 30-35 | 33-35 | 35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Films de court métrage aidés par le CNC | Nombre | 119 |  | 115 | 110 | 110 | 110 |
+| Part des films d’animation, documentaires ou expérimentaux | % | 16 |  | 33 | 30-35 | 33-35 | 35 |
 <!-- /tableau -->
 
-Films de court métrage aidés par le CNC Part des films d’animation, documentaires ou expérimentaux Source des données : CNC : Direction de la création, des territoires et des publics / Service des études, des statistiques et de la prospective. Explications : les films retenus sont ceux qui ont obtenu le visa d’exploitation du CNC. Les aides retenues sont les suivantes : l’aide avant réalisation, en direction des auteurs ; l’aide au programme d’entreprise de production, dont l’objectif est l’accompagnement de la croissance des entreprises les plus expérimentées et les plus dynamiques du secteur ; l’aide après réalisation, dite « prix de qualité », dont l’objectif est de primer des films de qualité qui n’ont pas bénéficié des deux aides aux projets précédentes et de récompenser ainsi la prise de risque du producteur ; l’aide dite « aide audiovisuelle », au titre des films bénéficiant d’un financement de la part d’une chaîne de télévision.
+Source des données : CNC : Direction de la création, des territoires et des publics / Service des études, des statistiques et de la prospective. Explications : les films retenus sont ceux qui ont obtenu le visa d’exploitation du CNC. Les aides retenues sont les suivantes : l’aide avant réalisation, en direction des auteurs ; l’aide au programme d’entreprise de production, dont l’objectif est l’accompagnement de la croissance des entreprises les plus expérimentées et les plus dynamiques du secteur ; l’aide après réalisation, dite « prix de qualité », dont l’objectif est de primer des films de qualité qui n’ont pas bénéficié des deux aides aux projets précédentes et de récompenser ainsi la prise de risque du producteur ; l’aide dite « aide audiovisuelle », au titre des films bénéficiant d’un financement de la part d’une chaîne de télévision.
 
 <!-- p. 31 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
@@ -826,45 +826,41 @@ L’action du CNC contribue à assurer l’accès du plus grand nombre à une of
 <!-- tableau id=p031-t333 pages=31 -->
 Indicateur n° 1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Millions d’entrées | 25,24 |  | 30,23 | 27,75 | 27,75 |  |
-| Millions d’entrées | 173,46 |  | 195,03 | 185 | 185 |  |
-| % | 14,6 |  | 15,5 | 15 | 15,5 | 16 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants | Millions d’entrées | 25,24 |  | 30,23 | 27,75 | 27,75 |  |
+| Fréquentation totale | Millions d’entrées | 173,46 |  | 195,03 | 185 | 185 |  |
+| Ratio | % | 14,6 |  | 15,5 | 15 | 15,5 | 16 |
 <!-- /tableau -->
 
-Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants
-
-Fréquentation totale Ratio Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective.
+Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective.
 
 ###### Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
 <!-- tableau id=p031-t494 pages=31 -->
 Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 5,4 |  | 3,9 | 3,5 | 3,7 | 4 |
-| M€ | 22,8 |  | 22,4 | 20 | 20 |  |
-| Nombre | 46 |  | 42 | 40 | 40 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effet de levier |  | 5,4 |  | 3,9 | 3,5 | 3,7 | 4 |
+| Montant total des travaux | M€ | 22,8 |  | 22,4 | 20 | 20 |  |
+| Projets financés | Nombre | 46 |  | 42 | 40 | 40 |  |
 <!-- /tableau -->
 
-Effet de levier Montant total des travaux Projets financés Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explication : le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif).
+Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explication : le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif).
 
 ###### Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
 
 <!-- tableau id=p031-t662 pages=31 -->
 Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Millions | 1,35 |  | 1,60 |  |  |  |
-| › M€ | 1,98 |  | 1,94 |  |  |  |
-| › | 1,08 |  | 0,96 |  |  |  |
-| › | 0,72 |  | 0,79 | 0,75 | 0,80 | 0,80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Entrées relatives au dispositif = A | Millions | 1,35 |  | 1,60 |  |  |  |
+| Montant de la subvention du CNC au titre du dispositif = B | › M€ | 1,98 |  | 1,94 |  |  |  |
+| Coefficient pondérateur = P | › | 1,08 |  | 0,96 |  |  |  |
+| Effet de levier = [(A/B) X P] | › | 0,72 |  | 0,79 | 0,75 | 0,80 | 0,80 |
 <!-- /tableau -->
-
-Entrées relatives au dispositif  = A Montant de la subvention du CNC au titre du dispositif  = B Coefficient pondérateur  = P Effet de levier  = [(A/B) X P]
 
 <!-- p. 32 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
@@ -885,17 +881,17 @@ L’implication croissante de ces dernières dans le financement du cinéma part
 <!-- tableau id=p032-t528 pages=32 -->
 Indicateur n° 1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ |  |  | 16,4 | 17,5 | 18 | 19 |
-| M€ |  |  | 4,7 | 5,5 | 6 | 6 |
-| + |  |  | 3,5 | 3,18 | 3 | 3,17 |
-| M€ |  |  | 5,5 | 6 | 6,5 | 7 |
-| M€ |  |  | 1,3 | 1,5 | 2 | 2 |
-| + |  |  | 4,25 | 4 | 3,25 | 3,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Aide à la production de films de long métrage : part régions (a) | M€ |  |  | 16,4 | 17,5 | 18 | 19 |
+| Aide à la production de films de long métrage : part CNC (b) | M€ |  |  | 4,7 | 5,5 | 6 | 6 |
+| Aide à la production de films de long métrage : effet de levier (a/b) |  |  |  | 3,5 | 3,18 | 3 | 3,17 |
+| Aide à la création : part régions (c) | M€ |  |  | 5,5 | 6 | 6,5 | 7 |
+| Aide à la création : part CNC (d) | M€ |  |  | 1,3 | 1,5 | 2 | 2 |
+| Aide à la création : effet de levier (c/d) |  |  |  | 4,25 | 4 | 3,25 | 3,5 |
 <!-- /tableau -->
 
-Aide à la production de films de long métrage : part régions  (a) Aide à la production de films de long métrage : part CNC  (b) Aide à la production de films de long métrage : effet de levier  (a/b) Aide à la création : part régions  (c) Aide à la création : part CNC  (d) Aide à la création : effet de levier (c/d) Source des données : CNC-Direction de la création, des territoires et des publics / DRAC. Explications : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million €. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Ce dernier dispositif ayant été mis en place en 2004, le tableau n’est pas renseigné pour les années antérieures. A ce jour, 19 conventions ont été signées.
+Source des données : CNC-Direction de la création, des territoires et des publics / DRAC. Explications : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million €. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Ce dernier dispositif ayant été mis en place en 2004, le tableau n’est pas renseigné pour les années antérieures. A ce jour, 19 conventions ont été signées.
 
 <!-- p. 33 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
@@ -906,14 +902,14 @@ Aide à la production de films de long métrage : part régions  (a) Aide à la 
 <!-- tableau id=p033-t107 pages=33 -->
 Indicateur n° 2 : Dépenses techniques effectuées en France, rapportées aux dépenses techniques des films d’initiative française agréés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 149,76 |  | 208,47 |  |  |  |
-| M€ | 174,33 |  | 266,87 |  |  |  |
-| % | 86 |  | 78 | 80-83 | 81-84 | 82-85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses techniques en France | M€ | 149,76 |  | 208,47 |  |  |  |
+| Dépenses techniques totales | M€ | 174,33 |  | 266,87 |  |  |  |
+| Ratio | % | 86 |  | 78 | 80-83 | 81-84 | 82-85 |
 <!-- /tableau -->
 
-Dépenses techniques en France Dépenses techniques totales Ratio Source des données : CNC. Explications : sont prises en compte les dépenses techniques au sens strict, c’est-à-dire hors salaires des techniciens de la production. Il s’agit des postes suivants : décors et costumes, transports, défraiements, régie, moyens techniques, pellicules-laboratoires.
+Source des données : CNC. Explications : sont prises en compte les dépenses techniques au sens strict, c’est-à-dire hors salaires des techniciens de la production. Il s’agit des postes suivants : décors et costumes, transports, défraiements, régie, moyens techniques, pellicules-laboratoires.
 
 ###### Objectif n° 5 (du point de vue du citoyen) : Accompagner la montée en puissance de l’édition vidéographique dans l’économie du cinéma et favoriser la diffusion du film vidéo français.
 
@@ -940,13 +936,13 @@ Source des données : Syndicat de l’édition vidéo (SEV) et CNC-Service des �
 <!-- tableau id=p033-t539 pages=33 -->
 Indicateur n° 2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 60,6 |  | en cours | 60-65 | 65-70 | >70 |
-| % | 143,2 |  | en cours |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 60,6 |  | en cours | 60-65 | 65-70 | >70 |
+| Etats-Unis | % | 143,2 |  | en cours |  |  |  |
 <!-- /tableau -->
 
-France Etats-Unis Source des données : Syndicat de l’édition vidéo (SEV) et CNC-Service des études, des statistiques et de la prospective.
+Source des données : Syndicat de l’édition vidéo (SEV) et CNC-Service des études, des statistiques et de la prospective.
 
 ###### Indicateur n° 3 : Chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire
 
@@ -1422,26 +1418,26 @@ Le CNC veille à ce que la production indépendante, dont l’absence de lien ca
 <!-- tableau id=p048-t334 pages=48 -->
 Indicateur n° 1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 97 |  | 95 | 95 | 93-95 | 93-95 |
-| % | 84 |  | 88 | 90 | 85-90 | 85-90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Volume | % | 97 |  | 95 | 95 | 93-95 | 93-95 |
+| Montant | % | 84 |  | 88 | 90 | 85-90 | 85-90 |
 <!-- /tableau -->
 
-Volume Montant Source des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital social ou des droits de vote est également actionnaire d’un ou de plusieurs diffuseurs hertziens, du câble ou du satellite.
+Source des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital social ou des droits de vote est également actionnaire d’un ou de plusieurs diffuseurs hertziens, du câble ou du satellite.
 
 ###### Indicateur n° 2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
 <!-- tableau id=p048-t486 pages=48 -->
 Indicateur n° 2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 16,4 |  | 18,35 | 19 | 19 | 20 |
-| % | 6 |  | 8,4 | 8 | 9 | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fiction | % | 16,4 |  | 18,35 | 19 | 19 | 20 |
+| Animation | % | 6 |  | 8,4 | 8 | 9 | 10 |
 <!-- /tableau -->
 
-Fiction Animation Sources des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont retenus dans le calcul de l’indicateur les genres dont le CNC souhaite voir le poids relatif augmenter dans la production aidée totale.
+Sources des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont retenus dans le calcul de l’indicateur les genres dont le CNC souhaite voir le poids relatif augmenter dans la production aidée totale.
 
 ###### Objectif n° 3 (du point de vue du citoyen et du contribuable) : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales.
 
@@ -1458,28 +1454,28 @@ L’implication croissante des collectivités territoriales dans le financement 
 <!-- tableau id=p049-t182 pages=49 -->
 Indicateur n° 1 : Impact d’un euro versé par le CNC aux fonds régionaux sur le soutien des collectivités territoriales en faveur des programmes audiovisuels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ |  |  |  | 11 | 12 | 14 |
-| M€ |  |  |  | 4,4 | 4,5 | 4 |
-|  |  |  |  | 2,5 | 2,7 | 3,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part Régions (a) | M€ |  |  |  | 11 | 12 | 14 |
+| Part CNC (b) | M€ |  |  |  | 4,4 | 4,5 | 4 |
+| Effet de levier (a/b) |  |  |  |  | 2,5 | 2,7 | 3,5 |
 <!-- /tableau -->
 
-Part Régions  (a) Part CNC  (b) Effet de levier  (a/b) Source des données : CNC : Direction de l’audiovisuel /. Direction de la création, des territoires et des publics. Explications : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, sous un plafond de 1 million €. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Il n’est renseigné qu’à compter de 2005, année de son entrée en vigueur.
+Source des données : CNC : Direction de l’audiovisuel /. Direction de la création, des territoires et des publics. Explications : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, sous un plafond de 1 million €. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Il n’est renseigné qu’à compter de 2005, année de son entrée en vigueur.
 
 ###### Indicateur n° 2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
 
 <!-- tableau id=p049-t346 pages=49 -->
 Indicateur n° 2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 131,7 |  | 140,5 |  |  |  |
-| M€ | 160,3 |  | 162,6 |  |  |  |
-| % | 82 |  | 86 | 87 | 88 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses techniques en France | M€ | 131,7 |  | 140,5 |  |  |  |
+| Dépenses techniques totales | M€ | 160,3 |  | 162,6 |  |  |  |
+| Rapport | % | 82 |  | 86 | 87 | 88 | 90 |
 <!-- /tableau -->
 
-Dépenses techniques en France Dépenses techniques totales Rapport Source des données : CNC. Explications : sont prises en compte les dépenses techniques au sens strict, c’est-à-dire hors salaires des techniciens de la production. Il s’agit des postes : décors et costumes, transports, défraiements, régie, moyens techniques, pellicules-laboratoires.
+Source des données : CNC. Explications : sont prises en compte les dépenses techniques au sens strict, c’est-à-dire hors salaires des techniciens de la production. Il s’agit des postes : décors et costumes, transports, défraiements, régie, moyens techniques, pellicules-laboratoires.
 
 <!-- p. 50 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
@@ -3501,36 +3497,34 @@ En termes financiers, la variable clef pour un investisseur est l’évolution d
 <!-- tableau id=p130-t407 pages=130 -->
 Indicateur n° 1 : Rentabilité opérationnelle des capitaux employés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | 9,3 | 11,1 | > 11,1 | > 11,1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Résultat d’exploitation / capitaux employés | % | - | - | 9,3 | 11,1 | > 11,1 | > 11,1 |
 <!-- /tableau -->
 
-Résultat d’exploitation / capitaux employés Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux employés sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
+Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux employés sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
 ###### Indicateur n° 2 : Rentabilité financière des capitaux propres
 
 <!-- tableau id=p130-t551 pages=130 -->
 Indicateur n° 2 : Rentabilité financière des capitaux propres
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | 10,1 | 16,3 | > 16,3 | > 16,3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Résultat net / capitaux propres | % | - | - | 10,1 | 16,3 | > 16,3 | > 16,3 |
 <!-- /tableau -->
 
-Résultat net / capitaux propres Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux propres « part du groupe » (comptes combinés) sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
+Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux propres « part du groupe » (comptes combinés) sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
 ###### Indicateur n° 3 : Marge opérationnelle
 
 <!-- tableau id=p130-t696 pages=130 -->
 Indicateur n° 3 : Marge opérationnelle
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | 11,3 | 12,8 | > 12,8 | > 12,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Résultat d’exploitation / chiffre d’affaire | % | - | - | 11,3 | 12,8 | > 12,8 | > 12,8 |
 <!-- /tableau -->
-
-Résultat d’exploitation / chiffre d’affaire
 
 <!-- p. 131 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
@@ -3543,12 +3537,12 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 <!-- tableau id=p131-t155 pages=131 -->
 Indicateur n° 4 : Soutenabilité de l’endettement
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | 28,5 | 32,6 | > 32,6 | > 32,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EBITDA / dette nette | % | - | - | 28,5 | 32,6 | > 32,6 | > 32,6 |
 <!-- /tableau -->
 
-EBITDA / dette nette Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : la dette nette et la trésorerie sont celles des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
+Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : la dette nette et la trésorerie sont celles des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Assurer le succès des opérations de cessions des participations financières.
 
@@ -3559,15 +3553,15 @@ La réalisation de cet objectif passe d’abord par une recherche de l’optimis
 <!-- tableau id=p131-t554 pages=131 -->
 Indicateur n° 1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | \+ 138,5 | - | \+ 253,7 | > 0 | > 0 | > 0 |
-| % | 6,13 | - | 3,60 | > 0 | > 0 | > 0 |
-| M€ | \+ 218,8 | - | - 73 | < 0 | 0 | 0 |
-| % | 7,65 | - | - 2,82 | - 3 / + 1 | - 3 / + 1 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Écart entre les recettes de cessions et leur valeur fixée par la CPT | M€ | \+ 138,5 | - | \+ 253,7 | > 0 | > 0 | > 0 |
+| Ratio (en % du montant des cesions) | % | 6,13 | - | 3,60 | > 0 | > 0 | > 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération | M€ | \+ 218,8 | - | - 73 | < 0 | 0 | 0 |
+| Ratio (en % du montant des cessions) | % | 7,65 | - | - 2,82 | - 3 / + 1 | - 3 / + 1 | 0 |
 <!-- /tableau -->
 
-Écart entre les recettes de cessions et leur valeur fixée par la CPT Ratio (en % du montant des cesions) Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération Ratio (en % du montant des cessions) Source des données : Avis publiés de la Commission des participations et des transferts (CPT) ; cours de bourse. Explications sur la construction de l’indicateur : le premier sous-indicateur concerne les cessions d’entreprises pour lesquelles un avis CPT est requis par les lois de privatisations ; le second concerne les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées) ; le premier sous-indicateur concerne les cessions d’entreprises pour lesquelles un avis de la CPT est requis par les lois de privatisation ; le second concerne les cessions d’entreprises dont le capital est déjà ouvert et qui sont cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées). Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT (premier sous-indicateur) et à la moyenne des cours de bourse (second sous-indicateur). Les opérations qui rentrent dans la construction du premier sous-indicateur sont :
+Source des données : Avis publiés de la Commission des participations et des transferts (CPT) ; cours de bourse. Explications sur la construction de l’indicateur : le premier sous-indicateur concerne les cessions d’entreprises pour lesquelles un avis CPT est requis par les lois de privatisations ; le second concerne les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées) ; le premier sous-indicateur concerne les cessions d’entreprises pour lesquelles un avis de la CPT est requis par les lois de privatisation ; le second concerne les cessions d’entreprises dont le capital est déjà ouvert et qui sont cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées). Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT (premier sous-indicateur) et à la moyenne des cours de bourse (second sous-indicateur). Les opérations qui rentrent dans la construction du premier sous-indicateur sont :
 
 <!-- p. 132 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
@@ -3586,19 +3580,15 @@ Indicateur n° 1 : Écarts entre les recettes de cessions et les valeurs intrins
 <!-- tableau id=p132-t215 pages=132 -->
 Indicateur n° 2 : Taux des commissions versées par l’État à ses conseils
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,93 | - | 0,68 | 0,93 | << 1 | << 1 |
-| % | 0,90 | - | 0,50 | 0,71 | << 1 | << 1 |
-| % | 2,32 | - | 1,83 | 1,27 | << 1,8 | << 1,5 |
-| % | 2,32 | - | 1,83 | 1,1 | << 1,8 | << 1,5 |
-| % | pas d’opération | - | 3,71 | 3,5 | << 3,5 | << 3,5 |
-| % | pas d’opération | - | 3,7 | 3,5 | << 3,5 | << 3,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre | % | 0,93 | - | 0,68 | 0,93 | << 1 | << 1 |
+| Taux pondéré par le produit des cessions | % | 0,90 | - | 0,50 | 0,71 | << 1 | << 1 |
+| Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels | % | 2,32 | - | 1,83 | 1,27 | << 1,8 | << 1,5 |
+| Taux pondéré par le produit des cessions | % | 2,32 | - | 1,83 | 1,1 | << 1,8 | << 1,5 |
+| Taux moyen des commissions versées lors des opérations de placement auprès des particuliers | % | pas d’opération | - | 3,71 | 3,5 | << 3,5 | << 3,5 |
+| Taux pondéré par le produit des cessions | % | pas d’opération | - | 3,7 | 3,5 | << 3,5 | << 3,5 |
 <!-- /tableau -->
-
-Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre Taux pondéré par le produit des cessions Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels Taux pondéré par le produit des cessions Taux moyen des commissions versées lors des opérations de placement auprès des particuliers
-
-Taux pondéré par le produit des cessions
 
 Source des données : contrats d’études préalables aux placements et contrats de placements. Explications sur la construction de l’indicateur : les coûts incluent les études conduites pour le compte de l’État préalablement à une cession, ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). On distingue trois grands types de placement, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB). Pour chaque indicateur, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Les opérations qui rentrent dans la construction de l’indicateur sont :
 
@@ -3621,13 +3611,13 @@ Les deux indicateurs permettent de mesurer la contribution des dotations du prog
 <!-- tableau id=p133-t132 pages=133 -->
 Indicateur n° 1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2014 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | - 2525 | - 1899 | - 2631 | - 2022 | - 1950 | 0 |
-| M€ | - 60 | - 63 | - 54 | - 99 | - 71 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2014 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Diminution de la dette nette résultant des dotations | M€ | - 2525 | - 1899 | - 2631 | - 2022 | - 1950 | 0 |
+| Diminution de la charge d’intérêt nette annuelle résultant des dotations | M€ | - 60 | - 63 | - 54 | - 99 | - 71 | 0 |
 <!-- /tableau -->
 
-Diminution de la dette nette résultant des dotations Diminution de la charge d’intérêt nette annuelle résultant des dotations Source des données : passif du bilan des entités (organismes divers d’administration centrale [ODAC]) entrant dans ce champ (EPFR, CDF, EMC et Établissement de recherche et d’activité pétrolières [ERAP]). Explications sur la construction de l’indicateur : la dette nette de établissements résulte de la déduction de la trésorerie et des valeurs mobilières de placement ; la charge d’intérêt nette est égale aux intérêts sur une année liés à la dette financière diminuée des intérêts sur une année du placement de la trésorerie. Les prévisions pour les années 2005 et 2006 sont établies sur la base des informations disponibles au cours du 3e trimestre 2005 La dette et les charges d’intérêt sont établis en données nettes, afin d’éliminer l’impact du décalage entre le versement de dotation et le remboursement d’échéances et de prendre en compte les ressources propres que l’établissement (cession d’actifs) peut affecter au désendettement. Les prévisions et réalisations sont données au 31 décembre de chaque exercice. Les prévisions pour l’année 2004 sont celles qui figuraient dans les budgets des établissements. La part des recettes du programme affectée au désendettement intègre l’impact éventuel du décalage d’un an entre l’exercice de rattachement en terme budgétaire et l’exercice de rattachement comptable pour l’établissement.
+Source des données : passif du bilan des entités (organismes divers d’administration centrale [ODAC]) entrant dans ce champ (EPFR, CDF, EMC et Établissement de recherche et d’activité pétrolières [ERAP]). Explications sur la construction de l’indicateur : la dette nette de établissements résulte de la déduction de la trésorerie et des valeurs mobilières de placement ; la charge d’intérêt nette est égale aux intérêts sur une année liés à la dette financière diminuée des intérêts sur une année du placement de la trésorerie. Les prévisions pour les années 2005 et 2006 sont établies sur la base des informations disponibles au cours du 3e trimestre 2005 La dette et les charges d’intérêt sont établis en données nettes, afin d’éliminer l’impact du décalage entre le versement de dotation et le remboursement d’échéances et de prendre en compte les ressources propres que l’établissement (cession d’actifs) peut affecter au désendettement. Les prévisions et réalisations sont données au 31 décembre de chaque exercice. Les prévisions pour l’année 2004 sont celles qui figuraient dans les budgets des établissements. La part des recettes du programme affectée au désendettement intègre l’impact éventuel du décalage d’un an entre l’exercice de rattachement en terme budgétaire et l’exercice de rattachement comptable pour l’établissement.
 
 Evolution de la charge d'intérêt
 
@@ -3685,13 +3675,13 @@ Evolution de la dette nette
 <!-- tableau id=p133-t605 pages=133 -->
 Indicateur n° 2 : Réduction de la dette et des charges d’intérêts de l’État
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | * cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Md€ | - | - | - | 0 | 10 | - |
-| M€ | - | - | - | 0 | -366 | - |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | * cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Recettes affectées au désendettement de l’État | Md€ | - | - | - | 0 | 10 | - |
+| Impact sur la charge d’intérêt de l’État | M€ | - | - | - | 0 | -366 | - |
 <!-- /tableau -->
 
-Recettes affectées au désendettement de l’État Impact sur la charge d’intérêt de l’État * Aucune affectation n’a été réalisée en 2003 et 2004 et l’indication d’une cible (valeur et horizon calendaire) dépend pour une large part des cessions qui seront réalisées au-delà de 2006.
+* Aucune affectation n’a été réalisée en 2003 et 2004 et l’indication d’une cible (valeur et horizon calendaire) dépend pour une large part des cessions qui seront réalisées au-delà de 2006.
 
 Source des données : Bloomberg, Consensus Forecast et AFT. Explications sur la construction de l’indicateur : l’indicateur donne l’impact sur la charge d’intérêt de l’État de l’affectation de recettes au désendettement de l’État, calculé en moyenne annuelle sur les cinq années qui suivent cette affectation. Par hypothèse, l’affectation des recettes au désendettement se traduit par une moindre émission de dette ou par des rachats. En raison d’effets de coupons courus, l’impact budgétaire d’une moindre émission de titres d’État est quasiment nul la première année. Les hypothèses du Consensus Forecast et la courbe des taux forward sont utilisées pour actualiser les flux futurs et pour évaluer le taux de la dette qui prévaudra dans les années à venir.
 
@@ -4395,24 +4385,24 @@ Deux indicateurs sont proposés, qui doivent permettre de mesurer l’effet dire
 <!-- tableau id=p158-t324 pages=158 -->
 Indicateur n° 1 : Âge moyen à la date de radiation des cadres
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Âge | 58,64 | n.d. | 58,72 | 58,73 | 58,83 | 59,05 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Civils | Âge | 58,64 | n.d. | 58,72 | 58,73 | 58,83 | 59,05 |
 <!-- /tableau -->
 
-Civils Précisions méthodologiques : Cet indicateur est établi sur la base des seuls départs en retraite pour raison d’ancienneté. Sont donc exclus les départs pour invalidité ou les départs anticipés des parents de trois enfants. Il porte donc sur environ 80 % des départs en premiers droits. Les prévisions sont établies à l'aide d'un modèle de projection à court terme destiné à estimer l'évolution de l'âge moyen à la radiation des cadres due à l'allongement attendu de la durée de carrière. Source des données : Service des pensions.
+Précisions méthodologiques : Cet indicateur est établi sur la base des seuls départs en retraite pour raison d’ancienneté. Sont donc exclus les départs pour invalidité ou les départs anticipés des parents de trois enfants. Il porte donc sur environ 80 % des départs en premiers droits. Les prévisions sont établies à l'aide d'un modèle de projection à court terme destiné à estimer l'évolution de l'âge moyen à la radiation des cadres due à l'allongement attendu de la durée de carrière. Source des données : Service des pensions.
 
 ###### Indicateur n° 2 : Durée moyenne de cotisation
 
 <!-- tableau id=p158-t483 pages=158 -->
 Indicateur n° 2 : Durée moyenne de cotisation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| trimestre | 140,79 | ND | 140,37 | 140,26 | 141,23 | 143,15 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Civils | trimestre | 140,79 | ND | 140,37 | 140,26 | 141,23 | 143,15 |
 <!-- /tableau -->
 
-Civils Précisions méthodologiques : l’indicateur est établi sur les mêmes bases de calcul et le même modèle de projection que l’indicateur n° 1. Il est précisé qu'il s’agit ici de la durée des services et bonifications retenus en liquidation après application éventuelle de règles d’écrêtement. Source des données : Service des pensions.
+Précisions méthodologiques : l’indicateur est établi sur les mêmes bases de calcul et le même modèle de projection que l’indicateur n° 1. Il est précisé qu'il s’agit ici de la durée des services et bonifications retenus en liquidation après application éventuelle de règles d’écrêtement. Source des données : Service des pensions.
 
 <!-- p. 159 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
@@ -4813,13 +4803,13 @@ Cet objectif intéresse principalement l’action n° 1. La loi organique impose
 <!-- tableau id=p170-t603 pages=170 -->
 Indicateur n° 1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 1 576 | 1 586 | 1 596 | 1 617 | 1 636 |  |
-| % |  |  | 0,6 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Écart | M€ | 1 576 | 1 586 | 1 596 | 1 617 | 1 636 |  |
+| Écart | % |  |  | 0,6 |  |  |  |
 <!-- /tableau -->
 
-Écart Écart Sources des données : Budget prévisionnel émanant de l’organisme gestionnaire du FSPOEIE, projet de loi de finances et compte général de l’administration des finances. Construction de l’indicateur : montant en exécution, diminué du montant en prévision (y compris cessations anticipées d’activité).
+Sources des données : Budget prévisionnel émanant de l’organisme gestionnaire du FSPOEIE, projet de loi de finances et compte général de l’administration des finances. Construction de l’indicateur : montant en exécution, diminué du montant en prévision (y compris cessations anticipées d’activité).
 
 <!-- p. 171 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
@@ -4877,14 +4867,14 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE). Précision
 <!-- tableau id=p172-t097 pages=172 -->
 Indicateur n° 2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 8,3 | 8,3 | 8,5 | 8,3 | 8,2 |  |
-| M€ | 1 576 | 1 586 | 1 596 | 1 617 | 1 636 |  |
-| % | 5,3 | 5,2 | 5,3 | 5,1 | 5 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FSPOEIE : rémunération de la CDC au titre de sa gestion | M€ | 8,3 | 8,3 | 8,5 | 8,3 | 8,2 |  |
+| FSPOEIE : montant des prestations servies (y c. CAA) | M€ | 1 576 | 1 586 | 1 596 | 1 617 | 1 636 |  |
+| FSPOEIE : ratio | % | 5,3 | 5,2 | 5,3 | 5,1 | 5 |  |
 <!-- /tableau -->
 
-FSPOEIE : rémunération de la CDC au titre de sa gestion FSPOEIE : montant des prestations servies (y c. CAA) FSPOEIE : ratio Source des données : comptabilité de la CDC.
+Source des données : comptabilité de la CDC.
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser le taux de recouvrement.
 
@@ -6157,25 +6147,25 @@ La mise en œuvre de l'objectif s’analyse au moyen de deux indicateurs portant
 <!-- tableau id=p222-t169 pages=222 -->
 Indicateur n° 1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 0 * | 0 * | 0 * | 0 * | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances opérées par décret en Conseil d’État | Nombre | 0 * | 0 * | 0 * | 0 * | 0 | 0 |
 <!-- /tableau -->
 
-Avances opérées par décret en Conseil d’État Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité budgétaire des avances du Trésor nécessite la prise d’un décret en Conseil d'État. L'indicateur identifie les avances opérées au moyen d’un tel décret. * : Comme il a déjà été indiqué dans la présentation de l’objectif, les avances octroyées en 2003, 2004 et 2005 ont, par anticipation, satisfait à la règle de neutralité budgétaire instaurée par la LOLF à compter de 2006. Source des données : DGTPE.
+Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité budgétaire des avances du Trésor nécessite la prise d’un décret en Conseil d'État. L'indicateur identifie les avances opérées au moyen d’un tel décret. * : Comme il a déjà été indiqué dans la présentation de l’objectif, les avances octroyées en 2003, 2004 et 2005 ont, par anticipation, satisfait à la règle de neutralité budgétaire instaurée par la LOLF à compter de 2006. Source des données : DGTPE.
 
 ###### Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p222-t324 pages=222 -->
 Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 0 | n.d. | 1* | 2** | 0 | 0 |
-| Nombre | 0 | n.d. | 1 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances ayant donné lieu, au cours de l’année, à renouvellement | Nombre | 0 | n.d. | 1* | 2** | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à consolidation en prêt | Nombre | 0 | n.d. | 1 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-Avances ayant donné lieu, au cours de l’année, à renouvellement Avances ayant donné lieu, au cours de l’année, à consolidation en prêt *   : Bénéficiaire du renouvellement : le CNASEA, pour un montant de 10 millions €. ** : Bénéficiaires d’un renouvellement : CNASEA, pour 47 millions €, et ODEADOM, pour 9 millions €.
+*   : Bénéficiaire du renouvellement : le CNASEA, pour un montant de 10 millions €. ** : Bénéficiaires d’un renouvellement : CNASEA, pour 47 millions €, et ODEADOM, pour 9 millions €.
 
 ###### Source des données : DGTPE.
 
@@ -6591,37 +6581,37 @@ Il est nécessaire de prendre en compte la performance des sociétés de télév
 <!-- tableau id=p240-t097 pages=240 -->
 Indicateur n° 1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 12 | 12 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Télévisions | % |  |  | 12 | 12 |  |  |
 <!-- /tableau -->
 
-France Télévisions Source des données : France Télévisions ;  validation IFOP. Précisions méthodologiques : la nomenclature utilisée pour l’indicateur a été établie par le CSA et compte dix-sept genres différents : œuvres cinématographiques de longue durée ; journaux et émissions d'information ; variétés et jeux ; émissions autres que de fiction majoritairement réalisées en plateau ; retransmissions sportives ; messages publicitaires ; télé-achat ; auto-promotion ; services de télétexte ; fiction télévisuelle (téléfilms, feuilletons, séries, œuvres d'animation, émissions scénarisées pour la jeunesse) ; œuvres d'animation autres que de fiction ; documentaires ; magazines minoritairement réalisés en plateau ; divertissements minoritairement réalisés en plateau ; vidéo-musiques ; œuvres cinématographiques de court métrage (durée inférieure à 60 minutes) ; concerts, adaptations et retransmissions de spectacles théâtraux, lyriques et chorégraphiques.
+Source des données : France Télévisions ;  validation IFOP. Précisions méthodologiques : la nomenclature utilisée pour l’indicateur a été établie par le CSA et compte dix-sept genres différents : œuvres cinématographiques de longue durée ; journaux et émissions d'information ; variétés et jeux ; émissions autres que de fiction majoritairement réalisées en plateau ; retransmissions sportives ; messages publicitaires ; télé-achat ; auto-promotion ; services de télétexte ; fiction télévisuelle (téléfilms, feuilletons, séries, œuvres d'animation, émissions scénarisées pour la jeunesse) ; œuvres d'animation autres que de fiction ; documentaires ; magazines minoritairement réalisés en plateau ; divertissements minoritairement réalisés en plateau ; vidéo-musiques ; œuvres cinématographiques de court métrage (durée inférieure à 60 minutes) ; concerts, adaptations et retransmissions de spectacles théâtraux, lyriques et chorégraphiques.
 
 ###### Indicateur n° 2 : Part des chansons d’expression française dans la programmation de chansons de Radio France
 
 <!-- tableau id=p240-t270 pages=240 -->
 Indicateur n° 2 : Part des chansons d’expression française dans la programmation de chansons de Radio France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 36,6 |  | 35,8 | 35,8 |  | > 35,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Le Mouv’ | % | 36,6 |  | 35,8 | 35,8 |  | > 35,8 |
 <!-- /tableau -->
 
-Le Mouv’ Source des données : CSA et Radio France. Précision méthodologique : volume de chansons d’expression française diffusé (en heures), rapporté au volume de chansons de variétés diffusées (en heures).
+Source des données : CSA et Radio France. Précision méthodologique : volume de chansons d’expression française diffusé (en heures), rapporté au volume de chansons de variétés diffusées (en heures).
 
 ###### Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
 
 <!-- tableau id=p240-t392 pages=240 -->
 Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 61 |  | 54 | 54 |  | > 54 |
-| % | 26,4 |  | 25,7 | 25,7 |  | > 25,7 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Inter | % | 61 |  | 54 | 54 |  | > 54 |
+| Le Mouv’ | % | 26,4 |  | 25,7 | 25,7 |  | > 25,7 |
 <!-- /tableau -->
 
-France Inter Le Mouv’ Source des données : CSA. Précision méthodologique : volume d’œuvres de nouveaux talents diffusées (en heures), rapporté au volume de programmes musicaux diffusés (en heures).
+Source des données : CSA. Précision méthodologique : volume d’œuvres de nouveaux talents diffusées (en heures), rapporté au volume de programmes musicaux diffusés (en heures).
 
 ###### Indicateur n° 4 : Évolution du budget d’approvisionnement en programmes de culture et de connaisssance, par le groupe France Télévisions, rapportée à l’évolution de la ressource publique affectée au groupe
 
@@ -6641,13 +6631,13 @@ Précision méthodologique : taux de progression du budget d’approvisionnement
 <!-- tableau id=p240-t645 pages=240 -->
 Indicateur n° 5 : Part des programmes de France Télévisions et d’Arte France adaptée au public sourd et malentendant, hors publicité et habillage antenne
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 24,7 | 22 | 28,9 | 36 | 50 | 50 |
-| % | 5 |  | 7 | 30 | 50 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Télévisions | % | 24,7 | 22 | 28,9 | 36 | 50 | 50 |
+| Arte | % | 5 |  | 7 | 30 | 50 | 50 |
 <!-- /tableau -->
 
-France Télévisions Arte Source des données : audit indépendant et ARTE France. Précisions méthodologiques : volume de programmes sous-titrés (en heures), rapporté au volume total de programmes diffusés (en heures). L’indicateur est calculé sur une base de 8 000 heures de programmes pour France 2 et France 3, et 5 500 heures pour France 5. Ne sont pas comptabilisés dans l’indicateur les programmes de nuit (pour France 2 : programmes diffusés entre la fin des programmes de deuxième partie de soirée et le début du programme en cours à 6 heures, à l’exception du ciné-club du mardi soir et de la case documentaire du vendredi soir ; pour France 3 : programmes diffusés entre la fin des programmes de deuxième partie de soirée et le début du programme en cours à 6 heures, à l’exception du Cinéma de minuit le dimanche soir ; pour France 5 : programmes diffusés entre 3 heures et 6 heures) et les programmes adaptés multidiffusés sur France 2 et France 3 (par multidiffusion, il faut entendre programme rediffusé dans un bref délai après la première diffusion sur la chaîne). Les programmes d’ARTE sont quant à eux diffusés par la centrale strasbourgeoise, ARTE GEIE, qui est seule responsable de la grille. ARTE France fournit la moitié des programmes diffusés par le GEIE. C’est sur cette seule moitié que peut porter l’obligation de sous-titrage adapté au public sourd et malentendant.
+Source des données : audit indépendant et ARTE France. Précisions méthodologiques : volume de programmes sous-titrés (en heures), rapporté au volume total de programmes diffusés (en heures). L’indicateur est calculé sur une base de 8 000 heures de programmes pour France 2 et France 3, et 5 500 heures pour France 5. Ne sont pas comptabilisés dans l’indicateur les programmes de nuit (pour France 2 : programmes diffusés entre la fin des programmes de deuxième partie de soirée et le début du programme en cours à 6 heures, à l’exception du ciné-club du mardi soir et de la case documentaire du vendredi soir ; pour France 3 : programmes diffusés entre la fin des programmes de deuxième partie de soirée et le début du programme en cours à 6 heures, à l’exception du Cinéma de minuit le dimanche soir ; pour France 5 : programmes diffusés entre 3 heures et 6 heures) et les programmes adaptés multidiffusés sur France 2 et France 3 (par multidiffusion, il faut entendre programme rediffusé dans un bref délai après la première diffusion sur la chaîne). Les programmes d’ARTE sont quant à eux diffusés par la centrale strasbourgeoise, ARTE GEIE, qui est seule responsable de la grille. ARTE France fournit la moitié des programmes diffusés par le GEIE. C’est sur cette seule moitié que peut porter l’obligation de sous-titrage adapté au public sourd et malentendant.
 
 <!-- p. 241 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
@@ -6658,35 +6648,35 @@ France Télévisions Arte Source des données : audit indépendant et ARTE Franc
 <!-- tableau id=p241-t181 pages=241 -->
 Indicateur n° 6 : Audience cumulée hebdomadaire de France Télévisions et d’Arte France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 85,8 |  | 86,3 | 86 |  |  |
-| % | 77 |  | 77,6 | 77 |  |  |
-| % | 76 |  | 75,4 | 75 |  |  |
-| % | 32,2 |  | 32 | 33 |  |  |
-| % | 21 |  | 23 | 24 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Télévisions | % | 85,8 |  | 86,3 | 86 |  |  |
+| France 2 | % | 77 |  | 77,6 | 77 |  |  |
+| France 3 | % | 76 |  | 75,4 | 75 |  |  |
+| France 5 | % | 32,2 |  | 32 | 33 |  |  |
+| Arte France | % | 21 |  | 23 | 24 |  |  |
 <!-- /tableau -->
 
-France Télévisions France 2 France 3 France 5 Arte France Source des données : Médiamétrie. Précision méthodologique : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (aucune donnée ne sera cependant disponible à court terme pour France 4, chaîne diffusée en numérique).
+Source des données : Médiamétrie. Précision méthodologique : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (aucune donnée ne sera cependant disponible à court terme pour France 4, chaîne diffusée en numérique).
 
 ###### Indicateur n° 7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
 
 <!-- tableau id=p241-t360 pages=241 -->
 Indicateur n° 7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 27 | 27 |  |  |
-| % |  |  | 1,2 | 1,2 |  |  |
-| % |  |  | 9,8 | 9,8 |  |  |
-| % |  |  | 1,8 | 1,8 |  |  |
-| % |  |  | 10,4 | 10,4 |  |  |
-| % |  |  | 6,8 | 6,8 |  |  |
-| % |  |  | nd | nd |  |  |
-| % |  |  | 1,1 | 1,1 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Radio France | % |  |  | 27 | 27 |  |  |
+| France Culture | % |  |  | 1,2 | 1,2 |  |  |
+| France Info | % |  |  | 9,8 | 9,8 |  |  |
+| France Musiques | % |  |  | 1,8 | 1,8 |  |  |
+| France Inter | % |  |  | 10,4 | 10,4 |  |  |
+| France Bleu | % |  |  | 6,8 | 6,8 |  |  |
+| FIP | % |  |  | nd | nd |  |  |
+| Le Mouv’ | % |  |  | 1,1 | 1,1 |  |  |
 <!-- /tableau -->
 
-Radio France France Culture France Info France Musiques France Inter France Bleu FIP Le Mouv’ Source des données : Médiamétrie. Précision méthodologique : pourcentage des auditeurs ayant écouté les antennes de Radio France pendant au moins quinze minutes par jour, du lundi au vendredi.
+Source des données : Médiamétrie. Précision méthodologique : pourcentage des auditeurs ayant écouté les antennes de Radio France pendant au moins quinze minutes par jour, du lundi au vendredi.
 
 ###### Objectif n° 2 (du point de vue du citoyen et du contribuable) : Assurer la conservation et la valorisation du patrimoine audiovisuel.
 
@@ -6801,21 +6791,21 @@ La maîtrise des coûts des organismes de l’audiovisuel public rend nécessair
 <!-- tableau id=p243-t563 pages=243 -->
 Indicateur n° 1 : Part des charges de personnel dans les charges d’exploitation (tous organismes)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 28,4 |  | 28 | 27,8 |  |  |
-| % | 10,4 |  | 10 | 10 |  |  |
-| % | 27,4 |  | 27 | 28 |  |  |
-| % | - |  | 10 | 6 |  |  |
-| % | 6 |  | 6 | 6 |  |  |
-| % | 56,9 |  | 55,6 | 59 |  |  |
-| % | 6 |  | 6 | 6 |  |  |
-| % | 58,7 |  | 58,6 | 56,1 |  |  |
-| % | 47,8 |  | 49,5 | 49,5 |  |  |
-| % | 56 |  | 55 | 55 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Groupe FTV (hors RFO) | % | 28,4 |  | 28 | 27,8 |  |  |
+| France 2 | % | 10,4 |  | 10 | 10 |  |  |
+| France 3 | % | 27,4 |  | 27 | 28 |  |  |
+| France 4 | % | - |  | 10 | 6 |  |  |
+| France 5 | % | 6 |  | 6 | 6 |  |  |
+| RFO | % | 56,9 |  | 55,6 | 59 |  |  |
+| ARTE France | % | 6 |  | 6 | 6 |  |  |
+| Radio France | % | 58,7 |  | 58,6 | 56,1 |  |  |
+| RFI | % | 47,8 |  | 49,5 | 49,5 |  |  |
+| INA | % | 56 |  | 55 | 55 |  |  |
 <!-- /tableau -->
 
-Groupe FTV (hors RFO) France 2 France 3 France 4 France 5 RFO ARTE France Radio France RFI INA Source des données : organismes.
+Source des données : organismes.
 
 <!-- p. 244 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
@@ -6826,15 +6816,15 @@ Groupe FTV (hors RFO) France 2 France 3 France 4 France 5 RFO ARTE France Radio 
 <!-- tableau id=p244-t097 pages=244 -->
 Indicateur n° 2 : Évolution de la part de l’emploi intermittent par rapport à l’emploi total
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 16 |  | 13,9 | 13 |  |  |
-| % | 16 |  | 13,8 | 13 |  |  |
-| % | 16 |  | 13,8 | 13 |  |  |
-| % | 16 |  | 13,8 | 13 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FTV | % | 16 |  | 13,9 | 13 |  |  |
+| France 2 | % | 16 |  | 13,8 | 13 |  |  |
+| France 3 | % | 16 |  | 13,8 | 13 |  |  |
+| RFO | % | 16 |  | 13,8 | 13 |  |  |
 <!-- /tableau -->
 
-FTV France 2 France 3 RFO Source des données : comptes sociaux des sociétés. Précision méthodologique : numérateur : ETPT intermittents et cachetiers ; dénominateur : total des ETPT.
+Source des données : comptes sociaux des sociétés. Précision méthodologique : numérateur : ETPT intermittents et cachetiers ; dénominateur : total des ETPT.
 
 <!-- p. 245 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
@@ -8224,12 +8214,12 @@ La France, en tant que créancier public bilatéral important des pays en dével
 <!-- tableau id=p296-t375 pages=296 -->
 Indicateur n° 1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 70 | 86 | n.d. | 88 | 88 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des pays ayant franchi le point d’achèvement de l’initiative PPTE et respectant le critère de soutenabilité de la dette à la date considérée, par rapport au nombre total de pays ayant franchi le point d’achèvement | % | 70 | 86 | n.d. | 88 | 88 | 100 |
 <!-- /tableau -->
 
-Pourcentage des pays ayant franchi le point d’achèvement de l’initiative PPTE et respectant le critère de soutenabilité de la dette à la date considérée, par rapport au nombre total de pays ayant franchi le point d’achèvement Construction de l'indicateur : la soutenabilité de la dette à la date considérée est évaluée à partir du ratio de la valeur actuelle de la dette extérieure sur les exports ou sur les dépenses publiques (pour certains pays déclarés éligibles à ce ratio par la Banque mondiale) pour le pays considéré. Un ratio inférieur à la valeur cible retenue dans le cadre de l'initiative PPTE (c’est-à-dire un ratio : valeur actuelle de la dette sur exports ou sur dépenses publiques respectivement de 150 ou 250 %) augmentée d'une marge de 40 % caractérise une dette soutenable pour le calcul de l'indicateur. La mise en œuvre de l'initiative du G8 sur l'annulation de la dette multilatérale rendra nécessaire une révision de cet indicateur en cas de mise en œuvre à partir de 2006. Source des données : Rapports publics du Fonds monétaire international et de la Banque mondiale sur les pays éligibles à l'initiative PPTE.
+Construction de l'indicateur : la soutenabilité de la dette à la date considérée est évaluée à partir du ratio de la valeur actuelle de la dette extérieure sur les exports ou sur les dépenses publiques (pour certains pays déclarés éligibles à ce ratio par la Banque mondiale) pour le pays considéré. Un ratio inférieur à la valeur cible retenue dans le cadre de l'initiative PPTE (c’est-à-dire un ratio : valeur actuelle de la dette sur exports ou sur dépenses publiques respectivement de 150 ou 250 %) augmentée d'une marge de 40 % caractérise une dette soutenable pour le calcul de l'indicateur. La mise en œuvre de l'initiative du G8 sur l'annulation de la dette multilatérale rendra nécessaire une révision de cet indicateur en cas de mise en œuvre à partir de 2006. Source des données : Rapports publics du Fonds monétaire international et de la Banque mondiale sur les pays éligibles à l'initiative PPTE.
 
 <!-- p. 297 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
@@ -8833,12 +8823,12 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 <!-- tableau id=p320-t509 pages=320 -->
 Indicateur n° 1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jours | 31 | 30 | 13 | 20 | 10 | 8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de jours entre la date de réception de la demande et la date de validation par l’ordonnateur | Jours | 31 | 30 | 13 | 20 | 10 | 8 |
 <!-- /tableau -->
 
-Nombre de jours entre la date de réception de la demande et la date de validation par l’ordonnateur Précision méthodologique : le délai de traitement des dossiers correspond au nombre de jours entre la date de réception de la demande et la date de validation de l’ordonnance par l’ordonnateur.
+Précision méthodologique : le délai de traitement des dossiers correspond au nombre de jours entre la date de réception de la demande et la date de validation de l’ordonnance par l’ordonnateur.
 
 <!-- tableau id=p320-t626 pages=320 -->
 Éléments d’information contribuant à la lecture de l’indicateur :

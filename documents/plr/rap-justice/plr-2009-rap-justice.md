@@ -1320,56 +1320,16 @@ Certains taux de mise à exécution "réalisation 2009" connaissent une baisse p
 <!-- tableau id=p043-t154 pages=43 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Mois | 5,5 | 6,1 | 4,5 | 5,5 | 8,1 |
-| Mois | 6,4 | 5,3 | 5,5 | 5,3 | 6,6 |
-| Mois | 5,7 | 6,1 | 4,8 | 5,7 | 6,9 |
-| Mois | ND | 6,5 | ND | 6,5 | 6,9 |
-| Mois | 13,7 | 13,6 | 12,5 | 13,4 | 16,6 |
-| Mois | 14 | 12,5 | 12,5 | 12,5 | 17,2 |
-| Mois | ND | 13,8 | ND | 13,5 | 15,2 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Emprisonnement ferme (jugements contradictoires) | Mois | 5,5 | 6,1 | 4,5 | 5,5 | 8,1 | <4 |
+| Travail d’intérêt général (jugements contradictoires) | Mois | 6,4 | 5,3 | 5,5 | 5,3 | 6,6 | <5 |
+| Sursis avec mise à l’épreuve (jugements contradictoires) | Mois | 5,7 | 6,1 | 4,8 | 5,7 | 6,9 | <4,5 |
+| Amende (jugements contradictoires) | Mois | ND | 6,5 | ND | 6,5 | 6,9 | ND |
+| Emprisonnement ferme (jugements contradictoires à signifier) | Mois | 13,7 | 13,6 | 12,5 | 13,4 | 16,6 | <12 |
+| Sursis avec mise à l’épreuve (jugements contradictoires à signifier) | Mois | 14 | 12,5 | 12,5 | 12,5 | 17,2 | <12 |
+| Amende (jugements contradictoires à signifier) | Mois | ND | 13,8 | ND | 13,5 | 15,2 | ND |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Emprisonnement ferme (jugements
-
-<4
-
-contradictoires)
-
-Travail d’intérêt général (jugements
-
-<5
-
-contradictoires)
-
-Sursis avec mise à l’épreuve (jugements
-
-<4,5
-
-contradictoires)
-
-Amende (jugements contradictoires) ND
-
-Emprisonnement ferme (jugements
-
-<12
-
-contradictoires à signifier)
-
-Sursis avec mise à l’épreuve (jugements
-
-<12
-
-contradictoires à signifier)
-
-Amende (jugements contradictoires à
-
-ND
-
-signifier)
 
 Commentaires techniques
 
@@ -4130,24 +4090,12 @@ Les deux ratios de cet indicateur sont calculés à partir des données de l’e
 <!-- tableau id=p123-t404 pages=123 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 38,2 | 36,4 | 41,5 | 35 | 35,7 |
-| M€ | 37 | 38,553 | 44,5 | 35 | 31,9 |
-| M€ | 18,8 | 18,724 | 19,6 | 19,6 | 19,6 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle) | % | 38,2 | 36,4 | 41,5 | 35 | 35,7 | 41,5 |
+| Indicateur de contexte: masse salariale en production | M€ | 37 | 38,553 | 44,5 | 35 | 31,9 |  |
+| Indicateur de contexte : masse salariale au service général | M€ | 18,8 | 18,724 | 19,6 | 19,6 | 19,6 |  |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Pourcentage de détenus bénéficiant d’une
-
-41,5
-
-activité rémunérée (travail et formation professionnelle)
-
-Indicateur de contexte: masse salariale en production
-
-Indicateur de contexte : masse salariale au service général
 
 Commentaires techniques
 
