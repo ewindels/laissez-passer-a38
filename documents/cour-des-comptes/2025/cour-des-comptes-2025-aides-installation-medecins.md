@@ -14,7 +14,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 93
+    tableau: p093-t217
+    imprime: "Coûts en 2013"
+    correct: "Coûts en 2023"
+    motif: "année fausse : le titre du tableau et les montants (CDE, exonérations) sont ceux de 2023"
 ---
 
 <!-- p. 1 -->
@@ -386,17 +391,17 @@ La quatrième aide de l’État associée au zonage sanitaire21 consiste en une 
 <!-- tableau id=p021-t453 pages=21-22 -->
 Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones sanitaires et montants accordés en 2023 (France entière)
 
-|  | Montant (M€) | Aides non fiscales | Aides non fiscales › Nombre de médecins (ou d’étudiants) bénéficiaires | Montant (M€) | Aides fiscales | Aides fiscales › Nombre de médecins bénéficiaires |
-| --- | --- | --- | --- | --- | --- | --- |
-| Contrat d’aide à l’installation des médecin (Cnam) |  | 36,1 | 1 491 |  | - | - |
-| Contrat de stabilisation et de coordination des médecins (Cnam) |  | 15,0 | 3 125 |  | - | - |
-| Contrat de transition pour les médecins (Cnam) |  | 1,1 | 95 |  |  |  |
-| Contrat de solidarité territoriale pour les médecins (Cnam) |  | 1,0 | 93 |  |  |  |
-| Contrat d’engagement de service public (État) - étudiants |  | 32,9 | 2 000 |  |  |  |
-| Contrat de début d’exercice (État) |  | 2,7 | 350 |  |  |  |
-| Exonération de cotisations sociales (État) |  | 0,8 | n.c. |  |  |  |
-| Exonération fiscale pour la participation à la PDSA (État) |  |  |  |  | 31,2 | 8 955 |
-| Total* |  | 89,5 |  |  | 31,2 |  |
+|  | Aides non fiscales › Montant (M€) | Aides non fiscales › Nombre de médecins (ou d’étudiants) bénéficiaires | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
+| --- | --- | --- | --- | --- |
+| Contrat d’aide à l’installation des médecin (Cnam) | 36,1 | 1 491 | - | - |
+| Contrat de stabilisation et de coordination des médecins (Cnam) | 15,0 | 3 125 | - | - |
+| Contrat de transition pour les médecins (Cnam) | 1,1 | 95 |  |  |
+| Contrat de solidarité territoriale pour les médecins (Cnam) | 1,0 | 93 |  |  |
+| Contrat d’engagement de service public (État) - étudiants | 32,9 | 2 000 |  |  |
+| Contrat de début d’exercice (État) | 2,7 | 350 |  |  |
+| Exonération de cotisations sociales (État) | 0,8 | n.c. |  |  |
+| Exonération fiscale pour la participation à la PDSA (État) |  |  | 31,2 | 8 955 |
+| Total* | 89,5 |  | 31,2 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -462,7 +467,7 @@ Au total, les aides fiscales dont ont bénéficié en 2023 les médecins, au tit
 <!-- tableau id=p024-t298 pages=24 -->
 Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones « économiques » et montants accordés en 2023 (France entière)
 
-|  | Montant (M€) | Aides fiscales Nombre de médecins bénéficiaires |
+|  | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
 | --- | --- | --- |
 | Zones ruralité revitalisation (ex – ZRR) | 43,4 | 2 168 |
 | Zones franches urbaines | 32,8 | 2 900 |
@@ -606,9 +611,9 @@ Tableau n° 5 : part des médecins non généralistes dans le montant des aides 
 |  | Part des non généralistes dans le montant des aides | Part des non généralistes dans l’effectif de médecins bénéficiaires |
 | --- | --- | --- |
 | Aides directes de la Cnam | 24,0 % | 22,4 % |
-| › Aides fiscales sur la PDSA | 1,7 % | 1,6 % |
-| ›› Aides fiscales en ZRR | 19,8 % | 14,9 % |
-| › Aides fiscales en ZFU | 48,0 % | 47,0% |
+| Aides fiscales sur la PDSA | 1,7 % | 1,6 % |
+| Aides fiscales en ZRR | 19,8 % | 14,9 % |
+| Aides fiscales en ZFU | 48,0 % | 47,0% |
 <!-- /tableau -->
 
 <!-- p. 30 -->

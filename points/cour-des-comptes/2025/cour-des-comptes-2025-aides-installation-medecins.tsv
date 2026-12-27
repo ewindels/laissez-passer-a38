@@ -1,0 +1,249 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p021-t453	*	*			exercice:2023 population:medecins-liberaux statut:realisation
+p021-t453	*	1			grandeur:depense unite:euro
+p021-t453	*	2			grandeur:beneficiaires unite:personne
+p021-t453	*	3			grandeur:cout unite:euro
+p021-t453	0	*			dispositif:contrat-d-aide-a-l-installation-des-medecins
+p021-t453	1	*			dispositif:contrat-de-stabilisation-et-de-coordination-des-medecins
+p021-t453	2	*			dispositif:contrat-de-transition-pour-les-medecins
+p021-t453	3	*			dispositif:contrat-de-solidarite-territoriale-pour-les-medecins
+p021-t453	4	*			dispositif:contrat-d-engagement-de-service-public
+p021-t453	5	*			dispositif:contrat-de-debut-d-exercice
+p021-t453	7	*			dispositif:exoneration-fiscale-pdsa
+p021-t453	8	*			dispositif:aides-des-zones-sanitaires
+p021-t453	0	1	36100000	1000000	
+p021-t453	0	2	1491		
+p021-t453	1	1	15000000	1000000	
+p021-t453	1	2	3125		
+p021-t453	2	1	1100000	1000000	
+p021-t453	2	2	95		
+p021-t453	3	1	1000000	1000000	
+p021-t453	3	2	93		
+p021-t453	4	1	32900000	1000000	
+p021-t453	4	2	2000		
+p021-t453	5	1	2700000	1000000	
+p021-t453	5	2	350		
+p021-t453	6	1	800000	1000000	dispositif:exoneration-de-cotisations-des-medecins-en-zone-sous-dense
+p021-t453	7	3	31200000	1000000	
+p021-t453	7	4	8955		grandeur:beneficiaires unite:personne
+p021-t453	8	1	89500000	1000000	
+p021-t453	8	3	31200000	1000000	
+p024-t298	*	*			exercice:2023 population:medecins-liberaux statut:realisation
+p024-t298	*	1			grandeur:cout unite:euro
+p024-t298	*	2			grandeur:beneficiaires unite:personne
+p024-t298	0	*			dispositif:exoneration-de-benefices-zrr
+p024-t298	1	*			dispositif:exoneration-de-benefices-zfu
+p024-t298	2	*			dispositif:exoneration-de-benefices-afr-et-ber
+p024-t298	3	*			dispositif:exoneration-de-cotisation-fonciere-des-entreprises
+p024-t298	0	1	43400000	1000000	
+p024-t298	0	2	2168		
+p024-t298	1	1	32800000	1000000	
+p024-t298	1	2	2900		
+p024-t298	2	1	6000000	1000000	
+p024-t298	2	2	377		
+p024-t298	3	1	700000	1000000	
+p024-t298	3	2	1600		
+p024-t298	4	1	82900000	1000000	dispositif:aides-des-zones-economiques
+p027-t163	*	*			exercice:2023 population:medecins-liberaux statut:realisation
+p027-t163	*	1			grandeur:depense unite:euro
+p027-t163	*	2			grandeur:beneficiaires unite:personne
+p027-t163	*	3			grandeur:cout unite:euro
+p027-t163	*	5			grandeur:cout unite:euro
+p027-t163	*	6			grandeur:beneficiaires unite:personne
+p027-t163	0	*			dispositif:aides-demographiques-de-l-assurance-maladie
+p027-t163	1	*			dispositif:contrat-d-engagement-de-service-public-medecins-installes
+p027-t163	2	*			dispositif:exoneration-fiscale-pdsa
+p027-t163	3	*			dispositif:exoneration-de-benefices-zrr
+p027-t163	4	*			dispositif:exoneration-de-benefices-zfu
+p027-t163	5	*			dispositif:exoneration-de-benefices-afr-et-ber
+p027-t163	0	1	53100000	1000000	
+p027-t163	0	2	4804		
+p027-t163	1	1	12400000	1000000	
+p027-t163	1	2	170		
+p027-t163	2	3	31200000	1000000	
+p027-t163	2	4	8955		grandeur:beneficiaires unite:personne
+p027-t163	3	5	43400000	1000000	
+p027-t163	3	6	2168		
+p027-t163	4	5	32800000	1000000	
+p027-t163	4	6	2900		
+p027-t163	5	5	6000000	1000000	
+p027-t163	5	6	377		
+p027-t163	6	1	65500000	1000000	dispositif:aides-des-zones-sanitaires-aux-medecins-installes
+p027-t163	6	3	31200000	1000000	dispositif:aides-des-zones-sanitaires
+p027-t163	6	5	82200000	1000000	dispositif:exonerations-de-benefices-zonees
+p028-t478	*	*			exercice:2023 population:medecins-liberaux statut:realisation
+p028-t478	*	1			dispositif:exoneration-fiscale-pdsa
+p028-t478	*	2			dispositif:exoneration-de-benefices-zrr
+p028-t478	*	3			dispositif:exoneration-de-benefices-zfu
+p028-t478	*	4			dispositif:exoneration-de-benefices-afr-et-ber
+p028-t478	0	*			grandeur:beneficiaires unite:personne
+p028-t478	1	*			grandeur:cout unite:euro
+p028-t478	2	*			grandeur:montant-moyen unite:euro
+p028-t478	0	1	8955		
+p028-t478	0	2	2168		
+p028-t478	0	3	2900		
+p028-t478	0	4	376		
+p028-t478	1	1	31200000	1000000	
+p028-t478	1	2	43400000	1000000	
+p028-t478	1	3	32800000	1000000	
+p028-t478	1	4	6000000	1000000	
+p028-t478	2	1	3487		
+p028-t478	2	2	20026		
+p028-t478	2	3	11329		
+p028-t478	2	4	15371		
+p029-t647	*	*			exercice:2023 population:medecins-non-generalistes statut:realisation unite:pourcentage
+p029-t647	*	1			grandeur:part-de-la-depense
+p029-t647	*	2			grandeur:part-de-beneficiaires
+p029-t647	0	*			dispositif:aides-demographiques-de-l-assurance-maladie
+p029-t647	1	*			dispositif:exoneration-fiscale-pdsa
+p029-t647	2	*			dispositif:exoneration-de-benefices-zrr
+p029-t647	3	*			dispositif:exoneration-de-benefices-zfu
+p029-t647	0	1	24		
+p029-t647	0	2	22.4		
+p029-t647	1	1	1.7		
+p029-t647	1	2	1.6		
+p029-t647	2	1	19.8		
+p029-t647	2	2	14.9		
+p029-t647	3	1	48		
+p029-t647	3	2	47		
+p038-t149	*	*			exercice:2023 statut:realisation unite:euro
+p038-t149	*	1			population:10-pour-cent-des-medecins-les-plus-aides
+p038-t149	*	2			population:20-pour-cent-des-medecins-les-plus-aides
+p038-t149	0	*			dispositif:aides-demographiques-et-reductions-d-impot grandeur:depense
+p038-t149	1	*			dispositif:aides-demographiques-de-l-assurance-maladie grandeur:depense
+p038-t149	2	*			dispositif:contrat-d-aide-a-l-installation-des-medecins grandeur:depense
+p038-t149	3	*			dispositif:contrat-de-stabilisation-et-de-coordination-des-medecins grandeur:depense
+p038-t149	4	*			dispositif:reductions-d-impot-des-medecins grandeur:cout
+p038-t149	5	*			dispositif:exoneration-de-benefices-zrr grandeur:cout
+p038-t149	6	*			dispositif:exoneration-de-benefices-zfu grandeur:cout
+p038-t149	7	*			dispositif:exoneration-fiscale-pdsa grandeur:cout
+p038-t149	0	1	52000000	1000000	
+p038-t149	0	2	85000000	1000000	
+p038-t149	1	1	21100000	1000000	
+p038-t149	1	2	34900000	1000000	
+p038-t149	2	1	20200000	1000000	
+p038-t149	2	2	32800000	1000000	
+p038-t149	3	1	500000	1000000	
+p038-t149	3	2	1000000	1000000	
+p038-t149	4	1	30900000	1000000	
+p038-t149	4	2	50100000	1000000	
+p038-t149	5	1	20800000	1000000	
+p038-t149	5	2	28900000	1000000	
+p038-t149	6	1	4400000	1000000	
+p038-t149	6	2	11700000	1000000	
+p038-t149	7	1	2900000	1000000	
+p038-t149	7	2	5600000	1000000	
+p038-t520	*	*			exercice:2023 statut:realisation
+p038-t520	*	1			population:20-pour-cent-des-medecins-les-plus-aides-generalistes
+p038-t520	*	2			population:20-pour-cent-des-medecins-les-plus-aides-specialistes
+p038-t520	*	3			population:20-pour-cent-des-medecins-les-plus-aides-generalistes unite:pourcentage
+p038-t520	*	4			population:20-pour-cent-des-medecins-les-plus-aides-specialistes unite:pourcentage
+p038-t520	0	*			dispositif:aides-demographiques-et-reductions-d-impot
+p038-t520	1	*			dispositif:aides-demographiques-et-reductions-d-impot
+p038-t520	2	*			dispositif:aides-demographiques-de-l-assurance-maladie
+p038-t520	3	*			dispositif:contrat-d-aide-a-l-installation-des-medecins
+p038-t520	4	*			dispositif:reductions-d-impot-des-medecins
+p038-t520	5	*			dispositif:exoneration-de-benefices-zrr
+p038-t520	6	*			dispositif:exoneration-de-benefices-zfu
+p038-t520	7	*			dispositif:exoneration-fiscale-pdsa
+p038-t520	0	1	2278		grandeur:beneficiaires unite:personne
+p038-t520	0	2	724		grandeur:beneficiaires unite:personne
+p038-t520	0	3	75.9		grandeur:part-de-beneficiaires
+p038-t520	0	4	24.1		grandeur:part-de-beneficiaires
+p038-t520	1	1	63400000	1000000	grandeur:depense unite:euro
+p038-t520	1	2	21700000	1000000	grandeur:depense unite:euro
+p038-t520	1	3	74.5		grandeur:part-de-la-depense
+p038-t520	1	4	25.5		grandeur:part-de-la-depense
+p038-t520	2	1	26200000	1000000	grandeur:depense unite:euro
+p038-t520	2	2	8700000	1000000	grandeur:depense unite:euro
+p038-t520	2	3	75		grandeur:part-de-la-depense
+p038-t520	2	4	25		grandeur:part-de-la-depense
+p038-t520	3	1	24700000	1000000	grandeur:depense unite:euro
+p038-t520	3	2	8100000	1000000	grandeur:depense unite:euro
+p038-t520	3	3	75.3		grandeur:part-de-la-depense
+p038-t520	3	4	24.7		grandeur:part-de-la-depense
+p038-t520	4	1	37200000	1000000	grandeur:cout unite:euro
+p038-t520	4	2	12900000	1000000	grandeur:cout unite:euro
+p038-t520	4	3	74.2		grandeur:part-de-la-depense
+p038-t520	4	4	25.8		grandeur:part-de-la-depense
+p038-t520	5	1	22300000	1000000	grandeur:cout unite:euro
+p038-t520	5	2	6700000	1000000	grandeur:cout unite:euro
+p038-t520	5	3	76.9		grandeur:part-de-la-depense
+p038-t520	5	4	23.1		grandeur:part-de-la-depense
+p038-t520	6	1	6900000	1000000	grandeur:cout unite:euro
+p038-t520	6	2	4800000	1000000	grandeur:cout unite:euro
+p038-t520	6	3	59		grandeur:part-de-la-depense
+p038-t520	6	4	41		grandeur:part-de-la-depense
+p038-t520	7	1	5200000	1000000	grandeur:cout unite:euro
+p038-t520	7	2	400000	1000000	grandeur:cout unite:euro
+p038-t520	7	3	92.6		grandeur:part-de-la-depense
+p038-t520	7	4	7.4		grandeur:part-de-la-depense
+p093-t217	*	*			exercice:2023 grandeur:depense population:medecins-liberaux statut:realisation unite:euro
+p093-t217	0	1	500000	1000000	dispositif:praticien-territorial-de-medecine-generale
+p093-t217	0	2	2700000	1000000	dispositif:contrat-de-debut-d-exercice
+p093-t217	0	3	800000	1000000	dispositif:exoneration-de-cotisations-des-medecins-en-zone-sous-dense
+p093-t217	0	4	2800000	1000000	dispositif:quatre-cents-medecins
+p093-t217	0	5	6800000	1000000	dispositif:aides-de-l-etat-a-l-installation
+p103-t490	*	*			exercice:2023 statut:realisation
+p103-t490	*	1			grandeur:beneficiaires unite:entreprise
+p103-t490	*	2			grandeur:beneficiaires population:medecins-liberaux unite:personne
+p103-t490	*	3			grandeur:part-de-beneficiaires population:medecins-liberaux unite:pourcentage
+p103-t490	*	4			grandeur:cout unite:euro
+p103-t490	*	5			grandeur:cout population:medecins-liberaux unite:euro
+p103-t490	*	6			grandeur:part-de-la-depense population:medecins-liberaux unite:pourcentage
+p103-t490	0	*			dispositif:exoneration-fiscale-pdsa
+p103-t490	1	*			dispositif:exoneration-de-benefices-zrr
+p103-t490	2	*			dispositif:exoneration-de-benefices-zfu
+p103-t490	3	*			dispositif:exoneration-de-benefices-afr
+p103-t490	4	*			dispositif:exoneration-de-benefices-ber
+p103-t490	5	*			dispositif:exonerations-zonees-et-pdsa
+p103-t490	6	*			dispositif:exonerations-de-benefices-zonees
+p103-t490	7	*			dispositif:exoneration-de-benefices-zrr-et-zfu
+p103-t490	0	1	9000		
+p103-t490	0	2	8955		
+p103-t490	0	3	99.5		
+p103-t490	0	4	32000000	1000000	
+p103-t490	0	5	31200000	1000000	
+p103-t490	0	6	97.6		
+p103-t490	1	1	42600		
+p103-t490	1	2	2168		
+p103-t490	1	3	5.1		
+p103-t490	1	4	350000000	1000000	
+p103-t490	1	5	43400000	1000000	
+p103-t490	1	6	12.4		
+p103-t490	2	1	14150		
+p103-t490	2	2	2900		
+p103-t490	2	3	20.5		
+p103-t490	2	4	120000000	1000000	
+p103-t490	2	5	32900000	1000000	
+p103-t490	2	6	27.4		
+p103-t490	3	1	11600		
+p103-t490	3	2	374		
+p103-t490	3	3	3.2		
+p103-t490	3	4	66000000	1000000	
+p103-t490	3	5	5800000	1000000	
+p103-t490	3	6	8.8		
+p103-t490	4	1	575		
+p103-t490	4	2	4		
+p103-t490	4	3	0.7		
+p103-t490	4	4	5000000	1000000	
+p103-t490	4	5	200000	1000000	
+p103-t490	4	6	4		
+p103-t490	5	1	77025		
+p103-t490	5	2	14401		
+p103-t490	5	3	18.5		
+p103-t490	5	4	573000000	1000000	
+p103-t490	5	5	113500000	1000000	
+p103-t490	5	6	19.8		
+p103-t490	6	1	68025		
+p103-t490	6	2	5446		
+p103-t490	6	3	7.9		
+p103-t490	6	4	541000000	1000000	
+p103-t490	6	5	82300000	1000000	
+p103-t490	6	6	15.2		
+p103-t490	7	1	56750		
+p103-t490	7	2	5068		
+p103-t490	7	3	8.9		
+p103-t490	7	4	470000000	1000000	
+p103-t490	7	5	76000000	1000000	
+p103-t490	7	6	16.2		

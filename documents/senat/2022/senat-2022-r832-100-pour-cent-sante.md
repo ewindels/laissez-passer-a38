@@ -798,12 +798,12 @@ Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiq
 | --- | --- | --- | --- |
 | Part des actes du panier sans reste à charge | 31 % | 52 % | 55 % |
 | › dont bénéficiaires de la CSS | 57 % | 77 % | 78 % |
-| ›› hors bénéficiaires de la CSS | 28 % | 49 % | 53 % |
-| › Part des actes du panier à prix modéré | 16 % | 21 % | 21 % |
+| › hors bénéficiaires de la CSS | 28 % | 49 % | 53 % |
+| Part des actes du panier à prix modéré | 16 % | 21 % | 21 % |
 | › dont bénéficiaires de la CSS | 16 % | 21 % | 21 % |
-| ›› hors bénéficiaires de la CSS | 25 % | 21 % | 21 % |
-| › Part des actes du panier libre | 53 % | 27 % | 24 % |
-| ›› dont bénéficiaires de la CSS | 27 % | 2 % | 2 % |
+| › hors bénéficiaires de la CSS | 25 % | 21 % | 21 % |
+| Part des actes du panier libre | 53 % | 27 % | 24 % |
+| › dont bénéficiaires de la CSS | 27 % | 2 % | 2 % |
 | › hors bénéficiaires de la CSS | 59 % | 30 % | 26 % |
 <!-- /tableau -->
 
@@ -928,14 +928,14 @@ Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en mil
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | Tous | 444 | 447 | 448 | 773 |
-| Personnes âgées de vingt ans et moins | 17 | 14 | 13 | 14 |
-| Personnes âgées de plus de 20 ans | 428 | 434 | 436 | 760 |
+| › Personnes âgées de vingt ans et moins | 17 | 14 | 13 | 14 |
+| › Personnes âgées de plus de 20 ans | 428 | 434 | 436 | 760 |
 | Personnes bénéficiaires de la CSS | 14 | 14 | 23 | 48 |
-| Personnes âgées de vingt ans et moins | 2 | 2 | 2 | 2 |
-| Personnes âgées de plus de 20 ans | 12 | 13 | 22 | 46 |
+| › Personnes âgées de vingt ans et moins | 2 | 2 | 2 | 2 |
+| › Personnes âgées de plus de 20 ans | 12 | 13 | 22 | 46 |
 | Personnes non bénéficiaires de la CSS | 431 | 432 | 425 | 725 |
-| Personnes âgées de vingt ans et moins | 15 | 12 | 11 | 12 |
-| Personnes âgées de plus de 20 ans | 416 | 421 | 414 | 714 |
+| › Personnes âgées de vingt ans et moins | 15 | 12 | 11 | 12 |
+| › Personnes âgées de plus de 20 ans | 416 | 421 | 414 | 714 |
 <!-- /tableau -->
 
 Source : SNDS.
@@ -994,16 +994,16 @@ Tableau n° 8 : part du panier A dans les équipements d’optique
 | --- | --- | --- |
 | Part de montures issues du panier A | 13 % | 14 % |
 | › bénéficiaires de la CSS | 87 % | 87 % |
-| ›› hors bénéficiaires de la CSS | 5 % | 5 % |
-| › Part de verres issus du panier A | 14 % | 16 % |
+| › hors bénéficiaires de la CSS | 5 % | 5 % |
+| Part de verres issus du panier A | 14 % | 16 % |
 | › bénéficiaires de la CSS | 96 % | 96 % |
-| ›› hors bénéficiaires de la CSS | 6 % | 7 % |
-| › Indicateur du baromètre de l’action publique : part des équipements comportant au moins des verres ou des montures du panier A* | 16 % | 17 % |
+| › hors bénéficiaires de la CSS | 6 % | 7 % |
+| Indicateur du baromètre de l’action publique : part des équipements comportant au moins des verres ou des montures du panier A* | 16 % | 17 % |
 | › bénéficiaires de la CSS | 96 % | 98 % |
-| ›› hors bénéficiaires de la CSS | 8 % | 9 % |
-| ›› dont équipement complet panier A | 11 % | 12 % |
-| › bénéficiaires de la CSS | 87 % | 89 % |
-| › hors bénéficiaires de la CSS | 4 % | 4 % |
+| › hors bénéficiaires de la CSS | 8 % | 9 % |
+| › dont équipement complet panier A | 11 % | 12 % |
+| ›› bénéficiaires de la CSS | 87 % | 89 % |
+| ›› hors bénéficiaires de la CSS | 4 % | 4 % |
 <!-- /tableau -->
 
 Source : SNDS pour les parts de montures et verres issus du panier A ; DSS pour l’indicateur du Gouvernement. * L’indicateur du gouvernement pour 2021 est calculé sur les données de janvier à novembre.
@@ -1174,9 +1174,9 @@ Tableau n° 11 : taux de tiers payant intégral par panier et par secteur (4e tr
 | Panier | Audioprothèse › Tous patients | Audioprothèse › Hors CSS | Dentaire › Tous patients | Dentaire › Hors CSS | Optique › Tous patients | Optique › Hors CSS |
 | --- | --- | --- | --- | --- | --- | --- |
 | 100 % | 53 % | 44 % | 29 % | 12 % | 76 % | 38 % |
-| › Maîtrisé | SO | SO | 23 % | 8 % | SO | SO |
-| ›› Libre | 40 % | 40 % | 6 % | 5 % | 34 % | 34 % |
-| ›› Total | 45 % | 42 % | 22 % | 10 % | 41 % | 34 % |
+| Maîtrisé | SO | SO | 23 % | 8 % | SO | SO |
+| Libre | 40 % | 40 % | 6 % | 5 % | 34 % | 34 % |
+| Total | 45 % | 42 % | 22 % | 10 % | 41 % | 34 % |
 <!-- /tableau -->
 
 Source : Cnam NB : SO : sans objet ; hors CSS : patients non bénéficiaires de la complémentaire santé solidaire
@@ -1227,11 +1227,15 @@ et l’audioprothèse
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
-| Audioprothèses | 32 % | 38 % | 46 % | 46 % | 42 %79 |
-| › Verres | 0 % | 55 % | 55 % | 55 % | 55 % |
-| ›› Montures | 0 % | 26 % | 26 % | 26 % | 26 % |
-| ›› Dentaire | Panier sans reste à charge Panier à prix maîtrisé Panier libre |  |  |  |  |
-| ›› (2019-2023) | 46 % |  | 25 % |  | 29 % |
+| Audioprothèses | 32 % | 38 % | 46 % | 46 % | 42 % (79) |
+| Verres | 0 % | 55 % | 55 % | 55 % | 55 % |
+| Montures | 0 % | 26 % | 26 % | 26 % | 26 % |
+<!-- /tableau -->
+
+<!-- tableau id=p070-t213 pages=70 -->
+|  | Panier sans reste à charge | Panier à prix maîtrisé | Panier libre |
+| --- | --- | --- | --- |
+| Dentaire (2019-2023) | 46 % | 25 % | 29 % |
 <!-- /tableau -->
 
 Source : DSS et convention dentaire.
@@ -1263,16 +1267,16 @@ Tableau n° 13 : estimation prévisionnelle du coût de la réforme (M€, en é
 
 | Financeurs | Secteurs | 2019 | 2020 | 2021 | 2022 | 2023 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Dentaire (modification des bases de remboursement des prothèses) | -49 | 27 | 6 | 5 | -2 | -13 |
-| › AMO | Optique | 0 | -40 | 0 | 0 | 0 | -40 |
-|  | Audioprothèse | 50 | 50 | 70 | 20 | -50 | 140 |
-|  | Total | 1 | 37 | 76 | 25 | -52 | 87 |
-|  | Dentaire | 0 | 195 | 130 | -5 | 0 | 320 |
-|  | Dt modification des bases de remboursement des prothèses | -19 | 11 | 2 | 2 | -1 | -5 |
-| › AMC | Dt prise en charge du différentiel entre le prix plafonné et la part AMO | 19 | 184 | 128 | -7 | 1 | 325 |
-|  | Optique | 0 | -485 | -30 | 0 | 0 | -515 |
-|  | Audioprothèse | 70 | 130 | 210 | 15 | -150 | 275 |
-|  | Total | 70 | -160 | 310 | 10 | -150 | 80 |
+| AMO | Dentaire (modification des bases de remboursement des prothèses) | -49 | 27 | 6 | 5 | -2 | -13 |
+| AMO | Optique | 0 | -40 | 0 | 0 | 0 | -40 (82) |
+| AMO | Audioprothèse | 50 | 50 | 70 | 20 | -50 | 140 |
+| AMO | Total | 1 | 37 | 76 | 25 | -52 | 87 |
+| AMC | Dentaire | 0 | 195 | 130 | -5 | 0 | 320 |
+| AMC | Dt modification des bases de remboursement des prothèses | -19 | 11 | 2 | 2 | -1 | -5 |
+| AMC | Dt prise en charge du différentiel entre le prix plafonné et la part AMO | 19 | 184 | 128 | -7 | 1 | 325 |
+| AMC | Optique | 0 | -485 | -30 | 0 | 0 | -515 |
+| AMC | Audioprothèse | 70 | 130 | 210 | 15 | -150 | 275 |
+| AMC | Total | 70 | -160 | 310 | 10 | -150 | 80 |
 | Coût total |  | 71 | -123 | 386 | 35 | -202 | 167 |
 <!-- /tableau -->
 
@@ -1336,11 +1340,11 @@ pour les années 2019 à 2021 (M€)
 
 |  |  | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- | --- | --- |
-|  | Économie annuelle | 12 | - 170 | - 4 | - 162 |
+| Optique | Économie annuelle | 12 | - 170 | - 4 | - 162 |
 | Optique | Économie cumulée | 12 | - 158 | - 162 | - 308 |
 | Audioprothèses | Dépense annuelle | 45 | 30 | 199 | 274 |
-|  | Dépense cumulée | 45 | 75 | 274 | 394 |
-|  | Dépense annuelle | - 57 | - 7 | 226 | 162 |
+| Audioprothèses | Dépense cumulée | 45 | 75 | 274 | 394 |
+| Dentaire | Dépense annuelle | - 57 | - 7 | 226 | 162 |
 | Dentaire | Dépense cumulée | - 57 | - 64 | 162 | 41 |
 | Total (dépenses cumulées) |  |  |  |  | 127 |
 <!-- /tableau -->
@@ -1391,7 +1395,7 @@ la FNMF, pour les seules complémentaires santé (montant consolidé en M€)
 | Optique | - 445 | - 250 | \+ 195 |
 | Dont monture | - 165 | - 156 | \+ 9 |
 | Dont verres | - 280 | - 94 | \+ 186 |
-| Audioprothèses | 269 | 249 | - 2089 |
+| Audioprothèses | 269 | 249 | - 20 (89) |
 | Total | 144 | 338 | \+ 194 |
 <!-- /tableau -->
 
@@ -1477,9 +1481,9 @@ Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panie
 |  | Panier « 100 % santé » › Dentaire | Panier « 100 % santé » › Audio. | Panier « 100 % santé » › Optique | Panier à tarif libre › Dentaire | Panier à tarif libre › Audio. | Panier à tarif libre › Optique | Tous paniers confondus › Dentaire | Tous paniers confondus › Audio. | Tous paniers confondus › Optique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 21,2 % | 37 % | 19,8 % | 13,5 % | 16,6 % | 0,4 % | 18 % | 17,8 % | 1,3 % |
-| › Fonds CSS | 8,2 % | 12,5 % | 24,5 % | 0,4 % | 0,2 % | 0,5 % | 5,2 % | 0,9 % | 1,6 % |
-| ›› Complémentaires | 51,7 % | 35,6 % | 55,7 % | 65,7 % | 22,4 % | 70,3 % | 51,6 % | 23,2 % | 69,7 % |
-| › Ménages | 18,9 % | 14,9 % | 0,0 % | 20,5 % | 60,8 % | 28,8 % | 25,2 % | 58,1 % | 27,4 % |
+| Fonds CSS | 8,2 % | 12,5 % | 24,5 % | 0,4 % | 0,2 % | 0,5 % | 5,2 % | 0,9 % | 1,6 % |
+| Complémentaires | 51,7 % | 35,6 % | 55,7 % | 65,7 % | 22,4 % | 70,3 % | 51,6 % | 23,2 % | 69,7 % |
+| Ménages | 18,9 % | 14,9 % | 0,0 % | 20,5 % | 60,8 % | 28,8 % | 25,2 % | 58,1 % | 27,4 % |
 <!-- /tableau -->
 
 Source : Drees - les comptes de la santé 2020 NB : pour le dentaire, il existe également un panier à prix modérés dont la répartition est la suivante : 18,4 % pour la sécurité sociale, 6 % pour le Fonds CSS, 36,3 % pour les complémentaires santé et 39,3 % pour les ménages. Les données datent de 2020, la réforme du 100 % santé n'était pas encore totalement mise en œuvre, ce qui explique pourquoi il demeure un reste à charge pour les ménages sur le panier 100 % santé.
@@ -1860,20 +1864,20 @@ L’année 2022 voit le lancement d’une offre destinée aux chirurgiens-dentis
 <!-- tableau id=p101-t189 pages=101 -->
 Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux prévisions
 
-| Secteur | + | 2019 | 2020 | 2021 |
+| Secteur |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
-|  | Prévision | 32 % | 38 % | 46 % |
-| › Audio | Réalisation | 13 % | 12 % | 39 % |
-| ›› | Écart | - 19 pt | - 26 pt | - 7 pt |
-| ›› | Prévision | 0 % | 55 % | 55 % |
-| ››› Verres | Réalisation | 0 % | 14 % | 15 % |
-| ››› | Écart | 0 % | - 41 pt | - 40 pt |
-| ›››› | Prévision | 0 % | 26 % | 26 % |
-| ››››› Montures | Réalisation | 0 % | 13 % | 13 % |
-| ›› | Écart | 0 % | - 13 pt | - 13 pt |
-| ››› | Prévision | SO | 45 % | 45 % |
-| ›››› Dentaire | Réalisation | SO | 52 % | 55 % |
-| ››› | Écart | SO | \+ 7 pt | \+ 10 pt |
+| Audio | Prévision | 32 % | 38 % | 46 % |
+| Audio | Réalisation | 13 % | 12 % | 39 % |
+| Audio | Écart | - 19 pt | - 26 pt | - 7 pt |
+| Verres | Prévision | 0 % | 55 % | 55 % |
+| Verres | Réalisation | 0 % | 14 % | 15 % |
+| Verres | Écart | 0 % | - 41 pt | - 40 pt |
+| Montures | Prévision | 0 % | 26 % | 26 % |
+| Montures | Réalisation | 0 % | 13 % | 13 % |
+| Montures | Écart | 0 % | - 13 pt | - 13 pt |
+| Dentaire | Prévision | SO | 45 % | 45 % |
+| Dentaire | Réalisation | SO | 52 % | 55 % |
+| Dentaire | Écart | SO | \+ 7 pt | \+ 10 pt |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données DSS
@@ -1883,20 +1887,20 @@ Source : Cour des comptes d’après données DSS
 <!-- tableau id=p101-t441 pages=101 -->
 Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
 
-|  | Secteur |  | 2019 |  | 2020 |  | 2021 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Audioprothèses (en nombre) | Prévision | 889 900 |  | 1 083 600 |  | 1 283 100 |  |
-| › | Réalisation | 828 063 |  | 845 431 |  | 1 500 132 |  |
-| › | Écart | - 61 837 |  | - 238 169 |  | \+ 262 032 |  |
-| › Verres (en M) | Prévision | 26,8 |  | 26,8 |  | 26,8 |  |
-| › | Réalisation | 30,2 |  | 27,7 |  | ND |  |
-| › | Écart | \+ 3,4 |  | \+ 0,9 |  | ND |  |
-| › Montures (en M) | Prévision | 13 |  | 13 |  | 13 |  |
-| › | Réalisation | 14,2 |  | 13,1 |  | ND |  |
-| › | Écart | \+ 1,2108 |  | \+ 0,1 |  | ND |  |
-| › Dentaire | Prévision | ND |  |  |  |  |  |
-| › | Réalisation |  |  |  |  |  |  |
-| › | Écart |  |  |  |  |  |  |
+| Secteur |  | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- |
+| Audioprothèses (en nombre) | Prévision | 889 900 | 1 083 600 | 1 283 100 |
+| Audioprothèses (en nombre) | Réalisation | 828 063 | 845 431 | 1 500 132 |
+| Audioprothèses (en nombre) | Écart | - 61 837 | - 238 169 | \+ 262 032 |
+| Verres (en M) | Prévision | 26,8 | 26,8 | 26,8 |
+| Verres (en M) | Réalisation | 30,2 | 27,7 | ND |
+| Verres (en M) | Écart | \+ 3,4 | \+ 0,9 | ND |
+| Montures (en M) | Prévision | 13 | 13 | 13 |
+| Montures (en M) | Réalisation | 14,2 | 13,1 | ND |
+| Montures (en M) | Écart | \+ 1,2 (108) | \+ 0,1 | ND |
+| Dentaire | Prévision | ND | ND | ND |
+| Dentaire | Réalisation | ND | ND | ND |
+| Dentaire | Écart | ND | ND | ND |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données DSS, sauf pour les audioprothèses (données SNDS, en date de soins, de la Cnam, celles-ci disposant de données pour l’année 2021)
@@ -1928,11 +1932,17 @@ Si on fait l’hypothèse (cf. annexe n°7), d’une hausse des volumes d’audi
 <!-- tableau id=p102-t553 pages=102 -->
 pour les audioprothèses
 
-| Effet total 2019-2021 (a+b) (a) Effet volume 2019-2021 : hausse du recours (c x d) | 346 M € › 46 M € |  |  |  |
-| --- | --- | --- | --- | --- |
-| (c) hausse du volume liée au 100 % santé | 381 392 |  |  |  |
-| (d) remboursement AMO avant réforme = 60 % BRSS 2018 | 119,8 € |  |  |  |
+|  |  |
+| --- | --- |
+| Effet total 2019-2021 (a+b) | 346 M € |
+| (a) Effet volume 2019-2021 : hausse du recours (c x d) | 46 M € |
+| (c) hausse du volume liée au 100 % santé | 381 392 |
+| (d) remboursement AMO avant réforme = 60 % BRSS 2018 | 119,8 € |
+<!-- /tableau -->
+
+<!-- tableau id=p102-t645 pages=102 -->
 |  | 2019 | 2020 | 2021 | Total 2019-2021 |
+| --- | --- | --- | --- | --- |
 | (b) Effet prix : revalorisation des bases de remboursement (e x f) | 49 M € | 74 M € | 177 M € | 300 M € |
 | (e) hausse du remboursement AMO | 60,2 € | 90,2 € | 120,2 € | - |
 | (f) volume total réalisé chez les plus de 20 ans | 814 061 | 821 323 | 1 473 813 | - |

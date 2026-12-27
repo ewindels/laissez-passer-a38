@@ -157,7 +157,7 @@ en formation CPF en 2023, 2024 et 2025                        En %
 | Inscription à France Travail |  |  |  |  |  |
 | › Inscrits | 32 | 35 | 42 | 15 | 9 |
 | › Non-inscrits | 68 | 65 | 58 | 2 | -20 |
-| Total | 1 00 | 100 | 1 00 | 6 | -10 |
+| Total | 100 | 100 | 100 | 6 | -10 |
 
 * Hors non-renseignés. Lecture : 29 % des individus mobilisant leur CPF en 2024 ont moins de 30 ans. Le nombre d'utilisateurs du CPF de moins de 30 ans augmente de 19 % entre 2023 et 2024. Champ : France ; entrants en formation CPF. Source :  SI-CPF, extraction mars 2026, traitement Dares.
 <!-- /tableau -->

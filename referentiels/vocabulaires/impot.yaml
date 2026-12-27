@@ -129,3 +129,13 @@ valeurs:
     nom: Contribution sur les boissons avec édulcorants
   taxes-comportementales:
     nom: Taxes sur le tabac, l'alcool et les boissons sucrées et édulcorées
+  contribution-unique-a-la-formation-professionnelle-et-a-l-alternance:
+    nom: Contribution unique à la formation professionnelle et à l'alternance (CUFPA)
+  contribution-a-la-formation-professionnelle:
+    nom: Contribution à la formation professionnelle (CFP)
+  taxe-d-apprentissage-part-principale:
+    nom: Taxe d'apprentissage, part principale
+  contribution-supplementaire-a-l-apprentissage:
+    nom: Contribution supplémentaire à l'apprentissage (CSA)
+  contribution-au-cpf-des-cdd:
+    nom: Contribution au CPF des CDD

@@ -1,0 +1,474 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p009-t210	*	*			dispositif:compte-personnel-de-formation statut:realisation
+p009-t210	*	1			exercice:2020
+p009-t210	*	2			exercice:2021
+p009-t210	*	3			exercice:2022
+p009-t210	*	4			exercice:2023
+p009-t210	*	5			exercice:2024
+p009-t210	*	6			exercice:2025
+p009-t210	0	*			administration:france-competences grandeur:depense unite:euro
+p009-t210	1	*			grandeur:beneficiaires unite:personne
+p009-t210	0	1	1187000000	1000000	
+p009-t210	0	2	2635000000	1000000	
+p009-t210	0	3	2086000000	1000000	
+p009-t210	0	4	1839000000	1000000	
+p009-t210	0	5	1898000000	1000000	
+p009-t210	0	6	1815000000	1000000	
+p009-t210	1	1	934486		
+p009-t210	1	2	1913271		
+p009-t210	1	3	1677114		
+p009-t210	1	4	1253406		
+p009-t210	1	5	1327462		
+p009-t210	1	6	1204643		
+p015-t137	*	*			edition:2026 grandeur:economie publication:rapport statut:prevision unite:euro
+p015-t137	*	1			portee:premiere-annee
+p015-t137	*	2			portee:annee-pleine
+p015-t137	0	*			dispositif:participation-forfaitaire-au-cpf
+p015-t137	1	*			dispositif:plafonnement-des-droits-au-cpf
+p015-t137	2	*			dispositif:plafonnement-des-droits-au-cpf-repertoire-specifique
+p015-t137	3	*			dispositif:plafonnement-des-droits-au-cpf-bilans-de-competences
+p015-t137	4	*			dispositif:ineligibilite-de-l-acre-au-cpf
+p015-t137	5	*			dispositif:restriction-des-permis-de-conduire-au-cpf
+p015-t137	0	1	191000000	1000000	
+p015-t137	0	2	177000000	1000000	
+p015-t137	1	1	342000000	1000000	
+p015-t137	1	2	410000000	1000000	
+p015-t137	2	1	292000000	1000000	
+p015-t137	2	2	350000000	1000000	
+p015-t137	3	1	50000000	1000000	
+p015-t137	3	2	60000000	1000000	
+p015-t137	4	1	60000000	1000000	
+p015-t137	4	2	60000000	1000000	
+p015-t137	5	1	252000000	1000000	
+p015-t137	5	2	302000000	1000000	
+p015-t137	6	2	949000000	1000000	dispositif:regulation-du-cpf
+p030-t137	*	*			dispositif:compte-personnel-de-formation grandeur:dossiers statut:realisation unite:nombre
+p030-t137	0	1	1180000	1000000	periode:2019-2020
+p030-t137	0	2	2350000	1000000	exercice:2021
+p030-t137	0	3	2090000	1000000	exercice:2022
+p030-t137	0	4	1450000	1000000	exercice:2023
+p030-t137	0	5	1490000	1000000	exercice:2024
+p030-t137	0	6	1340000	1000000	exercice:2025
+p031-t210	*	*			administration:france-competences grandeur:recette statut:realisation unite:euro
+p031-t210	*	1			exercice:2019
+p031-t210	*	2			exercice:2020
+p031-t210	*	3			exercice:2021
+p031-t210	*	4			exercice:2022
+p031-t210	*	5			exercice:2023
+p031-t210	*	6			exercice:2024
+p031-t210	*	7			exercice:2025
+p031-t210	0	*			impot:contribution-unique-a-la-formation-professionnelle-et-a-l-alternance
+p031-t210	1	*			impot:contribution-a-la-formation-professionnelle
+p031-t210	2	*			impot:taxe-d-apprentissage-part-principale
+p031-t210	3	*			impot:contribution-supplementaire-a-l-apprentissage
+p031-t210	4	*			impot:contribution-au-cpf-des-cdd
+p031-t210	0	1	4895000000	1000000	
+p031-t210	0	2	7707000000	1000000	
+p031-t210	0	3	8187000000	1000000	
+p031-t210	0	4	9497000000	1000000	
+p031-t210	0	5	10086000000	1000000	
+p031-t210	0	6	10405000000	1000000	
+p031-t210	0	7	10684000000	1000000	
+p031-t210	1	1	4895000000	1000000	
+p031-t210	1	2	4968000000	1000000	
+p031-t210	1	3	5182000000	1000000	
+p031-t210	1	4	6013000000	1000000	
+p031-t210	1	5	6392000000	1000000	
+p031-t210	1	6	6598000000	1000000	
+p031-t210	1	7	6759000000	1000000	
+p031-t210	2	2	2739000000	1000000	
+p031-t210	2	3	3005000000	1000000	
+p031-t210	2	4	3484000000	1000000	
+p031-t210	2	5	3694000000	1000000	
+p031-t210	2	6	3808000000	1000000	
+p031-t210	2	7	3925000000	1000000	
+p031-t210	3	1	208000000	1000000	
+p031-t210	3	2	185000000	1000000	
+p031-t210	3	3	194000000	1000000	
+p031-t210	3	5	191000000	1000000	
+p031-t210	3	6	169000000	1000000	
+p031-t210	3	7	150000000	1000000	
+p031-t210	4	1	231000000	1000000	
+p031-t210	4	2	176000000	1000000	
+p031-t210	4	3	212000000	1000000	
+p031-t210	4	4	296000000	1000000	
+p031-t210	4	5	299000000	1000000	
+p031-t210	4	6	300000000	1000000	
+p031-t210	4	7	304000000	1000000	
+p033-t150	*	*			dispositif:compte-personnel-de-formation statut:realisation
+p033-t150	*	1			exercice:2020
+p033-t150	*	2			exercice:2021
+p033-t150	*	3			exercice:2022
+p033-t150	*	4			exercice:2023
+p033-t150	*	5			exercice:2024
+p033-t150	*	6			exercice:2025
+p033-t150	0	*			administration:france-competences grandeur:depense unite:euro
+p033-t150	1	*			grandeur:beneficiaires unite:personne
+p033-t150	0	1	1187000000	1000000	
+p033-t150	0	2	2635000000	1000000	
+p033-t150	0	3	2086000000	1000000	
+p033-t150	0	4	1839000000	1000000	
+p033-t150	0	5	1898000000	1000000	
+p033-t150	0	6	1815000000	1000000	
+p033-t150	1	1	934486		
+p033-t150	1	2	1913271		
+p033-t150	1	3	1677114		
+p033-t150	1	4	1253406		
+p033-t150	1	5	1327462		
+p033-t150	1	6	1204643		
+p033-t616	*	*			administration:france-competences statut:realisation
+p033-t616	*	1			exercice:2022
+p033-t616	*	2			exercice:2023
+p033-t616	*	3			exercice:2024
+p033-t616	*	4			exercice:2025
+p033-t616	0	*			dispositif:compte-personnel-de-formation grandeur:depense unite:euro
+p033-t616	1	*			grandeur:depense unite:euro
+p033-t616	2	*			dispositif:compte-personnel-de-formation grandeur:part-de-la-depense unite:pourcentage
+p033-t616	0	1	2086000000	1000000	
+p033-t616	0	2	1839000000	1000000	
+p033-t616	0	3	1898000000	1000000	
+p033-t616	0	4	1969000000	1000000	
+p033-t616	1	1	15556000000	1000000	
+p033-t616	1	2	14667000000	1000000	
+p033-t616	1	3	13687000000	1000000	
+p033-t616	1	4	13757000000	1000000	
+p033-t616	2	1	13		
+p033-t616	2	2	13		
+p033-t616	2	3	14		
+p033-t616	2	4	14		
+p034-t647	*	*			administration:etat dispositif:subvention-a-france-competences grandeur:depense unite:euro
+p034-t647	0	0	0	1000000	exercice:2021 statut:realisation
+p034-t647	0	1	4000000000	1000000	exercice:2022 statut:realisation
+p034-t647	0	2	1596000000	1000000	exercice:2023 statut:realisation
+p034-t647	0	3	1350000000	1000000	exercice:2024 statut:realisation
+p034-t647	0	4	913000000	1000000	etape:lfi exercice:2025
+p034-t647	0	5	673000000	1000000	etape:plf exercice:2026
+p056-t135	*	*			dispositif:compte-personnel-de-formation exercice:2025 statut:realisation
+p056-t135	*	1			grandeur:dossiers unite:nombre
+p056-t135	*	2			grandeur:depense unite:euro
+p056-t135	*	3			grandeur:montant-moyen unite:euro
+p056-t135	*	4			grandeur:montant-horaire-moyen unite:euro
+p056-t135	0	*			formation:permis-b
+p056-t135	1	*			formation:bilans-de-competences
+p056-t135	2	*			formation:vae
+p056-t135	3	*			formation:permis-c
+p056-t135	4	*			formation:english-360
+p056-t135	5	*			formation:habilitation-transport-de-marchandises
+p056-t135	6	*			formation:toeic
+p056-t135	7	*			formation:habilitation-vtc
+p056-t135	8	*			formation:caces-489-categorie-3
+p056-t135	9	*			formation:permis-be
+p056-t135	10	*			formation:bureautique-excel
+p056-t135	11	*			formation:caces-489-categorie-5
+p056-t135	12	*			formation:cloe-anglais
+p056-t135	13	*			formation:ssiap-1
+p056-t135	14	*			formation:permis-ce
+p056-t135	15	*			formation:cap-esthetique-cosmetique-parfumerie
+p056-t135	16	*			formation:animaux-de-compagnie
+p056-t135	17	*			formation:caces-489-categorie-1b
+p056-t135	18	*			formation:francais-du-social-et-du-medico-social
+p056-t135	19	*			formation:lilate
+p056-t135	0	1	299777		
+p056-t135	0	2	331500000	1000000	
+p056-t135	0	3	1106		
+p056-t135	0	4	60.5		
+p056-t135	1	1	92257		
+p056-t135	1	2	190900000	1000000	
+p056-t135	1	3	2069		
+p056-t135	1	4	104.5		
+p056-t135	2	1	36299		
+p056-t135	2	2	61400000	1000000	
+p056-t135	2	3	1693		
+p056-t135	2	4	84.7		
+p056-t135	3	1	30071		
+p056-t135	3	2	66800000	1000000	
+p056-t135	3	3	2222		
+p056-t135	3	4	33.1		
+p056-t135	4	1	26455		
+p056-t135	4	2	66100000	1000000	
+p056-t135	4	3	2497		
+p056-t135	4	4	65.2		
+p056-t135	5	1	25684		
+p056-t135	5	2	29600000	1000000	
+p056-t135	5	3	1153		
+p056-t135	5	4	17.4		
+p056-t135	6	1	24186		
+p056-t135	6	2	53500000	1000000	
+p056-t135	6	3	2212		
+p056-t135	6	4	47.9		
+p056-t135	7	1	21722		
+p056-t135	7	2	30900000	1000000	
+p056-t135	7	3	1422		
+p056-t135	7	4	27.7		
+p056-t135	8	1	21473		
+p056-t135	8	2	16000000	1000000	
+p056-t135	8	3	747		
+p056-t135	8	4	32.3		
+p056-t135	9	1	18902		
+p056-t135	9	2	19100000	1000000	
+p056-t135	9	3	1008		
+p056-t135	9	4	56.9		
+p056-t135	10	1	15733		
+p056-t135	10	2	37600000	1000000	
+p056-t135	10	3	2387		
+p056-t135	10	4	93.8		
+p056-t135	11	1	15684		
+p056-t135	11	2	13900000	1000000	
+p056-t135	11	3	887		
+p056-t135	11	4	32.6		
+p056-t135	12	1	14157		
+p056-t135	12	2	33400000	1000000	
+p056-t135	12	3	2358		
+p056-t135	12	4	60.8		
+p056-t135	13	1	13722		
+p056-t135	13	2	12700000	1000000	
+p056-t135	13	3	928		
+p056-t135	13	4	16.3		
+p056-t135	14	1	12953		
+p056-t135	14	2	30000000	1000000	
+p056-t135	14	3	2317		
+p056-t135	14	4	29.8		
+p056-t135	15	1	12357		
+p056-t135	15	2	20600000	1000000	
+p056-t135	15	3	1663		
+p056-t135	15	4	12.3		
+p056-t135	16	1	12312		
+p056-t135	16	2	6300000	1000000	
+p056-t135	16	3	511		
+p056-t135	16	4	23.8		
+p056-t135	17	1	11054		
+p056-t135	17	2	8900000	1000000	
+p056-t135	17	3	802		
+p056-t135	17	4	33.5		
+p056-t135	18	1	10526		
+p056-t135	18	2	20900000	1000000	
+p056-t135	18	3	1990		
+p056-t135	18	4	66.9		
+p056-t135	19	1	9135		
+p056-t135	19	2	20100000	1000000	
+p056-t135	19	3	2203		
+p056-t135	19	4	74.1		
+p057-t217	*	*			dispositif:compte-personnel-de-formation exercice:2025 statut:realisation
+p057-t217	*	1			grandeur:dossiers unite:nombre
+p057-t217	*	2			grandeur:depense unite:euro
+p057-t217	*	3			grandeur:montant-moyen unite:euro
+p057-t217	*	4			grandeur:montant-horaire-moyen unite:euro
+p057-t217	0	*			formation:transports-manutention-magasinage
+p057-t217	1	*			formation:langues-vivantes
+p057-t217	2	*			formation:orientation-et-insertion
+p057-t217	3	*			formation:informatique
+p057-t217	4	*			formation:coiffure-esthetique
+p057-t217	5	*			formation:securite-police-surveillance
+p057-t217	6	*			formation:echanges-et-gestion
+p057-t217	7	*			formation:communication-et-information
+p057-t217	8	*			formation:enseignement-formation
+p057-t217	9	*			formation:genie-civil-construction-bois
+p057-t217	10	*			formation:comptabilite-gestion
+p057-t217	11	*			formation:ressources-humaines
+p057-t217	12	*			formation:secretariat-bureautique
+p057-t217	13	*			formation:commerce-vente
+p057-t217	14	*			formation:sante
+p057-t217	15	*			formation:productions-animales
+p057-t217	16	*			formation:finances-banque-assurances
+p057-t217	17	*			formation:agro-alimentaire-cuisine
+p057-t217	18	*			formation:travail-social
+p057-t217	19	*			formation:animation-sportive-culturelle-et-de-loisirs
+p057-t217	0	1	218561		
+p057-t217	0	2	299500000	1000000	
+p057-t217	0	3	1370		
+p057-t217	0	4	41.5		
+p057-t217	1	1	44354		
+p057-t217	1	2	89800000	1000000	
+p057-t217	1	3	2024		
+p057-t217	1	4	58.9		
+p057-t217	2	1	36493		
+p057-t217	2	2	72100000	1000000	
+p057-t217	2	3	1976		
+p057-t217	2	4	99.6		
+p057-t217	3	1	26636		
+p057-t217	3	2	59300000	1000000	
+p057-t217	3	3	2227		
+p057-t217	3	4	38.1		
+p057-t217	4	1	12848		
+p057-t217	4	2	21300000	1000000	
+p057-t217	4	3	1657		
+p057-t217	4	4	23.4		
+p057-t217	5	1	11534		
+p057-t217	5	2	15700000	1000000	
+p057-t217	5	3	1357		
+p057-t217	5	4	14.3		
+p057-t217	6	1	9204		
+p057-t217	6	2	17800000	1000000	
+p057-t217	6	3	1938		
+p057-t217	6	4	46.3		
+p057-t217	7	1	7946		
+p057-t217	7	2	18900000	1000000	
+p057-t217	7	3	2382		
+p057-t217	7	4	42.6		
+p057-t217	8	1	6622		
+p057-t217	8	2	15700000	1000000	
+p057-t217	8	3	2375		
+p057-t217	8	4	19.7		
+p057-t217	9	1	6024		
+p057-t217	9	2	9900000	1000000	
+p057-t217	9	3	1648		
+p057-t217	9	4	25.9		
+p057-t217	10	1	5962		
+p057-t217	10	2	12600000	1000000	
+p057-t217	10	3	2116		
+p057-t217	10	4	12.5		
+p057-t217	11	1	5276		
+p057-t217	11	2	17400000	1000000	
+p057-t217	11	3	3301		
+p057-t217	11	4	13.6		
+p057-t217	12	1	5024		
+p057-t217	12	2	13000000	1000000	
+p057-t217	12	3	2588		
+p057-t217	12	4	8.1		
+p057-t217	13	1	4805		
+p057-t217	13	2	10600000	1000000	
+p057-t217	13	3	2197		
+p057-t217	13	4	16.7		
+p057-t217	14	1	4696		
+p057-t217	14	2	9800000	1000000	
+p057-t217	14	3	2084		
+p057-t217	14	4	6.5		
+p057-t217	15	1	4640		
+p057-t217	15	2	3000000	1000000	
+p057-t217	15	3	647		
+p057-t217	15	4	17.9		
+p057-t217	16	1	3833		
+p057-t217	16	2	12700000	1000000	
+p057-t217	16	3	3302		
+p057-t217	16	4	25.5		
+p057-t217	17	1	3460		
+p057-t217	17	2	7600000	1000000	
+p057-t217	17	3	2190		
+p057-t217	17	4	7.8		
+p057-t217	18	1	3265		
+p057-t217	18	2	9100000	1000000	
+p057-t217	18	3	2796		
+p057-t217	18	4	7.6		
+p057-t217	19	1	3145		
+p057-t217	19	2	7400000	1000000	
+p057-t217	19	3	2341		
+p057-t217	19	4	8		
+p061-t296	*	*			dispositif:compte-personnel-de-formation statut:realisation unite:euro
+p061-t296	*	1			periode:2019-2020
+p061-t296	*	2			exercice:2021
+p061-t296	*	3			exercice:2022
+p061-t296	*	4			exercice:2023
+p061-t296	*	5			exercice:2024
+p061-t296	*	6			exercice:2025
+p061-t296	0	*			grandeur:cout-pedagogique
+p061-t296	1	*			grandeur:montant-moyen
+p061-t296	0	1	1377000000	1000000	
+p061-t296	0	2	3175000000	1000000	
+p061-t296	0	3	2998000000	1000000	
+p061-t296	0	4	2256000000	1000000	
+p061-t296	0	5	2361000000	1000000	
+p061-t296	0	6	2379000000	1000000	
+p061-t296	1	1	1215		
+p061-t296	1	2	1350		
+p061-t296	1	3	1438		
+p061-t296	1	4	1559		
+p061-t296	1	5	1587		
+p061-t296	1	6	1777		
+p062-t144	*	*			dispositif:compte-personnel-de-formation exercice:2023 statut:realisation unite:euro
+p062-t144	*	1			formation:rncp
+p062-t144	*	2			formation:repertoire-specifique
+p062-t144	*	3			formation:non-certifiantes
+p062-t144	0	*			grandeur:montant-moyen
+p062-t144	1	*			grandeur:montant-horaire-moyen
+p062-t144	0	1	2208		
+p062-t144	0	2	1549		
+p062-t144	0	3	1229		
+p062-t144	1	1	11		
+p062-t144	1	2	46		
+p062-t144	1	3	55		
+p064-t131	*	*			dispositif:compte-personnel-de-formation statut:realisation
+p064-t131	*	1			exercice:2020 grandeur:cout-pedagogique unite:euro
+p064-t131	*	2			exercice:2020 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	3			exercice:2021 grandeur:cout-pedagogique unite:euro
+p064-t131	*	4			exercice:2021 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	5			exercice:2022 grandeur:cout-pedagogique unite:euro
+p064-t131	*	6			exercice:2022 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	7			exercice:2023 grandeur:cout-pedagogique unite:euro
+p064-t131	*	8			exercice:2023 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	9			exercice:2024 grandeur:cout-pedagogique unite:euro
+p064-t131	*	10			exercice:2024 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	*	11			exercice:2025 grandeur:cout-pedagogique unite:euro
+p064-t131	*	12			exercice:2025 grandeur:part-de-la-depense unite:pourcentage
+p064-t131	0	*			formation:repertoire-specifique
+p064-t131	1	*			formation:rncp
+p064-t131	2	*			formation:autres-actions
+p064-t131	0	1	573000000	1000000	
+p064-t131	0	2	41.6		
+p064-t131	0	3	1256000000	1000000	
+p064-t131	0	4	39.6		
+p064-t131	0	5	1438000000	1000000	
+p064-t131	0	6	48		
+p064-t131	0	7	950000000	1000000	
+p064-t131	0	8	42.1		
+p064-t131	0	9	891000000	1000000	
+p064-t131	0	10	37.7		
+p064-t131	0	11	1035000000	1000000	
+p064-t131	0	12	43.5		
+p064-t131	1	1	290000000	1000000	
+p064-t131	1	2	21.1		
+p064-t131	1	3	521000000	1000000	
+p064-t131	1	4	16.4		
+p064-t131	1	5	506000000	1000000	
+p064-t131	1	6	16.9		
+p064-t131	1	7	633000000	1000000	
+p064-t131	1	8	28.1		
+p064-t131	1	9	576000000	1000000	
+p064-t131	1	10	24.4		
+p064-t131	1	11	611000000	1000000	
+p064-t131	1	12	25.7		
+p064-t131	2	1	514000000	1000000	
+p064-t131	2	2	37.3		
+p064-t131	2	3	1398000000	1000000	
+p064-t131	2	4	44		
+p064-t131	2	5	1053000000	1000000	
+p064-t131	2	6	35.1		
+p064-t131	2	7	674000000	1000000	
+p064-t131	2	8	29.9		
+p064-t131	2	9	894000000	1000000	
+p064-t131	2	10	37.9		
+p064-t131	2	11	732000000	1000000	
+p064-t131	2	12	30.8		
+p064-t131	3	1	1377000000	1000000	
+p064-t131	3	3	3175000000	1000000	
+p064-t131	3	5	2998000000	1000000	
+p064-t131	3	7	2257000000	1000000	
+p064-t131	3	9	2361000000	1000000	
+p064-t131	3	11	2379000000	1000000	
+p066-t517	*	*			dispositif:compte-personnel-de-formation grandeur:taux-de-recours statut:realisation unite:pourcentage
+p066-t517	0	1	5.2		exercice:2021
+p066-t517	0	2	4.5		exercice:2022
+p066-t517	0	3	3.1		exercice:2023
+p066-t517	0	4	3.3		exercice:2024
+p066-t517	0	5	2.9		exercice:2025
+p074-t186	*	*			edition:2026 grandeur:economie publication:rapport statut:prevision unite:euro
+p074-t186	*	1			portee:premiere-annee
+p074-t186	*	2			portee:annee-pleine
+p074-t186	0	*			dispositif:participation-forfaitaire-au-cpf
+p074-t186	1	*			dispositif:plafonnement-des-droits-au-cpf
+p074-t186	2	*			dispositif:plafonnement-des-droits-au-cpf-repertoire-specifique
+p074-t186	4	*			dispositif:plafonnement-des-droits-au-cpf-bilans-de-competences
+p074-t186	5	*			dispositif:ineligibilite-de-l-acre-au-cpf
+p074-t186	6	*			dispositif:restriction-des-permis-de-conduire-au-cpf
+p074-t186	0	1	191000000	1000000	
+p074-t186	0	2	177000000	1000000	
+p074-t186	1	1	342000000	1000000	
+p074-t186	1	2	410000000	1000000	
+p074-t186	2	1	292000000	1000000	
+p074-t186	2	2	350000000	1000000	
+p074-t186	4	1	50000000	1000000	
+p074-t186	4	2	60000000	1000000	
+p074-t186	5	1	60000000	1000000	
+p074-t186	5	2	60000000	1000000	
+p074-t186	6	1	252000000	1000000	
+p074-t186	6	2	302000000	1000000	
+p074-t186	7	2	949000000	1000000	dispositif:regulation-du-cpf

@@ -1,0 +1,17 @@
+cle: financeur
+sens: celui qui finance la dépense de santé
+absent: tous les financeurs
+valeurs:
+  securite-sociale:
+    nom: Sécurité sociale
+    # y compris la complémentaire santé solidaire, comme dans les comptes de la santé
+  securite-sociale-hors-c2s:
+    nom: Sécurité sociale hors complémentaire santé solidaire
+  complementaire-sante-solidaire:
+    nom: Complémentaire santé solidaire
+  administrations-publiques:
+    nom: Administrations publiques centrales et locales
+  organismes-complementaires:
+    nom: Organismes complémentaires
+  menages:
+    nom: Ménages

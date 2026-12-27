@@ -4423,7 +4423,7 @@ La consommation de soins et prothèses dentaires représente, en 2025, 16,4 mill
 <!-- tableau id=p108-t345 pages=108 -->
 Tableau 1  Consommation de soins et prothèses dentaires
 
-| 2015 | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution Évolution 2015-2025 2024 (en %) (en %) | Évolution Évolution 2015-2025 2024 (en %) (en %) | Part (en %) |
+|  | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Évolution 2015-2024 (en %) | Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins et prothèses dentaires (en millions d'euros) | 12 081 | 14 386 | 14 811 | 15 464 | 15 961 | 16 365 | \+2,5 | \+3,1 | 100,0 |
 | Honoraires | 11 712 | 13 959 | 14 300 | 14 948 | 15 374 | 15 819 | \+2,9 | \+3,1 | 96,7 |
@@ -4497,7 +4497,7 @@ librement. Les chirurgiens-dentistes n’ont pas l’autorisation de pratiquer d
 <!-- tableau id=p110-t091 pages=110 -->
 Tableau 2  Répartition des honoraires de soins et prothèses dentaires
 
-| 2021 | 2021 | 2022 | 2023 | 2024 | Évolution 2025 2025 (en %) | Évolution 2025 2025 (en %) | Part (en %) |
+|  | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Honoraires (en millions d'euros) | 13 959 | 14 300 | 14 948 | 15 374 | 15 819 | \+2,9 | 100,0 |
 | Soins conservateurs, radiologie et soins non remboursables | 4 579 | 4 758 | 5 058 | 5 289 | 5 592 | \+5,7 | 35,4 |
@@ -4690,7 +4690,7 @@ Les organismes complémentaires constituent le pre-mier financeur des soins et p
 <!-- tableau id=p113-t512 pages=113 -->
 Tableau 4  Financement des soins et prothèses dentaires en 2025
 
-| Ensemble › Dépenses (en millions d’euros) | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | Soins conservateurs, radiologie et non remboursables › Dépenses (en millions d’euros) | Soins conservateurs, radiologie et non remboursables › Part (en %) | Prothèses dentaires › Dépenses (en millions d’euros) | Prothèses dentaires › Part (en %) |
+|  | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | Soins conservateurs, radiologie et non remboursables › Dépenses (en millions d’euros) | Soins conservateurs, radiologie et non remboursables › Part (en %) | Prothèses dentaires › Dépenses (en millions d’euros) | Prothèses dentaires › Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 6 456 | 39,5 | 4 403 | 52,3 | 2 053 | 25,9 |
 | Administrations publiques centrales et locales | 37 | 0,2 | 34 | 0,4 | 3 | 0,0 |
@@ -4710,7 +4710,7 @@ Note > Les soins non remboursables correspondent à l’orthodontie commencée a
 <!-- tableau id=p114-t104 pages=114 -->
 Tableau 5  Financement de la consommation de prothèses dentaires en 2025 selon le type de tarification
 
-| Prothèses 100 % santé › Dépenses (en millions d’euros) | Prothèses 100 % santé › Dépenses (en millions d’euros) | Prothèses 100 % santé › Part (en %) | Prothèses tarifs maîtrisés › Dépenses (en millions d’euros) | Prothèses tarifs maîtrisés › Part (en %) | Prothèses tarifs libres › Dépenses (en millions d’euros) | Prothèses tarifs libres › Part (en %) |
+|  | Prothèses 100 % santé › Dépenses (en millions d’euros) | Prothèses 100 % santé › Part (en %) | Prothèses tarifs maîtrisés › Dépenses (en millions d’euros) | Prothèses tarifs maîtrisés › Part (en %) | Prothèses tarifs libres › Dépenses (en millions d’euros) | Prothèses tarifs libres › Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 1 392 | 36,6 | 419 | 20,3 | 242 | 11,7 |
 | dont Complémentaire santé solidaire | 759 | 20,0 |  |  |  |  |
@@ -6507,7 +6507,7 @@ Les verres représentent 64 % de la dépense d’optique médicale en 2025, les 
 <!-- tableau id=p154-t096 pages=154 -->
 Tableau 1  Consommation d’optique médicale
 
-| 2015 | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Évolution moyenne 2015-2024 (en %) | Structure 2025 (en %) |
+|  | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Évolution moyenne 2015-2024 (en %) | Structure 2025 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Optique médicale (en millions d'euros) | 6 598 | 7 568 | 7 590 | 8 021 | 8 255 | 8 331 | \+0,9 | \+2,5 | 100,0 |
 | 100% santé (panier A) | nc | 356 | 383 | 427 | 458 | 482 | \+5,3 |  | 5,8 |
@@ -6576,7 +6576,7 @@ Champ > France entière. Source > Adeli ; calculs Drees.
 <!-- tableau id=p155-t211 pages=155 -->
 Tableau 3  Financement de la consommation d’optique médicale par panier en 2025
 
-| Ensemble › Dépenses (en millions d’euros) | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | 100% santé (panier A) › Dépenses (en millions d’euros) | 100% santé (panier A) › Part (en %) | Autres › Dépenses (en millions d’euros) | Autres › Part (en %) | Lentilles correctrices › Dépenses (en millions d’euros) | Lentilles correctrices › Part (en %) |
+|  | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | 100% santé (panier A) › Dépenses (en millions d’euros) | 100% santé (panier A) › Part (en %) | Autres › Dépenses (en millions d’euros) | Autres › Part (en %) | Lentilles correctrices › Dépenses (en millions d’euros) | Lentilles correctrices › Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 367 | 4,4 | 310 | 64,3 | 52 | 0,7 | 5 | 0,6 |
 | dont Complémentaire santé solidaire |  |  | 216 | 44,8 |  |  |  |  |
@@ -6719,7 +6719,7 @@ En 2024, 4 900 audioprothésistes exercent en France (tableau 2). La majorité e
 <!-- tableau id=p158-t084 pages=158 -->
 En millions d’euros
 
-| 2015 | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Évolution 2015-2024 (en %) | Part (en %) |
+|  | 2015 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025 (en %) | Évolution 2015-2024 (en %) | Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audioprothèses | 951 | 2 021 | 1 975 | 1 953 | 1 950 | 2 103 | \+7,9 | \+8,3 | 100 |
 | Audioprothèses 100 % santé (classe I) | nc | 529 | 511 | 478 | 427 | 496 | \+16,2 |  | 23,6 |
@@ -6790,7 +6790,7 @@ En 2025, le financement des audioprothèses est assuré principalement par les o
 <!-- tableau id=p159-t363 pages=159 -->
 Tableau 3  Financement de la consommation d’audioprothèses par panier en 2025
 
-| Ensemble › Dépenses (en millions d’euros) | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | Audioprothèses 100% santé (classe I) › Dépenses (en millions d’euros) | Audioprothèses 100% santé (classe I) › Part (en %) | Autres audioprothèses › Dépenses (en millions d’euros) | Autres audioprothèses › Part (en %) |
+|  | Ensemble › Dépenses (en millions d’euros) | Ensemble › Part (en %) | Audioprothèses 100% santé (classe I) › Dépenses (en millions d’euros) | Audioprothèses 100% santé (classe I) › Part (en %) | Autres audioprothèses › Dépenses (en millions d’euros) | Autres audioprothèses › Part (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 497 | 23,6 | 166 | 33,4 | 332 | 20,6 |
 | Dont Complémentaire santé solidaire |  |  | 38 | 7,6 |  |  |

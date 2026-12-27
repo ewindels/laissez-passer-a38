@@ -1,0 +1,6 @@
+cle: periode
+sens: les années que couvre une valeur donnée sur plusieurs années
+absent: la valeur est celle d'une année (clé exercice)
+# Remplace exercice : un cumul, une moyenne ou une évolution de la première à la dernière année.
+ouvert: true
+forme: \d{4}-\d{4}

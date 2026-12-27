@@ -1,0 +1,76 @@
+cle: soin
+sens: le poste de soins ou de biens médicaux auquel se rapporte la valeur
+absent: tous les soins
+valeurs:
+  soins-et-protheses-dentaires:
+    nom: Soins et prothèses dentaires
+  protheses-dentaires:
+    nom: Prothèses dentaires
+  soins-dentaires-hors-protheses:
+    nom: Soins dentaires hors prothèses
+  honoraires-dentaires:
+    nom: Honoraires dentaires
+  honoraires-des-chirurgiens-dentistes:
+    nom: Honoraires des chirurgiens-dentistes
+  honoraires-des-orthodontistes:
+    nom: Honoraires des orthodontistes
+  honoraires-des-medecins-specialistes-des-soins-dentaires:
+    nom: Honoraires des médecins spécialistes des soins dentaires
+  contrats-des-soins-dentaires:
+    nom: Contrats des soins dentaires
+  prise-en-charge-des-cotisations-des-soins-dentaires:
+    nom: Prise en charge des cotisations des soins dentaires
+  prevention-dentaire:
+    nom: Prévention dentaire
+  soins-conservateurs-radiologie-et-non-remboursables:
+    nom: Soins conservateurs, radiologie et soins non remboursables
+  orthodontie-remboursable:
+    nom: Orthodontie remboursable
+  optique-medicale:
+    nom: Optique médicale
+  verres:
+    nom: Verres
+  montures:
+    nom: Montures
+  lentilles-correctrices:
+    nom: Lentilles correctrices
+  equipements-d-optique:
+    nom: Équipements d'optique
+    # qui comportent au moins des verres ou une monture du panier
+  equipements-d-optique-complets:
+    nom: Équipements d'optique complets
+    # verres et monture du même panier
+  audioprotheses:
+    nom: Audioprothèses
+  postes-du-100-pour-cent-sante:
+    nom: Postes du 100 % santé
+    # prothèses dentaires, optique et audioprothèses, tous paniers
+  autres-postes-de-soins:
+    nom: Autres postes de soins
+    # tout sauf les trois postes du 100 % santé
+  medicaments:
+    nom: Médicaments
+  consultations-medicales:
+    nom: Consultations médicales
+  actes-d-auxiliaires-medicaux:
+    nom: Actes d'auxiliaires médicaux
+  transports-sanitaires:
+    nom: Transports sanitaires
+  analyses-biologiques:
+    nom: Analyses biologiques
+  soins-soumis-aux-franchises:
+    nom: Soins soumis aux franchises et participations forfaitaires
+  soins-exemptes-de-franchises:
+    nom: Soins exemptés de franchises et participations forfaitaires
+  sejours-a-l-hopital:
+    nom: Séjours à l'hôpital
+  medico-social:
+    nom: Médico-social
+  dispositifs-medicaux:
+    nom: Dispositifs médicaux
+  dentistes:
+    nom: Dentistes
+  sages-femmes:
+    nom: Actes et consultations des sages-femmes
+  pharmaciens-d-officine:
+    nom: Actes des pharmaciens d'officine

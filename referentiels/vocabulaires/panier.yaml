@@ -1,0 +1,13 @@
+cle: panier
+sens: le panier de la réforme du 100 % santé
+absent: tous les paniers
+valeurs:
+  100-pour-cent-sante:
+    nom: "100 % santé"
+    # sans reste à charge : panier A en optique, classe I en audioprothèse
+  tarifs-maitrises:
+    nom: Tarifs maîtrisés
+    # prothèses dentaires seulement
+  tarifs-libres:
+    nom: Tarifs libres
+    # en optique et en audioprothèse, tout ce qui n'est pas 100 % santé

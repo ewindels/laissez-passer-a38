@@ -6,3 +6,34 @@ valeurs:
     nom: France métropolitaine
   france-continentale:
     nom: France continentale (métropole sans la Corse)
+  allemagne:
+    nom: Allemagne
+  danemark:
+    nom: Danemark
+  espagne:
+    nom: Espagne
+  finlande:
+    nom: Finlande
+  hongrie:
+    nom: Hongrie
+  italie:
+    nom: Italie
+  pays-bas:
+    nom: Pays-Bas
+  republique-tcheque:
+    nom: République tchèque
+  etats-unis:
+    nom: États-Unis
+  japon:
+    nom: Japon
+  quintile-1-d-accessibilite-aux-medecins:
+    nom: Quintile 1 d'accessibilité aux médecins
+    # territoires de vie-santé classés par accessibilité potentielle localisée, du moins doté au mieux doté
+  quintile-2-d-accessibilite-aux-medecins:
+    nom: Quintile 2 d'accessibilité aux médecins
+  quintile-3-d-accessibilite-aux-medecins:
+    nom: Quintile 3 d'accessibilité aux médecins
+  quintile-4-d-accessibilite-aux-medecins:
+    nom: Quintile 4 d'accessibilité aux médecins
+  quintile-5-d-accessibilite-aux-medecins:
+    nom: Quintile 5 d'accessibilité aux médecins
