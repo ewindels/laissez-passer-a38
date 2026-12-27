@@ -462,7 +462,7 @@ Au total, les aides fiscales dont ont bénéficié en 2023 les médecins, au tit
 <!-- tableau id=p024-t298 pages=24 -->
 Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones « économiques » et montants accordés en 2023 (France entière)
 
-|  | Montant (M€) | Aides fiscales Nombre de médecins bénéficiaires |
+|  | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
 | --- | --- | --- |
 | Zones ruralité revitalisation (ex – ZRR) | 43,4 | 2 168 |
 | Zones franches urbaines | 32,8 | 2 900 |
@@ -606,9 +606,9 @@ Tableau n° 5 : part des médecins non généralistes dans le montant des aides 
 |  | Part des non généralistes dans le montant des aides | Part des non généralistes dans l’effectif de médecins bénéficiaires |
 | --- | --- | --- |
 | Aides directes de la Cnam | 24,0 % | 22,4 % |
-| › Aides fiscales sur la PDSA | 1,7 % | 1,6 % |
-| ›› Aides fiscales en ZRR | 19,8 % | 14,9 % |
-| › Aides fiscales en ZFU | 48,0 % | 47,0% |
+| Aides fiscales sur la PDSA | 1,7 % | 1,6 % |
+| Aides fiscales en ZRR | 19,8 % | 14,9 % |
+| Aides fiscales en ZFU | 48,0 % | 47,0% |
 <!-- /tableau -->
 
 <!-- p. 30 -->

@@ -928,14 +928,14 @@ Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en mil
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | Tous | 444 | 447 | 448 | 773 |
-| Personnes âgées de vingt ans et moins | 17 | 14 | 13 | 14 |
-| Personnes âgées de plus de 20 ans | 428 | 434 | 436 | 760 |
+| › Personnes âgées de vingt ans et moins | 17 | 14 | 13 | 14 |
+| › Personnes âgées de plus de 20 ans | 428 | 434 | 436 | 760 |
 | Personnes bénéficiaires de la CSS | 14 | 14 | 23 | 48 |
-| Personnes âgées de vingt ans et moins | 2 | 2 | 2 | 2 |
-| Personnes âgées de plus de 20 ans | 12 | 13 | 22 | 46 |
+| › Personnes âgées de vingt ans et moins | 2 | 2 | 2 | 2 |
+| › Personnes âgées de plus de 20 ans | 12 | 13 | 22 | 46 |
 | Personnes non bénéficiaires de la CSS | 431 | 432 | 425 | 725 |
-| Personnes âgées de vingt ans et moins | 15 | 12 | 11 | 12 |
-| Personnes âgées de plus de 20 ans | 416 | 421 | 414 | 714 |
+| › Personnes âgées de vingt ans et moins | 15 | 12 | 11 | 12 |
+| › Personnes âgées de plus de 20 ans | 416 | 421 | 414 | 714 |
 <!-- /tableau -->
 
 Source : SNDS.
@@ -1481,9 +1481,9 @@ Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panie
 |  | Panier « 100 % santé » › Dentaire | Panier « 100 % santé » › Audio. | Panier « 100 % santé » › Optique | Panier à tarif libre › Dentaire | Panier à tarif libre › Audio. | Panier à tarif libre › Optique | Tous paniers confondus › Dentaire | Tous paniers confondus › Audio. | Tous paniers confondus › Optique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité sociale | 21,2 % | 37 % | 19,8 % | 13,5 % | 16,6 % | 0,4 % | 18 % | 17,8 % | 1,3 % |
-| › Fonds CSS | 8,2 % | 12,5 % | 24,5 % | 0,4 % | 0,2 % | 0,5 % | 5,2 % | 0,9 % | 1,6 % |
-| ›› Complémentaires | 51,7 % | 35,6 % | 55,7 % | 65,7 % | 22,4 % | 70,3 % | 51,6 % | 23,2 % | 69,7 % |
-| › Ménages | 18,9 % | 14,9 % | 0,0 % | 20,5 % | 60,8 % | 28,8 % | 25,2 % | 58,1 % | 27,4 % |
+| Fonds CSS | 8,2 % | 12,5 % | 24,5 % | 0,4 % | 0,2 % | 0,5 % | 5,2 % | 0,9 % | 1,6 % |
+| Complémentaires | 51,7 % | 35,6 % | 55,7 % | 65,7 % | 22,4 % | 70,3 % | 51,6 % | 23,2 % | 69,7 % |
+| Ménages | 18,9 % | 14,9 % | 0,0 % | 20,5 % | 60,8 % | 28,8 % | 25,2 % | 58,1 % | 27,4 % |
 <!-- /tableau -->
 
 Source : Drees - les comptes de la santé 2020 NB : pour le dentaire, il existe également un panier à prix modérés dont la répartition est la suivante : 18,4 % pour la sécurité sociale, 6 % pour le Fonds CSS, 36,3 % pour les complémentaires santé et 39,3 % pour les ménages. Les données datent de 2020, la réforme du 100 % santé n'était pas encore totalement mise en œuvre, ce qui explique pourquoi il demeure un reste à charge pour les ménages sur le panier 100 % santé.
