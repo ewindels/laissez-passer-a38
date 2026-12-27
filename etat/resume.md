@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-61286 anomalies dans 3119 documents.
+61230 anomalies dans 3119 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -23,9 +23,9 @@
 | `hors-vocabulaire` | 60 | 9 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1166 | 549 |
-| `montant-illisible` | 739 | 207 |
+| `montant-illisible` | 691 | 200 |
 | `nombres-isoles` | 9328 | 1382 |
-| `plusieurs-montants` | 4988 | 1194 |
+| `plusieurs-montants` | 4980 | 1194 |
 | `rangee-coupee` | 988 | 512 |
 | `somme-des-actions` | 1 | 1 |
 | `sous-code-sans-niveau` | 191 | 61 |
