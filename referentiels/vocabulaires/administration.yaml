@@ -29,3 +29,4 @@ valeurs:
     nom: Audiovisuel public
     motifs:
     - \baudiovisuel public\b
+    - \bcompensation cap\b
