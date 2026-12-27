@@ -4,12 +4,12 @@
 
 ## Points
 
-- 60192 points dans 95 documents ; 47394 valeurs distinctes, dont 9853 imprimées plus d'une fois.
+- 89662 points dans 141 documents ; 70535 valeurs distinctes, dont 14650 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-60482 anomalies dans 3119 documents.
+60485 anomalies dans 3119 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -19,7 +19,7 @@
 | `contradiction` | 5 | 3 |
 | `donnee-en-tete` | 208 | 35 |
 | `en-tete-repete` | 26037 | 2371 |
-| `hors-vocabulaire` | 3 | 2 |
+| `hors-vocabulaire` | 6 | 3 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1166 | 549 |
 | `nombres-isoles` | 9328 | 1382 |
@@ -32,4 +32,4 @@
 | `titre-courant-en-texte` | 227 | 227 |
 | `titre-numero` | 638 | 10 |
 
-Clés des tags hors vocabulaire : `composante` (3)
+Clés des tags hors vocabulaire : `composante` (6)
