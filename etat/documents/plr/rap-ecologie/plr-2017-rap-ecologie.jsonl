@@ -18,11 +18,7 @@
 {"controle": "contradiction", "tableaux": ["plf-2018-pap-ecologie#p428-t255", "plr-2017-rap-ecologie#p453-t255", "plr-2017-rap-ecologie#p465-t224", "plr-2018-rap-ecologie#p446-t255"]}
 {"controle": "contradiction", "tableaux": ["plf-2018-pap-ecologie#p429-t221", "plr-2017-rap-ecologie#p455-t256", "plr-2017-rap-ecologie#p465-t224", "plr-2018-rap-ecologie#p448-t256"]}
 {"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p015-t243", "plr-2016-rap-ecologie#p293-t255", "plr-2016-rap-ecologie#p298-t224", "plr-2017-rap-ecologie#p015-t243", "plr-2017-rap-ecologie#p260-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p015-t243", "plr-2016-rap-ecologie#p293-t255", "plr-2016-rap-ecologie#p298-t224", "plr-2017-rap-ecologie#p260-t255"]}
 {"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p015-t243", "plr-2016-rap-ecologie#p293-t482", "plr-2016-rap-ecologie#p298-t224", "plr-2017-rap-ecologie#p015-t243", "plr-2017-rap-ecologie#p260-t490"]}
-{"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p015-t243", "plr-2016-rap-ecologie#p293-t482", "plr-2016-rap-ecologie#p298-t224", "plr-2017-rap-ecologie#p260-t490"]}
-{"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p293-t255", "plr-2017-rap-ecologie#p260-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2016-rap-ecologie#p293-t482", "plr-2017-rap-ecologie#p260-t490"]}
 {"controle": "contradiction", "tableaux": ["plr-2017-rap-ecologie#p015-t243", "plr-2017-rap-ecologie#p121-t255", "plr-2017-rap-ecologie#p128-t224", "plr-2018-rap-ecologie#p016-t243", "plr-2018-rap-ecologie#p112-t255"]}
 {"controle": "contradiction", "tableaux": ["plr-2017-rap-ecologie#p015-t243", "plr-2017-rap-ecologie#p121-t541", "plr-2017-rap-ecologie#p128-t224", "plr-2018-rap-ecologie#p016-t243", "plr-2018-rap-ecologie#p112-t514"]}
 {"controle": "contradiction", "tableaux": ["plr-2017-rap-ecologie#p015-t243", "plr-2017-rap-ecologie#p259-t255", "plr-2017-rap-ecologie#p264-t224", "plr-2018-rap-ecologie#p016-t243", "plr-2018-rap-ecologie#p247-t255"]}
@@ -76,5 +72,3 @@
 {"controle": "en-tete-repete", "tableau": "p524-t516"}
 {"controle": "en-tete-repete", "tableau": "p525-t130"}
 {"controle": "plusieurs-montants", "tableau": "p086-t414"}
-{"controle": "somme-des-actions", "tableau": "p260-t255"}
-{"controle": "somme-des-actions", "tableau": "p260-t490"}
