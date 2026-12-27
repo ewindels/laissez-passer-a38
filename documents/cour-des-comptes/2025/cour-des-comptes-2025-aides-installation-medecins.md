@@ -14,7 +14,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 93
+    tableau: p093-t217
+    imprime: "Coûts en 2013"
+    correct: "Coûts en 2023"
+    motif: "année fausse : le titre du tableau et les montants (CDE, exonérations) sont ceux de 2023"
 ---
 
 <!-- p. 1 -->
