@@ -4,12 +4,12 @@
 
 ## Points
 
-- 444388 points dans 749 documents ; 330407 valeurs distinctes, dont 83697 imprimées plus d'une fois.
+- 446061 points dans 749 documents ; 331696 valeurs distinctes, dont 83801 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-61055 anomalies dans 3120 documents.
+61015 anomalies dans 3118 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -22,12 +22,12 @@
 | `en-tete-repete` | 26030 | 2366 |
 | `hors-vocabulaire` | 91 | 19 |
 | `masse-salariale-en-texte` | 43 | 23 |
-| `montant-en-double` | 1164 | 549 |
+| `montant-en-double` | 1162 | 548 |
 | `montant-illisible` | 691 | 200 |
 | `nombres-isoles` | 9068 | 1315 |
-| `plusieurs-montants` | 4975 | 1192 |
+| `plusieurs-montants` | 4936 | 1190 |
 | `rangee-coupee` | 988 | 511 |
-| `somme-des-actions` | 3 | 2 |
+| `somme-des-actions` | 4 | 3 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-en-grille` | 11 | 10 |
 | `tableau-une-colonne` | 106 | 73 |
