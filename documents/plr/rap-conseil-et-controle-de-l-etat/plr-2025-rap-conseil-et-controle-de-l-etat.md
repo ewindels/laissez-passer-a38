@@ -1063,27 +1063,32 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p032-t254 pages=32 -->
+<!-- tableau id=p032-t254 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Fonction juridictionnelle : Conseil d'État › 02 – Fonction juridictionnelle : Cours administratives d'appel | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 35 850 339 34 297 181 990 › 66 640 510 60 517 836 1 526 | Autorisations d'engagement › Autres titres * › 35 850 339 34 297 181 990 › 66 640 510 60 517 836 1 526 | Autorisations d'engagement › Total y.c. FdC et AdP › 35 873 206 34 298 171 › 66 640 510 60 519 363 | Crédits de paiement › Titre 2 * Dépenses de personnel › 35 850 339 34 297 181 990 › 66 640 510 60 517 836 1 526 | Crédits de paiement › Autres titres * › 35 850 339 34 297 181 990 › 66 640 510 60 517 836 1 526 | Crédits de paiement › Total y.c. FdC et AdP › 35 873 206 34 298 171 › 66 640 510 60 519 363 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Fonction juridictionnelle : Tribunaux administratifs | 214 678 270 |  | 214 678 270 | 214 678 270 |  | 214 678 270 |
-| + | 212 282 620 |  | 212 282 620 | 212 282 620 |  | 212 282 620 |
-| 04 – Fonction consultative | 18 008 168 |  | 18 008 168 | 18 008 168 |  | 18 008 168 |
-| + | 17 709 721 |  | 17 709 721 | 17 709 721 |  | 17 709 721 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et | 9 071 404 |  | 9 071 404 | 9 071 404 |  | 9 071 404 |
-| + | 11 058 488 |  | 11 058 488 | 11 058 488 |  | 11 058 488 |
-| des collectivités |  |  |  |  |  |  |
-| 06 – Soutien | 51 535 956 54 233 359 48 920 645 56 658 405 |  | 105 946 448 105 579 050 | 51 535 956 141 973 370 48 920 645 130 705 640 |  | 193 686 459 179 626 285 |
-| 07 – Cour nationale du droit d'asile | 51 994 748 44 768 165 150 |  | 51 994 748 44 768 315 | 51 994 748 44 768 165 150 |  | 51 994 748 44 768 315 |
-| 08 – Tribunal du stationnement payant | 9 226 516 |  | 9 226 516 | 9 226 516 |  | 9 226 516 |
-| + | 10 347 219 |  | 10 347 219 | 10 347 219 |  | 10 347 219 |
-| Total des crédits prévus en LFI * | 457 005 911 54 233 359 |  | 511 239 270 | 457 005 911 141 973 370 |  | 598 979 281 |
-| Ouvertures / annulations y.c. FdC et AdP | \+22 867 +23 789 447 |  | \+23 812 314 | \+22 867 -9 359 658 |  | -9 336 791 |
-| Total des crédits ouverts | 457 028 778 78 022 806 |  | 535 051 584 | 457 028 778 132 613 712 |  | 589 642 490 |
-| Total des crédits consommés | 439 901 876 56 661 071 |  | 496 562 947 | 439 901 876 130 708 306 |  | 570 610 183 |
-| Crédits ouverts - crédits consommés | \+17 126 902 +21 361 735 |  | \+38 488 636 | \+17 126 902 +1 905 405 |  | \+19 032 307 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonction juridictionnelle : Conseil d'État | Prévision LFI | 35 850 339 |  | 35 873 206 | 35 850 339 |  | 35 873 206 |
+| + | Consommation | 34 297 181 | 990 | 34 298 171 | 34 297 181 | 990 | 34 298 171 |
+| 02 – Fonction juridictionnelle : Cours administratives d'appel | Prévision LFI | 66 640 510 |  | 66 640 510 | 66 640 510 |  | 66 640 510 |
+| + | Consommation | 60 517 836 | 1 526 | 60 519 363 | 60 517 836 | 1 526 | 60 519 363 |
+| 03 – Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI | 214 678 270 |  | 214 678 270 | 214 678 270 |  | 214 678 270 |
+| + | Consommation | 212 282 620 |  | 212 282 620 | 212 282 620 |  | 212 282 620 |
+| 04 – Fonction consultative | Prévision LFI | 18 008 168 |  | 18 008 168 | 18 008 168 |  | 18 008 168 |
+| + | Consommation | 17 709 721 |  | 17 709 721 | 17 709 721 |  | 17 709 721 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 9 071 404 |  | 9 071 404 | 9 071 404 |  | 9 071 404 |
+| + | Consommation | 11 058 488 |  | 11 058 488 | 11 058 488 |  | 11 058 488 |
+| 06 – Soutien | Prévision LFI | 51 535 956 | 54 233 359 | 105 946 448 | 51 535 956 | 141 973 370 | 193 686 459 |
+| + | Consommation | 48 920 645 | 56 658 405 | 105 579 050 | 48 920 645 | 130 705 640 | 179 626 285 |
+| 07 – Cour nationale du droit d'asile | Prévision LFI | 51 994 748 |  | 51 994 748 | 51 994 748 |  | 51 994 748 |
+| + | Consommation | 44 768 165 | 150 | 44 768 315 | 44 768 165 | 150 | 44 768 315 |
+| 08 – Tribunal du stationnement payant | Prévision LFI | 9 226 516 |  | 9 226 516 | 9 226 516 |  | 9 226 516 |
+| + | Consommation | 10 347 219 |  | 10 347 219 | 10 347 219 |  | 10 347 219 |
+| Total des crédits prévus en LFI * |  | 457 005 911 | 54 233 359 | 511 239 270 | 457 005 911 | 141 973 370 | 598 979 281 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+22 867 | \+23 789 447 | \+23 812 314 | \+22 867 | -9 359 658 | -9 336 791 |
+| Total des crédits ouverts |  | 457 028 778 | 78 022 806 | 535 051 584 | 457 028 778 | 132 613 712 | 589 642 490 |
+| Total des crédits consommés |  | 439 901 876 | 56 661 071 | 496 562 947 | 439 901 876 | 130 708 306 | 570 610 183 |
+| Crédits ouverts - crédits consommés |  | \+17 126 902 | \+21 361 735 | \+38 488 636 | \+17 126 902 | \+1 905 405 | \+19 032 307 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3524,29 +3529,32 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p098-t254 pages=98 -->
+<!-- tableau id=p098-t254 pages=98 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 21 – Examen des comptes publics | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 52 740 761 550 000 52 071 895 2 006 587 | Autorisations d'engagement › Autres titres * › 52 740 761 550 000 52 071 895 2 006 587 | Autorisations d'engagement › Total y.c. FdC et AdP › 57 440 761 54 078 482 | Crédits de paiement › Titre 2 * Dépenses de personnel › 52 740 761 550 000 52 071 895 2 067 929 | Crédits de paiement › Autres titres * › 52 740 761 550 000 52 071 895 2 067 929 | Crédits de paiement › Total y.c. FdC et AdP › 57 440 761 54 139 825 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Contrôle des finances publiques | 20 073 967 |  | 20 073 967 | 20 073 967 |  | 20 073 967 |
-| + | 19 797 032 |  | 19 797 032 | 19 797 032 |  | 19 797 032 |
-| 23 – Contrôle des gestions publiques | 74 333 068 |  | 74 333 068 | 74 333 068 |  | 74 333 068 |
-| + | 73 842 190 |  | 73 842 190 | 73 842 190 |  | 73 842 190 |
-| 24 – Evaluation des politiques publiques | 42 468 141 41 738 881 1 619 |  | 42 468 141 41 740 500 | 42 468 141 41 738 881 1 619 |  | 42 468 141 41 740 500 |
-| 25 – Information des citoyens | 9 062 731 |  | 9 062 731 | 9 062 731 |  | 9 062 731 |
-| + | 8 824 588 |  | 8 824 588 | 8 824 588 |  | 8 824 588 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | 6 076 714 |  | 6 076 714 | 6 076 714 |  | 6 076 714 |
-| + | 5 927 901 |  | 5 927 901 | 5 927 901 |  | 5 927 901 |
-| publics |  |  |  |  |  |  |
-| 27 – Pilotage et soutien des juridictions financières | 27 815 325 29 126 443 27 325 222 26 537 425 |  | 56 991 768 53 862 647 | 27 815 325 24 369 768 27 325 222 26 598 682 |  | 52 235 093 53 923 904 |
-| 28 – Gouvernance des Finances publiques | 1 501 017 |  | 1 501 017 | 1 501 017 |  | 1 501 017 |
-| + | 1 383 843 |  | 1 383 843 | 1 383 843 |  | 1 383 843 |
-| Total des crédits prévus en LFI * | 234 071 724 29 676 443 |  | 263 748 167 | 234 071 724 24 919 768 |  | 258 991 492 |
-| Ouvertures / annulations y.c. FdC et AdP | \+5 953 174 |  | \+5 953 174 | \+3 929 102 |  | \+3 929 102 |
-| Total des crédits ouverts | 234 071 724 35 629 617 |  | 269 701 341 | 234 071 724 28 848 870 |  | 262 920 594 |
-| Total des crédits consommés | 230 911 552 28 545 632 |  | 259 457 183 | 230 911 552 28 668 231 |  | 259 579 782 |
-| Crédits ouverts - crédits consommés | \+3 160 172 +7 083 986 |  | \+10 244 158 | \+3 160 172 +180 640 |  | \+3 340 812 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | Prévision LFI | 52 740 761 | 550 000 | 57 440 761 | 52 740 761 | 550 000 | 57 440 761 |
+| + | Consommation | 52 071 895 | 2 006 587 | 54 078 482 | 52 071 895 | 2 067 929 | 54 139 825 |
+| 22 – Contrôle des finances publiques | Prévision LFI | 20 073 967 |  | 20 073 967 | 20 073 967 |  | 20 073 967 |
+| + | Consommation | 19 797 032 |  | 19 797 032 | 19 797 032 |  | 19 797 032 |
+| 23 – Contrôle des gestions publiques | Prévision LFI | 74 333 068 |  | 74 333 068 | 74 333 068 |  | 74 333 068 |
+| + | Consommation | 73 842 190 |  | 73 842 190 | 73 842 190 |  | 73 842 190 |
+| 24 – Evaluation des politiques publiques | Prévision LFI | 42 468 141 |  | 42 468 141 | 42 468 141 |  | 42 468 141 |
+| + | Consommation | 41 738 881 | 1 619 | 41 740 500 | 41 738 881 | 1 619 | 41 740 500 |
+| 25 – Information des citoyens | Prévision LFI | 9 062 731 |  | 9 062 731 | 9 062 731 |  | 9 062 731 |
+| + | Consommation | 8 824 588 |  | 8 824 588 | 8 824 588 |  | 8 824 588 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI | 6 076 714 |  | 6 076 714 | 6 076 714 |  | 6 076 714 |
+| + | Consommation | 5 927 901 |  | 5 927 901 | 5 927 901 |  | 5 927 901 |
+| 27 – Pilotage et soutien des juridictions financières | Prévision LFI | 27 815 325 | 29 126 443 | 56 991 768 | 27 815 325 | 24 369 768 | 52 235 093 |
+| + | Consommation | 27 325 222 | 26 537 425 | 53 862 647 | 27 325 222 | 26 598 682 | 53 923 904 |
+| 28 – Gouvernance des Finances publiques | Prévision LFI | 1 501 017 |  | 1 501 017 | 1 501 017 |  | 1 501 017 |
+| + | Consommation | 1 383 843 |  | 1 383 843 | 1 383 843 |  | 1 383 843 |
+| Total des crédits prévus en LFI * |  | 234 071 724 | 29 676 443 | 263 748 167 | 234 071 724 | 24 919 768 | 258 991 492 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+5 953 174 | \+5 953 174 |  | \+3 929 102 | \+3 929 102 |
+| Total des crédits ouverts |  | 234 071 724 | 35 629 617 | 269 701 341 | 234 071 724 | 28 848 870 | 262 920 594 |
+| Total des crédits consommés |  | 230 911 552 | 28 545 632 | 259 457 183 | 230 911 552 | 28 668 231 | 259 579 782 |
+| Crédits ouverts - crédits consommés |  | \+3 160 172 | \+7 083 986 | \+10 244 158 | \+3 160 172 | \+180 640 | \+3 340 812 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

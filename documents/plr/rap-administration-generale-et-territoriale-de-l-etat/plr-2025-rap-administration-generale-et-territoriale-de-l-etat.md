@@ -5475,24 +5475,31 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux |  | 700 216 864 57 412 069 681 641 708 57 036 378 |  | 760 246 587 738 678 086 | 700 216 864 56 451 550 681 641 708 56 695 382 |  | 759 286 068 738 337 090 |
-| 03 – Numérique |  | 464 873 118 308 537 480 |  | 478 934 037 308 537 480 | 353 438 804 267 071 080 |  | 367 499 723 267 071 080 |
-| 04 – Action sociale et formation |  | 79 531 877 44 131 94 878 179 |  | 81 722 720 94 922 310 | 80 308 404 44 131 94 261 904 |  | 82 499 247 94 306 034 |
-| 05 – Affaires immobilières |  | 209 729 621 167 933 158 |  | 209 729 621 167 933 158 | 651 650 770 548 373 850 |  | 651 650 770 548 373 850 |
-| 06 – Affaires juridiques et contentieuses |  | 73 549 186 8 967 125 976 502 |  | 73 549 186 125 985 469 | 73 588 189 8 967 126 324 851 |  | 73 588 189 126 333 818 |
-| 07 – Cultes et laïcité |  | 2 109 848 1 916 218 |  | 2 109 848 1 916 218 | 2 109 848 1 937 659 |  | 2 109 848 1 937 659 |
+| 01 – État-major et services centraux | Prévision LFI | 700 216 864 | 57 412 069 | 760 246 587 | 700 216 864 | 56 451 550 | 759 286 068 |
+| + | Consommation | 681 641 708 | 57 036 378 | 738 678 086 | 681 641 708 | 56 695 382 | 738 337 090 |
+| 03 – Numérique | Prévision LFI |  | 464 873 118 | 478 934 037 |  | 353 438 804 | 367 499 723 |
+| + | Consommation |  | 308 537 480 | 308 537 480 |  | 267 071 080 | 267 071 080 |
+| 04 – Action sociale et formation | Prévision LFI |  | 79 531 877 | 81 722 720 |  | 80 308 404 | 82 499 247 |
+| + | Consommation | 44 131 | 94 878 179 | 94 922 310 | 44 131 | 94 261 904 | 94 306 034 |
+| 05 – Affaires immobilières | Prévision LFI |  | 209 729 621 | 209 729 621 |  | 651 650 770 | 651 650 770 |
+| + | Consommation |  | 167 933 158 | 167 933 158 |  | 548 373 850 | 548 373 850 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI |  | 73 549 186 | 73 549 186 |  | 73 588 189 | 73 588 189 |
+| + | Consommation | 8 967 | 125 976 502 | 125 985 469 | 8 967 | 126 324 851 | 126 333 818 |
+| 07 – Cultes et laïcité | Prévision LFI |  | 2 109 848 | 2 109 848 |  | 2 109 848 | 2 109 848 |
+| + | Consommation |  | 1 916 218 | 1 916 218 |  | 1 937 659 | 1 937 659 |
 | 08 – Immigration, asile et intégration | Prévision LFI | 45 104 411 |  | 45 104 411 | 45 104 411 |  | 45 104 411 |
 | + | Consommation | 40 866 832 |  | 40 866 832 | 40 866 832 |  | 40 866 832 |
 | 09 – Sécurité et éducation routières | Prévision LFI | 131 987 750 |  | 131 987 750 | 131 987 750 |  | 131 987 750 |
 | + | Consommation | 138 029 513 |  | 138 029 513 | 138 029 513 |  | 138 029 513 |
-| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI | 62 412 890 |  | 62 412 890 | 62 412 890 |  | 62 412 890 |
-| + | Consommation | 44 191 786 |  | 44 191 786 | 48 500 419 |  | 48 500 419 |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés |  | 31 956 059 22 525 838 |  | 31 956 059 22 525 838 | 31 956 059 22 573 537 |  | 31 956 059 22 573 537 |
-| Total des crédits prévus en LFI * |  | 877 309 025 981 574 668 |  | 1 858 883 693 | 877 309 025 1 311 916 514 |  | 2 189 225 539 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+2 200 703 +119 306 520 |  | \+121 507 222 | \+2 200 703 -133 885 144 |  | -131 684 441 |
-| Total des crédits ouverts |  | 879 509 728 1 100 881 188 |  | 1 980 390 915 | 879 509 728 1 178 031 370 |  | 2 057 541 098 |
-| Total des crédits consommés |  | 860 591 150 822 995 539 |  | 1 683 586 690 | 860 591 150 1 165 738 681 |  | 2 026 329 832 |
-| Crédits ouverts - crédits consommés |  | \+18 918 577 +277 885 648 |  | \+296 804 226 | \+18 918 577 +12 292 689 |  | \+31 211 266 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI |  | 62 412 890 | 62 412 890 |  | 62 412 890 | 62 412 890 |
+| + | Consommation |  | 44 191 786 | 44 191 786 |  | 48 500 419 | 48 500 419 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Prévision LFI |  | 31 956 059 | 31 956 059 |  | 31 956 059 | 31 956 059 |
+| + | Consommation |  | 22 525 838 | 22 525 838 |  | 22 573 537 | 22 573 537 |
+| Total des crédits prévus en LFI * |  | 877 309 025 | 981 574 668 | 1 858 883 693 | 877 309 025 | 1 311 916 514 | 2 189 225 539 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+2 200 703 | \+119 306 520 | \+121 507 222 | \+2 200 703 | -133 885 144 | -131 684 441 |
+| Total des crédits ouverts |  | 879 509 728 | 1 100 881 188 | 1 980 390 915 | 879 509 728 | 1 178 031 370 | 2 057 541 098 |
+| Total des crédits consommés |  | 860 591 150 | 822 995 539 | 1 683 586 690 | 860 591 150 | 1 165 738 681 | 2 026 329 832 |
+| Crédits ouverts - crédits consommés |  | \+18 918 577 | \+277 885 648 | \+296 804 226 | \+18 918 577 | \+12 292 689 | \+31 211 266 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 5 000 000 €.
 <!-- /tableau -->

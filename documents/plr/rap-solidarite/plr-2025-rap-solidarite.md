@@ -1162,29 +1162,38 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (5)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p036-t254 pages=36 -->
+<!-- tableau id=p036-t254 pages=36 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 11 – Prime d'activité et autres dispositifs | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 12 373 677 903 12 846 779 084 | Autorisations d'engagement › Autres titres * › 12 373 677 903 12 846 779 084 | Autorisations d'engagement › Total y.c. FdC et AdP › 12 373 677 903 12 846 779 084 | Crédits de paiement › Titre 2 * Dépenses de personnel › 12 374 839 237 12 846 779 084 | Crédits de paiement › Autres titres * › 12 374 839 237 12 846 779 084 | Crédits de paiement › Total y.c. FdC et AdP › 12 374 839 237 12 846 779 084 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 22 150 635 |  | 22 150 635 | 22 150 635 |  | 22 150 635 |
-| + | 21 540 489 |  | 21 540 489 | 22 312 746 |  | 22 312 746 |
-| 14 – Aide alimentaire | 149 350 604 156 867 785 |  | 149 350 604 156 867 785 | 149 350 604 157 716 148 |  | 149 350 604 157 716 148 |
-| 15 – Qualification en travail social | 3 400 000 3 778 513 2 159 678 3 384 280 |  | 7 178 513 5 543 958 | 3 400 000 3 778 513 2 159 678 3 454 503 |  | 7 178 513 5 614 181 |
-| 16 – Protection juridique des majeurs | 893 155 262 901 632 328 |  | 893 155 262 901 632 328 | 893 155 262 900 585 474 |  | 893 155 262 900 585 474 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 418 855 182 378 103 323 |  | 418 855 182 378 103 323 | 418 855 182 375 771 992 |  | 418 855 182 375 771 992 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 1 158 764 1 152 970 |  | 1 158 764 1 152 970 | 1 158 764 1 152 970 |  | 1 158 764 1 152 970 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | 521 852 |  | 0 521 852 | 6 114 924 |  | 0 6 114 924 |
-| 21 – Allocations et dépenses d'aide sociale | 36 576 000 |  | 36 576 000 | 36 576 000 |  | 36 576 000 |
-| + | 39 459 501 |  | 39 459 501 | 39 467 881 |  | 39 467 881 |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 23 – Pacte des Solidarités | 253 857 138 218 968 781 |  | 253 857 138 218 968 781 | 253 857 138 217 195 387 |  | 253 857 138 217 195 387 |
-| Total des crédits prévus en LFI * | 3 400 000 14 152 560 001 |  | 14 155 960 001 | 3 400 000 14 153 721 335 |  | 14 157 121 335 |
-| Ouvertures / annulations y.c. FdC et AdP | \+429 010 385 |  | \+429 010 385 | \+448 048 861 |  | \+448 048 861 |
-| Total des crédits ouverts | 3 400 000 14 581 570 386 |  | 14 584 970 386 | 3 400 000 14 601 770 196 |  | 14 605 170 196 |
-| Total des crédits consommés | 2 159 678 14 568 410 393 |  | 14 570 570 071 | 2 159 678 14 570 551 109 |  | 14 572 710 786 |
-| Crédits ouverts - crédits consommés | \+1 240 322 +13 159 993 |  | \+14 400 315 | \+1 240 322 +31 219 087 |  | \+32 459 410 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI |  | 12 373 677 903 | 12 373 677 903 |  | 12 374 839 237 | 12 374 839 237 |
+| + | Consommation |  | 12 846 779 084 | 12 846 779 084 |  | 12 846 779 084 | 12 846 779 084 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI |  | 22 150 635 | 22 150 635 |  | 22 150 635 | 22 150 635 |
+| + | Consommation |  | 21 540 489 | 21 540 489 |  | 22 312 746 | 22 312 746 |
+| 14 – Aide alimentaire | Prévision LFI |  | 149 350 604 | 149 350 604 |  | 149 350 604 | 149 350 604 |
+| + | Consommation |  | 156 867 785 | 156 867 785 |  | 157 716 148 | 157 716 148 |
+| 15 – Qualification en travail social | Prévision LFI | 3 400 000 | 3 778 513 | 7 178 513 | 3 400 000 | 3 778 513 | 7 178 513 |
+| + | Consommation | 2 159 678 | 3 384 280 | 5 543 958 | 2 159 678 | 3 454 503 | 5 614 181 |
+| 16 – Protection juridique des majeurs | Prévision LFI |  | 893 155 262 | 893 155 262 |  | 893 155 262 | 893 155 262 |
+| + | Consommation |  | 901 632 328 | 901 632 328 |  | 900 585 474 | 900 585 474 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI |  | 418 855 182 | 418 855 182 |  | 418 855 182 | 418 855 182 |
+| + | Consommation |  | 378 103 323 | 378 103 323 |  | 375 771 992 | 375 771 992 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI |  | 1 158 764 | 1 158 764 |  | 1 158 764 | 1 158 764 |
+| + | Consommation |  | 1 152 970 | 1 152 970 |  | 1 152 970 | 1 152 970 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 521 852 | 521 852 |  | 6 114 924 | 6 114 924 |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI |  | 36 576 000 | 36 576 000 |  | 36 576 000 | 36 576 000 |
+| + | Consommation |  | 39 459 501 | 39 459 501 |  | 39 467 881 | 39 467 881 |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 23 – Pacte des Solidarités | Prévision LFI |  | 253 857 138 | 253 857 138 |  | 253 857 138 | 253 857 138 |
+| + | Consommation |  | 218 968 781 | 218 968 781 |  | 217 195 387 | 217 195 387 |
+| Total des crédits prévus en LFI * |  | 3 400 000 | 14 152 560 001 | 14 155 960 001 | 3 400 000 | 14 153 721 335 | 14 157 121 335 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+429 010 385 | \+429 010 385 |  | \+448 048 861 | \+448 048 861 |
+| Total des crédits ouverts |  | 3 400 000 | 14 581 570 386 | 14 584 970 386 | 3 400 000 | 14 601 770 196 | 14 605 170 196 |
+| Total des crédits consommés |  | 2 159 678 | 14 568 410 393 | 14 570 570 071 | 2 159 678 | 14 570 551 109 | 14 572 710 786 |
+| Crédits ouverts - crédits consommés |  | \+1 240 322 | \+13 159 993 | \+14 400 315 | \+1 240 322 | \+31 219 087 | \+32 459 410 |
 
 * hors FdC et AdP pour les montants de la LFI Le taux de consommation des crédits ouverts en LFI 2025 est de 103 %. La ressource disponible au 31/12/2025 s’élève à 14 584 M€ en AE et 14 605 M€ en CP, après ouverture en loi de fin de gestion de 440 M€ en AE et 446 M€ en CP.
 <!-- /tableau -->

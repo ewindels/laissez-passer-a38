@@ -10893,7 +10893,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 <!-- tableau id=p270-t254 pages=270-273 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière | Prévision LFI |  | 669 302 477 | 669 302 477 |  | 827 478 761 | 827 478 761 |
 | + | Consommation |  | 605 701 332 | 605 701 332 |  | 840 218 065 | 840 218 065 |
@@ -10963,7 +10963,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | Consommation | 2 963 889 397 |  | 2 963 889 397 | 2 963 889 397 |  | 2 963 889 397 |
 | › 56.02 – Rémunérations des ouvriers de l'Etat de Naval Group | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | -10 458 030 |  | -10 458 030 | -10 458 030 |  | -10 458 030 |
-| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 858 126 685 |  | 2 858 126 685 | 2 858 126 685 |  | 2 858 126 685 |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 858 126 685 |  | 2 858 126 685 | 2 858 126 685 |  | 2 858 126 685 |
 | + | Consommation | 2 850 899 463 |  | 2 850 899 463 | 2 850 899 463 |  | 2 850 899 463 |
 | › 57.01 – Ressources humaines des forces aériennes | Prévision LFI | 2 858 126 685 |  | 2 858 126 685 | 2 858 126 685 |  | 2 858 126 685 |
 | + | Consommation | 2 855 956 138 |  | 2 855 956 138 | 2 855 956 138 |  | 2 855 956 138 |
@@ -10989,7 +10989,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | Consommation | 130 414 457 |  | 130 414 457 | 130 414 457 |  | 130 414 457 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | Prévision LFI | 50 000 000 |  | 50 000 000 | 50 000 000 |  | 50 000 000 |
 | + | Consommation | 72 908 590 |  | 72 908 590 | 72 908 590 |  | 72 908 590 |
-| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" |  | 505 784 654 503 087 726 2 030 |  | 505 784 654 503 089 755 | 505 784 654 503 087 726 2 030 |  | 505 784 654 503 089 755 |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | Prévision LFI | 505 784 654 |  | 505 784 654 | 505 784 654 |  | 505 784 654 |
+| + | Consommation | 503 087 726 | 2 030 | 503 089 755 | 503 087 726 | 2 030 | 503 089 755 |
 | 61 – Action sociale, chômage et pensions | Prévision LFI | 300 032 382 |  | 300 032 382 | 300 032 382 |  | 300 032 382 |
 | + | Consommation | 293 421 503 |  | 293 421 503 | 293 421 503 |  | 293 421 503 |
 | › 61.01 – Actions sociales et autres politiques des ressources humaines | Prévision LFI | 155 259 394 |  | 155 259 394 | 155 259 394 |  | 155 259 394 |
@@ -11050,11 +11051,11 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | Consommation | 3 830 916 |  | 3 830 916 | 3 830 916 |  | 3 830 916 |
 | › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | Prévision LFI | 15 959 580 |  | 15 959 580 | 15 959 580 |  | 15 959 580 |
 | + | Consommation | 1 145 770 |  | 1 145 770 | 1 145 770 |  | 1 145 770 |
-| Total des crédits prévus en LFI * |  | 23 170 451 277 1 540 099 671 |  | 24 710 550 948 | 23 170 451 277 1 692 889 776 |  | 24 863 341 053 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+485 414 156 +7 558 650 |  | \+492 972 806 | \+485 414 156 +2 076 419 |  | \+487 490 575 |
-| Total des crédits ouverts |  | 23 655 865 433 1 547 658 321 |  | 25 203 523 754 | 23 655 865 433 1 694 966 195 |  | 25 350 831 628 |
-| Total des crédits consommés |  | 23 500 588 200 1 354 330 550 |  | 24 854 918 750 | 23 500 588 200 1 693 427 578 |  | 25 194 015 778 |
-| Crédits ouverts - crédits consommés |  | \+155 277 233 +193 327 772 |  | \+348 605 004 | \+155 277 233 +1 538 617 |  | \+156 815 850 |
+| Total des crédits prévus en LFI * |  | 23 170 451 277 | 1 540 099 671 | 24 710 550 948 | 23 170 451 277 | 1 692 889 776 | 24 863 341 053 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+485 414 156 | \+7 558 650 | \+492 972 806 | \+485 414 156 | \+2 076 419 | \+487 490 575 |
+| Total des crédits ouverts |  | 23 655 865 433 | 1 547 658 321 | 25 203 523 754 | 23 655 865 433 | 1 694 966 195 | 25 350 831 628 |
+| Total des crédits consommés |  | 23 500 588 200 | 1 354 330 550 | 24 854 918 750 | 23 500 588 200 | 1 693 427 578 | 25 194 015 778 |
+| Crédits ouverts - crédits consommés |  | \+155 277 233 | \+193 327 772 | \+348 605 004 | \+155 277 233 | \+1 538 617 | \+156 815 850 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 164 318 €.
 <!-- /tableau -->

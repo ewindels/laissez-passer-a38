@@ -6832,19 +6832,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p190-t254 pages=190 -->
+<!-- tableau id=p190-t254 pages=190 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Assurer un niveau de recettes au |  |  | 0 |  |  | 0 |
-| › CAS PFE permettant la réalisation des opérations patrimoniales prévues en |  |  | 0 |  |  | 0 |
-| 2024 |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 0 |  | 0 | 0 0 |  | 0 |
-| Ouvertures / annulations y.c. FdC et AdP | \+1 193 152 654 |  | \+1 193 152 654 | \+1 193 152 654 |  | \+1 193 152 654 |
-| Total des crédits ouverts | 0 1 193 152 654 |  | 1 193 152 654 | 0 1 193 152 654 |  | 1 193 152 654 |
-| Total des crédits consommés | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés | \+1 193 152 654 |  | \+1 193 152 654 | \+1 193 152 654 |  | \+1 193 152 654 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2024 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+1 193 152 654 | \+1 193 152 654 |  | \+1 193 152 654 | \+1 193 152 654 |
+| Total des crédits ouverts |  | 0 | 1 193 152 654 | 1 193 152 654 | 0 | 1 193 152 654 | 1 193 152 654 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés |  |  | \+1 193 152 654 | \+1 193 152 654 |  | \+1 193 152 654 | \+1 193 152 654 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

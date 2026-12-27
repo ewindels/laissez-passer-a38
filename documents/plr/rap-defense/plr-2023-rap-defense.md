@@ -10375,7 +10375,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 <!-- tableau id=p251-t254 pages=251-254 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière | Prévision LFI |  | 755 640 141 | 772 240 141 |  | 578 673 145 | 595 273 145 |
 | + | Consommation |  | 573 612 028 | 573 612 028 |  | 616 859 968 | 616 859 968 |
@@ -10443,7 +10443,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation | 2 744 362 129 |  | 2 744 362 129 | 2 744 362 129 |  | 2 744 362 129 |
 | › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | -8 776 717 |  | -8 776 717 | -8 776 717 |  | -8 776 717 |
-| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
 | + | Consommation | 2 653 069 156 |  | 2 653 069 156 | 2 653 069 156 |  | 2 653 069 156 |
 | › 57.01 – Ressources humaines des forces aériennes | Prévision LFI | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
 | + | Consommation | 2 655 230 198 |  | 2 655 230 198 | 2 655 230 198 |  | 2 655 230 198 |
@@ -10527,11 +10527,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation | 5 382 864 |  | 5 382 864 | 5 382 864 |  | 5 382 864 |
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI | 3 795 196 |  | 3 795 196 | 3 795 196 |  | 3 795 196 |
 | + | Consommation | 3 305 484 |  | 3 305 484 | 3 305 484 |  | 3 305 484 |
-| Total des crédits prévus en LFI * |  | 22 416 354 127 1 524 883 000 |  | 23 941 237 127 | 22 416 354 127 1 360 357 607 |  | 23 776 711 734 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+271 053 199 -3 735 696 |  | \+267 317 503 | \+271 053 199 +89 816 998 |  | \+360 870 196 |
-| Total des crédits ouverts |  | 22 687 407 326 1 521 147 304 |  | 24 208 554 630 | 22 687 407 326 1 450 174 605 |  | 24 137 581 930 |
-| Total des crédits consommés |  | 22 309 259 111 1 312 312 608 |  | 23 621 571 719 | 22 309 259 111 1 392 812 790 |  | 23 702 071 901 |
-| Crédits ouverts - crédits consommés |  | \+378 148 214 +208 834 697 |  | \+586 982 911 | \+378 148 214 +57 361 815 |  | \+435 510 029 |
+| Total des crédits prévus en LFI * |  | 22 416 354 127 | 1 524 883 000 | 23 941 237 127 | 22 416 354 127 | 1 360 357 607 | 23 776 711 734 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+271 053 199 | -3 735 696 | \+267 317 503 | \+271 053 199 | \+89 816 998 | \+360 870 196 |
+| Total des crédits ouverts |  | 22 687 407 326 | 1 521 147 304 | 24 208 554 630 | 22 687 407 326 | 1 450 174 605 | 24 137 581 930 |
+| Total des crédits consommés |  | 22 309 259 111 | 1 312 312 608 | 23 621 571 719 | 22 309 259 111 | 1 392 812 790 | 23 702 071 901 |
+| Crédits ouverts - crédits consommés |  | \+378 148 214 | \+208 834 697 | \+586 982 911 | \+378 148 214 | \+57 361 815 | \+435 510 029 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 6 271 142 €.
 <!-- /tableau -->

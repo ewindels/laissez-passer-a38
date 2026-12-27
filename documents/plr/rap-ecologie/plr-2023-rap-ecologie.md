@@ -2036,24 +2036,35 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement |  | 560 008 858 |  | 666 233 333 560 008 858 | 699 764 853 |  | 796 095 929 699 764 853 |
-| 04 – Routes - Entretien |  | 310 387 544 1 016 414 359 |  | 941 387 544 1 016 414 359 | 299 587 544 979 671 535 |  | 957 087 544 979 671 535 |
-| 41 – Ferroviaire |  | 2 708 374 508 4 743 584 947 |  | 3 223 374 508 4 743 584 947 | 2 704 924 508 4 796 313 576 |  | 3 343 806 341 4 796 313 576 |
-| 42 – Voies navigables |  | 253 673 883 250 307 018 |  | 255 073 883 250 307 018 | 253 673 883 251 239 609 |  | 255 473 883 251 239 609 |
-| 43 – Ports |  | 94 376 798 144 386 482 |  | 140 526 798 144 386 482 | 94 376 798 153 736 782 |  | 183 451 198 153 736 782 |
-| 44 – Transports collectifs |  | 372 700 000 926 144 640 |  | 591 100 000 926 144 640 | 606 524 236 1 276 569 030 |  | 1 049 930 903 1 276 569 030 |
-| 45 – Transports combinés |  | 132 109 111 199 264 490 |  | 208 109 111 199 264 490 | 136 109 111 184 067 368 |  | 206 609 111 184 067 368 |
-| 47 – Fonctions support |  | 46 929 076 72 626 464 |  | 48 779 076 72 626 464 | 46 929 076 70 703 795 |  | 48 779 076 70 703 795 |
-| 50 – Transport routier |  | 158 185 730 127 495 333 |  | 158 185 730 127 495 333 | 158 185 730 129 627 045 |  | 158 185 730 129 627 045 |
-| 51 – Sécurité ferroviaire |  | 37 345 936 |  | 45 000 000 37 345 936 | 40 801 850 |  | 45 000 000 40 801 850 |
-| 52 – Transport aérien |  | 64 108 396 35 898 169 |  | 64 108 396 35 898 169 | 72 315 396 41 525 620 |  | 72 315 396 41 525 620 |
+| 01 – Routes - Développement | Prévision LFI |  |  | 666 233 333 |  |  | 796 095 929 |
+| + | Consommation |  | 560 008 858 | 560 008 858 |  | 699 764 853 | 699 764 853 |
+| 04 – Routes - Entretien | Prévision LFI |  | 310 387 544 | 941 387 544 |  | 299 587 544 | 957 087 544 |
+| + | Consommation |  | 1 016 414 359 | 1 016 414 359 |  | 979 671 535 | 979 671 535 |
+| 41 – Ferroviaire | Prévision LFI |  | 2 708 374 508 | 3 223 374 508 |  | 2 704 924 508 | 3 343 806 341 |
+| + | Consommation |  | 4 743 584 947 | 4 743 584 947 |  | 4 796 313 576 | 4 796 313 576 |
+| 42 – Voies navigables | Prévision LFI |  | 253 673 883 | 255 073 883 |  | 253 673 883 | 255 473 883 |
+| + | Consommation |  | 250 307 018 | 250 307 018 |  | 251 239 609 | 251 239 609 |
+| 43 – Ports | Prévision LFI |  | 94 376 798 | 140 526 798 |  | 94 376 798 | 183 451 198 |
+| + | Consommation |  | 144 386 482 | 144 386 482 |  | 153 736 782 | 153 736 782 |
+| 44 – Transports collectifs | Prévision LFI |  | 372 700 000 | 591 100 000 |  | 606 524 236 | 1 049 930 903 |
+| + | Consommation |  | 926 144 640 | 926 144 640 |  | 1 276 569 030 | 1 276 569 030 |
+| 45 – Transports combinés | Prévision LFI |  | 132 109 111 | 208 109 111 |  | 136 109 111 | 206 609 111 |
+| + | Consommation |  | 199 264 490 | 199 264 490 |  | 184 067 368 | 184 067 368 |
+| 47 – Fonctions support | Prévision LFI |  | 46 929 076 | 48 779 076 |  | 46 929 076 | 48 779 076 |
+| + | Consommation |  | 72 626 464 | 72 626 464 |  | 70 703 795 | 70 703 795 |
+| 50 – Transport routier | Prévision LFI |  | 158 185 730 | 158 185 730 |  | 158 185 730 | 158 185 730 |
+| + | Consommation |  | 127 495 333 | 127 495 333 |  | 129 627 045 | 129 627 045 |
+| 51 – Sécurité ferroviaire | Prévision LFI |  |  | 45 000 000 |  |  | 45 000 000 |
+| + | Consommation |  | 37 345 936 | 37 345 936 |  | 40 801 850 | 40 801 850 |
+| 52 – Transport aérien | Prévision LFI |  | 64 108 396 | 64 108 396 |  | 72 315 396 | 72 315 396 |
+| + | Consommation |  | 35 898 169 | 35 898 169 |  | 41 525 620 | 41 525 620 |
 | 53 – Dotation exceptionnelle à l'AFITF | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 4 140 845 046 |  | 4 140 845 046 | 0 4 372 626 282 |  | 4 372 626 282 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+6 405 858 287 |  | \+6 405 858 287 | \+4 629 333 558 |  | \+4 629 333 558 |
-| Total des crédits ouverts |  | 0 10 546 703 333 |  | 10 546 703 333 | 0 9 001 959 840 |  | 9 001 959 840 |
-| Total des crédits consommés |  | 0 8 113 476 696 |  | 8 113 476 696 | 0 8 624 021 063 |  | 8 624 021 063 |
-| Crédits ouverts - crédits consommés |  | \+2 433 226 637 |  | \+2 433 226 637 | \+377 938 776 |  | \+377 938 776 |
+| Total des crédits prévus en LFI * |  | 0 | 4 140 845 046 | 4 140 845 046 | 0 | 4 372 626 282 | 4 372 626 282 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+6 405 858 287 | \+6 405 858 287 |  | \+4 629 333 558 | \+4 629 333 558 |
+| Total des crédits ouverts |  | 0 | 10 546 703 333 | 10 546 703 333 | 0 | 9 001 959 840 | 9 001 959 840 |
+| Total des crédits consommés |  | 0 | 8 113 476 696 | 8 113 476 696 | 0 | 8 624 021 063 | 8 624 021 063 |
+| Crédits ouverts - crédits consommés |  |  | \+2 433 226 637 | \+2 433 226 637 |  | \+377 938 776 | \+377 938 776 |
 
 * hors FdC et AdP pour les montants de la LFI Le détail des ressources et du résultat 2023 pour le programme 203 est résumé dans le tableau suivant (en M€) :
 <!-- /tableau -->
@@ -18391,27 +18402,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 488 -->
 <!-- entete-page: 488 PLR – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p488-t113 pages=488 -->
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 15.02 – Frais d'intermédiation | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 909 607 1 573 136 | Autorisations d'engagement › Autres titres * › 909 607 1 573 136 | Autorisations d'engagement › Total y.c. FdC et AdP › 909 607 1 573 136 | Crédits de paiement › Titre 2 * Dépenses de personnel › 909 607 1 737 260 | Crédits de paiement › Autres titres * › 909 607 1 737 260 | Crédits de paiement › Total y.c. FdC et AdP › 909 607 1 737 260 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 17 – Mesures exceptionnelles de protection des consommateurs | 17 921 640 423 |  | 17 921 640 423 | 17 921 640 423 |  | 17 921 640 423 |
-| + | 15 168 958 880 |  | 15 168 958 880 | 15 169 087 829 |  | 15 169 087 829 |
-| › 17.01 – Mesures à destination des consommateurs d'électricité | 8 879 488 915 |  | 8 879 488 915 | 8 879 488 915 |  | 8 879 488 915 |
-| + | 9 901 602 216 |  | 9 901 602 216 | 9 901 602 216 |  | 9 901 602 216 |
-| › 17.02 – Mesures à destination des consommateurs de gaz | 9 042 151 508 |  | 9 042 151 508 | 9 042 151 508 |  | 9 042 151 508 |
-| + | 5 369 656 664 |  | 5 369 656 664 | 5 369 785 613 |  | 5 369 785 613 |
-| › 17.03 – Mesures à destination des consommateurs de carburants | -102 300 000 |  | 0 -102 300 000 | -102 300 000 |  | 0 -102 300 000 |
-| 18 – Soutien hydrogène |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| › 18.01 – Soutien hydrogène |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 21 000 000 000 |  | 21 000 000 000 | 0 21 000 000 000 |  | 21 000 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  | \+559 908 |  | \+559 908 |
-| Total des crédits ouverts | 0 21 000 000 000 |  | 21 000 000 000 | 0 21 000 559 908 |  | 21 000 559 908 |
-| Total des crédits consommés | 0 20 169 891 125 |  | 20 169 891 125 | 0 20 170 184 198 |  | 20 170 184 198 |
-| Crédits ouverts - crédits consommés | \+830 108 875 |  | \+830 108 875 | \+830 375 710 |  | \+830 375 710 |
+<!-- tableau id=p488-t113 pages=488 lignes="Prévision LFI|Consommation" -->
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15.02 – Frais d'intermédiation | Prévision LFI |  | 909 607 | 909 607 |  | 909 607 | 909 607 |
+| + | Consommation |  | 1 573 136 | 1 573 136 |  | 1 737 260 | 1 737 260 |
+| 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI |  | 17 921 640 423 | 17 921 640 423 |  | 17 921 640 423 | 17 921 640 423 |
+| + | Consommation |  | 15 168 958 880 | 15 168 958 880 |  | 15 169 087 829 | 15 169 087 829 |
+| › 17.01 – Mesures à destination des consommateurs d'électricité | Prévision LFI |  | 8 879 488 915 | 8 879 488 915 |  | 8 879 488 915 | 8 879 488 915 |
+| + | Consommation |  | 9 901 602 216 | 9 901 602 216 |  | 9 901 602 216 | 9 901 602 216 |
+| › 17.02 – Mesures à destination des consommateurs de gaz | Prévision LFI |  | 9 042 151 508 | 9 042 151 508 |  | 9 042 151 508 | 9 042 151 508 |
+| + | Consommation |  | 5 369 656 664 | 5 369 656 664 |  | 5 369 785 613 | 5 369 785 613 |
+| › 17.03 – Mesures à destination des consommateurs de carburants | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -102 300 000 | -102 300 000 |  | -102 300 000 | -102 300 000 |
+| 18 – Soutien hydrogène | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| › 18.01 – Soutien hydrogène | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 21 000 000 000 | 21 000 000 000 | 0 | 21 000 000 000 | 21 000 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  | \+559 908 | \+559 908 |
+| Total des crédits ouverts |  | 0 | 21 000 000 000 | 21 000 000 000 | 0 | 21 000 559 908 | 21 000 559 908 |
+| Total des crédits consommés |  | 0 | 20 169 891 125 | 20 169 891 125 | 0 | 20 170 184 198 | 20 170 184 198 |
+| Crédits ouverts - crédits consommés |  |  | \+830 108 875 | \+830 108 875 |  | \+830 375 710 | \+830 375 710 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -4141,25 +4141,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p119-t254 pages=119 -->
+<!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Appui au réseau | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 40 345 662 41 309 016 | Autorisations d'engagement › Autres titres * › 40 345 662 41 309 016 | Autorisations d'engagement › Total y.c. FdC et AdP › 42 345 662 41 309 016 | Crédits de paiement › Titre 2 * Dépenses de personnel › 40 345 662 41 365 675 | Crédits de paiement › Autres titres * › 40 345 662 41 365 675 | Crédits de paiement › Total y.c. FdC et AdP › 42 345 662 41 365 675 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération culturelle et promotion du français | 68 410 439 |  | 68 410 439 | 68 410 439 |  | 68 410 439 |
-| + | 71 062 369 |  | 71 062 369 | 70 858 974 |  | 70 858 974 |
-| 03 – Objectifs de développement durable | 2 350 342 1 615 959 |  | 2 350 342 1 615 959 | 2 350 342 1 615 959 |  | 2 350 342 1 615 959 |
-| 04 – Enseignement supérieur et recherche | 101 157 003 98 792 856 |  | 101 157 003 98 792 856 | 101 157 003 98 821 388 |  | 101 157 003 98 821 388 |
-| 05 – Agence pour l'enseignement français à l'étranger | 446 928 726 |  | 446 928 726 | 446 928 726 |  | 446 928 726 |
-| + | 439 359 376 |  | 439 359 376 | 439 359 376 |  | 439 359 376 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | 72 584 671 |  | 72 584 671 | 72 584 671 |  | 72 584 671 |
-| + | 78 301 330 |  | 78 301 330 | 78 301 330 |  | 78 301 330 |
-| 07 – Diplomatie économique et attractivité | 11 985 607 11 990 447 |  | 11 985 607 11 990 447 | 11 985 607 10 385 563 |  | 11 985 607 10 385 563 |
-| Total des crédits prévus en LFI * | 72 584 671 671 177 779 |  | 743 762 450 | 72 584 671 671 177 779 |  | 743 762 450 |
-| Ouvertures / annulations y.c. FdC et AdP | \+7 201 693 -5 468 479 |  | \+1 733 214 | \+7 201 693 -5 414 155 |  | \+1 787 538 |
-| Total des crédits ouverts | 79 786 364 665 709 300 |  | 745 495 664 | 79 786 364 665 763 624 |  | 745 549 988 |
-| Total des crédits consommés | 78 301 330 664 130 023 |  | 742 431 353 | 78 301 330 662 406 935 |  | 740 708 265 |
-| Crédits ouverts - crédits consommés | \+1 485 034 +1 579 277 |  | \+3 064 311 | \+1 485 034 +3 356 689 |  | \+4 841 723 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI |  | 40 345 662 | 42 345 662 |  | 40 345 662 | 42 345 662 |
+| + | Consommation |  | 41 309 016 | 41 309 016 |  | 41 365 675 | 41 365 675 |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI |  | 68 410 439 | 68 410 439 |  | 68 410 439 | 68 410 439 |
+| + | Consommation |  | 71 062 369 | 71 062 369 |  | 70 858 974 | 70 858 974 |
+| 03 – Objectifs de développement durable | Prévision LFI |  | 2 350 342 | 2 350 342 |  | 2 350 342 | 2 350 342 |
+| + | Consommation |  | 1 615 959 | 1 615 959 |  | 1 615 959 | 1 615 959 |
+| 04 – Enseignement supérieur et recherche | Prévision LFI |  | 101 157 003 | 101 157 003 |  | 101 157 003 | 101 157 003 |
+| + | Consommation |  | 98 792 856 | 98 792 856 |  | 98 821 388 | 98 821 388 |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 446 928 726 | 446 928 726 |  | 446 928 726 | 446 928 726 |
+| + | Consommation |  | 439 359 376 | 439 359 376 |  | 439 359 376 | 439 359 376 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 72 584 671 |  | 72 584 671 | 72 584 671 |  | 72 584 671 |
+| + | Consommation | 78 301 330 |  | 78 301 330 | 78 301 330 |  | 78 301 330 |
+| 07 – Diplomatie économique et attractivité | Prévision LFI |  | 11 985 607 | 11 985 607 |  | 11 985 607 | 11 985 607 |
+| + | Consommation |  | 11 990 447 | 11 990 447 |  | 10 385 563 | 10 385 563 |
+| Total des crédits prévus en LFI * |  | 72 584 671 | 671 177 779 | 743 762 450 | 72 584 671 | 671 177 779 | 743 762 450 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+7 201 693 | -5 468 479 | \+1 733 214 | \+7 201 693 | -5 414 155 | \+1 787 538 |
+| Total des crédits ouverts |  | 79 786 364 | 665 709 300 | 745 495 664 | 79 786 364 | 665 763 624 | 745 549 988 |
+| Total des crédits consommés |  | 78 301 330 | 664 130 023 | 742 431 353 | 78 301 330 | 662 406 935 | 740 708 265 |
+| Crédits ouverts - crédits consommés |  | \+1 485 034 | \+1 579 277 | \+3 064 311 | \+1 485 034 | \+3 356 689 | \+4 841 723 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

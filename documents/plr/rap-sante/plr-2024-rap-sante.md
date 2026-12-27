@@ -3179,20 +3179,22 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p098-t254 pages=98 -->
+<!-- tableau id=p098-t254 pages=98 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Compensation à la Sécurité sociale |  |  | 0 |  |  | 0 |
-| du coût des dons de vaccins à des pays tiers |  |  | 0 |  |  | 0 |
-| 02 – Ségur investissement du PNRR | 906 900 000 906 900 000 |  | 906 900 000 906 900 000 | 906 900 000 906 900 000 |  | 906 900 000 906 900 000 |
-| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | 342 000 000 342 000 000 |  | 342 000 000 342 000 000 | 342 000 000 342 000 000 |  | 342 000 000 342 000 000 |
-| Total des crédits prévus en LFI * | 0 1 248 900 000 |  | 1 248 900 000 | 0 1 248 900 000 |  | 1 248 900 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 1 248 900 000 |  | 1 248 900 000 | 0 1 248 900 000 |  | 1 248 900 000 |
-| Total des crédits consommés | 0 1 248 900 000 |  | 1 248 900 000 | 0 1 248 900 000 |  | 1 248 900 000 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 02 – Ségur investissement du PNRR | Prévision LFI |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
+| + | Consommation |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
+| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | Prévision LFI |  | 342 000 000 | 342 000 000 |  | 342 000 000 | 342 000 000 |
+| + | Consommation |  | 342 000 000 | 342 000 000 |  | 342 000 000 | 342 000 000 |
+| Total des crédits prévus en LFI * |  | 0 | 1 248 900 000 | 1 248 900 000 | 0 | 1 248 900 000 | 1 248 900 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 1 248 900 000 | 1 248 900 000 | 0 | 1 248 900 000 | 1 248 900 000 |
+| Total des crédits consommés |  | 0 | 1 248 900 000 | 1 248 900 000 | 0 | 1 248 900 000 | 1 248 900 000 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

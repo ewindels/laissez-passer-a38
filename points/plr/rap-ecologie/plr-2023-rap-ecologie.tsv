@@ -1209,20 +1209,138 @@ p047-t301	22	6	32000000		etape:lfi fonds-de-concours:inclus
 p047-t301	23	4	82000000		
 p047-t301	23	6	82000000		
 p056-t254	*	*			budget:budget-general exercice:2023 mission:ecologie-developpement-et-mobilite-durables programme:p203 unite:euro
+p056-t254	*	2			grandeur:ae titre:t2
+p056-t254	*	3			grandeur:ae titre:hors-t2
 p056-t254	*	4			grandeur:ae
+p056-t254	*	5			grandeur:cp titre:t2
+p056-t254	*	6			grandeur:cp titre:hors-t2
 p056-t254	*	7			grandeur:cp
-p056-t254	11	*			action:p203-53 etape:lfi fonds-de-concours:inclus
-p056-t254	12	*			action:p203-53 etape:execution
-p056-t254	13	*			etape:lfi
-p056-t254	16	*			etape:execution
-p056-t254	11	4	0		
-p056-t254	11	7	0		
-p056-t254	12	4	0		
-p056-t254	12	7	0		
-p056-t254	13	4	4140845046		
-p056-t254	13	7	4372626282		
-p056-t254	16	4	8113476696		
-p056-t254	16	7	8624021063		
+p056-t254	0	*			action:p203-01 etape:lfi fonds-de-concours:inclus
+p056-t254	1	*			action:p203-01 etape:execution
+p056-t254	2	*			action:p203-04 etape:lfi
+p056-t254	3	*			action:p203-04 etape:execution
+p056-t254	4	*			action:p203-41 etape:lfi
+p056-t254	5	*			action:p203-41 etape:execution
+p056-t254	6	*			action:p203-42 etape:lfi
+p056-t254	7	*			action:p203-42 etape:execution
+p056-t254	8	*			action:p203-43 etape:lfi
+p056-t254	9	*			action:p203-43 etape:execution
+p056-t254	10	*			action:p203-44 etape:lfi
+p056-t254	11	*			action:p203-44 etape:execution
+p056-t254	12	*			action:p203-45 etape:lfi
+p056-t254	13	*			action:p203-45 etape:execution
+p056-t254	14	*			action:p203-47 etape:lfi
+p056-t254	15	*			action:p203-47 etape:execution
+p056-t254	16	*			action:p203-50 etape:lfi
+p056-t254	17	*			action:p203-50 etape:execution
+p056-t254	18	*			action:p203-51 etape:lfi fonds-de-concours:inclus
+p056-t254	19	*			action:p203-51 etape:execution
+p056-t254	20	*			action:p203-52 etape:lfi
+p056-t254	21	*			action:p203-52 etape:execution
+p056-t254	22	*			action:p203-53 etape:lfi fonds-de-concours:inclus
+p056-t254	23	*			action:p203-53 etape:execution
+p056-t254	24	*			etape:lfi
+p056-t254	27	*			etape:execution
+p056-t254	0	4	666233333		
+p056-t254	0	7	796095929		
+p056-t254	1	3	560008858		
+p056-t254	1	4	560008858		
+p056-t254	1	6	699764853		
+p056-t254	1	7	699764853		
+p056-t254	2	3	310387544		
+p056-t254	2	4	941387544		fonds-de-concours:inclus
+p056-t254	2	6	299587544		
+p056-t254	2	7	957087544		fonds-de-concours:inclus
+p056-t254	3	3	1016414359		
+p056-t254	3	4	1016414359		
+p056-t254	3	6	979671535		
+p056-t254	3	7	979671535		
+p056-t254	4	3	2708374508		
+p056-t254	4	4	3223374508		fonds-de-concours:inclus
+p056-t254	4	6	2704924508		
+p056-t254	4	7	3343806341		fonds-de-concours:inclus
+p056-t254	5	3	4743584947		
+p056-t254	5	4	4743584947		
+p056-t254	5	6	4796313576		
+p056-t254	5	7	4796313576		
+p056-t254	6	3	253673883		
+p056-t254	6	4	255073883		fonds-de-concours:inclus
+p056-t254	6	6	253673883		
+p056-t254	6	7	255473883		fonds-de-concours:inclus
+p056-t254	7	3	250307018		
+p056-t254	7	4	250307018		
+p056-t254	7	6	251239609		
+p056-t254	7	7	251239609		
+p056-t254	8	3	94376798		
+p056-t254	8	4	140526798		fonds-de-concours:inclus
+p056-t254	8	6	94376798		
+p056-t254	8	7	183451198		fonds-de-concours:inclus
+p056-t254	9	3	144386482		
+p056-t254	9	4	144386482		
+p056-t254	9	6	153736782		
+p056-t254	9	7	153736782		
+p056-t254	10	3	372700000		
+p056-t254	10	4	591100000		fonds-de-concours:inclus
+p056-t254	10	6	606524236		
+p056-t254	10	7	1049930903		fonds-de-concours:inclus
+p056-t254	11	3	926144640		
+p056-t254	11	4	926144640		
+p056-t254	11	6	1276569030		
+p056-t254	11	7	1276569030		
+p056-t254	12	3	132109111		
+p056-t254	12	4	208109111		fonds-de-concours:inclus
+p056-t254	12	6	136109111		
+p056-t254	12	7	206609111		fonds-de-concours:inclus
+p056-t254	13	3	199264490		
+p056-t254	13	4	199264490		
+p056-t254	13	6	184067368		
+p056-t254	13	7	184067368		
+p056-t254	14	3	46929076		
+p056-t254	14	4	48779076		fonds-de-concours:inclus
+p056-t254	14	6	46929076		
+p056-t254	14	7	48779076		fonds-de-concours:inclus
+p056-t254	15	3	72626464		
+p056-t254	15	4	72626464		
+p056-t254	15	6	70703795		
+p056-t254	15	7	70703795		
+p056-t254	16	3	158185730		
+p056-t254	16	4	158185730		fonds-de-concours:inclus
+p056-t254	16	6	158185730		
+p056-t254	16	7	158185730		fonds-de-concours:inclus
+p056-t254	17	3	127495333		
+p056-t254	17	4	127495333		
+p056-t254	17	6	129627045		
+p056-t254	17	7	129627045		
+p056-t254	18	4	45000000		
+p056-t254	18	7	45000000		
+p056-t254	19	3	37345936		
+p056-t254	19	4	37345936		
+p056-t254	19	6	40801850		
+p056-t254	19	7	40801850		
+p056-t254	20	3	64108396		
+p056-t254	20	4	64108396		fonds-de-concours:inclus
+p056-t254	20	6	72315396		
+p056-t254	20	7	72315396		fonds-de-concours:inclus
+p056-t254	21	3	35898169		
+p056-t254	21	4	35898169		
+p056-t254	21	6	41525620		
+p056-t254	21	7	41525620		
+p056-t254	22	4	0		
+p056-t254	22	7	0		
+p056-t254	23	4	0		
+p056-t254	23	7	0		
+p056-t254	24	2	0		
+p056-t254	24	3	4140845046		
+p056-t254	24	4	4140845046		
+p056-t254	24	5	0		
+p056-t254	24	6	4372626282		
+p056-t254	24	7	4372626282		
+p056-t254	27	2	0		
+p056-t254	27	3	8113476696		
+p056-t254	27	4	8113476696		
+p056-t254	27	5	0		
+p056-t254	27	6	8624021063		
+p056-t254	27	7	8624021063		
 p127-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p205 unite:euro
 p127-t244	*	2			titre:t3
 p127-t244	*	3			titre:t5
@@ -3707,6 +3825,93 @@ p487-t254	42	3	86146510
 p487-t254	42	4	86146510		
 p487-t254	42	6	86146510		
 p487-t254	42	7	86146510		
+p488-t113	*	*			budget:budget-general exercice:2023 mission:ecologie-developpement-et-mobilite-durables programme:p345 unite:euro
+p488-t113	*	2			grandeur:ae titre:t2
+p488-t113	*	3			grandeur:ae titre:hors-t2
+p488-t113	*	4			grandeur:ae
+p488-t113	*	5			grandeur:cp titre:t2
+p488-t113	*	6			grandeur:cp titre:hors-t2
+p488-t113	*	7			grandeur:cp
+p488-t113	0	*			action:p345-15 etape:lfi sous-action:p345-15-02
+p488-t113	1	*			action:p345-15 etape:execution sous-action:p345-15-02
+p488-t113	2	*			action:p345-15 etape:lfi fonds-de-concours:inclus sous-action:p345-15-03
+p488-t113	3	*			action:p345-15 etape:execution sous-action:p345-15-03
+p488-t113	4	*			action:p345-17 etape:lfi
+p488-t113	5	*			action:p345-17 etape:execution
+p488-t113	6	*			action:p345-17 etape:lfi sous-action:p345-17-01
+p488-t113	7	*			action:p345-17 etape:execution sous-action:p345-17-01
+p488-t113	8	*			action:p345-17 etape:lfi sous-action:p345-17-02
+p488-t113	9	*			action:p345-17 etape:execution sous-action:p345-17-02
+p488-t113	10	*			action:p345-17 etape:lfi fonds-de-concours:inclus sous-action:p345-17-03
+p488-t113	11	*			action:p345-17 etape:execution sous-action:p345-17-03
+p488-t113	12	*			action:p345-18 etape:lfi fonds-de-concours:inclus
+p488-t113	13	*			action:p345-18 etape:execution
+p488-t113	14	*			action:p345-18 etape:lfi fonds-de-concours:inclus sous-action:p345-18-01
+p488-t113	15	*			action:p345-18 etape:execution sous-action:p345-18-01
+p488-t113	16	*			etape:lfi
+p488-t113	19	*			etape:execution
+p488-t113	0	3	909607		
+p488-t113	0	4	909607		fonds-de-concours:inclus
+p488-t113	0	6	909607		
+p488-t113	0	7	909607		fonds-de-concours:inclus
+p488-t113	1	3	1573136		
+p488-t113	1	4	1573136		
+p488-t113	1	6	1737260		
+p488-t113	1	7	1737260		
+p488-t113	2	4	0		
+p488-t113	2	7	0		
+p488-t113	3	4	0		
+p488-t113	3	7	0		
+p488-t113	4	3	17921640423		
+p488-t113	4	4	17921640423		fonds-de-concours:inclus
+p488-t113	4	6	17921640423		
+p488-t113	4	7	17921640423		fonds-de-concours:inclus
+p488-t113	5	3	15168958880		
+p488-t113	5	4	15168958880		
+p488-t113	5	6	15169087829		
+p488-t113	5	7	15169087829		
+p488-t113	6	3	8879488915		
+p488-t113	6	4	8879488915		fonds-de-concours:inclus
+p488-t113	6	6	8879488915		
+p488-t113	6	7	8879488915		fonds-de-concours:inclus
+p488-t113	7	3	9901602216		
+p488-t113	7	4	9901602216		
+p488-t113	7	6	9901602216		
+p488-t113	7	7	9901602216		
+p488-t113	8	3	9042151508		
+p488-t113	8	4	9042151508		fonds-de-concours:inclus
+p488-t113	8	6	9042151508		
+p488-t113	8	7	9042151508		fonds-de-concours:inclus
+p488-t113	9	3	5369656664		
+p488-t113	9	4	5369656664		
+p488-t113	9	6	5369785613		
+p488-t113	9	7	5369785613		
+p488-t113	10	4	0		
+p488-t113	10	7	0		
+p488-t113	11	3	-102300000		
+p488-t113	11	4	-102300000		
+p488-t113	11	6	-102300000		
+p488-t113	11	7	-102300000		
+p488-t113	12	4	0		
+p488-t113	12	7	0		
+p488-t113	13	4	0		
+p488-t113	13	7	0		
+p488-t113	14	4	0		
+p488-t113	14	7	0		
+p488-t113	15	4	0		
+p488-t113	15	7	0		
+p488-t113	16	2	0		
+p488-t113	16	3	21000000000		
+p488-t113	16	4	21000000000		
+p488-t113	16	5	0		
+p488-t113	16	6	21000000000		
+p488-t113	16	7	21000000000		
+p488-t113	19	2	0		
+p488-t113	19	3	20169891125		
+p488-t113	19	4	20169891125		
+p488-t113	19	5	0		
+p488-t113	19	6	20170184198		
+p488-t113	19	7	20170184198		
 p518-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p217 unite:euro
 p518-t244	*	2			titre:t2
 p518-t244	*	3			titre:t3

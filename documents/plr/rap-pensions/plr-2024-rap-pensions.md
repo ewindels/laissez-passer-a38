@@ -1657,14 +1657,17 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Prestations vieillesse et invalidité | Prévision LFI | 1 986 870 272 |  | 1 986 870 272 | 1 986 870 272 |  | 1 986 870 272 |
 | + | Consommation | 2 021 743 650 |  | 2 021 743 650 | 2 021 743 650 |  | 2 021 743 650 |
-| 03 – Autres dépenses spécifiques |  | 1 066 135 756 099 10 206 |  | 1 066 135 766 305 | 1 066 135 756 099 10 206 |  | 1 066 135 766 305 |
-| 04 – Gestion du régime |  | 6 213 000 6 243 171 |  | 6 213 000 6 243 171 | 6 213 000 6 243 171 |  | 6 213 000 6 243 171 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) |  | 57 388 495 645 040 53 900 101 556 840 |  | 58 033 535 54 456 941 | 57 388 495 645 040 53 900 101 556 840 |  | 58 033 535 54 456 941 |
-| Total des crédits prévus en LFI * |  | 2 045 324 902 6 858 040 |  | 2 052 182 942 | 2 045 324 902 6 858 040 |  | 2 052 182 942 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+119 918 948 +1 131 129 |  | \+121 050 077 | \+119 918 948 +1 131 129 |  | \+121 050 077 |
-| Total des crédits ouverts |  | 2 165 243 850 7 989 169 |  | 2 173 233 019 | 2 165 243 850 7 989 169 |  | 2 173 233 019 |
-| Total des crédits consommés |  | 2 076 399 851 6 810 217 |  | 2 083 210 067 | 2 076 399 851 6 810 217 |  | 2 083 210 067 |
-| Crédits ouverts - crédits consommés |  | \+88 843 999 +1 178 953 |  | \+90 022 952 | \+88 843 999 +1 178 953 |  | \+90 022 952 |
+| 03 – Autres dépenses spécifiques | Prévision LFI | 1 066 135 |  | 1 066 135 | 1 066 135 |  | 1 066 135 |
+| + | Consommation | 756 099 | 10 206 | 766 305 | 756 099 | 10 206 | 766 305 |
+| 04 – Gestion du régime | Prévision LFI |  | 6 213 000 | 6 213 000 |  | 6 213 000 | 6 213 000 |
+| + | Consommation |  | 6 243 171 | 6 243 171 |  | 6 243 171 | 6 243 171 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 57 388 495 | 645 040 | 58 033 535 | 57 388 495 | 645 040 | 58 033 535 |
+| + | Consommation | 53 900 101 | 556 840 | 54 456 941 | 53 900 101 | 556 840 | 54 456 941 |
+| Total des crédits prévus en LFI * |  | 2 045 324 902 | 6 858 040 | 2 052 182 942 | 2 045 324 902 | 6 858 040 | 2 052 182 942 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+119 918 948 | \+1 131 129 | \+121 050 077 | \+119 918 948 | \+1 131 129 | \+121 050 077 |
+| Total des crédits ouverts |  | 2 165 243 850 | 7 989 169 | 2 173 233 019 | 2 165 243 850 | 7 989 169 | 2 173 233 019 |
+| Total des crédits consommés |  | 2 076 399 851 | 6 810 217 | 2 083 210 067 | 2 076 399 851 | 6 810 217 | 2 083 210 067 |
+| Crédits ouverts - crédits consommés |  | \+88 843 999 | \+1 178 953 | \+90 022 952 | \+88 843 999 | \+1 178 953 | \+90 022 952 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2151,21 +2154,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  | 537 202 130 542 901 088 |  | 537 202 130 542 901 088 | 537 202 130 542 901 088 |  | 537 202 130 542 901 088 |
-| 02 – Réparation |  | 690 347 441 720 676 677 |  | 690 347 441 720 676 677 | 690 347 441 720 676 677 |  | 690 347 441 720 676 677 |
+| 01 – Reconnaissance de la Nation | Prévision LFI |  | 537 202 130 | 537 202 130 |  | 537 202 130 | 537 202 130 |
+| + | Consommation |  | 542 901 088 | 542 901 088 |  | 542 901 088 | 542 901 088 |
+| 02 – Réparation | Prévision LFI |  | 690 347 441 | 690 347 441 |  | 690 347 441 | 690 347 441 |
+| + | Consommation |  | 720 676 677 | 720 676 677 |  | 720 676 677 | 720 676 677 |
 | 03 – Pensions d'Alsace-Moselle | Prévision LFI | 16 000 000 |  | 16 000 000 | 16 000 000 |  | 16 000 000 |
 | + | Consommation | 17 340 326 |  | 17 340 326 | 17 340 326 |  | 17 340 326 |
-| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI | 41 702 301 |  | 41 702 301 | 41 702 301 |  | 41 702 301 |
-| + | Consommation | 58 011 598 |  | 58 011 598 | 58 011 598 |  | 58 011 598 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI | 32 848 |  | 32 848 | 32 848 |  | 32 848 |
-| + | Consommation | 20 164 |  | 20 164 | 20 164 |  | 20 164 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident |  | 11 855 903 12 004 670 |  | 11 855 903 12 004 670 | 11 855 903 12 004 670 |  | 11 855 903 12 004 670 |
-| 07 – Pensions de l'ORTF |  | 72 000 78 037 |  | 72 000 78 037 | 72 000 78 037 |  | 72 000 78 037 |
-| Total des crédits prévus en LFI * |  | 16 000 000 1 281 212 623 |  | 1 297 212 623 | 16 000 000 1 281 212 623 |  | 1 297 212 623 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+3 074 987 +66 565 344 |  | \+69 640 331 | \+3 074 987 +66 565 344 |  | \+69 640 331 |
-| Total des crédits ouverts |  | 19 074 987 1 347 777 967 |  | 1 366 852 954 | 19 074 987 1 347 777 967 |  | 1 366 852 954 |
-| Total des crédits consommés |  | 17 340 326 1 333 692 234 |  | 1 351 032 560 | 17 340 326 1 333 692 234 |  | 1 351 032 560 |
-| Crédits ouverts - crédits consommés |  | \+1 734 661 +14 085 733 |  | \+15 820 394 | \+1 734 661 +14 085 733 |  | \+15 820 394 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI |  | 41 702 301 | 41 702 301 |  | 41 702 301 | 41 702 301 |
+| + | Consommation |  | 58 011 598 | 58 011 598 |  | 58 011 598 | 58 011 598 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 32 848 | 32 848 |  | 32 848 | 32 848 |
+| + | Consommation |  | 20 164 | 20 164 |  | 20 164 | 20 164 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI |  | 11 855 903 | 11 855 903 |  | 11 855 903 | 11 855 903 |
+| + | Consommation |  | 12 004 670 | 12 004 670 |  | 12 004 670 | 12 004 670 |
+| 07 – Pensions de l'ORTF | Prévision LFI |  | 72 000 | 72 000 |  | 72 000 | 72 000 |
+| + | Consommation |  | 78 037 | 78 037 |  | 78 037 | 78 037 |
+| Total des crédits prévus en LFI * |  | 16 000 000 | 1 281 212 623 | 1 297 212 623 | 16 000 000 | 1 281 212 623 | 1 297 212 623 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+3 074 987 | \+66 565 344 | \+69 640 331 | \+3 074 987 | \+66 565 344 | \+69 640 331 |
+| Total des crédits ouverts |  | 19 074 987 | 1 347 777 967 | 1 366 852 954 | 19 074 987 | 1 347 777 967 | 1 366 852 954 |
+| Total des crédits consommés |  | 17 340 326 | 1 333 692 234 | 1 351 032 560 | 17 340 326 | 1 333 692 234 | 1 351 032 560 |
+| Crédits ouverts - crédits consommés |  | \+1 734 661 | \+14 085 733 | \+15 820 394 | \+1 734 661 | \+14 085 733 | \+15 820 394 |
 
 * hors FdC et AdP pour les montants de la LFI Les seules dépenses du programme 743 imputées en titre 2 concernent les pensions d’Alsace-Moselle (action 3). Toutes les autres dépenses du programme sont classées hors titre 2 en dépenses de fonctionnement ou d’intervention.
 <!-- /tableau -->

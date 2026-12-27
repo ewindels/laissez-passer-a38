@@ -1255,28 +1255,36 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p039-t254 pages=39 -->
+<!-- tableau id=p039-t254 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 11 – Prime d'activité et autres dispositifs | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 12 404 164 245 12 819 113 962 | Autorisations d'engagement › Autres titres * › 12 404 164 245 12 819 113 962 | Autorisations d'engagement › Total y.c. FdC et AdP › 12 404 164 245 12 819 113 962 | Crédits de paiement › Titre 2 * Dépenses de personnel › 12 404 164 245 12 819 113 962 | Crédits de paiement › Autres titres * › 12 404 164 245 12 819 113 962 | Crédits de paiement › Total y.c. FdC et AdP › 12 404 164 245 12 819 113 962 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 8 874 026 |  | 8 874 026 | 8 874 026 |  | 8 874 026 |
-| + | 9 416 508 |  | 9 416 508 | 9 745 566 |  | 9 745 566 |
-| 14 – Aide alimentaire | 118 095 855 160 254 423 |  | 118 095 855 160 254 423 | 118 095 855 159 892 320 |  | 118 095 855 159 892 320 |
-| 15 – Qualification en travail social | 1 700 000 3 748 347 2 842 142 |  | 5 448 347 2 842 142 | 1 700 000 3 748 347 2 723 447 |  | 5 448 347 2 723 447 |
-| 16 – Protection juridique des majeurs | 825 613 914 828 876 556 |  | 825 613 914 828 876 556 | 825 613 914 829 488 885 |  | 825 613 914 829 488 885 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 331 287 954 306 210 856 |  | 331 287 954 306 210 856 | 331 287 954 322 930 023 |  | 331 287 954 322 930 023 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 948 834 178 764 |  | 948 834 178 764 | 948 834 178 764 |  | 948 834 178 764 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | 256 944 060 241 278 212 |  | 256 944 060 241 278 212 | 256 944 060 235 382 584 |  | 256 944 060 235 382 584 |
-| 21 – Allocations et dépenses d'aide sociale | 36 000 000 |  | 36 000 000 | 36 000 000 |  | 36 000 000 |
-| + | 36 202 680 |  | 36 202 680 | 36 152 789 |  | 36 152 789 |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 1 700 000 13 985 677 235 |  | 13 987 377 235 | 1 700 000 13 985 677 235 |  | 13 987 377 235 |
-| Ouvertures / annulations y.c. FdC et AdP | \+486 773 558 |  | \+486 773 558 | \+530 592 162 |  | \+530 592 162 |
-| Total des crédits ouverts | 1 700 000 14 472 450 793 |  | 14 474 150 793 | 1 700 000 14 516 269 397 |  | 14 517 969 397 |
-| Total des crédits consommés | 0 14 404 374 101 |  | 14 404 374 101 | 0 14 415 608 338 |  | 14 415 608 338 |
-| Crédits ouverts - crédits consommés | \+1 700 000 +68 076 692 |  | \+69 776 692 | \+1 700 000 +100 661 059 |  | \+102 361 059 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI |  | 12 404 164 245 | 12 404 164 245 |  | 12 404 164 245 | 12 404 164 245 |
+| + | Consommation |  | 12 819 113 962 | 12 819 113 962 |  | 12 819 113 962 | 12 819 113 962 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI |  | 8 874 026 | 8 874 026 |  | 8 874 026 | 8 874 026 |
+| + | Consommation |  | 9 416 508 | 9 416 508 |  | 9 745 566 | 9 745 566 |
+| 14 – Aide alimentaire | Prévision LFI |  | 118 095 855 | 118 095 855 |  | 118 095 855 | 118 095 855 |
+| + | Consommation |  | 160 254 423 | 160 254 423 |  | 159 892 320 | 159 892 320 |
+| 15 – Qualification en travail social | Prévision LFI | 1 700 000 | 3 748 347 | 5 448 347 | 1 700 000 | 3 748 347 | 5 448 347 |
+| + | Consommation |  | 2 842 142 | 2 842 142 |  | 2 723 447 | 2 723 447 |
+| 16 – Protection juridique des majeurs | Prévision LFI |  | 825 613 914 | 825 613 914 |  | 825 613 914 | 825 613 914 |
+| + | Consommation |  | 828 876 556 | 828 876 556 |  | 829 488 885 | 829 488 885 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI |  | 331 287 954 | 331 287 954 |  | 331 287 954 | 331 287 954 |
+| + | Consommation |  | 306 210 856 | 306 210 856 |  | 322 930 023 | 322 930 023 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI |  | 948 834 | 948 834 |  | 948 834 | 948 834 |
+| + | Consommation |  | 178 764 | 178 764 |  | 178 764 | 178 764 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI |  | 256 944 060 | 256 944 060 |  | 256 944 060 | 256 944 060 |
+| + | Consommation |  | 241 278 212 | 241 278 212 |  | 235 382 584 | 235 382 584 |
+| 21 – Allocations et dépenses d'aide sociale | Prévision LFI |  | 36 000 000 | 36 000 000 |  | 36 000 000 | 36 000 000 |
+| + | Consommation |  | 36 202 680 | 36 202 680 |  | 36 152 789 | 36 152 789 |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 1 700 000 | 13 985 677 235 | 13 987 377 235 | 1 700 000 | 13 985 677 235 | 13 987 377 235 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+486 773 558 | \+486 773 558 |  | \+530 592 162 | \+530 592 162 |
+| Total des crédits ouverts |  | 1 700 000 | 14 472 450 793 | 14 474 150 793 | 1 700 000 | 14 516 269 397 | 14 517 969 397 |
+| Total des crédits consommés |  | 0 | 14 404 374 101 | 14 404 374 101 | 0 | 14 415 608 338 | 14 415 608 338 |
+| Crédits ouverts - crédits consommés |  | \+1 700 000 | \+68 076 692 | \+69 776 692 | \+1 700 000 | \+100 661 059 | \+102 361 059 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

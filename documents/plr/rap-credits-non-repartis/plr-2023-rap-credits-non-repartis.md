@@ -277,18 +277,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 #### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p016-t254 pages=16 -->
+<!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Provision relative aux rémunérations | 80 000 000 |  | 80 000 000 | 80 000 000 |  | 80 000 000 |
-| publiques |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 80 000 000 0 |  | 80 000 000 | 80 000 000 0 |  | 80 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP | \+22 655 408 |  | \+22 655 408 | \+22 655 408 |  | \+22 655 408 |
-| Total des crédits ouverts | 102 655 408 0 |  | 102 655 408 | 102 655 408 0 |  | 102 655 408 |
-| Total des crédits consommés | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés | \+102 655 408 |  | \+102 655 408 | \+102 655 408 |  | \+102 655 408 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI | 80 000 000 |  | 80 000 000 | 80 000 000 |  | 80 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 80 000 000 | 0 | 80 000 000 | 80 000 000 | 0 | 80 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+22 655 408 |  | \+22 655 408 | \+22 655 408 |  | \+22 655 408 |
+| Total des crédits ouverts |  | 102 655 408 | 0 | 102 655 408 | 102 655 408 | 0 | 102 655 408 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés |  | \+102 655 408 |  | \+102 655 408 | \+102 655 408 |  | \+102 655 408 |
 
 * hors FdC et AdP pour les montants de la LFI Le programme 551 ne bénéficie pas de fonds de concours, ni d’attributions de produits. Ligne « Ouvertures / annulations y.c. FdC et AdP » (22 655 408 €) correspond au solde des crédits ouverts par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 (100 000 000 €) après les transferts par arrêté de répartition (77 344 592 €).
 <!-- /tableau -->
