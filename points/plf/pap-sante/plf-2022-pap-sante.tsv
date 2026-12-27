@@ -73,6 +73,13 @@ p015-t249	7	1	1315182751		etape:lfi exercice:2021 grandeur:ae
 p015-t249	7	2	1296563461		etape:plf exercice:2022 grandeur:ae
 p015-t249	7	4	1320482751		etape:lfi exercice:2021 grandeur:cp
 p015-t249	7	5	1299863461		etape:plf exercice:2022 grandeur:cp
+p024-t506	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
+p024-t506	0	2	24		edition:2022 exercice:2019 statut:realisation
+p024-t506	0	3	25.5		edition:2022 exercice:2020 statut:realisation
+p024-t506	0	4	23		edition:2021 exercice:2021 statut:prevision
+p024-t506	0	5	24		edition:2022 exercice:2021 statut:prevision
+p024-t506	0	6	23		edition:2022 exercice:2022 statut:prevision
+p024-t506	0	7	21		edition:2022 exercice:2023 statut:objectif
 p028-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
 p028-t262	*	1			titre:t2
 p028-t262	*	2			titre:t3

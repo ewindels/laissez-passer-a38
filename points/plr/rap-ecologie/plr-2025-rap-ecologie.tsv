@@ -1,0 +1,22 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p393-t353	*	*			edition:2025 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plr
+p393-t353	0	2	96.6		exercice:2023 statut:realisation
+p393-t353	0	3	93.8		exercice:2024 statut:realisation
+p393-t353	0	4	97.8		exercice:2025 statut:objectif
+p393-t353	0	5	88.8		exercice:2025 statut:realisation
+p393-t353	0	7	88.6		exercice:2026 statut:objectif
+p393-t681	*	*			edition:2025 indicateur:part-des-voitures-electriques-dans-les-ventes-de-voitures-neuves mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plr unite:pourcentage
+p393-t681	0	3	17		exercice:2024 statut:realisation
+p393-t681	0	4	26		exercice:2025 statut:objectif
+p393-t681	0	5	20		exercice:2025 statut:realisation
+p393-t681	0	7	32		exercice:2026 statut:objectif
+p399-t271	*	*			edition:2025 indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plr unite:pourcentage
+p399-t271	0	2	83.7		exercice:2023 statut:realisation
+p399-t271	0	3	78.45		exercice:2024 statut:realisation
+p399-t271	0	4	88		exercice:2025 statut:objectif
+p399-t271	0	5	76.8		exercice:2025 statut:realisation
+p399-t271	0	7	88		exercice:2026 statut:objectif
+p399-t686	*	*			edition:2025 indicateur:impact-de-l-usage-du-cheque-energie-sur-l-indicateur-de-precarite-energetique mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plr unite:pourcentage
+p399-t686	0	2	-1.3		exercice:2023 statut:realisation
+p399-t686	0	4	-1.4		exercice:2025 statut:objectif
+p399-t686	0	7	-1.5		exercice:2026 statut:objectif

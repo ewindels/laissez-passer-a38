@@ -3,6 +3,8 @@ sens: un indicateur ou sous-indicateur de performance (PAP et RAP)
 absent: valeur qui n'est pas un indicateur de performance
 # Un id par indicateur (ou sous-indicateur) à périmètre constant ; les variantes de rédaction vont dans `motifs`.
 # Un changement de périmètre ouvre un nouvel id.
+# Un motif se lit sur le libellé, puis sur le titre du tableau suivi du libellé (« en REP+ » ne dit rien sans son
+# titre). Le « + » s'y lit « plus ».
 valeurs:
   depenses-de-rd-privee-supplementaires-par-euro-de-cir:
     nom: Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche
@@ -16,3 +18,306 @@ valeurs:
     nom: Taux de croissance de l'intensité en R&D des secteurs marchands
     motifs:
     - ^taux de croissance de l intensite en r&d des secteurs marchands$
+  nombre-de-contrats-d-apprentissage-conclus-au-31-decembre:
+    nom: Nombre de contrats d'apprentissage conclus au 31 décembre
+    motifs:
+    - ^nombre de contrats d apprentissage conclus au 31 decembre$
+  nombre-de-contrats-d-apprentissage-ayant-debute-au-cours-de-l-annee-secteurs-prive-et-public:
+    nom: Nombre de contrats d'apprentissage ayant débuté au cours de l'année, secteurs privé et public
+    motifs:
+    - ^nombre de contrats d apprentissage dans les secteurs prive et public ayant debute au cours de l annee consideree$
+  part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4:
+    nom: Part des apprentis préparant un diplôme de niveau 3 et 4
+    motifs:
+    - ^part des apprentis preparant un diplome de niveau 3 et 4$
+    - ^part des apprentis preparant un diplome de niveau iv et v$
+  taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement:
+    nom: Taux d'effort net médian des bénéficiaires d'aides personnelles au logement
+    motifs:
+    - ^(1 1 1 )?taux d effort net median$
+    - taux d effort net median .*total toute composition familiale$
+    - taux d effort net median des menages en locatif ordinaire ou en accession selon le type de parc.* total$
+  part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite:
+    nom: Part des bénéficiaires de l'AAH de moins de 65 ans percevant des ressources d'activité
+    motifs:
+    - ^beneficiaires de l aah percevant des ressources d activite( beneficiaires de l aah)? de moins de 65 ans$
+  part-des-beneficiaires-de-l-aah-percevant-des-ressources-d-activite:
+    nom: Part des bénéficiaires de l'AAH percevant des ressources d'activité
+    motifs:
+    - ^beneficiaires de l aah percevant des ressources d activite beneficiaires de l aah$
+  ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans:
+    nom: Écart-type des taux départementaux des premiers accords d'AAH pour mille habitants de 20 à 59 ans
+    motifs:
+    - ^ecart type des taux departementaux des premiers accords d allocation (d adulte handicape|aux adultes handicapes) aah pour mille habitants de 20 a 59 ans$
+    implique:
+      unite: pour-mille
+  ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans:
+    nom: Écart-type des taux départementaux des premiers accords d'AAH pour mille habitants de 20 à 62 ans
+    motifs:
+    - ^ecart type des taux departementaux des premiers accords d allocation (d adulte handicape|aux adultes handicapes) aah pour mille habitants de 20 a 62 ans$
+    implique:
+      unite: pour-mille
+  part-des-voitures-electriques-dans-les-ventes-de-voitures-neuves:
+    nom: Part des voitures électriques dans les ventes de voitures neuves
+    motifs:
+    - ^part des voitures electriques dans les ventes de voitures neuves( voitures particulieres)?$
+  taux-d-usage-du-cheque-energie:
+    nom: Taux d'usage du chèque énergie
+    motifs:
+    - ^taux d usage du cheque energie$
+  impact-de-l-usage-du-cheque-energie-sur-l-indicateur-de-precarite-energetique:
+    nom: Impact de l'usage du chèque énergie sur l'indicateur de précarité énergétique
+    motifs:
+    - ^impact de l usage du cheque energie sur l indicateur de precarite energetique$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 1 du socle, langue française), en REP+
+    motifs:
+    - en fin de ce1.*competence 1 maitrise de la langue francaise (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 1 du socle, langue française), en REP
+    motifs:
+    - en fin de ce1.*competence 1 maitrise de la langue francaise (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 1 du socle, langue française), hors REP+ et REP
+    motifs:
+    - en fin de ce1.*competence 1 maitrise de la langue francaise hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-total:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 1 du socle, langue française), total
+    motifs:
+    - en fin de ce1.*competence 1 maitrise de la langue francaise total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 3 du socle, mathématiques), en REP+
+    motifs:
+    - en fin de ce1.*competence 3 principaux elements de mathematiques (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 3 du socle, mathématiques), en REP
+    motifs:
+    - en fin de ce1.*competence 3 principaux elements de mathematiques (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 3 du socle, mathématiques), hors REP+ et REP
+    motifs:
+    - en fin de ce1.*competence 3 principaux elements de mathematiques hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-total:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE1 (compétence 3 du socle, mathématiques), total
+    motifs:
+    - en fin de ce1.*competence 3 principaux elements de mathematiques total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 1 du socle, langue française), en REP+
+    motifs:
+    - en fin de cm2.*competence 1 maitrise de la langue francaise (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 1 du socle, langue française), en REP
+    motifs:
+    - en fin de cm2.*competence 1 maitrise de la langue francaise (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 1 du socle, langue française), hors REP+ et REP
+    motifs:
+    - en fin de cm2.*competence 1 maitrise de la langue francaise hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-total:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 1 du socle, langue française), total
+    motifs:
+    - en fin de cm2.*competence 1 maitrise de la langue francaise total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 3 du socle, mathématiques et sciences), en REP+
+    motifs:
+    - en fin de cm2.*competence 3 principaux elements de mathematiques (et )?culture scientifique et technologique (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 3 du socle, mathématiques et sciences), en REP
+    motifs:
+    - en fin de cm2.*competence 3 principaux elements de mathematiques (et )?culture scientifique et technologique (en )?rep$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-hors-rep-et-rep
+  : nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 3 du socle, mathématiques et sciences), hors REP+ et REP
+    motifs:
+    - en fin de cm2.*competence 3 principaux elements de mathematiques (et )?culture scientifique et technologique hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-total:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CM2 (compétence 3 du socle, mathématiques et sciences), total
+    motifs:
+    - en fin de cm2.*competence 3 principaux elements de mathematiques (et )?culture scientifique et technologique total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langue française), en REP+
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angue francaise .*domaine 1 (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langue française), en REP
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angue francaise .*domaine 1 (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langue française), hors REP+ et REP
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angue francaise .*domaine 1 hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total:
+    nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langue française), total
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angue francaise .*domaine 1 total$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+  : nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langages mathématiques, scientifiques et informatiques), en REP+
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angages mathematiques .*domaine 1 (en )?rep plus$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+  : nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langages mathématiques, scientifiques et informatiques), en REP
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angages mathematiques .*domaine 1 (en )?rep$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+  : nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langages mathématiques, scientifiques et informatiques), hors REP+ et REP
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angages mathematiques .*domaine 1 hors rep plus rep$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+  : nom: Proportion d'élèves ayant la maîtrise attendue en fin de CE2 (domaine 1 du socle, langages mathématiques, scientifiques et informatiques), total
+    motifs:
+    - en fin de ce2.*comprendre s exprimer .*l?angages mathematiques .*domaine 1 total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« manipuler des syllabes »), en REP+
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence manipuler des syllabes (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« manipuler des syllabes »), en REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence manipuler des syllabes (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« manipuler des syllabes »), hors REP+ et REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence manipuler des syllabes hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-public:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« manipuler des syllabes »), total (enseignement public)
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence manipuler des syllabes total$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-prive-sous-contrat
+  : nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« manipuler des syllabes »), total (enseignement privé sous contrat)
+    motifs:
+    - ^p139 .*a l entree en cp.*competence manipuler des syllabes total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« résoudre des problèmes »), en REP+
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence resoudre des problemes (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« résoudre des problèmes »), en REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence resoudre des problemes (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« résoudre des problèmes »), hors REP+ et REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence resoudre des problemes hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-public:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« résoudre des problèmes »), total (enseignement public)
+    motifs:
+    - ^(?!p139 ).*a l entree en cp.*competence resoudre des problemes total$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+  : nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CP (« résoudre des problèmes »), total (enseignement privé sous contrat)
+    motifs:
+    - ^p139 .*a l entree en cp.*competence resoudre des problemes total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« fluence »), en REP+
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence fluence (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« fluence »), en REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence fluence (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« fluence »), hors REP+ et REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence fluence hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-public:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« fluence »), total (enseignement public)
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence fluence total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-prive-sous-contrat:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« fluence »), total (enseignement privé sous contrat)
+    motifs:
+    - ^p139 .*a l entree en cm1.*competence fluence total$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep-plus:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), en REP+
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence resoudre des problemes (en )?rep plus$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), en REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence resoudre des problemes (en )?rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-hors-rep-et-rep:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), hors REP+ et REP
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence resoudre des problemes hors rep plus rep$
+  proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-public:
+    nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), total (enseignement public)
+    motifs:
+    - ^(?!p139 ).*a l entree en cm1.*competence resoudre des problemes total$
+  ? proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+  : nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), total (enseignement privé sous contrat)
+    motifs:
+    - ^p139 .*a l entree en cm1.*competence resoudre des problemes total$
+  part-de-l-assurance-vie-dans-l-epargne-financiere:
+    nom: Part de l'assurance-vie dans l'épargne financière
+    motifs:
+    - ^part de l assurance( vie)? dans l epargne financiere$
+    - ratio de l encours des contrats d assurance vie rapporte a l encours total des placements financiers.*$
+  prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans:
+    nom: Prévalence du tabagisme quotidien en population de 18 à 75 ans
+    motifs:
+    - ^prevalence du tabagisme quotidien en population (adulte|de) 18 ans a 75 ans$
+  prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans:
+    nom: Prévalence du tabagisme quotidien en population de 15 à 75 ans
+    motifs:
+    - ^prevalence du tabagisme quotidien en population de 15 ans a 75 ans$
+    - prevalence du tabagisme quotidien dans la population.* population generale 15 75 ans$
+  delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels:
+    nom: Délai moyen de notification par l'Arcom des mesures de blocage de sites sportifs et culturels
+    motifs:
+    - ^delai moyen de notification des mesures de blocage de sites sportifs( et culturels)? aux fournisseurs d acces internet par l arcom$
+  emissions-moyennes-de-co2-des-vehicules-neufs:
+    nom: Émissions moyennes de CO2 des véhicules neufs
+    motifs:
+    - ^emissions moyennes de co2 des vehicules neufs$
+    implique:
+      unite: gramme-de-co2-par-kilometre
+  nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov:
+    nom: Nombre de logements sortis du statut de passoire thermique grâce à MaPrimeRénov'
+    motifs:
+    - ^nombre de logements sortis du statut de passoire thermique grace a maprimerenov$
+  part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup:
+    nom: Part des néo-bacheliers ayant obtenu au moins une proposition à la fermeture de Parcoursup
+    motifs:
+    - ^part des neo bacheliers ayant obtenu au moins une proposition a la fermeture de parcoursup$
+  part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte:
+    nom: Part des jeunes de 18 ans éligibles au Pass Culture ayant initié un compte
+    motifs:
+    - ^part des jeunes( de 18 ans)? eligibles au pass culture ayant initie un compte$
+  pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1:
+    nom: Pourcentage des bénéficiaires du PTZ à revenus modestes (tranche 1)
+    motifs:
+    - ^pourcentage des beneficiaires du ptz( plus)? a revenus modestes tranches? 1$
+  pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranches-1-a-3:
+    nom: Pourcentage des bénéficiaires du PTZ à revenus modestes (tranches 1 à 3)
+    motifs:
+    - ^pourcentage des beneficiaires du ptz( plus)? a revenus modestes tranches 1 3$
+  part-des-beneficiaires-du-ptz-a-revenus-modestes:
+    nom: Part des bénéficiaires du PTZ à revenus modestes
+    motifs:
+    - ^part des beneficiaires du ptz a revenus modestes$
+    - ^part des beneficiaires du ptz selon leur niveau de revenu$
+    - part des beneficiaires du ptz selon leur niveau de revenu$
+  taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources:
+    nom: Taux de sortie de la prime d'activité pour dépassement de ressources
+    motifs:
+    - ^taux de sortie de la prime d activite pour depassement de ressources$
+  taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent:
+    nom: Taux de logements locatifs sociaux dans les communes soumises au taux de 25 % (loi SRU)
+    motifs:
+    - ^taux de logements locatifs sociaux dans les communes soumises au taux de 25$
+  taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent:
+    nom: Taux de logements locatifs sociaux dans les communes soumises au taux de 20 % (loi SRU)
+    motifs:
+    - ^taux de logements locatifs sociaux dans les communes soumises au taux de 20$
+  nombre-annuel-des-tues-sur-les-routes-france-metropolitaine:
+    nom: Nombre annuel des tués sur les routes, France métropolitaine
+    motifs:
+    - ^nombre annuel des tues( a un mois| a trente jours)? france metropolitaine$
+    - nombre annuel des tues( a un mois| a trente jours)? france metropolitaine$
+  nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer:
+    nom: Nombre annuel des tués sur les routes, départements d'outre-mer
+    motifs:
+    - ^nombre annuel des tues( a un mois| a trente jours)? departements d outre mer$
+  nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer:
+    nom: Nombre annuel des tués sur les routes, France métropolitaine et départements d'outre-mer
+    motifs:
+    - ^nombre annuel des tues( a un mois| a trente jours)? france metropolitaine et departements d outre mer$
+    - nombre annuel des tues( a un mois| a trente jours)? france metropolitaine et departements d outre mer$

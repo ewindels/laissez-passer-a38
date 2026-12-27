@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p098-t575	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+p098-t575	3	2	2.4		edition:2013 exercice:2011 publication:plr statut:realisation
+p098-t575	3	3	1.6		edition:2013 exercice:2012 publication:plr statut:realisation
+p098-t575	3	4	1.7		edition:2013 exercice:2013 publication:plf statut:prevision
+p098-t575	3	5	1.7		edition:2014 exercice:2013 publication:plf statut:prevision
+p098-t575	3	6	1.4		edition:2013 exercice:2013 publication:plr statut:realisation
+p098-t575	3	7	0.7		edition:2013 exercice:2015 publication:plf statut:objectif

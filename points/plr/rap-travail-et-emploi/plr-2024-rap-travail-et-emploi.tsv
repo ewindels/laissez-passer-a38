@@ -1,0 +1,19 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p112-t640	*	*			edition:2024 mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plr
+p112-t640	*	2			exercice:2022 statut:realisation
+p112-t640	*	3			exercice:2023 statut:realisation
+p112-t640	*	4			exercice:2024 statut:objectif
+p112-t640	*	5			exercice:2024 statut:realisation
+p112-t640	*	7			exercice:2025 statut:objectif
+p112-t640	0	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre unite:nombre
+p112-t640	1	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 unite:pourcentage
+p112-t640	0	2	835502		
+p112-t640	0	3	849624		
+p112-t640	0	4	901177		
+p112-t640	0	5	878871		
+p112-t640	0	7	849281		
+p112-t640	1	2	38.7		
+p112-t640	1	3	38.4		
+p112-t640	1	4	54		
+p112-t640	1	5	39.2		
+p112-t640	1	7	57		

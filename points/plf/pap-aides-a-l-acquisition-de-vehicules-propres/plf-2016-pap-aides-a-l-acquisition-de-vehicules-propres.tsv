@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p015-t415	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791 publication:plf
+p015-t415	0	2	117		edition:2016 exercice:2013 statut:realisation
+p015-t415	0	3	114		edition:2016 exercice:2014 statut:realisation
+p015-t415	0	4	109		edition:2015 exercice:2015 statut:prevision
+p015-t415	0	5	110		edition:2016 exercice:2015 statut:prevision
+p015-t415	0	6	106		edition:2016 exercice:2016 statut:prevision
+p015-t415	0	7	102		edition:2016 exercice:2017 statut:objectif

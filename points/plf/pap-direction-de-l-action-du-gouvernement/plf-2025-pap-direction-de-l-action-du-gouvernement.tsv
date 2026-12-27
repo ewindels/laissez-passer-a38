@@ -501,6 +501,13 @@ p049-t254	14	3	909249251
 p049-t254	14	4	300025769		
 p049-t254	14	5	624303759		
 p049-t254	14	6	924329528		
+p117-t714	*	*			indicateur:delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels mission:direction-de-l-action-du-gouvernement point-de-vue:usager programme:p308 publication:plf unite:jour
+p117-t714	0	2	10		edition:2025 exercice:2022 statut:realisation
+p117-t714	0	3	8		edition:2025 exercice:2023 statut:realisation
+p117-t714	0	4	8		edition:2024 exercice:2024 statut:objectif
+p117-t714	0	5	8		edition:2025 exercice:2025 statut:objectif
+p117-t714	0	6	8		edition:2025 exercice:2026 statut:objectif
+p117-t714	0	7	8		edition:2025 exercice:2027 statut:objectif
 p132-t252	*	*			budget:budget-general grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
 p132-t252	*	2			titre:t2
 p132-t252	*	3			titre:t3

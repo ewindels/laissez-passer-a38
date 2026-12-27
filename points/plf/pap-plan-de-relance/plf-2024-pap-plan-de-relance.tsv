@@ -36,6 +36,18 @@ p013-t250	36	5	305520000		action:p364-07 etape:lfi exercice:2023 programme:p364
 p013-t250	37	5	178900000		action:p364-07 etape:plf exercice:2024 programme:p364
 p013-t250	38	5	4397478782		etape:lfi exercice:2023
 p013-t250	39	5	1413961042		etape:plf exercice:2024
+p022-t192	*	*			indicateur:nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf unite:nombre
+p022-t192	0	2	2200		edition:2024 exercice:2021 statut:realisation
+p022-t192	0	3	23700		edition:2024 exercice:2022 statut:realisation
+p022-t192	0	4	15000		edition:2023 exercice:2023 statut:objectif
+p022-t192	0	5	40000		edition:2024 exercice:2024 statut:objectif
+p025-t588	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf
+p025-t588	0	2	108.6		edition:2024 exercice:2021 statut:realisation
+p025-t588	0	3	102.7		edition:2024 exercice:2022 statut:realisation
+p025-t588	0	4	95		edition:2023 exercice:2023 statut:objectif
+p025-t588	0	5	106.5		edition:2024 exercice:2024 statut:objectif
+p025-t588	0	6	97.8		edition:2024 exercice:2025 statut:objectif
+p025-t588	0	7	88.6		edition:2024 exercice:2026 statut:objectif
 p027-t265	*	*			budget:budget-general grandeur:ae mission:plan-de-relance programme:p362 unite:euro
 p027-t265	*	2			titre:t3
 p027-t265	*	3			titre:t5
@@ -545,6 +557,10 @@ p069-t261	6	3	0
 p069-t261	6	4	0		
 p069-t261	6	5	65985600		
 p069-t261	6	6	65985600		
+p082-t197	*	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre mission:plan-de-relance point-de-vue:citoyen programme:p364 publication:plf unite:nombre
+p082-t197	0	2	733200		edition:2024 exercice:2021 statut:realisation
+p082-t197	0	3	837029		edition:2024 exercice:2022 statut:realisation
+p082-t197	0	4	800000		edition:2023 exercice:2023 statut:objectif
 p084-t265	*	*			budget:budget-general grandeur:ae mission:plan-de-relance programme:p364 titre:t6 unite:euro
 p084-t265	0	2	0		action:p364-02 etape:lfi exercice:2023
 p084-t265	1	2	0		action:p364-02 etape:plf exercice:2024

@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p058-t562	*	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p058-t562	0	2	5543		edition:2008 exercice:2005 statut:realisation
+p058-t562	0	3	4942		edition:2008 exercice:2006 statut:realisation
+p058-t562	0	4	5002		comparateur:inferieur edition:2007 exercice:2007 statut:prevision
+p058-t562	0	5	4900		comparateur:inferieur edition:2008 exercice:2007 statut:prevision
+p058-t562	0	6	4400		comparateur:inferieur edition:2008 exercice:2008 statut:prevision
+p058-t562	0	7	4250		comparateur:inferieur edition:2008 exercice:2010 statut:objectif

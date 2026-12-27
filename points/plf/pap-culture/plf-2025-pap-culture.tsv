@@ -477,6 +477,13 @@ p129-t254	3	3	1066308911
 p129-t254	3	4	0		
 p129-t254	3	5	1041181797		
 p129-t254	3	6	1041181797		
+p186-t172	*	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf unite:pourcentage
+p186-t172	0	2	76		edition:2025 exercice:2022 statut:realisation
+p186-t172	0	3	79		edition:2025 exercice:2023 statut:realisation
+p186-t172	0	4	76		edition:2024 exercice:2024 statut:objectif
+p186-t172	0	5	78		edition:2025 exercice:2025 statut:objectif
+p186-t172	0	6	80		edition:2025 exercice:2026 statut:objectif
+p186-t172	0	7	82		edition:2025 exercice:2027 statut:objectif
 p190-t266	*	*			budget:budget-general grandeur:ae mission:culture programme:p361 unite:euro
 p190-t266	*	2			titre:t3
 p190-t266	*	3			titre:t5

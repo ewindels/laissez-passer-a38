@@ -1091,6 +1091,32 @@ p301-t261	7	3	1326595490
 p301-t261	7	4	57036316		
 p301-t261	7	5	1271197385		
 p301-t261	7	6	1328233701		
+p372-t236	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p372-t236	0	2	108.6		edition:2024 exercice:2021 statut:realisation
+p372-t236	0	3	102.7		edition:2024 exercice:2022 statut:realisation
+p372-t236	0	4	95		edition:2023 exercice:2023 statut:objectif
+p372-t236	0	5	106.5		edition:2024 exercice:2024 statut:objectif
+p372-t236	0	6	97.8		edition:2024 exercice:2025 statut:objectif
+p372-t236	0	7	88.6		edition:2024 exercice:2026 statut:objectif
+p373-t197	*	*			indicateur:part-des-voitures-electriques-dans-les-ventes-de-voitures-neuves mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf unite:pourcentage
+p373-t197	0	2	10		edition:2024 exercice:2021 statut:realisation
+p373-t197	0	3	13		edition:2024 exercice:2022 statut:realisation
+p373-t197	0	4	16		edition:2023 exercice:2023 statut:objectif
+p373-t197	0	5	21		edition:2024 exercice:2024 statut:objectif
+p373-t197	0	6	26		edition:2024 exercice:2025 statut:objectif
+p373-t197	0	7	31		edition:2024 exercice:2026 statut:objectif
+p381-t268	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p381-t268	0	2	81.5		edition:2024 exercice:2021 statut:realisation
+p381-t268	0	3	76.3		edition:2024 exercice:2022 statut:realisation
+p381-t268	0	4	87		edition:2023 exercice:2023 statut:objectif
+p381-t268	0	5	88		edition:2024 exercice:2024 statut:objectif
+p381-t268	0	6	89		edition:2024 exercice:2025 statut:objectif
+p381-t268	0	7	90		edition:2024 exercice:2026 statut:objectif
+p381-t657	*	*			edition:2024 indicateur:impact-de-l-usage-du-cheque-energie-sur-l-indicateur-de-precarite-energetique mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf unite:pourcentage
+p381-t657	0	2	-1.5		exercice:2021 statut:realisation
+p381-t657	0	5	-1.5		exercice:2024 statut:objectif
+p381-t657	0	6	-1.6		exercice:2025 statut:objectif
+p381-t657	0	7	-1.6		exercice:2026 statut:objectif
 p385-t265	*	*			budget:budget-general grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p385-t265	*	2			titre:t3
 p385-t265	*	3			titre:t6

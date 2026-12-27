@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p099-t231	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-logement-et-ville point-de-vue:citoyen programme:p135 unite:pourcentage
+p099-t231	0	2	33		edition:2014 exercice:2012 publication:plr statut:realisation
+p099-t231	0	3	45		edition:2014 exercice:2013 publication:plr statut:realisation
+p099-t231	0	4	44		edition:2014 exercice:2014 publication:plf statut:prevision
+p099-t231	0	5	44		edition:2015 exercice:2014 publication:plf statut:prevision
+p099-t231	0	6	45		edition:2014 exercice:2014 publication:plr statut:realisation
+p099-t231	0	7	44		edition:2014 exercice:2015 publication:plf statut:objectif

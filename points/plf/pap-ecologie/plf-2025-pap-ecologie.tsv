@@ -1587,6 +1587,32 @@ p248-t254	6	3	1311727135
 p248-t254	6	4	0		
 p248-t254	6	5	1308665346		
 p248-t254	6	6	1308665346		
+p305-t636	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p305-t636	0	2	102.7		edition:2025 exercice:2022 statut:realisation
+p305-t636	0	3	96.6		edition:2025 exercice:2023 statut:realisation
+p305-t636	0	4	106.5		edition:2024 exercice:2024 statut:objectif
+p305-t636	0	5	97.8		edition:2025 exercice:2025 statut:objectif
+p305-t636	0	6	88.6		edition:2025 exercice:2026 statut:objectif
+p305-t636	0	7	79.4		edition:2025 exercice:2027 statut:objectif
+p306-t625	*	*			indicateur:part-des-voitures-electriques-dans-les-ventes-de-voitures-neuves mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf unite:pourcentage
+p306-t625	0	2	10		edition:2025 exercice:2022 statut:realisation
+p306-t625	0	4	21		edition:2024 exercice:2024 statut:objectif
+p306-t625	0	5	26		edition:2025 exercice:2025 statut:objectif
+p306-t625	0	6	31		edition:2025 exercice:2026 statut:objectif
+p306-t625	0	7	42		edition:2025 exercice:2027 statut:objectif
+p312-t486	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p312-t486	0	2	76.3		edition:2025 exercice:2022 statut:realisation
+p312-t486	0	3	77.8		edition:2025 exercice:2023 statut:realisation
+p312-t486	0	4	88		edition:2024 exercice:2024 statut:objectif
+p312-t486	0	5	88		edition:2025 exercice:2025 statut:objectif
+p312-t486	0	6	88		edition:2025 exercice:2026 statut:objectif
+p312-t486	0	7	88		edition:2025 exercice:2027 statut:objectif
+p313-t256	*	*			indicateur:impact-de-l-usage-du-cheque-energie-sur-l-indicateur-de-precarite-energetique mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf unite:pourcentage
+p313-t256	0	2	-1.5		edition:2025 exercice:2022 statut:realisation
+p313-t256	0	4	-1.5		edition:2024 exercice:2024 statut:objectif
+p313-t256	0	5	-1.4		edition:2025 exercice:2025 statut:objectif
+p313-t256	0	6	-1.4		edition:2025 exercice:2026 statut:objectif
+p313-t256	0	7	-1.4		edition:2025 exercice:2027 statut:objectif
 p314-t266	*	*			budget:budget-general grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p314-t266	*	2			titre:t3
 p314-t266	*	3			titre:t6

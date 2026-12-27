@@ -651,6 +651,13 @@ p048-t254	14	3	888184418
 p048-t254	14	4	319889793		
 p048-t254	14	5	598565730		
 p048-t254	14	6	918455523		
+p113-t582	*	*			indicateur:delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels mission:direction-de-l-action-du-gouvernement point-de-vue:usager programme:p308 publication:plf unite:jour
+p113-t582	0	2	8		edition:2026 exercice:2023 statut:realisation
+p113-t582	0	3	7		edition:2026 exercice:2024 statut:realisation
+p113-t582	0	4	8		edition:2025 exercice:2025 statut:objectif
+p113-t582	0	5	6		edition:2026 exercice:2026 statut:objectif
+p113-t582	0	6	6		edition:2026 exercice:2027 statut:objectif
+p113-t582	0	7	6		edition:2026 exercice:2028 statut:objectif
 p128-t267	*	*			budget:budget-general grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
 p128-t267	*	2			titre:t2
 p128-t267	*	3			titre:t3

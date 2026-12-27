@@ -1,0 +1,28 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p033-t380	*	*			edition:2024 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+p033-t380	*	3			exercice:2023 statut:realisation
+p033-t380	*	7			exercice:2025 statut:objectif
+p033-t380	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p033-t380	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p033-t380	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p033-t380	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p033-t380	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p033-t380	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p033-t380	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p033-t380	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p033-t380	0	3	75		
+p033-t380	0	7	92		
+p033-t380	1	3	55.5		
+p033-t380	1	7	83		
+p033-t380	2	3	64.1		
+p033-t380	2	7	87		
+p033-t380	3	3	78.3		
+p033-t380	3	7	92		
+p033-t380	4	3	73		
+p033-t380	4	7	92		
+p033-t380	5	3	53.8		
+p033-t380	5	7	83		
+p033-t380	6	3	62.2		
+p033-t380	6	7	87		
+p033-t380	7	3	76.8		
+p033-t380	7	7	92		

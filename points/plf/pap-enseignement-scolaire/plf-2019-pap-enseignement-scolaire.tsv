@@ -304,6 +304,33 @@ p025-t205	32	1	71628765914		etape:lfi exercice:2018 grandeur:ae
 p025-t205	32	2	72793092764		etape:plf exercice:2019 grandeur:ae
 p025-t205	32	4	71558288634		etape:lfi exercice:2018 grandeur:cp
 p025-t205	32	5	72762473772		etape:plf exercice:2019 grandeur:cp
+p037-t331	*	*			edition:2019 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p037-t331	*	3			exercice:2017 statut:realisation
+p037-t331	*	7			exercice:2020 statut:objectif
+p037-t331	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p037-t331	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p037-t331	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p037-t331	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p037-t331	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p037-t331	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p037-t331	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p037-t331	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p037-t331	0	3	79.1		
+p037-t331	0	7	89		
+p037-t331	1	3	60.1		
+p037-t331	1	7	80		
+p037-t331	2	3	68.1		
+p037-t331	2	7	85		
+p037-t331	3	3	82.1		
+p037-t331	3	7	90		
+p037-t331	4	3	77.3		
+p037-t331	4	7	89		
+p037-t331	5	3	58.5		
+p037-t331	5	7	80		
+p037-t331	6	3	65.9		
+p037-t331	6	7	85		
+p037-t331	7	3	80.4		
+p037-t331	7	7	90		
 p044-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p044-t255	*	1			titre:t2
 p044-t255	*	2			titre:t3

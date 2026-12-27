@@ -89,6 +89,9 @@ p015-t193	27	2	1884803278
 p015-t193	27	5	1888133258		
 p015-t193	28	2	1767633278		
 p015-t193	28	5	1769033258		
+p025-t230	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
+p025-t230	0	2	18.2		edition:2027 exercice:2024 statut:realisation
+p025-t230	0	4	16		edition:2026 exercice:2026 statut:objectif
 p029-t267	*	*			budget:budget-general grandeur:ae mission:sante programme:p204 unite:euro
 p029-t267	*	2			titre:t2
 p029-t267	*	3			titre:t3

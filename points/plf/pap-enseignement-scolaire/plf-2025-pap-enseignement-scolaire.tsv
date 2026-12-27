@@ -374,6 +374,63 @@ p022-t240	122	2	87105630888
 p022-t240	122	5	87002150228		
 p022-t240	123	2	88828111773		
 p022-t240	123	5	88817133670		
+p034-t437	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p034-t437	*	2			exercice:2022 statut:realisation
+p034-t437	*	3			exercice:2023 statut:realisation
+p034-t437	*	5			exercice:2025 statut:objectif
+p034-t437	*	6			exercice:2026 statut:objectif
+p034-t437	*	7			exercice:2027 statut:objectif
+p034-t437	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-public
+p034-t437	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep-plus
+p034-t437	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-en-rep
+p034-t437	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-hors-rep-et-rep
+p034-t437	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-public
+p034-t437	9	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep-plus
+p034-t437	10	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-en-rep
+p034-t437	11	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-hors-rep-et-rep
+p034-t437	0	2	80.8		
+p034-t437	0	3	80.5		
+p034-t437	0	5	87		
+p034-t437	0	6	88		
+p034-t437	0	7	89		
+p034-t437	3	2	65.9		
+p034-t437	3	3	65.4		
+p034-t437	4	2	71.9		
+p034-t437	4	3	71.2		
+p034-t437	5	2	83.7		
+p034-t437	5	3	83.5		
+p034-t437	6	2	66.3		
+p034-t437	6	3	65.9		
+p034-t437	6	5	70		
+p034-t437	6	6	72		
+p034-t437	6	7	74		
+p034-t437	9	2	47.1		
+p034-t437	9	3	46.7		
+p034-t437	10	2	54.1		
+p034-t437	10	3	53.4		
+p034-t437	11	2	70.1		
+p034-t437	11	3	69.9		
+p036-t178	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p036-t178	*	3			exercice:2023 statut:realisation
+p036-t178	*	5			exercice:2025 statut:objectif
+p036-t178	*	6			exercice:2026 statut:objectif
+p036-t178	*	7			exercice:2027 statut:objectif
+p036-t178	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-public
+p036-t178	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-public
+p036-t178	0	3	54.6		
+p036-t178	0	5	60		
+p036-t178	0	6	62		
+p036-t178	0	7	64		
+p036-t178	3	3	37.7		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep-plus
+p036-t178	4	3	44.9		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-en-rep
+p036-t178	5	3	57.6		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-hors-rep-et-rep
+p036-t178	6	3	57.2		
+p036-t178	6	5	61		
+p036-t178	6	6	63		
+p036-t178	6	7	65		
+p036-t178	9	3	36.7		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep-plus
+p036-t178	10	3	43.8		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep
+p036-t178	11	3	61.1		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-hors-rep-et-rep
 p043-t266	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p043-t266	*	2			titre:t2
 p043-t266	*	3			titre:t3
@@ -1226,6 +1283,37 @@ p173-t254	7	3	8143063307
 p173-t254	7	4	5482672727		
 p173-t254	7	5	2670390580		
 p173-t254	7	6	8153063307		
+p211-t510	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p211-t510	*	2			exercice:2022 statut:realisation
+p211-t510	*	5			exercice:2025 statut:objectif
+p211-t510	*	6			exercice:2026 statut:objectif
+p211-t510	*	7			exercice:2027 statut:objectif
+p211-t510	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-manipuler-des-syllabes-total-enseignement-prive-sous-contrat
+p211-t510	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cp-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p211-t510	0	2	88.22		
+p211-t510	0	5	88.5		
+p211-t510	0	6	89		
+p211-t510	0	7	89.5		
+p211-t510	3	2	75.94		
+p211-t510	3	3	76.2		exercice:2023 statut:realisation
+p211-t510	3	5	77		
+p211-t510	3	6	77.2		
+p211-t510	3	7	77.5		
+p212-t732	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p212-t732	*	3			exercice:2023 statut:realisation
+p212-t732	*	5			exercice:2025 statut:objectif
+p212-t732	*	6			exercice:2026 statut:objectif
+p212-t732	*	7			exercice:2027 statut:objectif
+p212-t732	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-fluence-total-enseignement-prive-sous-contrat
+p212-t732	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-prive-sous-contrat
+p212-t732	0	3	67		
+p212-t732	0	5	67.5		
+p212-t732	0	6	67.7		
+p212-t732	0	7	68		
+p212-t732	3	3	67.2		
+p212-t732	3	5	68		
+p212-t732	3	6	68.5		
+p212-t732	3	7	69		
 p227-t266	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
 p227-t266	*	2			titre:t2
 p227-t266	*	3			titre:t3

@@ -1,0 +1,29 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p124-t464	*	*			mission:securite point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p124-t464	*	2			edition:2013 exercice:2010 statut:realisation
+p124-t464	*	3			edition:2013 exercice:2011 statut:realisation
+p124-t464	*	4			comparateur:inferieur edition:2012 exercice:2012 statut:prevision
+p124-t464	*	5			comparateur:inferieur edition:2013 exercice:2012 statut:prevision
+p124-t464	*	6			comparateur:inferieur edition:2013 exercice:2013 statut:prevision
+p124-t464	*	7			comparateur:inferieur edition:2013 exercice:2015 statut:objectif
+p124-t464	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p124-t464	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p124-t464	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p124-t464	0	2	3992		
+p124-t464	0	3	3963		
+p124-t464	0	4	3330		
+p124-t464	0	5	3600		
+p124-t464	0	6	3400		
+p124-t464	0	7	3000		
+p124-t464	1	2	180		
+p124-t464	1	3	148		
+p124-t464	1	4	160		
+p124-t464	1	5	150		
+p124-t464	1	6	140		
+p124-t464	1	7	130		
+p124-t464	2	2	4172		
+p124-t464	2	3	4111		
+p124-t464	2	4	3490		
+p124-t464	2	5	3750		
+p124-t464	2	6	3540		
+p124-t464	2	7	3130		

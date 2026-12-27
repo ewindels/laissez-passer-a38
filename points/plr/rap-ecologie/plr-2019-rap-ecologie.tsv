@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p455-t284	*	*			edition:2019 indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p345 unite:pourcentage
+p455-t284	0	2	82.5		exercice:2017 publication:plr statut:realisation
+p455-t284	0	3	78.4		exercice:2018 publication:plr statut:realisation
+p455-t284	0	4	95		exercice:2019 publication:plf statut:prevision
+p455-t284	0	5	86		exercice:2019 publication:plr statut:prevision
+p455-t284	0	7	95		comparateur:superieur exercice:2020 publication:plf statut:objectif

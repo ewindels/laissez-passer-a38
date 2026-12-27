@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p162-t283	*	*			indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p162-t283	0	2	42		edition:2009 exercice:2006 statut:realisation
+p162-t283	0	3	42		edition:2009 exercice:2007 statut:realisation
+p162-t283	0	4	46		edition:2008 exercice:2008 statut:prevision
+p162-t283	0	5	44		edition:2009 exercice:2008 statut:prevision
+p162-t283	0	6	46		edition:2009 exercice:2009 statut:prevision
+p162-t283	0	7	50		edition:2009 exercice:2011 statut:objectif

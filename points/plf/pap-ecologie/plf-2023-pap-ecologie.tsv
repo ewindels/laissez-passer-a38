@@ -1159,6 +1159,20 @@ p290-t258	7	3	1141512356
 p290-t258	7	4	53788876		
 p290-t258	7	5	1089361691		
 p290-t258	7	6	1143150567		
+p353-t669	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p353-t669	0	2	92.1		edition:2023 exercice:2020 statut:realisation
+p353-t669	0	3	80		edition:2023 exercice:2021 statut:realisation
+p353-t669	0	4	95		edition:2022 exercice:2022 statut:objectif
+p353-t669	0	5	95		edition:2023 exercice:2023 statut:objectif
+p353-t669	0	6	95		edition:2023 exercice:2024 statut:objectif
+p353-t669	0	7	81		edition:2023 exercice:2025 statut:objectif
+p359-t194	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p359-t194	0	2	81.3		edition:2023 exercice:2020 statut:realisation
+p359-t194	0	3	81.5		edition:2023 exercice:2021 statut:realisation
+p359-t194	0	4	87.5		edition:2022 exercice:2022 statut:objectif
+p359-t194	0	5	88		edition:2023 exercice:2023 statut:objectif
+p359-t194	0	6	89		edition:2023 exercice:2024 statut:objectif
+p359-t194	0	7	90		edition:2023 exercice:2025 statut:objectif
 p360-t263	*	*			budget:budget-general grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p360-t263	*	2			titre:t3
 p360-t263	*	3			titre:t6

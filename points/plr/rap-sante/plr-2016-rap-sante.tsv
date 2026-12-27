@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p028-t199	*	*			edition:2016 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
+p028-t199	0	2	29		exercice:2014 publication:plr statut:realisation
+p028-t199	0	3	29		exercice:2015 publication:plr statut:realisation
+p028-t199	0	4	28		exercice:2016 publication:plf statut:prevision
+p028-t199	0	7	27.4		exercice:2017 publication:plf statut:objectif

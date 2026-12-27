@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p113-t148	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranches-1-a-3 mission:ville-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p113-t148	9	2	56		edition:2012 exercice:2009 statut:realisation
+p113-t148	9	3	56		edition:2012 exercice:2010 statut:realisation
+p113-t148	9	4	10		edition:2011 exercice:2011 statut:prevision
+p113-t148	9	5	10		edition:2012 exercice:2011 statut:prevision
+p113-t148	9	6	12		edition:2012 exercice:2012 statut:prevision
+p113-t148	9	7	13		edition:2012 exercice:2013 statut:objectif

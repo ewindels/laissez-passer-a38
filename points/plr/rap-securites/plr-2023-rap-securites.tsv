@@ -1,0 +1,13 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p169-t353	*	*			edition:2023 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p169-t353	*	2			exercice:2021
+p169-t353	*	3			exercice:2022
+p169-t353	*	5			exercice:2023
+p169-t353	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p169-t353	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p169-t353	0	2	2944		
+p169-t353	0	3	3260		
+p169-t353	0	5	3170		
+p169-t353	3	2	183		
+p169-t353	3	3	170		
+p169-t353	3	5	136		

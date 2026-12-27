@@ -1,0 +1,17 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p022-t359	*	*			edition:2023 indicateur:nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plr unite:nombre
+p022-t359	0	2	2200		exercice:2021 statut:realisation
+p022-t359	0	3	23700		exercice:2022 statut:realisation
+p022-t359	0	4	15000		exercice:2023 statut:objectif
+p022-t359	0	5	29192		exercice:2023 statut:realisation
+p024-t553	*	*			edition:2023 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plr
+p024-t553	0	2	108.6		exercice:2021 statut:realisation
+p024-t553	0	3	102.7		exercice:2022 statut:realisation
+p024-t553	0	4	95		exercice:2023 statut:objectif
+p024-t553	0	5	96.6		exercice:2023 statut:realisation
+p024-t553	0	7	106.5		exercice:2024 statut:objectif
+p094-t616	*	*			edition:2023 indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre mission:plan-de-relance point-de-vue:citoyen programme:p364 publication:plr unite:nombre
+p094-t616	0	2	733200		exercice:2021 statut:realisation
+p094-t616	0	3	837029		exercice:2022 statut:realisation
+p094-t616	0	4	800000		exercice:2023 statut:objectif
+p094-t616	0	5	852235		exercice:2023 statut:realisation

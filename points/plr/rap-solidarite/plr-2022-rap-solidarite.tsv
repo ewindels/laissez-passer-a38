@@ -1,0 +1,19 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t260	*	*			edition:2022 exercice:2022 indicateur:part-des-beneficiaires-de-l-aah-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen publication:plr unite:pourcentage
+p013-t260	2	4	20.8		statut:objectif
+p013-t260	2	5	22		statut:realisation
+p025-t576	*	*			edition:2022 indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plr unite:pourcentage
+p025-t576	0	2	6		exercice:2020 statut:realisation
+p025-t576	0	3	6.3		exercice:2021 statut:realisation
+p025-t576	0	4	7		exercice:2022 statut:objectif
+p025-t576	0	5	5.8		exercice:2022 statut:realisation
+p025-t576	0	6	7		exercice:2023 statut:objectif
+p081-t348	*	*			edition:2022 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plr
+p081-t348	0	2	3		exercice:2020 statut:realisation
+p081-t348	0	3	1.7		exercice:2021 statut:realisation
+p081-t348	0	4	2		exercice:2022 statut:objectif
+p081-t348	0	5	2.1		exercice:2022 statut:realisation
+p081-t348	0	6	1.5		exercice:2023 statut:objectif
+p086-t269	*	*			edition:2022 exercice:2022 indicateur:part-des-beneficiaires-de-l-aah-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p157 publication:plr unite:pourcentage
+p086-t269	2	4	20.8		statut:objectif
+p086-t269	2	5	22		statut:realisation

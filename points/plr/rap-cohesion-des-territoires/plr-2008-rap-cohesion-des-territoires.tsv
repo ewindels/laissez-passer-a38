@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p131-t475	*	*			edition:2008 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
+p131-t475	0	2	42		exercice:2006 publication:plr statut:realisation
+p131-t475	0	3	42		exercice:2007 publication:plr statut:realisation
+p131-t475	0	4	46		exercice:2008 publication:plf statut:prevision
+p131-t475	0	5	44		exercice:2008 publication:plr statut:prevision
+p131-t475	0	6	42		exercice:2008 publication:plr statut:realisation
+p131-t475	0	7	50		exercice:2009 publication:plf statut:objectif

@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p085-t485	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-logement-et-ville point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p085-t485	0	2	30		edition:2014 exercice:2011 statut:realisation
+p085-t485	0	3	33		edition:2014 exercice:2012 statut:realisation
+p085-t485	0	4	33		edition:2013 exercice:2013 statut:prevision
+p085-t485	0	5	44		edition:2014 exercice:2013 statut:prevision
+p085-t485	0	6	44		edition:2014 exercice:2014 statut:prevision
+p085-t485	0	7	44		edition:2014 exercice:2015 statut:objectif

@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p104-t558	*	*			edition:2011 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
+p104-t558	0	2	39.2		exercice:2009 publication:plr statut:realisation
+p104-t558	0	3	39.4		exercice:2010 publication:plr statut:realisation
+p104-t558	0	4	40		exercice:2011 publication:plf statut:prevision
+p104-t558	0	5	41		exercice:2011 publication:plr statut:prevision
+p104-t558	0	6	38.7		exercice:2011 publication:plr statut:realisation
+p104-t558	0	7	40		exercice:2013 publication:plf statut:objectif

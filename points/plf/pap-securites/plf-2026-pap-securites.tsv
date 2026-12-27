@@ -1645,6 +1645,15 @@ p113-t254	15	3	11159701534
 p113-t254	15	4	9152624242		
 p113-t254	15	5	1939284548		
 p113-t254	15	6	11091908790		
+p137-t418	*	*			edition:2026 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p137-t418	*	2			exercice:2023
+p137-t418	*	3			exercice:2024
+p137-t418	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p137-t418	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p137-t418	0	2	3167		
+p137-t418	0	3	3193		
+p137-t418	3	2	135		
+p137-t418	3	3	160		
 p141-t267	*	*			budget:budget-general grandeur:ae mission:securites programme:p207 unite:euro
 p141-t267	*	2			titre:t3
 p141-t267	*	3			titre:t5

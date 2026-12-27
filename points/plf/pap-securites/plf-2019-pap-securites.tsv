@@ -825,6 +825,15 @@ p103-t224	15	3	9495663887
 p103-t224	15	4	7474870819		
 p103-t224	15	5	1330574630		
 p103-t224	15	6	8805445449		
+p134-t396	*	*			edition:2019 mission:securites point-de-vue:citoyen programme:p207 publication:plf statut:realisation unite:nombre
+p134-t396	*	2			exercice:2016
+p134-t396	*	3			exercice:2017
+p134-t396	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p134-t396	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p134-t396	0	2	3477		
+p134-t396	0	3	3448		
+p134-t396	1	2	178		
+p134-t396	1	3	152		
 p138-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:securites programme:p207 unite:euro
 p138-t255	*	1			titre:t3
 p138-t255	*	2			titre:t5

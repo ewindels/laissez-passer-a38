@@ -1,0 +1,14 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p026-t513	*	*			edition:2020 indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 unite:pourcentage
+p026-t513	0	2	7.1		exercice:2018 publication:plr statut:realisation
+p026-t513	0	3	5.5		exercice:2019 publication:plr statut:realisation
+p026-t513	0	4	7.1		exercice:2020 publication:plf statut:prevision
+p026-t513	0	5	5.7		exercice:2020 publication:plr statut:prevision
+p026-t513	0	6	6		exercice:2020 publication:plr statut:realisation
+p026-t513	0	7	8		exercice:2020 publication:plf statut:objectif
+p079-t290	*	*			edition:2020 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+p079-t290	0	2	1.7		exercice:2018 publication:plr statut:realisation
+p079-t290	0	3	1.5		exercice:2019 publication:plr statut:realisation
+p079-t290	0	4	1.5		exercice:2020 publication:plf statut:prevision
+p079-t290	0	5	1.5		exercice:2020 publication:plr statut:prevision
+p079-t290	0	6	3		exercice:2020 publication:plr statut:realisation

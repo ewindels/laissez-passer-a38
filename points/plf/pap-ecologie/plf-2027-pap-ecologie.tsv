@@ -1703,6 +1703,32 @@ p271-t254	7	3	2225328812
 p271-t254	7	4	0		
 p271-t254	7	5	1575599011		
 p271-t254	7	6	1575599011		
+p323-t559	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p323-t559	0	2	93.8		edition:2027 exercice:2024 statut:realisation
+p323-t559	0	3	88.8		edition:2027 exercice:2025 statut:realisation
+p323-t559	0	4	88.6		edition:2026 exercice:2026 statut:objectif
+p323-t559	0	5	79.4		edition:2027 exercice:2027 statut:objectif
+p323-t559	0	6	70.2		edition:2027 exercice:2028 statut:objectif
+p323-t559	0	7	61		edition:2027 exercice:2029 statut:objectif
+p324-t204	*	*			indicateur:part-des-voitures-electriques-dans-les-ventes-de-voitures-neuves mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf unite:pourcentage
+p324-t204	0	2	17		edition:2027 exercice:2024 statut:realisation
+p324-t204	0	3	20		edition:2027 exercice:2025 statut:realisation
+p324-t204	0	4	32		edition:2026 exercice:2026 statut:objectif
+p324-t204	0	5	38		edition:2027 exercice:2027 statut:objectif
+p324-t204	0	6	47		edition:2027 exercice:2028 statut:objectif
+p324-t204	0	7	57		edition:2027 exercice:2029 statut:objectif
+p328-t581	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p328-t581	0	2	78.45		edition:2027 exercice:2024 statut:realisation
+p328-t581	0	3	76.8		edition:2027 exercice:2025 statut:realisation
+p328-t581	0	4	88		edition:2026 exercice:2026 statut:objectif
+p328-t581	0	5	88		edition:2027 exercice:2027 statut:objectif
+p328-t581	0	6	88		edition:2027 exercice:2028 statut:objectif
+p328-t581	0	7	88		edition:2027 exercice:2029 statut:objectif
+p329-t310	*	*			indicateur:impact-de-l-usage-du-cheque-energie-sur-l-indicateur-de-precarite-energetique mission:ecologie-developpement-et-mobilite-durables point-de-vue:usager programme:p174 publication:plf statut:objectif unite:pourcentage
+p329-t310	0	4	-1.5		edition:2026 exercice:2026
+p329-t310	0	5	-1.5		edition:2027 exercice:2027
+p329-t310	0	6	-1.5		edition:2027 exercice:2028
+p329-t310	0	7	-1.5		edition:2027 exercice:2029
 p330-t267	*	*			budget:budget-general grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p330-t267	*	2			titre:t3
 p330-t267	*	3			titre:t6

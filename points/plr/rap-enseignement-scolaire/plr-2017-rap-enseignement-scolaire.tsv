@@ -1,0 +1,46 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p033-t332	*	*			exercice:2017 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 unite:pourcentage
+p033-t332	*	4			edition:2017 publication:plf statut:prevision
+p033-t332	*	5			edition:2018 publication:plf statut:prevision
+p033-t332	*	6			edition:2017 publication:plr statut:realisation
+p033-t332	*	7			edition:2017 publication:plf statut:objectif
+p033-t332	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p033-t332	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p033-t332	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p033-t332	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p033-t332	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p033-t332	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p033-t332	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p033-t332	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p033-t332	0	4	85		
+p033-t332	0	5	85		
+p033-t332	0	6	79.1		
+p033-t332	0	7	85		
+p033-t332	1	4	68		
+p033-t332	1	5	68		
+p033-t332	1	6	60.1		
+p033-t332	1	7	68		
+p033-t332	2	4	75		
+p033-t332	2	5	75		
+p033-t332	2	6	68.1		
+p033-t332	2	7	75		
+p033-t332	3	4	87		
+p033-t332	3	5	87		
+p033-t332	3	6	82.1		
+p033-t332	3	7	87		
+p033-t332	4	4	84		
+p033-t332	4	5	84		
+p033-t332	4	6	77.3		
+p033-t332	4	7	84		
+p033-t332	5	4	72		
+p033-t332	5	5	72		
+p033-t332	5	6	58.5		
+p033-t332	5	7	72		
+p033-t332	6	4	76		
+p033-t332	6	5	76		
+p033-t332	6	6	65.9		
+p033-t332	6	7	76		
+p033-t332	7	4	86		
+p033-t332	7	5	86		
+p033-t332	7	6	80.4		
+p033-t332	7	7	86		

@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p017-t308	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791
+p017-t308	0	2	110.4		edition:2018 exercice:2016 publication:plr statut:realisation
+p017-t308	0	3	110.9		edition:2018 exercice:2017 publication:plr statut:realisation
+p017-t308	0	4	105		edition:2018 exercice:2018 publication:plf statut:prevision
+p017-t308	0	5	112		edition:2019 exercice:2018 publication:plf statut:prevision
+p017-t308	0	6	111.7		edition:2018 exercice:2018 publication:plr statut:realisation
+p017-t308	0	7	95		edition:2018 exercice:2020 publication:plf statut:objectif

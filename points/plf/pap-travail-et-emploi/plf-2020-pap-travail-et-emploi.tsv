@@ -342,6 +342,21 @@ p041-t232	7	3	6371427701
 p041-t232	7	4	0		
 p041-t232	7	5	6339160433		
 p041-t232	7	6	6339160433		
+p089-t279	*	*			mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plf
+p089-t279	*	3			edition:2020 exercice:2018 statut:realisation
+p089-t279	*	6			edition:2020 exercice:2020 statut:prevision
+p089-t279	*	7			edition:2020 exercice:2020 statut:objectif
+p089-t279	0	*			indicateur:nombre-de-contrats-d-apprentissage-conclus-au-31-decembre unite:nombre
+p089-t279	1	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 unite:pourcentage
+p089-t279	0	2	294925		edition:2020 exercice:2017 statut:realisation
+p089-t279	0	3	317315		
+p089-t279	0	6	325000		
+p089-t279	0	7	325000		
+p089-t279	1	3	61.2		
+p089-t279	1	4	70		edition:2019 exercice:2019 statut:prevision
+p089-t279	1	5	70		edition:2020 exercice:2019 statut:prevision
+p089-t279	1	6	71		
+p089-t279	1	7	71		
 p095-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
 p095-t262	*	1			titre:t3
 p095-t262	*	2			titre:t6

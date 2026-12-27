@@ -1,0 +1,15 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p390-t274	*	*			edition:2020 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174
+p390-t274	0	2	111.7		exercice:2018 publication:plr statut:realisation
+p390-t274	0	3	111.5		exercice:2019 publication:plr statut:realisation
+p390-t274	0	4	95		exercice:2020 publication:plf statut:prevision
+p390-t274	0	5	95		exercice:2020 publication:plr statut:prevision
+p390-t274	0	6	92.1		exercice:2020 publication:plr statut:realisation
+p390-t274	0	7	95		exercice:2020 publication:plf statut:objectif
+p394-t518	*	*			edition:2020 indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 unite:pourcentage
+p394-t518	0	2	78.4		exercice:2018 publication:plr statut:realisation
+p394-t518	0	3	79.5		exercice:2019 publication:plr statut:realisation
+p394-t518	0	4	93		exercice:2020 publication:plf statut:prevision
+p394-t518	0	5	87		exercice:2020 publication:plr statut:prevision
+p394-t518	0	6	72.4		exercice:2020 publication:plr statut:realisation
+p394-t518	0	7	93		exercice:2020 publication:plf statut:objectif

@@ -1,0 +1,100 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t628	*	*			mission:enseignement-scolaire point-de-vue:citoyen publication:plf unite:pourcentage
+p013-t628	*	2			edition:2016 exercice:2013 statut:realisation
+p013-t628	*	4			edition:2015 exercice:2015 statut:prevision
+p013-t628	*	5			edition:2016 exercice:2015 statut:prevision
+p013-t628	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-total
+p013-t628	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep-plus
+p013-t628	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep
+p013-t628	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-hors-rep-et-rep
+p013-t628	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-total
+p013-t628	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep-plus
+p013-t628	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep
+p013-t628	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-hors-rep-et-rep
+p013-t628	0	2	78.6		
+p013-t628	0	4	82		
+p013-t628	0	5	82		
+p013-t628	1	2	62.5		
+p013-t628	1	4	65		
+p013-t628	1	5	65		
+p013-t628	2	2	69.8		
+p013-t628	2	4	72		
+p013-t628	2	5	72		
+p013-t628	3	2	81.8		
+p013-t628	3	4	83		
+p013-t628	3	5	83		
+p013-t628	4	2	69.6		
+p013-t628	4	4	72		
+p013-t628	4	5	72		
+p013-t628	5	2	47.3		
+p013-t628	5	4	50		
+p013-t628	5	5	50		
+p013-t628	6	2	56.5		
+p013-t628	6	4	57		
+p013-t628	6	5	57		
+p013-t628	7	2	74.2		
+p013-t628	7	4	77		
+p013-t628	7	5	77		
+p039-t471	*	*			edition:2016 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p039-t471	*	3			exercice:2014 statut:realisation
+p039-t471	*	7			exercice:2017 statut:objectif
+p039-t471	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-total
+p039-t471	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-en-rep-plus
+p039-t471	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-en-rep
+p039-t471	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-hors-rep-et-rep
+p039-t471	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-total
+p039-t471	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-en-rep-plus
+p039-t471	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-en-rep
+p039-t471	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-3-du-socle-mathematiques-hors-rep-et-rep
+p039-t471	0	3	80.8		
+p039-t471	0	7	85		
+p039-t471	1	3	59.4		
+p039-t471	1	7	68		
+p039-t471	2	3	73.4		
+p039-t471	2	7	75		
+p039-t471	3	3	83.4		
+p039-t471	3	7	87		
+p039-t471	4	3	81.9		
+p039-t471	4	7	84		
+p039-t471	5	3	68.6		
+p039-t471	5	7	72		
+p039-t471	6	3	73.3		
+p039-t471	6	7	76		
+p039-t471	7	3	84.2		
+p039-t471	7	7	86		
+p040-t488	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p040-t488	*	2			edition:2016 exercice:2013 statut:realisation
+p040-t488	*	4			edition:2015 exercice:2015 statut:prevision
+p040-t488	*	5			edition:2016 exercice:2015 statut:prevision
+p040-t488	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-total
+p040-t488	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep-plus
+p040-t488	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-en-rep
+p040-t488	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-1-du-socle-langue-francaise-hors-rep-et-rep
+p040-t488	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-total
+p040-t488	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep-plus
+p040-t488	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-en-rep
+p040-t488	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-cm2-competence-3-du-socle-mathematiques-et-sciences-hors-rep-et-rep
+p040-t488	0	2	78.6		
+p040-t488	0	4	82		
+p040-t488	0	5	82		
+p040-t488	1	2	62.5		
+p040-t488	1	4	65		
+p040-t488	1	5	65		
+p040-t488	2	2	69.8		
+p040-t488	2	4	72		
+p040-t488	2	5	72		
+p040-t488	3	2	81.8		
+p040-t488	3	4	83		
+p040-t488	3	5	83		
+p040-t488	4	2	69.6		
+p040-t488	4	4	72		
+p040-t488	4	5	72		
+p040-t488	5	2	47.3		
+p040-t488	5	4	50		
+p040-t488	5	5	50		
+p040-t488	6	2	56.5		
+p040-t488	6	4	57		
+p040-t488	6	5	57		
+p040-t488	7	2	74.2		
+p040-t488	7	4	77		
+p040-t488	7	5	77		

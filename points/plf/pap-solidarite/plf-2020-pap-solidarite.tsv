@@ -163,6 +163,13 @@ p014-t249	16	1	23876785616		etape:lfi exercice:2019 grandeur:ae
 p014-t249	16	2	25520663179		etape:plf exercice:2020 grandeur:ae
 p014-t249	16	4	23899461978		etape:lfi exercice:2019 grandeur:cp
 p014-t249	16	5	25492387942		etape:plf exercice:2020 grandeur:cp
+p028-t567	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p028-t567	0	2	7.1		edition:2020 exercice:2017 statut:realisation
+p028-t567	0	3	7.1		edition:2020 exercice:2018 statut:realisation
+p028-t567	0	4	4.3		edition:2019 exercice:2019 statut:prevision
+p028-t567	0	5	7.1		edition:2020 exercice:2019 statut:prevision
+p028-t567	0	6	7.1		edition:2020 exercice:2020 statut:prevision
+p028-t567	0	7	8		edition:2020 exercice:2020 statut:objectif
 p031-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
 p031-t262	*	1			titre:t2
 p031-t262	*	2			titre:t3
@@ -424,6 +431,12 @@ p037-t232	8	3	11933988876
 p037-t232	8	4	1947603		
 p037-t232	8	5	11932041273		
 p037-t232	8	6	11933988876		
+p062-t671	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plf
+p062-t671	0	2	1.8		edition:2020 exercice:2017 statut:realisation
+p062-t671	0	3	1.7		edition:2020 exercice:2018 statut:realisation
+p062-t671	0	4	1.5		edition:2019 exercice:2019 statut:prevision
+p062-t671	0	5	1.5		edition:2020 exercice:2019 statut:prevision
+p062-t671	0	6	1.5		edition:2020 exercice:2020 statut:prevision
 p069-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
 p069-t262	*	1			titre:t3
 p069-t262	*	2			titre:t6

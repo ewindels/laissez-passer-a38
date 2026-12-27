@@ -1,0 +1,37 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p037-t536	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p037-t536	*	4			edition:2017 exercice:2017 statut:prevision
+p037-t536	*	5			edition:2018 exercice:2017 statut:prevision
+p037-t536	*	7			edition:2018 exercice:2020 statut:objectif
+p037-t536	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p037-t536	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p037-t536	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p037-t536	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p037-t536	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p037-t536	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p037-t536	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p037-t536	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p037-t536	0	4	85		
+p037-t536	0	5	85		
+p037-t536	0	7	89		
+p037-t536	1	4	68		
+p037-t536	1	5	68		
+p037-t536	1	7	80		
+p037-t536	2	4	75		
+p037-t536	2	5	75		
+p037-t536	2	7	85		
+p037-t536	3	4	87		
+p037-t536	3	5	87		
+p037-t536	3	7	90		
+p037-t536	4	4	84		
+p037-t536	4	5	84		
+p037-t536	4	7	89		
+p037-t536	5	4	72		
+p037-t536	5	5	72		
+p037-t536	5	7	80		
+p037-t536	6	4	76		
+p037-t536	6	5	76		
+p037-t536	6	7	85		
+p037-t536	7	4	86		
+p037-t536	7	5	86		
+p037-t536	7	7	90		

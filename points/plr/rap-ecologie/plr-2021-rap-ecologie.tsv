@@ -1,0 +1,15 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p398-t316	*	*			edition:2021 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174
+p398-t316	0	2	111.5		exercice:2019 publication:plr statut:realisation
+p398-t316	0	3	92.1		exercice:2020 publication:plr statut:realisation
+p398-t316	0	4	95		exercice:2021 publication:plf statut:prevision
+p398-t316	0	5	83		exercice:2021 publication:plr statut:prevision
+p398-t316	0	6	73.6		exercice:2021 publication:plr statut:realisation
+p398-t316	0	7	95		exercice:2023 publication:plf statut:objectif
+p402-t521	*	*			edition:2021 indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 unite:pourcentage
+p402-t521	0	2	80.4		exercice:2019 publication:plr statut:realisation
+p402-t521	0	3	80.6		exercice:2020 publication:plr statut:realisation
+p402-t521	0	4	88		exercice:2021 publication:plf statut:prevision
+p402-t521	0	5	87.5		exercice:2021 publication:plr statut:prevision
+p402-t521	0	6	73.32		exercice:2021 publication:plr statut:realisation
+p402-t521	0	7	88		exercice:2023 publication:plf statut:objectif

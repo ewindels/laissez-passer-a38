@@ -1,4 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p013-t378	2	6	10.2		edition:2022 exercice:2022 indicateur:part-des-beneficiaires-de-l-aah-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen publication:plf statut:prevision unite:pourcentage
 p015-t249	*	*			budget:budget-general mission:solidarite-insertion-et-egalite-des-chances unite:euro
 p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae
 p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
@@ -173,6 +174,13 @@ p018-t249	16	1	26256284638		etape:lfi exercice:2021 grandeur:ae
 p018-t249	16	2	27865603763		etape:plf exercice:2022 grandeur:ae
 p018-t249	16	4	26253098837		etape:lfi exercice:2021 grandeur:cp
 p018-t249	16	5	27605479307		etape:plf exercice:2022 grandeur:cp
+p033-t443	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p033-t443	0	2	5.5		edition:2022 exercice:2019 statut:realisation
+p033-t443	0	3	6		edition:2022 exercice:2020 statut:realisation
+p033-t443	0	4	6		edition:2021 exercice:2021 statut:prevision
+p033-t443	0	5	7		edition:2022 exercice:2021 statut:prevision
+p033-t443	0	6	7		edition:2022 exercice:2022 statut:prevision
+p033-t443	0	7	7		edition:2022 exercice:2023 statut:objectif
 p036-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
 p036-t262	*	1			titre:t2
 p036-t262	*	2			titre:t3
@@ -451,6 +459,14 @@ p042-t286	9	3	13141875130
 p042-t286	9	4	1947603		
 p042-t286	9	5	13139927527		
 p042-t286	9	6	13141875130		
+p073-t189	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plf
+p073-t189	0	2	1.5		edition:2022 exercice:2019 statut:realisation
+p073-t189	0	3	3		edition:2022 exercice:2020 statut:realisation
+p073-t189	0	4	1.5		edition:2021 exercice:2021 statut:prevision
+p073-t189	0	5	1.5		edition:2022 exercice:2021 statut:prevision
+p073-t189	0	6	2		edition:2022 exercice:2022 statut:prevision
+p073-t189	0	7	1.5		edition:2022 exercice:2023 statut:objectif
+p076-t177	2	6	10.2		edition:2022 exercice:2022 indicateur:part-des-beneficiaires-de-l-aah-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p157 publication:plf statut:prevision unite:pourcentage
 p078-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
 p078-t262	*	1			titre:t3
 p078-t262	*	2			titre:t6

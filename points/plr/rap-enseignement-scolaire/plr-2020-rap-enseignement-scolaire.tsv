@@ -1,0 +1,46 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p039-t282	*	*			edition:2020 exercice:2020 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 unite:pourcentage
+p039-t282	*	4			publication:plf statut:prevision
+p039-t282	*	5			publication:plr statut:prevision
+p039-t282	*	6			publication:plr statut:realisation
+p039-t282	*	7			publication:plf statut:objectif
+p039-t282	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p039-t282	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p039-t282	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p039-t282	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p039-t282	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p039-t282	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p039-t282	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p039-t282	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p039-t282	0	4	85		
+p039-t282	0	5	85		
+p039-t282	0	6	71.3		
+p039-t282	0	7	89		
+p039-t282	1	4	75		
+p039-t282	1	5	72		
+p039-t282	1	6	52.1		
+p039-t282	1	7	80		
+p039-t282	2	4	80		
+p039-t282	2	5	78		
+p039-t282	2	6	54.9		
+p039-t282	2	7	85		
+p039-t282	3	4	87		
+p039-t282	3	5	87		
+p039-t282	3	6	75.5		
+p039-t282	3	7	90		
+p039-t282	4	4	84		
+p039-t282	4	5	84		
+p039-t282	4	6	69		
+p039-t282	4	7	89		
+p039-t282	5	4	74		
+p039-t282	5	5	71		
+p039-t282	5	6	51.3		
+p039-t282	5	7	80		
+p039-t282	6	4	78		
+p039-t282	6	5	77		
+p039-t282	6	6	52.4		
+p039-t282	6	7	85		
+p039-t282	7	4	86		
+p039-t282	7	5	86		
+p039-t282	7	6	73.1		
+p039-t282	7	7	90		

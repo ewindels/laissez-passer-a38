@@ -1,0 +1,29 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p115-t493	*	*			mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p115-t493	*	2			edition:2012 exercice:2009 statut:realisation
+p115-t493	*	3			edition:2012 exercice:2010 statut:realisation
+p115-t493	*	4			comparateur:inferieur edition:2011 exercice:2011 statut:prevision
+p115-t493	*	5			comparateur:inferieur edition:2012 exercice:2011 statut:prevision
+p115-t493	*	6			comparateur:inferieur edition:2012 exercice:2012 statut:prevision
+p115-t493	*	7			comparateur:inferieur edition:2012 exercice:2013 statut:objectif
+p115-t493	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p115-t493	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p115-t493	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p115-t493	0	2	4273		
+p115-t493	0	3	3992		
+p115-t493	0	4	3375		
+p115-t493	0	5	3660		
+p115-t493	0	6	3330		
+p115-t493	0	7	3000		
+p115-t493	1	2	170		
+p115-t493	1	3	180		
+p115-t493	1	4	155		
+p115-t493	1	5	170		
+p115-t493	1	6	160		
+p115-t493	1	7	150		
+p115-t493	2	2	4443		
+p115-t493	2	3	4172		
+p115-t493	2	4	3530		
+p115-t493	2	5	3830		
+p115-t493	2	6	3490		
+p115-t493	2	7	3150		

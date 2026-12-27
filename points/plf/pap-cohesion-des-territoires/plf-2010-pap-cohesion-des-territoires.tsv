@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p104-t448	*	*			indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p104-t448	0	2	42		edition:2010 exercice:2007 statut:realisation
+p104-t448	0	3	42		edition:2010 exercice:2008 statut:realisation
+p104-t448	0	4	46		edition:2009 exercice:2009 statut:prevision
+p104-t448	0	5	46		edition:2010 exercice:2009 statut:prevision
+p104-t448	0	6	48		edition:2010 exercice:2010 statut:prevision
+p104-t448	0	7	50		edition:2010 exercice:2011 statut:objectif

@@ -1,4 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p017-t352	*	*			indicateur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup mission:recherche-et-enseignement-superieur point-de-vue:usager publication:plf unite:pourcentage
+p017-t352	0	2	94		edition:2027 exercice:2024 statut:realisation
+p017-t352	0	3	94		edition:2027 exercice:2025 statut:realisation
+p017-t352	0	4	93		edition:2026 exercice:2026 statut:objectif
+p017-t352	0	5	93		edition:2027 exercice:2027 statut:objectif
+p017-t352	0	6	93		edition:2027 exercice:2028 statut:objectif
+p017-t352	0	7	93		edition:2027 exercice:2029 statut:objectif
 p030-t193	*	*			budget:budget-general mission:recherche-et-enseignement-superieur unite:euro
 p030-t193	*	2			grandeur:ae
 p030-t193	*	5			grandeur:cp

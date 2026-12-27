@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p058-t262	*	*			edition:2007 indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:transports point-de-vue:citoyen programme:p207 unite:nombre
+p058-t262	0	2	5543		exercice:2005 publication:plr statut:realisation
+p058-t262	0	3	4942		exercice:2006 publication:plr statut:realisation
+p058-t262	0	4	5002		comparateur:inferieur exercice:2007 publication:plf statut:prevision
+p058-t262	0	5	4900		comparateur:inferieur exercice:2007 publication:plr statut:prevision
+p058-t262	0	6	4841		exercice:2007 publication:plr statut:realisation
+p058-t262	0	7	4250		comparateur:inferieur exercice:2010 publication:plf statut:objectif

@@ -1437,6 +1437,20 @@ p296-t286	7	3	1065970916
 p296-t286	7	4	50668264		
 p296-t286	7	5	1021940863		
 p296-t286	7	6	1072609127		
+p358-t608	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf
+p358-t608	0	2	111.5		edition:2022 exercice:2019 statut:realisation
+p358-t608	0	3	92.1		edition:2022 exercice:2020 statut:realisation
+p358-t608	0	4	95		edition:2021 exercice:2021 statut:prevision
+p358-t608	0	5	83		edition:2022 exercice:2021 statut:prevision
+p358-t608	0	6	95		edition:2022 exercice:2022 statut:prevision
+p358-t608	0	7	95		edition:2022 exercice:2023 statut:objectif
+p363-t642	*	*			indicateur:taux-d-usage-du-cheque-energie mission:ecologie-developpement-et-mobilite-durables point-de-vue:citoyen programme:p174 publication:plf unite:pourcentage
+p363-t642	0	2	80.4		edition:2022 exercice:2019 statut:realisation
+p363-t642	0	3	80.6		edition:2022 exercice:2020 statut:realisation
+p363-t642	0	4	88		edition:2021 exercice:2021 statut:prevision
+p363-t642	0	5	87.5		edition:2022 exercice:2021 statut:prevision
+p363-t642	0	6	87.5		edition:2022 exercice:2022 statut:prevision
+p363-t642	0	7	88		edition:2022 exercice:2023 statut:objectif
 p365-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
 p365-t262	*	1			titre:t3
 p365-t262	*	2			titre:t6

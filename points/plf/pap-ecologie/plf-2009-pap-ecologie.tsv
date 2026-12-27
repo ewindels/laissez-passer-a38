@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p110-t524	*	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer mission:ecologie-developpement-et-amenagement-durables point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p110-t524	0	2	4942		edition:2009 exercice:2006 statut:realisation
+p110-t524	0	3	4838		edition:2009 exercice:2007 statut:realisation
+p110-t524	0	4	4400		comparateur:inferieur edition:2008 exercice:2008 statut:prevision
+p110-t524	0	5	4400		comparateur:inferieur edition:2009 exercice:2008 statut:prevision
+p110-t524	0	6	4080		comparateur:inferieur edition:2009 exercice:2009 statut:prevision
+p110-t524	0	7	3000		comparateur:inferieur edition:2009 exercice:2012 statut:objectif

@@ -374,6 +374,33 @@ p022-t250	122	2	82550687404
 p022-t250	122	5	82397076350		
 p022-t250	123	2	86937330888		
 p022-t250	123	5	86833850228		
+p034-t715	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf statut:objectif unite:pourcentage
+p034-t715	*	4			edition:2023 exercice:2023
+p034-t715	*	7			edition:2024 exercice:2026
+p034-t715	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
+p034-t715	1	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep-plus
+p034-t715	2	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-en-rep
+p034-t715	3	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-hors-rep-et-rep
+p034-t715	4	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-total
+p034-t715	5	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep-plus
+p034-t715	6	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-en-rep
+p034-t715	7	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langages-mathematiques-scientifiques-et-informatiques-hors-rep-et-rep
+p034-t715	0	4	89		
+p034-t715	0	7	92		
+p034-t715	1	4	80		
+p034-t715	1	7	83		
+p034-t715	2	4	85		
+p034-t715	2	7	87		
+p034-t715	3	4	90		
+p034-t715	3	7	92		
+p034-t715	4	4	89		
+p034-t715	4	7	92		
+p034-t715	5	4	80		
+p034-t715	5	7	83		
+p034-t715	6	4	85		
+p034-t715	6	7	87		
+p034-t715	7	4	90		
+p034-t715	7	7	92		
 p043-t265	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
 p043-t265	*	2			titre:t2
 p043-t265	*	3			titre:t3

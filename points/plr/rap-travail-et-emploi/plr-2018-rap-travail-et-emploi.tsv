@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p095-t314	*	*			indicateur:part-des-apprentis-preparant-un-diplome-de-niveau-3-et-4 mission:travail-et-emploi point-de-vue:citoyen programme:p103 unite:pourcentage
+p095-t314	1	2	63		edition:2018 exercice:2016 publication:plr statut:realisation
+p095-t314	1	4	70		edition:2018 exercice:2018 publication:plf statut:prevision
+p095-t314	1	5	70		edition:2019 exercice:2018 publication:plf statut:prevision
+p095-t314	1	7	71		edition:2018 exercice:2020 publication:plf statut:objectif

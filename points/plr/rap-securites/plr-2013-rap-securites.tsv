@@ -1,0 +1,29 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p144-t280	*	*			mission:securite point-de-vue:citoyen programme:p207 unite:nombre
+p144-t280	*	2			edition:2013 exercice:2011 publication:plr statut:realisation
+p144-t280	*	3			edition:2013 exercice:2012 publication:plr statut:realisation
+p144-t280	*	4			comparateur:inferieur edition:2013 exercice:2013 publication:plf statut:prevision
+p144-t280	*	5			comparateur:inferieur edition:2014 exercice:2013 publication:plf statut:prevision
+p144-t280	*	6			edition:2013 exercice:2013 publication:plr statut:realisation
+p144-t280	*	7			comparateur:inferieur edition:2013 exercice:2015 publication:plf statut:objectif
+p144-t280	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p144-t280	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p144-t280	2	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine-et-departements-d-outre-mer
+p144-t280	0	2	3963		
+p144-t280	0	3	3653		
+p144-t280	0	4	3400		
+p144-t280	0	5	3400		
+p144-t280	0	6	3258		
+p144-t280	0	7	3000		
+p144-t280	1	2	148		
+p144-t280	1	3	189		
+p144-t280	1	4	140		
+p144-t280	1	5	140		
+p144-t280	1	6	160		
+p144-t280	1	7	130		
+p144-t280	2	2	4111		
+p144-t280	2	3	3842		
+p144-t280	2	4	3540		
+p144-t280	2	5	3540		
+p144-t280	2	6	3418		
+p144-t280	2	7	3130		

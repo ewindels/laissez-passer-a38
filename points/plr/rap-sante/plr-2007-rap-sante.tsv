@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p026-t438	*	*			edition:2007 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
+p026-t438	0	3	25.8		exercice:2006 publication:plr statut:realisation
+p026-t438	0	4	25		exercice:2007 publication:plf statut:prevision
+p026-t438	0	5	25		exercice:2007 publication:plr statut:prevision
+p026-t438	0	6	24		exercice:2007 publication:plr statut:realisation
+p026-t438	0	7	24.3		exercice:2008 publication:plf statut:objectif

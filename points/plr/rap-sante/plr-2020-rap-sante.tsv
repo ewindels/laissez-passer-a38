@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p021-t342	*	*			edition:2020 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
+p021-t342	0	2	25.4		exercice:2018 publication:plr statut:realisation
+p021-t342	0	3	24		exercice:2019 publication:plr statut:realisation
+p021-t342	0	4	24		exercice:2020 publication:plf statut:prevision
+p021-t342	0	5	24		exercice:2020 publication:plr statut:prevision
+p021-t342	0	7	25		exercice:2020 publication:plf statut:objectif

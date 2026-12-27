@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p079-t316	*	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
+p079-t316	0	2	38.6		edition:2014 exercice:2011 statut:realisation
+p079-t316	0	3	38.5		edition:2014 exercice:2012 statut:realisation
+p079-t316	0	4	39		edition:2013 exercice:2013 statut:prevision
+p079-t316	0	5	39		edition:2014 exercice:2013 statut:prevision
+p079-t316	0	6	40		edition:2014 exercice:2014 statut:prevision
+p079-t316	0	7	40		edition:2014 exercice:2015 statut:objectif

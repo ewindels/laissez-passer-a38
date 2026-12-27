@@ -1,0 +1,29 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p076-t443	*	*			mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p076-t443	*	2			edition:2016 exercice:2013 statut:realisation
+p076-t443	*	3			edition:2016 exercice:2014 statut:realisation
+p076-t443	*	4			edition:2015 exercice:2015 statut:prevision
+p076-t443	*	5			edition:2016 exercice:2015 statut:prevision
+p076-t443	*	6			edition:2016 exercice:2016 statut:prevision
+p076-t443	*	7			edition:2016 exercice:2017 statut:objectif
+p076-t443	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p076-t443	3	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p076-t443	1	2	12.7		
+p076-t443	1	3	13.2		
+p076-t443	1	4	13.7		
+p076-t443	1	5	13.8		
+p076-t443	1	6	14.4		
+p076-t443	1	7	15.1		
+p076-t443	3	2	16		
+p076-t443	3	3	16.3		
+p076-t443	3	4	17.4		
+p076-t443	3	5	17.1		
+p076-t443	3	6	17.9		
+p076-t443	3	7	18.7		
+p079-t542	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p079-t542	0	2	45		edition:2016 exercice:2013 statut:realisation
+p079-t542	0	3	45		edition:2016 exercice:2014 statut:realisation
+p079-t542	0	4	31		edition:2015 exercice:2015 statut:prevision
+p079-t542	0	5	38		edition:2016 exercice:2015 statut:prevision
+p079-t542	0	6	38		edition:2016 exercice:2016 statut:prevision
+p079-t542	0	7	38		edition:2016 exercice:2017 statut:objectif

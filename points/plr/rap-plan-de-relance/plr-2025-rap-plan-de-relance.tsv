@@ -1,0 +1,7 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p021-t554	*	*			edition:2025 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plr
+p021-t554	0	2	96.6		exercice:2023 statut:realisation
+p021-t554	0	3	93.8		exercice:2024 statut:realisation
+p021-t554	0	4	97.8		exercice:2025 statut:objectif
+p021-t554	0	5	88.8		exercice:2025 statut:realisation
+p021-t554	0	7	88.6		exercice:2026 statut:objectif
