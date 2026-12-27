@@ -1,4 +1,19 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p012-t243	*	*			budget:budget-general etape:execution exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p012-t243	*	2			grandeur:ae
+p012-t243	*	4			grandeur:cp
+p012-t243	0	*			programme:p791
+p012-t243	1	*			action:p791-01 programme:p791
+p012-t243	2	*			programme:p792
+p012-t243	3	*			action:p792-01 programme:p792
+p012-t243	0	2	207448198		
+p012-t243	0	4	207448198		
+p012-t243	1	2	207448198		
+p012-t243	1	4	207448198		
+p012-t243	2	2	28003669		
+p012-t243	2	4	28003669		
+p012-t243	3	2	28003669		
+p012-t243	3	4	28003669		
 p017-t308	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p791
 p017-t308	0	2	114		edition:2016 exercice:2014 publication:plr statut:realisation
 p017-t308	0	3	111.2		edition:2016 exercice:2015 publication:plr statut:realisation
@@ -6,3 +21,49 @@ p017-t308	0	4	106		edition:2016 exercice:2016 publication:plf statut:prevision
 p017-t308	0	5	110		edition:2017 exercice:2016 publication:plf statut:prevision
 p017-t308	0	6	110.4		edition:2016 exercice:2016 publication:plr statut:realisation
 p017-t308	0	7	102		edition:2016 exercice:2017 publication:plf statut:objectif
+p018-t255	*	*			budget:budget-general exercice:2016 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p018-t255	*	2			titre:t6
+p018-t255	2	*			etape:lfi
+p018-t255	6	*			etape:execution
+p018-t255	2	2	236001000		
+p018-t255	2	3	236001000		
+p018-t255	6	1	863524		titre:t3
+p018-t255	6	2	206584674		
+p018-t255	6	3	207448198		
+p018-t441	*	*			budget:budget-general exercice:2016 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p018-t441	*	2			titre:t6
+p018-t441	2	*			etape:lfi
+p018-t441	6	*			etape:execution
+p018-t441	2	2	236001000		
+p018-t441	2	3	236001000		
+p018-t441	6	1	863524		titre:t3
+p018-t441	6	2	206584674		
+p018-t441	6	3	207448198		
+p021-t224	*	*			budget:budget-general exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p021-t224	*	2			grandeur:ae titre:hors-t2
+p021-t224	*	5			grandeur:cp titre:hors-t2
+p021-t224	2	*			etape:lfi
+p021-t224	5	*			etape:execution
+p021-t224	2	2	236001000		
+p021-t224	2	5	236001000		
+p021-t224	5	2	207448198		
+p021-t224	5	3	207448198		grandeur:ae
+p021-t224	5	5	207448198		
+p021-t224	5	6	207448198		grandeur:cp
+p027-t255	*	*			budget:budget-general exercice:2016 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p027-t255	2	1	60000000		etape:lfi
+p027-t255	6	1	28003669		etape:execution
+p027-t448	*	*			budget:budget-general exercice:2016 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p027-t448	2	1	60000000		etape:lfi
+p027-t448	6	1	28003669		etape:execution
+p031-t224	*	*			budget:budget-general exercice:2016 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p031-t224	*	2			grandeur:ae titre:hors-t2
+p031-t224	*	5			grandeur:cp titre:hors-t2
+p031-t224	2	*			etape:lfi
+p031-t224	5	*			etape:execution
+p031-t224	2	2	60000000		
+p031-t224	2	5	60000000		
+p031-t224	5	2	28003669		
+p031-t224	5	3	28003669		grandeur:ae
+p031-t224	5	5	28003669		
+p031-t224	5	6	28003669		grandeur:cp

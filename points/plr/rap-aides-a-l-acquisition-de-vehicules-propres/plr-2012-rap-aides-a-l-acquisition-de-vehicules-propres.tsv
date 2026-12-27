@@ -1,0 +1,76 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t242	*	*			budget:budget-general etape:execution exercice:2012 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p012-t242	*	2			grandeur:ae
+p012-t242	*	4			grandeur:cp
+p012-t242	0	*			programme:p791
+p012-t242	1	*			action:p791-01 programme:p791
+p012-t242	2	*			programme:p792
+p012-t242	3	*			action:p792-01 programme:p792
+p012-t242	0	2	225999627		
+p012-t242	0	4	225999627		
+p012-t242	1	2	225999627		
+p012-t242	1	4	225999627		
+p012-t242	2	2	3566073		
+p012-t242	2	4	3566073		
+p012-t242	3	2	3566073		
+p012-t242	3	4	3566073		
+p019-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:t6 unite:euro
+p019-t254	0	3	226000000		action:p791-01 etape:lfi
+p019-t254	1	3	225999627		action:p791-01 etape:execution
+p019-t254	2	3	226000000		etape:lfi
+p019-t254	5	3	225999627		etape:execution
+p019-t445	*	*			budget:budget-general exercice:2012 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:t6 unite:euro
+p019-t445	0	3	226000000		action:p791-01 etape:lfi
+p019-t445	1	3	225999627		action:p791-01 etape:execution
+p019-t445	2	3	226000000		etape:lfi
+p019-t445	5	3	225999627		etape:execution
+p021-t221	*	*			budget:budget-general exercice:2012 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p021-t221	*	4			grandeur:ae titre:hors-t2
+p021-t221	*	5			etape:execution grandeur:ae
+p021-t221	*	7			grandeur:cp titre:hors-t2
+p021-t221	*	8			etape:execution grandeur:cp
+p021-t221	0	*			action:p791-01 etape:lfi
+p021-t221	1	*			action:p791-01
+p021-t221	2	*			etape:lfi
+p021-t221	0	4	226000000		
+p021-t221	0	7	226000000		
+p021-t221	1	4	225999627		etape:execution
+p021-t221	1	5	225999627		
+p021-t221	1	7	225999627		etape:execution
+p021-t221	1	8	225999627		
+p021-t221	2	4	226000000		
+p021-t221	2	7	226000000		
+p021-t221	5	4	225999627		etape:execution
+p021-t221	5	5	225999627		
+p021-t221	5	7	225999627		etape:execution
+p021-t221	5	8	225999627		
+p028-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p028-t254	0	3	8000000		action:p792-01 etape:lfi
+p028-t254	1	3	3566073		action:p792-01 etape:execution
+p028-t254	2	3	8000000		etape:lfi
+p028-t254	5	3	3566073		etape:execution
+p028-t445	*	*			budget:budget-general exercice:2012 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p028-t445	0	3	8000000		action:p792-01 etape:lfi
+p028-t445	1	3	3566073		action:p792-01 etape:execution
+p028-t445	2	3	8000000		etape:lfi
+p028-t445	5	3	3566073		etape:execution
+p030-t221	*	*			budget:budget-general exercice:2012 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p030-t221	*	4			grandeur:ae titre:hors-t2
+p030-t221	*	5			etape:execution grandeur:ae
+p030-t221	*	7			grandeur:cp titre:hors-t2
+p030-t221	*	8			etape:execution grandeur:cp
+p030-t221	0	*			action:p792-01 etape:lfi
+p030-t221	1	*			action:p792-01
+p030-t221	2	*			etape:lfi
+p030-t221	0	4	8000000		
+p030-t221	0	7	8000000		
+p030-t221	1	4	3566073		etape:execution
+p030-t221	1	5	3566073		
+p030-t221	1	7	3566073		etape:execution
+p030-t221	1	8	3566073		
+p030-t221	2	4	8000000		
+p030-t221	2	7	8000000		
+p030-t221	5	4	3566073		etape:execution
+p030-t221	5	5	3566073		
+p030-t221	5	7	3566073		etape:execution
+p030-t221	5	8	3566073		

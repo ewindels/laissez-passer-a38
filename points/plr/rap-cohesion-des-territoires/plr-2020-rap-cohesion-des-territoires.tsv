@@ -5,12 +5,333 @@ p016-t444	8	3	18.2		exercice:2019 publication:plr statut:realisation
 p016-t444	8	4	18.7		exercice:2020 publication:plf statut:prevision
 p016-t444	8	5	18.9		exercice:2020 publication:plr statut:prevision
 p016-t444	8	7	18.7		exercice:2020 publication:plf statut:objectif
+p020-t308	*	*			budget:budget-general etape:execution exercice:2020 mission:cohesion-des-territoires unite:euro
+p020-t308	32	1	17770348668		grandeur:ae
+p020-t308	32	2	17724679487		grandeur:cp
+p021-t249	*	*			budget:budget-general etape:execution exercice:2020 mission:cohesion-des-territoires unite:euro
+p021-t249	*	3			grandeur:ae
+p021-t249	*	5			grandeur:cp
+p021-t249	1	*			programme:p177
+p021-t249	3	*			action:p177-11 programme:p177
+p021-t249	5	*			action:p177-12 programme:p177
+p021-t249	7	*			action:p177-14 programme:p177
+p021-t249	9	*			programme:p109
+p021-t249	11	*			action:p109-01 programme:p109
+p021-t249	13	*			action:p109-02 programme:p109
+p021-t249	15	*			action:p109-03 programme:p109
+p021-t249	17	*			programme:p135
+p021-t249	19	*			action:p135-01 programme:p135
+p021-t249	21	*			action:p135-02 programme:p135
+p021-t249	23	*			action:p135-03 programme:p135
+p021-t249	25	*			action:p135-04 programme:p135
+p021-t249	27	*			action:p135-05 programme:p135
+p021-t249	29	*			action:p135-07 programme:p135
+p021-t249	31	*			programme:p112
+p021-t249	33	*			action:p112-11 programme:p112
+p021-t249	35	*			action:p112-12 programme:p112
+p021-t249	37	*			action:p112-13 programme:p112
+p021-t249	39	*			action:p112-14 programme:p112
+p021-t249	41	*			programme:p162
+p021-t249	43	*			action:p162-02 programme:p162
+p021-t249	45	*			action:p162-04 programme:p162
+p021-t249	47	*			action:p162-06 programme:p162
+p021-t249	49	*			action:p162-08 programme:p162
+p021-t249	51	*			action:p162-09 programme:p162
+p021-t249	53	*			action:p162-10 programme:p162
+p021-t249	55	*			action:p162-11 programme:p162
+p021-t249	57	*			programme:p147
+p021-t249	59	*			action:p147-01 programme:p147
+p021-t249	61	*			action:p147-02 programme:p147
+p021-t249	63	*			action:p147-03 programme:p147
+p021-t249	65	*			action:p147-04 programme:p147
+p021-t249	1	3	2411855632		
+p021-t249	1	5	2433958870		
+p021-t249	3	3	54900134		
+p021-t249	3	5	54880583		
+p021-t249	5	3	2345141740		
+p021-t249	5	5	2367702447		
+p021-t249	7	3	11813758		
+p021-t249	7	5	11375839		
+p021-t249	9	3	13893480945		
+p021-t249	9	5	13893480945		
+p021-t249	11	3	13884589327		
+p021-t249	11	5	13884589327		
+p021-t249	13	3	8264433		
+p021-t249	13	5	8264433		
+p021-t249	15	3	627185		
+p021-t249	15	5	627185		
+p021-t249	17	3	592594052		
+p021-t249	17	5	510107077		
+p021-t249	19	3	374398439		
+p021-t249	19	5	285242470		
+p021-t249	21	3	4146845		
+p021-t249	21	5	4146845		
+p021-t249	23	3	8974775		
+p021-t249	23	5	8987020		
+p021-t249	25	3	120598328		
+p021-t249	25	5	120133637		
+p021-t249	27	3	35311516		
+p021-t249	27	5	32919453		
+p021-t249	29	3	49164149		
+p021-t249	29	5	58677651		
+p021-t249	31	3	225208308		
+p021-t249	31	5	266602713		
+p021-t249	33	3	110336377		
+p021-t249	33	5	105159879		
+p021-t249	35	3	48210956		
+p021-t249	35	5	55463573		
+p021-t249	37	3	71398161		
+p021-t249	37	5	73443770		
+p021-t249	39	3	-4737185		
+p021-t249	39	5	32535492		
+p021-t249	41	3	83671865		
+p021-t249	41	5	55455433		
+p021-t249	43	3	6762589		
+p021-t249	43	5	6423209		
+p021-t249	45	3	45761271		
+p021-t249	45	5	33436129		
+p021-t249	47	3	-22296		
+p021-t249	47	5	1424003		
+p021-t249	49	3	4313199		
+p021-t249	49	5	3769737		
+p021-t249	51	3	4600717		
+p021-t249	51	5	3064496		
+p021-t249	53	3	18999008		
+p021-t249	53	5	6670146		
+p021-t249	55	3	3257377		
+p021-t249	55	5	667712		
+p021-t249	57	3	563537865		
+p021-t249	57	5	565074449		
+p021-t249	59	3	461919430		
+p021-t249	59	5	461937600		
+p021-t249	61	3	33143915		
+p021-t249	61	5	33143915		
+p021-t249	63	3	43474520		
+p021-t249	63	5	44992934		
+p021-t249	65	3	25000000		
+p021-t249	65	5	25000000		
+p036-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
+p036-t262	*	2			titre:t3
+p036-t262	*	3			titre:t6
+p036-t262	0	*			action:p177-11 etape:lfi
+p036-t262	1	*			action:p177-11 etape:execution
+p036-t262	2	*			action:p177-12 etape:lfi
+p036-t262	3	*			action:p177-12 etape:execution
+p036-t262	4	*			action:p177-14 etape:lfi
+p036-t262	5	*			action:p177-14 etape:execution
+p036-t262	6	*			etape:lfi
+p036-t262	10	*			etape:execution
+p036-t262	0	3	50361191		
+p036-t262	0	4	50361191		
+p036-t262	1	2	236438		
+p036-t262	1	3	54663695		
+p036-t262	1	4	54900134		
+p036-t262	2	3	1905920629		
+p036-t262	2	4	1905920629		
+p036-t262	3	2	5651955		
+p036-t262	3	3	2339489785		
+p036-t262	3	4	2345141740		
+p036-t262	4	2	262657		
+p036-t262	4	3	8870000		
+p036-t262	4	4	9132657		
+p036-t262	5	2	2176743		
+p036-t262	5	3	9637015		
+p036-t262	5	4	11813758		
+p036-t262	6	2	262657		
+p036-t262	6	3	1965151820		
+p036-t262	6	4	1965414477		
+p036-t262	10	2	8065137		
+p036-t262	10	3	2403790495		
+p036-t262	10	4	2411855632		
+p036-t494	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
+p036-t494	*	2			titre:t3
+p036-t494	*	3			titre:t6
+p036-t494	0	*			action:p177-11 etape:lfi
+p036-t494	1	*			action:p177-11 etape:execution
+p036-t494	2	*			action:p177-12 etape:lfi
+p036-t494	3	*			action:p177-12 etape:execution
+p036-t494	4	*			action:p177-14 etape:lfi
+p036-t494	5	*			action:p177-14 etape:execution
+p036-t494	6	*			etape:lfi
+p036-t494	10	*			etape:execution
+p036-t494	0	3	50361191		
+p036-t494	0	4	50361191		
+p036-t494	1	2	212304		
+p036-t494	1	3	54668279		
+p036-t494	1	4	54880583		
+p036-t494	2	3	1931720629		
+p036-t494	2	4	1931720629		
+p036-t494	3	2	29067377		
+p036-t494	3	3	2338635070		
+p036-t494	3	4	2367702447		
+p036-t494	4	2	262657		
+p036-t494	4	3	8870000		
+p036-t494	4	4	9132657		
+p036-t494	5	2	1736455		
+p036-t494	5	3	9639384		
+p036-t494	5	4	11375839		
+p036-t494	6	2	262657		
+p036-t494	6	3	1990951820		
+p036-t494	6	4	1991214477		
+p036-t494	10	2	31016137		
+p036-t494	10	3	2402942733		
+p036-t494	10	4	2433958870		
+p042-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p177 unite:euro
+p042-t272	*	2			grandeur:ae titre:t2
+p042-t272	*	3			grandeur:ae titre:hors-t2
+p042-t272	*	4			grandeur:ae
+p042-t272	*	5			grandeur:cp titre:t2
+p042-t272	*	6			grandeur:cp titre:hors-t2
+p042-t272	*	7			grandeur:cp
+p042-t272	0	*			action:p177-11 etape:lfi
+p042-t272	1	*			action:p177-11 etape:execution
+p042-t272	2	*			action:p177-12 etape:lfi
+p042-t272	3	*			action:p177-12 etape:execution
+p042-t272	4	*			action:p177-14 etape:lfi
+p042-t272	5	*			action:p177-14 etape:execution
+p042-t272	6	*			etape:lfi
+p042-t272	9	*			etape:execution
+p042-t272	0	3	50361191		
+p042-t272	0	6	50361191		
+p042-t272	1	3	54900134		
+p042-t272	1	4	54900134		
+p042-t272	1	6	54880583		
+p042-t272	1	7	54880583		
+p042-t272	2	3	1905920629		
+p042-t272	2	6	1931720629		
+p042-t272	3	3	2345141740		
+p042-t272	3	4	2345141740		
+p042-t272	3	6	2367702447		
+p042-t272	3	7	2367702447		
+p042-t272	4	3	9132657		
+p042-t272	4	6	9132657		
+p042-t272	5	3	11813758		
+p042-t272	5	4	11813758		
+p042-t272	5	6	11375839		
+p042-t272	5	7	11375839		
+p042-t272	6	2	0		
+p042-t272	6	3	1965414477		
+p042-t272	6	4	1965414477		
+p042-t272	6	5	0		
+p042-t272	6	6	1991214477		
+p042-t272	6	7	1991214477		
+p042-t272	9	2	0		
+p042-t272	9	3	2411855632		
+p042-t272	9	4	2411855632		
+p042-t272	9	5	0		
+p042-t272	9	6	2433958870		
+p042-t272	9	7	2433958870		
 p065-t286	*	*			edition:2020 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 unite:pourcentage
 p065-t286	8	2	18.7		exercice:2018 publication:plr statut:realisation
 p065-t286	8	3	18.2		exercice:2019 publication:plr statut:realisation
 p065-t286	8	4	18.7		exercice:2020 publication:plf statut:prevision
 p065-t286	8	5	18.9		exercice:2020 publication:plr statut:prevision
 p065-t286	8	7	18.7		exercice:2020 publication:plf statut:objectif
+p067-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
+p067-t262	*	2			titre:t3
+p067-t262	*	3			titre:t6
+p067-t262	0	*			action:p109-01 etape:lfi
+p067-t262	1	*			action:p109-01 etape:execution
+p067-t262	2	*			action:p109-02 etape:lfi
+p067-t262	3	*			action:p109-02 etape:execution
+p067-t262	4	*			action:p109-03 etape:lfi
+p067-t262	5	*			action:p109-03 etape:execution
+p067-t262	6	*			etape:lfi
+p067-t262	10	*			etape:execution
+p067-t262	0	3	12028350337		
+p067-t262	0	4	12028350337		
+p067-t262	1	2	4478576		
+p067-t262	1	3	13880110751		
+p067-t262	1	4	13884589327		
+p067-t262	2	3	8400000		
+p067-t262	2	4	8400000		
+p067-t262	3	3	8264433		
+p067-t262	3	4	8264433		
+p067-t262	4	3	2100000		
+p067-t262	4	4	2100000		
+p067-t262	5	3	627185		
+p067-t262	5	4	627185		
+p067-t262	6	2	0		
+p067-t262	6	3	12038850337		
+p067-t262	6	4	12038850337		
+p067-t262	10	2	4478576		
+p067-t262	10	3	13889002369		
+p067-t262	10	4	13893480945		
+p067-t494	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
+p067-t494	*	2			titre:t3
+p067-t494	*	3			titre:t6
+p067-t494	0	*			action:p109-01 etape:lfi
+p067-t494	1	*			action:p109-01 etape:execution
+p067-t494	2	*			action:p109-02 etape:lfi
+p067-t494	3	*			action:p109-02 etape:execution
+p067-t494	4	*			action:p109-03 etape:lfi
+p067-t494	5	*			action:p109-03 etape:execution
+p067-t494	6	*			etape:lfi
+p067-t494	10	*			etape:execution
+p067-t494	0	3	12028350337		
+p067-t494	0	4	12028350337		
+p067-t494	1	2	4478576		
+p067-t494	1	3	13880110751		
+p067-t494	1	4	13884589327		
+p067-t494	2	3	8400000		
+p067-t494	2	4	8400000		
+p067-t494	3	3	8264433		
+p067-t494	3	4	8264433		
+p067-t494	4	3	2100000		
+p067-t494	4	4	2100000		
+p067-t494	5	3	627185		
+p067-t494	5	4	627185		
+p067-t494	6	2	0		
+p067-t494	6	3	12038850337		
+p067-t494	6	4	12038850337		
+p067-t494	10	2	4478576		
+p067-t494	10	3	13889002369		
+p067-t494	10	4	13893480945		
+p072-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p109 unite:euro
+p072-t272	*	2			grandeur:ae titre:t2
+p072-t272	*	3			grandeur:ae titre:hors-t2
+p072-t272	*	4			grandeur:ae
+p072-t272	*	5			grandeur:cp titre:t2
+p072-t272	*	6			grandeur:cp titre:hors-t2
+p072-t272	*	7			grandeur:cp
+p072-t272	0	*			action:p109-01 etape:lfi
+p072-t272	1	*			action:p109-01 etape:execution
+p072-t272	2	*			action:p109-02 etape:lfi
+p072-t272	3	*			action:p109-02 etape:execution
+p072-t272	4	*			action:p109-03 etape:lfi
+p072-t272	5	*			action:p109-03 etape:execution
+p072-t272	6	*			etape:lfi
+p072-t272	9	*			etape:execution
+p072-t272	0	3	12028350337		
+p072-t272	0	6	12028350337		
+p072-t272	1	3	13884589327		
+p072-t272	1	4	13884589327		
+p072-t272	1	6	13884589327		
+p072-t272	1	7	13884589327		
+p072-t272	2	3	8400000		
+p072-t272	2	6	8400000		
+p072-t272	3	3	8264433		
+p072-t272	3	4	8264433		
+p072-t272	3	6	8264433		
+p072-t272	3	7	8264433		
+p072-t272	4	3	2100000		
+p072-t272	4	6	2100000		
+p072-t272	5	3	627185		
+p072-t272	5	4	627185		
+p072-t272	5	6	627185		
+p072-t272	5	7	627185		
+p072-t272	6	2	0		
+p072-t272	6	3	12038850337		
+p072-t272	6	4	12038850337		
+p072-t272	6	5	0		
+p072-t272	6	6	12038850337		
+p072-t272	6	7	12038850337		
+p072-t272	9	2	0		
+p072-t272	9	3	13893480945		
+p072-t272	9	4	13893480945		
+p072-t272	9	5	0		
+p072-t272	9	6	13893480945		
+p072-t272	9	7	13893480945		
 p090-t238	*	*			edition:2020 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 unite:pourcentage
 p090-t238	*	2			exercice:2018 publication:plr statut:realisation
 p090-t238	*	3			exercice:2019 publication:plr statut:realisation
@@ -32,3 +353,671 @@ p090-t238	1	4	19.33
 p090-t238	1	5	18.67		
 p090-t238	1	6	17.56		
 p090-t238	1	7	19.93		
+p097-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
+p097-t262	*	2			titre:t3
+p097-t262	*	3			titre:t5
+p097-t262	*	4			titre:t6
+p097-t262	0	*			action:p135-01 etape:lfi
+p097-t262	1	*			action:p135-01 etape:execution
+p097-t262	2	*			action:p135-02 etape:lfi
+p097-t262	3	*			action:p135-02 etape:execution
+p097-t262	4	*			action:p135-03 etape:lfi
+p097-t262	5	*			action:p135-03 etape:execution
+p097-t262	6	*			action:p135-04 etape:lfi
+p097-t262	7	*			action:p135-04 etape:execution
+p097-t262	8	*			action:p135-05 etape:lfi
+p097-t262	9	*			action:p135-05 etape:execution
+p097-t262	10	*			action:p135-07 etape:lfi
+p097-t262	11	*			action:p135-07 etape:execution
+p097-t262	12	*			etape:lfi
+p097-t262	16	*			etape:execution
+p097-t262	0	2	1500000		
+p097-t262	0	4	15500000		
+p097-t262	0	5	17000000		
+p097-t262	1	2	3767261		
+p097-t262	1	4	370631178		
+p097-t262	1	5	374398439		
+p097-t262	2	2	4050000		
+p097-t262	2	5	4050000		
+p097-t262	3	2	4146845		
+p097-t262	3	5	4146845		
+p097-t262	4	2	2750000		
+p097-t262	4	4	12750000		
+p097-t262	4	5	15500000		
+p097-t262	5	2	3249380		
+p097-t262	5	4	5725395		
+p097-t262	5	5	8974775		
+p097-t262	6	2	44300000		
+p097-t262	6	4	183250000		
+p097-t262	6	5	227550000		
+p097-t262	7	2	32214590		
+p097-t262	7	4	88383738		
+p097-t262	7	5	120598328		
+p097-t262	8	2	15074995		
+p097-t262	8	3	6600000		
+p097-t262	8	5	21674995		
+p097-t262	9	2	24976170		
+p097-t262	9	3	9129665		
+p097-t262	9	4	1205681		
+p097-t262	9	5	35311516		
+p097-t262	10	2	8748866		
+p097-t262	10	4	50346000		
+p097-t262	10	5	59094866		
+p097-t262	11	2	7472615		
+p097-t262	11	4	41691534		
+p097-t262	11	5	49164149		
+p097-t262	12	2	76423861		
+p097-t262	12	3	6600000		
+p097-t262	12	4	261846000		
+p097-t262	12	5	344869861		
+p097-t262	16	2	75826860		
+p097-t262	16	3	9129665		
+p097-t262	16	4	507637527		
+p097-t262	16	5	592594052		
+p097-t559	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
+p097-t559	*	2			titre:t3
+p097-t559	*	3			titre:t5
+p097-t559	*	4			titre:t6
+p097-t559	0	*			action:p135-01 etape:lfi
+p097-t559	1	*			action:p135-01 etape:execution
+p097-t559	2	*			action:p135-02 etape:lfi
+p097-t559	3	*			action:p135-02 etape:execution
+p097-t559	4	*			action:p135-03 etape:lfi
+p097-t559	5	*			action:p135-03 etape:execution
+p097-t559	6	*			action:p135-04 etape:lfi
+p097-t559	7	*			action:p135-04 etape:execution
+p097-t559	8	*			action:p135-05 etape:lfi
+p097-t559	9	*			action:p135-05 etape:execution
+p097-t559	10	*			action:p135-07 etape:lfi
+p097-t559	11	*			action:p135-07 etape:execution
+p097-t559	12	*			etape:lfi
+p097-t559	16	*			etape:execution
+p097-t559	0	2	1500000		
+p097-t559	0	4	12500000		
+p097-t559	0	5	14000000		
+p097-t559	1	2	4273682		
+p097-t559	1	4	280968789		
+p097-t559	1	5	285242470		
+p097-t559	2	2	4050000		
+p097-t559	2	5	4050000		
+p097-t559	3	2	4146845		
+p097-t559	3	5	4146845		
+p097-t559	4	2	2500000		
+p097-t559	4	4	17975000		
+p097-t559	4	5	20475000		
+p097-t559	5	2	3831439		
+p097-t559	5	4	5155580		
+p097-t559	5	5	8987020		
+p097-t559	6	2	44300000		
+p097-t559	6	4	183250000		
+p097-t559	6	5	227550000		
+p097-t559	7	2	31685101		
+p097-t559	7	4	88448536		
+p097-t559	7	5	120133637		
+p097-t559	8	2	16050000		
+p097-t559	8	3	5825000		
+p097-t559	8	5	21875000		
+p097-t559	9	2	23385212		
+p097-t559	9	3	7962050		
+p097-t559	9	4	1572191		
+p097-t559	9	5	32919453		
+p097-t559	10	2	8398861		
+p097-t559	10	4	50121000		
+p097-t559	10	5	58519861		
+p097-t559	11	2	7856406		
+p097-t559	11	4	50821245		
+p097-t559	11	5	58677651		
+p097-t559	12	2	76798861		
+p097-t559	12	3	5825000		
+p097-t559	12	4	263846000		
+p097-t559	12	5	346469861		
+p097-t559	16	2	75178684		
+p097-t559	16	3	7962050		
+p097-t559	16	4	426966342		
+p097-t559	16	5	510107077		
+p111-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p135 unite:euro
+p111-t272	*	2			grandeur:ae titre:t2
+p111-t272	*	3			grandeur:ae titre:hors-t2
+p111-t272	*	4			grandeur:ae
+p111-t272	*	5			grandeur:cp titre:t2
+p111-t272	*	6			grandeur:cp titre:hors-t2
+p111-t272	*	7			grandeur:cp
+p111-t272	0	*			action:p135-01 etape:lfi
+p111-t272	1	*			action:p135-01 etape:execution
+p111-t272	2	*			action:p135-02 etape:lfi
+p111-t272	3	*			action:p135-02 etape:execution
+p111-t272	4	*			action:p135-03 etape:lfi
+p111-t272	5	*			action:p135-03 etape:execution
+p111-t272	6	*			action:p135-04 etape:lfi
+p111-t272	7	*			action:p135-04 etape:execution
+p111-t272	8	*			action:p135-05 etape:lfi
+p111-t272	9	*			action:p135-05 etape:execution
+p111-t272	10	*			action:p135-07 etape:lfi
+p111-t272	11	*			action:p135-07 etape:execution
+p111-t272	12	*			etape:lfi
+p111-t272	15	*			etape:execution
+p111-t272	0	3	17000000		
+p111-t272	0	6	14000000		
+p111-t272	1	3	374398439		
+p111-t272	1	4	374398439		
+p111-t272	1	6	285242470		
+p111-t272	1	7	285242470		
+p111-t272	2	3	4050000		
+p111-t272	2	6	4050000		
+p111-t272	3	3	4146845		
+p111-t272	3	4	4146845		
+p111-t272	3	6	4146845		
+p111-t272	3	7	4146845		
+p111-t272	4	3	15500000		
+p111-t272	4	6	20475000		
+p111-t272	5	3	8974775		
+p111-t272	5	4	8974775		
+p111-t272	5	6	8987020		
+p111-t272	5	7	8987020		
+p111-t272	6	3	227550000		
+p111-t272	6	6	227550000		
+p111-t272	7	3	120598328		
+p111-t272	7	4	120598328		
+p111-t272	7	6	120133637		
+p111-t272	7	7	120133637		
+p111-t272	8	3	21674995		
+p111-t272	8	6	21875000		
+p111-t272	9	3	35311516		
+p111-t272	9	4	35311516		
+p111-t272	9	6	32919453		
+p111-t272	9	7	32919453		
+p111-t272	10	3	59094866		
+p111-t272	10	6	58519861		
+p111-t272	11	3	49164149		
+p111-t272	11	4	49164149		
+p111-t272	11	6	58677651		
+p111-t272	11	7	58677651		
+p111-t272	12	2	0		
+p111-t272	12	3	344869861		
+p111-t272	12	4	344869861		
+p111-t272	12	5	0		
+p111-t272	12	6	346469861		
+p111-t272	12	7	346469861		
+p111-t272	15	2	0		
+p111-t272	15	3	592594052		
+p111-t272	15	4	592594052		
+p111-t272	15	5	0		
+p111-t272	15	6	510107077		
+p111-t272	15	7	510107077		
+p163-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
+p163-t262	*	2			titre:t3
+p163-t262	*	3			titre:t6
+p163-t262	0	*			action:p112-11 etape:lfi
+p163-t262	1	*			action:p112-11 etape:execution
+p163-t262	2	*			action:p112-12 etape:lfi
+p163-t262	3	*			action:p112-12 etape:execution
+p163-t262	4	*			action:p112-13 etape:lfi
+p163-t262	5	*			action:p112-13 etape:execution
+p163-t262	6	*			action:p112-14 etape:lfi
+p163-t262	7	*			action:p112-14 etape:execution
+p163-t262	8	*			etape:lfi
+p163-t262	12	*			etape:execution
+p163-t262	0	3	123659804		
+p163-t262	0	4	123659804		
+p163-t262	1	2	1502491		
+p163-t262	1	3	108833886		
+p163-t262	1	4	110336377		
+p163-t262	2	3	24932694		
+p163-t262	2	4	24932694		
+p163-t262	3	2	4218388		
+p163-t262	3	3	43992568		
+p163-t262	3	4	48210956		
+p163-t262	4	2	56486483		
+p163-t262	4	4	56486483		
+p163-t262	5	2	49122316		
+p163-t262	5	3	22275844		
+p163-t262	5	4	71398161		
+p163-t262	6	3	3000000		
+p163-t262	6	4	3000000		
+p163-t262	7	2	7200		
+p163-t262	7	3	-4744385		
+p163-t262	7	4	-4737185		
+p163-t262	8	2	56486483		
+p163-t262	8	3	151592498		
+p163-t262	8	4	208078981		
+p163-t262	12	2	54850395		
+p163-t262	12	3	170357913		
+p163-t262	12	4	225208308		
+p163-t516	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
+p163-t516	*	2			titre:t3
+p163-t516	*	3			titre:t6
+p163-t516	0	*			action:p112-11 etape:lfi
+p163-t516	1	*			action:p112-11 etape:execution
+p163-t516	2	*			action:p112-12 etape:lfi
+p163-t516	3	*			action:p112-12 etape:execution
+p163-t516	4	*			action:p112-13 etape:lfi
+p163-t516	5	*			action:p112-13 etape:execution
+p163-t516	6	*			action:p112-14 etape:lfi
+p163-t516	7	*			action:p112-14 etape:execution
+p163-t516	8	*			etape:lfi
+p163-t516	12	*			etape:execution
+p163-t516	0	3	111161252		
+p163-t516	0	4	111161252		
+p163-t516	1	2	1261791		
+p163-t516	1	3	103898088		
+p163-t516	1	4	105159879		
+p163-t516	2	3	32573072		
+p163-t516	2	4	32573072		
+p163-t516	3	2	6677215		
+p163-t516	3	3	48786357		
+p163-t516	3	4	55463573		
+p163-t516	4	2	56486483		
+p163-t516	4	4	56486483		
+p163-t516	5	2	50795417		
+p163-t516	5	3	22648353		
+p163-t516	5	4	73443770		
+p163-t516	6	3	43925508		
+p163-t516	6	4	43925508		
+p163-t516	7	2	14854		
+p163-t516	7	3	32520638		
+p163-t516	7	4	32535492		
+p163-t516	8	2	56486483		
+p163-t516	8	3	187659832		
+p163-t516	8	4	244146315		
+p163-t516	12	2	58749278		
+p163-t516	12	3	207853436		
+p163-t516	12	4	266602713		
+p173-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p112 unite:euro
+p173-t272	*	2			grandeur:ae titre:t2
+p173-t272	*	3			grandeur:ae titre:hors-t2
+p173-t272	*	4			grandeur:ae
+p173-t272	*	5			grandeur:cp titre:t2
+p173-t272	*	6			grandeur:cp titre:hors-t2
+p173-t272	*	7			grandeur:cp
+p173-t272	0	*			action:p112-11 etape:lfi
+p173-t272	1	*			action:p112-11 etape:execution
+p173-t272	2	*			action:p112-12 etape:lfi
+p173-t272	3	*			action:p112-12 etape:execution
+p173-t272	4	*			action:p112-13 etape:lfi
+p173-t272	5	*			action:p112-13 etape:execution
+p173-t272	6	*			action:p112-14 etape:lfi
+p173-t272	7	*			action:p112-14 etape:execution
+p173-t272	8	*			etape:lfi
+p173-t272	11	*			etape:execution
+p173-t272	0	3	123659804		
+p173-t272	0	6	111161252		
+p173-t272	1	3	110336377		
+p173-t272	1	4	110336377		
+p173-t272	1	6	105159879		
+p173-t272	1	7	105159879		
+p173-t272	2	3	24932694		
+p173-t272	2	6	32573072		
+p173-t272	3	3	48210956		
+p173-t272	3	4	48210956		
+p173-t272	3	6	55463573		
+p173-t272	3	7	55463573		
+p173-t272	4	3	56486483		
+p173-t272	4	6	56486483		
+p173-t272	5	3	71398161		
+p173-t272	5	4	71398161		
+p173-t272	5	6	73443770		
+p173-t272	5	7	73443770		
+p173-t272	6	3	3000000		
+p173-t272	6	6	43925508		
+p173-t272	7	3	-4737185		
+p173-t272	7	4	-4737185		
+p173-t272	7	6	32535492		
+p173-t272	7	7	32535492		
+p173-t272	8	2	0		
+p173-t272	8	3	208078981		
+p173-t272	8	4	208078981		
+p173-t272	8	5	0		
+p173-t272	8	6	244146315		
+p173-t272	8	7	244146315		
+p173-t272	11	2	0		
+p173-t272	11	3	225208308		
+p173-t272	11	4	225208308		
+p173-t272	11	5	0		
+p173-t272	11	6	266602713		
+p173-t272	11	7	266602713		
+p213-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
+p213-t262	*	2			titre:t3
+p213-t262	*	3			titre:t5
+p213-t262	*	4			titre:t6
+p213-t262	0	*			action:p162-02 etape:lfi
+p213-t262	1	*			action:p162-02 etape:execution
+p213-t262	2	*			action:p162-04 etape:lfi
+p213-t262	3	*			action:p162-04 etape:execution
+p213-t262	5	*			action:p162-06 etape:execution
+p213-t262	6	*			action:p162-08 etape:lfi
+p213-t262	7	*			action:p162-08 etape:execution
+p213-t262	8	*			action:p162-09 etape:lfi
+p213-t262	9	*			action:p162-09 etape:execution
+p213-t262	10	*			action:p162-10 etape:lfi
+p213-t262	11	*			action:p162-10 etape:execution
+p213-t262	12	*			action:p162-11 etape:lfi
+p213-t262	13	*			action:p162-11 etape:execution
+p213-t262	14	*			etape:lfi
+p213-t262	18	*			etape:execution
+p213-t262	0	2	909585		
+p213-t262	0	4	1066787		
+p213-t262	0	5	1976372		
+p213-t262	1	2	1021848		
+p213-t262	1	3	12200		
+p213-t262	1	4	5728541		
+p213-t262	1	5	6762589		
+p213-t262	2	2	180000		
+p213-t262	2	4	16588407		
+p213-t262	2	5	16768407		
+p213-t262	3	4	45761271		
+p213-t262	3	5	45761271		
+p213-t262	4	5	0		action:p162-06 etape:lfi
+p213-t262	5	2	187015		
+p213-t262	5	4	-209311		
+p213-t262	5	5	-22296		
+p213-t262	6	2	3495000		
+p213-t262	6	4	1493424		
+p213-t262	6	5	4988424		
+p213-t262	7	2	1466781		
+p213-t262	7	3	31770		
+p213-t262	7	4	2814648		
+p213-t262	7	5	4313199		
+p213-t262	8	2	682397		
+p213-t262	8	4	4120564		
+p213-t262	8	5	4802961		
+p213-t262	9	2	104100		
+p213-t262	9	4	4496617		
+p213-t262	9	5	4600717		
+p213-t262	10	2	100000		
+p213-t262	10	4	16688087		
+p213-t262	10	5	16788087		
+p213-t262	11	2	714964		
+p213-t262	11	3	6002445		
+p213-t262	11	4	12281599		
+p213-t262	11	5	18999008		
+p213-t262	12	4	59768		
+p213-t262	12	5	59768		
+p213-t262	13	4	3257377		
+p213-t262	13	5	3257377		
+p213-t262	14	2	5366982		
+p213-t262	14	3	0		
+p213-t262	14	4	40017037		
+p213-t262	14	5	45384019		
+p213-t262	18	2	3494708		
+p213-t262	18	3	6046415		
+p213-t262	18	4	74130742		
+p213-t262	18	5	83671865		
+p213-t581	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p213-t581	*	2			titre:t3
+p213-t581	*	3			titre:t5
+p213-t581	*	4			titre:t6
+p213-t581	0	*			action:p162-02 etape:lfi
+p213-t581	1	*			action:p162-02 etape:execution
+p213-t581	2	*			action:p162-04 etape:lfi
+p213-t581	3	*			action:p162-04 etape:execution
+p213-t581	4	*			action:p162-06 etape:lfi
+p213-t581	5	*			action:p162-06 etape:execution
+p213-t581	6	*			action:p162-08 etape:lfi
+p213-t581	7	*			action:p162-08 etape:execution
+p213-t581	8	*			action:p162-09 etape:lfi
+p213-t581	9	*			action:p162-09 etape:execution
+p213-t581	10	*			action:p162-10 etape:lfi
+p213-t581	11	*			action:p162-10 etape:execution
+p213-t581	12	*			action:p162-11 etape:lfi
+p213-t581	13	*			action:p162-11 etape:execution
+p213-t581	14	*			etape:lfi
+p213-t581	0	2	1052312		
+p213-t581	0	4	722987		
+p213-t581	0	5	1775299		
+p213-t581	1	2	1145708		
+p213-t581	1	3	12200		
+p213-t581	1	4	5265301		
+p213-t581	1	5	6423209		
+p213-t581	2	2	180000		
+p213-t581	2	4	17600838		
+p213-t581	2	5	17780838		
+p213-t581	3	2	64727		
+p213-t581	3	4	33371402		
+p213-t581	3	5	33436129		
+p213-t581	4	2	652888		
+p213-t581	4	4	793411		
+p213-t581	4	5	1446299		
+p213-t581	5	2	1424003		
+p213-t581	5	5	1424003		
+p213-t581	6	2	3495000		
+p213-t581	6	4	1490708		
+p213-t581	6	5	4985708		
+p213-t581	7	2	1399763		
+p213-t581	7	3	31770		
+p213-t581	7	4	2338204		
+p213-t581	7	5	3769737		
+p213-t581	8	2	590000		
+p213-t581	8	4	3851668		
+p213-t581	8	5	4441668		
+p213-t581	9	2	136640		
+p213-t581	9	4	2927856		
+p213-t581	9	5	3064496		
+p213-t581	10	2	100000		
+p213-t581	10	4	7326693		
+p213-t581	10	5	7426693		
+p213-t581	11	2	71071		
+p213-t581	11	3	490963		
+p213-t581	11	4	6108112		
+p213-t581	11	5	6670146		
+p213-t581	12	4	696665		
+p213-t581	12	5	696665		
+p213-t581	13	4	667712		
+p213-t581	13	5	667712		
+p213-t581	14	2	6070200		
+p213-t581	14	3	0		
+p213-t581	14	4	32482970		
+p213-t581	14	5	38553170		
+p218-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p162 unite:euro
+p218-t272	*	2			grandeur:ae titre:t2
+p218-t272	*	3			grandeur:ae titre:hors-t2
+p218-t272	*	4			grandeur:ae
+p218-t272	*	5			grandeur:cp titre:t2
+p218-t272	*	6			grandeur:cp titre:hors-t2
+p218-t272	*	7			grandeur:cp
+p218-t272	0	*			action:p162-02 etape:lfi
+p218-t272	1	*			action:p162-02 etape:execution
+p218-t272	2	*			action:p162-04 etape:lfi
+p218-t272	3	*			action:p162-04 etape:execution
+p218-t272	5	*			action:p162-06 etape:execution
+p218-t272	6	*			action:p162-08 etape:lfi
+p218-t272	7	*			action:p162-08 etape:execution
+p218-t272	8	*			action:p162-09 etape:lfi
+p218-t272	9	*			action:p162-09 etape:execution
+p218-t272	10	*			action:p162-10 etape:lfi
+p218-t272	11	*			action:p162-10 etape:execution
+p218-t272	12	*			action:p162-11 etape:lfi
+p218-t272	13	*			action:p162-11 etape:execution
+p218-t272	14	*			etape:lfi
+p218-t272	17	*			etape:execution
+p218-t272	0	3	1976372		
+p218-t272	0	6	1775299		
+p218-t272	1	3	6762589		
+p218-t272	1	4	6762589		
+p218-t272	1	6	6423209		
+p218-t272	1	7	6423209		
+p218-t272	2	3	16768407		
+p218-t272	2	6	17780838		
+p218-t272	3	3	45761271		
+p218-t272	3	4	45761271		
+p218-t272	3	6	33436129		
+p218-t272	3	7	33436129		
+p218-t272	4	6	1446299		action:p162-06 etape:lfi
+p218-t272	5	3	-22296		
+p218-t272	5	4	-22296		
+p218-t272	5	6	1424003		
+p218-t272	5	7	1424003		
+p218-t272	6	3	4988424		
+p218-t272	6	6	4985708		
+p218-t272	7	3	4313199		
+p218-t272	7	4	4313199		
+p218-t272	7	6	3769737		
+p218-t272	7	7	3769737		
+p218-t272	8	3	4802961		
+p218-t272	8	6	4441668		
+p218-t272	9	3	4600717		
+p218-t272	9	4	4600717		
+p218-t272	9	6	3064496		
+p218-t272	9	7	3064496		
+p218-t272	10	3	16788087		
+p218-t272	10	6	7426693		
+p218-t272	11	3	18999008		
+p218-t272	11	4	18999008		
+p218-t272	11	6	6670146		
+p218-t272	11	7	6670146		
+p218-t272	12	3	59768		
+p218-t272	12	6	696665		
+p218-t272	13	3	3257377		
+p218-t272	13	4	3257377		
+p218-t272	13	6	667712		
+p218-t272	13	7	667712		
+p218-t272	14	2	0		
+p218-t272	14	3	45384019		
+p218-t272	14	4	45384019		
+p218-t272	14	5	0		
+p218-t272	14	6	38553170		
+p218-t272	14	7	38553170		
+p218-t272	17	2	0		
+p218-t272	17	3	83671865		
+p218-t272	17	4	83671865		
+p218-t272	17	5	0		
+p218-t272	17	6	55455433		
+p218-t272	17	7	55455433		
+p248-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
+p248-t262	*	2			titre:t2
+p248-t262	*	3			titre:t3
+p248-t262	*	4			titre:t6
+p248-t262	0	*			action:p147-01 etape:lfi
+p248-t262	1	*			action:p147-01 etape:execution
+p248-t262	2	*			action:p147-02 etape:lfi
+p248-t262	3	*			action:p147-02 etape:execution
+p248-t262	4	*			action:p147-03 etape:lfi
+p248-t262	5	*			action:p147-03 etape:execution
+p248-t262	7	*			action:p147-04 etape:execution
+p248-t262	8	*			etape:lfi
+p248-t262	12	*			etape:execution
+p248-t262	0	3	1406486		
+p248-t262	0	4	416238113		
+p248-t262	0	5	417644599		
+p248-t262	1	3	517255		
+p248-t262	1	4	461402175		
+p248-t262	1	5	461919430		
+p248-t262	2	3	28000000		
+p248-t262	2	4	4871481		
+p248-t262	2	5	32871481		
+p248-t262	3	3	27418858		
+p248-t262	3	4	5725057		
+p248-t262	3	5	33143915		
+p248-t262	4	2	18871649		
+p248-t262	4	5	18871649		
+p248-t262	5	2	1672472		
+p248-t262	5	3	915603		
+p248-t262	5	4	40886445		
+p248-t262	5	5	43474520		
+p248-t262	6	5	0		action:p147-04 etape:lfi
+p248-t262	7	4	25000000		
+p248-t262	7	5	25000000		
+p248-t262	8	2	18871649		
+p248-t262	8	3	29406486		
+p248-t262	8	4	421109594		
+p248-t262	8	5	469387729		
+p248-t262	12	2	1672472		
+p248-t262	12	3	28851716		
+p248-t262	12	4	533013677		
+p248-t262	12	5	563537865		
+p248-t516	*	*			budget:budget-general exercice:2020 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
+p248-t516	*	2			titre:t2
+p248-t516	*	3			titre:t3
+p248-t516	*	4			titre:t6
+p248-t516	0	*			action:p147-01 etape:lfi
+p248-t516	1	*			action:p147-01 etape:execution
+p248-t516	2	*			action:p147-02 etape:lfi
+p248-t516	3	*			action:p147-02 etape:execution
+p248-t516	4	*			action:p147-03 etape:lfi
+p248-t516	5	*			action:p147-03 etape:execution
+p248-t516	6	*			action:p147-04 etape:lfi
+p248-t516	7	*			action:p147-04 etape:execution
+p248-t516	8	*			etape:lfi
+p248-t516	12	*			etape:execution
+p248-t516	0	3	1406486		
+p248-t516	0	4	416238113		
+p248-t516	0	5	417644599		
+p248-t516	1	3	548434		
+p248-t516	1	4	461389166		
+p248-t516	1	5	461937600		
+p248-t516	2	3	28000000		
+p248-t516	2	4	4871481		
+p248-t516	2	5	32871481		
+p248-t516	3	3	27418858		
+p248-t516	3	4	5725057		
+p248-t516	3	5	33143915		
+p248-t516	4	2	18871649		
+p248-t516	4	5	18871649		
+p248-t516	5	2	1672472		
+p248-t516	5	3	2471877		
+p248-t516	5	4	40848585		
+p248-t516	5	5	44992934		
+p248-t516	6	4	25000000		
+p248-t516	6	5	25000000		
+p248-t516	7	4	25000000		
+p248-t516	7	5	25000000		
+p248-t516	8	2	18871649		
+p248-t516	8	3	29406486		
+p248-t516	8	4	446109594		
+p248-t516	8	5	494387729		
+p248-t516	12	2	1672472		
+p248-t516	12	3	30439169		
+p248-t516	12	4	532962807		
+p248-t516	12	5	565074449		
+p258-t272	*	*			budget:budget-general exercice:2020 mission:cohesion-des-territoires programme:p147 unite:euro
+p258-t272	*	2			grandeur:ae titre:t2
+p258-t272	*	3			grandeur:ae titre:hors-t2
+p258-t272	*	4			grandeur:ae
+p258-t272	*	5			grandeur:cp titre:t2
+p258-t272	*	6			grandeur:cp titre:hors-t2
+p258-t272	*	7			grandeur:cp
+p258-t272	0	*			action:p147-01 etape:lfi
+p258-t272	1	*			action:p147-01 etape:execution
+p258-t272	2	*			action:p147-02 etape:lfi
+p258-t272	3	*			action:p147-02 etape:execution
+p258-t272	4	*			action:p147-03 etape:lfi
+p258-t272	5	*			action:p147-03 etape:execution
+p258-t272	7	*			action:p147-04 etape:execution
+p258-t272	8	*			etape:lfi
+p258-t272	11	*			etape:execution
+p258-t272	0	3	417644599		
+p258-t272	0	6	417644599		
+p258-t272	1	3	461919430		
+p258-t272	1	4	461919430		
+p258-t272	1	6	461937600		
+p258-t272	1	7	461937600		
+p258-t272	2	3	32871481		
+p258-t272	2	6	32871481		
+p258-t272	3	3	33143915		
+p258-t272	3	4	33143915		
+p258-t272	3	6	33143915		
+p258-t272	3	7	33143915		
+p258-t272	4	2	18871649		
+p258-t272	4	5	18871649		
+p258-t272	5	2	1672472		
+p258-t272	5	3	41802048		
+p258-t272	5	4	43474520		
+p258-t272	5	5	1672472		
+p258-t272	5	6	43320462		
+p258-t272	5	7	44992934		
+p258-t272	6	6	25000000		action:p147-04 etape:lfi
+p258-t272	7	3	25000000		
+p258-t272	7	4	25000000		
+p258-t272	7	6	25000000		
+p258-t272	7	7	25000000		
+p258-t272	8	2	18871649		
+p258-t272	8	3	450516080		
+p258-t272	8	4	469387729		
+p258-t272	8	5	18871649		
+p258-t272	8	6	475516080		
+p258-t272	8	7	494387729		
+p258-t272	11	2	1672472		
+p258-t272	11	3	561865393		
+p258-t272	11	4	563537865		
+p258-t272	11	5	1672472		
+p258-t272	11	6	563401977		
+p258-t272	11	7	565074449		

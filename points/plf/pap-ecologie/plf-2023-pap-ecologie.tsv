@@ -364,203 +364,105 @@ p060-t258	12	3	3840845046
 p060-t258	12	4	0		
 p060-t258	12	5	4072626282		
 p060-t258	12	6	4072626282		
-p122-t263	*	*			budget:budget-general grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p205 unite:euro
+p122-t263	*	*			budget:budget-general etape:plf exercice:2023 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p205 unite:euro
 p122-t263	*	2			titre:t3
 p122-t263	*	3			titre:t5
 p122-t263	*	4			titre:t6
 p122-t263	*	5			titre:t7
-p122-t263	0	*			action:p205-01 etape:lfi exercice:2022
-p122-t263	1	*			action:p205-01 etape:plf exercice:2023
-p122-t263	2	*			action:p205-02 etape:lfi exercice:2022
-p122-t263	3	*			action:p205-02 etape:plf exercice:2023
-p122-t263	4	*			action:p205-03 etape:lfi exercice:2022
-p122-t263	5	*			action:p205-03 etape:plf exercice:2023
-p122-t263	6	*			action:p205-04 etape:lfi exercice:2022
-p122-t263	7	*			action:p205-04 etape:plf exercice:2023
-p122-t263	8	*			action:p205-05 etape:lfi exercice:2022
-p122-t263	9	*			action:p205-05 etape:plf exercice:2023
-p122-t263	10	*			action:p205-07 etape:lfi exercice:2022
-p122-t263	11	*			action:p205-07 etape:plf exercice:2023
-p122-t263	12	*			action:p205-08 etape:lfi exercice:2022
-p122-t263	13	*			action:p205-08 etape:plf exercice:2023
-p122-t263	14	*			etape:lfi exercice:2022
-p122-t263	15	*			etape:plf exercice:2023
-p122-t263	0	2	16592893		
-p122-t263	0	3	4997362		
-p122-t263	0	4	11136788		
-p122-t263	0	5	0		
-p122-t263	0	6	32727043		
+p122-t263	1	*			action:p205-01
+p122-t263	3	*			action:p205-02
+p122-t263	5	*			action:p205-03
+p122-t263	7	*			action:p205-04
+p122-t263	9	*			action:p205-05
+p122-t263	11	*			action:p205-07
+p122-t263	13	*			action:p205-08
 p122-t263	1	2	13153581		
 p122-t263	1	3	7769894		
 p122-t263	1	4	11486170		
 p122-t263	1	5	0		
 p122-t263	1	6	32409645		
-p122-t263	2	2	27563198		
-p122-t263	2	3	821053		
-p122-t263	2	4	6575790		
-p122-t263	2	5	0		
-p122-t263	2	6	34960041		
 p122-t263	3	2	30810041		
 p122-t263	3	3	726042		
 p122-t263	3	4	6923958		
 p122-t263	3	5	0		
 p122-t263	3	6	38460041		
-p122-t263	4	2	0		
-p122-t263	4	3	0		
-p122-t263	4	4	89423496		
-p122-t263	4	5	0		
-p122-t263	4	6	89423496		
 p122-t263	5	2	0		
 p122-t263	5	3	0		
 p122-t263	5	4	86423496		
 p122-t263	5	5	0		
 p122-t263	5	6	86423496		
-p122-t263	6	2	18659791		
-p122-t263	6	3	8202346		
-p122-t263	6	4	196907		
-p122-t263	6	5	0		
-p122-t263	6	6	27059044		
 p122-t263	7	2	7435103		
 p122-t263	7	3	4975648		
 p122-t263	7	4	176182		
 p122-t263	7	5	0		
 p122-t263	7	6	12586933		
-p122-t263	8	2	6303018		
-p122-t263	8	3	1488578		
-p122-t263	8	4	0		
-p122-t263	8	5	0		
-p122-t263	8	6	7791596		
 p122-t263	9	2	7876100		
 p122-t263	9	3	744681		
 p122-t263	9	4	208511		
 p122-t263	9	5	0		
 p122-t263	9	6	8829292		
-p122-t263	10	2	10811117		
-p122-t263	10	3	0		
-p122-t263	10	4	36754788		
-p122-t263	10	5	331283		
-p122-t263	10	6	47897188		
 p122-t263	11	2	15638422		
 p122-t263	11	3	0		
 p122-t263	11	4	34459809		
 p122-t263	11	5	198957		
 p122-t263	11	6	50297188		
-p122-t263	12	2	0		
-p122-t263	12	3	0		
-p122-t263	12	4	0		
-p122-t263	12	5	0		
-p122-t263	12	6	0		
 p122-t263	13	2	11944681		
 p122-t263	13	3	5895551		
 p122-t263	13	4	21277		
 p122-t263	13	5	0		
 p122-t263	13	6	17861509		
-p122-t263	14	2	79930017		
-p122-t263	14	3	15509339		
-p122-t263	14	4	144087769		
-p122-t263	14	5	331283		
-p122-t263	14	6	239858408		
 p122-t263	15	2	86857928		
 p122-t263	15	3	20111816		
 p122-t263	15	4	139699403		
 p122-t263	15	5	198957		
 p122-t263	15	6	246868104		
-p122-t527	*	*			budget:budget-general grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p205 unite:euro
+p122-t527	*	*			budget:budget-general etape:plf exercice:2023 grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p205 unite:euro
 p122-t527	*	2			titre:t3
 p122-t527	*	3			titre:t5
 p122-t527	*	4			titre:t6
 p122-t527	*	5			titre:t7
-p122-t527	0	*			action:p205-01 etape:lfi exercice:2022
-p122-t527	1	*			action:p205-01 etape:plf exercice:2023
-p122-t527	2	*			action:p205-02 etape:lfi exercice:2022
-p122-t527	3	*			action:p205-02 etape:plf exercice:2023
-p122-t527	4	*			action:p205-03 etape:lfi exercice:2022
-p122-t527	5	*			action:p205-03 etape:plf exercice:2023
-p122-t527	6	*			action:p205-04 etape:lfi exercice:2022
-p122-t527	7	*			action:p205-04 etape:plf exercice:2023
-p122-t527	8	*			action:p205-05 etape:lfi exercice:2022
-p122-t527	9	*			action:p205-05 etape:plf exercice:2023
-p122-t527	10	*			action:p205-07 etape:lfi exercice:2022
-p122-t527	11	*			action:p205-07 etape:plf exercice:2023
-p122-t527	12	*			action:p205-08 etape:lfi exercice:2022
-p122-t527	13	*			action:p205-08 etape:plf exercice:2023
-p122-t527	14	*			etape:lfi exercice:2022
-p122-t527	15	*			etape:plf exercice:2023
-p122-t527	0	2	17574805		
-p122-t527	0	3	5704121		
-p122-t527	0	4	11136788		
-p122-t527	0	5	0		
-p122-t527	0	6	34415714		
+p122-t527	1	*			action:p205-01
+p122-t527	3	*			action:p205-02
+p122-t527	5	*			action:p205-03
+p122-t527	7	*			action:p205-04
+p122-t527	9	*			action:p205-05
+p122-t527	11	*			action:p205-07
+p122-t527	13	*			action:p205-08
 p122-t527	1	2	13414936		
 p122-t527	1	3	5377743		
 p122-t527	1	4	11486170		
 p122-t527	1	5	0		
 p122-t527	1	6	30278849		
-p122-t527	2	2	24261416		
-p122-t527	2	3	821053		
-p122-t527	2	4	6575790		
-p122-t527	2	5	0		
-p122-t527	2	6	31658259		
 p122-t527	3	2	27044759		
 p122-t527	3	3	689542		
 p122-t527	3	4	6923958		
 p122-t527	3	5	0		
 p122-t527	3	6	34658259		
-p122-t527	4	2	0		
-p122-t527	4	3	0		
-p122-t527	4	4	89423496		
-p122-t527	4	5	0		
-p122-t527	4	6	89423496		
 p122-t527	5	2	0		
 p122-t527	5	3	0		
 p122-t527	5	4	86423496		
 p122-t527	5	5	0		
 p122-t527	5	6	86423496		
-p122-t527	6	2	18533180		
-p122-t527	6	3	10040965		
-p122-t527	6	4	196908		
-p122-t527	6	5	0		
-p122-t527	6	6	28771053		
 p122-t527	7	2	7406695		
 p122-t527	7	3	4335532		
 p122-t527	7	4	176182		
 p122-t527	7	5	0		
 p122-t527	7	6	11918409		
-p122-t527	8	2	6897129		
-p122-t527	8	3	1488099		
-p122-t527	8	4	0		
-p122-t527	8	5	0		
-p122-t527	8	6	8385228		
 p122-t527	9	2	8469732		
 p122-t527	9	3	744681		
 p122-t527	9	4	208511		
 p122-t527	9	5	0		
 p122-t527	9	6	9422924		
-p122-t527	10	2	10820686		
-p122-t527	10	3	0		
-p122-t527	10	4	36754788		
-p122-t527	10	5	331283		
-p122-t527	10	6	47906757		
 p122-t527	11	2	16121471		
 p122-t527	11	3	0		
 p122-t527	11	4	33986329		
 p122-t527	11	5	198957		
 p122-t527	11	6	50306757		
-p122-t527	12	2	0		
-p122-t527	12	3	0		
-p122-t527	12	4	0		
-p122-t527	12	5	0		
-p122-t527	12	6	0		
 p122-t527	13	2	12343423		
 p122-t527	13	3	5496809		
 p122-t527	13	4	21277		
 p122-t527	13	5	0		
 p122-t527	13	6	17861509		
-p122-t527	14	2	78087216		
-p122-t527	14	3	18054238		
-p122-t527	14	4	144087770		
-p122-t527	14	5	331283		
-p122-t527	14	6	240560507		
 p122-t527	15	2	84801016		
 p122-t527	15	3	16644307		
 p122-t527	15	4	139225923		

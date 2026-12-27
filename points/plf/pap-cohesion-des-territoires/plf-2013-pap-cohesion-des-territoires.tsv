@@ -1,4 +1,281 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p012-t244	*	*			budget:budget-general mission:egalite-des-territoires-logement-et-ville unite:euro
+p012-t244	*	2			etape:lfi exercice:2012 grandeur:ae
+p012-t244	*	3			etape:plf exercice:2013 grandeur:ae
+p012-t244	*	5			etape:lfi exercice:2012 grandeur:cp
+p012-t244	*	6			etape:plf exercice:2013 grandeur:cp
+p012-t244	0	*			programme:p177
+p012-t244	1	*			action:p177-11 programme:p177
+p012-t244	2	*			action:p177-12 programme:p177
+p012-t244	3	*			action:p177-13 programme:p177
+p012-t244	4	*			action:p177-14 programme:p177
+p012-t244	5	*			action:p177-15 programme:p177
+p012-t244	6	*			programme:p109
+p012-t244	7	*			action:p109-01 programme:p109
+p012-t244	8	*			action:p109-02 programme:p109
+p012-t244	9	*			action:p109-03 programme:p109
+p012-t244	10	*			programme:p135
+p012-t244	11	*			action:p135-01 programme:p135
+p012-t244	12	*			action:p135-02 programme:p135
+p012-t244	13	*			action:p135-03 programme:p135
+p012-t244	14	*			action:p135-04 programme:p135
+p012-t244	15	*			action:p135-05 programme:p135
+p012-t244	16	*			action:p135-07 programme:p135
+p012-t244	18	*			programme:p147
+p012-t244	19	*			action:p147-01 programme:p147
+p012-t244	20	*			action:p147-02 programme:p147
+p012-t244	21	*			action:p147-03 programme:p147
+p012-t244	22	*			action:p147-04 programme:p147
+p012-t244	23	*			action:p147-05 programme:p147
+p012-t244	24	*			programme:p337
+p012-t244	25	*			action:p337-01 programme:p337
+p012-t244	26	*			action:p337-02 programme:p337
+p012-t244	0	2	1206253547		
+p012-t244	0	3	1220867275		
+p012-t244	0	5	1206253547		
+p012-t244	0	6	1220867275		
+p012-t244	1	2	58316300		
+p012-t244	1	3	57075000		
+p012-t244	1	5	58316300		
+p012-t244	1	6	57075000		
+p012-t244	2	2	1095668250		
+p012-t244	2	3	1131212775		
+p012-t244	2	5	1095668250		
+p012-t244	2	6	1131212775		
+p012-t244	3	2	22884200		
+p012-t244	3	5	22884200		
+p012-t244	4	2	15284797		
+p012-t244	4	3	14179500		
+p012-t244	4	5	15284797		
+p012-t244	4	6	14179500		
+p012-t244	5	2	14100000		
+p012-t244	5	3	18400000		
+p012-t244	5	5	14100000		
+p012-t244	5	6	18400000		
+p012-t244	6	2	5490207727		
+p012-t244	6	3	4892699897		
+p012-t244	6	5	5490207727		
+p012-t244	6	6	4892699897		
+p012-t244	7	2	5470030000		
+p012-t244	7	3	4875699897		
+p012-t244	7	5	5470030000		
+p012-t244	7	6	4875699897		
+p012-t244	8	2	8177727		
+p012-t244	8	3	8000000		
+p012-t244	8	5	8177727		
+p012-t244	8	6	8000000		
+p012-t244	9	2	12000000		
+p012-t244	9	3	9000000		
+p012-t244	9	5	12000000		
+p012-t244	9	6	9000000		
+p012-t244	10	3	628797717		
+p012-t244	10	6	563688717		
+p012-t244	11	3	505000000		
+p012-t244	11	6	439891000		
+p012-t244	12	3	4300000		
+p012-t244	12	6	4300000		
+p012-t244	13	3	7900000		
+p012-t244	13	6	7900000		
+p012-t244	14	3	46676000		
+p012-t244	14	6	46676000		
+p012-t244	15	3	17721717		
+p012-t244	15	6	17721717		
+p012-t244	16	3	47200000		
+p012-t244	16	6	47200000		
+p012-t244	18	2	527440722		
+p012-t244	18	3	504603000		
+p012-t244	18	5	539982832		
+p012-t244	18	6	504685298		
+p012-t244	19	2	355179943		
+p012-t244	19	3	333012427		
+p012-t244	19	5	354979943		
+p012-t244	19	6	333012427		
+p012-t244	20	2	144849502		
+p012-t244	20	3	141553671		
+p012-t244	20	5	144849502		
+p012-t244	20	6	141553671		
+p012-t244	21	2	22395277		
+p012-t244	21	3	28036902		
+p012-t244	21	5	22537387		
+p012-t244	21	6	25919200		
+p012-t244	22	2	3516000		
+p012-t244	22	3	2000000		
+p012-t244	22	5	16116000		
+p012-t244	22	6	4200000		
+p012-t244	23	2	1500000		
+p012-t244	23	5	1500000		
+p012-t244	24	2	811893580		
+p012-t244	24	3	816130016		
+p012-t244	24	5	811893580		
+p012-t244	24	6	816130016		
+p012-t244	25	2	702645010		
+p012-t244	25	3	701605071		
+p012-t244	25	5	702645010		
+p012-t244	25	6	701605071		
+p012-t244	26	2	109248570		
+p012-t244	26	3	114524945		
+p012-t244	26	5	109248570		
+p012-t244	26	6	114524945		
+p014-t242	*	*			budget:budget-general mission:egalite-des-territoires-logement-et-ville unite:euro
+p014-t242	15	1	8593934700		etape:lfi exercice:2012 grandeur:ae
+p014-t242	15	2	8063097905		etape:plf exercice:2013 grandeur:ae
+p014-t242	15	4	8469230310		etape:lfi exercice:2012 grandeur:cp
+p014-t242	15	5	7998071203		etape:plf exercice:2013 grandeur:cp
+p022-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p022-t254	*	2			titre:t3
+p022-t254	*	3			titre:t6
+p022-t254	0	*			action:p177-11
+p022-t254	1	*			action:p177-12
+p022-t254	2	*			action:p177-14
+p022-t254	3	*			action:p177-15
+p022-t254	0	3	57075000		
+p022-t254	0	4	57075000		
+p022-t254	1	3	1131212775		
+p022-t254	1	4	1131212775		
+p022-t254	2	2	200000		
+p022-t254	2	3	13979500		
+p022-t254	2	4	14179500		
+p022-t254	3	3	18400000		
+p022-t254	3	4	18400000		
+p022-t254	4	2	200000		
+p022-t254	4	3	1220667275		
+p022-t254	4	4	1220867275		
+p022-t426	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p022-t426	*	2			titre:t3
+p022-t426	*	3			titre:t6
+p022-t426	0	*			action:p177-11
+p022-t426	1	*			action:p177-12
+p022-t426	2	*			action:p177-14
+p022-t426	3	*			action:p177-15
+p022-t426	0	3	57075000		
+p022-t426	0	4	57075000		
+p022-t426	1	3	1131212775		
+p022-t426	1	4	1131212775		
+p022-t426	2	2	200000		
+p022-t426	2	3	13979500		
+p022-t426	2	4	14179500		
+p022-t426	3	3	18400000		
+p022-t426	3	4	18400000		
+p022-t426	4	2	200000		
+p022-t426	4	3	1220667275		
+p022-t426	4	4	1220867275		
+p023-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p023-t255	*	2			titre:t3
+p023-t255	*	3			titre:t6
+p023-t255	0	*			action:p177-11
+p023-t255	1	*			action:p177-12
+p023-t255	2	*			action:p177-13
+p023-t255	3	*			action:p177-14
+p023-t255	4	*			action:p177-15
+p023-t255	0	3	58316300		
+p023-t255	0	4	58316300		
+p023-t255	1	3	1095668250		
+p023-t255	1	4	1095668250		
+p023-t255	2	3	22884200		
+p023-t255	2	4	22884200		
+p023-t255	3	2	599810		
+p023-t255	3	3	14684987		
+p023-t255	3	4	15284797		
+p023-t255	4	3	14100000		
+p023-t255	4	4	14100000		
+p023-t255	5	2	599810		
+p023-t255	5	3	1205653737		
+p023-t255	5	4	1206253547		
+p023-t438	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p023-t438	*	2			titre:t3
+p023-t438	*	3			titre:t6
+p023-t438	0	*			action:p177-11
+p023-t438	1	*			action:p177-12
+p023-t438	2	*			action:p177-13
+p023-t438	3	*			action:p177-14
+p023-t438	4	*			action:p177-15
+p023-t438	0	3	58316300		
+p023-t438	0	4	58316300		
+p023-t438	1	3	1095668250		
+p023-t438	1	4	1095668250		
+p023-t438	2	3	22884200		
+p023-t438	2	4	22884200		
+p023-t438	3	2	599810		
+p023-t438	3	3	14684987		
+p023-t438	3	4	15284797		
+p023-t438	4	3	14100000		
+p023-t438	4	4	14100000		
+p023-t438	5	2	599810		
+p023-t438	5	3	1205653737		
+p023-t438	5	4	1206253547		
+p028-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p028-t221	*	3			grandeur:ae titre:hors-t2
+p028-t221	*	4			grandeur:ae
+p028-t221	*	6			grandeur:cp titre:hors-t2
+p028-t221	*	7			grandeur:cp
+p028-t221	0	*			action:p177-11
+p028-t221	1	*			action:p177-12
+p028-t221	2	*			action:p177-14
+p028-t221	3	*			action:p177-15
+p028-t221	0	3	57075000		
+p028-t221	0	4	57075000		
+p028-t221	0	6	57075000		
+p028-t221	0	7	57075000		
+p028-t221	1	3	1131212775		
+p028-t221	1	4	1131212775		
+p028-t221	1	6	1131212775		
+p028-t221	1	7	1131212775		
+p028-t221	2	3	14179500		
+p028-t221	2	4	14179500		
+p028-t221	2	6	14179500		
+p028-t221	2	7	14179500		
+p028-t221	3	3	18400000		
+p028-t221	3	4	18400000		
+p028-t221	3	6	18400000		
+p028-t221	3	7	18400000		
+p028-t221	4	3	1220867275		
+p028-t221	4	4	1220867275		
+p028-t221	4	6	1220867275		
+p028-t221	4	7	1220867275		
+p053-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p109 titre:t6 unite:euro
+p053-t254	0	2	4875699897		action:p109-01
+p053-t254	1	2	8000000		action:p109-02
+p053-t254	2	2	9000000		action:p109-03
+p053-t254	3	2	4892699897		
+p053-t413	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p109 titre:t6 unite:euro
+p053-t413	0	2	4875699897		action:p109-01
+p053-t413	1	2	8000000		action:p109-02
+p053-t413	2	2	9000000		action:p109-03
+p053-t413	3	2	4892699897		
+p054-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p109 titre:t6 unite:euro
+p054-t255	0	2	5470030000		action:p109-01
+p054-t255	1	2	8177727		action:p109-02
+p054-t255	2	2	12000000		action:p109-03
+p054-t255	3	2	5490207727		
+p054-t413	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p109 titre:t6 unite:euro
+p054-t413	0	2	5470030000		action:p109-01
+p054-t413	1	2	8177727		action:p109-02
+p054-t413	2	2	12000000		action:p109-03
+p054-t413	3	2	5490207727		
+p057-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:egalite-des-territoires-logement-et-ville programme:p109 unite:euro
+p057-t221	*	3			grandeur:ae titre:hors-t2
+p057-t221	*	4			grandeur:ae
+p057-t221	*	6			grandeur:cp titre:hors-t2
+p057-t221	*	7			grandeur:cp
+p057-t221	0	*			action:p109-01
+p057-t221	1	*			action:p109-02
+p057-t221	2	*			action:p109-03
+p057-t221	0	3	4875699897		
+p057-t221	0	4	4875699897		
+p057-t221	0	6	4875699897		
+p057-t221	0	7	4875699897		
+p057-t221	1	3	8000000		
+p057-t221	1	4	8000000		
+p057-t221	1	6	8000000		
+p057-t221	1	7	8000000		
+p057-t221	2	3	9000000		
+p057-t221	2	4	9000000		
+p057-t221	2	6	9000000		
+p057-t221	2	7	9000000		
+p057-t221	3	3	4892699897		
+p057-t221	3	4	4892699897		
+p057-t221	3	6	4892699897		
+p057-t221	3	7	4892699897		
 p078-t659	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:egalite-des-territoires-logement-et-ville point-de-vue:contribuable programme:p135 publication:plf unite:pourcentage
 p078-t659	0	2	36		edition:2013 exercice:2010 statut:realisation
 p078-t659	0	3	30		edition:2013 exercice:2011 statut:realisation
@@ -6,3 +283,260 @@ p078-t659	0	4	12		edition:2012 exercice:2012 statut:prevision
 p078-t659	0	5	33		edition:2013 exercice:2012 statut:prevision
 p078-t659	0	6	33		edition:2013 exercice:2013 statut:prevision
 p078-t659	0	7	33		edition:2013 exercice:2015 statut:objectif
+p085-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
+p085-t254	*	2			titre:t3
+p085-t254	*	3			titre:t5
+p085-t254	*	4			titre:t6
+p085-t254	0	*			action:p135-01
+p085-t254	1	*			action:p135-02
+p085-t254	2	*			action:p135-03
+p085-t254	3	*			action:p135-04
+p085-t254	4	*			action:p135-05
+p085-t254	5	*			action:p135-07
+p085-t254	0	4	505000000		
+p085-t254	0	5	505000000		
+p085-t254	1	2	4300000		
+p085-t254	1	5	4300000		
+p085-t254	2	4	7900000		
+p085-t254	2	5	7900000		
+p085-t254	3	2	41676000		
+p085-t254	3	4	5000000		
+p085-t254	3	5	46676000		
+p085-t254	4	2	12412063		
+p085-t254	4	3	5309654		
+p085-t254	4	5	17721717		
+p085-t254	5	2	7600000		
+p085-t254	5	4	39600000		
+p085-t254	5	5	47200000		
+p085-t254	7	2	65988063		
+p085-t254	7	3	5309654		
+p085-t254	7	4	557500000		
+p085-t254	7	5	628797717		
+p085-t471	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
+p085-t471	*	2			titre:t3
+p085-t471	*	3			titre:t5
+p085-t471	*	4			titre:t6
+p085-t471	0	*			action:p135-01
+p085-t471	1	*			action:p135-02
+p085-t471	2	*			action:p135-03
+p085-t471	3	*			action:p135-04
+p085-t471	4	*			action:p135-05
+p085-t471	5	*			action:p135-07
+p085-t471	0	4	439891000		
+p085-t471	0	5	439891000		
+p085-t471	1	2	4300000		
+p085-t471	1	5	4300000		
+p085-t471	2	4	7900000		
+p085-t471	2	5	7900000		
+p085-t471	3	2	41676000		
+p085-t471	3	4	5000000		
+p085-t471	3	5	46676000		
+p085-t471	4	2	12412063		
+p085-t471	4	3	5309654		
+p085-t471	4	5	17721717		
+p085-t471	5	2	7600000		
+p085-t471	5	4	39600000		
+p085-t471	5	5	47200000		
+p085-t471	7	2	65988063		
+p085-t471	7	3	5309654		
+p085-t471	7	4	492391000		
+p085-t471	7	5	563688717		
+p095-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
+p095-t221	*	3			grandeur:ae titre:hors-t2
+p095-t221	*	4			grandeur:ae
+p095-t221	*	6			grandeur:cp titre:hors-t2
+p095-t221	*	7			grandeur:cp
+p095-t221	0	*			action:p135-01
+p095-t221	1	*			action:p135-02
+p095-t221	2	*			action:p135-03
+p095-t221	3	*			action:p135-04
+p095-t221	4	*			action:p135-05
+p095-t221	5	*			action:p135-07
+p095-t221	0	3	505000000		
+p095-t221	0	4	505000000		
+p095-t221	0	6	439891000		
+p095-t221	0	7	439891000		
+p095-t221	1	3	4300000		
+p095-t221	1	4	4300000		
+p095-t221	1	6	4300000		
+p095-t221	1	7	4300000		
+p095-t221	2	3	7900000		
+p095-t221	2	4	7900000		
+p095-t221	2	6	7900000		
+p095-t221	2	7	7900000		
+p095-t221	3	3	46676000		
+p095-t221	3	4	46676000		
+p095-t221	3	6	46676000		
+p095-t221	3	7	46676000		
+p095-t221	4	3	17721717		
+p095-t221	4	4	17721717		
+p095-t221	4	6	17721717		
+p095-t221	4	7	17721717		
+p095-t221	5	3	47200000		
+p095-t221	5	4	47200000		
+p095-t221	5	6	47200000		
+p095-t221	5	7	47200000		
+p095-t221	7	3	628797717		
+p095-t221	7	4	628797717		
+p095-t221	7	6	563688717		
+p095-t221	7	7	563688717		
+p140-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p140-t254	*	2			titre:t3
+p140-t254	*	3			titre:t6
+p140-t254	0	*			action:p147-01
+p140-t254	1	*			action:p147-02
+p140-t254	2	*			action:p147-03
+p140-t254	3	*			action:p147-04
+p140-t254	0	3	333012427		
+p140-t254	0	4	333012427		
+p140-t254	1	2	22893726		
+p140-t254	1	3	118659945		
+p140-t254	1	4	141553671		
+p140-t254	2	2	16819200		
+p140-t254	2	3	11217702		
+p140-t254	2	4	28036902		
+p140-t254	3	3	2000000		
+p140-t254	3	4	2000000		
+p140-t254	4	2	39712926		
+p140-t254	4	3	464890074		
+p140-t254	4	4	504603000		
+p140-t442	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p140-t442	*	2			titre:t3
+p140-t442	*	3			titre:t6
+p140-t442	0	*			action:p147-01
+p140-t442	1	*			action:p147-02
+p140-t442	2	*			action:p147-03
+p140-t442	3	*			action:p147-04
+p140-t442	0	3	333012427		
+p140-t442	0	4	333012427		
+p140-t442	1	2	22893726		
+p140-t442	1	3	118659945		
+p140-t442	1	4	141553671		
+p140-t442	2	2	16819200		
+p140-t442	2	3	9100000		
+p140-t442	2	4	25919200		
+p140-t442	3	3	4200000		
+p140-t442	3	4	4200000		
+p140-t442	4	2	39712926		
+p140-t442	4	3	464972372		
+p140-t442	4	4	504685298		
+p141-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p141-t255	*	2			titre:t3
+p141-t255	*	3			titre:t6
+p141-t255	0	*			action:p147-01
+p141-t255	1	*			action:p147-02
+p141-t255	2	*			action:p147-03
+p141-t255	3	*			action:p147-04
+p141-t255	4	*			action:p147-05
+p141-t255	0	2	0		
+p141-t255	0	3	355179943		
+p141-t255	0	4	355179943		
+p141-t255	1	2	23700000		
+p141-t255	1	3	121149502		
+p141-t255	1	4	144849502		
+p141-t255	2	2	12635277		
+p141-t255	2	3	9760000		
+p141-t255	2	4	22395277		
+p141-t255	3	3	3516000		
+p141-t255	3	4	3516000		
+p141-t255	4	3	1500000		
+p141-t255	4	4	1500000		
+p141-t255	5	2	36335277		
+p141-t255	5	3	491105445		
+p141-t255	5	4	527440722		
+p141-t454	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p141-t454	*	2			titre:t3
+p141-t454	*	3			titre:t6
+p141-t454	0	*			action:p147-01
+p141-t454	1	*			action:p147-02
+p141-t454	2	*			action:p147-03
+p141-t454	3	*			action:p147-04
+p141-t454	4	*			action:p147-05
+p141-t454	0	2	0		
+p141-t454	0	3	354979943		
+p141-t454	0	4	354979943		
+p141-t454	1	2	23700000		
+p141-t454	1	3	121149502		
+p141-t454	1	4	144849502		
+p141-t454	2	2	12637387		
+p141-t454	2	3	9900000		
+p141-t454	2	4	22537387		
+p141-t454	3	3	16116000		
+p141-t454	3	4	16116000		
+p141-t454	4	3	1500000		
+p141-t454	4	4	1500000		
+p141-t454	5	2	36337387		
+p141-t454	5	3	503645445		
+p141-t454	5	4	539982832		
+p146-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p146-t221	*	3			grandeur:ae titre:hors-t2
+p146-t221	*	4			grandeur:ae
+p146-t221	*	6			grandeur:cp titre:hors-t2
+p146-t221	*	7			grandeur:cp
+p146-t221	0	*			action:p147-01
+p146-t221	1	*			action:p147-02
+p146-t221	2	*			action:p147-03
+p146-t221	3	*			action:p147-04
+p146-t221	0	3	333012427		
+p146-t221	0	4	333012427		
+p146-t221	0	6	333012427		
+p146-t221	0	7	333012427		
+p146-t221	1	3	141553671		
+p146-t221	1	4	141553671		
+p146-t221	1	6	141553671		
+p146-t221	1	7	141553671		
+p146-t221	2	3	28036902		
+p146-t221	2	4	28036902		
+p146-t221	2	6	25919200		
+p146-t221	2	7	25919200		
+p146-t221	3	3	2000000		
+p146-t221	3	4	2000000		
+p146-t221	3	6	4200000		
+p146-t221	3	7	4200000		
+p146-t221	4	3	504603000		
+p146-t221	4	4	504603000		
+p146-t221	4	6	504685298		
+p146-t221	4	7	504685298		
+p183-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p337 titre:t2 unite:euro
+p183-t254	0	2	701605071		action:p337-01
+p183-t254	1	2	114524945		action:p337-02
+p183-t254	2	2	816130016		
+p183-t432	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p337 titre:t2 unite:euro
+p183-t432	0	2	701605071		action:p337-01
+p183-t432	1	2	114524945		action:p337-02
+p183-t432	2	2	816130016		
+p184-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p337 titre:t2 unite:euro
+p184-t255	0	2	702645010		action:p337-01
+p184-t255	1	2	109248570		action:p337-02
+p184-t255	2	2	811893580		
+p184-t433	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p337 titre:t2 unite:euro
+p184-t433	0	2	702645010		action:p337-01
+p184-t433	1	2	109248570		action:p337-02
+p184-t433	2	2	811893580		
+p186-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:egalite-des-territoires-logement-et-ville programme:p337 unite:euro
+p186-t221	*	2			grandeur:ae titre:t2
+p186-t221	*	3			grandeur:ae titre:hors-t2
+p186-t221	*	4			grandeur:ae
+p186-t221	*	5			grandeur:cp titre:t2
+p186-t221	*	6			grandeur:cp titre:hors-t2
+p186-t221	*	7			grandeur:cp
+p186-t221	0	*			action:p337-01
+p186-t221	1	*			action:p337-02
+p186-t221	0	2	701605071		
+p186-t221	0	3	0		
+p186-t221	0	4	701605071		
+p186-t221	0	5	701605071		
+p186-t221	0	6	0		
+p186-t221	0	7	701605071		
+p186-t221	1	2	114524945		
+p186-t221	1	3	0		
+p186-t221	1	4	114524945		
+p186-t221	1	5	114524945		
+p186-t221	1	6	0		
+p186-t221	1	7	114524945		
+p186-t221	2	2	816130016		
+p186-t221	2	3	0		
+p186-t221	2	4	816130016		
+p186-t221	2	5	816130016		
+p186-t221	2	6	0		
+p186-t221	2	7	816130016		

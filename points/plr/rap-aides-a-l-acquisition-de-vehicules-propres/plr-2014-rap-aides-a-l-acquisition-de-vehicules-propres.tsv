@@ -1,0 +1,50 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t243	*	*			budget:budget-general etape:execution exercice:2014 mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
+p012-t243	*	2			grandeur:ae
+p012-t243	*	4			grandeur:cp
+p012-t243	0	*			programme:p791
+p012-t243	1	*			action:p791-01 programme:p791
+p012-t243	2	*			programme:p792
+p012-t243	3	*			action:p792-01 programme:p792
+p012-t243	0	2	192769299		
+p012-t243	0	4	192769299		
+p012-t243	1	2	192769299		
+p012-t243	1	4	192769299		
+p012-t243	2	2	900298		
+p012-t243	2	4	900298		
+p012-t243	3	2	900298		
+p012-t243	3	4	900298		
+p019-t255	*	*			budget:budget-general exercice:2014 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:t6 unite:euro
+p019-t255	2	1	268300000		etape:lfi
+p019-t255	6	1	192769299		etape:execution
+p019-t448	*	*			budget:budget-general exercice:2014 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 titre:t6 unite:euro
+p019-t448	2	1	268300000		etape:lfi
+p019-t448	6	1	192769299		etape:execution
+p023-t224	*	*			budget:budget-general exercice:2014 mission:aides-a-l-acquisition-de-vehicules-propres programme:p791 unite:euro
+p023-t224	*	2			grandeur:ae titre:hors-t2
+p023-t224	*	5			grandeur:cp titre:hors-t2
+p023-t224	2	*			etape:lfi
+p023-t224	5	*			etape:execution
+p023-t224	2	2	268300000		
+p023-t224	2	5	268300000		
+p023-t224	5	2	192769299		
+p023-t224	5	3	192769299		grandeur:ae
+p023-t224	5	5	192769299		
+p023-t224	5	6	192769299		grandeur:cp
+p030-t255	*	*			budget:budget-general exercice:2014 grandeur:ae mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p030-t255	2	1	1600000		etape:lfi
+p030-t255	6	1	900298		etape:execution
+p030-t448	*	*			budget:budget-general exercice:2014 grandeur:cp mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 titre:t6 unite:euro
+p030-t448	2	1	1600000		etape:lfi
+p030-t448	6	1	900298		etape:execution
+p033-t224	*	*			budget:budget-general exercice:2014 mission:aides-a-l-acquisition-de-vehicules-propres programme:p792 unite:euro
+p033-t224	*	2			grandeur:ae titre:hors-t2
+p033-t224	*	5			grandeur:cp titre:hors-t2
+p033-t224	2	*			etape:lfi
+p033-t224	5	*			etape:execution
+p033-t224	2	2	1600000		
+p033-t224	2	5	1600000		
+p033-t224	5	2	900298		
+p033-t224	5	3	900298		grandeur:ae
+p033-t224	5	5	900298		
+p033-t224	5	6	900298		grandeur:cp
