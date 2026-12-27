@@ -1,0 +1,21 @@
+cle: categorie-exoneration
+sens: une catégorie d'exonérations de cotisations sociales, pour un total qui n'est pas un dispositif
+absent: toutes les exonérations (ou un dispositif, qui ne porte pas sa catégorie)
+# Seulement sur les totaux : un dispositif ne porte pas sa catégorie.
+valeurs:
+  allegements-generaux:
+    nom: Allègements généraux et mesures de modulation des taux
+    motifs:
+    - ^allegements generaux\b
+  exonerations-ciblees:
+    nom: Exonérations ciblées, compensées et non compensées
+    motifs:
+    - ^exonerations ciblees compensees et non compensees\b
+  exonerations-ciblees-compensees:
+    nom: Exonérations ciblées compensées
+    motifs:
+    - ^exonerations ciblees compensees$
+  exonerations-non-compensees:
+    nom: Exonérations non compensées
+    motifs:
+    - ^exonerations (ciblees )?non compensees\b
