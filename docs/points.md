@@ -19,8 +19,9 @@
 - **Factorisation par tableau, colonne et rangée.** Dans un tableau, les tags partagés par tout le tableau,
   par une colonne ou par une rangée s'écrivent une seule fois avec `*` ; les cellules n'ajoutent que leurs
   tags propres.
-- **Pas de série stockée.** Une série est un filtre sur les tags. Les archives Parquet se compilent depuis
-  `points/` et se publient en *releases*.
+- **Pas de série stockée.** Une série est un filtre sur les tags. L'export SQLite (`python -m outils.exporter`,
+  `.cache/a38.sqlite`) compile `documents/`, `points/` et `referentiels/vocabulaires/` en un fichier unique
+  interrogeable par tout consommateur.
 
 ## 2. Format du fichier
 
