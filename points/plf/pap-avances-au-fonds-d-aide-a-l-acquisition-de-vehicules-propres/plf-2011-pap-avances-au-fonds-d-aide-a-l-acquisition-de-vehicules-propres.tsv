@@ -44,6 +44,13 @@ p021-t236	0	2	360000000
 p021-t236	0	3	360000000		
 p021-t236	1	2	360000000		
 p021-t236	1	3	360000000		
+p024-t408	*	*			indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plf unite:pourcentage
+p024-t408	0	2	14.1		edition:2011 exercice:2008 statut:realisation
+p024-t408	0	3	8.89		edition:2011 exercice:2009 statut:realisation
+p024-t408	0	4	15.2		edition:2010 exercice:2010 statut:prevision
+p024-t408	0	5	9.8		edition:2011 exercice:2010 statut:prevision
+p024-t408	0	6	10.7		edition:2011 exercice:2011 statut:prevision
+p024-t408	0	7	10.7		edition:2011 exercice:2011 statut:objectif
 p025-t221	*	*			budget:budget-general etape:plf exercice:2011 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
 p025-t221	*	3			grandeur:ae titre:hors-t2
 p025-t221	*	4			grandeur:ae

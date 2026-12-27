@@ -91,6 +91,9 @@ valeurs:
     - ^toce\b
   impot-sur-la-fortune-immobiliere:
     nom: Impôt sur la fortune immobilière
+  impot-de-solidarite-sur-la-fortune:
+    nom: Impôt de solidarité sur la fortune
+    # jusqu'en 2017 ; l'impôt sur la fortune immobilière qui le remplace a un autre périmètre
   droits-de-mutation-a-titre-gratuit-par-deces:
     nom: Droits de mutation à titre gratuit par décès
   contribution-exceptionnelle-sur-les-hauts-revenus:

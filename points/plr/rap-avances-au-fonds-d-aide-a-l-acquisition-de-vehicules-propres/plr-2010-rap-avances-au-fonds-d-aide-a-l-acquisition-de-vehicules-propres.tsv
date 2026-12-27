@@ -67,6 +67,12 @@ p019-t408	2	3	473000000
 p019-t408	2	4	473000000		fonds-de-concours:inclus
 p019-t408	3	3	721701376		
 p019-t408	3	4	721701376		
+p024-t256	*	*			edition:2010 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 unite:pourcentage
+p024-t256	0	2	14.1		exercice:2008 publication:plr statut:realisation
+p024-t256	0	3	8.89		exercice:2009 publication:plr statut:realisation
+p024-t256	0	4	15.2		exercice:2010 publication:plf statut:prevision
+p024-t256	0	5	9.8		exercice:2010 publication:plr statut:prevision
+p024-t256	0	6	9.7		exercice:2010 publication:plr statut:realisation
 p026-t221	*	*			budget:budget-general exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
 p026-t221	*	4			grandeur:ae titre:hors-t2
 p026-t221	*	5			grandeur:ae

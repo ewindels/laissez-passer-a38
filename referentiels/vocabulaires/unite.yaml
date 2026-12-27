@@ -40,6 +40,9 @@ valeurs:
     nom: Foyer fiscal
   succession:
     nom: Succession
+  unite-legale:
+    nom: Unité légale
+    # une société d'un groupe compte pour une : ce n'est pas l'entreprise au sens de l'Insee
   local:
     nom: Local
   parcelle:

@@ -1398,15 +1398,11 @@ Tableau 9 – Révisions des trajectoires de baisse des taux d’IS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2017 | Taux normal (en %) | 33 ⅓ | 33 ⅓ | 33 ⅓ | 28 | 28 | 28 | 28 |
 | LFI 2018 | Taux normal (en %) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
-| Loi du 24 juillet | Taux normal (CA < 250 M€) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
-| 2019 | Taux grandes |  |  |  |  |  |  |  |
-| › | entreprises | 33 ⅓ | 33 ⅓ | 33 ⅓ | 28 | 26,5 | 25 | 25 |
-| › | (CA > 250 M€) |  |  |  |  |  |  |  |
-| › | Taux normal (CA < 250 M€) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
-| LFI 2020 | Taux grandes |  |  |  |  |  |  |  |
-| › | entreprises | 33 ⅓ | 33 ⅓ | 33 ⅓ | 31 | 27,5 | 25 | 25 |
-| › | (CA > 250 M€) |  |  |  |  |  |  |  |
-| › Effet sur les recettes | fiscales (Md€) | - 0,3 | - 1,5 | - 2,3 | - 4,7 | - 8,4 | - 11,3 | - 11,7 |
+| Loi du 24 juillet 2019 | Taux normal (CA < 250 M€) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
+| Loi du 24 juillet 2019 | Taux grandes entreprises (CA > 250 M€) | 33 ⅓ | 33 ⅓ | 33 ⅓ | 28 | 26,5 | 25 | 25 |
+| LFI 2020 | Taux normal (CA < 250 M€) | 33 ⅓ | 33 ⅓ | 31 | 28 | 26,5 | 25 | 25 |
+| LFI 2020 | Taux grandes entreprises (CA > 250 M€) | 33 ⅓ | 33 ⅓ | 33 ⅓ | 31 | 27,5 | 25 | 25 |
+| Effet sur les recettes fiscales (Md€) |  | - 0,3 | - 1,5 | - 2,3 | - 4,7 | - 8,4 | - 11,3 | - 11,7 |
 <!-- /tableau -->
 
 Lecture : (i) le tableau indique le taux maximal en vigueur. De 2017 à 2019, certaines entreprises ont bénéficié d’un taux réduit à 28 % ; (ii) L’effet sur les recettes fiscales s’entend « à bénéfice imposable inchangé ». Le chiffrage est différent de celui de la somme des évaluations préalables des articles des projets de loi successifs du fait d’une réactualisation sur des bases ultérieures.

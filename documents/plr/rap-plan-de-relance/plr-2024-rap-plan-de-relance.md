@@ -3635,22 +3635,27 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sauvegarde de l'emploi |  | 58 059 577 |  | 0 58 059 577 | 58 059 577 |  | 0 58 059 577 |
-| 02 – Jeunes |  | -1 014 717 507 |  | 0 -1 014 717 507 | -137 513 559 |  | 0 -137 513 559 |
-| 03 – Handicap |  | -17 717 256 |  | 0 -17 717 256 | 1 401 907 |  | 0 1 401 907 |
+| 01 – Sauvegarde de l'emploi | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 58 059 577 | 58 059 577 |  | 58 059 577 | 58 059 577 |
+| 02 – Jeunes | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -1 014 717 507 | -1 014 717 507 |  | -137 513 559 | -137 513 559 |
+| 03 – Handicap | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -17 717 256 | -17 717 256 |  | 1 401 907 | 1 401 907 |
 | 04 – Formation professionnelle | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 05 – Recherche | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 06 – Coopération sanitaire | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07 – Cohésion territoriale |  | -19 364 606 |  | 0 -19 364 606 | 178 900 000 156 194 997 |  | 178 900 000 156 194 997 |
-| 08 – Soutien aux personnes précaires |  | -1 338 082 |  | 0 -1 338 082 | 4 484 987 |  | 0 4 484 987 |
-| Total des crédits prévus en LFI * |  | 0 0 |  | 0 | 0 178 900 000 |  | 178 900 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+214 928 298 |  | \+214 928 298 | \+547 549 866 |  | \+547 549 866 |
-| Total des crédits ouverts |  | 0 214 928 298 |  | 214 928 298 | 0 726 449 866 |  | 726 449 866 |
-| Total des crédits consommés |  | 0 -995 077 875 |  | -995 077 875 | 0 82 627 909 |  | 82 627 909 |
-| Crédits ouverts - crédits consommés |  | \+1 210 006 173 |  | \+1 210 006 173 | \+643 821 957 |  | \+643 821 957 |
+| 07 – Cohésion territoriale | Prévision LFI |  |  | 0 |  | 178 900 000 | 178 900 000 |
+| + | Consommation |  | -19 364 606 | -19 364 606 |  | 156 194 997 | 156 194 997 |
+| 08 – Soutien aux personnes précaires | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -1 338 082 | -1 338 082 |  | 4 484 987 | 4 484 987 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 178 900 000 | 178 900 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+214 928 298 | \+214 928 298 |  | \+547 549 866 | \+547 549 866 |
+| Total des crédits ouverts |  | 0 | 214 928 298 | 214 928 298 | 0 | 726 449 866 | 726 449 866 |
+| Total des crédits consommés |  | 0 | -995 077 875 | -995 077 875 | 0 | 82 627 909 | 82 627 909 |
+| Crédits ouverts - crédits consommés |  |  | \+1 210 006 173 | \+1 210 006 173 |  | \+643 821 957 | \+643 821 957 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -33,6 +33,9 @@ valeurs:
   redevables:
     nom: Redevables
     # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…
+  taux-normal:
+    nom: Taux normal
+    # le taux que l'impôt applique par défaut, hors taux réduits, contributions et surtaxes ; l'unité est le pourcentage
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
   # depense, solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.
