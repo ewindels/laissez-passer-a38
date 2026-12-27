@@ -2162,7 +2162,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 | + | PLF 2024 |  |  | 37 062 133 |  |
 | 62 – Transferts aux entreprises | LFI 2023 |  |  | 274 909 638 |  |
 | + | PLF 2024 |  |  | 27 400 000 |  |
-| 63 – Transferts aux collectivités territoriales | PLF 2024 |  |  | 12 000 000 1 345 829 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2023 |  |  | 12 000 000 |  |
+| + | PLF 2024 |  |  | 1 345 829 |  |
 | 64 – Transferts aux autres collectivités | PLF 2024 |  |  | 8 316 304 |  |
 | Totaux | LFI 2023 |  |  | 380 409 638 |  |
 | + | PLF 2024 |  |  | 65 985 600 |  |

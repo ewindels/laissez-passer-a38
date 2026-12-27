@@ -599,7 +599,8 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 | 43 928 130 | \+42,14 % |  | 43 928 130 | \+42,14 % |  |
 | › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2022 | 24 134 069 |  |  | 24 134 069 |  |  |
 | + | PLF 2023 | 29 199 004 | \+20,99 % |  | 29 199 004 | \+20,99 % |  |
-| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | PLF 2023 | 200 000 7 116 500 | \+3 458,25 % |  | 200 000 7 116 500 | \+3 458,25 % |  |
+| › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2022 | 200 000 |  |  | 200 000 |  |  |
+| + | PLF 2023 | 7 116 500 | \+3 458,25 % |  | 7 116 500 | \+3 458,25 % |  |
 | › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2022 | 6 570 362 |  |  | 6 570 362 |  |  |
 | + | PLF 2023 | 7 612 626 | \+15,86 % |  | 7 612 626 | \+15,86 % |  |
 | 15 – Frais divers | LFI 2022 | 117 455 114 |  |  | 117 455 114 |  |  |

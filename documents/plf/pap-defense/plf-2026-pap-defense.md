@@ -674,7 +674,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2026 |  |  |  | 29 341 266 | \+693,48 % |  |
 | › 09-85 – Opérer en milieu hostile - SLAMF | LFI 2025 | 1 319 510 000 |  |  | 108 762 080 |  |  |
 | + | PLF 2026 | 1 099 390 000 | -16,68 % |  | 79 429 483 | -26,97 % |  |
-| › 09-86 – Opérer en milieu hostile - ATL2 | PLF 2026 | 67 500 000 3 015 200 915 | \+4 366,96 % |  | 58 430 678 90 136 579 | \+54,26 % |  |
+| › 09-86 – Opérer en milieu hostile - ATL2 | LFI 2025 | 67 500 000 |  |  | 58 430 678 |  |  |
+| + | PLF 2026 | 3 015 200 915 | \+4 366,96 % |  | 90 136 579 | \+54,26 % |  |
 | › 09-88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2025 |  |  |  | 99 056 358 |  |  |
 | + | PLF 2026 | 548 230 000 |  |  | 173 160 367 | \+74,81 % |  |
 | › 09-89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2025 | 1 900 000 000 |  |  | 351 442 553 |  | 15 300 000 |

@@ -687,7 +687,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 674 300 000 | -27,53 % |  | 133 471 943 | -23,39 % |  |
 | › 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2023 | 354 345 000 |  |  | 166 876 395 |  |  |
 | + | PLF 2024 | 1 091 816 521 | \+208,12 % |  | 255 511 473 | \+53,11 % |  |
-| › 10-87 – Assurer la protection de l'homme - e-SAN | PLF 2024 | 500 000 17 000 000 | \+3 300,00 % |  | 2 594 160 6 878 021 | \+165,13 % |  |
+| › 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2023 | 500 000 |  |  | 2 594 160 |  |  |
+| + | PLF 2024 | 17 000 000 | \+3 300,00 % |  | 6 878 021 | \+165,13 % |  |
 | › 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2023 | 5 000 000 |  |  | 1 758 997 |  |  |
 | + | PLF 2024 | 2 000 000 | -60,00 % |  | 1 640 298 | -6,75 % |  |
 | › 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2023 |  |  |  | 25 062 909 |  |  |

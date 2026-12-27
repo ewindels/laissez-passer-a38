@@ -377,7 +377,8 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'a
 | + | PLF 2025 | 810 433 750 | -0,57 % |  | 810 433 750 | -0,57 % |  |
 | › 02-01 – Sécurité routière - hors administration centrale et cabinet | LFI 2024 | 814 979 404 |  |  | 814 979 404 |  |  |
 | + | PLF 2025 | 809 100 388 | -0,72 % |  | 809 100 388 | -0,72 % |  |
-| › 02-02 – Sécurité routière - administration centrale et cabinet | PLF 2025 | 82 798 1 333 362 | \+1 510,38 % |  | 82 798 1 333 362 | \+1 510,38 % |  |
+| › 02-02 – Sécurité routière - administration centrale et cabinet | LFI 2024 | 82 798 |  |  | 82 798 |  |  |
+| + | PLF 2025 | 1 333 362 | \+1 510,38 % |  | 1 333 362 | \+1 510,38 % |  |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2024 | 2 588 654 725 |  |  | 2 588 654 725 |  |  |
 | + | PLF 2025 | 2 602 930 530 | \+0,55 % |  | 2 602 930 530 | \+0,55 % |  |
 | › 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2024 | 2 578 662 965 |  |  | 2 578 662 965 |  |  |

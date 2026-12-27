@@ -368,7 +368,8 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 | + | PLF 2027 | 377 529 150 | -13,69 % |  | 424 041 683 | -43,75 % | 345 994 805 |
 | › 02-01 – Formation des demandeurs d'emploi aux métiers recrutant sur le marché du travail | LFI 2026 | 434 221 833 |  | 626 957 148 | 750 661 039 |  | 570 000 000 |
 | + | PLF 2027 | 310 825 693 | -28,42 % |  | 357 338 226 | -52,40 % | 345 994 805 |
-| › 02-05 – Formation des demandeurs d'emploi aux compétences clés | PLF 2027 | 3 206 200 66 703 457 | \+1 980,45 % |  | 3 205 029 66 703 457 | \+1 981,21 % |  |
+| › 02-05 – Formation des demandeurs d'emploi aux compétences clés | LFI 2026 | 3 206 200 |  |  | 3 205 029 |  |  |
+| + | PLF 2027 | 66 703 457 | \+1 980,45 % |  | 66 703 457 | \+1 981,21 % |  |
 | 03 – Anticipation et accompagnement des conséquences des mutations économiques sur | LFI 2026 | 262 742 035 |  |  | 281 200 145 |  |  |
 | + | PLF 2027 | 215 072 529 | -18,14 % |  | 219 088 953 | -22,09 % |  |
 | l'emploi |  |  |  |  |  |  |  |

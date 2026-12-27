@@ -737,7 +737,8 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 | + | PLF 2025 | 77 325 290 | -4,12 % | 22 645 000 | 77 597 672 | \+134,07 % | 95 081 384 |
 | 02 – Eau - Agriculture en Bretagne | LFI 2024 | 1 885 122 |  |  | 1 866 265 |  |  |
 | + | PLF 2025 | 1 721 215 | -8,69 % |  | 1 714 336 | -8,14 % |  |
-| 04 – Plans d'investissement pour la Corse | PLF 2025 | 47 907 005 46 633 124 | -2,66 % | 20 000 000 20 500 000 | 3 787 563 49 632 370 | \+1 210,40 % | 20 000 000 25 000 000 |
+| 04 – Plans d'investissement pour la Corse | LFI 2024 | 47 907 005 |  | 20 000 000 | 3 787 563 |  | 20 000 000 |
+| + | PLF 2025 | 46 633 124 | -2,66 % | 20 500 000 | 49 632 370 | \+1 210,40 % | 25 000 000 |
 | 08 – Volet territorialisé du plan national d'action chlordécone | LFI 2024 | 4 263 723 |  |  | 4 227 500 |  |  |
 | + | PLF 2025 | 4 088 704 | -4,10 % |  | 4 084 102 | -3,39 % |  |
 | 09 – Plan littoral 21 | LFI 2024 | 8 000 000 |  |  | 4 205 454 |  |  |
