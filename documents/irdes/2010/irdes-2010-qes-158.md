@@ -79,17 +79,17 @@ L’objectif de cette étude est d’apporter un éclairage concernant l’effet
 
 ##### selon le revenu par unité de consommation
 
-###### Taux d'individus
-
-14,3 % 14,2 %
-
-11,9 % 12,1 %
+<!-- tableau id=p002-t742 pages=2 -->
+| Revenu mensuel par unité de consommation | Taux d'individus |
+| --- | --- |
+| ≤ 870 € | 14,3 % |
+| 870 - 1 166 € | 14,2 % |
+| 1 167 - 1 485 € | 11,9 % |
+| 1 486 - 1 996 € | 12,1 % |
+| ≥ 1 997 € | 8,4 % |
+<!-- /tableau -->
 
 3  Pour être « responsable », un contrat de couverture complémentaire santé ne doit pas rembourser les franchises médicales, les participations forfaitaires ainsi que les majorations de ticket modérateur résultant du non-respect du parcours de soins. Il doit en revanche rembourser tout ou partie des tickets modérateurs pour les séances de médecin, la pharmacie à vignette blanche et la biologie dans le cadre du parcours de soins. Les contrats non responsables sont soumis à la taxe sur les conventions d’assurance (7 % de la prime).
-
-8,4 %
-
-ч 870  € 870 - 1 166  € 1 167 - 1 485  € 1 486 - 1 996 € ш 1 997  € Revenu mensuel par unité de consommaƟon
 
 4  Rapport d’information de la Commission des affaires culturelles, familiales et sociales déposé en conclusion des travaux de la mission d’évaluation et de contrôle des lois de financement de la Sécurité sociale sur les affections de longue durée (ALD).
 
@@ -240,12 +240,60 @@ Questions d’économie de la santé n° 158 - Octobre 2010 5
 <!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 <!-- tableau id=p006-t049 pages=6 -->
-| T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié | T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié | T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié |
+T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié son comportement d’achat de médicaments suite à la mise en place des franchises
+
+| Caractéristiques individuelles | Variation de la probabilité en points | Significativité (a) |
 | --- | --- | --- |
-| son comportement d’achat de médicaments suite à la mise en place des franchises |  |  |
-| › Caractéristiques individuelles Revenu par unité de consommation 1 997 € et plus Inférieur à 1 167 € De 1 167 à 1 996 € Inconnu Couverture complémentaire Non couvert Couvert Niveau d’études Baccalauréat Non scolarisé, primaire, collège, CEP, BEP CAP BAC +2 et plus Inconnu Genre Femme Homme Âge et âge au carré Âge Âge au carré État de santé déclaré Très bon, bon Assez bon, mauvais, très mauvais Déclare souffrir d’une pathologie chronique Non Oui Prise en charge à 100 % au titre d’une ALD Non Oui Consommation de tabac N’a jamais fumé Anciennement fumeur Actuellement fumeur Densité de médecins dans le département de résidence, en 2007 Densité d’omnipraticiens Densité de spécialistes Vague de l’enquête Première vague Deuxième vague Mode d’enquête Téléphone Face-à-face | Variation de la probabilité en points Réf. 7,30 4,04 4,94 Réf. -1,94 Réf. 3,13 0,18 0,80 -1,15 Réf. -2,17 0,51 -0,01 Réf. 2,09 Réf. 2,05 Réf. 0,73 Réf. -1,76 -1,80 -0,02 0,06 Réf. 0,81 Réf. -8,62 | Significativitéa *** *** ** NS ** NS NS NS ** *** *** ** ** NS * * NS ** NS *** |
-| › Nombre d’observations : ....................................................................................................................................4 985 Nombre d’individus ayant modifié leur comportement d’achats de médicaments :.......................................594 |  |  |
-| › a Seuil de signifi cativité : * 10 %, ** 5%, *** 1%. Guide de lecture : les eff ets sont donnés en points. Le fait d’avoir un revenu inférieur à 1 167 € plutôt que supérieur à 1 997 € augmente la probabilité de déclarer avoir modifi é ses consommations de soins de 7,3 points, ce qui correspond à une variation brute de probabilité de -0,073. Données : Irdes, Enquête santé protection sociale 2008. Exploitation : Irdes. |  |  |
+| Revenu par unité de consommation |  |  |
+| › 1 997 € et plus | Réf. | |
+| › Inférieur à 1 167 € | 7,30 | *** |
+| › De 1 167 à 1 996 € | 4,04 | *** |
+| › Inconnu | 4,94 | ** |
+| Couverture complémentaire |  |  |
+| › Non couvert | Réf. | |
+| › Couvert | -1,94 | NS |
+| Niveau d’études |  |  |
+| › Baccalauréat | Réf. | |
+| › Non scolarisé, primaire, collège, CEP, BEP | 3,13 | ** |
+| › CAP | 0,18 | NS |
+| › BAC +2 et plus | 0,80 | NS |
+| › Inconnu | -1,15 | NS |
+| Genre |  |  |
+| › Femme | Réf. | |
+| › Homme | -2,17 | ** |
+| Âge et âge au carré |  |  |
+| › Âge | 0,51 | *** |
+| › Âge au carré | -0,01 | *** |
+| État de santé déclaré |  |  |
+| › Très bon, bon | Réf. | |
+| › Assez bon, mauvais, très mauvais | 2,09 | ** |
+| Déclare souffrir d’une pathologie chronique |  |  |
+| › Non | Réf. | |
+| › Oui | 2,05 | ** |
+| Prise en charge à 100 % au titre d’une ALD |  |  |
+| › Non | Réf. | |
+| › Oui | 0,73 | NS |
+| Consommation de tabac |  |  |
+| › N’a jamais fumé | Réf. | |
+| › Anciennement fumeur | -1,76 | * |
+| › Actuellement fumeur | -1,80 | * |
+| Densité de médecins dans le département de résidence, en 2007 |  |  |
+| › Densité d’omnipraticiens | -0,02 | NS |
+| › Densité de spécialistes | 0,06 | ** |
+| Vague de l’enquête |  |  |
+| › Première vague | Réf. | |
+| › Deuxième vague | 0,81 | NS |
+| Mode d’enquête |  |  |
+| › Téléphone | Réf. | |
+| › Face-à-face | -8,62 | *** |
+| Nombre d’observations | 4 985 |  |
+| Nombre d’individus ayant modifié leur comportement d’achats de médicaments | 594 |  |
+
+a Seuil de significativité : * 10 %, ** 5%, *** 1%.
+
+Guide de lecture : les effets sont donnés en points. Le fait d’avoir un revenu inférieur à 1 167 € plutôt que supérieur à 1 997 € augmente la probabilité de déclarer avoir modifié ses consommations de soins de 7,3 points, ce qui correspond à une variation brute de probabilité de -0,073.
+
+Données : Irdes, Enquête santé protection sociale 2008. Exploitation : Irdes.
 <!-- /tableau -->
 
 seul fait de leurs achats de médicaments. Néanmoins, l’état de santé auto-évalué et la déclaration de maladie chronique cap-tent déjà une partie de l’effet de l’état de santé sur les modifications de consomma-tions de médicaments, ce qui limite l’in-fluence de la variable « être en ALD » en tant qu’indicateur de santé. De surcroît, puisque les individus en ALD bénéficient d’une exonération des tickets modérateurs sur les médicaments liés à leur affection, leur reste à charge total est moindre que celui d’un individu d’état de santé équiva-lent mais ne bénéficiant pas de ce régime.

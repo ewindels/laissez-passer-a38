@@ -386,17 +386,17 @@ La quatrième aide de l’État associée au zonage sanitaire21 consiste en une 
 <!-- tableau id=p021-t453 pages=21-22 -->
 Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones sanitaires et montants accordés en 2023 (France entière)
 
-|  | Montant (M€) | Aides non fiscales | Aides non fiscales › Nombre de médecins (ou d’étudiants) bénéficiaires | Montant (M€) | Aides fiscales | Aides fiscales › Nombre de médecins bénéficiaires |
-| --- | --- | --- | --- | --- | --- | --- |
-| Contrat d’aide à l’installation des médecin (Cnam) |  | 36,1 | 1 491 |  | - | - |
-| Contrat de stabilisation et de coordination des médecins (Cnam) |  | 15,0 | 3 125 |  | - | - |
-| Contrat de transition pour les médecins (Cnam) |  | 1,1 | 95 |  |  |  |
-| Contrat de solidarité territoriale pour les médecins (Cnam) |  | 1,0 | 93 |  |  |  |
-| Contrat d’engagement de service public (État) - étudiants |  | 32,9 | 2 000 |  |  |  |
-| Contrat de début d’exercice (État) |  | 2,7 | 350 |  |  |  |
-| Exonération de cotisations sociales (État) |  | 0,8 | n.c. |  |  |  |
-| Exonération fiscale pour la participation à la PDSA (État) |  |  |  |  | 31,2 | 8 955 |
-| Total* |  | 89,5 |  |  | 31,2 |  |
+|  | Aides non fiscales › Montant (M€) | Aides non fiscales › Nombre de médecins (ou d’étudiants) bénéficiaires | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
+| --- | --- | --- | --- | --- |
+| Contrat d’aide à l’installation des médecin (Cnam) | 36,1 | 1 491 | - | - |
+| Contrat de stabilisation et de coordination des médecins (Cnam) | 15,0 | 3 125 | - | - |
+| Contrat de transition pour les médecins (Cnam) | 1,1 | 95 |  |  |
+| Contrat de solidarité territoriale pour les médecins (Cnam) | 1,0 | 93 |  |  |
+| Contrat d’engagement de service public (État) - étudiants | 32,9 | 2 000 |  |  |
+| Contrat de début d’exercice (État) | 2,7 | 350 |  |  |
+| Exonération de cotisations sociales (État) | 0,8 | n.c. |  |  |
+| Exonération fiscale pour la participation à la PDSA (État) |  |  | 31,2 | 8 955 |
+| Total* | 89,5 |  | 31,2 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->

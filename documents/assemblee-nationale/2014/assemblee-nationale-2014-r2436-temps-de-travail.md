@@ -2411,14 +2411,12 @@ COÛT BUDGÉTAIRE DES ALLÈGEMENTS DE COTISATION DES LOIS AUBRY
 
 | en Md€ | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Reconstitution du coût de la ristourne |  |  |  |  |  |  |  |  |  |  |  |
-| "Juppé" | 7,6 | 7,8 | 8,1 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
+| Reconstitution du coût de la ristourne "Juppé" | 7,6 | 7,8 | 8,1 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
 | Aides Robien | 0,5 | 0,4 | 0,1 | 0,0 | 0,0 |  |  |  |  |  |  |
 | Scénario de référence sans 35 heures | 8,2 | 8,3 | 8,2 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
 | Aubry I | 2,1 | 0,9 | 0,2 | 0,0 | 0,0 |  |  |  |  |  |  |
 | Aubry II | 4,2 | 0,1 | 0,0 | 0,0 |  |  |  |  |  |  |  |
-| Allègements Fillon (constaté 2003-2006 |  |  |  |  |  |  |  |  |  |  |  |
-| puis MS) | 7,0 | 15,3 | 17,1 | 19,4 | 20,4 | 21,1 | 20,9 | 21,3 | 22,0 | 22,5 | 22,8 |
+| Allègements Fillon (constaté 2003-2006 puis MS) | 7,0 | 15,3 | 17,1 | 19,4 | 20,4 | 21,1 | 20,9 | 21,3 | 22,0 | 22,5 | 22,8 |
 | Scénario avec 35 heures | 13,2 | 16,3 | 17,3 | 19,5 | 20,4 | 21,1 | 20,9 | 21,3 | 22,0 | 22,5 | 22,8 |
 | Estimation du coût sur les AG des 35 h | 5,1 | 8,0 | 9,1 | 11,0 | 11,5 | 11,9 | 11,8 | 12,0 | 12,4 | 12,7 | 12,8 |
 <!-- /tableau -->
@@ -2431,7 +2429,7 @@ Source : Réponse de la direction du Budget à une question de la rapporteure
 | en Md€ | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scénario de référence sans 35 heures (1) | 8,2 | 8,3 | 8,2 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
-| Coût total des allègements généraux 15,9 (annexes PLFSS) (2) |  | 16,7 | 17,4 | 19,5 | 21,5 | 22,6 | 22,3 | 22,0 | 20,8 | 20,6 | 20,7 |
+| Coût total des allègements généraux (annexes PLFSS) (2) | 15,9 | 16,7 | 17,4 | 19,5 | 21,5 | 22,6 | 22,3 | 22,0 | 20,8 | 20,6 | 20,7 |
 | Estimation du coût sur les AG des 35 h (2)-(1) | 7,7 | 8,4 | 9,2 | 11,0 | 12,6 | 13,4 | 13,2 | 12,7 | 11,2 | 10,8 | 10,8 |
 <!-- /tableau -->
 

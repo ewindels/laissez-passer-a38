@@ -3523,14 +3523,23 @@ Tableau n° 23 : périmètres des franchises et participations forfaitaires
 | Personnes | Nombre |
 | --- | --- |
 | Ne relevant pas de l’assurance maladie |  |
-| Femmes enceintes (assurance maternité) | 627 000 |
-| Bénéficiaires de l'aide médicale d'État | 466 000 |
+| › Femmes enceintes (assurance maternité) | 627 000 |
+| › Bénéficiaires de l'aide médicale d'État | 466 000 |
 | Exemptées |  |
-| Enfants mineurs Bénéficiaires de la complémentaire santé solidaire Assurés relevant de la caisse de sécurité sociale de Mayotte Assurés relevant du régime des entreprises minières et assimilées Titulaires d'une pension militaire d'invalidité Victimes de terrorisme | 14 007 000 7 440 000 217 000 70 000 1 400 Non connu |
-| › Soumises aux participations et franchises |  |
+| › Enfants mineurs | 14 007 000 |
+| › Bénéficiaires de la complémentaire santé solidaire | 7 440 000 |
+| › Assurés relevant de la caisse de sécurité sociale de Mayotte | 217 000 |
+| › Assurés relevant du régime des entreprises minières et assimilées | 70 000 |
+| › Titulaires d'une pension militaire d'invalidité | 1 400 |
+| › Victimes de terrorisme | Non connu |
+| Soumises aux participations et franchises |  |
 | › Nombre total | 48 000 000 |
-| › Prestations | en M€ |
-| › Actes et consultations relevant des franchises et participations |  |
+<!-- /tableau -->
+
+<!-- tableau id=p180-t408 pages=180 -->
+| Prestations | en M€ |
+| --- | --- |
+| Actes et consultations relevant des franchises et participations |  |
 | › Médicaments | 25 100 |
 | › Consultations médicales | 21 800 |
 | › Actes d’auxiliaires médicaux | 16 300 |
@@ -3538,7 +3547,13 @@ Tableau n° 23 : périmètres des franchises et participations forfaitaires
 | › Analyses biologiques | 3 500 |
 | Total dépenses relevant des franchises et participations | 73 000 |
 | Exemptions |  |
-| Séjours à l’hôpital Médico-social Dispositifs médicaux Dentistes Actes et consultations des sages-femmes Actes des pharmaciens d’officine Risque sanitaire grave et exceptionnel | 105 460 31 240 8 980 4 470 570 160 pour mémoire |
+| › Séjours à l’hôpital | 105 460 |
+| › Médico-social | 31 240 |
+| › Dispositifs médicaux | 8 980 |
+| › Dentistes | 4 470 |
+| › Actes et consultations des sages-femmes | 570 |
+| › Actes des pharmaciens d’officine | 160 |
+| › Risque sanitaire grave et exceptionnel | pour mémoire |
 | Total dépenses exemptées | 150 880 |
 <!-- /tableau -->
 

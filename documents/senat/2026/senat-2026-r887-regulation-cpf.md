@@ -14,7 +14,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 64
+    tableau: p064-t131
+    imprime: "(en milliards d’euros)"
+    correct: "(en millions d’euros)"
+    motif: "unité fausse : 2 379 pour 2025, soit 2 379 M€ (page 61)"
 ---
 
 <!-- p. 1 -->
@@ -149,6 +154,13 @@ Le choix du législateur de réformer en profondeur le compte personnel de forma
 bénéficiaires du CPF entre 2020 et 2025
 
 (en millions d’euros et en nombre de bénéficiaires)
+
+<!-- tableau id=p009-t210 pages=9 unite="(en millions d’euros et en nombre de bénéficiaires)" -->
+|  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* |
+| --- | --- | --- | --- | --- | --- | --- |
+| Engagé FC | 1 187 | 2 635 | 2 086 | 1 839 | 1 898 | 1 815 |
+| Nombre de bénéficiaires | 934 486 | 1 913 271 | 1 677 114 | 1 253 406 | 1 327 462 | 1 204 643 |
+<!-- /tableau -->
 
 Source : commission des finances, d’après les données de France compétences
 
@@ -606,6 +618,12 @@ Nombre de dossiers acceptés entre 2019 et 2025
 
 (en millions de dossiers)
 
+<!-- tableau id=p030-t137 pages=30 unite="(en millions de dossiers)" -->
+|  | 2019-2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dossiers acceptés | 1,18 | 2,35 | 2,09 | 1,45 | 1,49 | 1,34 |
+<!-- /tableau -->
+
 Source : Caisse des dépôts et consignations
 
 Le CPF a donc facilité l’accès à la formation et permis à des millions d’actifs de financer une formation sans passer systématiquement par l’employeur ou un intermédiaire : le nombre de dossiers cumulés atteint ainsi 9,9 millions à fin 2025.
@@ -680,6 +698,13 @@ En 2026, le budget révisé adopté par le conseil d’administration de France 
 et du nombre de bénéficiaires du CPF entre 2020 et 2025
 
 (en millions d’euros et en nombre de bénéficiaires)
+
+<!-- tableau id=p033-t150 pages=33 unite="(en millions d’euros et en nombre de bénéficiaires)" -->
+|  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* |
+| --- | --- | --- | --- | --- | --- | --- |
+| Engagé FC | 1 187 | 2 635 | 2 086 | 1 839 | 1 898 | 1 815 |
+| Nombre de bénéficiaires | 934 486 | 1 913 271 | 1 677 114 | 1 253 406 | 1 327 462 | 1 204 643 |
+<!-- /tableau -->
 
 Note : Les montants pour 2025 ne sont pas définitifs.
 
@@ -1326,6 +1351,13 @@ financées par le CPF entre 2020 et 2025
 
 (en millions d’euros et en euros)
 
+<!-- tableau id=p061-t296 pages=61 unite="(en millions d’euros et en euros)" -->
+|  | 2019-2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Coût pédagogique (en M€) | 1 377 | 3 175 | 2 998 | 2 256 | 2 361 | 2 379 |
+| Prix moyen (en €) | 1 215 | 1 350 | 1 438 | 1 559 | 1 587 | 1 777 |
+<!-- /tableau -->
+
 Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
 
 Cette hausse du prix moyen global observée entre 2023 et 2024 s’explique par les mesures de régulation (cf. infra) ayant participé à modifier la part relative des différents types de formation. Ces évolutions ont également eu pour effets de renforcer la part des demandeurs d’emploi dans le total des bénéficiaires, alors qu’ils choisissent généralement des formations plus longues – et donc plus coûteuses en valeur absolue – que les salariés.
@@ -1338,6 +1370,13 @@ Coûts d’une action CPF en 2023 selon la nature
 et la durée moyenne des formations engagées
 
 (en euros et en euros par heure)
+
+<!-- tableau id=p062-t144 pages=62 unite="(en euros et en euros par heure)" -->
+|  | RNCP | RS | Formations non-certifiantes |
+| --- | --- | --- | --- |
+| Coût moyen | 2 208 | 1 549 | 1 229 |
+| Coût moyen par heure de formation | 11,0 | 46,0 | 55,0 |
+<!-- /tableau -->
 
 Note : Coût moyen (échelle de gauche) et coût moyen par heure de formation (échelle de droite). Source : France compétences (2024)
 
@@ -1364,6 +1403,15 @@ Résultat, une part très significative (44 % en 2021 et de 30,8 % en 2025) des 
 Évolution des dépenses au titre du CPF par catégorie d’action éligible
 
 (en milliards d’euros)
+
+<!-- tableau id=p064-t131 pages=64 unite="(en milliards d’euros)" -->
+|  | 2020 › Montant | 2020 › Part | 2021 › Montant | 2021 › Part | 2022 › Montant | 2022 › Part | 2023 › Montant | 2023 › Part | 2024 › Montant | 2024 › Part | 2025 › Montant | 2025 › Part |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 573 | 41,6 % | 1 256 | 39,6 % | 1 438 | 48,0 % | 950 | 42,1 % | 891 | 37,7 % | 1 035 | 43,5 % |
+| RNCP | 290 | 21,1 % | 521 | 16,4 % | 506 | 16,9 % | 633 | 28,1 % | 576 | 24,4 % | 611 | 25,7 % |
+| Autre | 514 | 37,3 % | 1 398 | 44,0 % | 1 053 | 35,1 % | 674 | 29,9 % | 894 | 37,9 % | 732 | 30,8 % |
+| Total | 1 377 |  | 3 175 |  | 2 998 |  | 2 257 |  | 2 361 |  | 2 379 |  |
+<!-- /tableau -->
 
 Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
 
@@ -1404,6 +1452,12 @@ Mais le risque financier que font peser ces droits acquis sur les finances publi
 Évolution du taux de recours au CPF entre 2021 et 2025
 
 (en pourcentages)
+
+<!-- tableau id=p066-t517 pages=66 unite="(en pourcentages)" -->
+|  | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- |
+| Taux de recours | 5,2% | 4,5% | 3,1% | 3,3% | 2,9% |
+<!-- /tableau -->
 
 Source : commission des finances du Sénat, d’après la Caisse des dépôts et consignations
 
@@ -1570,7 +1624,7 @@ Le gain lié à l’inéligibilité de droit des formations « ACRE » est estim
 <!-- tableau id=p074-t186 pages=74 unite="(en millions d’euros)" -->
 Impact budgétaire des mesures de régulation instituées depuis 2024
 
-| Mesure de régulation | Impact Première année | budgétaire Année pleine |
+| Mesure de régulation | Impact budgétaire › Première année | Impact budgétaire › Année pleine |
 | --- | --- | --- |
 | Participation forfaitaire obligatoire (RAC) | 191 | 177 |
 | Plafonnement des droits mobilisables | 342 | 410 |
