@@ -646,9 +646,9 @@ Ainsi, au plan international, la France a maintenu son action à l'encontre des 
 
 #### INDICATEUR 1.1 : Taux de déclaration et de paiement des impôts
 
+<!-- tableau id=p027-t265 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t265 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4907,9 +4907,9 @@ Source des données : Secrétariat général Mode de calcul : L’indicateur mes
 
 #### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p147-t250 pages=147 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p147-t250 pages=147 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4961,9 +4961,9 @@ Pour le premier indicateur, la cible a de nouveau été atteinte. Les résultats
 
 #### INDICATEUR 5.1 : Gains relatifs aux actions achat interministérielles animées par le SAE
 
+<!-- tableau id=p149-t311 pages=149 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p149-t311 pages=149 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4982,9 +4982,9 @@ Le suivi des projets et des montants des gains associés s'effectue grâce à l'
 
 #### INDICATEUR 5.2 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p149-t501 pages=149 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p149-t501 pages=149 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5002,9 +5002,9 @@ Le suivi des projets et des montants des gains associés s'effectue grâce à l'
 
 #### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p149-t679 pages=149 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p149-t679 pages=149 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5023,9 +5023,9 @@ Source des données : Secrétariat général Mode de calcul : Le ratio d’effic
 
 #### INDICATEUR 5.4 : Ratio d’efficience bureautique
 
+<!-- tableau id=p150-t284 pages=150 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p150-t284 pages=150 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5040,9 +5040,9 @@ Source des données : Secrétariat général Le ratio d’efficience bureautique
 
 #### INDICATEUR 5.5 : Efficience de la gestion immobilière
 
+<!-- tableau id=p150-t672 pages=150 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p150-t672 pages=150 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7112,12 +7112,7 @@ Le programme « Facilitation et sécurisation des échanges » regroupe les cré
 
 #### OBJECTIF n° 1 : Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
 
-<!-- tableau id=p201-t244 pages=201 -->
-OBJECTIF n° 1 : Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
-
-| INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande
 
 <!-- tableau id=p201-t280 pages=201 -->
 (du point de vue du citoyen)
@@ -7184,9 +7179,9 @@ Cet indicateur, introduit dans le PAP 2013, mesure le nombre de constatations po
 
 #### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p203-t604 pages=203 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p203-t604 pages=203 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -10692,16 +10687,13 @@ Commentaires techniques
 
 Mode de calcul : La méthodologie de cet indicateur a été profondément renouvelée en PAP 2011, afin d’approfondir son volet qualitatif. La contractualisation porte sur un nombre d’engagements moins important mais est axée  sur des enjeux plus complexes. L’indicateur global est calculé à partir de trois ratios « engagements réalisés / engagements réciproques validés » dans les trois domaines suivants : - la réforme de l’état et la rénovation du dialogue social ; - favoriser la fluidité des parcours professionnels par un cadre statutaire mieux adapté et rémunérer la performance ; - les politiques prioritaires de GRH (conditions de recrutement et d’emploi des agents non titulaires, promotion de l’égalité, conditions de travail et environnement professionnel.
 
-<!-- tableau id=p289-t487 pages=289 -->
 Source des données : DGAFP, bureau de l’animation interministérielle, de l’évaluation des politiques de RH et de l’égalité professionnelle
 
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du contribuable)
+#### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
 <!-- tableau id=p289-t533 pages=289 -->
+(du point de vue du contribuable)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

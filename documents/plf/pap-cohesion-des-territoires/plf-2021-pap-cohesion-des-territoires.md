@@ -708,17 +708,13 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t128 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR    mission 1.1 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement et de logement
 
 <!-- tableau id=p027-t318 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse positive du SIAO aux demandeurs d'hébergement | % | 34 | 45.2 | 33 | 46,9 | 53 | 54 |
@@ -760,10 +756,10 @@ Une évolution positive par rapport à 2019 est attendue compte tenu des places 
 
 La prévision 2020 a été calculée à partir d’un taux d’évolution appliqué sur le réalisé 2019. Le taux d’évolution est calculé à partir de l’évolution attendue des parcs d’hébergement et de logement adapté. Ainsi, les pérennisations de places hivernales ont augmenté le parc total de 3,8 % par rapport à 2019, une augmentation similaire concernant l’indicateur est attendue pour 2020. De même, en ce qui concerne le logement adapté, les créations de places réalisées dans le cadre du plan logement d’abord en 2020 devraient augmenter le parc de 4,6 % par rapport à 2019.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p028-t249 pages=28 -->
-1.2 – Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,10 +804,10 @@ A mesure que les effets de la crise sanitaire s’estomperont, l’insertion dan
 
 Cependant, ces facteurs positifs supposent un niveau soutenu de production de logements sociaux et le maintien d’un niveau important d’accompagnement social en CHRS en faveur des sorties vers le logement ordinaire ou adapté.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.3 – Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU)
 
 <!-- tableau id=p029-t349 pages=29 -->
-1.3 – Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,10 +845,10 @@ Pour 2020, une partie des crédits de pérennisation sera affectée à des créa
 
 ### 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-### INDICATEUR
+### INDICATEUR 2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p030-t237 pages=30 -->
-2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1545,10 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 
 Les aides personnelles au logement visent à diminuer les dépenses de logement (loyers, charges locatives ou mensualités d’emprunt) des ménages aux revenus modestes afin de permettre à ces ménages d’accéder à un logement et s’y maintenir. Le calcul du « taux d’effort net médian » permet ainsi, selon la composition familiale, de mesurer la charge réellement supportée par les bénéficiaires après versement des aides. Les barèmes des aides personnelles au logement sont conçus pour garantir la distribution la plus équitable, en tenant compte des revenus et de la situation particulière de chaque catégorie de bénéficiaires.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p051-t388 pages=51 -->
-1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,10 +2291,10 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient égalem
 
 Enfin, les résultats positifs obtenus par l’accroissement de l’offre de logements accessibles aux ménages disposant de ressources modestes se mesurent également à travers les effets de la mise en œuvre par l’État du droit au logement opposable (DALO).
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p073-t584 pages=73 -->
-1.1 – Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2351,10 +2347,10 @@ Ces indicateurs sont fortement dépendants du comportement des ménages les plus
 
 Le recentrage des dernières années des aides directes sur les zones les plus tendues, et le maintien d’un haut niveau de production de logements sociaux ont pour objectif de permettre, dans les prochaines années, de réduire progressivement la différence de fluidité (pression et mobilité) entre les zones tendues et les zones détendues. Les mesures d’encouragement à la mobilité dans le parc social prises dans la loi Elan pourraient également contribuer à améliorer l’indicateur 1.1.2.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS et PLS) en zone tendue (A et B1)
 
 <!-- tableau id=p074-t587 pages=74 -->
-1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS et PLS) en zone tendue (A et B1) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2386,10 +2382,10 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit depuis 2014 dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, désormais approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p075-t345 pages=75 -->
-1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2433,11 +2429,11 @@ En conséquence, il y a un accroissement net de la tension sur le logement socia
 
 La poursuite de la mobilisation des contingents réservés de l’État et des autres réservataires en faveur des publics reconnus DALO, la mise en œuvre de la réforme des attributions prévue dans le cadre de la loi Égalité et Citoyenneté ainsi que la généralisation de la cotation de la demande et de la gestion en flux prévues par la loi ELAN devraient permettre d’augmenter le nombre de relogements et donc le nombre de personnes n’étant plus à reloger ce qui devrait au moins d’améliorer la réalisation de l’objectif en 2021.
 
-### INDICATEUR mission
-
-1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain (du point de vue du citoyen)
+### INDICATEUR mission 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
 <!-- tableau id=p076-t287 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain | % | 14 | 15,9 | 20 | 17 | 20 | 25 |
@@ -2504,11 +2500,11 @@ Si l’effort des communes, à l’échelle nationale, pour construire plus de l
 
 Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise à favoriser une application homogène du dispositif SRU, à mieux articuler l’action de l’État vis-à-vis des communes en retard de développement de l’offre de logements sociaux et à préciser les conditions de mobilisation des outils devant permettre leur production effective. En outre, ces dispositions ont pour effet de recentrer l’application du dispositif SRU sur les territoires où la pression sur la demande de logement social le justifie réellement et d’éviter qu’il ne trouve à s’appliquer dans des communes éloignées des bassins de vie et d’emploi par une desserte insuffisante en transport en commun. Ainsi, en améliorant l’opérationnalité des dispositifs existants, la mise en œuvre de ces dispositions favorisera une meilleure répartition de l’effort national, dans le cadre d’un dispositif SRU cohérent avec les contextes locaux.
 
-### INDICATEUR
-
-2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) (du point de vue du citoyen)
+### INDICATEUR 2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p077-t718 pages=77 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements locatifs sociaux dans les communes soumises au taux de 20 % | % | 14,06 | 14,2 | 15,76 | 15.17 | 16.13 | 17.1 |
@@ -2559,10 +2555,10 @@ En 2020, HMA a été fusionnée avec le CITE dans la nouvelle prime « MaPrimeR�
 
 Le programme « Habiter Mieux » permet également, pour un gain énergétique de 35  % minimum, de financer les syndicats de copropriétaires, afin d’accompagner la rénovation énergétique des copropriétés fragiles ou en difficulté (avec un objectif fixé à 18 000 logements en 2020) et les propriétaires bailleurs sous réserve d’un conventionnement sous plafond de ressources et de maîtrise de loyers pendant 9 ans.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p079-t531 pages=79 -->
-3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,10 +2639,10 @@ Afin d’atteindre cet objectif, il continuera de s’appuyer sur les réseaux e
 
 Dans le parc social, bénéficiant des financements programmés dans le cadre du Grand Plan d’Investissement, la Caisse des dépôts et consignations continuera à proposer aux organismes de logements sociaux des prêts à taux concessionnels destinés à accélérer la rénovation de ces logements pour un montant total de 4 milliards d’euros supplémentaires sur la durée du quinquennat. Ce dispositif doit permettre de rénover une moyenne de 125  000 logements par an, soit plus de 600 000 logements, parmi lesquels les dernières passoires thermiques du parc social.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Consommation énergétique globale des logements
 
 <!-- tableau id=p081-t461 pages=81 -->
-4.1 – Consommation énergétique globale des logements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2690,10 +2686,10 @@ La maîtrise du développement urbain repose en premier lieu sur les documents d
 
 De même, la constitution (ou la reconstitution) de pôles de développement urbain sur des sites stratégiques est un enjeu économique et social pour le rayonnement national et européen ou pour la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, constitue un levier important sur les investissements immobiliers privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de couverture de la planification urbaine intercommunale
 
 <!-- tableau id=p082-t724 pages=82 -->
-5.1 – Taux de couverture de la planification urbaine intercommunale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2761,10 +2757,10 @@ Il est à noter également que la caducité des plans d'occupation des sols (POS
 
 Enfin, la baisse du taux en 2019 est uniquement due au nouveau mode de comptabilisation des PLUI partiels, lesquels sont désormais exclus du calcul, car appelés à disparaître au profit des PLUi couvrant la totalité du territoire des EPCI.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p084-t213 pages=84 -->
-5.2 – Développement des pôles urbains d'intérêt national (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4277,17 +4273,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p135-t128 pages=135 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p135-t318 pages=135 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale | écart | -2,5 | -2,5 | -1,9 | -2,0 | -1,7 | Non déterminé |
@@ -4328,10 +4320,10 @@ La prorogation des différents encadrements européens en matière d’aides d�
 
 ### 2 – Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu
 
 <!-- tableau id=p136-t550 pages=136 -->
-2.1 – Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5255,17 +5247,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p167-t128 pages=167 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF 1 – Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p167-t318 pages=167 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart toutes catégories confondues | Nombre étab./1000h | -32,3 | -33,7 | -27 | -28 | -26 | -25 |
@@ -5299,10 +5287,10 @@ La cible retenue pour 2023 consiste en une réduction de l'écart de la densité
 
 ### 2 – Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-### INDICATEUR
+### INDICATEUR 2.1 – Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p168-t252 pages=168 -->
-2.1 – Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5344,10 +5332,10 @@ A l'horizon 2023, la cible fixée reste ambitieuse puisqu'elle vise une réducti
 
 ### 3 – Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p169-t251 pages=169 -->
-3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5390,10 +5378,10 @@ En raison de la crise économique, les cibles ajustées en 2020 et la cible 2021
 
 ### 4 – Améliorer la qualité de l'habitat pour les habitants des quartiers concernés dans le cadre des programmes de rénovation urbaine
 
-### INDICATEUR
+### INDICATEUR 4.1 – Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU
 
 <!-- tableau id=p170-t376 pages=170 -->
-4.1 – Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5422,10 +5410,10 @@ Les premières opérations du NPNRU étant financées en 2017-2018, les cibles 2
 <!-- p. 171 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 171 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- tableau id=p171-t158 pages=171 -->
-4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6459,10 +6447,10 @@ Celui-ci s’attache spécifiquement à rendre compte de la mise en œuvre du «
 
 L’indicateur mesure l’évolution de la concentration moyenne en nitrates des cours d’eau du plan algues vertes (en mg/ L) pour tendre vers l’objectif de 33,1 mg/L issu des trajectoires différenciées, fixées par les projets de territoire adoptés pour chacune des baies « algues vertes » dans le cadre du second plan (2017-2021).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p206-t521 pages=206 -->
-1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6506,10 +6494,10 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 
 Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p207-t599 pages=207 -->
-2.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

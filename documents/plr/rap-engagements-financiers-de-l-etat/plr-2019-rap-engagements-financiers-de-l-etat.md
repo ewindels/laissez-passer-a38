@@ -420,17 +420,13 @@ La notation du système de contrôle, réalisée par un auditeur externe, sera d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 Couvrir le programme d'émission dans les meilleures conditions d'efficience et de sécurité |
-| INDICATEUR 1.1     mission Taux de couverture moyen des adjudications |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux de couverture moyen des adjudications
 
 <!-- tableau id=p016-t277 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Adjudications de BTF | % | 245 | 286 | 200 | 200 | 315 | 200 |
@@ -443,10 +439,10 @@ Source des données  : Agence France Trésor
 
 Mode de calcul  : cet indicateur est construit à partir des données de chaque adjudication. Le taux de couverture moyen est égal à la moyenne pour chaque adjudication du rapport entre volume demandé et volume servi pondérée par le volume émis. Le pourcentage de 315 réalisé en 2019 pour les BTF signifie qu’au cours de l’année 2019 la demande lors de chaque adjudication de BTF a été en moyenne égale à 3,15 fois le volume de BTF émis.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Adjudications non couvertes
 
 <!-- tableau id=p016-t479 pages=16 -->
-Adjudications non couvertes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,10 +472,10 @@ Sur 32 adjudications d’OAT en 2019, le taux de couverture moyen est en hausse,
 
 ### Optimiser la gestion de la trésorerie en fonction des conditions de marché
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Solde du compte de l'Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p017-t270 pages=17 -->
-Solde du compte de l'Etat à la Banque de France en fin de journée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +490,10 @@ Mode de calcul : sont retenues dans le calcul les journées où l’AFT vise un
 
 Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de journées où une cible a pu être définie est faible.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Rémunération des placements de trésorerie
 
 <!-- tableau id=p017-t495 pages=17 -->
-Rémunération des placements de trésorerie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des | Unité › % | 2017 Réalisation › EONIA - | 2018 Réalisation › EONIA - | 2019 Prévision PAP 2019 › EONIA - | 2019 Prévision actualisée › EONIA - | 2019 Réalisation › EONIA + | 2020 Cible PAP 2019 › EONIA - |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,10 +521,10 @@ Concernant la rémunération des placements, la faible quantité d’offres rece
 
 ### Améliorer l'information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux d'annonce des correspondants du Trésor
 
 <!-- tableau id=p018-t270 pages=18 -->
-Taux d'annonce des correspondants du Trésor (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +554,10 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
 ### Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d'incidents
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Qualité du système de contrôle
 
 <!-- tableau id=p019-t220 pages=19 -->
-Qualité du système de contrôle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -623,10 +619,10 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 <!-- p. 20 -->
 <!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p020-t158 pages=20 -->
-Incidents d'exécution des opérations de dette et de trésorerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1308,17 +1304,13 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t128 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer l'équilibre à moyen terme des procédures publiques d'assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer l'équilibre à moyen terme des procédures publiques d'assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays)
 
 <!-- tableau id=p041-t289 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 2,87 | 2,76 | 3,5 | 2,8 | 2,74 | 2-4,5 |
@@ -1358,10 +1350,10 @@ L’objectif d’équilibre à moyen terme de la procédure publique d’assuran
 
 ### Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l'équilibre de la procédure
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p042-t384 pages=42 -->
-Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,10 +1366,10 @@ Source des données  : Bpifrance Assurance Export.
 
 Mode de calcul  : La position nette réévaluée correspond à la valeur de marché du portefeuille de risques, c'est-à-dire à la valeur des couvertures mises en place diminuée des indemnités futures évaluées à partir des données du marché des changes.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Nombre d'entreprises ayant bénéficié d'une garantie de change dont nombre de PME
 
 <!-- tableau id=p042-t576 pages=42 -->
-Nombre d'entreprises ayant bénéficié d'une garantie de change dont nombre de PME (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1414,10 +1406,10 @@ L’objectif de satisfaction de la demande des entreprises en couverture de chan
 
 ### Encourager les PME à prospecter les marchés extérieurs
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux de retour en fin de période de garantie
 
 <!-- tableau id=p043-t646 pages=43 -->
-Taux de retour en fin de période de garantie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1449,10 +1441,10 @@ L’assurance-prospection permet d’encourager les PME à prospecter les march�
 
 ### Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l'exposition de l'Etat sur les moins bons risques
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p044-t499 pages=44 -->
-Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2157,17 +2149,13 @@ Le prélèvement forfaitaire unique (PFU), entré en vigueur au 1er janvier 2018
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne |
-| INDICATEUR 1.1     mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p064-t277 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDDS | M€ | 951 | 881 | 969 | 709 | 709 | 2201 |
@@ -2207,10 +2195,10 @@ Mode de calcul : il s’agit du rapport entre le prélèvement effectué par l�
 <!-- p. 65 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 65 -->
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (en nombre)
 
 <!-- tableau id=p065-t163 pages=65 -->
-Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (en nombre) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,10 +2242,10 @@ Le taux de transformation de l’épargne-logement en prêt d’épargne-logemen
 
 ### Encourager le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p066-t232 pages=66 -->
-Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,17 +3369,13 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t128 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissements publics locaux et services départementaux d'incendie et de secours dans le cadre de la sortie des emprunts à risque |
-| INDICATEUR 1.1 Part (en nombre) des rejets de virement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- tableau id=p105-t301 pages=105 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des rejets de virement lors de la mise en paiement par l’Agence de Services et de Paiement de l’ensemble des aides | % | 0 | 0 | 0 | 0 | 0 | 0 |

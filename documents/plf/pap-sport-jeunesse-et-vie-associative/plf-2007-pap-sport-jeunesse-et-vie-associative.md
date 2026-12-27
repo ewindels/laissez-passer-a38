@@ -1897,11 +1897,9 @@ Précisions méthodologiques L’Indicateur étant en cours de construction, il 
 
 Une analyse de la répartition des postes FONJEP entre les départements fait apparaître que les dotations attribuées au fil des années n’ont pas suffisamment pris en compte les critères démographiques. L’objectif est de rechercher une répartition plus équilibrée des postes sur le territoire, qui tienne également compte des inégalités territoriales constatées (territoires éligibles au titre de la dotation de solidarité urbaine -DSU- et de la dotation de solidarité rurale -DSR-).
 
-<!-- tableau id=p076-t411 pages=76 -->
-| INDICATEUR 5.1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et |
-| --- |
-| 120% d’une dotation théorique de postes FONJEP calculée en fonction de critères démographiques corrigés par les critères d’attribution de la DSR et de la DSU. |
-<!-- /tableau -->
+## INDICATEUR 5.1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et
+
+120% d’une dotation théorique de postes FONJEP calculée en fonction de critères démographiques corrigés par les critères d’attribution de la DSR et de la DSU.
 
 <!-- tableau id=p076-t465 pages=76 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

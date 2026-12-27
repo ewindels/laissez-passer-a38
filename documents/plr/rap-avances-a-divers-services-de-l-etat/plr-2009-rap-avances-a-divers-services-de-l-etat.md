@@ -428,17 +428,13 @@ ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer le respect des conditions de financement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le respect des conditions de financement |
-| INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p022-t262 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décrets pris en Conseil d’État, au titre d’une dérogation à la règle concernant la fixation du taux d’intérêt des avances | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -782,17 +778,13 @@ ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor |
-| INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p037-t262 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décrets pris en Conseil d’État, au titre d’une dérogation à la règle concernant la fixation du taux d’intérêt des avances | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1196,17 +1188,13 @@ ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor |
-| INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p051-t262 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décrets pris en Conseil d’État, au titre d’une dérogation à la règle concernant la fixation du taux d’intérêt des avances | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |

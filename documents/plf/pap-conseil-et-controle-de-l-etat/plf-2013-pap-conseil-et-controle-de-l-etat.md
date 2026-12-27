@@ -390,9 +390,9 @@ La maîtrise des délais de jugement constitue la première préoccupation de la
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p020-t316 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t316 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1638,9 +1638,9 @@ L’association des principales organisations de la société civile est appréh
 
 ### INDICATEUR 1.1 : Production intellectuelle du CESE
 
+<!-- tableau id=p053-t380 pages=53 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p053-t380 pages=53 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2354,9 +2354,9 @@ Il s'agit, pour la Cour et les chambres régionales et territoriales des comptes
 
 ### INDICATEUR 2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
+<!-- tableau id=p073-t525 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t525 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

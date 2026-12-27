@@ -338,9 +338,9 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p016-t265 pages=16 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p016-t265 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2367,9 +2367,9 @@ Les concours financiers dans leur ensemble (hors compensations fiscales) ont pou
 
 ### INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p088-t578 pages=88 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p088-t578 pages=88 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Cible | 2012 Réalisation | 2013 Prévision actualisée | 2013 Réalisation | 2014 Cible |
@@ -2392,9 +2392,9 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p089-t249 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t249 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision | 2012 Réalisation | 2013 Prévision actualisée | 2013 Réalisation | 2014 Cible |

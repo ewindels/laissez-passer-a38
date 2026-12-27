@@ -1106,14 +1106,9 @@ ACTION n° 16 : Dotations globalisées aux établissements publics d’enseignem
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t127 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Répondre aux besoins de qualification supérieure (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Répondre aux besoins de qualification supérieure (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
 <!-- tableau id=p038-t262 pages=38 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -4523,14 +4518,9 @@ ACTION n° 04 : Pilotage et animation du programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p132-t127 pages=132 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Promouvoir une égale probabilité d’accès des différentes classes sociales aux formations de l’enseignement supérieur (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir une égale probabilité d’accès des différentes classes sociales aux formations de l’enseignement supérieur (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale. |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale.
 
 <!-- tableau id=p132-t274 pages=132 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -6018,14 +6008,9 @@ ACTION n° 10 : Moyens généraux et d’appui à la recherche
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Production scientifique des opérateurs du programme |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p180-t274 pages=180 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -7868,14 +7853,9 @@ ACTION n° 08 : Moyens généraux
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p243-t127 pages=243 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Production scientifique des opérateurs du programme |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p243-t274 pages=243 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -8003,12 +7983,11 @@ INDICATEUR 3.1 : Proportion des ETP (équivalent temps plein) annuels consacrés
 
 Commentaires techniques : L’indicateur reste basé sur des estimations, dans l’attente de la généralisation de la mise en place de systèmes de gestion dans les établissements attendue pour 2009. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p246-t208 pages=246 -->
-|  |
-| --- |
-| Le taux se maintient à 6 %, conformément à la cible fixée, traduisant. un équilibre entre l’activité de production de connaissances scientifiques et l’activité d’expertise. OBJECTIF n° 4 : Contribuer au développement du Sud par le partenariat scientifique et technologique (du point de vue du citoyen) |
-| INDICATEUR 4.1 : Intensité du partenariat scientifique et technologique des opérateurs du programme avec les pays du Sud, exprimée par le nombre d’accords de partenariat (conventions) signés avec un établissement de recherche et d’enseignement supérieur d’un pays du Sud. |
-<!-- /tableau -->
+Le taux se maintient à 6 %, conformément à la cible fixée, traduisant. un équilibre entre l’activité de production de connaissances scientifiques et l’activité d’expertise.
+
+##### OBJECTIF n° 4 : Contribuer au développement du Sud par le partenariat scientifique et technologique (du point de vue du citoyen)
+
+##### INDICATEUR 4.1 : Intensité du partenariat scientifique et technologique des opérateurs du programme avec les pays du Sud, exprimée par le nombre d’accords de partenariat (conventions) signés avec un établissement de recherche et d’enseignement supérieur d’un pays du Sud.
 
 <!-- tableau id=p246-t395 pages=246 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -9760,14 +9739,9 @@ ACTION n° 07 : Développement des satellites de méteorologie
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p307-t127 pages=307 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Indicateur de production scientifique. |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Indicateur de production scientifique.
 
 <!-- tableau id=p307-t274 pages=307 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -9807,14 +9781,15 @@ INDICATEUR 1.3 : Chiffre à l’export de l’industrie spatiale française rapp
 | % | 69 | 74 | 90 | 90 |  | 100 |
 <!-- /tableau -->
 
-<!-- tableau id=p308-t285 pages=308 -->
-Commentaires techniques : Les données sur le chiffre d’affaires consolidé 2006 de l’industrie spatiale française ne sont pas disponibles lors de l’édition du RAP 2006. ANALYSE DES RÉSULTATS
+Commentaires techniques : Les données sur le chiffre d’affaires consolidé 2006 de l’industrie spatiale française ne sont pas disponibles lors de l’édition du RAP 2006.
 
-|  |
-| --- |
-| Bien que les résultats 2006 ne soient pas disponibles avant l’édition du RAP 2006, l’indicateur 1.3 devrait refléter la reprise du marché spatial mondial et l’augmentation de la part de marché correspondante de l’industrie française. OBJECTIF n° 2 : Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable (du point de vue du citoyen) |
-| INDICATEUR 2.1 : Part du marché « ouvert » des lancements de satellites prise par Arianespace. |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Bien que les résultats 2006 ne soient pas disponibles avant l’édition du RAP 2006, l’indicateur 1.3 devrait refléter la reprise du marché spatial mondial et l’augmentation de la part de marché correspondante de l’industrie française.
+
+##### OBJECTIF n° 2 : Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable (du point de vue du citoyen)
+
+##### INDICATEUR 2.1 : Part du marché « ouvert » des lancements de satellites prise par Arianespace.
 
 <!-- tableau id=p308-t435 pages=308 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -9902,14 +9877,15 @@ INDICATEUR 4.2 : Nombre d’instruments spatiaux développés ou co-développés
 | Nombre | 154 | 166 | 154 | 166 | 172 | 160 |
 <!-- /tableau -->
 
-<!-- tableau id=p310-t489 pages=310 -->
-Commentaires techniques : ANALYSE DES RÉSULTATS
+Commentaires techniques :
 
-|  |
-| --- |
-| La cible visée pour le second indicateur est d’ores et déjà dépassée. OBJECTIF n° 5 : Parfaire l’intégration européenne de la recherche spatiale française (du point de vue du citoyen) |
-| INDICATEUR 5.1 : Pourcentage des ressources d’origine communautaire sur le total des ressources du CNES |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+La cible visée pour le second indicateur est d’ores et déjà dépassée.
+
+##### OBJECTIF n° 5 : Parfaire l’intégration européenne de la recherche spatiale française (du point de vue du citoyen)
+
+##### INDICATEUR 5.1 : Pourcentage des ressources d’origine communautaire sur le total des ressources du CNES
 
 <!-- tableau id=p310-t638 pages=310 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -11005,14 +10981,9 @@ ACTION n° 04 : Renforcement des liens entre science et société - diffusion de
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p345-t127 pages=345 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Orienter l’effort public de recherche et développement technologique vers les domaines prioritaires de l’action gouvernementale (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter l’effort public de recherche et développement technologique vers les domaines prioritaires de l’action gouvernementale (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication)
 
 <!-- tableau id=p345-t298 pages=345 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -11227,12 +11198,11 @@ INDICATEUR 7.2 : Taux de financement de l’effort de R&D par les entreprises en
 
 Commentaires techniques : L’évaluation de cet indicateur pour 2005 n’est pas encore finalisée. Car il nécessite la connaissance de la DIRDE des entreprises La DEPP ne produira qu’à l’été 2006 la réalisation de la DIRDE 2005 et une estimation de la DIRDE 2006 qui permettra de donner une estimation de l’indicateur 2006. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p350-t543 pages=350 -->
-|  |
-| --- |
-| La prévision de l’indicateur pour 2006 devrait permettre de mesurer l’impact à deux ans de la réforme du CIR et des dispositifs subventionnels de 2005 et de 2006 (ANR, Oséo, relance du FCE, AII, …). La réalisation 2005 permettra pour sa part d’évaluer l’impact des mesures prises à partir de 2004 et 2005. OBJECTIF n° 8 : Développer le financement de la recherche sur projets (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 8.1 : Pourcentage de projets ANR dont le montant est supérieur à 1 million d’euros |
-<!-- /tableau -->
+La prévision de l’indicateur pour 2006 devrait permettre de mesurer l’impact à deux ans de la réforme du CIR et des dispositifs subventionnels de 2005 et de 2006 (ANR, Oséo, relance du FCE, AII, …). La réalisation 2005 permettra pour sa part d’évaluer l’impact des mesures prises à partir de 2004 et 2005.
+
+##### OBJECTIF n° 8 : Développer le financement de la recherche sur projets (du point de vue du citoyen et du contribuable)
+
+##### INDICATEUR 8.1 : Pourcentage de projets ANR dont le montant est supérieur à 1 million d’euros
 
 <!-- tableau id=p350-t717 pages=350 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -12390,12 +12360,7 @@ ACTION n° 05 : Pilotage du programme et recherche partenariale en appui aux pol
 
 ##### OBJECTIF n° 1 : PRODUIRE DES CONNAISSANCES SCIENTIFIQUES AU MEILLEUR NIVEAU INTERNATIONAL (du point de vue du citoyen)
 
-<!-- tableau id=p391-t244 pages=391 -->
-OBJECTIF n° 1 : PRODUIRE DES CONNAISSANCES SCIENTIFIQUES AU MEILLEUR NIVEAU INTERNATIONAL (du point de vue du citoyen)
-
-| INDICATEUR 1.1 : PRODUCTION SCIENTIFIQUE DES ETABLISSEMENTS DU PROGRAMME (instituts de recherche : INERIS, IRSN) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : PRODUCTION SCIENTIFIQUE DES ETABLISSEMENTS DU PROGRAMME (instituts de recherche : INERIS, IRSN)
 
 <!-- tableau id=p391-t286 pages=391 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -13542,14 +13507,9 @@ ACTION n° 03 : Compétitivité et développement du secteur des hydrocarbures e
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p431-t127 pages=431 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Accroître, par la recherche, la compétitivité de l’énergie nucléaire (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître, par la recherche, la compétitivité de l’énergie nucléaire (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux d’atteinte des résultats dans les délais prévus sur le volet « optimisation et évolution de l’outil industriel». |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux d’atteinte des résultats dans les délais prévus sur le volet « optimisation et évolution de l’outil industriel».
 
 <!-- tableau id=p431-t286 pages=431 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -14925,14 +14885,9 @@ ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p475-t127 pages=475 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à améliorer la compétitivité des entreprises par le développement de pôles de compétitivité (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3. |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Progression de la dépense de R&D de l’ensemble des entreprises aidées par le Fonds de compétitivité des entreprises dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-3.
 
 <!-- tableau id=p475-t298 pages=475 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -16256,14 +16211,9 @@ ACTION n° 04 : Recherche et développement dans le domaine de l’urbanisme et 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p518-t127 pages=518 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Développer les recherches partenariales dans le domaine des transports, de l’équipement et de l’habitat (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer les recherches partenariales dans le domaine des transports, de l’équipement et de l’habitat (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Effet de levier des crédits incitatifs. |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Effet de levier des crédits incitatifs.
 
 <!-- tableau id=p518-t274 pages=518 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -16314,14 +16264,15 @@ INDICATEUR 3.1 : Nombre de publications dans des revues scientifiques internatio
 | nbre de publication | 0,29 | 0,34 | 0,33 | 0,33 | 0,33 | 0,40 |
 <!-- /tableau -->
 
-<!-- tableau id=p519-t612 pages=519 -->
-Commentaires techniques : Les données 2006 ne sont pas disponibles à ce stade en raison de la complexité de calcule. ANALYSE DES RÉSULTATS
+Commentaires techniques : Les données 2006 ne sont pas disponibles à ce stade en raison de la complexité de calcule.
 
-|  |
-| --- |
-| A ce stade de l’année le recensement des publications n’est pas terminé, les chiffres ne peuvent être fournis. OBJECTIF n° 4 : Préparer l’avenir en favorisant les innovations technologiques (du point de vue du contribuable) |
-| INDICATEUR 4.1 : Effet de levier de l’aide publique. |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+A ce stade de l’année le recensement des publications n’est pas terminé, les chiffres ne peuvent être fournis.
+
+##### OBJECTIF n° 4 : Préparer l’avenir en favorisant les innovations technologiques (du point de vue du contribuable)
+
+##### INDICATEUR 4.1 : Effet de levier de l’aide publique.
 
 <!-- tableau id=p519-t750 pages=519 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -17435,14 +17386,9 @@ ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p556-t127 pages=556 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Accroître la coopération entre la recherche de défense et la recherche civile (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la coopération entre la recherche de défense et la recherche civile (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées.
 
 Unité 2004 Réalisation
 
@@ -18220,14 +18166,9 @@ ACTION n° 04 : Recherches transversales et pilotage du programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p583-t127 pages=583 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Produire des connaissances scientifiques et techniques au meilleur niveau international (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Produire des connaissances scientifiques et techniques au meilleur niveau international (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Nombre moyen de publications scientifiques de rang A par rapport au nombre de chercheurs (en ETP) dans les domaines du patrimoine et de la création |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Nombre moyen de publications scientifiques de rang A par rapport au nombre de chercheurs (en ETP) dans les domaines du patrimoine et de la création
 
 <!-- tableau id=p583-t286 pages=583 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -19332,14 +19273,9 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p622-t127 pages=622 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux d’insertion des étudiants à 3 mois |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux d’insertion des étudiants à 3 mois
 
 <!-- tableau id=p622-t286 pages=622 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

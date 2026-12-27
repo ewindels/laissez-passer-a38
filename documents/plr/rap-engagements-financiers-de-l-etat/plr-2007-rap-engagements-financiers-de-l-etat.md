@@ -544,17 +544,15 @@ La prévision pour 2007 prévoyait une réduction de 6 mois de la durée de vie 
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p023-t332 pages=23 -->
-ANALYSE DES RÉSULTATS
+Aucune anomalie n’a été constatée sur les opérations exécutées.
 
-|  |
-| --- |
-| Aucune anomalie n’a été constatée sur les opérations exécutées. OBJECTIF n° 5 : Limiter le solde du compte de l’État à la Banque de France en fin de journée |
-| INDICATEUR 5.1 : Solde du compte de l’État à la Banque de France en fin de journée. |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### OBJECTIF n° 5 : Limiter le solde du compte de l’État à la Banque de France en fin de journée
+
+#### INDICATEUR 5.1 : Solde du compte de l’État à la Banque de France en fin de journée.
 
 <!-- tableau id=p023-t458 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde du compte de l’État à la Banque de France en fin de journée. | M€ | 105 | 96 | 100 | 100 | 92 | 100 |
@@ -675,13 +673,11 @@ Le taux d’annonce des collectivités territoriales est en hausse régulière d
 
 Précisions L’indicateur est suivi conjointement par la direction générale des Finances Publiques (ex DGCP) et l’AFT. En termes techniques, il est construit à partir des annonces d’opérations financières de collectivités locales et de leurs établissements publics réalisées par les comptables publics dans le cadre d’un système informatique spécifique, le Système d’Annonce Trésor (SAT) mis en place et géré par la direction générale de la comptabilité publique (au sein de la nouvelle direction générale des finances publiques). Le taux d’annonce quotidien est calculé en rapportant le montant des opérations annoncées chaque jour au montant des débits effectivement constatés sur le compte du Trésor. Le chiffre donné au titre de l’exercice 2007 correspond à une moyenne des taux d’annonce quotidiens afin d’éviter l’effet de compensation qui résulterait d’un chiffrage sur l’année dans lequel les « défauts » d’annonce constatés sur certains jours seraient compensés par des annonces supérieures à l’exécution constatée sur d’autres journées. Ce taux est calculé pour chaque département, avant d’être agrégé au niveau national. Il est à noter que l’indicateur prend ainsi en compte aussi bien les excès d’annonce que les défauts d’annonce. OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
-<!-- tableau id=p026-t520 pages=26 -->
-| INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions). |
-| --- |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
 <!-- tableau id=p026-t547 pages=26 -->
+(du point de vue du citoyen)
+
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’occurrence s | 0 | 1 | 0 | 0 | 0 |
@@ -1618,17 +1614,13 @@ ACTION n° 05 : Autres garanties
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t127 pages=55 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays).
 
 <!-- tableau id=p055-t274 pages=55 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 3,268 | 3,083 | 2 - 4,5 | 2-4,5 | 2,89 | 2 - 4,5 |
@@ -2560,17 +2552,13 @@ ACTION n° 02 : Instruments de financement du logement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive |
-| INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année). |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
 
 <!-- tableau id=p086-t274 pages=86 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année). | % | 57,7 | 63 | 55 | 55 | 62 | 55 |

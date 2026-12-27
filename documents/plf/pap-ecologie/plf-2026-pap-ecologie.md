@@ -12825,9 +12825,9 @@ L’atteinte des objectifs de ce plan dépend fortement de la pleine mobilisatio
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p389-t281 pages=389 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p389-t281 pages=389 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

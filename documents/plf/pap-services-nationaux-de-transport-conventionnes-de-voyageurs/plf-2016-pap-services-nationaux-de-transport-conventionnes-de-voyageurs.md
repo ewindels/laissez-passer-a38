@@ -325,16 +325,13 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 
 ### OBJECTIF N° 2 Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p017-t322 pages=17 -->
-OBJECTIF N° 2 Améliorer la qualité et la régularité des services nationaux de transport conventionnés
+Cet objectif rend compte de la qualité de service offerte par l’exploitant des services conventionnés qui sera évaluée à partir de l’indicateur « régularité des services nationaux de transport conventionnés ».
 
-|  |
-| --- |
-| Cet objectif rend compte de la qualité de service offerte par l’exploitant des services conventionnés qui sera évaluée à partir de l’indicateur « régularité des services nationaux de transport conventionnés ». INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p017-t442 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 89,2 | 89,5 | 90 | 90 | En attente arbitrages | 90 |

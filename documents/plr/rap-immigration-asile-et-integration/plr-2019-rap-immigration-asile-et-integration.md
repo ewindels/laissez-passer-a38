@@ -459,17 +459,13 @@ Concernant le programme frontières sécurisées et fluides (PFSF), les travaux 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la prise en charge des demandeurs d'asile
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la prise en charge des demandeurs d'asile |
-| INDICATEUR 1.1 Part des demandeurs d'asile hébergés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p021-t272 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile hébergés | % | 47 | 48 | 72 | 52 | 48 | 86 |
@@ -502,10 +498,10 @@ Cet indicateur est sensible à l’évolution des flux de la demande d’asile q
 <!-- p. 22 -->
 <!-- entete-page: 22 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p022-t169 pages=22 -->
-Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,10 +612,10 @@ Ministère de l'Intérieur - Direction générale des étrangers en France - dé
 
 Mode de calcul : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours spontanés. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union Européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union Européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Nombre de retours aidés exécutés
 
 <!-- tableau id=p024-t509 pages=24 -->
-Nombre de retours aidés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2316,17 +2312,13 @@ Ces mesures ont commencé à être mises en œuvre en 2018 et se sont poursuivie
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t128 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR 1.1     mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p067-t289 pages=67 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte du niveau A1 | % | 60 | 62 | 70 | 75 | 68,3 | 75 |
@@ -2366,10 +2358,10 @@ Le doublement des heures de formation prescrites suite à la réforme a impacté
 
 ### Améliorer l'efficacité du traitement des dossiers de naturalisation
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p068-t232 pages=68 -->
-Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

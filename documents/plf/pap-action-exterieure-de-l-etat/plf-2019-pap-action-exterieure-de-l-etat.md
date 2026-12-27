@@ -2914,16 +2914,13 @@ Le chiffre de 2017 porte sur un échantillon de partenaires commerciaux représe
 
 ### Accroître la performance du dispositif d'aide à l'export
 
-<!-- tableau id=p087-t515 pages=87 -->
-Accroître la performance du dispositif d'aide à l'export
+Le ministre de l'Europe et des affaires étrangères est compétent pour définir et mettre en œuvre la politique du développement international de la France, notamment au titre du commerce extérieur et du tourisme. Face aux enjeux de redressement du commerce extérieur, la réforme actuellement menée du dispositif de soutien à l'export doit permettre de rendre les services de l’État en administration centrale et dans le réseau plus lisibles et plus performants.
 
-|  |
-| --- |
-| Le ministre de l'Europe et des affaires étrangères est compétent pour définir et mettre en œuvre la politique du développement international de la France, notamment au titre du commerce extérieur et du tourisme. Face aux enjeux de redressement du commerce extérieur, la réforme actuellement menée du dispositif de soutien à l'export doit permettre de rendre les services de l’État en administration centrale et dans le réseau plus lisibles et plus performants. INDICATEUR 3.1 Accompagnement des acteurs économiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Accompagnement des acteurs économiques
 
 <!-- tableau id=p087-t642 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de résultats obtenus (nombre de contrats signés toutes catégories confondues + nombre de changements favorables) / nombre d’entreprises reçues par les postes | % | N/A | 16 | 10 | 10 | 12 | 15 |
@@ -4686,16 +4683,11 @@ La maquette de performance du programme 151 évolue par rapport au PAP 2017 avec
 
 ### Assurer un service consulaire de qualité
 
-<!-- tableau id=p136-t273 pages=136 -->
-Assurer un service consulaire de qualité
-
-|  |
-| --- |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p136-t354 pages=136 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 11,5 | 11,7 | 10 | 11,5 | 11,5 | 10 |

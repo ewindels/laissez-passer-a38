@@ -620,9 +620,9 @@ ACTION n° 02 : Politique de mémoire
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
+<!-- tableau id=p028-t277 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t277 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2385,9 +2385,9 @@ ACTION n° 06 : Réparation des conséquences sanitaires des essais nucléaires 
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p074-t265 pages=74 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p074-t265 pages=74 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

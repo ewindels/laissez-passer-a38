@@ -1809,10 +1809,7 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
 - les dates de communication des dotations sur Internet.
 
-<!-- tableau id=p071-t350 pages=71 -->
-| INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p071-t397 pages=71 -->
 (du point de vue de l’usager)
@@ -1866,9 +1863,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p072-t520 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t520 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1899,9 +1896,9 @@ La progression des valeurs cibles des prévisions actualisées 2013 et des valeu
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p073-t251 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t251 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

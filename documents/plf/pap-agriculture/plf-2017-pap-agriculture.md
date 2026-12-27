@@ -595,16 +595,13 @@ Dans une hypothèse d’augmentation linéaire de 16 % des agriculteurs bio par 
 
 ### Favoriser l’attractivité des territoires ruraux
 
-<!-- tableau id=p024-t577 pages=24 -->
-Favoriser l’attractivité des territoires ruraux
+Cet objectif correspond à la mise en œuvre de la politique en faveur des territoires ruraux. Cette politique passe par le maintien de la population (notamment agricole) sur ces territoires, le développement de l’emploi et la diversification des activités. L’objectif se décline en deux indicateurs relatifs à l’installation en agriculture et à l’occupation des zones défavorisées.
 
-|  |
-| --- |
-| Cet objectif correspond à la mise en œuvre de la politique en faveur des territoires ruraux. Cette politique passe par le maintien de la population (notamment agricole) sur ces territoires, le développement de l’emploi et la diversification des activités. L’objectif se décline en deux indicateurs relatifs à l’installation en agriculture et à l’occupation des zones défavorisées. INDICATEUR 2.1 mission Poids de l’installation aidée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Poids de l’installation aidée
 
 <!-- tableau id=p024-t708 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de l’installation aidée | % | 57 | 55 (provisoire) | 65 | 65 | 70 | 70 |

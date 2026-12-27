@@ -193,16 +193,13 @@ Relever les défis de la mondialisation et du développement
 
 ### Produire des connaissances scientifiques au meilleur niveau international
 
-<!-- tableau id=p012-t312 pages=12 -->
-Produire des connaissances scientifiques au meilleur niveau international
+Programme 150 : Formations supérieures et recherche universitaire
 
-|  |
-| --- |
-| Programme 150 : Formations supérieures et recherche universitaire INDICATEUR 1.1 Production scientifique des opérateurs du programme  [Programme 150] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des opérateurs du programme  [Programme 150]
 
 <!-- tableau id=p012-t421 pages=12 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l'Union européenne | % | 8,3 | 8,2 (p) | 8,1 | 8 | 7,8 | 8 |
@@ -275,16 +272,13 @@ Ces leviers ainsi que la prise en compte des résultats des années précédente
 
 ### Accroître le dynamisme des équipes de recherche
 
-<!-- tableau id=p014-t396 pages=14 -->
-Accroître le dynamisme des équipes de recherche
+Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
-|  |
-| --- |
-| Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires INDICATEUR 2.1 Production scientifique des opérateurs du programme  [Programme 172] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Production scientifique des opérateurs du programme  [Programme 172]
 
 <!-- tableau id=p014-t505 pages=14 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique mondiale | % | 1,77 | 1,70 (valeur provisoire) | 1,74 | 1,67 | 1,63 | 1,70 |
@@ -333,16 +327,13 @@ La cible fixée pour 2020 est ambitieuse dans un contexte international où les 
 
 ### Participer activement à la construction de l'Europe de la recherche
 
-<!-- tableau id=p016-t415 pages=16 -->
-Participer activement à la construction de l'Europe de la recherche
+Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
-|  |
-| --- |
-| Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires INDICATEUR 3.1 Part du PCRD attribuée à des équipes françaises  [Programme 172] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part du PCRD attribuée à des équipes françaises  [Programme 172]
 
 <!-- tableau id=p016-t524 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de financement du PCRD attribuée à l'ensemble des équipes françaises | % | H2020 : 10,6 | H2020 : 10,6 (valeur provisoire) | SO | H2020 : 10,5 | H2020 : 10,5 | 11 |
@@ -376,16 +367,13 @@ La participation aux réseaux européens qui est demandée aux opérateurs doit 
 
 ### La prévention par le respect des règles de vie collectives : Faire respecter l'école et ses obligations
 
-<!-- tableau id=p018-t312 pages=18 -->
-La prévention par le respect des règles de vie collectives : Faire respecter l'école et ses obligations
+Programme 230 : Vie de l'élève Programme 231 : Vie étudiante
 
-|  |
-| --- |
-| Programme 230 : Vie de l'élève Programme 231 : Vie étudiante INDICATEUR 4.1 Proportion d’actes de violence grave signalés  [Programme 230] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Proportion d’actes de violence grave signalés  [Programme 230]
 
 <!-- tableau id=p018-t436 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège (pour 1 000 élèves) | ‰ | 13,5 | 14,3 | 13 | 14 | 13 | 12 |
@@ -544,16 +532,13 @@ La priorité ministérielle de la lutte contre le harcèlement et le renforcemen
 
 ### Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p022-t452 pages=22 -->
-Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
+Programme 219 : Sport
 
-|  |
-| --- |
-| Programme 219 : Sport INDICATEUR 5.1 Nombre de contrôles hors compétition / nombre total de contrôles  [Programme 219] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Nombre de contrôles hors compétition / nombre total de contrôles  [Programme 219]
 
 <!-- tableau id=p022-t561 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contrôles hors compétition / nombre total de contrôles | % | 43,3 | 45,1 | 55 | 51 | 55 | 60 |
@@ -598,16 +583,13 @@ Avec environ 79 % des prélèvements diligentés hors compétition en 2017 sur l
 
 ### Favoriser les conditions d'insertion professionnelle des détenus
 
-<!-- tableau id=p024-t139 pages=24 -->
-Favoriser les conditions d'insertion professionnelle des détenus
+Programme 107 : Administration pénitentiaire
 
-|  |
-| --- |
-| Programme 107 : Administration pénitentiaire INDICATEUR 6.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle  [Programme 107] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle  [Programme 107]
 
 <!-- tableau id=p024-t248 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes détenues bénéficiant d'une formation générale ou professionnelle | % | ND | ND | 20 | 20 | 21 | 22 |
@@ -650,16 +632,13 @@ La convention nationale entre l’administration pénitentiaire et la direction 
 
 ### Optimiser le parcours du jeune et prévenir la récidive
 
-<!-- tableau id=p025-t462 pages=25 -->
-Optimiser le parcours du jeune et prévenir la récidive
+Programme 182 : Protection judiciaire de la jeunesse
 
-|  |
-| --- |
-| Programme 182 : Protection judiciaire de la jeunesse INDICATEUR 7.1 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi  [Programme 182] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi  [Programme 182]
 
 <!-- tableau id=p025-t583 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de jeunes qui dans l’année qui suit la sortie de la mesure n’ont ni récidivé, ni réitéré et le total des jeunes pris en charge dans les services de la PJJ au pénal sortis en N-1 | % | NC | NC | NC | NC | NC | NC |
@@ -703,16 +682,13 @@ L’absence d’interfaçage entre CASSIOPEE et PARCOURS ainsi qu’entre PARCOU
 
 ### OBJECTIF N° 8 la prévention par l'observation
 
-<!-- tableau id=p027-t152 pages=27 -->
-OBJECTIF N° 8 la prévention par l'observation
+Programme 204 : Prévention, sécurité sanitaire et offre de soins
 
-|  |
-| --- |
-| Programme 204 : Prévention, sécurité sanitaire et offre de soins INDICATEUR 8.1 Prévalence du tabagisme quotidien en population de 15 ans à 75 ans  [Programme 204] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Prévalence du tabagisme quotidien en population de 15 ans à 75 ans  [Programme 204]
 
 <!-- tableau id=p027-t261 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévalence du tabagisme quotidien en population de 15 ans à 75 ans | % | 28,7 | ND | 26.6 | 26.9 | 25.9 | 25 |
@@ -749,16 +725,13 @@ Le PNRT fixe un objectif de -10 % de la prévalence quotidienne pour les 15-75 a
 
 ### Amplifier et diversifier la réponse pénale
 
-<!-- tableau id=p028-t311 pages=28 -->
-Amplifier et diversifier la réponse pénale
+Programme 166 : Justice judiciaire
 
-|  |
-| --- |
-| Programme 166 : Justice judiciaire INDICATEUR 9.1 Taux d’alternatives aux poursuites (TGI)  [Programme 166] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Taux d’alternatives aux poursuites (TGI)  [Programme 166]
 
 <!-- tableau id=p028-t420 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avec les mesures de rappel à la loi | % | 42 | 41 | 43,5 | 42 | 43 | 45 |
@@ -1120,16 +1093,13 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 
 ### Relever les défis de la mondialisation et du développement
 
-<!-- tableau id=p037-t312 pages=37 -->
-Relever les défis de la mondialisation et du développement
+Programme 209 : Solidarité à l'égard des pays en développement
 
-|  |
-| --- |
-| Programme 209 : Solidarité à l'égard des pays en développement INDICATEUR 12.1 Part des engagements du FED sur les priorités stratégiques françaises  [Programme 209] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Part des engagements du FED sur les priorités stratégiques françaises  [Programme 209]
 
 <!-- tableau id=p037-t421 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des engagements du FED dans les pays prioritaires de la France | % | 32,85 | 22,86* | 20 | 20 | 20 | 20 |

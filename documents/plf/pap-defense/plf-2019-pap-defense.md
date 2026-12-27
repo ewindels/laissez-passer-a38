@@ -548,16 +548,13 @@ En cohérence avec les priorités de la revue stratégique de 2017 et de la loi 
 
 ### Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
-<!-- tableau id=p022-t152 pages=22 -->
-Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
+Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays
 
-|  |
-| --- |
-| Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays INDICATEUR 3.1 Délai de traitement des dossiers d'exportation de matériels de guerre |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p022-t282 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’instruction "Défense" des demandes de licence | nbre de jours | 19 | 19 | 20 | 20 | 20 | 20 |
@@ -2345,16 +2342,13 @@ Sous-indicateur 2.1.2 : La formation des forces étrangères est réalisée prin
 
 ### Assurer la fonction stratégique de protection (sauvegarde)
 
-<!-- tableau id=p070-t305 pages=70 -->
-Assurer la fonction stratégique de protection (sauvegarde)
+La fonction stratégique protection a pour objectif d’assurer l’intégrité du territoire et de protéger les français, en agissant sur l’ensemble des facteurs de déstabilisation. La réalisation de cette fonction résulte de l’effort conjugué des armées, directions et services, décrites par leur contrat opérationnel respectif.
 
-|  |
-| --- |
-| La fonction stratégique protection a pour objectif d’assurer l’intégrité du territoire et de protéger les français, en agissant sur l’ensemble des facteurs de déstabilisation. La réalisation de cette fonction résulte de l’effort conjugué des armées, directions et services, décrites par leur contrat opérationnel respectif. INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p070-t435 pages=70 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de réalisation des contrats pour l'armée de terre | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -2410,16 +2404,13 @@ DIRISI : Le réseau de communication national Socrate est une composante majeure
 
 ### Assurer la fonction stratégique intervention
 
-<!-- tableau id=p072-t357 pages=72 -->
-Assurer la fonction stratégique intervention
+L’objectif de la fonction stratégique intervention est d’agir au-delà de nos frontières pour assurer la défense de nos ressortissants et de nos intérêts, tout comme de rétablir la stabilité dans un cadre multinational dans le respect d’engagements internationaux.
 
-|  |
-| --- |
-| L’objectif de la fonction stratégique intervention est d’agir au-delà de nos frontières pour assurer la défense de nos ressortissants et de nos intérêts, tout comme de rétablir la stabilité dans un cadre multinational dans le respect d’engagements internationaux. INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p072-t488 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Armée de terre | % | 70 | 85 | 90 | 85 | 90 | 90 |
@@ -2755,16 +2746,13 @@ Systèmes sol-air moyenne portée (SAMP) Air : La baisse de DTO en 2019 et 2020 
 
 ### Renforcer l'efficience du soutien
 
-<!-- tableau id=p082-t598 pages=82 -->
-Renforcer l'efficience du soutien
+Le soutien représente un ensemble de fonctions d’appui au combattant allant des opérations jusqu’au quotidien du personnel. Il se doit d’être mis en œuvre dans le souci permanent du meilleur emploi des crédits dans un objectif d’efficacité et de conformité aux objectifs. Des fonctions particulièrement transverses de maîtrise des processus et des flux financiers, tout comme l’optimisation de l’emploi des ressources, contribuent à l’efficience du soutien.
 
-|  |
-| --- |
-| Le soutien représente un ensemble de fonctions d’appui au combattant allant des opérations jusqu’au quotidien du personnel. Il se doit d’être mis en œuvre dans le souci permanent du meilleur emploi des crédits dans un objectif d’efficacité et de conformité aux objectifs. Des fonctions particulièrement transverses de maîtrise des processus et des flux financiers, tout comme l’optimisation de l’emploi des ressources, contribuent à l’efficience du soutien. INDICATEUR 6.1 Coût de la fonction « restauration-hébergement » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p082-t728 pages=82 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de la fonction restauration – hébergement | € | 2 291 | 2 289 | 2 300 | 2 300 | 2 300 | 2 300 |
@@ -6704,16 +6692,13 @@ Le dispositif de performance du programme « Soutien de la politique de défense
 
 ### Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-<!-- tableau id=p177-t336 pages=177 -->
-Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
+Cet objectif s’inscrit dans le contexte de refonte de la gouvernance ministérielle des ressources humaines. Il comprend deux indicateurs (« taux de reclassement du personnel militaire » et « performance des leviers de départs aidés rapportée aux volumes des départs »). Ils permettent d’appréhender l’ambition et la complexité de la manœuvre RH du ministère.
 
-|  |
-| --- |
-| Cet objectif s’inscrit dans le contexte de refonte de la gouvernance ministérielle des ressources humaines. Il comprend deux indicateurs (« taux de reclassement du personnel militaire » et « performance des leviers de départs aidés rapportée aux volumes des départs »). Ils permettent d’appréhender l’ambition et la complexité de la manœuvre RH du ministère. INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p177-t466 pages=177 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des militaires ayant recours à l'ARD | % | ND | 67 | s.o. | 70 | 71 | 72 |
@@ -10549,16 +10534,13 @@ En 2019, la prévision est de 30 %, la loi de programmation militaire 2019-2025 
 
 ### Assurer une efficience maximale de la dépense d'équipement des forces
 
-<!-- tableau id=p284-t522 pages=284 -->
-Assurer une efficience maximale de la dépense d'équipement des forces
+Pour atteindre cet objectif, le ministère des armées porte principalement ses efforts sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2).
 
-|  |
-| --- |
-| Pour atteindre cet objectif, le ministère des armées porte principalement ses efforts sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2). INDICATEUR 2.1 Efficience du processus de paiement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p284-t642 pages=284 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 8,04 | 5,04 | 10 | 10 | 9 | 9 |

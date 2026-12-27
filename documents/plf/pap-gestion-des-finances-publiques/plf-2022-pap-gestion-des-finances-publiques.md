@@ -889,10 +889,10 @@ La sincérité de la loi de finances implique que la qualité des prévisions é
 
 L'amélioration de l'accessibilité à la norme fiscale traduit les efforts réalisés par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement. Sa mesure est réalisée par l'indicateur « Délais de production de la doctrine fiscale opposable à l'administration » (1.4), à travers le sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l'entrée en vigueur du texte appliqué » (1.4.1) qui retient le pourcentage d’instructions fiscales publiées au Bulletin Officiel des Finances Publiques (BOFiP) dans le délai de six mois après l’entrée en vigueur du texte nécessitant des mesures d’application.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p030-t463 pages=30 -->
-1.1 – Efficacité de la lutte contre la fraude fiscale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +961,10 @@ La loi ESSOC qui a étendu le dispositif de régularisation prévu à l’articl
 
 Toutefois, la crise sanitaire exceptionnelle rencontrée depuis 2020 pourrait avoir des effets défavorables sur les perspectives de recouvrement et incite à faire preuve de prudence quant aux résultats futurs attendus.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Traitement des dépenses publiques
 
 <!-- tableau id=p031-t722 pages=31 -->
-1.2 – Traitement des dépenses publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,10 +994,10 @@ L’année 2022 verra également la poursuite de l’extension du périmètre d
 
 Dans ces conditions, la prévision pour 2022 s'établit à 21 CGF et celle pour 2023 à 30 CGF.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Fiabilité des prévisions de dépenses fiscales
 
 <!-- tableau id=p032-t408 pages=32 -->
-1.3 – Fiabilité des prévisions de dépenses fiscales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,10 +1034,10 @@ En PLF 2021, sur 475 dépenses fiscales, 143 ont été chiffrées avec une fiabi
 
 Ce résultat est le fruit du travail interministériel de fiabilisation du chiffrage des dépenses fiscales, tant en exécution qu'en prévision, réalisé chaque année à l'occasion de la publication du tome II des voies et moyens annexé au PLF. Ainsi, au-delà de la mise à jour des données utiles aux chiffrages des dépenses fiscales, les nouvelles données disponibles sont recherchées pour améliorer l’estimation des dépenses fiscales chiffrées en ordre de grandeur ou pour évaluer celles qui n'ont pu l'être par le passé. Des révisions méthodologiques sont également opérées à chaque loi de finances dans le souci constant d'apporter l'information la plus fiable au Parlement.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p033-t287 pages=33 -->
-1.4 – Délais de production de la doctrine fiscale opposable à l'administration (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,10 +1096,10 @@ Pour la sphère locale, le délai de paiement réglementaire de 30 jours pour le
 
 Au service de ses usagers, la DGFiP veille à l’amélioration constante de son offre de service dématérialisée afin de la rendre à la fois complète et accessible à tous. Ce développement passe aussi bien par des évolutions fonctionnelles qui rendent chaque année ces procédures plus simples et plus attractives pour les usagers, ce dont témoigne le portail impots.gouv.fr et le projet d’Espace Numérique Sécurisé et Unifié (ENSU) qui leur permettra de disposer sur un espace unique, c’est-à-dire en un même lieu, de leur situation fiscale au niveau de l’État, mais aussi de leurs factures pour des services publics locaux, que par la mise en œuvre d'obligations. A cet égard, le sous-indicateur « Part des budgets des collectivités mettant en œuvre la dématérialisation totale » (2.4.1) permet de mesurer l'adoption d'un mode d'échanges totalement dématérialisé par les collectivités et le respect des échéances légales s'y rapportant (loi n° 2014-58 de Modernisation de l'Action Publique Territoriale et d'Affirmation des Métropoles et loi n° 2015-991 portant Nouvelle Organisation Territoriale de la République). En matière de paiements dématérialisés, les entreprises et les particuliers peuvent déjà payer par voie dématérialisée leurs impôts. La DGFiP a, par ailleurs, complété en 2018 son offre d’encaissement des produits locaux par carte bancaire par une offre de prélèvement sécurisée, PayFiP. La part des paiements dématérialisés encaissée par la DGFiP est mesurée par le sous-indicateur « Taux de paiements dématérialisés ». (2.4.2).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Proximité de l'administration, relation de confiance, rapidité et qualité de la transmission des informations aux usagers
 
 <!-- tableau id=p035-t632 pages=35-36 -->
-2.1 – Proximité de l'administration, relation de confiance, rapidité et qualité de la transmission des informations aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1248,10 @@ La trajectoire 2021-2023 est maintenue à 8 sur 10. En effet, les améliorations
 
 La trajectoire stabilisée à 92 % à horizon de 2022-2023 prend en compte l'effet de courbe en J de la réorganisation de la mission d'évaluation, rendu plus long notamment en raison de l’accroissement de la complexité des dossiers d'évaluation.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Qualité des comptes publics
 
 <!-- tableau id=p038-t590 pages=38 -->
-2.2 – Qualité des comptes publics (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1287,10 +1287,10 @@ La prévision actualisée 2021 (79,12/100) correspond au résultat de l’étalo
 
 Ainsi, la prévision 2022 s’établit à 80/100 et la prévision 2023, dans l’objectif d’une progression d’ensemble de 3  % sur la période 2022 – 2024, est de 81,2/100.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Délai de paiement des dépenses publiques
 
 <!-- tableau id=p039-t434 pages=39 -->
-2.3 – Délai de paiement des dépenses publiques (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,10 +1335,10 @@ La création de régies d’avance permet, en outre, de payer les dépenses éli
 
 De plus, l’ordonnateur et le comptable peuvent choisir de déterminer contractuellement un «  délai de règlement conventionnel » fixant pour chacun d’eux le délai imparti pour réaliser leurs missions respectives.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Dématérialisation de l'offre de service aux usagers
 
 <!-- tableau id=p040-t571 pages=40 -->
-2.4 – Dématérialisation de l'offre de service aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,10 +1400,10 @@ La DGFiP s’engage à améliorer les conditions dans lesquelles elle exerce ses
 
 Une politique ambitieuse de recherche de gains d’efficacité est conduite par la DGFiP depuis plusieurs années. Elle se matérialise par son engagement en matière de dématérialisation tant au profit des usagers particuliers que des professionnels ainsi que des collectivités locales, par la poursuite d'une vaste démarche de simplification des processus et la mise en place de son nouveau réseau de proximité.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p042-t341 pages=42 -->
-3.1 – Taux d'intervention et d'évolution de la productivité (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3664,10 +3664,10 @@ Cet objectif regroupe les taux de satisfaction des bénéficiaires de prestation
 
 Mesurant la qualité des prestations rendues tant à destination d’usagers internes qu’externes, les différents indicateurs présentés traduisent la volonté de ces directions et services d’être à l’écoute de leurs commanditaires et de délivrer des prestations de grande qualité.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État
 
 <!-- tableau id=p095-t467 pages=95 -->
-1.1 – Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3691,10 +3691,10 @@ Ces nouveaux outils, l’amélioration poursuivie de la qualité de la documenta
 <!-- p. 96 -->
 <!-- entete-page: 96 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p096-t213 pages=96 -->
-1.2 – Taux de satisfaction des commanditaires/clients (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3713,10 +3713,10 @@ Mode de calcul  : la satisfaction des commanditaires des deux prestations est m
 
 La réalisation pour 2020 (97 %) s’est révélée supérieure à la prévision (94 %). Ce résultat a conduit le CGefi à revoir à la hausse la prévision 2021, en la portant à 97 %, et à fixer à ce même taux la prévision 2022 et la cible 2023.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
 <!-- tableau id=p096-t504 pages=96 -->
-1.3 – Indice de satisfaction des bénéficiaires des prestations de l'AIFE (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3760,11 +3760,11 @@ L’action sociale ministérielle participe à la politique de gestion des resso
 
 La mesure de la réalisation de cet objectif se traduit par le suivi d’un indicateur composé de trois sous-indicateurs qui illustrent les trois principaux domaines d’intervention de l’action sociale des ministères économiques et financiers : la restauration collective, l’aide au logement et les vacances-enfants.
 
-### INDICATEUR
-
-2.1 – Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents (du point de vue de l'usager)
+### INDICATEUR 2.1 – Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p097-t596 pages=97 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 76,83 | 75,5 | 77 | 77 | 77 | 77 |
@@ -5869,10 +5869,10 @@ L'indicateur illustre la forte mobilisation des services de la DGDDI tant en mat
 <!-- p. 147 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 147 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Amplifier la lutte contre les trafics et la criminalité organisée
 
 <!-- tableau id=p147-t177 pages=147 -->
-1.1 – Amplifier la lutte contre les trafics et la criminalité organisée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5932,10 +5932,10 @@ Le sous-indicateur "Nombre d'organisations criminelles entravées par les servic
 
 Cet indicateur d'impact a été introduit en 2018. Initialement circonscrit à la douane judiciaire, l'élargissement de son périmètre aux services d'enquête douaniers administratifs a conduit à définir une cible ambitieuse pour les années à venir.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Garantir la conformité des marchandises sur l'ensemble de la chaîne logistique
 
 <!-- tableau id=p148-t539 pages=148 -->
-1.2 – Garantir la conformité des marchandises sur l'ensemble de la chaîne logistique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6000,10 +6000,10 @@ La mise en œuvre de cet accompagnement par l'ensemble du réseau douanier dédi
 <!-- p. 150 -->
 <!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Accompagner les entreprises en sécurisant leurs opérations douanières
 
 <!-- tableau id=p150-t177 pages=150 -->
-2.1 – Accompagner les entreprises en sécurisant leurs opérations douanières (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6028,10 +6028,10 @@ Par ailleurs, les services douaniers délivrent des rescrits fondés sur les dis
 
 En 2020, la DGDDI a délivré 327 rescrits sur la base des dispositions de la loi ESSOC, légèrement en retrait par rapport à l'année précédente mais à mettre en perspective eu égard à la crise sanitaire. Le taux de réponse dans les délais réglementaires, excellent en 2020 à 96,7 %, a permis à la fois de réévaluer à la hausse la prévision pour 2021 mais également de se montrer ambitieux pour 2022 avec une cible supérieure à 90 %.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Consolider l'accompagnement des entreprises
 
 <!-- tableau id=p150-t560 pages=150 -->
-2.2 – Consolider l'accompagnement des entreprises (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6063,10 +6063,10 @@ le traitement de la donnée par la cellule DATAMINING du SARC qui prescrit ensui
 
 La DGDDI développe également un projet nommé "valorisation des données" qui possède l'ambition de moderniser le traitement et l'analyse des différentes données que traite la DGDDI. Cette valorisation, développée sur la base de cas d'usage, doit permettre d'optimiser le processus décisionnel, tant en terme de précision que de réactivité, et ainsi d'améliorer encore les résultats de notre administration. Il s'agit de l'indicateur "Nombre de cas d'usage menés dans le cadre du projet "valorisation des données" déployés".
 
-### INDICATEUR
+### INDICATEUR 3.1 – Faire de la donnée un outil central de la douane
 
 <!-- tableau id=p151-t452 pages=151 -->
-3.1 – Faire de la donnée un outil central de la douane (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

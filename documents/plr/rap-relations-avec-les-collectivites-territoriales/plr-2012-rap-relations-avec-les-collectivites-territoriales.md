@@ -360,9 +360,9 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p016-t265 pages=16 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p016-t265 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2673,9 +2673,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p092-t550 pages=92 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p092-t550 pages=92 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation | 2012 Cible | 2012 Réalisation | 2013 Cible |
@@ -2700,9 +2700,9 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p093-t147 pages=93 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p093-t147 pages=93 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation | 2012 Prévision | 2012 Réalisation | 2013 Cible |

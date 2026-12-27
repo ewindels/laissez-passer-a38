@@ -1027,10 +1027,7 @@ Certains mécanismes influent indirectement sur les choix opérés par les acteu
 
 Source : Service des études, des statistiques et de la prospective du CNC. Commentaire technique : N1/N2 où N1 : nombre d’entrées des salles en zones rurales et dans les unités urbaines de moins de 30 000 habitants et N2 : fréquentation totale des salles.
 
-<!-- tableau id=p044-t592 pages=44 -->
-| INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
 <!-- tableau id=p044-t635 pages=44 -->
 (du point de vue du contribuable)
@@ -1113,10 +1110,7 @@ S'agissant de la vidéo à la demande, l'incitation au développement d'une offr
 
 Sources : Service des études, des statistiques et de la prospective du CNC, Observatoire vidéo GFK. Commentaires techniques : Sont prises en compte les œuvres ayant fait l’objet d’une exploitation en salle de cinéma. Le chiffre d’affaires considéré est issu des ventes réalisées dans les grandes surfaces alimentaires et les grandes surfaces spécialisées, de la vente par correspondance et des ventes sur Internet et en librairies. Ces chiffres n’incluent pas les ventes en kiosque et dans les stations services, ils excluent également le marché de la location vidéo. A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle s’établit à 22,8 % et non à 22,5 % (chiffre du RAP 2006 et du PAP 2007).
 
-<!-- tableau id=p047-t357 pages=47 -->
-| INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
 <!-- tableau id=p047-t399 pages=47 -->
 (du point de vue du citoyen)
@@ -1788,10 +1782,7 @@ Le CNC veille à ce que la production indépendante, au sens d’une absence de 
 
 Source : Direction de l’audiovisuel. Commentaire technique : Sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital ou des droits de vote est également actionnaire d’un ou plusieurs diffuseurs hertziens, du câble ou du satellite.
 
-<!-- tableau id=p068-t503 pages=68 -->
-| INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
 <!-- tableau id=p068-t545 pages=68 -->
 (du point de vue de l’usager)
@@ -2712,17 +2703,13 @@ Les dépenses de l’action recouvrent :
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t127 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 : Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p107-t274 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 83 | 81,9 | 82 | 82 | 81 | 80 |
@@ -3202,17 +3189,13 @@ La nouvelle application doit permettre de satisfaire l’ensemble des besoins de
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Moderniser le système informatique du fichier national du permis de conduire |
-| INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p126-t262 pages=126 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation du programme de modernisation du système informatique du FNPC | % |  |  | 15 | 5 | 40 | 100 |
@@ -3629,17 +3612,15 @@ Ils concernent notamment les frais de déplacement des experts du comité d’é
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p144-t127 pages=144 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial |
-| L’objectif principal du programme vise à fournir aux agriculteurs les éléments à caractère scientifique et technique leur permettant de faire évoluer leur activité vers une agriculture durable. Leur prise de conscience se traduit par leur adhésion aux différentes démarches engagées sur ce thème (indicateur n° 1). INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif principal du programme vise à fournir aux agriculteurs les éléments à caractère scientifique et technique leur permettant de faire évoluer leur activité vers une agriculture durable. Leur prise de conscience se traduit par leur adhésion aux différentes démarches engagées sur ce thème (indicateur n° 1).
+
+## INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
 
 <!-- tableau id=p144-t358 pages=144 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’exploitations engagées dans une démarche d’agriculture durable | Nombre | 65 878 | 83 330 | 66 000 | 72 000 | 68 000 | 72 000 |
@@ -10373,10 +10354,7 @@ Un indicateur permet de mesurer la performance dans ce domaine :
 
 - Part des ressources propres rapportées aux ressources totales : Compte tenu de la faible progression des ressources publicitaires anticipées pour les années futures, conséquence notamment de l’intensification de la concurrence liée aux nouvelles chaînes de la TNT, cet indicateur sera probablement en diminution à partir de l’année 2008, voire dès 2007. L’objectif est de limiter cette diminution et de maintenir l’indicateur au-dessus de 30 % à l’horizon 2010.
 
-<!-- tableau id=p420-t542 pages=420 -->
-| INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation, pour le groupe France Télévisions |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation, pour le groupe France Télévisions
 
 <!-- tableau id=p420-t585 pages=420 -->
 (du point de vue du contribuable)
@@ -10775,10 +10753,7 @@ L’évolution de cet indicateur peut s’analyser au regard d’un indicateur d
 
 Conformément à la loi du 11 février 2005 pour l’égalité des chances, la participation et la citoyenneté des personnes handicapées, qui fixe un objectif d’adaptation de la totalité des programmes des grandes chaînes en février 2010, le COM 2007-2011 a fixé à ARTE France des cibles annuelles permettant en 2010 d’adapter l’ensemble de ses programmes aux personnes sourdes et malentendantes. L’objectif est d’arriver à 80 % d’heures adaptées pour les programmes fournis par ARTE France en 2009 et à 100 % en février 2010.
 
-<!-- tableau id=p438-t371 pages=438 -->
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France
 
 <!-- tableau id=p438-t413 pages=438 -->
 (du point de vue du citoyen)

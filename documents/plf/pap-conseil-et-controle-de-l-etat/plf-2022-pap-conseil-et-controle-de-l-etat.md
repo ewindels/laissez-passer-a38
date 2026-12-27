@@ -550,17 +550,13 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Réduire les délais de jugement |
-| La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR    mission 1.1 – Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p021-t346 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | au Conseil d'État | année | 7 mois et 20 jours | 7 mois et 29 jours | 9 mois | 8 mois et 7 jours | 9 mois | 9 mois |
@@ -603,11 +599,11 @@ En 2022, avec 32 salles occupées à temps plein et 339 rapporteurs, la Cour aur
 
 Il convient de rappeler que ces projections sont effectuées en tenant compte de facteurs variables et multiples, et sur lesquels la Cour n’a pas prise : la demande d’asile initiale, la capacité de traitement de l’OFPRA, le pourcentage de protection accordé par l’OFPRA, le taux et le type de recours, le pourcentage de procédures accélérées, l’origine géographique de la demande, etc.
 
-### INDICATEUR
-
-1.2 – Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile (du point de vue de l'usager)
+### INDICATEUR 1.2 – Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile
 
 <!-- tableau id=p022-t479 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'État | % | 1,7 | 2,2 | 2.3 | 1,9 | 2,3 | <3 |
@@ -655,10 +651,10 @@ L’effort de productivité demandé à la juridiction administrative ne doit pa
 
 Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d’indicateurs de taux d’annulation des décisions juridictionnelles.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'annulation des décisions juridictionnelles
 
 <!-- tableau id=p023-t560 pages=23 -->
-2.1 – Taux d'annulation des décisions juridictionnelles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,11 +697,11 @@ S’agissant de la Cour nationale du droit d’asile, le taux d’annulation de 
 
 Afin de mesurer les efforts des membres du Conseil d’État et des magistrats des cours administratives d’appel et des tribunaux administratifs, ainsi que ceux des agents de greffe, un indicateur de productivité est mis en place pour chaque degré de juridiction.
 
-### INDICATEUR
-
-3.1 – Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile (du point de vue du contribuable)
+### INDICATEUR 3.1 – Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile
 
 <!-- tableau id=p024-t578 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'État | Nb | 86 | 74 | 85 | 79 | 85 | 85 |
@@ -747,10 +743,10 @@ S’agissant des cours administratives d’appel et des tribunaux administratifs
 
 S’agissant de la Cour nationale du droit d’asile, bien que diminuant chaque mois, le taux de renvoi est resté élevé début 2021 (28 % en moyenne au 1er semestre). Cela a dégradé d’autant le nombre d’affaires réglées par rapporteur. Ce taux qui a évolué à la baisse et se situe à 22,5 % en juin 2021 devrait se consolider à ce niveau au cours du deuxième semestre 2021 grâce à un retour à des conditions normales d’activité et aux actions entreprises pour en limiter l’impact.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre d'affaires réglées par agent de greffe
 
 <!-- tableau id=p025-t441 pages=25 -->
-3.2 – Nombre d'affaires réglées par agent de greffe (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,10 +799,10 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 
 La réalisation de cet objectif est mesurée grâce au suivi de l’évolution d’un indicateur sur la proportion des textes examinés en moins de 2 mois. Elle est dépendante du nombre de textes soumis au Conseil d’État, qui connaît une augmentation importante d’ordonnances et de décrets depuis plusieurs années.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- tableau id=p026-t654 pages=26 -->
-4.1 – Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1737,17 +1733,13 @@ L’année 2022 marquera donc une étape majeure puisque la nouvelle mandature d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t128 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF     mission 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF     mission 1 – Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR    mission 1.1 – Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Production intellectuelle du CESE
 
 <!-- tableau id=p051-t318 pages=51 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | Nb | 28 | 22 | 18 | 22 | 23 | 30 |
@@ -1769,10 +1761,10 @@ Pour 2022, si l’exercice de projection est difficile, on peut prendre pour ré
 <!-- p. 52 -->
 <!-- entete-page: 52 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Activités partenariales
 
 <!-- tableau id=p052-t158 pages=52 -->
-1.2 – Activités partenariales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,10 +1784,10 @@ Par ailleurs, les travaux d’accessibilité pour mettre le bâtiment aux normes
 
 Le Fonds de dotation Co-Construire qui ambitionne 300 000 € de recettes en 2021 a été créé fin 2020. Il a pour objet le financement d’actions d’intérêt général à caractère culturel et scientifique visant à la restauration, à la préservation et à la modernisation du Palais d’Iéna et de son mobilier. Par sa mission, le fonds concourt également à la transmission de la mémoire de l’œuvre d’Auguste Perret, participe à la diffusion culturelle et artistique au sein du Palais d’Iéna et à contribue à la diffusion des missions constitutionnelles et des travaux du CESE.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux
 
 <!-- tableau id=p052-t608 pages=52 -->
-1.3 – Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,10 +1814,10 @@ La fin de l’année 2021 et l’année 2022 devraient voir les retombées retro
 
 ### 2 – Assurer le bon fonctionnement de l'institution
 
-### INDICATEUR
+### INDICATEUR 2.1 – Assiduité aux réunions
 
 <!-- tableau id=p053-t390 pages=53 -->
-2.1 – Assiduité aux réunions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1837,10 @@ Pour la première année, ces taux tiennent compte de la présence physique des 
 
 L’estimation des taux a été difficile à réaliser en 2020 en raison de la crise sanitaire qui a perturbé le suivi du présentéisme, néanmoins la prise en compte de la participation aux réunions par visioconférence a permis d’obtenir une Évaluation fiable. La légère baisse de l’assiduité dans les deux domaines, séances plénières et commissions, trouve sa source dans les perturbations qu’ont pu rencontrer les membres dans leurs emplois du temps du fait de la crise sanitaire, qu’il s’agisse de leurs déplacements ou de l’impossibilité de disposer d’hébergement à Paris. Toutefois la prise en compte des présences à distance en visioconférence devrait conduite à une hausse des pourcentages en 2021 et pour les années suivantes.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Fonctionnement
 
 <!-- tableau id=p053-t726 pages=53 -->
-2.2 – Fonctionnement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,10 +1863,10 @@ Le premier sous-indicateur est, lui, directement lié à la réforme du Conseil,
 
 Pour le deuxième sous-indicateur, la diminution du taux en 2022 provient, d'une part, de la crise sanitaire qui limite fortement le nombre d'événements et, d'autre part, des travaux d'accessibilité réalisé au CESE en 2022.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Gestion environnementale de l'institution
 
 <!-- tableau id=p054-t341 pages=54 -->
-2.3 – Gestion environnementale de l'institution (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2520,10 +2512,10 @@ Cet objectif est assorti de deux indicateurs :
 
 - l'indicateur 1.2 mesure les effets des audits de certification sur les comptes de l’État et du régime général de la sécurité sociale.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p070-t727 pages=70 -->
-1.1 – Part contrôlée des comptes tenus par les comptables publics (en masse financière) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,10 +2540,10 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 
 Les prévisions et cibles fixées de l'indicateur sont comprises entre 15 et 25 % tant pour la Cour que pour les chambres régionales et territoriales des comptes. Cette part reflète la stratégie de contrôle des juridictions visant à concentrer l'activité sur les masses financières les plus significatives ou les plus risquées. Ce taux assure, par ailleurs, une fréquence de contrôle des masses financières tous les 4 à 5 ans. En outre, il permet de garantir un exercice équilibré de cette mission historique avec les autres activités des juridictions financières. Les prévisions actualisées pour 2021 et 2022 sont maintenues à ce niveau, malgré la crise sanitaire, dont l'impact sur l’activité juridictionnelle de la Cour ou les chambres régionales et territoriales des comptes ne peut être mesuré avec précision.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Effets sur les comptes des travaux de certification
 
 <!-- tableau id=p071-t376 pages=71 -->
-1.2 – Effets sur les comptes des travaux de certification (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,10 +2599,10 @@ Cet objectif est apprécié à l’appui de deux indicateurs:
 
 - l’indicateur 2.2 mesurant le délai moyen de réalisation des contrôles de la gestion publique.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p072-t742 pages=72 -->
-2.1 – Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2638,10 +2630,10 @@ La prévision 2022 et la cible 2023 sont maintenues à 75 %, ce taux représenta
 
 La cible reste stable mais les juridictions financières continuent de veiller, à l’occasion de chacun de leurs rapports, à la qualité des recommandations émises, afin qu’elles constituent des outils d’aide à la décision utiles aux gestionnaires publics.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Délais des travaux d'examen de la gestion
 
 <!-- tableau id=p073-t514 pages=73 -->
-2.2 – Délais des travaux d'examen de la gestion (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2682,10 +2674,10 @@ La réalisation de cet objectif est mesurée par deux indicateurs :
 
 - l’indicateur 3.2 recensant le nombre d’auditions au Sénat et à l’Assemblée nationale de la Cour et des chambres régionales et territoriales des comptes.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p074-t545 pages=74 -->
-3.1 – Réalisation des travaux demandés par les pouvoirs publics dans les délais (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2707,10 +2699,10 @@ En 2022 et 2023, la cible de 95 % des rapports remis dans les délais est maint
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre d'auditions au Parlement
 
 <!-- tableau id=p075-t158 pages=75 -->
-3.2 – Nombre d'auditions au Parlement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2748,10 +2740,10 @@ Deux indicateurs mesurent la réalisation de cet objectif :
 <!-- p. 76 -->
 <!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de retombées presse
 
 <!-- tableau id=p076-t158 pages=76 -->
-4.1 – Nombre de retombées presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2775,10 +2767,10 @@ Les retombées presse des juridictions financières devraient dépasser en 2021 
 
 Le nombre de retombées en 2022, sous réserve des incertitudes de la situation sanitaire, devrait ainsi se rapprocher de son niveau d’avant la pandémie, en 2019.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Fréquentation du site Internet des juridictions financières
 
 <!-- tableau id=p076-t528 pages=76 -->
-4.2 – Fréquentation du site Internet des juridictions financières (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2808,10 +2800,10 @@ Cet objectif répond à la mission la plus ancienne des juridictions financière
 
 Un indicateur relatif aux délais de jugement est établi. Il est décomposé pour la Cour, les chambres régionales et territoriales des comptes et la Cour de discipline budgétaire et financière.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Délais de jugement
 
 <!-- tableau id=p077-t360 pages=77 -->
-5.1 – Délais de jugement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3970,10 +3962,10 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 
 Les délais fixés au Haut Conseil par la loi organique (une semaine ou moins) sont particulièrement restreints compte tenu de la technicité de la matière traitée et nécessitent une forte réactivité des membres et du secrétariat permanent.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Avis rendus dans les délais
 
 <!-- tableau id=p105-t447 pages=105 -->
-1.1 – Avis rendus dans les délais (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

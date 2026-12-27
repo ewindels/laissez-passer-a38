@@ -893,16 +893,11 @@ Il convient de rappeler que la loi n°2015-1541 du 27 novembre 2015, visant à p
 
 ### Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p035-t152 pages=35 -->
-Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
-
-|  |
-| --- |
-| INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p035-t245 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de sportifs de haut niveau ayant bénéficié d’un suivi médical complet | % | 78 | 80 | 90 | 85 | 90 | 100 |

@@ -964,17 +964,13 @@ ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t127 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité |
-| INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 <!-- tableau id=p038-t274 pages=38 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U). | % | 2,03 (estimation) | 2,12 (estimation) | 2,75 | 2,75 | 2,45 | 6 |
@@ -1128,10 +1124,7 @@ Le contexte de crise économique internationale en 2009 a eu un fort impact sur 
 <!-- p. 41 -->
 <!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 41 -->
 
-<!-- tableau id=p041-t264 pages=41 -->
-| INDICATEUR 4.1 : Part des surfaces contractualisées en zone Natura 2000 dans le total des surfaces contractualisées en mesures agro-environnementales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part des surfaces contractualisées en zone Natura 2000 dans le total des surfaces contractualisées en mesures agro-environnementales
 
 <!-- tableau id=p041-t307 pages=41 -->
 (du point de vue du citoyen)
@@ -4030,17 +4023,13 @@ ACTION n° 04 : Prévention des risques et protection de la forêt
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p117-t127 pages=117 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois |
-| INDICATEUR 1.1 : Récolte annuelle de bois commercialisée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Récolte annuelle de bois commercialisée
 
 <!-- tableau id=p117-t262 pages=117 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Récolte annuelle de bois commercialisée | Millions de m3 | 37,7 | 35,5 | 41,6 | 39 | ND (provisoire) | 46,2 |
@@ -5850,17 +5839,13 @@ ACTION n° 08 : Qualité de l’alimentation et offre alimentaire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t127 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement |
-| INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires
 
 <!-- tableau id=p168-t286 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires. | % | 18,7 | 20,3 | 16,5 | 20 | 23,3 | 14 |
@@ -8273,17 +8258,13 @@ ACTION n° 04 : Moyens communs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p240-t127 pages=240 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers |
-| INDICATEUR 1.1 : Indice de pénétration des téléprocédures |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indice de pénétration des téléprocédures
 
 <!-- tableau id=p240-t274 pages=240 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de pénétration des téléprocédures | % | 44 | 64 | 83 | 86 | 79 | 93 |
@@ -8357,10 +8338,7 @@ Commentaires techniques
 
 L’indicateur rapporte les dépenses d’exploitation des immeubles au 31 décembre de l’année N au nombre de postes de travail opérationnels à la même date. Le numérateur inclut les loyers budgétaires prélevés depuis 2007 : ils ont été réintégrés dans le périmètre des dépenses 2005 et 2006 pour permettre des comparaisons à structure constante. En 2008, un nouveau loyer budgétaire a été payé (1 site supplémentaire), il a été intégré au périmètre de la dépense à l’occasion de la rédaction du PAP 2010, ainsi la valeur de la prévision mi-2009 ne peut être comparée aux autres données de la série. Source des données : Les données sont fournies par le Bureau du patrimoine immobilier du ministère.
 
-<!-- tableau id=p242-t479 pages=242 -->
-| INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
 <!-- tableau id=p242-t521 pages=242 -->
 (du point de vue du contribuable)

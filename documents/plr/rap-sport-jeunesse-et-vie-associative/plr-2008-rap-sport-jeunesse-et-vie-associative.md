@@ -647,17 +647,13 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible |
-| INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de licences délivrées par les fédérations sportives
 
 <!-- tableau id=p024-t274 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de licences | Million | 15,93 | 16,25 | 16,23 | 16,4 | 16,39 | 16,56 |
@@ -2756,17 +2752,13 @@ ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Fournir une information de qualité aux jeunes et aux usagers institutionnels
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Fournir une information de qualité aux jeunes et aux usagers institutionnels |
-| INDICATEUR 1.1 : Qualité de service rendu pour l’information relative à la vie associative |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Qualité de service rendu pour l’information relative à la vie associative
 
 <!-- tableau id=p086-t262 pages=86 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des usagers institutionnels satisfaits des informations délivrées relatives à la vie associative | % |  | 45 | 60 | 47 | 53 | 65 |
@@ -2806,10 +2798,7 @@ Le RAP 2008 indique un résultat en nette hausse d’usagers « très satisfaits
 
 Sous-indicateur 1 Le taux de satisfaction des usagers est en augmentation : Cette progression de 3% pour l’année 2008 au vu de 2007, témoigne de l’adaptation sans  cesse grandissante du réseau IJ à son public ainsi que de l’adéquation et de la qualité du service rendu en terme d’information jeunesse. Ce service rendu repose sur une charte récemment actualisée qui propose une information généraliste et validée ainsi qu’un accompagnement individualisé et adapté. Cet indice de satisfaction, basé sur le total des réponses exprimées, intègre les déclaratifs cumulés des items «  très satisfait et moyennement satisfait ». Sont exclus les items « partiellement satisfait » et « non satisfait ». Sous-indicateur 2 Pour 2008, le taux de connexion est en augmentation de 42 % au regard des chiffres de 2006. En 2006, les CRIJ ont fait évoluer leurs services sur les sites, suscitant  en 2007, auprès des usagers un fort appel à la consultation sur l’Internet ; cette tendance se stabilise en 2008. Le secteur de IJ, comme de nombreux secteurs professionnels, a intégré l’outil et les usages de l’Internet. L’internet, est devenu pour les usagers du secteur de l’IJ, un nouveau mode de recherche et un accès complémentaire à l’information. Chaque CRIJ dispose d’un site régional et infra régional destiné au grand public, qui s’inscrit dans un site national animé par le CIDJ (Cidj.com). Le CIDJ assure une fonction ressources auprès de chacun des CRIJ au moyen d’un internet réservé aux professionnels du réseau. Après observation des indicateurs, il semble que l’usage de l’Internet en matière d’IJ n’exclut pas la fréquentation des CRIJ par les usagers. Ces deux pratiques d’accès à l’information sont complémentaires. OBJECTIF n° 2 : Soutenir les projets et les échanges internationaux de jeunes
 
-<!-- tableau id=p087-t624 pages=87 -->
-| INDICATEUR 2.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir"
 
 <!-- tableau id=p087-t667 pages=87 -->
 (du point de vue du citoyen)
@@ -2869,15 +2858,15 @@ Commentaires techniques
 
 L’indicateur 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale sera supprimé en 2009. Cette suppression entraîne l’abandon de l’objectif n° 3 : Soutenir les collectivités territoriales dans la réalisation de leurs projets éducatifs locaux. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p089-t383 pages=89 -->
-|  |
-| --- |
-| L’indicateur 3.1 a atteint l’objectif fixé en 2008 pour une affectation de 75,5% des crédits consacrés aux PEL (sur le programme JVA), à destination des communes ciblées. OBJECTIF n° 4 : Rechercher l’optimisation des postes FONJEP |
-| INDICATEUR 4.1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et 120% d’une dotation théorique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’indicateur 3.1 a atteint l’objectif fixé en 2008 pour une affectation de 75,5% des crédits consacrés aux PEL (sur le programme JVA), à destination des communes ciblées.
+
+### OBJECTIF n° 4 : Rechercher l’optimisation des postes FONJEP
+
+### INDICATEUR 4.1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et 120% d’une dotation théorique
 
 <!-- tableau id=p089-t546 pages=89 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de départements compris dans la fourchette (80% à 120% de la dotation théorique). | Nombre | 55 | 66 | 69 | 69 | 64 | 75 |
@@ -4297,17 +4286,13 @@ ACTION n° 05 : Logistique, investissements et moyens généraux de l’administ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p133-t127 pages=133 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion performante des ressources humaines |
-| INDICATEUR 1.1 : Nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois
 
 <!-- tableau id=p133-t274 pages=133 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio : nombre d’entretiens individuels de carrière réalisés en administration centrale pour les personnels de direction / nombre total des agents occupant ces emplois. | % | 22 | 22,6 | 27 | 40 | 47,9 | 33 |
@@ -4319,10 +4304,7 @@ L’indicateur rend compte de l’effort consenti pour permettre aux personnels 
 
 - ils permettent une meilleure connaissance de la particularité de chacun des postes et des profils de direction les plus adaptés, - ils facilitent la gestion prévisionnelle des emplois, - ils améliorent le processus d’affectation sur les emplois de responsabilité en tenant compte du classement des postes, - ils contribuent à la démarche d’évaluation de ces personnels. Le ratio est calculé en rapportant le nombre d’entretiens réalisés en administration centrale chaque année par le nombre total d’agents occupant les fonctions de directeur régional, directeur régional adjoint, directeur départemental, directeurs et directeurs adjoints d’établissement. Source des données : Les données sont issues des tableaux de bord de gestion de la direction chargée des ressources humaines.
 
-<!-- tableau id=p133-t529 pages=133 -->
-| INDICATEUR 1.2 : Taux de formation continue des agents : nombre de personnels de toutes catégories ayant suivi une formation/nombre de personnels en fonction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux de formation continue des agents : nombre de personnels de toutes catégories ayant suivi une formation/nombre de personnels en fonction
 
 <!-- tableau id=p133-t572 pages=133 -->
 (du point de vue de l’usager)

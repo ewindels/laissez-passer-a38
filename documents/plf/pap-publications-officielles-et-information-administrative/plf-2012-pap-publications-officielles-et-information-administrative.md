@@ -1626,9 +1626,9 @@ Les indicateurs antérieurs, qui ne permettaient plus une analyse appropriée da
 
 ##### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p058-t366 pages=58 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p058-t366 pages=58 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1644,9 +1644,9 @@ Le département des systèmes d’information (qui regroupe les équipes informa
 
 ##### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p058-t700 pages=58 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p058-t700 pages=58 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1667,9 +1667,9 @@ La mise en œuvre des plans de modernisation sociale aux Journaux officiels s’
 
 ##### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
+<!-- tableau id=p059-t352 pages=59 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p059-t352 pages=59 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1704,9 +1704,9 @@ L’indicateur ci-dessous, mis en construction en 2009, a été mis à jour avec
 
 ##### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
+<!-- tableau id=p060-t225 pages=60 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p060-t225 pages=60 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

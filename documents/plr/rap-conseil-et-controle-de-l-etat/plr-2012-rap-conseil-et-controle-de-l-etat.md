@@ -402,9 +402,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p019-t265 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t265 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2170,9 +2170,9 @@ Source des données : CESE
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
+<!-- tableau id=p062-t610 pages=62 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p062-t610 pages=62 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3023,9 +3023,9 @@ Pour les chambres régionales et territoriales des comptes, le taux correspond a
 
 ### INDICATEUR 2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
+<!-- tableau id=p081-t429 pages=81 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p081-t429 pages=81 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

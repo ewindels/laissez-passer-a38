@@ -463,10 +463,7 @@ Travailleurs handicapés : L’augmentation constante entre les 1ers trimestres 
 
 - meilleure identification du public « travailleurs handicapés » et fiabilité accrue des données de pôle emploi. Les prévisions pour 2013 et 2014 ont été revues à la baisse pour tenir compte de ce phénomène et de la conjoncture économique. Cette révision est également motivée par les données du réalisé 2012 fournies par la DARES : les prévisions initiales semblent désormais difficiles à atteindre, alors que la conjoncture économique et la situation des travailleurs handicapés sur le marché du travail demeurent fortement dégradées. La cible 2014 n’est pas disponible hormis pour le taux de retour à l’emploi des travailleurs handicapés : en effet, cette donnée ne fait pas l’objet d’un suivi dans le cadre de la convention tripartite. Une sollicitation complémentaire auprès de Pôle emploi est toutefois envisagée.
 
-<!-- tableau id=p020-t408 pages=20 -->
-| INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription
 
 <!-- tableau id=p020-t444 pages=20 -->
 (du point de vue du citoyen)
@@ -691,9 +688,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 #### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p026-t157 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t157 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2965,9 +2962,9 @@ Le développement de liens entre le système de formation initiale ou continue, 
 
 #### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
+<!-- tableau id=p090-t157 pages=90 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p090-t157 pages=90 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4708,9 +4705,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 #### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p141-t157 pages=141 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p141-t157 pages=141 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5700,9 +5697,9 @@ Une démarche pluriannuelle d’optimisation des moyens alloués et de rationali
 
 #### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p170-t392 pages=170 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p170-t392 pages=170 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5728,9 +5725,9 @@ La prévision 2014 et la cible 2015 pourront être amenées à évoluer afin de 
 
 #### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p171-t157 pages=171 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p171-t157 pages=171 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5751,9 +5748,9 @@ L’amélioration du ratio s’appuie sur les processus de mutualisation des fon
 
 #### INDICATEUR 1.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p171-t436 pages=171 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p171-t436 pages=171 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5810,9 +5807,9 @@ La valeur de cet indicateur en 2012 (16 régions concernées) confirme l’amél
 
 #### INDICATEUR 2.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p173-t169 pages=173 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p173-t169 pages=173 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

@@ -465,9 +465,9 @@ Les études réalisées par le ministère montrent que les personnes socialement
 
 ### INDICATEUR 1.1 : Pratique sportive des publics prioritaires
 
+<!-- tableau id=p020-t571 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t571 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -748,9 +748,9 @@ Le double projet des sportifs de haut niveau devra être encore mieux suivi par 
 
 ### INDICATEUR 3.1 : Rang sportif de la France
 
+<!-- tableau id=p026-t230 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t230 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2016 Cible |
@@ -2976,9 +2976,9 @@ L’agence française du programme européen « Jeunesse en action » devenue Ag
 
 ### INDICATEUR 1.1 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
+<!-- tableau id=p086-t157 pages=86 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p086-t157 pages=86 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

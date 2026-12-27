@@ -379,17 +379,13 @@ La loi relative à la transition énergétique pour la croissance verte a introd
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t128 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p020-t317 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 18,4 | 18,4 | 20,3 | 20,8 | 21,7 | 22 à 24 selon le scénario bas ou haut de la PPE |
@@ -418,10 +414,10 @@ Il est à noter que la programmation pluriannuelle de l’énergie pour la métr
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-### INDICATEUR
+### INDICATEUR Volume de bio-méthane injecté
 
 <!-- tableau id=p021-t222 pages=21 -->
-Volume de bio-méthane injecté (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

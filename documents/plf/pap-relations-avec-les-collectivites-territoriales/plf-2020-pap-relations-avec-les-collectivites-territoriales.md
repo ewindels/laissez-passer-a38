@@ -375,10 +375,10 @@ Pour illustrer cet objectif, cinq indicateurs ont été retenus pour 2020 :
 <!-- p. 18 -->
 <!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Effet de levier de la DSIL
 
 <!-- tableau id=p018-t177 pages=18 -->
-Effet de levier de la DSIL (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,10 +397,10 @@ La fixation de la cible à 4,5 correspond à la réalisation constatée lors des
 
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSIL sur le budget de l’Etat, des projets d'un montant 4,5 fois plus élevés sont réalisés.
 
-### INDICATEUR
+### INDICATEUR Effet de levier de la DPV
 
 <!-- tableau id=p018-t446 pages=18 -->
-Effet de levier de la DPV (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -419,10 +419,10 @@ La fixation de la cible à 3 correspond à la réalisation constatée lors de l'
 
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DPV sur le budget de l’État, des projets d'un montant 3 fois plus élevés sont financés.
 
-### INDICATEUR mission
+### INDICATEUR mission Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p018-t715 pages=18 -->
-Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,10 +446,10 @@ Il est cependant proposé ici de renouveler le niveau de la cible de la DETR pou
 
 La fixation de la cible à 55 % laisse néanmoins l'opportunité aux préfets d'utiliser une partie de leur enveloppe pour quelques projets d'envergure, c'est-à-dire des projets dont la subvention dépasserait le niveau de 35 % du montant total de l'opération.
 
-### INDICATEUR
+### INDICATEUR Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p019-t397 pages=19 -->
-Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,10 +468,10 @@ La fixation de la cible de l'indicateur à 35 % correspond au poids de la contr
 
 Dans le cadre de l'axe « accélération de la transition écologique », sont particulièrement ciblés les projets concernant les domaines d'intervention suivants : la rénovation thermique des biens des collectivités, le développement des énergies renouvelables, le recyclage des déchets et le développement des transports en commun.
 
-### INDICATEUR
+### INDICATEUR Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p019-t742 pages=19 -->
-Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,11 +1082,11 @@ Au 1er janvier 2016, le fonds de solidarité en faveur des collectivités territ
 
 Cette fusion a permis de créer une dotation unique, la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques. Elle est destinée à simplifier la mise en œuvre de la solidarité nationale auprès des collectivités territoriales et à améliorer l’efficacité et la lisibilité des procédures pour les services déconcentrés de l’État et les missions d’évaluation.
 
-### INDICATEUR
-
-Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries (du point de vue de l'usager)
+### INDICATEUR Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p039-t424 pages=39 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 10,5 | 7,83 | 8 | 10 | 8 | 6 |
@@ -1474,10 +1474,10 @@ Pour mesurer cet objectif, deux indicateurs ont été retenus :
 
 - les dates de communication des dotations sur Internet.
 
-### INDICATEUR 1.1
+### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p051-t408 pages=51 -->
-Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1498,10 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 La prévision pour 2019 reste stable et correspond à la cible fixée pour 2020 ; des écarts de résultats peuvent néanmoins être enregistrés d’une année sur l’autre.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p051-t708 pages=51 -->
-Dates de communication des dotations (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 PAP | 2019 Prévision actualisée | 2020 Prévision | 2020 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1534,11 +1534,11 @@ Pour illustrer l’objectif de cette double péréquation, deux indicateurs ont 
 
 - les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
 
-### INDICATEUR 2.1
-
-Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p052-t580 pages=52 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision |
@@ -1595,11 +1595,11 @@ L’effet égalisant de la péréquation peut être mesuré par l’écart-type.
 
 On constate aussi qu’après passage de la péréquation verticale,  davantage de communes se situent dans la zone centrale avec une richesse mobilisable située entre 90% et 110% de la moyenne : elles sont 11 500 dans ce cas contre 10 000 avant passage de la péréquation. Plus révélateur encore, le nombre de communes dont les ressources mobilisables sont inférieures de plus de 25% à la moyenne passe de 6 600 à 3 200 – soit une réduction de moitié du nombre de communes considérées comme financièrement pauvres. Autrement dit, la péréquation a bien pour effet de rapprocher les communes les plus pauvres de la moyenne.
 
-### INDICATEUR 2.2
-
-Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+### INDICATEUR 2.2 Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p053-t664 pages=53 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision |

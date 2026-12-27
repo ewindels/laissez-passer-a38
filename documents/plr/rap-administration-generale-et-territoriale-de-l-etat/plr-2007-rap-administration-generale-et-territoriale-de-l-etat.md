@@ -826,17 +826,13 @@ ACTION n° 05 : Soutien et animation du réseau des préfectures
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile |
-| INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
 
 <!-- tableau id=p027-t262 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2013 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de plans de prévention des risques naturels (PPRN) approuvés | % | 55 | 59 | 70 | 69 | 66 | 100 |
@@ -891,12 +887,9 @@ Sur la prévention des risques et de panique dans les établissements recevant d
 | Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI/passeports | Nombre | 3775 | 2446 | 4340 | 2600 | 2171 | 4600 |
 <!-- /tableau -->
 
-<!-- tableau id=p029-t513 pages=29 -->
 Commentaires techniques : Cet indicateur mesure l’efficacité des contrôles exercés par les services de la préfecture sur les demandes de titres.
 
-| INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
 
 <!-- tableau id=p029-t556 pages=29 -->
 (du point de vue de l’usager)
@@ -2039,17 +2032,13 @@ ACTION n° 05 : Vie associative et soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire les délais de mandatement de l’aide publique aux partis politiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de mandatement de l’aide publique aux partis politiques |
-| INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances
 
 <!-- tableau id=p064-t274 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances | Jours | 22 | 26 | 25 | - | 22 | 25 |
@@ -3104,17 +3093,13 @@ ACTION n° 07 : Libertés publiques
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p095-t127 pages=95 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer une activité d’expertise, d’audit et de contrôle réactive et opérationnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une activité d’expertise, d’audit et de contrôle réactive et opérationnelle |
-| INDICATEUR 1.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois
 
 <!-- tableau id=p095-t274 pages=95 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois | % | 43% | 26% | 40% |  |  | 40 % |

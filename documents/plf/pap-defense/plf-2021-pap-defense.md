@@ -618,10 +618,10 @@ Dans le prolongement des orientations de la revue stratégique de défense et de
 
 La DRSD prévoit donc en 2020 de consolider ses capacités technique et humaine de recueil et d’analyse du renseignement, de densifier sa présence sur le territoire national et de développer ses moyens d’enquête et d’inspection à la mesure de l’élargissement de son périmètre d’intervention.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p023-t536 pages=23 -->
-1.1 – Taux d'avis émis dans les délais prescrits (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +655,10 @@ La DRSD, pour assurer le traitement des demandes d’habilitation et et la fourn
 
 La prévision 2021 est fixée à 95 % et la DRSD prévoit une cible identique pour 2023.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p024-t300 pages=24 -->
-1.2 – Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,10 +702,10 @@ L’autonomie stratégique est un objectif majeur de la politique de défense. E
 
 - former des ingénieurs dans les écoles sous tutelle de la direction générale de l’armement (DGA).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p025-t344 pages=25 -->
-2.1 – Taux de progression des technologies spécifiques nécessaires à la défense (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +743,10 @@ La cible fixée pour 2023 (80 %) prend en compte le fait que les études amont 
 
 Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p026-t312 pages=26 -->
-3.1 – Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2543,10 +2543,10 @@ L’objectif 6 est enrichi de l’indicateur 6.4 « Efficience bureautique » 
 
 Première des fonctions stratégiques du livre blanc de la défense et de la sécurité nationale, confirmée dans la revue stratégique de 2017, la fonction connaissance-anticipation établit le cadre d’autonomie et de souveraineté nationale en matière de renseignement à des fins opérationnelles (évaluation de la menace, prise de décision et conduite de l’action).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p076-t485 pages=76 -->
-1.1 – Taux de satisfaction de la fonction stratégique connaissance - anticipation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,10 +2595,10 @@ La mission de la DRM est de satisfaire les besoins en renseignement d’intérê
 
 La fonction stratégique prévention a pour objectif d’assurer une veille permanente pour anticiper les crises sur les zones de souveraineté française et dans ses zones d’intérêt, et être ainsi en mesure d’agir en amont, dans un cadre national ou multinational.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p077-t616 pages=77 -->
-2.1 – Efficacité du pré-positionnement des forces (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2645,10 +2645,10 @@ Hors effets liés à la crise sanitaire, la prévision 2020 est actualisée à 9
 
 La fonction stratégique protection a pour objectif d’assurer l’intégrité du territoire et de protéger les français, en agissant sur l’ensemble des facteurs de déstabilisation. La réalisation de cette fonction résulte de l’effort conjugué des armées, directions et services, décrit dans leur contrat opérationnel respectif.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p078-t592 pages=78 -->
-3.1 – Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2747,10 +2747,10 @@ Le réseau de communication nationale SOCRATE est une composante majeure de l’
 
 L’objectif de la fonction stratégique intervention est d’agir au-delà de nos frontières pour assurer la défense de nos ressortissants et de nos intérêts, et rétablir la stabilité dans un cadre multinational dans le respect d’engagements internationaux.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.1 – Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p080-t570 pages=80 -->
-4.1 – Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2837,10 +2837,10 @@ Pour l’HEM, le nombre d’EC est suffisant (21 EC projetées nécessaires au p
 
 Des signaux faibles font état de la lente dégradation de la disponibilité des réseaux et SI classifiés. Cette dégradation ne s’observe que sur les pourcentages à deux décimales. Des démarches sont toutefois en cours avec la migration des INTRACED historiques (traitement des obsolescences) vers STCIA V0.5 CD et FROPS SIA. Les améliorations de disponibilité apparaîtront à partir de 2021.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.2 – Capacité à réaliser les contrats opérationnels permettant de gérer les crises
 
 <!-- tableau id=p082-t421 pages=82 -->
-4.2 – Capacité à réaliser les contrats opérationnels permettant de gérer les crises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2929,10 +2929,10 @@ A l’heure actuelle, les SIC internationaux ne sont pas redondés (UE OPS WAN, 
 
 L’utilisation à pleine capacité technique et opérationnelle des forces et des effectifs nécessite une activité  permanente, régulière et de qualité pour assurer dans les meilleures conditions de préparation et d’efficacité les engagements opérationnels présents ou à venir. Cela nécessite une technicité et des savoir-faire acquis par la combinaison de périodes d’entraînement et d’activités, lesquelles sont fortement dépendantes de la disponibilité technique opérationnelle.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p084-t362 pages=84 -->
-5.1 – Niveau de réalisation des activités et de l'entraînement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,10 +3026,10 @@ L’activité aérienne des équipages est conforme aux objectifs annuels fixés
 
 L’annulation de 2 exercices majeurs (1 exercice avec l’OTAN et 1 exercice avec les États-Unis) au premier trimestre 2020 explique l’actualisation de la prévision 2020 à 75%. La prise en compte du retour d’expérience de la crise sanitaire COVID 19 permettent de maintenir la prévision 2021 et la cible 2023 à 100%
 
-### INDICATEUR
+### INDICATEUR 5.2 – Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
 <!-- tableau id=p086-t583 pages=86-87 -->
-5.2 – Disponibilité des matériels par rapport aux exigences des contrats opérationnels (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3172,10 +3172,10 @@ Système sol-air de moyenne portée  : Cette flotte est proche de ses objectifs
 
 Le soutien représente un ensemble de fonctions d’appui au combattant depuis les opérations, jusqu’au quotidien du personnel. Celui-ci se doit d’être mis en œuvre dans le souci permanent du meilleur emploi des crédits dans un objectif d’efficacité et de conformité aux objectifs. Des fonctions particulièrement transverses de maîtrise des processus, des flux financiers, tout comme l’optimisation de l’emploi des ressources, contribuent à l’efficience du soutien.
 
-### INDICATEUR
+### INDICATEUR 6.1 – Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p090-t278 pages=90 -->
-6.1 – Coût de la fonction « restauration-hébergement » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3215,10 +3215,10 @@ Sur la période 2021-2023, les effets de la LOI EGALIM conduiront à une hausse 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 91 -->
 
-### INDICATEUR
+### INDICATEUR 6.2 – Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p091-t163 pages=91 -->
-6.2 – Coût de la fonction maintien en condition opérationnelle par milieu (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3280,10 +3280,10 @@ Le coût par jour de disponibilité est impacté en 2023 par l'AT du porte-avion
 
 MCO aéronautique : La prévision actualisée 2020, la prévision 2021 et la cible 2023 du coût transitoire moyen de la fonction MCO aéronautique à l’heure de vol progressent très légèrement. Elles tiennent compte des contrats verticalités et des admissions d’appareils de nouvelle génération en remplacement d’appareils d’ancienne génération.
 
-### INDICATEUR
+### INDICATEUR 6.3 – Améliorer le soutien du combattant
 
 <!-- tableau id=p092-t421 pages=92 -->
-6.3 – Améliorer le soutien du combattant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8321,10 +8321,10 @@ L’indicateur 4.4 portant sur la « l’efficience bureautique » est transf�
 
 Cet objectif comprend deux indicateurs (« taux de reclassement du personnel militaire » et « taux de renouvellement des emplois primo-contractuels - Armées ») qui permettent d’appréhender l’ambition et la complexité de la manœuvre RH du ministère.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de reclassement du personnel militaire
 
 <!-- tableau id=p207-t421 pages=207 -->
-1.1 – Taux de reclassement du personnel militaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8371,10 +8371,10 @@ Par ailleurs, des leviers d’actions sont déjà déployés pour favoriser l’
 
 - la convention de partenariat avec Pôle emploi sera renouvelée et visera à orienter vers Défense Mobilité davantage d'anciens militaires demandeurs d'emploi.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de renouvellement des emplois primo-contractuels - Armées
 
 <!-- tableau id=p208-t367 pages=208 -->
-1.2 – Taux de renouvellement des emplois primo-contractuels - Armées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12783,10 +12783,10 @@ Pour atteindre cet objectif, le ministère des armées porte principalement ses 
 
 Les indicateurs ci-dessous permettent de mesurer la performance réalisée dans ces domaines et d’orienter les actions du programme.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux de réalisation des équipements
 
 <!-- tableau id=p314-t412 pages=314 -->
-1.1 – Taux de réalisation des équipements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12821,10 +12821,10 @@ Le choix de maintenir la stabilité des prévisions et cibles pour les années �
 
 Le management des risques du programme 146 passe par un contrôle systématique de ses principaux engagements au travers d’un contrôle interne financier associant le contrôle budgétaire à une comitologie proportionnée aux enjeux des opérations, telle que prévue par la gouvernance des opérations d’armement actualisée en 2019.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
 <!-- tableau id=p315-t332 pages=315 -->
-1.2 – Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12841,10 +12841,10 @@ Mode de calcul  : sur la gestion considérée, l’indicateur donne les évolut
 
 Le programme 146 conserve pour les années à venir l’objectif de deux mois maximum d’évolution moyenne annuelle des délais. La maîtrise des délais repose sur une démarche qualité certifiée et reconnue. Les facteurs d’optimisation pour pallier les dérives calendaires des opérations d’armement sont les suivants : amélioration du processus de contractualisation, levée de risque technique anticipée, révision du niveau de performances.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.3 – Taux de progression du lancement des nouveaux programmes en coopération
 
 <!-- tableau id=p315-t626 pages=315 -->
-1.3 – Taux de progression du lancement des nouveaux programmes en coopération (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12876,10 +12876,10 @@ Pour atteindre cet objectif, le ministère des armées porte principalement ses 
 
 - la fiabilité de ses prévisions financières (voir indicateur 2.2).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience du processus de paiement
 
 <!-- tableau id=p316-t354 pages=316 -->
-2.1 – Efficience du processus de paiement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12905,10 +12905,10 @@ Mode de calcul : montant cumulé des intérêts moratoires versés, sur l’ann
 
 L’objectif a été ramené à 9 M€ et 0,1% en 2019 : cet objectif est maintenu en 2020 et reconduit pour les années suivantes, le montant des intérêts moratoires versés dépendant principalement de la performance du processus de paiement ainsi que de la disponibilité des ressources allouées au cours de l’exercice précédent.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- tableau id=p316-t712 pages=316 -->
-2.2 – Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

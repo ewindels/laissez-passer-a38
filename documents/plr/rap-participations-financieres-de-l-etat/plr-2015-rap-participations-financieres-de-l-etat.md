@@ -340,17 +340,13 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État |
-| INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p018-t308 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio résultat opérationnel / capitaux employés (Exercice comptable) | % | 8,3 | 4,8 | ND | ND | ND* | ND |
@@ -421,16 +417,11 @@ Le montant des dividendes perçus par l'État actionnaire s’établit en 2015 �
 
 ### Assurer le succès des opérations de cessions des participations financières
 
-<!-- tableau id=p019-t583 pages=19 -->
-Assurer le succès des opérations de cessions des participations financières
-
-|  |
-| --- |
-| INDICATEUR 2.1 Écart entre les recettes de cessions et la valeur boursière des participations cédées |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p019-t664 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération | M€ | 3,6 | 100 | 0 | 126,7 | 174 | 0 |
@@ -956,17 +947,13 @@ Les cessions et emplois ont dégagé en 2015 un solde qui a permis à la fois d�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU) |
-| INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p033-t308 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette de l'État | M€ | 0 | -1 500 | -4 000 | -2000 | -800 | ND |

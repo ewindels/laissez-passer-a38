@@ -862,17 +862,13 @@ ACTION n° 05 : Animation du réseau, soutien au service des préfectures et ges
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile |
-| INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
 
 <!-- tableau id=p031-t262 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2013 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de plans de prévention des risques naturels (PPRN) approuvés | % | 66 | 70 | 71 | 71 | 68 | 100 |
@@ -921,12 +917,7 @@ Même si toutes les valeurs cibles n’ont pas été atteintes, le bilan des pr�
 
 ### OBJECTIF n° 2 : Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
 
-<!-- tableau id=p033-t190 pages=33 -->
-OBJECTIF n° 2 : Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
-
-| INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI / passeports |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI / passeports
 
 <!-- tableau id=p033-t233 pages=33 -->
 (du point de vue de l’usager)
@@ -3509,17 +3500,13 @@ ACTION n° 05 : Vie associative et soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t127 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p105-t262 pages=105 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Municipales 2008 | €/électeur inscrit | - | 2,53 * | - | - | - | - |
@@ -4666,17 +4653,13 @@ ACTION n° 06 : Conseil juridique et traitement du contentieux
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p134-t127 pages=134 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer |
-| INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais
 
 <!-- tableau id=p134-t262 pages=134 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de textes d’application des lois publiés dans les délais. | % | 66 | 83 | 85 | 85 | 90 | 100 |
@@ -4734,15 +4717,15 @@ Commentaires techniques
 
 Nombre d’heures d’indisponibilité du réseau général de transport – RGT L’indisponibilité, vue des utilisateurs, procède d’un certain nombre de facteurs externes comme les coupures opérateurs (pertes de liaisons), ou internes comme les problèmes de sites (défaillances équipements ou énergie). Le service fourni par l’opérateur auquel sont sous-traitées les prestations, est un élément prépondérant. L’indicateur retenu est la durée moyenne d’indisponibilité par site (qui est égale à la somme de la durée des incidents sur des nœuds, liens ou énergie avec impact utilisateur probable) divisée par le nombre de sites. La notion de site correspond ici à la notion technique de routeur d’accès. Nombre d’heures d’indisponibilité des applications L’indicateur est calculé sur un panel correspondant à 16 applications reconnues comme sensibles. Le taux est calculé directement à partir des rapports d’exploitation et des incidents bloquants. Il prend en compte le temps d’indisponibilité subi par les utilisateurs. Les valeurs cibles sont donc révisées en conséquence en PAP 2010. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p135-t420 pages=135 -->
-|  |
-| --- |
-| Le début d'année a montré une faible amélioration de l'indicateur, nettement compensée au deuxième trimestre. Au total, s'agissant du réseau général de transport (RGT), avec une durée moyenne d'indisponibilité de 12h51, les résultats approchent l'objectif initial (11h). La baisse, sur une année, est de près de 5 heures pour le RGT et de 15 heures pour les applications : l'année 2009 consacre une réelle amélioration par rapport à 2008. OBJECTIF n° 3 : Rechercher la meilleure adéquation profil/poste |
-| INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de poste |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+Le début d'année a montré une faible amélioration de l'indicateur, nettement compensée au deuxième trimestre. Au total, s'agissant du réseau général de transport (RGT), avec une durée moyenne d'indisponibilité de 12h51, les résultats approchent l'objectif initial (11h). La baisse, sur une année, est de près de 5 heures pour le RGT et de 15 heures pour les applications : l'année 2009 consacre une réelle amélioration par rapport à 2008.
+
+### OBJECTIF n° 3 : Rechercher la meilleure adéquation profil/poste
+
+### INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de poste
 
 <!-- tableau id=p135-t582 pages=135 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 72,03 | 78,57 | 75 | 75 | 78,14 | 80 |

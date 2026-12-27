@@ -248,16 +248,11 @@ INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et cond
 
 ### Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
 
-<!-- tableau id=p016-t251 pages=16 -->
-Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
-
-|  |
-| --- |
-| INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p016-t368 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | NC | NC | 50 | 50 | 67,4 | 55 |
@@ -721,17 +716,13 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture |
-| INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- tableau id=p032-t320 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programmes pluriannuels : part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l'agriculture | % | 78,2 | 89,9 | 82,0 | 90,0 | 89,9 | 85,0 |

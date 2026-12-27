@@ -2812,10 +2812,10 @@ Cependant, ces constats ne doivent pas masquer les améliorations de la situatio
 
 AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT
 
-## INDICATEUR
+## INDICATEUR 1.2 – Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p081-t169 pages=81 -->
-1.2 – Taux de retour à l'emploi de tous les publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,10 +3320,10 @@ En 2021, du fait de l’engagement du gouvernement, 1 000 places d’hébergeme
 
 De même, les femmes victimes de violences pourront avoir accès à la garantie VISALE (garantie locative), pour qu’elles puissent bénéficier d’une caution locative gratuite et trouver un logement plus facilement. En effet, les femmes victimes de violences peuvent avoir de grandes difficultés à accéder à un logement dans le parc privé du fait de l’ab - sence de garant. Action Logement a mis en place la garantie VISALE. C’est une caution gratuite accordée au locataire par Action Logement qui permet de garantir au propriétaire le paiement du loyer et des dégradations locatives. Cette caution rénovée devient accessible aux femmes victimes de violences conjugales afin de favoriser leur accès au loge - ment. D’autres soutiens mis en place par Action Logement peuvent être activés : aide pour l’hébergement d’urgence le temps de trouver une solution pérenne et aide au projet de relogement.
 
-## INDICATEUR mission
+## INDICATEUR mission Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p092-t452 pages=92 -->
-Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision |
 | --- | --- | --- | --- | --- | --- |

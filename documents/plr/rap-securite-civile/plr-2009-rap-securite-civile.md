@@ -609,17 +609,13 @@ ACTION n° 04 : Neutralisation des engins explosifs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts |
-| INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p027-t274 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flottille bombardiers d’eau amphibies | % | 94,8 | 95,4 | 95 | 95 | 87,9 | 95 |
@@ -700,12 +696,7 @@ Les coûts horaires mesurés en 2009 se rapprochent de ceux de 2007, après un p
 
 ### OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
 
-<!-- tableau id=p029-t178 pages=29 -->
-OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
-
-| INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p029-t221 pages=29 -->
 (du point de vue du contribuable)
@@ -2281,17 +2272,13 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p071-t127 pages=71 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt |
-| INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p071-t262 pages=71 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colonnes prévisionnelles | ratio | 0,03 | 0 | 0,15 | 0,15 | 0,06 | 0,15 |
@@ -2392,12 +2379,9 @@ Mode de calcul : Numérateur : nombre d’accidents en service commandé ayant e
 
 - lors de la préparation opérationnelle (formation, exercice, entraînement physique). Dénominateur : nombre total d’interventions. Dans le cadre du PAP 2009, l’indicateur a été modifié afin de ne prendre en compte que les accidents liés à l’intervention.
 
-<!-- tableau id=p073-t291 pages=73 -->
 Commentaire : L’indicateur est calculé en pourmillage alors qu’il est inscrit en pourcentage dans les PAP 2009 et 2010. La correction a été apportée dans le RAP 2009.
 
-| INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs-pompiers |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs-pompiers
 
 <!-- tableau id=p073-t333 pages=73 -->
 (du point de vue du citoyen)

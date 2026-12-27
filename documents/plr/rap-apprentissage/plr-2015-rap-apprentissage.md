@@ -581,17 +581,13 @@ Cette part dynamique s’est élevée à 95,2M€ en 2015 soit une augmentation 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître les effectifs d’apprentis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître les effectifs d’apprentis |
-| INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif d'apprentis au 31 décembre de l'année considérée | Nb | 420 321 | 409 331 | 470 000 | 470 000 | nc | 500 000 |

@@ -466,17 +466,13 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 – Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Évolution des vitesses moyennes
 
 <!-- tableau id=p019-t290 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 79,6 | 78,3 | en baisse | en baisse | Non déterminé | en baisse |
@@ -500,10 +496,10 @@ Depuis le début de l’année 2020, un nouveau prestataire privé applique une 
 
 Deux vagues d’enquêtes par an (de 4 mois chacune) permettent la rédaction d’une note d’analyse à l’année N pour les données de l’année N-1 disponible sur le site internet de l’ONISR alimentant ainsi l’Observatoire des Vitesses.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p019-t641 pages=19 -->
-1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -538,10 +534,10 @@ La valeur de ce sous-indicateur correspond au rapport entre :
 
 Les pays partenaires sont ceux échangeant les données d’immatriculation avec la France au titre des infractions routières. On dénombre 20 pays partenaires en 2020 : la Belgique, la Suisse, le Luxembourg, l’Allemagne, les Pays-Bas, l’Espagne, la Pologne, la Roumanie, l’Italie, l’Autriche, la Hongrie, la Slovaquie, la République tchèque, le Portugal, la Lituanie, la Lettonie, l’Estonie, le Royaume-Uni, l’Irlande et la Suède. Ils étaient au nombre de 3 en 2013 (Belgique, Suisse et Luxembourg), de 5 en 2014 (nouveaux pays : Allemagne et Pays-Bas), de 8 en 2015 (nouveaux pays : Espagne, Pologne et Roumanie), de 10 en 2016 (nouveaux pays : Italie et Autriche) de 13 en 2017 (nouveaux pays : la Hongrie, la Slovaquie et la République tchèque) de 17 en 2018 (nouveaux pays : le Portugal, la Lituanie, la Lettonie et l’Estonie) et de 20 en 2019 (nouveaux pays : Royaume-Uni, Irlande et Suède).
 
-### INDICATEUR
+### INDICATEUR 1.3 – Disponibilité des radars
 
 <!-- tableau id=p020-t471 pages=20 -->
-1.3 – Disponibilité des radars (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +592,10 @@ En revanche, le taux de disponibilité est remonté à 86,20 % en décembre 202
 
 ### 2 – Assurer la gestion des droits à conduire et l'information des titulaires de permis de conduire quant à leur solde de points
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p022-t226 pages=22 -->
-2.1 – Nombre total de lettres de restitution et de retrait de points (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,17 +1440,13 @@ Le taux de recours au télépaiement - hors stationnement payant - atteint 79,8 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p046-t128 pages=46 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'efficacité du procès-verbal électronique au sein des services de l'Etat
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'efficacité du procès-verbal électronique au sein des services de l'Etat |
-| INDICATEUR 1.1 – Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- tableau id=p046-t286 pages=46 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) | % | 98,1 | 94,4 | 96 | 90 | 99,7 | 96 |

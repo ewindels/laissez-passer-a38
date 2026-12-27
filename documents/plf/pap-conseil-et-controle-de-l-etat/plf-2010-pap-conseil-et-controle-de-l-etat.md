@@ -602,9 +602,9 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p028-t316 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t316 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -652,11 +652,7 @@ Le délai moyen constaté pour les affaires ordinaires correspond à la somme de
 
 Les bons résultats enregistrés en matière de délai prévisible moyen de jugement (nombre de dossiers en stock divisé par capacité annuelle de jugement), indicateur qui mêle des affaires dont le jugement est enserré dans des délais particuliers (référés, contentieux des reconduites à la frontière, contentieux des refus de titre de séjour accompagnés d'une obligation de quitter le territoire français...) et des affaires dont le jugement n'est pas limité dans le temps, masquent une situation plus préoccupante. Un délai moyen de jugement bas peut masquer des délais en réalité très élevés dans certaines matières (contentieux fiscal, marchés...). Ainsi, certaines juridictions d'Île-de-France qui doivent répondre à un afflux de requêtes d'étrangers, sont contraintes, de ce fait, de repousser le jugement des affaires "ordinaires" : elles connaissent, dès lors, à la fois des délais moyens de jugement satisfaisants et des délais moyens constatés pour les affaires ordinaires excessifs. Aussi, afin d’améliorer l’information des citoyens et des parlementaires, le Conseil d’État a créé un nouvel indicateur, permettant de mesurer les délais de jugement des affaires « ordinaires », dont la réduction est recherchée. S’agissant des tribunaux administratifs, on constate depuis deux ans une quasi-stabilité du délai moyen de jugement des affaires ordinaires, tandis que le délai prévisible moyen de jugement diminue. L’amélioration de la situation statistique de nombreuses juridictions leur permet en effet de traiter un plus grand nombre d’affaires anciennes, ce qui accroit d’autant le délai moyen constaté pour les affaires ordinaires. Devant le Conseil d’État, le contentieux des élections municipales et cantonales de mars 2008 qui nécessite un traitement rapide ne sera pas sans conséquences sur le jugement des affaires ordinaires qui pourrait se traduire par une légère augmentation du délai qui, toutefois en 2009, ne devrait pas dépasser les 18 mois. Les cibles indiquées pour 2011 sont à la fois ambitieuses et réalistes. Elles prennent en compte les exigences tant de l’instruction contradictoire que d’un examen approfondi de ces affaires.
 
-<!-- tableau id=p029-t572 pages=29 -->
-| INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans |
-| --- |
-| les Cours administratives d’appel et dans les Tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les Cours administratives d’appel et dans les Tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
 <!-- tableau id=p029-t620 pages=29 -->
 (du point de vue de l’usager)
@@ -2002,9 +1998,9 @@ Sources des données : CESE
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
+<!-- tableau id=p066-t701 pages=66 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p066-t701 pages=66 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2732,9 +2728,9 @@ Pour la Cour : Le taux est constitué du rapport entre le nombre d'entités fais
 
 ### INDICATEUR 2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
+<!-- tableau id=p089-t532 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t532 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

@@ -408,17 +408,13 @@ La gestion 2020 sera notamment caractérisée par la validation définitive de l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser le parc immobilier
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser le parc immobilier |
-| INDICATEUR 1.1 Performance énergétique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Performance énergétique
 
 <!-- tableau id=p019-t272 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Performance énergétique | kWh/m² | Sans objet | Non déterminé | Non déterminé |  | Non déterminé | Non déterminé |
@@ -434,10 +430,10 @@ Le périmètre de l’indicateur porte sur les cités administratives, en distin
 
 Compte tenu du changement d'indicateurs intervenu au cours de l'année 2019 pour le PLF 2020, cet indicateur n'a pas été déterminé en 2019.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- tableau id=p019-t534 pages=19 -->
-Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -473,10 +469,10 @@ Assurer la transition énergétique dans le cadre de la PIE
 
 Le programme 348 contribue en totalité aux objectifs du Grand Plan d’Investissement (GPI) sur deux de ses priorités  : accélérer la transition écologique et construire l’État à l'âge numérique, dans son volet « investir aujourd’hui dans l’action publique pour dépenser moins demain ». L’objectif présenté ci-dessous, « Assurer la transition énergétique dans le cadre de la PIE », synthétise les deux grandes ambitions du programme 348 : réduire l’empreinte énergétique des services de l’État et optimiser les locaux occupés.
 
-### INDICATEUR 1.1
+### INDICATEUR 1.1 Économie d’énergie attendue
 
 <!-- tableau id=p020-t396 pages=20 -->
-Économie d’énergie attendue (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,10 +498,10 @@ Sur cette base, l'objectif des économies d'énergie attendues à 139 millions d
 <!-- p. 21 -->
 <!-- entete-page: PLR 2019 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 21 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Optimisation de la surface occupée
 
 <!-- tableau id=p021-t158 pages=21 -->
-Optimisation de la surface occupée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,17 +1056,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p038-t128 pages=38 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-|  |
-| --- |
-| OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique |
-| INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p038-t272 pages=38 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sélectivité des projets | % | Sans objet | 18 | 25 | 60 | 58 | 25 |
@@ -1106,10 +1098,10 @@ En ce qui concerne le délai constaté entre la fin de l'appel à projets et la 
 
 ### S'assurer de l'efficacité des projets financés
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p039-t220 pages=39 -->
-Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,10 +1116,10 @@ Mode de calcul : nombre de projets ayant un impact direct sur la qualité de ser
 
 L'évaluation de l'impact direct se fait sur la base du caractère immédiat et réel du lien entre le projet et le service aux usagers ou la qualité de travail des agents. Exemples : un projet de dématérialisation de formulaire ou de procédure a un impact direct ; un projet de création d'outils innovants comme un lac de données ou un nouveau système d'information n'a pas d'impact direct.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Retour sur investissement attendu des projets financés
 
 <!-- tableau id=p039-t453 pages=39 -->
-Retour sur investissement attendu des projets financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2022 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,17 +1616,13 @@ En 2019, 8,9 M€, dont 7,4 M€ de dépenses de personnel, ont été mobilisés
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p057-t128 pages=57 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines »
 
-|  |
-| --- |
-| OBJECTIF 1 S'assurer d'un fonctionnement efficient du fonds d'accompagnement interministériel « Ressources Humaines » |
-| INDICATEUR 1.1 Efficience du fonds d'accompagnement interministériel « Ressources Humaines » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p057-t284 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d’instruction des projets à compter de l’accusé de réception des dossiers complets par le comité de sélection | jours | Sans objet |  | 60 | 60 | 10,3 | 50 |

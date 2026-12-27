@@ -461,17 +461,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé |
-| INDICATEUR 1.1 Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p023-t287 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus | % | 50,2 | 49,2 | 50 | 50 | 48,2 | 75 |
@@ -565,16 +561,11 @@ Les données relatives à l’exercice 2017 ne seront disponibles qu’en juin 2
 
 ### Prévenir et maîtriser les risques sanitaires
 
-<!-- tableau id=p025-t292 pages=25 -->
-Prévenir et maîtriser les risques sanitaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p025-t386 pages=25 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité pour les paramètres biologiques | % | 12,5 | 12,4 | 14.25 | 14.25 | 12,2 | 14 |
@@ -3253,17 +3244,13 @@ En ce qui concerne le FIVA, la demande totale enregistre en 2017 un fléchisseme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t127 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles |
-| INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p094-t320 pages=94 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 39 | 25 | 25 | 25 | 25 | 25 |
@@ -3307,16 +3294,11 @@ Sous-indicateur «    Pourcentage des dossiers contrôlés par entretien et ayan
 
 ### Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-<!-- tableau id=p095-t521 pages=95 -->
-Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p095-t602 pages=95 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois | % | 76 | 80 | 85 | 80 | 79 | 90 |

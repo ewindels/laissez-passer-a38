@@ -352,9 +352,9 @@ L’AFT a toujours couvert ses adjudications. Les prévisions et cible sont donc
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p017-t552 pages=17 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p017-t552 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2431,9 +2431,9 @@ Ainsi, au titre des prêts sur fonds d’épargne (indicateur 1.1) :
 
 ### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
+<!-- tableau id=p076-t626 pages=76 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p076-t626 pages=76 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

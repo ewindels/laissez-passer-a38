@@ -325,9 +325,9 @@ L’indicateur retenu permet de mesurer l’effet des exonérations de cotisatio
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p018-t404 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t404 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -357,9 +357,9 @@ L’insertion professionnelle des jeunes représente un enjeu essentiel des poli
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p019-t622 pages=19 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p019-t622 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1664,9 +1664,9 @@ La politique conduite par le ministère des outre-mer au travers de l’action n
 
 ### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
+<!-- tableau id=p058-t694 pages=58 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p058-t694 pages=58 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

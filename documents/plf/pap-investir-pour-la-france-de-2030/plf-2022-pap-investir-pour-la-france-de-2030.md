@@ -511,10 +511,10 @@ L'indicateur relatif à l'objectif 1 "Développer l'innovation pédagogique" pr�
 
 ### 1 – Développer l'innovation pédagogique
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part de la population étudiante et enseignante impliquée dans des projets financés par le PIA
 
 <!-- tableau id=p020-t413 pages=20 -->
-1.1 – Part de la population étudiante et enseignante impliquée dans des projets financés par le PIA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,10 +547,10 @@ A titre liminaire, il n'est pas proposé de fixer une cible en 2023 pour cet ind
 
 ### 2 – Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
-### INDICATEUR
+### INDICATEUR 2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p021-t262 pages=21 -->
-2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,10 +568,10 @@ Le premier indicateur correspond au classement moyen des 10 meilleurs établisse
 
 Le second indicateur pour l’année n donne la part des diplômes de licence, de master et de doctorat attribués l’année n-2 par un établissement français d’enseignement supérieur figurant dans les 200 premiers du classement mondial de l’université de Leiden cette année n-2. Ce classement repose sur le nombre de publications parmi les 10 % les plus citées au monde. Pour l’année de classement n, sont pris en compte les classements publiés l’année n et basés sur les publications des années n-5 à n-2 et sur les citations comptées jusqu’à la fin de l’année n-1 (à l’exception du premier classement 2012 qui repose sur les publications des années 2005 à 2009 et sur les citations comptées jusqu’à la fin 2010). Le nombre d’étudiants diplômés correspond au chiffre de l’année universitaire n-3/n-2 par l’une des 200 premières universités ou écoles françaises identifiées dans le classement de l’année n.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p021-t652 pages=21 -->
-2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,10 +603,10 @@ L’indicateur 2.2. connaît une légère régression qui trouve son explication
 
 ### 3 – Ouvrir les établissements à de nouveaux modes de gestion
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p022-t610 pages=22 -->
-3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,10 +1235,10 @@ Deux évolutions dans la maquette sont à signaler pour faire suite aux recomman
 
 ### 1 – Faciliter l'appropriation de l'innovation
 
-### INDICATEUR
+### INDICATEUR 1.1 – Evolution du nombre d'essais cliniques réalisés par les écosystèmes de santé soutenus par le PIA
 
 <!-- tableau id=p044-t429 pages=44 -->
-1.1 – Evolution du nombre d'essais cliniques réalisés par les écosystèmes de santé soutenus par le PIA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,10 +1264,10 @@ A titre d'illustration, pour les IHU A et B ainsi que les projets en cours des R
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 45 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et à accompagner les start-ups
 
 <!-- tableau id=p045-t175 pages=45 -->
-1.2 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et à accompagner les start-ups (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,10 +1310,10 @@ A compter de 2021, puis en 2022, les financements prévus dans le PIA 3 (200  M
 
 (+ 168 M€). Cet objectif pourra donc substantiellement évoluer après analyse complète des dossiers présentés par les SATT dans le cadre du volet "Accélération".
 
-### INDICATEUR
+### INDICATEUR 1.3 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble
 
 <!-- tableau id=p046-t213 pages=46 -->
-1.3 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1334,10 +1334,10 @@ Lors de l'appel à candidatures au titre de l'action "Territoires d'innovation d
 
 ### 2 – Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p046-t578 pages=46 -->
-2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1904,17 +1904,13 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p066-t128 pages=66 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Accélérer la croissance des PME et des ETI
 
-|  |
-| --- |
-| OBJECTIF 1 – Accélérer la croissance des PME et des ETI |
-| INDICATEUR 1.1 – Qualité du soutien à l'innovation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p066-t288 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises soutenues par le PIA dans le programme French Tech 120 | % | Non déterminé | Non déterminé | 50 | 47 | 50 | 55 |
@@ -1936,10 +1932,10 @@ Le programme French Tech 120 est un dispositif d’accompagnement renforcé de l
 
 En 2020, 55 projets avaient été financés pour un montant total de 147 M€ et représentant 28 entreprises du FT 120. En 2021, le PIA finance 101 projets, pour une aide totale octroyée cumulée de 412 M€ et représentant 56 entreprises du FT 120.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p066-t666 pages=66 -->
-1.2 – Investissements en capital innovation en proportion du PIB (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,10 +1963,10 @@ Concernant le PIB en valeur, il s'élève à 1 212 Md€ au T2 2021. Les prévi
 
 ### 2 – Soutenir la modernisation des entreprises françaises
 
-### INDICATEUR
+### INDICATEUR 2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p067-t455 pages=67 -->
-2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2594,10 +2590,10 @@ La maquette du volet dirigé a vocation à être complétée et modifiée dans l
 
 ### 1 – Augmenter la compétitivité de notre économie
 
-### INDICATEUR
+### INDICATEUR 1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4
 
 <!-- tableau id=p086-t377 pages=86 -->
-1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2618,10 +2614,10 @@ Cet indicateur sera modifié et affiné dans le cadre du PLF 2023 afin de pouvoi
 
 ### 2 – Capacité à fédérer les acteurs de l’innovation
 
-### INDICATEUR
+### INDICATEUR 2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- tableau id=p086-t744 pages=86 -->
-2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3123,10 +3119,10 @@ La maquette du volet structurel a vocation à être complétée et modifiée dan
 
 ### 1 – Accompagner les entreprises innovantes
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de start-ups accompagnées par le PIA 4
 
 <!-- tableau id=p104-t365 pages=104 -->
-1.1 – Nombre de start-ups accompagnées par le PIA 4 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3141,10 +3137,10 @@ Source : SISE du SGPI (base de données de tous les projets financés par le PIA
 
 Cet indicateur sera modifié et affiné dans le cadre du PLF 2023, notamment au regard des premières données d'exécution des appels à projets lancés au printemps 2021 dans le cadre du volet relatif aux aides nationales à l'innovation. A ce stade, aucune cible pertinente n'a pu être estimée.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables
 
 <!-- tableau id=p104-t642 pages=104 -->
-1.2 – Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

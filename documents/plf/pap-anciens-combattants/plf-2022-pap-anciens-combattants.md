@@ -425,10 +425,10 @@ L’objectif qui consiste à sensibiliser chaque classe d’âge par une journé
 
 - le « taux d’intérêt pour les métiers de la défense », visant à mesurer l’attractivité des armées.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux de satisfaction du jeune au regard de la JDC
 
 <!-- tableau id=p018-t513 pages=18 -->
-1.1 – Taux de satisfaction du jeune au regard de la JDC (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,10 +467,10 @@ Le taux est calculé en retenant au numérateur, les réponses « d’accord �
 
 Les prévisions et les cibles 2022 et 2023 pour ces indicateurs sont respectivement de 85 % et 90 %, soit un point de plus que la prévision 2021. La mise en œuvre de la JDC modernisée prévue début 2022 devrait en effet avoir un impact positif sur le niveau de satisfaction du jeune.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût moyen par participant
 
 <!-- tableau id=p019-t302 pages=19 -->
-1.2 – Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,10 +512,10 @@ Le volume de cette augmentation sera néanmoins contenu, notamment grâce à une
 <!-- p. 20 -->
 <!-- entete-page: 20 Reconnaissance et réparation en faveur du monde combattant mémoire et liens avec la Nation Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Intérêt des jeunes pour les métiers de la défense
 
 <!-- tableau id=p020-t158 pages=20 -->
-1.3 – Intérêt des jeunes pour les métiers de la défense (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,10 +567,10 @@ Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2022 Reconnaissance et réparation en faveur du monde combattant mémoire et OBJECTIFS ET INDICATEURS DE PERFORMANCE liens avec la Nation Programme n° 169 21 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p021-t177 pages=21 -->
-2.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +610,10 @@ L’objectif porté par le service militaire volontaire (SMV), service à compé
 <!-- p. 22 -->
 <!-- entete-page: 22 Reconnaissance et réparation en faveur du monde combattant mémoire et liens avec la Nation Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p022-t177 pages=22 -->
-3.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,10 +650,10 @@ La cible du taux d’insertion 2022 et 2023 reste fixée à 70 %. Le SMV accuei
 
 Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la caisse nationale militaire de sécurité sociale (CNMSS).
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p022-t732 pages=22 -->
-4.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,10 +693,10 @@ Par ailleurs, l'efficacité de traitement de ces dossiers pourrait encore s'amé
 
 L’objectif de performance de l’Office national des anciens combattants et victimes de guerre (ONAC-VG) aide à améliorer la qualité du service rendu aux bénéficiaires. Il s’agit de mesurer d’une part, la productivité des agents pour l’instruction des demandes de cartes et titres et d’autre part la réactivité du service dans l’instruction des dossiers à travers le délai d’attribution des cartes.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p023-t594 pages=23 -->
-5.1 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +725,10 @@ Sources des données : services départementaux, d’outre-mer et d’Afrique d
 
 La prévision 2021 a été modifiée compte tenu de la réactualisation du nombre de cartes et titres traités. Initialement estimé à 32 000, ce nombre a été ramené à 30 000. Pour l’année 2022, la cible de dossiers traités par agent a été estimée à 4 285. Cette amélioration résulte du transfert au département reconnaissance et réparation (DRR) de la totalité de l’activité cartes et titres dans le cadre de la centralisation de cette activité. Par ailleurs, les ETP consacrés à cette mission au sein du DRR en 2022 seront réduits. L’accroissement de la capacité d’action, à volume égal de dossiers et à nombre d’agents réduit, est rendu possible par le renforcement de la professionnalisation, la refonte en profondeur de l’application métier Kapta et la mise en place du service de demande dématérialisée de la carte du combattant, régulé par un module externe de pré-instruction des demandes, qui sera intégré au nouvel outil de gestion de la relation client prévu dans le COP.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Délai moyen de traitement des dossiers
 
 <!-- tableau id=p024-t320 pages=24 -->
-5.2 – Délai moyen de traitement des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2625,10 +2625,10 @@ En vue d’apprécier la réactivité de l’État dans le paiement des dossiers
 
 Calculé entre la date d’émission de la recommandation favorable par la commission et la date de règlement au bénéficiaire final, le délai moyen de paiement des recommandations est de 4,5 mois pour les résidents français et de 5,5 mois pour les non-résidents.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p071-t548 pages=71 -->
-1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1097,9 +1097,9 @@ La DILA a retenu depuis 2010 de présenter trois indicateurs interministériels 
 
 ### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p044-t339 pages=44 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p044-t339 pages=44 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1121,9 +1121,9 @@ Le département de l’informatique et des télécommunications a été conduit 
 
 ### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p044-t624 pages=44 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p044-t624 pages=44 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1150,9 +1150,9 @@ Après le rapprochement des services RH (DJO et DF) opéré fin 2009, une nouvel
 
 ### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
+<!-- tableau id=p045-t313 pages=45 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p045-t313 pages=45 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1179,9 +1179,9 @@ Cet objectif a été fixé par le secrétaire général du gouvernement en novem
 
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
+<!-- tableau id=p046-t157 pages=46 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p046-t157 pages=46 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

@@ -558,9 +558,9 @@ Perspectives : d’une part, contribuer à la relance des négociations commerci
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p023-t157 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t157 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1065,9 +1065,9 @@ L’objectif 4 présente dorénavant cinq indicateurs chiffrés, dont un nouveau
 
 ### INDICATEUR 4.1 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p037-t257 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t257 pages=37 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1087,9 +1087,9 @@ Explication des valeurs cibles : Le MAE poursuit sa politique de recrutement de 
 
 ### INDICATEUR 4.2 : Efficience de la fonction support
 
+<!-- tableau id=p037-t487 pages=37 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p037-t487 pages=37 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1125,9 +1125,9 @@ Sous-indicateur 4.2.1 Les moindres performances en prévision actualisée 2012 e
 
 ### INDICATEUR 4.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p038-t396 pages=38 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p038-t396 pages=38 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1215,9 +1215,9 @@ La réalisation des projets immobiliers que conduit le ministère à l’étrang
 
 ### INDICATEUR 4.5 : Efficience de la fonction achat
 
+<!-- tableau id=p040-t629 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t629 pages=40 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -3172,10 +3172,7 @@ Développer l’influence de la France à l’étranger est une composante essen
 
 - nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français.
 
-<!-- tableau id=p091-t544 pages=91 -->
-| INDICATEUR 1.1 : Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques
 
 <!-- tableau id=p091-t585 pages=91 -->
 (du point de vue de l’usager)
@@ -3259,9 +3256,9 @@ Compte tenu des réalisations en 2011, les prévisions 2012 et 2013 ont été ac
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p093-t463 pages=93 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p093-t463 pages=93 -->
 indicateur de la mission
 
 | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |

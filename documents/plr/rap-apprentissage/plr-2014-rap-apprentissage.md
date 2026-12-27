@@ -657,17 +657,13 @@ Le programme assure par ailleurs le financement de plusieurs CFA nationaux.
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître les effectifs d’apprentis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître les effectifs d’apprentis |
-| INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif d'apprentis au 31 décembre de l'année considérée | Nb | 441 000 | 420 321 | 460 000 | 440 000 | nd | 470 000 |
@@ -1077,17 +1073,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accélérer la création d’emplois en alternance (contrats de professionnalisation et contrats d’apprentissage) dans les entreprises de 250 salariés et plus
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accélérer la création d’emplois en alternance (contrats de professionnalisation et contrats d’apprentissage) dans les entreprises de 250 salariés et plus |
-| INDICATEUR 1.1 Taux moyen d’alternants dans les entreprises de 250 salariés et plus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux moyen d’alternants dans les entreprises de 250 salariés et plus
 
 <!-- tableau id=p039-t320 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux moyen d’alternants dans les entreprises de 250 salariés et plus | % | 2 | 2 | 4 | SO | 2 | 5 |
@@ -1105,16 +1097,11 @@ Indicateur supprimé au PLF 2015 Source des données : les données sont issues 
 
 ### OBJECTIF N° 2 Diminuer le nombre d’entreprises assujetties à la CSA et favoriser les créations d’emplois en alternance dans l’ensemble des entreprises
 
-<!-- tableau id=p039-t580 pages=39 -->
-OBJECTIF N° 2 Diminuer le nombre d’entreprises assujetties à la CSA et favoriser les créations d’emplois en alternance dans l’ensemble des entreprises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- tableau id=p039-t660 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants | % | 12 | 8 | 20 | SO | 9 | 45 |

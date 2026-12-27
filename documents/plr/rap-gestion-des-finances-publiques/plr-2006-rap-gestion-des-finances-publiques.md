@@ -734,14 +734,9 @@ ACTION n° 09 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Favoriser l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers (civisme fiscal) (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers (civisme fiscal) (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Part d’usagers professionnels s’acquittant de leurs impôts dans le délai légal. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Part d’usagers professionnels s’acquittant de leurs impôts dans le délai légal.
 
 <!-- tableau id=p027-t274 pages=27 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2876,14 +2871,9 @@ ACTION n° 05 : Prestations d’appui et support
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p092-t127 pages=92 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration (du point de vue du citoyen et de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration (du point de vue du citoyen et de l’usager) |
-| INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
 
 <!-- tableau id=p092-t274 pages=92 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

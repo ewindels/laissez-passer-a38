@@ -434,9 +434,9 @@ LR), par le développement du nombre de produits et de la quantité produite sou
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p018-t576 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t576 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -558,9 +558,9 @@ Cet objectif correspond à la mise en œuvre de la politique en faveur des terri
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p022-t288 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t288 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -3989,9 +3989,9 @@ L'analyse de risques et ses contrôles ciblés, d’une part, et le durcissement
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto)
 
+<!-- tableau id=p118-t490 pages=118 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p118-t490 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5642,9 +5642,9 @@ L'action ressources humaines du MAAF se développera en 2014 et 2015 autour de t
 
 ### INDICATEUR 2.1 : Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p165-t418 pages=165 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p165-t418 pages=165 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5674,9 +5674,9 @@ Le ministère pilote de manière transversale plusieurs opérations et grands pr
 
 ### INDICATEUR 3.1 : Efficience de la fonction immobilière
 
+<!-- tableau id=p166-t542 pages=166 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p166-t542 pages=166 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5708,9 +5708,9 @@ L’abandon du projet Picpus (construction d’un deuxième pôle parisien dans 
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p167-t256 pages=167 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p167-t256 pages=167 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5737,9 +5737,9 @@ La révision à la baisse de la prévision pour 2013 se justifie par le fait que
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p167-t608 pages=167 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p167-t608 pages=167 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5813,9 +5813,9 @@ Pour l’ensemble de ces opérations, des actions de sécurisation de la conduit
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p169-t365 pages=169 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p169-t365 pages=169 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5837,9 +5837,9 @@ Le taux d'emploi légal continue à progresser. La politique menée par le MAAF 
 
 ### INDICATEUR 3.6 : Délais de publication des textes d’application des lois
 
+<!-- tableau id=p169-t658 pages=169 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p169-t658 pages=169 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

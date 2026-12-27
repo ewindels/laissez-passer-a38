@@ -1038,9 +1038,9 @@ La cible, inscrite dans la loi d’orientation et de programme pour l’avenir d
 
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p046-t157 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t157 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -1060,9 +1060,9 @@ Il s’agit d’un indicateur « synthétique » dont la valeur  est obtenue en 
 
 #### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés (L/M/D) trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p046-t590 pages=46 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p046-t590 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2010 Cible |
@@ -1726,9 +1726,9 @@ La qualité de la science française se manifeste par sa capacité à produire d
 
 #### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p063-t464 pages=63 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p063-t464 pages=63 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2009,9 +2009,9 @@ La construction de l’espace européen de la recherche décidée par les Chefs 
 
 #### INDICATEUR 9.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p070-t169 pages=70 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p070-t169 pages=70 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -8532,10 +8532,7 @@ Le calcul s’effectue sur la France entière, incluant les collectivités d’o
 <!-- p. 215 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 215 -->
 
-<!-- tableau id=p215-t134 pages=215 -->
-| INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p215-t170 pages=215 -->
 (du point de vue du citoyen)
@@ -8614,10 +8611,7 @@ Sont retenus pour les dépenses : la masse salariale des personnels ouvriers et 
 
 L’objectif est d’assurer un meilleur suivi sanitaire de la population étudiante, de garantir l’accès aux soins pour tous les étudiants en renforçant le partenariat avec les mutuelles étudiantes, les différents acteurs de la santé et les associations étudiantes et de répondre aux urgences médicales. L’accroissement démographique de la population étudiante et sa diversification sociale ont fait émerger des difficultés sociales, financières, matérielles mais aussi psychologiques et sanitaires plus prégnantes qu’autrefois. Aussi, pour mieux prendre en compte l’évolution des missions des services de médecine préventive et de promotion de la santé, un décret statutaire relatif à l’organisation et aux missions de ces services a été publié en 2008. Il permet une réelle adaptation aux besoins actuels des étudiants, notamment en termes d’accès aux soins avec la reconnaissance pour les services du droit à devenir centre de santé. Les programmes prioritaires de prévention et d’éducation à la santé (dans les domaines du tabagisme, de l’alcoolisme, des dépendances ou de la toxicomanie, de la nutrition, de la contraception) mis en place dans les établissements aident les étudiants à devenir des acteurs à part entière de leur santé.
 
-<!-- tableau id=p217-t593 pages=217 -->
-| INDICATEUR 3.1 : Pourcentage des étudiants du cursus licence ayant bénéficié d’une visite médicale au cours de l’année |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Pourcentage des étudiants du cursus licence ayant bénéficié d’une visite médicale au cours de l’année
 
 <!-- tableau id=p217-t630 pages=217 -->
 (du point de vue du citoyen)
@@ -9979,9 +9973,9 @@ La présence de la science française au meilleur niveau international se manife
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p268-t632 pages=268 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p268-t632 pages=268 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -10195,9 +10189,9 @@ En parallèle, une évaluation à mi-parcours du 7ème PCRD est attendue pour l�
 
 #### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p275-t402 pages=275 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p275-t402 pages=275 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -13417,9 +13411,9 @@ La recherche à dominante finalisée résulte d’une démarche intégrative d�
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p375-t681 pages=375-376 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p375-t681 pages=375-376 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -13540,9 +13534,9 @@ La construction de l’offre de recherche du programme ne se conçoit pas sans l
 
 #### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p380-t469 pages=380 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p380-t469 pages=380 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -15207,9 +15201,9 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p434-t349 pages=434 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p434-t349 pages=434 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -16647,9 +16641,9 @@ Choix de l’objectif : L’évaluation de la reconnaissance aux niveaux europé
 
 #### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p485-t402 pages=485 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p485-t402 pages=485 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -16682,10 +16676,7 @@ Cet indicateur est harmonisé avec les autres programmes de la mission « recher
 
 Les établissements de recherche suivants sont pris en compte dans cet indicateur : CSTB, INRETS, LCPC, INERIS, IRSN, IFP Énergies nouvelles. La valeur donnée durant l’année n est la valeur moyenne du nombre de citations recueillies au cours des années n-2 et n-3 par articles publiés l’année n-3 (le nombre de citations recueillies par articles publiés en 2007 est donc disponible en 2010). La réalisation 2009 correspond aux articles publiés en 2007 ; les réalisations 2008 et 2007, aux articles publiés en 2006 et 2005. Les réalisations 2008 et 2009 seront communiquées dans le RAP 2011. Mode de calcul : part des citations à deux ans des articles produits par les instituts de recherche dans les citations mondiales dans les domaines concernés (%) divisée par la part des publications de ces instituts dans les publications mondiales dans les domaines concernés (%), pour l’ensemble des disciplines relevant de leurs activités. La valeur donnée durant l’année n est la valeur moyenne du nombre de citations recueillies au cours des années n-2 et n-3 par articles publiés l’année n-3. Source des données : Institute for Scientific Information, indicateur OST. Limite et biais connus : La base est une sélection qualitative des publications des opérateurs et non le reflet de la totalité de leur production scientifique : elle ne prend pas en compte les sciences humaines et sociales, les publications de rang B, les communications… Certains opérateurs peuvent avoir des laboratoires implantés à l’étranger dont la production scientifique n’est pas prise en compte. Commentaires : Les évolutions de l’indicateur sont lentes. C’est son évolution sur le long terme, notamment en comparaison avec les résultats d’acteurs comparables, qui constitue le signal le plus important.
 
-<!-- tableau id=p486-t288 pages=486 -->
-| INDICATEUR 1.3 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p486-t325 pages=486 -->
 (du point de vue du contribuable)
@@ -16912,10 +16903,7 @@ Choix de l’objectif : Cet objectif est rattaché à l’action « Recherche et
 <!-- p. 492 -->
 <!-- entete-page: 492 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
-<!-- tableau id=p492-t174 pages=492 -->
-| INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile
 
 <!-- tableau id=p492-t210 pages=492 -->
 (du point de vue du contribuable)
@@ -18612,10 +18600,7 @@ L’évolution de l’emploi a été calculée sur les entreprises pérennes ent
 
 L’activité de recherche des écoles est largement orientée vers les préoccupations des entreprises, auxquelles elles entendent répondre par une démarche scientifique de haut niveau, se traduisant notamment par la production de résultats scientifiques donnant lieu à des publications de premier rang international. Les financements des entreprises s’ajoutent à ceux apportés par l’Etat, qui assurent la base essentielle du budget des écoles, ainsi qu'aux apports des collectivités et aux financements publics nationaux et européens sur projets. Les activités de recherche et de transfert de technologies sont développées dans les laboratoires des établissements qui ont  noué des liens étroits avec les entreprises. Cette recherche technologique, mobilisée au profit du développement industriel, vise à allier la production de connaissances académiques et leur valorisation industrielle. L’évaluation des partenariats et des retombées industrielles fournit une mesure pertinente des actions engagées et permet d’apprécier les contributions effectuées à ce titre à la croissance et à la compétitivité technologique. Cet objectif est associé à l’action « Organismes de formation supérieure et de recherche ». Les indicateurs associés à cet objectif concernent les écoles des mines (Ecoles des Mines de Paris, Saint-Etienne, Albi-Carmaux, Alès, Douai et Nantes, ainsi que l’association Armines), l’Institut Télécom (Télécom ParisTech, Télécom Bretagne, Télécom SudParis et Télécom Ecole de management et ses filiales Institut Eurecom et Télécom Lille1) ainsi que Supélec.
 
-<!-- tableau id=p556-t513 pages=556 -->
-| INDICATEUR 2.1 : Part des ressources relatives à la recherche apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Part des ressources relatives à la recherche apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p556-t550 pages=556 -->
 (du point de vue du contribuable)
@@ -18739,9 +18724,9 @@ Nouvel indicateur, remplaçant l’évolution de la productivité des formations
 
 #### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p560-t358 pages=560 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p560-t358 pages=560 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -22163,9 +22148,9 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 
 #### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p674-t413 pages=674 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p674-t413 pages=674 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

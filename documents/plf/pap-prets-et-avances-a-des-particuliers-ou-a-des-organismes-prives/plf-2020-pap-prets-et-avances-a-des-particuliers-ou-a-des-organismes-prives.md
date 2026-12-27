@@ -529,10 +529,10 @@ Les prêts pour le développement économique et social octroyés par le Comité
 
 S’agissant des modalités de construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d’attribution d’un prêt du Fonds pour le développement économique et social implique une analyse du plan de restructuration de l’entreprise et de son plan d’affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices qui suivent le lancement de la restructuration. Le taux de remboursement des prêts du Fonds pour le développement économique et social accordés en n-3 permet aussi d’apprécier la pertinence des analyses des comités.
 
-### INDICATEUR
+### INDICATEUR Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p023-t473 pages=23 -->
-Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +558,10 @@ L’objectif pour 2020 et les années à venir demeure un effet de levier d’un
 <!-- p. 24 -->
 <!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p024-t184 pages=24 -->
-Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -3571,9 +3571,9 @@ Les contrats opérationnels de référence peuvent ainsi être répartis par mil
 
 ##### INDICATEUR 5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p099-t577 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t577 pages=99 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2010 Réalisation › 98,6/100/95 › 53/79/32 › 69/77/60/57 | 2011 Réalisation › 98,5/100/82,6 › 67/100/33/50 › 81/53/69/80 | 2012 Prévision PAP 2012 › 98,5/100/82,5 › 70/66/64/50 › 65/65/65/60 | 2012 Prévision actualisée › 98,5/100/80 › 66/68/25/45 › 60/49/68/59 | 2013 Prévision › 98,5/100/80 › 25/65/50/50 › 60/45/65/65 | 2015 Cible › 100/100/100 › 100/100/100/ 100 |
@@ -9145,9 +9145,9 @@ L'objectif de la politique immobilière du ministère consiste à mettre à la d
 
 ##### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p238-t157 pages=238 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p238-t157 pages=238 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9343,9 +9343,9 @@ Sources des données : le nombre de reclassés ainsi que les coûts de la reconv
 
 ##### INDICATEUR 5.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p244-t169 pages=244 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p244-t169 pages=244 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9436,9 +9436,9 @@ L’effectif des gérés correspond à l’effectif moyen réalisé de l’anné
 
 ##### INDICATEUR 7.2 : Efficience immobilière
 
+<!-- tableau id=p247-t187 pages=247 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p247-t187 pages=247 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9454,9 +9454,9 @@ Commentaires techniques : Indicateur PLF 2012 complété au PLF 2013 Périmètre
 
 ##### INDICATEUR 7.3 : Efficience de la fonction achat
 
+<!-- tableau id=p247-t459 pages=247 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p247-t459 pages=247 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -14414,9 +14414,9 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 
 ##### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p378-t379 pages=378 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p378-t379 pages=378 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -14450,10 +14450,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : l’indicateur compare le ratio des engagements réalisés au profit des opérations autres que principales sur les engagements totaux réalisés, d’une part, au ratio des engagements prévus dans les JPE au profit des opérations autres que principales sur les engagements totaux prévus dans les JPE, d’autre part. La prévision et la cible reflètent l’importance accordée par le programme aux opérations autres que principales qui constituent les éléments nécessaires au maintien de la cohérence des équipements des forces. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA.
 
-<!-- tableau id=p379-t353 pages=379 -->
-| INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales
 
 <!-- tableau id=p379-t389 pages=379 -->
 (du point de vue du citoyen)
@@ -14530,9 +14527,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p381-t579 pages=381 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p381-t579 pages=381 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

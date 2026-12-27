@@ -4008,9 +4008,9 @@ Il est piloté par la Direction des ressources humaines du Secrétariat généra
 
 #### 1.1 – Ratio d'efficience de la gestion des ressources humaines
 
+<!-- tableau id=p124-t719 pages=124 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p124-t719 pages=124 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4044,9 +4044,9 @@ Compte tenu des transferts précités intervenus au 1er janvier 2021 (création 
 
 #### 1.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p125-t448 pages=125 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p125-t448 pages=125 -->
 * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4124,9 +4124,9 @@ Les projets dont il est rendu compte dans le cadre de cet indicateur de suivi co
 
 #### 2.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p127-t516 pages=127 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p127-t516 pages=127 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4183,9 +4183,9 @@ La cible du ratio SUN/poste de travail (PDT) pour les ARS est maintenue à 13,4�
 
 #### 2.2 – Efficience de la fonction achat
 
+<!-- tableau id=p128-t703 pages=128 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p128-t703 pages=128 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

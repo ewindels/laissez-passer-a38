@@ -787,10 +787,7 @@ S’inscrivant dans le double contexte de la mise en œuvre du Livre blanc sur l
 <!-- p. 35 -->
 <!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 35 -->
 
-<!-- tableau id=p035-t124 pages=35 -->
-| INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés) |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés)
 
 <!-- tableau id=p035-t160 pages=35 -->
 (du point de vue du citoyen)
@@ -4141,9 +4138,9 @@ Les principaux leviers d'action dans ce domaine sont l'anticipation de l'engagem
 
 ###### INDICATEUR 2.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p128-t219 pages=128 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p128-t219 pages=128 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2008 Réalisation › 98,4/100/100 › 0/78/76 › 67,68/34,52/5 0/60 | 2009 Réalisation › 98/100/100 › 17/70/41 › 71/40/73/81 | 2010 Prévision PAP 2010 › 100/100/100 › 40/100/100 › 54/38/85/90 | 2010 Prévision actualisée › 100/100/100 › 75/75/55/50 › 69/75/67/54 | 2011 Prévision › 100/100/95 › 75/75/52/50 › 65/75/67/54 | 2013 Cible › 100/100/90 › 75/75/50/50 › 65/65/67/54 |
@@ -9336,9 +9333,9 @@ L’objectif de la politique immobilière du ministère consiste à mettre à la
 
 ###### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p264-t658 pages=264 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p264-t658 pages=264 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -14903,9 +14900,9 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 
 ###### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p422-t366 pages=422 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p422-t366 pages=422 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -14953,10 +14950,7 @@ Précisions méthodologiques
 
 Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées depuis le premier janvier des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux identifiés dans les tableaux des fiches JPE.
 
-<!-- tableau id=p423-t532 pages=423 -->
-| INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p423-t568 pages=423 -->
 (du point de vue du citoyen)
@@ -15011,9 +15005,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ###### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p425-t169 pages=425 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p425-t169 pages=425 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

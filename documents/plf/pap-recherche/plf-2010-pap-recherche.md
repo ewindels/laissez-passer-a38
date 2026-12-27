@@ -1064,9 +1064,9 @@ La cible, inscrite dans la loi d’orientation et de programme pour l’avenir d
 
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p046-t183 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t183 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -1080,9 +1080,9 @@ C’est un indicateur conjoncturel qui mesure le taux d’accès d’une populat
 
 #### INDICATEUR 1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p046-t432 pages=46 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p046-t432 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
@@ -1596,10 +1596,7 @@ L’atteinte de cet objectif implique un changement de culture de la part des é
 
 - une meilleure connaissance par les établissements de leur patrimoine immobilier sur les aspects quantitatifs (nombre d’implantations et surfaces bâties et non bâties) et qualitatifs (état du bâti et situation des bâtiments au regard des règlementations de sécurité). Ce changement de culture est particulièrement nécessaire dans le cadre du passage aux responsabilités et compétences élargies (RCE) induit par la loi LRU. En prévision de ce passage aux RCE, des audits préalables au transfert de compétences sont réalisés systématiquement par l’Inspection générale de l'administration, de l'éducation et de la recherche (IGAENR) sur la base d’un cahier des charges réalisé conjointement avec l’IGF. Cet audit analyse la gestion des ressources humaines, la gestion financière, le pilotage de l’établissement et des systèmes d’information, la politique et la gestion immobilière. Les recommandations de l’audit indiquent les pré-requis à mettre en œuvre par les établissements pour réussir le transfert de compétences et les actions à engager pour tirer le meilleur profit des marges de manœuvre qui leur sont offertes. Un plan d’actions est demandé à chaque établissement, dans lequel il expose le calendrier de mise en œuvre des préconisations. Un avenant au contrat quadriennal fixe les principaux engagements d’amélioration de la gestion pris par l’établissement consécutivement au passage aux compétences élargies.
 
-<!-- tableau id=p063-t611 pages=63 -->
-| INDICATEUR 12.1 : Part des ressources propres liées à des prestations de services sur les recettes totales des établissements |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 12.1 : Part des ressources propres liées à des prestations de services sur les recettes totales des établissements
 
 <!-- tableau id=p063-t648 pages=63 -->
 (du point de vue du contribuable)
@@ -6904,10 +6901,7 @@ Le calcul s’effectue sur la France entière, incluant les collectivités d’o
 
 Les mesures prises doivent jouer un rôle non négligeable pour favoriser l’égalité d’accès des différentes classes sociales à chaque niveau des formations de l’enseignement supérieur. Les résultats obtenus pour 2008, en baisse concernant le niveau M et en très légère augmentation s’agissant des autres niveaux, appellent à la prudence et conduisent à une diminution de la prévision 2009 pour le niveau L. Un certain délai sera sans doute nécessaire avant de percevoir les effets attendus des réformes engagées. L’intégration des IUFM dans les universités fait évoluer favorablement l’indicateur relatif au niveau M, conduisant son actualisation pour 2009. Les effets de la politique volontariste menée par le Gouvernement pour aider les jeunes issus des milieux défavorisés et des classes moyennes à revenus modestes doivent pourtant faire évoluer ces indicateurs à la hausse. La réforme des bourses sur critères sociaux avec la création d’un 6ème échelon, le décontingentement des aides au mérite pour les bacheliers mention très bien, le rehaussement des plafonds de ressources de 1,2% pour le calcul des droits à bourse sont autant de facteurs d’incitation à la poursuite d’études supérieures pour des jeunes qui pourraient y renoncer pour des raisons financières. Le plan licence, l’orientation active, les cordées de la réussite, l’accompagnement plus personnalisé des étudiants au moyen notamment du tutorat jouent également un rôle prépondérant : ces dispositifs contribuent à la démocratisation de l’accès à l’enseignement supérieur mais aussi à la réduction des taux d’abandon et d’échec qui sont plus nombreux chez les jeunes issus de milieu défavorisé.
 
-<!-- tableau id=p183-t254 pages=183 -->
-| INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p183-t290 pages=183 -->
 (du point de vue du citoyen)
@@ -8514,10 +8508,7 @@ Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalis�
 
 Source des données : comptes financiers et budgets des opérateurs. Observations méthodologiques : La variation de l’indicateur peut résulter non seulement de la variation de la recette de propriété intellectuelle (au numérateur) mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur. L’ensemble des formes de propriété intellectuelle est ici pris en compte en termes de ressources des opérateurs. Il faut cependant noter les difficultés liées à l’identification de ces ressources liées à la propriété intellectuelle, certaines conventions entre opérateurs et entreprises globalisant différents types de revenus, et handicapant par là-même l’affectation comptable. L’évolution de cet indicateur permet ainsi de qualifier globalement l’efficacité de la stratégie d’ensemble des opérateurs en matière de valorisation, même s’il ne saurait être exhaustif. En effet, la valorisation de la propriété intellectuelle peut dans certains cas être incluse dans des accords « croisés » de partenariat, ne laissant pas apparaître de trace comptable systématique de l’exploitation par la sphère économique des résultats issus de la recherche publique.
 
-<!-- tableau id=p239-t228 pages=239 -->
-| INDICATEUR 3.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p239-t264 pages=239 -->
 (du point de vue du contribuable)
@@ -14859,10 +14850,7 @@ Choix de l’objectif : Cet objectif est rattaché à l’action « Recherche et
 
 Cet investissement public a contribué à hisser l’industrie aéronautique française au 2è ou 3è rang mondial, niveau qu’il faut maintenir ou améliorer ; les parts de marché acquises par les industriels français constituent en conséquence de bons indicateurs de la réussite de la politique menée. Il faut néanmoins noter le temps de latence entre le versement d’une avance remboursable et le constat des succès en termes de remboursement ; l’avance est versée au moment du développement du produit dont la durée de commercialisation peut être, selon sa catégorie, de deux à quatre décennies. Choix des indicateurs : Les remboursements des avances remboursables sont directement corrélés aux livraisons effectives des aéronefs, moteurs ou équipements concernés. L'indicateur permet donc d'illustrer, depuis le début de la mise en œuvre du dispositif d'avances remboursables, le succès global des programmes soutenus par ce biais par la direction générale de l'aviation civile. Cet indicateur peut, dans des phases de versements importants sur des grands programmes du type de l'A380 ou, pour les années à venir, de l'A350XWB, subir un certain fléchissement.
 
-<!-- tableau id=p453-t311 pages=453 -->
-| INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile
 
 <!-- tableau id=p453-t347 pages=453 -->
 (du point de vue du contribuable)
@@ -16538,10 +16526,7 @@ Sous-indicateur « Emploi » Source des données : liste des établissements mem
 
 Qu’elle soit fondamentale ou finalisée, l’activité de recherche des écoles est largement orientée vers les préoccupations des entreprises. Mais cette activité contractuelle se développe en préservant un juste équilibre avec les grands objectifs scientifiques, la production de résultats scientifiques donnant lieu à des publications de haut niveau international. Les financements des entreprises s’ajoutent à ceux apportés par l’Etat, qui assurent la base essentielle du budget des écoles, ainsi qu'aux apports des collectivités et des contrats de recherche nationaux et européens. Les activités de recherche et de transfert de technologies sont développées dans les laboratoires des établissements qui ont  noué des liens étroits avec les entreprises industrielles. Cette recherche technologique, mobilisée au profit du développement industriel, se différencie de la production de connaissances académiques. Elle s’appuie sur des perspectives de partenariat étroit avec les industriels et ses résultats sont résolument orientés vers la valorisation industrielle. Optimiser la valorisation de la recherche effectuée par les opérateurs du programme est l’un de ses objectifs essentiels. L’évaluation des partenariats et des retombées industrielles fournit dans ce domaine la mesure pertinente des actions engagées et permet d’apprécier les contributions effectuées à ce titre à la croissance et à la compétitivité technologique. Cet objectif est calé sur l’action « Organismes de formation supérieure et de recherche ». Les indicateurs associés à cet objectif concernent les écoles des mines, l’Institut Télécom (ex Groupe des Ecoles de Télécommunications) et Supélec à partir de 2010.
 
-<!-- tableau id=p514-t450 pages=514 -->
-| INDICATEUR 2.1 : Produit des redevances sur brevets rapporté aux dépenses de propriété intellectuelle pour les écoles du programme |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Produit des redevances sur brevets rapporté aux dépenses de propriété intellectuelle pour les écoles du programme
 
 <!-- tableau id=p514-t487 pages=514 -->
 (du point de vue du contribuable)

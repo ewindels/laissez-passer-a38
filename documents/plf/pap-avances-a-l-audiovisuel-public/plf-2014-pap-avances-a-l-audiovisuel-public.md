@@ -468,9 +468,9 @@ Le déploiement d'une stratégie numérique complète constitue un axe central d
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p022-t230 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t230 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1037,10 +1037,7 @@ L’innovation et la diversité des programmes diffusés sont en règle généra
 
 La ressource publique affectée aux organismes du service public de l’audiovisuel doit être prioritairement dédiée aux dépenses de programmes, qui constituent le cœur de mission de ces sociétés. Cette priorité doit se traduire dans la structure des charges des entreprises. L’indicateur retenu ici, la part des dépenses de programmes dans les dépenses totales, contribue à ce titre à la mesure de la performance d'ARTE France. PART DES FILMS DE LA FILIALE ARTE FRANCE CINÉMA POURVUS D’UNE VERSION EN AUDIODESCRIPTION Les valeurs citoyennes sont fondamentales pour une chaîne de service public. Le rôle d'ARTE est donc de favoriser l’accès de tous à l’information et à la connaissance. L’audiodescription est un procédé qui permet de rendre les films accessibles aux personnes aveugles ou malvoyantes grâce à un texte en voix off qui décrit les éléments visuels de l’œuvre. ARTE s’engage à ce qu’à la fin du présent COM, 80 % au minimum des films de sa filiale soient pourvus d’une version en audiodescription. L’audiodescription sera développée dès le stade de la production du film, permettant ainsi sa disponibilité dès la sortie en salles. Est conservé de surcroît comme indicateur de suivi, la part des programmes adaptés au public sourd et malentendant hors publicité et habillage antenne. ARTE maintient l’objectif de sous-titrer 100 % des programmes éligibles, et ce conformément à la loi du 11 février 2005 pour l’égalité des chances, la participation et la citoyenneté des personnes handicapées.
 
-<!-- tableau id=p041-t335 pages=41 -->
-| INDICATEUR 1.1 : Évolution des investissements dans la création rapportée à l’évolution de la ressource publique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Évolution des investissements dans la création rapportée à l’évolution de la ressource publique
 
 <!-- tableau id=p041-t371 pages=41 -->
 (du point de vue du citoyen)

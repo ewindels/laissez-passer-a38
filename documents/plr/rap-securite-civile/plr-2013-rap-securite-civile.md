@@ -433,9 +433,9 @@ Les dépenses d’entretien des aéronefs relevant des postes 2 et 3 concernent 
 
 ### INDICATEUR 2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
+<!-- tableau id=p019-t355 pages=19 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p019-t355 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -455,10 +455,7 @@ Mode de calcul : Le taux d’activités opérationnelles se calcule en divisant 
 
 L’objectif est atteint lorsque la valeur de l’indicateur oscille entre 65 % et 75 %. Cet intervalle correspond à un optimum dans l’équilibre du temps consacré entre la préparation opérationnelle, l’astreinte et l’engagement opérationnel. Il reflète également la répartition entre la mission base (29 %) et la mission projection (71 %). La « mission base » correspond aux effectifs nécessaires pour faire fonctionner le régiment, permettant la réalisation de la « mission projection » regroupant le personnel pouvant être engagé en opérations.
 
-<!-- tableau id=p019-t590 pages=19 -->
-| INDICATEUR 2.2 : Taux d’engagement opérationnel des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Taux d’engagement opérationnel des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
 <!-- tableau id=p019-t627 pages=19 -->
 (du point de vue de l’usager)
@@ -512,9 +509,9 @@ Mode de calcul : La valeur de l’indicateur est égale à la division de la dur
 
 ### INDICATEUR 3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
+<!-- tableau id=p021-t169 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t169 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -574,12 +571,7 @@ L'analyse des données relatives aux stocks sur la période du 1er janvier au 31
 
 ### OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
 
-<!-- tableau id=p023-t190 pages=23 -->
-OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
-
-| INDICATEUR 5.1 : Interventions sur objets suspects hors délais (Improvised explosive devices disposal ou IEDD) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Interventions sur objets suspects hors délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p023-t227 pages=23 -->
 (du point de vue de l’usager)
@@ -629,9 +621,9 @@ Le service du déminage a effectué 2 362 interventions sur objets suspects au c
 
 ### INDICATEUR 6.1 : Capacité opérationnelle des moyens nationaux
 
+<!-- tableau id=p024-t212 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t212 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2059,9 +2051,9 @@ Par ailleurs, un ratio colonnes de renfort prévisionnelles/risques TS trop éle
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p064-t685 pages=64 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p064-t685 pages=64 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2161,9 +2153,9 @@ L’indicateur relatif à l’ENSOSP a été redéfini, pour faire suite à un a
 
 ### INDICATEUR 2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
 
+<!-- tableau id=p066-t542 pages=66 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p066-t542 pages=66 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

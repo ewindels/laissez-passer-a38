@@ -375,17 +375,13 @@ Le taux de disponibilité des équipements de contrôle automatisé des vitesses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution des vitesses moyennes
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 78,7 | 79,8 | 78,3 | 79,3 | 80,1 | 77 |
@@ -1182,17 +1178,13 @@ Le responsable de programme s’appuie, pour l’exercice de sa fonction, sur le
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points |
-| INDICATEUR 1.1 Nombre total de lettres de restitution et de retrait de points |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p039-t320 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de lettres de restitutions de points par rapport à l'année antérieure (lettre 46) | nombre | 7 884 281 |  | 8 400 000 |  | 8 445 823 | 9 170 000 |
@@ -1577,17 +1569,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer le déploiement de la généralisation du procès-verbal électronique au sein des services de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer le déploiement de la généralisation du procès-verbal électronique au sein des services de l'Etat |
-| INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation dressés par les services de l'Etat |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation dressés par les services de l'Etat
 
 <!-- tableau id=p051-t332 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des procès-verbaux électroniques de l'année N par rapport au total des procès-verbaux dressés en N-1 (en volume) | % | 62 | 77 | 90 |  | 83,3 | 90 |

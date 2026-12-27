@@ -1476,9 +1476,9 @@ Source des données : DG Trésor / OSEO Mode de calcul : Périmètre des entrepr
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p053-t263 pages=53 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p053-t263 pages=53 -->
 indicateur de la mission
 
 | Unité points | 2009 Réalisation › 9 (génération 2004) | 2010 Réalisation › 14,0 (génération 2005) | 2011 Prévision PAP 2011 › >10 (génération 2006) | 2011 Prévision actualisée › ≥ 10 | 2012 Prévision › ≥ 10 |
@@ -1531,10 +1531,7 @@ Les évolutions par rapport à l’ancienne méthodologie portent principalement
 
 - Sous-indicateur b) : taux de pérennité à 3 ans des entreprises aidées par le FISAC. Source des données : enquête annuelle réalisée par la DGCIS. Mode de calcul : Le taux de pérennité à trois ans concerne les entreprises individuelles en zone rurale ayant bénéficié d’une aide au titre du FISAC. Il est calculé en prenant, au numérateur, le nombre d’entreprises aidées par le FISAC toujours en activité en année n+3 et, au dénominateur, le nombre total d’entreprises aidées par le FISAC en année n. Il est à noter que le taux de survie des entreprises de même nature calculé par l'INSEE n'est pas calculé annuellement et ne permet donc pas de faire un état comparatif.
 
-<!-- tableau id=p054-t221 pages=54 -->
-| INDICATEUR 1.3 : Suivi des engagements du "contrat d’avenir pour la restauration" dans le cadre de la baisse de la TVA |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Suivi des engagements du "contrat d’avenir pour la restauration" dans le cadre de la baisse de la TVA
 
 <!-- tableau id=p054-t257 pages=54 -->
 (du point de vue du contribuable)
@@ -5660,9 +5657,9 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p165-t509 pages=165 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p165-t509 pages=165 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5700,10 +5697,7 @@ Compte tenu des difficultés croissantes rencontrées dans la réalisation des e
 <!-- p. 167 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 167 -->
 
-<!-- tableau id=p167-t124 pages=167 -->
-| INDICATEUR 4.1 : Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 (base 100 en 2006) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- tableau id=p167-t160 pages=167 -->
 (du point de vue du contribuable)
@@ -6929,10 +6923,7 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 
 - un indicateur relatif à la fiabilité des prévisions de recettes fiscales présente l’écart entre les prévisions de l’année précédente et les réalisations.
 
-<!-- tableau id=p202-t406 pages=202 -->
-| INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p202-t442 pages=202 -->
 (du point de vue du citoyen)

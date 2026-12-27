@@ -314,17 +314,13 @@ Au total, le montant de la contribution au désendettement payée sur la gestion
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t127 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité des évaluations domaniales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité des évaluations domaniales |
-| INDICATEUR 1.1 Moyenne pondérée des écarts relatifs entre prix de cession et estimation domaniale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Moyenne pondérée des écarts relatifs entre prix de cession et estimation domaniale
 
 <!-- tableau id=p019-t308 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne pondérée des écarts relatifs entre prix de cession et estimation domaniale | valeur | 0,01 | 0,01 | 0,02 | SO | 0,03 | 0,015 |
@@ -670,17 +666,13 @@ De même, conformément au dispositif en place depuis 2010, les produits de cess
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser le parc immobilier de l'Etat |
-| INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- tableau id=p032-t308 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne de vente d'un bien immobilier | mois | 14,1 | 16,6 | 13,80 | SO | 16,47 | 13,50 |

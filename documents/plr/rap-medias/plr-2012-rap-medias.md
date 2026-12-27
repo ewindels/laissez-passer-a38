@@ -455,9 +455,9 @@ La comparaison entre 2011 et 2012 fait, malgré la situation économique, appara
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p022-t414 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t414 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -472,9 +472,9 @@ Le premier sous indicateur présente la diffusion payée annuelle (France + étr
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p022-t743 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t743 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3881,9 +3881,9 @@ La quasi intégralité des productions propres de la chaîne (magazines, JT, fla
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p126-t212 pages=126 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p126-t212 pages=126 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

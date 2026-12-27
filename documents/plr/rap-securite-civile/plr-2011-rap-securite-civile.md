@@ -759,10 +759,7 @@ Nombre d’heures de vol effectuées par l’ensemble de la flotte d’avions :
 | Total HDV | h | 8 172 | 5 738 | 7 746 | 6 650 | 6 517 |
 <!-- /tableau -->
 
-<!-- tableau id=p028-t369 pages=28 -->
-| INDICATEUR 1.3 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p028-t405 pages=28 -->
 (du point de vue du contribuable)
@@ -834,9 +831,9 @@ Ces nouveaux indicateurs permettront également de faire apparaître les domaine
 
 ### INDICATEUR 3.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
+<!-- tableau id=p030-t304 pages=30 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p030-t304 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -928,9 +925,9 @@ En 2011 : 12 260, dont 569 interventions à caractère urgent.
 
 ### INDICATEUR 4.2 : Délai moyen d’intervention sur colis piégé
 
+<!-- tableau id=p032-t157 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t157 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2450,15 +2447,11 @@ Si les colonnes curatives sont à la hausse, cela peut signifier une erreur d’
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-<!-- tableau id=p073-t548 pages=73 -->
-INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p073-t570 pages=73 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne "saison feux" | ratio | 14,4 | 22,2 | 10 | 10 | 12 | 10 |
@@ -2564,9 +2557,9 @@ La valeur prise par l’indicateur relatif à l’accidentologie des sapeurs-pom
 
 ### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p076-t237 pages=76 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p076-t237 pages=76 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

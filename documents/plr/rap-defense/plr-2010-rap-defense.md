@@ -4511,9 +4511,9 @@ Indicateur PLF 2010 conservé au PLF 2011. Les indicateurs et les commentaires a
 
 ### INDICATEUR 1.3 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p118-t180 pages=118 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p118-t180 pages=118 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2008 Réalisation › 98,4/100/100 › 0/78/76 › 67,68/34,52/5 0/60 | 2009 Réalisation › 98/100/100 › 17/70/41 › 71/40/73/81 | 2010 Prévision PAP 2010 › 100/100/100 › 40/100/100 › 54/38/85/90 | 2010 Prévision mi 2010 › 100/100/100 › 75/75/55 › 69/75/67/54 | 2010 Réalisation › 98,6/100/95 › 53/79/32 › 69/77/60/57 | 2012 Cible PAP 2010 › 100/100/100 › 54/38/85/90 |
@@ -9443,9 +9443,9 @@ ACTION n° 10 : Restructurations
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p232-t277 pages=232 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p232-t277 pages=232 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -14625,9 +14625,9 @@ ACTION n° 12 : Parts étrangères et programmes civils
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p352-t277 pages=352 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p352-t277 pages=352 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -14816,10 +14816,7 @@ Commentaires techniques
 
 Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées depuis le premier janvier des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA. Les programmes ou opérations d’armement concernés sont ceux identifiés dans les tableaux des fiches JPE.
 
-<!-- tableau id=p354-t538 pages=354 -->
-| INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p354-t574 pages=354 -->
 (du point de vue du citoyen)
@@ -14885,9 +14882,9 @@ Explications sur la construction de l'indicateur : montant cumulé des intérêt
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p357-t338 pages=357 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p357-t338 pages=357 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

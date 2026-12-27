@@ -524,17 +524,13 @@ Cet exercice budgétaire est également marqué par une faible consommation des 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
 
-|  |
-| --- |
-| OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative |
-| INDICATEUR 1.1 Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » ) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » )
 
 <!-- tableau id=p022-t320 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs sur le site BOAMP | Visiteurs uniques | 129 000 | 149 000 | 155 000 | 155 000 | 174 000 | 165 000 |
@@ -597,16 +593,11 @@ Nombre de téléchargements de documents numériques 829 nouveaux rapports ont �
 
 #### OBJECTIF N° 2 Optimiser la production et la diffusion des données
 
-<!-- tableau id=p024-t342 pages=24 -->
-OBJECTIF N° 2 Optimiser la production et la diffusion des données
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p024-t422 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de la visite sur le site Légifrance | € | 0,26 | 0,20 | 0,29 | 0,22 | 0,16 | 0,30 |
@@ -1505,16 +1496,11 @@ Le ratio d’efficience de la gestion des ressources humaines augmente en 2014, 
 
 #### OBJECTIF N° 2 Rationaliser l’occupation du parc immobilier
 
-<!-- tableau id=p051-t410 pages=51 -->
-OBJECTIF N° 2 Rationaliser l’occupation du parc immobilier
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p051-t490 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUB / SHON | % | 52 | 51 | 52 | 51 | 51 | 52 |

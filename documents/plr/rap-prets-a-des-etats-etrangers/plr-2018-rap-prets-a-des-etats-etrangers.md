@@ -351,17 +351,13 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français |
-| INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t332 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature (mesuré l'année de l'imputation) | % | 67 | 83 | 80 | 60 | 60 | 100 |
@@ -689,17 +685,13 @@ Aucun traitement de dette n’a été concrétisé en 2018. Les recettes sont co
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement |
-| INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p029-t332 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de pays qui présentent un risque faible ou modéré de surendettement parmi les bénéficiaires d’un allègement de dette au titre de l'initiative en faveur des pays pauvres très endettés (indicateur restreint aux pays pour lesquels la France était l’un des cinq premiers créanciers) | % | 75 | 64 | 61 | 61 | 57 | 55 |

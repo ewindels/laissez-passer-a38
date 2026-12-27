@@ -622,12 +622,7 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 #### OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-<!-- tableau id=p029-t244 pages=29 -->
-OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
-
-| INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p029-t286 pages=29 -->
 (du point de vue du contribuable)
@@ -2510,17 +2505,13 @@ ACTION n° 06 : Aide humanitaire et alimentaire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p078-t127 pages=78 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Relever les défis de la mondialisation et du développement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Relever les défis de la mondialisation et du développement |
-| INDICATEUR 1.1 : Lutte contre la pauvreté. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Lutte contre la pauvreté.
 
 <!-- tableau id=p078-t262 pages=78 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des engagements du FED sur les services sociaux et infrastructures (1) | % |  | 15.6 | >50 | 20 |  | >50 |
@@ -5736,17 +5727,13 @@ ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p156-t127 pages=156 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de développement solidaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de développement solidaire |
-| INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires
 
 <!-- tableau id=p156-t274 pages=156 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de gestion concertée des flux migratoires | % | ND | 35 | 33 | / | 60 | 100 |

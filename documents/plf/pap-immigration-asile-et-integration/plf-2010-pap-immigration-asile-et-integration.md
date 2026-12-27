@@ -691,9 +691,9 @@ La mise en œuvre de la réforme de l’asile, depuis 2004, vise à faciliter l�
 
 ### INDICATEUR 3.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p034-t424 pages=34 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p034-t424 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2022,9 +2022,9 @@ La réussite de l’accueil des étrangers en France est une condition primordia
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil d’intégration qui obtiennent le DILF
 
+<!-- tableau id=p080-t682 pages=80 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p080-t682 pages=80 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

@@ -267,16 +267,13 @@ Valoriser le patrimoine naturel Protéger les ressources naturelles
 
 ### Améliorer la qualité de services
 
-<!-- tableau id=p017-t312 pages=17 -->
-Améliorer la qualité de services
+Programme 205 : Affaires maritimes Programme 612 : Navigation aérienne
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes Programme 612 : Navigation aérienne INDICATEUR 1.1 Niveau de retard moyen par vol pour cause ATC  [Programme 612] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Niveau de retard moyen par vol pour cause ATC  [Programme 612]
 
 <!-- tableau id=p017-t436 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de vols retardés pour cause ATC | % | 11 | 11 | <12 | <12 | <12 | <12 |
@@ -644,16 +641,13 @@ Affectée défavorablement en 2015 et surtout 2016 suite aux événements qui on
 
 ### Préserver le patrimoine culturel
 
-<!-- tableau id=p029-t152 pages=29 -->
-Préserver le patrimoine culturel
+Programme 175 : Patrimoines
 
-|  |
-| --- |
-| Programme 175 : Patrimoines INDICATEUR 3.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175]
 
 <!-- tableau id=p029-t273 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18,87 | 18,31 | >=15 | >=15 | >=15 | >=15 |
@@ -678,16 +672,13 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 
 ### Valoriser le patrimoine naturel
 
-<!-- tableau id=p030-t312 pages=30 -->
-Valoriser le patrimoine naturel
+Programme 162 : Interventions territoriales de l'État
 
-|  |
-| --- |
-| Programme 162 : Interventions territoriales de l'État INDICATEUR 4.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone  [Programme 162] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone  [Programme 162]
 
 <!-- tableau id=p030-t433 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone | ratio | 1,07 | 1,01 | 1,1 | ND | ND | ND |
@@ -717,16 +708,13 @@ Compte tenu de la fin de l’action « Plan gouvernemental sur le Marais poitevi
 
 ### Protéger les ressources naturelles
 
-<!-- tableau id=p031-t210 pages=31 -->
-Protéger les ressources naturelles
+Programme 205 : Affaires maritimes
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes INDICATEUR 5.1 Taux d’identification des sources à l’origine de rejets illicites et polluants en mer  [Programme 205] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux d’identification des sources à l’origine de rejets illicites et polluants en mer  [Programme 205]
 
 <!-- tableau id=p031-t319 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’identification des navires à l’origine de rejets polluants et illicites en mer | % | 20 |  | >=5 | >=5 | >=5 | >=10 |

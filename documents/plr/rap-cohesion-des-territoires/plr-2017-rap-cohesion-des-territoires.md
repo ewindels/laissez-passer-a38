@@ -646,17 +646,13 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) pour la DGC
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | % | 14 | 14 | 17 | 15 | 13 | 28 |
@@ -757,16 +753,11 @@ Sur la base des données issues de l’enquête DGCS au 30 juin 2017, on constat
 
 ### Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p029-t440 pages=29 -->
-Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p029-t520 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrats pluriannuels d'objectifs et de moyens signés entre les opérateurs locaux et l'État | % | 5 | 12 | 7 | 13 | 14 | 7 |
@@ -1753,17 +1744,13 @@ En 2017, l’État a donc poursuivi ses efforts pour favoriser l’accès au log
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon le type de parc |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon le type de parc
 
 <!-- tableau id=p059-t308 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | % | 18,9 | 18,8 | 19,0 | 18,6 | nd | 18,7 |
@@ -2421,17 +2408,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t127 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p082-t320 pages=82 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée PAP 2018 s.o. | 2017 Réalisation s.o. | 2017 Cible PAP 2017 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,4 | 7,6 | 6,8 | 7,4 | 8,22 | 6,5 |
@@ -2517,16 +2500,11 @@ La poursuite de la mobilisation du contingent réservé de l’État et la mobil
 
 ### Promouvoir la mixité sociale au sein des agglomérations
 
-<!-- tableau id=p085-t152 pages=85 -->
-Promouvoir la mixité sociale au sein des agglomérations
-
-|  |
-| --- |
-| INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p085-t256 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de communes soumises au taux de 20 % |  | 422 | 497 | 338 | 441 | 474 | 307 |
@@ -2558,16 +2536,11 @@ Ces indicateurs cachent par ailleurs une hétérogénéité de cas, la situation
 
 ### Améliorer et adapter la qualité du parc privé
 
-<!-- tableau id=p086-t312 pages=86 -->
-Améliorer et adapter la qualité du parc privé
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de logements aidés par l'Anah en fonction des principales priorités
 
 <!-- tableau id=p086-t392 pages=86 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements aidés par l'Anah en faveur de la lutte contre l'habitat indigne | % | 12 | 14 | 11 | SO | 14 | 15 |
@@ -2599,16 +2572,11 @@ Les résultats de l’année 2017 se caractérisent par une reprise notable du p
 
 ### Soutenir l’accession sociale à la propriété
 
-<!-- tableau id=p087-t498 pages=87 -->
-Soutenir l’accession sociale à la propriété
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus
 
 <!-- tableau id=p087-t580 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bénéficiaires du PTZ+ à revenus modestes (tranche 1) | % | 37 | 45 | 45 | 45 | 43 | 38 |
@@ -2629,16 +2597,11 @@ Source de données : Ministère de la Cohésion des territoires/DGALN Données c
 
 ### Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
-<!-- tableau id=p088-t206 pages=88 -->
-Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p088-t298 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation énergétique globale des logements, corrigée des variations climatiques | TWh | 496 | 492 | 485 | 485 | nd | 485 |
@@ -2670,16 +2633,11 @@ Les résultats observés pour les années 2013 à 2016 suivent une trajectoire d
 
 ### Promouvoir la planification, la connaissance et le développement des territoires
 
-<!-- tableau id=p089-t152 pages=89 -->
-Promouvoir la planification, la connaissance et le développement des territoires
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p089-t232 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux global de pénétration de la planification stratégique à l'échelle du SCOT | % | 57,7 | 82,5 | 70 | 88 | 86,9 | 80 |

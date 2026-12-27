@@ -695,17 +695,13 @@ L’objectif de ce programme est d’améliorer l’efficacité des services tou
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p030-t320 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés ou maintenus par les entreprises bénéficiaires de la PAT pour 100 000€ de PAT attribués | nombre | 16,8 | 12,3 | 14,1 | 10,9 | 10 | 15 |
@@ -768,16 +764,11 @@ L’indicateur 1.2 vise à mettre en évidence la pertinence des zones prioritai
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p032-t152 pages=32 -->
-Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p032-t244 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) | % | 70 | 75 | 75 | 77 | 77 | 80 |
@@ -2203,17 +2194,13 @@ Par ailleurs, la consolidation de la gouvernance du programme se poursuit avec l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne
 
-|  |
-| --- |
-| OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne |
-| INDICATEUR 1.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p072-t308 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes | mg/L | 41 mg/L | 38 mg/L | 36 mg/L | 36 mg/L | 36,3 mg/L | 32 mg/L |
@@ -2248,16 +2235,11 @@ L’indicateur global de 36,3 mg/l reste encourageant sur l’aspect qualité de
 
 ### Assurer une remise à niveau des équipements structurants de la Corse
 
-<!-- tableau id=p073-t152 pages=73 -->
-Assurer une remise à niveau des équipements structurants de la Corse
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de stations d'épuration aux normes en équivalent habitants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage de stations d'épuration aux normes en équivalent habitants
 
 <!-- tableau id=p073-t232 pages=73 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de stations d'épuration aux normes en équivalent habitants | % | 74 % | 91,6 % | 92 % | 93 % | 93,5% | 96 % |
@@ -2302,16 +2284,11 @@ Concernant la Corse du Sud, la station d’épuration de Cruciata (27 500 équiv
 
 ### Préserver la biodiversité, les habitats et le caractère de zone humide du Marais poitevin
 
-<!-- tableau id=p074-t152 pages=74 -->
-Préserver la biodiversité, les habitats et le caractère de zone humide du Marais poitevin
-
-|  |
-| --- |
-| INDICATEUR 3.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone
 
 <!-- tableau id=p074-t244 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone | ratio | 1.02 | 1.00 | >1 | 1.00 | 1,02 | >1 |
@@ -2370,16 +2347,11 @@ L’objectif est que 1 200 ha de prairies supplémentaires soient contractualis�
 
 ### Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
 
-<!-- tableau id=p076-t152 pages=76 -->
-Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
-
-|  |
-| --- |
-| INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p076-t244 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées végétales | % | 0,6 % | 0,5 % | 0,4 % | 0,3 % | 1,15 | 0,2 % |
@@ -3570,17 +3542,13 @@ Il s’agissait en effet :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les ZFU et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p108-t320 pages=108 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 44,0 | 50,2 | Sans objet | 54,5 | Non disponible | Sans objet |
@@ -3616,16 +3584,11 @@ Enfin, en considérant les deux dernières années disponibles, on constate une 
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-<!-- tableau id=p109-t374 pages=109 -->
-Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en ZUS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en ZUS
 
 <!-- tableau id=p109-t456 pages=109 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en ZUS (a) | % | 75,5 | 76,5 | Sans objet | Sans objet | 77,5 | Sans objet |
@@ -3654,16 +3617,11 @@ Les taux de réussite au diplôme national du brevet sur la session 2015 concern
 
 ### Lutter contre les concentrations de pauvreté
 
-<!-- tableau id=p110-t302 pages=110 -->
-Lutter contre les concentrations de pauvreté
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations
 
 <!-- tableau id=p110-t394 pages=110 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations | % | 47,4 | 47,4 | 52,2 | 47,7 | Non disponible | 52,2 |
@@ -3688,16 +3646,11 @@ L’indicateur 3.1 a vocation à mesurer l’évolution de la situation sociale 
 
 ### Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
 
-<!-- tableau id=p111-t152 pages=111 -->
-Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p111-t232 pages=111 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions en flux cumulé en zone A | % | 111 | 113 | 109 | 122 | 121 | 109 |

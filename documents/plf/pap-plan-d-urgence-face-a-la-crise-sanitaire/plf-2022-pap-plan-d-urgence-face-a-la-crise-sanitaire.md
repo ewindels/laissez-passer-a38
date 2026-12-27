@@ -316,10 +316,10 @@ La mise en place du dispositif exceptionnel d'activité partielle a été très 
 
 - à l'agence de service des paiements (ASP), en charge du remboursement de l'activité partielle, de réduire au maximum le temps entre la demande d'indemnisation et son paiement.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Délai moyen entre la demande d’allocation et son versement à l’employeur
 
 <!-- tableau id=p015-t384 pages=15 -->
-1.1 – Délai moyen entre la demande d’allocation et son versement à l’employeur (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,10 +338,10 @@ L'objectif du dispositif d'activité partiel tel qu'il a été mis en place dès
 
 La prise en charge à 100 % jusqu'à 4,5 SMIC doit permettre un large recours des entreprises à ce dispositif. Toutefois, avec la reprise de l'activité et l'aménagement du dispositif, notamment à compter de juin 2020, l'objectif est de continuer à accompagner les entreprises tout en incitant à la reprise économique. Les cibles pour 2020 sont donc fixées sur la période du confinement, qui correspond donc au nombre maximal d'entreprises et de salariés ayant recours au dispositif sur l'année 2020.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p015-t724 pages=15 -->
-2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -357,10 +357,10 @@ Il s'agit du nombre d'entreprises, sur la période de confinement (mi-mars à mi
 
 La donnée est produite par le système d'information de l'ASP. Elle fait ensuite l'objet d'un retraitement par le ministère du travail.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p016-t226 pages=16 -->
-2.2 – Nombre de salariés concernés par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -375,10 +375,10 @@ La période retenue correspond à celle du confinement (mars-mai).
 
 La donnée est produite par le système d'information de l'ASP. Elle fait ensuite l'objet d'un retraitement par le ministère du travail.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p016-t416 pages=16 -->
-2.3 – Nombre d’heures chômées financées par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,17 +653,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t128 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du fonds de solidarité aux entreprises |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p024-t306 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE au 30/06/2020 et au 30/09/2020 | % | Sans objet | 59,8 | Sans objet | Sans objet | Sans objet | Sans objet |
@@ -682,10 +678,10 @@ Modalités de calcul : les taux de consommation en AE et en CP est calculé comm
 
 L’indicateur est devenu sans objet dans la mesure où l’indicateur porte sur le taux de consommation au 30/09/2020.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Délai entre l’ouverture des crédits en loi de finances et l’adoption des textes réglementaires
 
 <!-- tableau id=p024-t595 pages=24 -->
-1.2 – Délai entre l’ouverture des crédits en loi de finances et l’adoption des textes réglementaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +703,10 @@ La mission « Plan d’urgence face à la crise sanitaire » a été créée p
 <!-- p. 25 -->
 <!-- entete-page: PLF 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 357 25 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise
 
 <!-- tableau id=p025-t220 pages=25 -->
-1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,10 +729,10 @@ Le premier texte réglementaire publié pour la mise en œuvre du fonds de solid
 
 ### 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une aide du fonds de solidarité
 
 <!-- tableau id=p025-t606 pages=25 -->
-2.1 – Nombre d’entreprises bénéficiaires d’une aide du fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,10 +754,10 @@ Modalités de calcul : Nombre d’entreprises ayant bénéficié d’une ou plus
 
 Au 31/08/2021, le nombre total d’entreprises ayant bénéficié du fonds de solidarité s’élevait à 2 033 000 depuis le début du dispositif. Le nombre d’entreprises nouvelles amenées à bénéficier du fonds de solidarité et n’en ayant jamais bénéficié auparavant évolue très peu. Cette nouvelle prévision induit une extrapolation du nombre total de 2 100 000 entreprises bénéficiaires du fonds de solidarité jusqu’à la fin du dispositif.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité
 
 <!-- tableau id=p026-t260 pages=26 -->
-2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,10 +776,10 @@ Ainsi, au 17 septembre 2021 :
 
 Ces opérations se poursuivent et s’étaleront sur quelques années, ilest à ce stade difficile d’estimer le nombre prévisionnel d'entreprises ayant bénéficié à tort du fonds de solidarité.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Durée du soutien apporté par le fonds de solidarité
 
 <!-- tableau id=p026-t577 pages=26 -->
-2.3 – Durée du soutien apporté par le fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,17 +1020,13 @@ INDICATEUR 2.2 Maitrise de l'endettement des entreprises bénéficiaires d'une o
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p036-t128 pages=36 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer le succès des opérations de renforcement des fonds propres, quasi fonds propres et titres de créances des entreprises stratégiques |
-| INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État"
 
 <!-- tableau id=p036-t330 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre la recette de cession et le coût d’acquisition des titres | M€ | Sans objet | Sans objet | >0 | >0 | >0 | >0 |
@@ -1076,10 +1068,10 @@ Lorsque le Programme 358 sera supprimé, le suivi de cet indicateur pourra être
 <!-- p. 37 -->
 <!-- entete-page: PLF 2022 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 37 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
 <!-- tableau id=p037-t186 pages=37 -->
-1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis. (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1092,10 @@ Cependant, la période de temps avant tout réinvestissement pourrait être long
 
 ### 2 – Contribuer au redressement économique et financier des entreprises stratégiques les plus affectées par la crise sanitaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État.
 
 <!-- tableau id=p037-t532 pages=37 -->
-2.1 – Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État. (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,11 +1119,11 @@ Au-delà de l’indicateur lui-même, pourront être précisés :
 <!-- p. 38 -->
 <!-- entete-page: 38 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
-
-2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres) (du point de vue du contribuable)
+### INDICATEUR 2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- tableau id=p038-t187 pages=38 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de la dette (dette nette/capitaux propres) avant l'opération d'intervention de l'État | ratio | Sans objet | Sans objet | Non déterminé | Non déterminé | Non déterminé | Non déterminé |
@@ -1452,17 +1444,13 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p048-t128 pages=48 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des employeurs au dispositif |
-| INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires
 
 <!-- tableau id=p048-t314 pages=48 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires | % | Sans objet | 18,3 | Non déterminé | 20,20 | 0,00 | Sans objet |
@@ -1493,10 +1481,10 @@ Toutefois, les dispositifs LFR 3 et LFSS 2021 étant applicables uniquement sur 
 
 ### 2 – Contribuer à la pérennité de l'activité et de l'emploi dans les secteurs affectés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'entreprises et de travailleurs indépendants ayant bénéficié de l'exonération de cotisations et contributions sociales
 
 <!-- tableau id=p049-t312 pages=49 -->
-2.1 – Nombre d'entreprises et de travailleurs indépendants ayant bénéficié de l'exonération de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1505,10 @@ Pour bénéficier du dispositif d’exonération, l’activité principale des e
 
 Le nombre de travailleurs indépendants ayant bénéficié de la réduction est de 234 275, soit 18 % du nombre total de comptes TI tous secteurs confondus.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Niveau moyen de l'exonération de cotisations et contributions sociales
 
 <!-- tableau id=p049-t735 pages=49 -->
-2.2 – Niveau moyen de l'exonération de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1548,10 +1536,10 @@ Ce niveau correspond au taux d’exonération après application de la réductio
 
 De même que pour l’aide au paiement, le ratio sur 2020 a évolué depuis la publication du rapport annuel de performance, les employeurs et travailleurs indépendants ayant continué à déposer des demandes au titre de 2020 au cours de l’année 2021.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d'entreprises ayant bénéficié de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p050-t549 pages=50 -->
-2.3 – Nombre d'entreprises ayant bénéficié de l'aide au paiement de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,10 +1559,10 @@ Les employeurs étant éligibles à la fois au dispositif d’exonération et au
 <!-- p. 51 -->
 <!-- entete-page: PLF 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 51 -->
 
-### INDICATEUR
+### INDICATEUR 2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p051-t158 pages=51 -->
-2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -697,17 +697,13 @@ ACTION n° 02 : Mise en situation d’emploi des publics fragiles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Rapprocher les services offerts par l’ANPE et l’UNEDIC
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rapprocher les services offerts par l’ANPE et l’UNEDIC |
-| INDICATEUR 1.1 : Part des inscriptions initiales, des premiers entretiens professionnels et des projets personnalisés d’accès à l’emploi (PPAE) réalisés dans un même lieu simultanément |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des inscriptions initiales, des premiers entretiens professionnels et des projets personnalisés d’accès à l’emploi (PPAE) réalisés dans un même lieu simultanément
 
 <!-- tableau id=p026-t274 pages=26 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des inscriptions initiales, des premiers entretiens professionnels et des projets personnalisés d’accès à l’emploi réalisés dans un même lieu et simultanément | % |  |  |  |  |  | 100 |
@@ -881,10 +877,7 @@ Périmètre des données :
 
 - Pour une cohorte d’entrée mensuelle : Au numérateur : nombre de demandeurs d’emploi sortis durablement 18 mois après l’inscription sur la liste des demandeurs d’emploi Au dénominateur : nombre total de demandeurs d’emploi de la cohorte d’entrée mensuelle - Calcul du résultat annuel : Au numérateur : somme des numérateurs correspondant aux cohortes d’entrée de juillet N-2 à juin N-1 inclus. (exemple : la donnée 2008 correspond à la moyenne des cohortes de juillet 2006 à juin 2007) Au dénominateur : somme du nombre de demandeurs d’emploi des cohortes d’entrée de juillet N-2 à juin N-1 inclus. Fiabilité des données : les données sont fournies via le fichier historique de l’ANPE Evolution de l’indicateur dans le PAP 2009 : cet indicateur a été supprimé dans le PAP annexé au PLF pour 2009.
 
-<!-- tableau id=p031-t233 pages=31 -->
-| INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA
 
 <!-- tableau id=p031-t275 pages=31 -->
 (du point de vue du citoyen)
@@ -1105,10 +1098,7 @@ Commentaires techniques
 
 Source des données : CNASEA - DARES Périmètre des données : Pour les dispositifs EI, ETTI et AI, les modalités de calcul actuel de l’indicateur (cf. supra) ne permettent d’obtenir que des chiffres d’insertion dans l’emploi durable immédiatement à la sortie de la structure (et non pas 6 mois après comme prévu dans le libellé de l’indicateur). Pour les ACI, dont les salariés en insertion bénéficient de contrats aidés, le chiffre 2006 correspond bien à la définition de l’indicateur puisqu’il est obtenu par l’exploitation d’une enquête auprès de l’ensemble des personnes sortants de contrats aidés 6 mois après leurs sorties. Fiabilité des données : données issues de l’enquête menée par le CNASEA sur les sortants d’une structure d’insertion et retraitées par la DARES. Motifs de non disponibilité des données : pour 2007, les données individuelles relatives aux salariés des AI ne sont pas suffisamment bien renseignées dans le nouveau système d’information pour permettre le calcul de cet indicateur. Evolution de l’indicateur dans le PAP 2009 : l’indicateur a été modifié dans le PLF 2009 et devient « taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique en fonction de la durée de présence (EI, ETTI, AI, ACI) ».
 
-<!-- tableau id=p040-t480 pages=40 -->
-| INDICATEUR 7.2 : Effet de levier des concours de la mission "travail et emploi" dans les structures de l’IAE (EI, ETTI, AI, ACI) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.2 : Effet de levier des concours de la mission "travail et emploi" dans les structures de l’IAE (EI, ETTI, AI, ACI)
 
 <!-- tableau id=p040-t522 pages=40 -->
 (du point de vue du citoyen)
@@ -3327,17 +3317,13 @@ ACTION n° 03 : Développement de l’emploi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître l’efficacité et l’effet de levier de la politique contractuelle d’anticipation des mutations économiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître l’efficacité et l’effet de levier de la politique contractuelle d’anticipation des mutations économiques |
-| INDICATEUR 1.1 : Part des cofinancements dans le financement total des actions relevant de la politique contractuelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des cofinancements dans le financement total des actions relevant de la politique contractuelle
 
 <!-- tableau id=p108-t286 pages=108 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des cofinancements dans le financement total des actions relevant de la politique contractuelle | % | 68 | 70 | 75 | 72 | 72 | 75 |
@@ -3405,10 +3391,7 @@ La finalité des conventions de revitalisation est de recréer des emplois suppr
 
 En outre, on note que certaines actions de revitalisation peuvent s’avérer tout à fait pertinentes et structurantes alors qu’elles ne génèrent à court terme que peu ou pas de création d’emplois. Enfin, Il faut souligner que le contexte économique risque de rendre plus difficile la création d’activité et le développement local et d’obérer en conséquence les résultats du dernier trimestre 2008 et de l’année 2009. OBJECTIF n° 3 : Faciliter le reclassement externe des salariés victimes d’un licenciement économique
 
-<!-- tableau id=p111-t254 pages=111 -->
-| INDICATEUR 3.1 : Taux de plans de sauvegarde de l’emploi comportant la mise en place d’une cellule de reclassement, conventionnée ou non par le FNE |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Taux de plans de sauvegarde de l’emploi comportant la mise en place d’une cellule de reclassement, conventionnée ou non par le FNE
 
 <!-- tableau id=p111-t297 pages=111 -->
 (du point de vue du citoyen)
@@ -3509,10 +3492,7 @@ Les employeurs de 10 salariés et plus ainsi que toute l’offre de formation so
 
 - des actions de formation professionnelle déterminées notamment celles relevant de la professionnalisation et celles pour lesquelles des dysfonctionnements ont été signalés par les financeurs ou les stagiaires (contrôles sur la réalité et la conformité des dépenses consenties au titre de congés individuels formation, au titre de contrats ou de périodes de professionnalisation, etc.), - des dépenses particulières des organismes de formation (contrôles des dépenses de communication, frais de déplacements, etc.). OBJECTIF n° 5 : Améliorer les perspectives d’accès à la qualification et à l’emploi grâce au développement de l’apprentissage et du contrat de professionnalisation
 
-<!-- tableau id=p114-t587 pages=114 -->
-| INDICATEUR 5.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage (CDI, CDD, contrats en alternance) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage (CDI, CDD, contrats en alternance)
 
 <!-- tableau id=p114-t630 pages=114 -->
 (du point de vue du citoyen)
@@ -3543,10 +3523,7 @@ Commentaires techniques
 
 Source des données : fichiers SIRENE de l’Insee transmis et retraités par la DARES Périmètre des données : Numérateur : effectif des jeunes de moins de 26 ans en apprentissage ou contrat de professionnalisation dans les entreprises de plus de 250 salariés (hors apprentis du secteur public et secteur agricole). Dénominateur : effectif en emploi dans les entreprises de 250 salariés et plus secteur marchand non agricole (secteurs EB-EP de la nomenclature économique de Synthèse niveau 16). Evolution de l’indicateur dans le PAP 2009 : indicateur abandonné dans le PAP joint au projet de loi de finances pour 2009. Cet indicateur ne permettait pas de mesurer l’effort propre de l’Etat dans le développement des contrats en alternance. Motif de non disponibilité des données : Les nouveaux fichiers SIRENE (2006-2007-2008) de l’INSEE sont indisponibles à la DARES. L’adaptation du fichier SIRENE par la DARES pour l’exploitation des données n’est pas complètement achevée. Concernant l’apprentissage, le fichier relatif à l’enregistrement des contrats 2007 ne sera pas disponible avant la fin mars 2009.
 
-<!-- tableau id=p115-t401 pages=115 -->
-| INDICATEUR 5.3 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.3 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
 <!-- tableau id=p115-t443 pages=115 -->
 (du point de vue du citoyen)
@@ -5541,17 +5518,13 @@ ACTION n° 04 : Lutte contre le travail illégal
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p176-t127 pages=176 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Cibler l’activité de contrôle des services d’inspection du travail sur des priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Cibler l’activité de contrôle des services d’inspection du travail sur des priorités de la politique du travail |
-| INDICATEUR 1.1 : Part des contrôles portant sur 5 priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des contrôles portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p176-t274 pages=176 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles portant sur 5 priorités de la politique du travail | % | 27,9 | 31,81 | 32 | 32 | 31,31 | 35 |
@@ -5645,12 +5618,7 @@ On constate en 2007 une stabilisation de l’indice de fréquence des accidents 
 
 ### OBJECTIF n° 3 : Garantir l’effectivité du droit du travail
 
-<!-- tableau id=p180-t178 pages=180 -->
-OBJECTIF n° 3 : Garantir l’effectivité du droit du travail
-
-| INDICATEUR 3.1 : Part des décrets modifiant la réglementation du travail élaborés dans un délai inférieur à 6 mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des décrets modifiant la réglementation du travail élaborés dans un délai inférieur à 6 mois
 
 <!-- tableau id=p180-t221 pages=180 -->
 (du point de vue du citoyen)
@@ -6839,17 +6807,13 @@ ACTION n° 07 : Fonds social européen - Assistance technique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p216-t127 pages=216 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs |
-| INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année
 
 <!-- tableau id=p216-t274 pages=216 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prog. 102 Accès et retour à l’emploi | % | 95 | 84 | 85 |  | 98,9 | 85 |
@@ -6902,12 +6866,7 @@ La délégation au plus tôt dans l’année des crédits dans les BOP régionau
 
 ### OBJECTIF n° 2 : Développer une gestion des emplois, des effectifs et des compétences au service des programmes de la mission interministérielle
 
-<!-- tableau id=p218-t190 pages=218 -->
-OBJECTIF n° 2 : Développer une gestion des emplois, des effectifs et des compétences au service des programmes de la mission interministérielle
-
-| INDICATEUR 2.1 : Part des agents de la mission affectés aux métiers définis comme prioritaires par le plan de gestion prévisionnel des effectifs, des emplois et des compétences |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des agents de la mission affectés aux métiers définis comme prioritaires par le plan de gestion prévisionnel des effectifs, des emplois et des compétences
 
 <!-- tableau id=p218-t233 pages=218 -->
 (du point de vue de l’usager)

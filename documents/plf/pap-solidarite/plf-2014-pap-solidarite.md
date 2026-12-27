@@ -441,9 +441,9 @@ Choix de l’indicateur n° 1.3 : l’indicateur doit permettre de quantifier le
 
 ### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
+<!-- tableau id=p021-t571 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t571 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1452,9 +1452,9 @@ Les prévisions relatives aux résultats des taux de sorties ainsi que les cible
 
 ### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p052-t169 pages=52 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p052-t169 pages=52 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2319,14 +2319,11 @@ Outre qu’ils sont déterminants pour la satisfaction des usagers, le suivi de 
 
 - identification des éditeurs intéressés et des solutions techniques adaptées. Compte-tenu des enjeux associés à la réalisation d’un tel système d’information et de la complexité du futur outil, la CNSA, en lien avec l’Assemblée des départements de France a décidé de lancer au second semestre 2013 un audit sur l’avancement du système d’information des MDPH.
 
-<!-- tableau id=p079-t541 pages=79 -->
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
-
-(du point de vue de l’usager)
+### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p079-t587 pages=79 -->
+(du point de vue de l’usager)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2361,39 +2358,13 @@ La cible 2015 est fixée à 3 mois. Il s’agit d’un délai volontariste infé
 <!-- tableau id=p080-t306 pages=80 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | N.D. | 91 | N.D. | N.D. | N.D. |
-| % | 31 | 27 | 23 | 23 | 23 |
-| % | 2,4 | 1,6 | 1,7 | 1,7 | 1,3 |
-|  | N.D. | N.D. | N.D. | N.D. | N.D. |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accord sur décision de renouvellement d’AAH - art. L.821.2 | % | N.D. | 91 | N.D. | N.D. | N.D. | N.D. |
+| Taux de réformation par les tribunaux des décisions en matière d’attribution d’AAH ayant fait l’objet d’un recours | % | 31 | 27 | 23 | 23 | 23 | 19 |
+| Écart type des taux départementaux des premiers accords d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans | % | 2,4 | 1,6 | 1,7 | 1,7 | 1,3 | 0,7 |
+| Ecart type des taux départementaux des accords sur décision de renouvellement d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans |  | N.D. | N.D. | N.D. | N.D. | N.D. | N.D. |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux d’accord sur décision de
-
-N.D.
-
-renouvellement d’AAH - art. L.821.2
-
-Taux de réformation par les tribunaux des
-
-19
-
-décisions en matière d’attribution d’AAH ayant fait l’objet d’un recours
-
-Écart type des taux départementaux des
-
-0,7
-
-premiers accords d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans
-
-Ecart type des taux départementaux des
-
-N.D.
-
-accords sur décision de renouvellement d’allocation d’adulte handicapé (AAH) pour mille habitants de 20 à 59 ans
 
 Précisions méthodologiques
 
@@ -4392,9 +4363,9 @@ Le contexte général de la modernisation de l’action publique, et en particul
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p146-t698 pages=146 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p146-t698 pages=146 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4420,9 +4391,9 @@ Les services des ressources humaines des ministères sociaux se préparent à un
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p147-t471 pages=147 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p147-t471 pages=147 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4480,9 +4451,9 @@ Cet indicateur interministériel permet la déclinaison au niveau des ministère
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p149-t498 pages=149 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p149-t498 pages=149 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4534,9 +4505,9 @@ Les principaux axes poursuivis sont :
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p150-t750 pages=150 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p150-t750 pages=150 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4557,9 +4528,9 @@ En 2014, le périmètre immobilier sera reconcentré sur le site Duquesne avec u
 
 ### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p151-t414 pages=151 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p151-t414 pages=151 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4587,9 +4558,9 @@ Pour les agences régionales de santé (ARS) La cible fixée à 13,8 m² pour 20
 
 ### INDICATEUR 2.5 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p152-t232 pages=152 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p152-t232 pages=152 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4614,9 +4585,9 @@ Concernant le domaine des statistiques (géré au sein du ministère par la DREE
 
 ### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p153-t269 pages=153 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p153-t269 pages=153 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

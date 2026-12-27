@@ -564,9 +564,9 @@ Cet objectif d’efficacité socio-économique, rattaché à l’action n°01 «
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t537 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t537 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -600,9 +600,9 @@ L’insertion professionnelle des jeunes représente un enjeu essentiel des poli
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p029-t697 pages=29 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p029-t697 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
@@ -1824,9 +1824,9 @@ Avec pour finalité de mieux répondre au besoin de logement social, la politiqu
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°1 "logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p069-t498 pages=69 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p069-t498 pages=69 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1844,10 +1844,7 @@ Avertissement : Les conventions d’action foncières (CAFO) sont prévues par �
 <!-- p. 70 -->
 <!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p070-t124 pages=70 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p070-t160 pages=70 -->
 (du point de vue de l’usager)
@@ -1973,10 +1970,7 @@ Précisions méthodologiques
 
 - Sous-indicateur 3 : Rapport entre le montant en AE des opérations du fonds exceptionnel d’investissement de l’action n°08 consacré au financement d’investissements en faveur de l’environnement et les dépenses totales en AE de l’action n°08 au titre de l’année N.
 
-<!-- tableau id=p072-t519 pages=72 -->
-| INDICATEUR 2.3 : Part des crédits de la dotation globale de développement économique (DGDE) dans les investissements financés par la Polynésie française |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Part des crédits de la dotation globale de développement économique (DGDE) dans les investissements financés par la Polynésie française
 
 <!-- tableau id=p072-t555 pages=72 -->
 (du point de vue du contribuable)

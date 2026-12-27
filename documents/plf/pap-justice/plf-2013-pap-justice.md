@@ -422,9 +422,9 @@ Sans être réductible à un indicateur strictement qualitatif, le taux de cassa
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p019-t369 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t369 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -551,10 +551,7 @@ Les données sont traitées par le greffe de la Cour de cassation et traitées s
 
 Le nombre de pourvois porté devant la Cour de cassation en 2011 est resté stable (environ 20 700 pour 20 350 en 2010) contrairement aux années précédentes (hausse de + 11,5 % entre 2007 et 2010 et  seulement + 1,5 % sur l‘année 2011). Dans le même temps, les arrêts rendus par les cours d’appel sont en hausse de + 8 % en 2011, L’autre élément important est le nombre de cassations, qui affiche une hausse de + 31,7 % en 2011 par rapport à 2010. On peut expliquer cette hausse significative des arrêts rendus par le traitement d’affaires en stock. En effet, le stock avait augmenté de 2 000 affaires en 2007 avant de se stabiliser mais, en 2011, ce sont environ 770 affaires de moins qui en sortent. Une autre explication pourrait être l’instabilité juridique résultant de l’introduction de la question prioritaire de constitutionnalité qui, dans certains domaines, a pu entraîner des revirements de jurisprudence.
 
-<!-- tableau id=p023-t443 pages=23 -->
-| INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p023-t480 pages=23 -->
 (du point de vue du contribuable)
@@ -706,9 +703,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p028-t345 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t345 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2802,9 +2799,9 @@ En 2013, l’évolution proposée (+13 points par rapport à 2007) s’appuie su
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p088-t683 pages=88-89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p088-t683 pages=88-89 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4281,9 +4278,9 @@ La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p136-t472 pages=136 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p136-t472 pages=136 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4312,10 +4309,7 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 <!-- p. 137 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 137 -->
 
-<!-- tableau id=p137-t124 pages=137 -->
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p137-t160 pages=137 -->
 (du point de vue de l’usager)
@@ -6599,9 +6593,9 @@ Pour la base de calcul de l’indicateur sont prises en compte les dépenses li�
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p206-t319 pages=206 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p206-t319 pages=206 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6675,9 +6669,9 @@ Les projets informatiques concernés par cet indicateur s'échelonnent au moins 
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p207-t591 pages=207 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p207-t591 pages=207 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6721,9 +6715,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p208-t635 pages=208 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p208-t635 pages=208 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6744,9 +6738,9 @@ Source des données : logiciel de gestion des ressources humaines (Winpaie et In
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p209-t181 pages=209 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p209-t181 pages=209 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

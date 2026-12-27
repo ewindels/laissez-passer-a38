@@ -775,14 +775,9 @@ ACTION n° 03 : Politique technique, action internationale et soutien au program
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Accroître la sécurité des déplacements sur le réseau routier national (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la sécurité des déplacements sur le réseau routier national (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Nombre de vies « épargnées » par les opérations d’investissement. |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de vies « épargnées » par les opérations d’investissement.
 
 <!-- tableau id=p030-t274 pages=30 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -1832,14 +1827,9 @@ ACTION n° 05 : Contrôle automatisé
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p065-t127 pages=65 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine)
 
 <!-- tableau id=p065-t262 pages=65 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -3129,14 +3119,9 @@ ACTION n° 06 : Soutien au programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t127 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
 
 <!-- tableau id=p106-t286 pages=106 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5043,14 +5028,9 @@ ACTION n° 05 : Soutien au programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t127 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer l’efficacité du dispositif de sauvegarde des personnes et des biens en améliorant la sécurité et la sûreté de la circulation maritime (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’efficacité du dispositif de sauvegarde des personnes et des biens en améliorant la sécurité et la sûreté de la circulation maritime (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes saines et sauves et le nombre de personnes impliquées après une opération de sauvetage coordonnée par les centres régionaux opérationnels de surveillance et de sauvetage (CROSS). |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ratio entre le nombre de personnes saines et sauves et le nombre de personnes impliquées après une opération de sauvetage coordonnée par les centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
 <!-- tableau id=p172-t298 pages=172 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -6240,14 +6220,9 @@ ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p211-t127 pages=211 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Pourcentage, pour les dix aéroports principaux, de mouvements effectués avec des appareils de nouvelle génération. |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage, pour les dix aéroports principaux, de mouvements effectués avec des appareils de nouvelle génération.
 
 <!-- tableau id=p211-t274 pages=211 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2011 Cible PAP 2006 |
@@ -7294,12 +7269,7 @@ ACTION n° 02 : Recherche dans le domaine météorologique
 
 #### OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe (du point de vue de l’usager et du contribuable)
 
-<!-- tableau id=p245-t244 pages=245 -->
-OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe (du point de vue de l’usager et du contribuable)
-
-| INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
 
 <!-- tableau id=p245-t286 pages=245 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -7460,10 +7430,7 @@ INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheu
 | Ratio | Nombre |  | 1,28 | 1,2 | 1,24 | 1,33 | 1,25 |
 <!-- /tableau -->
 
-<!-- tableau id=p249-t637 pages=249 -->
-| INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
 <!-- tableau id=p249-t679 pages=249 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -8580,14 +8547,9 @@ ACTION n° 21 : Personnels relevant du programme "Conduite et soutien des politi
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p286-t127 pages=286 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 :  Assurer la qualité des prestations de conseil et d’assistance offertes aux services du ministère (directions d’administration centrale et services déconcentrés) (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Assurer la qualité des prestations de conseil et d’assistance offertes aux services du ministère (directions d’administration centrale et services déconcentrés) (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Délais de réponse aux demandes spécifiques adressées aux directions de soutien, par thématique : |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délais de réponse aux demandes spécifiques adressées aux directions de soutien, par thématique :
 
 <!-- tableau id=p286-t286 pages=286 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |

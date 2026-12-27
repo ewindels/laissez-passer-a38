@@ -751,9 +751,9 @@ La baisse de la délinquance est la première mission de la Police nationale. L�
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits constatés en zone Police
 
+<!-- tableau id=p033-t550 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t550 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -771,9 +771,9 @@ Source des données : Les données sont collectées auprès des circonscriptions
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits constatés en délinquance de proximité en zone Police
 
+<!-- tableau id=p034-t169 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t169 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -787,10 +787,7 @@ Précisions méthodologiques
 
 Sources des données : Les données sont collectées auprès des circonscriptions et directions départementales de la sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (PAF, DCCRS et PP). Les données sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie). La justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). La délinquance de proximité regroupe des infractions diverses (en particulier cambriolages, vols d'automobiles, vols à la roulotte, destructions et dégradations de biens) qui affectent le plus directement nos concitoyens dans leur vie quotidienne. La diminution de cette délinquance reflète très directement la mobilisation des services de police pour garantir à nos concitoyens une meilleure sécurité dans leur cadre de vie. Entre 2004 et 2008, le taux de délinquance de proximité a reculé de plus de 11 points, conséquence logique de la baisse de plus de 15% de la délinquance de proximité. Pour l'indicateur "taux de délinquance de proximité (1000 habitants)" : les données sur les populations proviennent des enquêtes de recensement de la population menées par l'INSEE au 31 décembre 2008 sur la base de la population de 32 743 401 habitants en zone police (Paris compris).
 
-<!-- tableau id=p034-t438 pages=34 -->
-| INDICATEUR 1.3 : Indice d’évolution de l’efficacité de la surveillance générale sur la délinquance de proximité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Indice d’évolution de l’efficacité de la surveillance générale sur la délinquance de proximité
 
 <!-- tableau id=p034-t474 pages=34 -->
 (du point de vue du citoyen)
@@ -863,9 +860,9 @@ La police nationale est un des acteurs de la politique de sécurité routière. 
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p036-t667 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t667 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -946,9 +943,9 @@ L’élucidation des crimes et délits contribue directement au recul de la dél
 
 ### INDICATEUR 4.1 : Taux global d’élucidation en zone Police
 
+<!-- tableau id=p039-t157 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t157 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -2790,9 +2787,9 @@ L’indicateur 1.5 traduit la pertinence des dispositifs mis en place pour faire
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits constatés en zone Gendarmerie
 
+<!-- tableau id=p093-t586 pages=93 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p093-t586 pages=93 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -2810,9 +2807,9 @@ Cet indicateur permet de mesurer l’évolution du niveau de la délinquance glo
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits constatés en délinquance de proximité en zone Gendarmerie
 
+<!-- tableau id=p094-t169 pages=94 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p094-t169 pages=94 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -2929,9 +2926,9 @@ En 2010, en réponse aux nouvelles caractéristiques de l’accidentalité, l’
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p097-t283 pages=97 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p097-t283 pages=97 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -3015,9 +3012,9 @@ Le quatrième indicateur « taux de signalisation des individus mis en cause» r
 
 ### INDICATEUR 4.1 : Taux global d’élucidation en zone Gendarmerie
 
+<!-- tableau id=p099-t514 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t514 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -3149,10 +3146,7 @@ L’indicateur retenu concerne notamment le nombre d’heures consacrées par la
 <!-- p. 103 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 103 -->
 
-<!-- tableau id=p103-t124 pages=103 -->
-| INDICATEUR 6.1 : Engagement des unités dans les missions militaires de protection et de contrôle gouvernemental |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Engagement des unités dans les missions militaires de protection et de contrôle gouvernemental
 
 <!-- tableau id=p103-t160 pages=103 -->
 (du point de vue du citoyen)

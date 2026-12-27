@@ -496,17 +496,13 @@ L’article L.6241-2 du code du travail fixe les modalités de mise en œuvre et
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître les effectifs d’apprentis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître les effectifs d’apprentis |
-| INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p025-t299 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectif d'apprentis au 31 décembre de l'année considérée | Nb | 420 321 | 409 331 | 470 000 | 470 000 | 485 000 | 500 000 |

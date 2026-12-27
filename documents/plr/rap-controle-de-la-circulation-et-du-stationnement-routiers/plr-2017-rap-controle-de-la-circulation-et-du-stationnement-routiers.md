@@ -367,17 +367,13 @@ Les actions menées en 2017, via le programme 751, seront prolongées en 2018, n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution des vitesses moyennes
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 81,2 | 80,9 | 78,1 | en baisse | ND | 78,1 |
@@ -480,16 +476,11 @@ La disponibilité des radars a été à nouveau perturbée par les pics de chale
 
 ### Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points
 
-<!-- tableau id=p020-t270 pages=20 -->
-Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p020-t352 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de lettres de restitution de points (lettre 46) | nombre | 8 445 823 | 8 411 031 | 8 000 000 | 8 600 000 | 9 794 758 | 7 950 000 |
@@ -1260,17 +1251,13 @@ Le délégué à la sécurité routière, responsable de programme, s’appuie s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l’efficacité du procès-verbal électronique au sein des services de l’Etat
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l’efficacité du procès-verbal électronique au sein des services de l’Etat |
-| INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- tableau id=p041-t320 pages=41 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) | % | 97,5 | 97,5 | 96 | 96 | 96 | 96 |

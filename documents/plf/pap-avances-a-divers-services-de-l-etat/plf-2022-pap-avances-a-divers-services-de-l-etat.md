@@ -1690,17 +1690,13 @@ Le montant ouvert par la loi de finances rectificative est de 750 M€ en AE et 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t128 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'accès rapide des autorités organisatrices de la mobilité (AOM) au mécanisme de l'avance remboursable
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'accès rapide des autorités organisatrices de la mobilité (AOM) au mécanisme de l'avance remboursable |
-| Les AOM ont bénéficié en début d’année 2021 du versement par l’État de l’avance remboursable. Ainsi, cette avance a pu être intégrée dans les comptes des AOM pour l’exercice 2020. INDICATEUR 1.1 – Taux de consommation des crédits budgétaires dédiés au 30/06/2021 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+Les AOM ont bénéficié en début d’année 2021 du versement par l’État de l’avance remboursable. Ainsi, cette avance a pu être intégrée dans les comptes des AOM pour l’exercice 2020. INDICATEUR 1.1 – Taux de consommation des crédits budgétaires dédiés au 30/06/2021
 
 <!-- tableau id=p069-t328 pages=69 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des crédits budgétaires dédiés au 30/06/2021 | % | Sans objet | 0 | Sans objet | 100 | Sans objet | Sans objet |
@@ -1714,10 +1710,10 @@ Le taux de prévision 2021 est de 100 % dans la mesure où l'ensemble des AOM re
 
 Les dépenses de ce programme temporaire ayant fait l'objet d'un versement en 2021, aucun crédit n'est ouvert pour l'année 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- tableau id=p069-t580 pages=69 -->
-1.2 – Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030 (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

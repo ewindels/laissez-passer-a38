@@ -564,16 +564,13 @@ Le dispositif de performance du programme « Environnement et prospective de la 
 
 ### Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-<!-- tableau id=p024-t286 pages=24 -->
-Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
+La prospective constitue l’élément fédérateur des différentes actions réunies au sein du programme. Elle concerne autant l’analyse stratégique (prospective géostratégique et géopolitique) que l’élaboration des systèmes de forces (prospective technico-opérationnelle) ou la définition des capacités technologiques et industrielles nécessaires à l’outil défense (prospective technologique).
 
-|  |
-| --- |
-| La prospective constitue l’élément fédérateur des différentes actions réunies au sein du programme. Elle concerne autant l’analyse stratégique (prospective géostratégique et géopolitique) que l’élaboration des systèmes de forces (prospective technico-opérationnelle) ou la définition des capacités technologiques et industrielles nécessaires à l’outil défense (prospective technologique). INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p024-t416 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 14,4 | 13,9 | 15 | 15 | 15 | 15 |
@@ -716,16 +713,13 @@ La prévision stable pour 2018 (80 %) prend en compte le fait que les études am
 
 ### Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
-<!-- tableau id=p027-t602 pages=27 -->
-Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
+Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays.
 
-|  |
-| --- |
-| Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays. INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p027-t732 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’instruction "Défense" des demandes de licence | nbre de jours | 22 | 19 | 20 | 20 | 20 | 20 |
@@ -3092,16 +3086,13 @@ DIRISI : Le résultat est issu des seules indisponibilités ayant un impact opé
 
 ### Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
 
-<!-- tableau id=p090-t590 pages=90 -->
-Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
+La préparation des forces nécessite de disposer d’équipements disponibles et fiables ainsi que d’un niveau quantitatif et qualitatif de préparation opérationnelle conforme aux normes organiques nécessaires à la satisfaction des contrats.
 
-|  |
-| --- |
-| La préparation des forces nécessite de disposer d’équipements disponibles et fiables ainsi que d’un niveau quantitatif et qualitatif de préparation opérationnelle conforme aux normes organiques nécessaires à la satisfaction des contrats. INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p090-t710 pages=90-91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (anciennement "JPAO") | jours | 64 | 72 | 81 | 81 | 81 | entre 70 et 80 |
@@ -3267,16 +3258,11 @@ Système sol-air moyenne portée (SAMP) La disponibilité des SAMP dépendra de 
 
 ### Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
 
-<!-- tableau id=p095-t272 pages=95 -->
-Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
-
-|  |
-| --- |
-| INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement »
 
 <!-- tableau id=p095-t352 pages=95 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience de la fonction restauration – hébergement | € | 1 935 | 2 291 | 2 300 | 2 300 | 2 300 | NA |
@@ -7202,16 +7188,13 @@ Le dispositif de performance du programme a été ajusté au PLF 2018. L’indic
 
 ### Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-<!-- tableau id=p197-t342 pages=197 -->
-Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
+Cet objectif s’inscrit dans le contexte de refonte de la gouvernance ministérielle des ressources humaines. Il comprend deux indicateurs (« taux de reclassement du personnel militaire » et « performance des leviers de départs aidés rapportée aux volumes des départs »). Ils permettent d’appréhender l’ambition et la complexité de la manœuvre RH du ministère.
 
-|  |
-| --- |
-| Cet objectif s’inscrit dans le contexte de refonte de la gouvernance ministérielle des ressources humaines. Il comprend deux indicateurs (« taux de reclassement du personnel militaire » et « performance des leviers de départs aidés rapportée aux volumes des départs »). Ils permettent d’appréhender l’ambition et la complexité de la manœuvre RH du ministère. INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p197-t472 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de reclassement du personnel militaire | % | 60,2 | 60,3 | 65 | 60 | 63 | 63 |
@@ -12829,16 +12812,13 @@ Les facteurs d’optimisation du programme pour pallier les dérives calendaires
 
 ### Assurer une efficience maximale de la dépense d'équipement des forces
 
-<!-- tableau id=p343-t589 pages=343 -->
-Assurer une efficience maximale de la dépense d'équipement des forces
+Pour atteindre cet objectif, le ministère des armées fait porter ses efforts principalement sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2).
 
-|  |
-| --- |
-| Pour atteindre cet objectif, le ministère des armées fait porter ses efforts principalement sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2). INDICATEUR 2.1 Efficience du processus de paiement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p343-t709 pages=343 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 8,51 | 8,04 | 10 | 10 | 10 | 10 |

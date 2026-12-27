@@ -242,17 +242,13 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs |
-| INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions moyennes de CO2 des véhicules neufs | gCO2/km | 114 | 111,2 | 106 | 110 | 110,4 | 102 |

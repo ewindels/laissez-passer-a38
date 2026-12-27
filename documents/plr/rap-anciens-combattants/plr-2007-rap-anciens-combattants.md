@@ -589,17 +589,13 @@ ACTION n° 04 : Communication
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de Défense par une JAPD de qualité et pour un coût maîtrisé |
-| INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
 <!-- tableau id=p024-t274 pages=24 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction de l’"usager" de la JAPD | % | 89 | 91.1 | 83 | 85 | 90.7 | 85 |
@@ -3403,17 +3399,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p100-t127 pages=100 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 <!-- tableau id=p100-t274 pages=100 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de pensions traités par agent | Nombre | 105 | 94 | 103 | 103 | 106 | 103 |

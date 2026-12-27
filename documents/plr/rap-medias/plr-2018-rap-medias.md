@@ -389,17 +389,13 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t127 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au développement de l’Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p021-t308 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du chiffre d'affaires vidéo | % | 11,9 | 16,4 | NC | NC | 10,6 | NC |
@@ -457,16 +453,11 @@ La limitation à 1 % de la progression des charges hors évènements spéciaux p
 
 ### Veiller au maintien du pluralisme de la presse
 
-<!-- tableau id=p022-t577 pages=22 -->
-Veiller au maintien du pluralisme de la presse
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Diffusion de la presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p022-t658 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion de l'ensemble de la presse "Éditeurs" | base 100 en 2007 | 68,9 | 72,8 | 71,3 | NC | 67 | 66,5 |
@@ -536,16 +527,11 @@ Parmi ces services de presse en ligne d’information politique et générale, o
 
 ### Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-<!-- tableau id=p024-t565 pages=24 -->
-Améliorer le ciblage et l'efficacité des dispositifs d'aide
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p024-t646 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l'aide à l'investissement du fonds stratégique pour le développement de la presse | % | 3,8 | 3,4 | 3,8 | 3,6 | 2,7 | 3,8 |
@@ -622,16 +608,11 @@ Le troisième indicateur (3.3) mesure la part des exemplaires portés parmi l’
 
 ### Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-<!-- tableau id=p026-t576 pages=26 -->
-Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
-
-|  |
-| --- |
-| INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p026-t657 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique | % | 12,8 | 18,64 | 20 | 20 | 20,96 | 20 |
@@ -1789,17 +1770,13 @@ Enfin, les négociations en vue de la fixation d’une « garantie de rémunéra
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p060-t127 pages=60 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR 1.1 mission Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fréquentation des bibliothèques
 
 <!-- tableau id=p060-t308 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nombre | 807 259 | 921 938 | 900000 | 900 000 | 926231 | 920000 |
@@ -1878,16 +1855,11 @@ Le délai médian de catalogage des monographies entrées par dépôt légal att
 
 ### Soutenir la création et la diffusion du livre
 
-<!-- tableau id=p062-t603 pages=62 -->
-Soutenir la création et la diffusion du livre
-
-|  |
-| --- |
-| INDICATEUR 2.1 Renouvellement de la création éditoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p062-t684 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des auteurs et des traducteurs bénéficiant pour la 1ère fois des aides à la création (CNL) | % | 39,6 | 45,4 | 40 | 45,5 | 48,5 | 40 |

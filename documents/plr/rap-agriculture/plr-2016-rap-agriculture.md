@@ -641,17 +641,13 @@ La mise en œuvre de la nouvelle PAC 2014-2020 a entraîné en 2015 une augmenta
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la performance économique, sociale et environnementale des exploitations agricoles et des filières agroalimentaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la performance économique, sociale et environnementale des exploitations agricoles et des filières agroalimentaires |
-| INDICATEUR 1.1 mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 <!-- tableau id=p024-t320 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) | % | 4,1 | 5,1 | 6 | 7 | 5,8 | 8 |
@@ -707,16 +703,11 @@ Les aides à la conversion (CAB) et au maintien (MAB) de l’agriculture biologi
 
 ### Favoriser l’attractivité des territoires ruraux
 
-<!-- tableau id=p026-t152 pages=26 -->
-Favoriser l’attractivité des territoires ruraux
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Poids de l'installation aidée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Poids de l'installation aidée
 
 <!-- tableau id=p026-t232 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de l'installation aidée | % | 57 | 55 (provisoire) | 65 | 65 | Données non renseignées | 70 |
@@ -759,16 +750,11 @@ En juin 2016 près de 30 % des demandeurs d'aides PAC ont bénéficié de cette 
 
 ### Mettre en oeuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p027-t334 pages=27 -->
-Mettre en oeuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de gestion des aides PAC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de gestion des aides PAC
 
 <!-- tableau id=p027-t414 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de mise en oeuvre des aides du 1er pilier / montant des soutiens 1er pilier reçus. | % | 2,49 | 3,08 | 2,5 | 3,08 | 2,72 | 2,50 |
@@ -3748,17 +3734,13 @@ La part de récolte de bois rapportée à la production biologique de bois atten
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p093-t127 pages=93 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois |
-| INDICATEUR 1.1 Récolte de bois rapportée à la production biologique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Récolte de bois rapportée à la production biologique
 
 <!-- tableau id=p093-t308 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Récolte de bois rapportée à la production biologique | % | 45,8 | 48,6 | 48,8 | 47 | 48 (donnée provisoire) | 53 |
@@ -3797,16 +3779,11 @@ Plusieurs leviers d’actions peuvent agir sur la mobilisation du bois en France
 
 ### Améliorer la gestion durable des forêts relevant du régime forestier
 
-<!-- tableau id=p094-t314 pages=94 -->
-Améliorer la gestion durable des forêts relevant du régime forestier
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des surfaces des forêts publiques aménagées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des surfaces des forêts publiques aménagées
 
 <!-- tableau id=p094-t394 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Forêts domaniales métropolitaines | % | 99,02 | 98,72 | 99,8 | 99,9 | 99,9 | 99,9 |
@@ -3838,16 +3815,11 @@ Les dispositions prises dans le cadre du contrat d’objectifs et de performance
 
 ### Dynamiser la gestion des forêts privées
 
-<!-- tableau id=p095-t284 pages=95 -->
-Dynamiser la gestion des forêts privées
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan
 
 <!-- tableau id=p095-t378 pages=95 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan | % | 83,4 | 83,58 | 84,5 | 83,66 | 84,5 (donnée provisoire) | 85 |
@@ -5243,17 +5215,13 @@ Enfin, 2016 a été une année charnière pour le plan stratégique de la DGAL a
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p130-t127 pages=130 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser le changement de pratiques afin de préserver la santé publique et l'environnement |
-| INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Maîtrise de l’utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p130-t308 pages=130 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de doses unités de pesticides (plan Ecophyto) | Million | 96 | 94 | 80 | 88 | 94 | 64 |
@@ -5342,16 +5310,11 @@ Par ailleurs, le règlement (UE) n°2016/791 du 11 mai 2016 a entériné la fusi
 
 ### Prévenir et réduire les risques sanitaires à tous les stades de la production
 
-<!-- tableau id=p132-t435 pages=132 -->
-Prévenir et réduire les risques sanitaires à tous les stades de la production
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi des non-conformités constatées lors des inspections |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi des non-conformités constatées lors des inspections
 
 <!-- tableau id=p132-t516 pages=132 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de re-contrôle suite à mise en demeure | % | 80 | 85 | 90 | 90 | NR | 95 |
@@ -5410,16 +5373,11 @@ Les résultats observés confortent la stratégie de renforcement des contrôles
 
 ### S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
 
-<!-- tableau id=p133-t632 pages=133 -->
-S’assurer de la réactivité et de l'efficience du système de contrôle sanitaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Préparation à la gestion d’épizootie et gestion des maladies animales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Préparation à la gestion d’épizootie et gestion des maladies animales
 
 <!-- tableau id=p133-t712 pages=133 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation d'exercice de gestion d'épizootie majeure | % | 18 | 46 | 70 | 70 | 61 | 100 |
@@ -7402,17 +7360,13 @@ La politique d’achat ministérielle, qui associe de plus en plus les opérateu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p192-t127 pages=192 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Sécuriser et simplifier l'accès des usagers au droit, aux données et procédures du ministère |
-| INDICATEUR 1.1 Taux d'utilisation des téléprocédures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'utilisation des téléprocédures
 
 <!-- tableau id=p192-t308 pages=192 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'utilisation des téléprocédures | % | 91 | 94 | 62 | 95 | 98 | 80 |
@@ -7465,16 +7419,11 @@ La maturité de l'application CAPIBARA, développée en interne par la SDSI pour
 
 ### Optimiser l'efficience de la gestion des ressources humaines et s'assurer de la meilleure adéquation missions/moyens
 
-<!-- tableau id=p194-t164 pages=194 -->
-Optimiser l'efficience de la gestion des ressources humaines et s'assurer de la meilleure adéquation missions/moyens
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p194-t244 pages=194 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 2,04 | 2,06 | 1,99 | 2,05 | 2,12 | 1.95 |
@@ -7536,16 +7485,11 @@ Les nouvelles dispositions, en cours de finalisation pour le prochain plan Handi
 
 ### Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p195-t584 pages=195 -->
-Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Efficience de la fonction immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Efficience de la fonction immobilière
 
 <!-- tableau id=p195-t666 pages=195 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / Poste de travail | m²/poste de travail | 12,76 | 13,80 | 12,53 | 13,86 | 13,86 | 12 |

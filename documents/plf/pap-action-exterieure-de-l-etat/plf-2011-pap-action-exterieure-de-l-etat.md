@@ -834,9 +834,9 @@ Perspectives : poursuivre et si possible faire aboutir les négociations commerc
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p034-t546 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t546 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3633,9 +3633,9 @@ Suite à ces remarques, il est possible de préciser l’évolution de l’indic
 
 ### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p106-t691 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t691 pages=106 -->
 indicateur de la mission
 
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
@@ -5723,9 +5723,9 @@ Les volumes en jeu ont justifié la création d’un outil de suivi des coûts. 
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p170-t399 pages=170 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p170-t399 pages=170 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -6746,9 +6746,9 @@ Cet objectif vise à mesurer la réussite de l’organisation des sommets par la
 
 ### INDICATEUR 1.1 : Niveau de satisfaction des personnes participant aux réunions organisées sous l’égide de la présidence française du G20 et du G8
 
+<!-- tableau id=p202-t327 pages=202 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p202-t327 pages=202 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |

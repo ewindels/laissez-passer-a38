@@ -9338,9 +9338,9 @@ Pour autant, plusieurs bonnes nouvelles sont à signaler avec des aboutissements
 
 #### 2.2 – Adéquation de l'offre de lancement européenne avec les besoins européens
 
+<!-- tableau id=p273-t228 pages=273 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p273-t228 pages=273 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

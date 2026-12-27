@@ -377,17 +377,13 @@ Au bilan, malgré les difficultés particulières de l’année 2020, les crédi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF 1 – Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand |
-| INDICATEUR    mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p016-t290 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,4 | 0,6 | 0,6 |  | 1,2 | 0,6 |
@@ -449,10 +445,10 @@ L’impact de la crise sanitaire n’apparaît pas dans les données produites p
 
 ### 2 – Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p017-t706 pages=17 -->
-2.1 – Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,10 +479,10 @@ Ce sous-indicateur, créé dans le PAP 2013, complète l’analyse du précéden
 
 Mode de calcul : Le taux de sorties anticipées est le rapport entre le nombre de volontaires stagiaires, non insérés et n’ayant pas effectué la totalité de leur parcours au sein du SMA, et le nombre total de volontaires stagiaires incorporés. Il convient néanmoins de noter que sont inclus dans ce calcul les volontaires exclus du dispositif pour raison médicale.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p018-t461 pages=18 -->
-2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2504,17 +2500,13 @@ La mobilisation optimale des moyens du programme 123 aura ainsi contribué, en 2
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p070-t128 pages=70 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF 1 – Mieux répondre au besoin de logement social |
-| INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p070-t274 pages=70 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandeurs en attente d’un logement pour un logement attribué | ratio | 4,6 | 4,3 | 5 | 5 | 5,3 | 5 |
@@ -2582,10 +2574,10 @@ Il convient toutefois de souligner que cette amélioration est essentiellement p
 
 ### 2 – Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
 
-### INDICATEUR
+### INDICATEUR 2.1 – Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p071-t592 pages=71 -->
-2.1 – Montant de l'investissement généré par un euro de subvention du programme 123 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

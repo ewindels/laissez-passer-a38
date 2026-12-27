@@ -1644,17 +1644,15 @@ Dans le cas de crises humanitaires, le ministère peut mobiliser les acteurs fra
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable |
-| La mise en œuvre des Objectifs du Millénaire à l’horizon 2015 est une priorité internationale adoptée par l’ensemble des États membres de l’Assemblée générale des Nations Unies en 2000. Ces objectifs constituent désormais le cadre commun de référence pour les stratégies du développement, dont le CICID s’inspire pour fixer les priorités géographiques et sectorielles de l’aide publique au développement française. Deux indicateurs accompagnent cet objectif : INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+La mise en œuvre des Objectifs du Millénaire à l’horizon 2015 est une priorité internationale adoptée par l’ensemble des États membres de l’Assemblée générale des Nations Unies en 2000. Ces objectifs constituent désormais le cadre commun de référence pour les stratégies du développement, dont le CICID s’inspire pour fixer les priorités géographiques et sectorielles de l’aide publique au développement française. Deux indicateurs accompagnent cet objectif :
+
+## INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
 <!-- tableau id=p068-t348 pages=68 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique sub-saharienne | % | 45,8 |  | 54,0 | 49,0 | 53,0 | 60,0 |
@@ -1721,10 +1719,7 @@ La performance du MAEE en matière de bonne gouvernance se mesure :
 
 Source des données : Banque mondiale. La Banque mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel en référence à un indice, le CPIA, qui comprend quatre composantes. Cet indicateur repose sur la composante « gestion publique et institutions » qui prend en compte les critères suivants : droits de propriété et règles de gouvernance, qualité de la gestion budgétaire et financière ; efficience de l’utilisation des recettes; qualité de l’administration publique; transparence, « redevabilité », corruption dans le secteur public. Pour la première fois, les indices CPIA ont été rendus publics pour l’année 2005. L’échelle s’étend de 1 (minimum) à 6 (maximum). Il est apparu que le calcul de la moyenne des indices CPIA à partir d’un échantillon d’une douzaine de pays, qui avait été retenu l’an dernier, n’est pas significatif car la moyenne arithmétique gomme les évolutions de sens contraire. C’est pourquoi, il a été décidé de présenter les indices CPIA pour un échantillon de pays dans lesquels la France intervient de façon préférentielle en matière de gouvernance. L'indicateur permet de constater si des progrès ont été obtenus du point de vue de la Banque mondiale (dans les pays que nous avons choisis comme bénéficiaire de crédits importants parce que faisant partie de la ZSP) en matière de "gestion publique et institutions".
 
-<!-- tableau id=p069-t667 pages=69 -->
-| INDICATEUR 2.2 : Part des projets associant des ONG françaises à des partenaires étrangers non gouvernementaux |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.2 : Part des projets associant des ONG françaises à des partenaires étrangers non gouvernementaux
 
 <!-- tableau id=p069-t709 pages=69 -->
 (du point de vue du contribuable)
@@ -1819,10 +1814,7 @@ Sources des données : Services de coopération et d'action culturelle. Les prog
 
 La part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, aux PMA et à la ZSP reflète la capacité de la France à influencer l’action européenne et multilatérale en faveur d’une attention renforcée aux besoins des pays les plus défavorisés.
 
-<!-- tableau id=p072-t552 pages=72 -->
-| INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
 
 <!-- tableau id=p072-t594 pages=72 -->
 (du point de vue du citoyen)
@@ -1896,10 +1888,7 @@ Sources des données : Commission européenne. Commentaires : La France est le p
 
 - et, dans la limite du plafond arrêtée l'année précédente, sur le montant annuel des appels à contribution relatifs à l'exercice n+1. En parallèle, dans un souci de prévisibilité, la Commission établit régulièrement des prévisions de décaissements et de contributions. Ces données sont des extrapolations à partir du rythme constaté des décaissements, de la structure des paiements (notamment aide budgétaire croissante) et du dialogue de programmation que les délégations de la Commission entretiennent localement avec le pays partenaire. Les prévisions de la Commission connaissent une amélioration notable : les données prévues et réalisées effectivement ont coïncidé en 2006. S'agissant des prévisions de la BEI, qui met en oeuvre la facilité d'investissement du FED et, à ce titre, gère une partie des fonds du FED, les données publiées sont encore loin de satisfaire à l'exigence de prévisibilité et d'exactitude que s'est imposée la Commission européenne. La variété des modalités d'engagement des dépenses du FED constitue, par ailleurs, une difficulté à prendre en compte. A titre d’exemple : le déblocage de la tranche incitative du 10ème FED, fondée sur des critères de gouvernance, obéit à un mécanisme complexe qui limite sa prévisibilité. Il en va de même de l'aide budgétaire (tranche fixe / tranche variable). Cet indicateur en "construction" comprend pour l'instant des sous-indicateurs uniquement liés au décaissement ; il est étudié de quelle façon il pourrait intégrer dès le PAP 2009 des sous-indicateurs relatifs à la qualité des projets.
 
-<!-- tableau id=p074-t528 pages=74 -->
-| INDICATEUR 5.4 : Efficience de la procédure de financement des projets de coopération des ONG françaises soutenues par le MAE |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 5.4 : Efficience de la procédure de financement des projets de coopération des ONG françaises soutenues par le MAE
 
 <!-- tableau id=p074-t571 pages=74 -->
 (du point de vue du contribuable)
@@ -3855,17 +3844,15 @@ Les migrants représentent, à un double titre, un potentiel important, suscepti
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p137-t127 pages=137 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de codéveloppement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les actions de gestion concertée des flux migratoires et de codéveloppement |
-| S’assurer de la progression de la réalisation de l’objectif de 20 accords de gestion concertée de flux migratoires conclus au cours de la période 2008-2010, selon un séquençage de 6 accords en 2008, de 7 accords en 2009 et en 2010. Ces accords centrés sur le contrôle des flux migratoires avec un volet de réadmission des migrants clandestins dans leur pays d’origine comporteront, pour une partie d’entre eux, au terme des échanges bilatéraux, un volet codéveloppement mesuré par le second indicateur. INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+S’assurer de la progression de la réalisation de l’objectif de 20 accords de gestion concertée de flux migratoires conclus au cours de la période 2008-2010, selon un séquençage de 6 accords en 2008, de 7 accords en 2009 et en 2010. Ces accords centrés sur le contrôle des flux migratoires avec un volet de réadmission des migrants clandestins dans leur pays d’origine comporteront, pour une partie d’entre eux, au terme des échanges bilatéraux, un volet codéveloppement mesuré par le second indicateur.
+
+## INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires
 
 <!-- tableau id=p137-t324 pages=137 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de gestion concertée des flux migratoires | % | ND | ND | ND | ND | 30 | 100 |

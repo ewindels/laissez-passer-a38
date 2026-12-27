@@ -803,17 +803,13 @@ Enfin, dans un contexte de diminution des dépenses publiques, la maîtrise du c
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir le recouvrement des recettes publiques et lutter contre la fraude |
-| INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme)
 
 <!-- tableau id=p031-t308 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'usagers particuliers respectant leurs obligations déclaratives | % | ND | 97,9 | >=98 | >=98 | 97,53 | >=98 |
@@ -916,16 +912,11 @@ Le taux d’abandon contentieux des rappels suite à contrôle fiscal externe (s
 
 ### Payer rapidement et contrôler efficacement les dépenses publiques
 
-<!-- tableau id=p034-t474 pages=34 -->
-Payer rapidement et contrôler efficacement les dépenses publiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai de paiement des dépenses publiques |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai de paiement des dépenses publiques
 
 <!-- tableau id=p034-t554 pages=34 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai global de paiement des dépenses de l'Etat | Jours | 18,96 | 18,31 | 20 | 20 | 16,49 | 20 |
@@ -982,16 +973,11 @@ Les ministères ne transfèrent pas toujours en une seule fois leurs dépenses d
 
 ### Développer la qualité de service
 
-<!-- tableau id=p036-t230 pages=36 -->
-Développer la qualité de service
-
-|  |
-| --- |
-| INDICATEUR 3.1 Qualité des comptes publics |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Qualité des comptes publics
 
 <!-- tableau id=p036-t312 pages=36 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de qualité des comptes de l'Etat | % | 96,32 | 98,96 | 97 | SO | 97,11 | 98 |
@@ -1121,16 +1107,11 @@ La livraison dans les délais en février 2017 du calcul des pensions militaires
 
 ### Améliorer l'efficience de la DGFiP
 
-<!-- tableau id=p040-t280 pages=40 -->
-Améliorer l'efficience de la DGFiP
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p040-t361 pages=40 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur l'impôt | % | 0,85 | 0,78 | SO | 0,89 | 0,73 | 0,76 |
@@ -3715,17 +3696,13 @@ Les directions et services d’administration centrale des ministères ont mené
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l'information du Parlement et la qualité des services rendus aux administrations
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l'information du Parlement et la qualité des services rendus aux administrations |
-| INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat
 
 <!-- tableau id=p102-t308 pages=102 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction du Parlement | % | 80 | 87 | 85 | 90 | ND | 90 |
@@ -3804,16 +3781,11 @@ Cependant la note de 6,2 sur 10 atteste déjà un niveau de satisfaction élevé
 
 ### Améliorer les conditions d'emploi des personnels
 
-<!-- tableau id=p104-t152 pages=104 -->
-Améliorer les conditions d'emploi des personnels
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des agents bénéficiant de prestations d'action sociale adaptées dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p104-t244 pages=104 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 77,58 | 78,02 | >=77 | 77 | 77,93 | >= 77 |
@@ -3836,16 +3808,11 @@ Enfin, le troisième sous-indicateur concerne l’accès des catégories de pers
 
 ### Maîtriser le coût des fonctions support
 
-<!-- tableau id=p105-t152 pages=105 -->
-Maîtriser le coût des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Gains relatifs aux actions achat interministérielles animées par la DAE |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Gains relatifs aux actions achat interministérielles animées par la DAE
 
 <!-- tableau id=p105-t232 pages=105 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Économies achats relatives aux actions achat interministérielles animées par la DAE | Millions d'€ | 146 | 111 | 100 | 100 | 90 | 100 |
@@ -5781,17 +5748,13 @@ Cette stratégie sera amplifiée en 2018 et 2019, avec les mêmes priorités, to
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p150-t127 pages=150 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens
 
-|  |
-| --- |
-| OBJECTIF N° 1 Lutter contre la grande fraude douanière, la criminalité organisée et protéger les entreprises et les consommateurs européens |
-| INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande
 
 <!-- tableau id=p150-t320 pages=150 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 8 810 | 10 404 | 7 000 | 8 000 | 10 959 | 7 000 |
@@ -5868,16 +5831,11 @@ Les résultats de l’année 2017 sont une nouvelle fois en progression et la ci
 
 ### Soutenir le développement des entreprises à l'international
 
-<!-- tableau id=p152-t370 pages=152 -->
-Soutenir le développement des entreprises à l'international
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement)
 
 <!-- tableau id=p152-t463 pages=152 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du commerce extérieur bénéficiant de la certification douanière européenne d'opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement) | % | 72 | 81,7 | 74 | 76 | 85,5 | 74 |
@@ -5941,16 +5899,11 @@ En 2017, les travaux ont porté surtout sur la généralisation de l'interconnex
 
 ### Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
 
-<!-- tableau id=p154-t272 pages=154 -->
-Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
-
-|  |
-| --- |
-| INDICATEUR 3.1 Efficacité de la gestion et des contrôles fiscaux |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Efficacité de la gestion et des contrôles fiscaux
 
 <!-- tableau id=p154-t354 pages=154 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'intervention sur les recettes douanières | % | 0,44 | 0,41 | 0,42 | 0,41 | 0,40 | 0,42 |
@@ -7569,17 +7522,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p192-t127 pages=192 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p192-t332 pages=192 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire | % | ND | ND | 68 | SO | 69 | 100 |
@@ -7635,16 +7584,11 @@ Le corps des professeurs des écoles de rééducation professionnelle de l'Offic
 
 ### Optimiser la formation initiale des fonctionnaires
 
-<!-- tableau id=p194-t152 pages=194 -->
-Optimiser la formation initiale des fonctionnaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p194-t232 pages=194 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût complet annuel d'un élève IRA | € | 60 839 | 60 968 | 60 533 | 60 611 | 61 560 | 60 425 |
@@ -7680,16 +7624,11 @@ Une hausse du coût élève est à prévoir en 2018 compte tenu de la baisse de 
 
 ### Optimiser la réponse aux besoins des agents en matière d’action sociale
 
-<!-- tableau id=p195-t152 pages=195 -->
-Optimiser la réponse aux besoins des agents en matière d’action sociale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p195-t244 pages=195 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale dans le coût total pour l'Etat | % | 4,24 | 4,92 | 4,32 | 4,92 | 5,64 | 4,20 |

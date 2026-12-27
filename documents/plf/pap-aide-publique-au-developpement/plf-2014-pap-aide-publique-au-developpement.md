@@ -349,9 +349,9 @@ L’indicateur 1.2 « Répartition des engagements multilatéraux selon les prio
 
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p019-t543 pages=19 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p019-t543 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1638,9 +1638,9 @@ Afin de renforcer encore l’efficacité de l’aide au développement, le CICID
 
 ### INDICATEUR 3.1 : Concentration des subventions
 
+<!-- tableau id=p058-t623 pages=58 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p058-t623 pages=58 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

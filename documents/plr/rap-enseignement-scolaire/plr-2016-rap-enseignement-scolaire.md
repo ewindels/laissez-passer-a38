@@ -1002,17 +1002,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun
 
 <!-- tableau id=p037-t320 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) - total | % | 80,8 | so | so | so | so | 85 |
@@ -1152,16 +1148,11 @@ La qualité de l'accompagnement repose sur la spécialisation des enseignants in
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p041-t260 pages=41 -->
-Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p041-t342 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 | Nb | 21 | 23 | 21 | 23 | 24 | 22 |
@@ -2348,17 +2339,13 @@ INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p073-t127 pages=73 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun de connaissances, de compétences et de culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun de connaissances, de compétences et de culture
 
 <!-- tableau id=p073-t332 pages=73 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) - total | % | s.o. | s.o. | 83 | s.o. | 76,2 (± 2,9) | s.o. |
@@ -2590,16 +2577,11 @@ Au PAP 2015, l’indicateur « pourcentage de postes spécialisés en ULIS occup
 
 ### Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p080-t532 pages=80 -->
-Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p080-t614 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 74,5 | 80 | 79 | 81 | n.d | 80 |
@@ -2698,16 +2680,11 @@ Le droit au retour en formation initiale, dont bénéficient désormais les jeun
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p084-t274 pages=84 -->
-Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p084-t354 pages=84 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 | Nombre | 27 | 28 | 28 | 28 | 25 | 29 |
@@ -4486,17 +4463,13 @@ Le plan d'actions issu des recommandations du rapport Delahaye « grande pauvret
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p129-t127 pages=129 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté |
-| INDICATEUR 1.1 Taux d’absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
 <!-- tableau id=p129-t320 pages=129 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 3,3 | 3,2 | 2,5 | 3 | 3,5 | 2 |
@@ -4622,16 +4595,11 @@ Le développement effectif de la vie lycéenne doit être en outre favorisé par
 
 ### Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
 
-<!-- tableau id=p132-t404 pages=132 -->
-Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
 <!-- tableau id=p132-t486 pages=132 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) ensemble des élèves | % | 75,8 | 71,7 | 85 | 76 | n.d. | 90 |
@@ -6242,17 +6210,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p173-t127 pages=173 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun
 
 <!-- tableau id=p173-t320 pages=173 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) | % | 88 | s.o | s.o | s.o | s.o | 92,5 |
@@ -6364,16 +6328,11 @@ Les mesures prises dès la rentrée 2012 ont ainsi contribué à la baisse de la
 
 ### Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-<!-- tableau id=p175-t382 pages=175 -->
-Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun
 
 <!-- tableau id=p175-t462 pages=175 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) | % | s.o | s.o | 92 | 92 | 87,6 (± 2,4) | s.o |
@@ -6532,16 +6491,11 @@ Dans les établissements d’enseignement privés sous contrat, la fluidité des
 
 ### Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p179-t218 pages=179 -->
-Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p179-t298 pages=179 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 74,5 | 80 | 79 | 81 | n.d | 80 |
@@ -6629,16 +6583,11 @@ Le niveau d’études reste donc déterminant pour l’entrée dans le monde du 
 
 ### Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
-<!-- tableau id=p182-t152 pages=182 -->
-Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p182-t232 pages=182 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. 1er degré - Taux de couverture des notifications d’affectation en ULIS écoles | % | 89,3 | 86,1 | 93,5 | 90 | n.d | 96,5 |
@@ -8007,17 +7956,13 @@ Les principales mesures conduites en 2016 sont les suivantes :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p217-t127 pages=217 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire |
-| INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p217-t320 pages=217 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Postes enseignants du premier degré | nombre | 1 288 | 1 204 | < 750 | < 750 | 1 008 | < 500 |
@@ -8121,16 +8066,11 @@ En tout état de cause, il faut souligner que le dispositif de dématérialisati
 
 ### Améliorer la qualité de la gestion des ressources humaines
 
-<!-- tableau id=p220-t290 pages=220 -->
-Améliorer la qualité de la gestion des ressources humaines
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p220-t382 pages=220 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous personnels | % | 3,03 | 3,30 | 3,44 | 3,44 | nd | 3,77 |
@@ -8252,16 +8192,11 @@ Pour le second degré, l’efficacité de l’utilisation du potentiel de rempla
 
 ### Optimiser les moyens des fonctions support
 
-<!-- tableau id=p223-t516 pages=223 -->
-Optimiser les moyens des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense de fonctionnement par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p223-t596 pages=223 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement courant : moyenne nationale | euro | 1 184 | 1 186 | < 1 050 | < 1 150 | 1 254 | < 1 000 |
@@ -12244,17 +12179,13 @@ Un dialogue social nourri a permis de redéfinir les critères d’allocation de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p314-t127 pages=314 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de réussite aux examens
 
 <!-- tableau id=p314-t320 pages=314 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 76,6 | 79,3 | - | - | 77,2 | - |
@@ -12321,16 +12252,11 @@ Faute d'éléments, les réalisations 2015 pour l'indicateur « taux d'insertion
 
 ### Optimiser la gestion de la formation initiale scolaire
 
-<!-- tableau id=p316-t152 pages=316 -->
-Optimiser la gestion de la formation initiale scolaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de formation par élève pour l'Etat (enseignement agricole public) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de formation par élève pour l'Etat (enseignement agricole public)
 
 <!-- tableau id=p316-t232 pages=316 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par élève pour l'Etat dans les lycées publics | € | 9 340 | 9 493 | 9 550 | 9600 | ND | 9 490 |

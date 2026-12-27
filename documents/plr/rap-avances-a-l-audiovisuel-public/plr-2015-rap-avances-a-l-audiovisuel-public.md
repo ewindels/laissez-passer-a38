@@ -385,17 +385,13 @@ Il convient de noter que les données des indicateurs de gestion pour 2015 sont 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p016-t320 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les dépenses totales | % | 81 | 81,5 | 81,2 | 81 | 81,1 | n.d. |
@@ -490,16 +486,11 @@ Il est à noter également que la disponibilité de l’audiodescription sur les
 
 ### S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p019-t152 pages=19 -->
-S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audience des chaînes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Audience des chaînes
 
 <!-- tableau id=p019-t232 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience des chaînes | % | 78 | 76 | >75 | >75 | 76 | n.d. |
@@ -639,16 +630,11 @@ Outre la fréquentation des sites Internet suivie par l’indicateur développé
 
 ### Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p022-t460 pages=22 -->
-Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p022-t542 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 35 | 35,3 | 35,6 | 35,4 | 36,2 | n.d. |
@@ -1190,17 +1176,13 @@ Note : Vous sont présentées ci-dessous les données prévisionnelles d’arrê
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p040-t127 pages=40 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p040-t320 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les dépenses totales | % | 79 | 79 | 78 | 78 | 79 | ND* |
@@ -1282,16 +1264,11 @@ Avec le recul, il apparaît que l’exploitation de la version audio-décrite es
 
 ### S’adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p042-t152 pages=42 -->
-S’adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Audience
 
 <!-- tableau id=p042-t232 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience | % | 20,7 | 20,2 | ND* | >2014 | 20,9 | ND** |
@@ -1355,16 +1332,11 @@ Le numérique représente un relais de croissance important pour la chaîne nota
 
 ### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p043-t342 pages=43 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p043-t424 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 7,3 | 7,3 | 7,6 | 7,6 | 7,5 | ND* |
@@ -1968,17 +1940,13 @@ Note : la clôture des comptes 2015 de Radio France n’est pas effective. Ces �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p060-t127 pages=60 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global |
-| INDICATEUR 1.1 Diversité de la programmation musicale sur les antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diversité de la programmation musicale sur les antennes de Radio France
 
 <!-- tableau id=p060-t320 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Inter : part de nouveautés parmi les titres diffusés | % | 53,2 | 51,9 | >=50 | >=50 | 43,2 | ND |
@@ -2041,16 +2009,11 @@ En revanche, la part du volume horaire de programmes hebdomadaires mis à dispos
 
 ### S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p061-t454 pages=61 -->
-S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audience des antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Audience des antennes de Radio France
 
 <!-- tableau id=p061-t534 pages=61 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience nationale cumulée sur un jour moyen |  | - | - |  | - | - |  |
@@ -2187,16 +2150,11 @@ Le taux de places occupées par rapport aux places proposées pour l'ensemble de
 
 ### Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p064-t232 pages=64 -->
-Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p064-t312 pages=64 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 57,2 | 57,7 | 59,5 | 58,4 | 56,0 | ND |
@@ -2679,17 +2637,13 @@ Enfin, en décembre 2015, la direction de la société a signé avec les organis
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p079-t127 pages=79 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p079-t320 pages=79 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Médias Monde | % | 67,3 | 67,0 | Légère augmentation | Légère augmentation | 67,5 | Légère augmentation |
@@ -2728,16 +2682,11 @@ L’augmentation des dépenses de programmes prend en compte la consolidation de
 
 ### Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-<!-- tableau id=p080-t152 pages=80 -->
-Développer la présence française et francophone dans le paysage audiovisuel mondial
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p080-t232 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience réelle totale hebdomadaire en millions | millions / semaines | - | - | - | - |  | - |
@@ -2956,16 +2905,11 @@ En définitive, l’année 2015 aura été une année record pour MCD qui dépas
 
 ### Assurer la maîtrise de l'emploi, de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p085-t581 pages=85 -->
-Assurer la maîtrise de l'emploi, de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p085-t662 pages=85 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Médias Monde | % | 3,3 | 3,1 | Augmentation | Légère augmentation | 3,4 | Augmentation |
@@ -3481,17 +3425,13 @@ Note : Sont présentées ci-dessous les données prévisionnelles d’arrêté d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p102-t308 pages=102 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 86 | 92 / 55 | 93 | 61 | 61,3 | n.d. |
@@ -3600,16 +3540,11 @@ Le nombre de vidéos vues par le grand public a quant à lui fortement progress�
 
 ### Constituer et transmettre les savoirs et les compétences
 
-<!-- tableau id=p104-t536 pages=104 -->
-Constituer et transmettre les savoirs et les compétences
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p104-t618 pages=104 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion professionnelle des diplômés | % | 72 | 76 / 65 | > 75 | >60 | 90 | n.d. |
@@ -3656,16 +3591,11 @@ Cette organisation couplée à une politique d’animation des cursus, reposant 
 
 ### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p105-t576 pages=105 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnels dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnels dans les charges d'exploitation
 
 <!-- tableau id=p105-t658 pages=105 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges de personnels rapportés aux charges d'exploitation | % | 57,1 | 57,1 | 55,4 | 58,4 | 60,2 | n.d. |
@@ -4260,17 +4190,13 @@ Note : sont présentées ci-dessous les données prévisionnelles d’arrêté d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p126-t320 pages=126 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 66,8 | 67,8 | 69,1 | 69,0 | 66,7 | n.d. |
@@ -4299,16 +4225,11 @@ Ceci explique la baisse de la part des dépenses de programmes dans les charges 
 
 ### Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-<!-- tableau id=p127-t152 pages=127 -->
-Développer la présence française et francophone dans le paysage audiovisuel mondial
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p127-t232 pages=127 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience cumulée hebdomadaire totale | millions / semaines | 33,8 | 39,2 | stabilité | stabilité | 44,0 | n.d. |
@@ -4431,16 +4352,11 @@ La communauté TV5MONDE sur les réseaux sociaux est en progression constante d�
 
 ### Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p130-t480 pages=130 -->
-Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p130-t560 pages=130 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 9,0 | 8,8 | stabilité | 8,9 | 9,2 | n.d. |

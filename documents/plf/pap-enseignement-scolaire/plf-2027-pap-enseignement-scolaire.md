@@ -7694,9 +7694,9 @@ Le remplacement : le ministère s’est engagé à améliorer le remplacement de
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p224-t630 pages=224 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p224-t630 pages=224 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -7909,9 +7909,9 @@ Sous-indicateur « fonctionnement immobilier » La cible de coût moyen de fonct
 
 #### 3.2 – Ratio d'efficience bureautique
 
+<!-- tableau id=p229-t538 pages=229 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p229-t538 pages=229 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -7964,9 +7964,9 @@ En 2027, la cible est établie à 1 215 €/agent en raison notamment de l’aug
 
 #### 3.3 – Efficience de la gestion immobilière
 
+<!-- tableau id=p230-t642 pages=230 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p230-t642 pages=230 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8035,9 +8035,9 @@ Le pilotage de l’efficience immobilière est renforcé par ce nouveau sous-ind
 
 #### 3.4 – Respect des coûts et délais des grands projets
 
+<!-- tableau id=p232-t321 pages=232 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p232-t321 pages=232 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8081,9 +8081,9 @@ Regroupement de l’administration centrale du MEN Le projet porte sur la ration
 
 #### 3.5 – Efficience de la fonction achat
 
+<!-- tableau id=p233-t372 pages=233 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p233-t372 pages=233 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

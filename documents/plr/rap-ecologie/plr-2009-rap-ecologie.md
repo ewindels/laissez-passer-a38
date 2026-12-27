@@ -1225,17 +1225,13 @@ ACTION n° 15 : Stratégie et soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 : Ecart entre les réalisations et les prévisions de coûts pour les projets mis en service |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Ecart entre les réalisations et les prévisions de coûts pour les projets mis en service
 
 <!-- tableau id=p044-t274 pages=44 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 Evolution des coûts de construction des opérations ferroviaires, fluviales et portuaires par rapport aux prévisions | % | \+17,40 | -3,90 | -0,3 | -2,80 | -4,9 | < + 3 |
@@ -1701,10 +1697,7 @@ Commentaires techniques
 
 Le dispositif d’aide au transport combiné ferroviaire et au transport combiné fluvial a été reconduit à partir de 2008, avec des adaptations, conformément à l’accord donné par la Commission européenne le 17 juin 2008.
 
-<!-- tableau id=p055-t383 pages=55 -->
-| INDICATEUR 4.3 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.3 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 <!-- tableau id=p055-t426 pages=55 -->
 (du point de vue du citoyen)
@@ -3971,12 +3964,7 @@ ACTION n° 03 : Éducation routière
 
 ##### OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes
 
-<!-- tableau id=p116-t232 pages=116 -->
-OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes
-
-| INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p116-t274 pages=116 -->
 (du point de vue du citoyen)
@@ -5464,12 +5452,7 @@ ACTION n° 05 : Soutien au programme
 
 ##### OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
 
-<!-- tableau id=p155-t232 pages=155 -->
-OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
-
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p155-t274 pages=155 -->
 (du point de vue du citoyen)
@@ -6935,17 +6918,13 @@ ACTION n° 02 : Recherche dans le domaine météorologique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p196-t127 pages=196 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe |
-| INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures
 
 <!-- tableau id=p196-t274 pages=196 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat du Modèle Arpège de Météo-France | m | 16.9 | 16,3 | <16.0 | 16,5 | 16,5 | <15 |
@@ -6989,12 +6968,9 @@ Trois sous-indicateurs évaluent l’évolution de la productivité de Météo-F
 
 Le second sous-indicateur évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et les coûts de ces produits et services d’autre part.  L’accroissement du taux de cotisation au CAS pensions réduit de façon mécanique la valeur de cet indicateur. En neutralisant les montants versés au CAS pensions la série recalculée depuis l’année de référence devient : 92,8 en 2007, 93,2 en 2008, et 84.7 en 2009. L’évolution traduit la tendance baissière des recettes commerciales, tendance accentuée en 2009.
 
-<!-- tableau id=p197-t389 pages=197 -->
 Le dernier sous-indicateur mesure l’évolution de la marge dégagée dans les échanges avec les filiales. Il progresse avec le volume de ces échanges.
 
-| INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
 
 <!-- tableau id=p197-t432 pages=197 -->
 (du point de vue de l’usager)
@@ -8006,17 +7982,13 @@ ACTION n° 07 : Gestion des milieux et biodiversité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p229-t127 pages=229 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Promouvoir la planification et la connaissance des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir la planification et la connaissance des territoires |
-| INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p229-t274 pages=229 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1-1-1 Taux global de pénétration de la planification dans les territoires urbains | % | 46 | 48,2 | 52 | 51,9 | 49,1 | 58 |
@@ -10589,17 +10561,13 @@ ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p302-t127 pages=302 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Améliorer la qualité des données géographiques et cartographiques et des processus de production
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la qualité des données géographiques et cartographiques et des processus de production |
-| INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000
 
 <!-- tableau id=p302-t274 pages=302 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Age moyen | ans | 7,2 | 6,5 | 6,4 | 6,4 | 6,2 | 6 |
@@ -11722,17 +11690,13 @@ ACTION n° 11 : Gestion de l’après-mine et travaux de mise en sécurité, ind
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p338-t127 pages=338 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et réduire l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et réduire l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement |
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
 <!-- tableau id=p338-t286 pages=338 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETPT) | ratio | 25 | 24.4 | 26 | 25 | 24 | 26,5 |
@@ -14626,17 +14590,13 @@ ACTION n° 05 : Lutte contre le changement climatique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p410-t127 pages=410 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables |
-| INDICATEUR 1.1 : Effet des certificats d’économies d’énergie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Effet des certificats d’économies d’énergie
 
 <!-- tableau id=p410-t274 pages=410 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) | % | 1,1* | 5,3 | n.d. | nd | 7,6 | n.d. |
@@ -16797,17 +16757,13 @@ ACTION n° 26 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p474-t127 pages=474 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable |
-| INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21 |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21
 
 <!-- tableau id=p474-t274 pages=474 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21 | % | 68 | 91 | 85 | 85 | 83 | 85 |
@@ -16986,10 +16942,7 @@ Cela étant, ces changements importants ont continué de mobiliser en 2009 l’e
 | Part des paiements globaux réalisés en dessous du plafond cible de 40 jours | % | 72,41 | 79,18 | 80 (cible 2010: 85) | supprimé en 2010 | 74,69 | 90 |
 <!-- /tableau -->
 
-<!-- tableau id=p479-t675 pages=479 -->
-| INDICATEUR 3.2 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.2 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers
 
 <!-- tableau id=p479-t718 pages=479-480 -->
 (du point de vue du contribuable)

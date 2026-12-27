@@ -6682,9 +6682,9 @@ Il est piloté par la Direction des ressources humaines du Secrétariat généra
 
 #### 1.1 – Ratio d'efficience de la gestion des ressources humaines
 
+<!-- tableau id=p186-t707 pages=186 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p186-t707 pages=186 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -6718,9 +6718,9 @@ Compte tenu des transferts intervenus au 1er janvier 2021 (création des DRAJES)
 
 #### 1.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p187-t458 pages=187 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p187-t458 pages=187 -->
 * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

@@ -345,17 +345,13 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-|  |
-| --- |
-| OBJECTIF N° 1 Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français |
-| INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t332 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature (mesuré l'année de l'imputation) | % | 100 | 50 | 67 | 67 | 67 | 100 |
@@ -664,17 +660,13 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'ini
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement |
-| INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l'initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- tableau id=p029-t332 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pays ayant franchi le point d'achèvement de l'initiative PPTE, où la France faisait partie des cinq plus importants créanciers, et respectant le critère de soutenabilité de la dette à la date considérée, par rapport au nombre total de pays ayant franchi le point d'achèvement | % | 81 | 75 | 81 | 71 | 75 | 82 |

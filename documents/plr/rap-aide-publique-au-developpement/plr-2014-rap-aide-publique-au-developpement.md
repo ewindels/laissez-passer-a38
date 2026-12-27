@@ -409,17 +409,13 @@ Enfin, le programme contribue aux actions de la France en faveur de la sécurit�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux |
-| INDICATEUR 1.1 mission Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 50,2 | 54 | 55 | 55 | 55 | 55 |
@@ -492,16 +488,11 @@ Note : ratios calculés sur la base des engagements en dons et élément-don des
 
 ### OBJECTIF N° 2 Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement
 
-<!-- tableau id=p019-t602 pages=19 -->
-OBJECTIF N° 2 Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'Etat |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'Etat
 
 <!-- tableau id=p019-t695 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'Etat | € | 12,2 | 12,9 | 11 | 11,9 | 11,5 | 11 |
@@ -1806,17 +1797,13 @@ INDICATEUR 4.2 Evaluation de la performance des organismes mettant en oeuvre cet
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p056-t127 pages=56 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Lutter contre la pauvreté et réduire les inégalités
 
-|  |
-| --- |
-| OBJECTIF N° 1 Lutter contre la pauvreté et réduire les inégalités |
-| INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p056-t308 pages=56 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Part des engagements du FED sur les services sociaux et infrastructures | % | 36,8 | 37 | 40 | 37 | 35 ** | 40 |
@@ -1928,16 +1915,11 @@ Le cadre d’intervention sectoriel (CIS) Eau et assainissement 2011-2013 assign
 
 ### OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
 
-<!-- tableau id=p059-t138 pages=59 -->
-OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
-
-|  |
-| --- |
-| INDICATEUR 2.1 Préserver les biens publics mondiaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Préserver les biens publics mondiaux
 
 <!-- tableau id=p059-t220 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Tonnes d’équivalent CO2 évitées par an grâce aux projets AFD (estimation ex ante pour les projets engagés dans l’année) par million d'euros investis | M Teq CO2 par M€ | 1 436 | 1 389 | 1 600 à 2 000 | S.O | 1 811 * | 1 600 à 2 000 |
@@ -2009,16 +1991,11 @@ Les biens publics mondiaux comprennent les contributions à la biodiversité, la
 
 ### OBJECTIF N° 3 Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
-<!-- tableau id=p060-t538 pages=60 -->
-OBJECTIF N° 3 Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Concentration des subventions |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Concentration des subventions
 
 <!-- tableau id=p060-t618 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Part des subventions dans les pays pauvres prioritaires | % | 43 | 47 * | >50 | >50 | N.C ** | >50 |
@@ -2097,16 +2074,11 @@ La part de l’APD européenne allouée à l’Afrique sub-saharienne (sous indi
 
 ### OBJECTIF N° 4 Renforcement des partenariats et évaluation de la performance des opérateurs
 
-<!-- tableau id=p062-t268 pages=62 -->
-OBJECTIF N° 4 Renforcement des partenariats et évaluation de la performance des opérateurs
-
-|  |
-| --- |
-| INDICATEUR 4.1 Renforcement des partenariats |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Renforcement des partenariats
 
 <!-- tableau id=p062-t348 pages=62 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 87 | 75 | 92 | 80 | 82 | 92 |

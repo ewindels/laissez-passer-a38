@@ -868,9 +868,9 @@ Le respect des règles nationales et européennes applicables au secteur du tran
 
 ### INDICATEUR 3.1 : Part modale des transports non routiers
 
+<!-- tableau id=p035-t246 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t246 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -8779,9 +8779,9 @@ La notion de « sécurité industrielle » est directement corrélée aux risque
 
 ### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p284-t169 pages=284 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p284-t169 pages=284 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13007,9 +13007,9 @@ L’Agenda 21 est un projet territorial de développement durable, initié par l
 
 ### INDICATEUR 1.1 : Mobiliser les acteurs en faveur de la transition écologique et soutenir le développement des emplois de l’économie verte
 
+<!-- tableau id=p408-t576 pages=408 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p408-t576 pages=408 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13066,9 +13066,9 @@ Des actions ont été définies dans le but de rendre plus efficiente la gestion
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p410-t255 pages=410 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p410-t255 pages=410 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13121,9 +13121,9 @@ Indicateur 2.1 : « ratio d’efficience bureautique » 1. Sous-indicateur 2.1.1
 
 ### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p411-t328 pages=411 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p411-t328 pages=411 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13207,9 +13207,9 @@ Malgré les contraintes budgétaires, le MEDDE et le MLETR s’efforceront de re
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p413-t157 pages=413 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p413-t157 pages=413 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13293,9 +13293,9 @@ Il convient de noter que les formations de type compagnonnage restent un moyen p
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p415-t358 pages=415 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p415-t358 pages=415 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -13330,9 +13330,9 @@ Indicateur 3.2 : « ratio d’efficience de la gestion des ressources humaines �
 
 ### INDICATEUR 3.3 : Taux d’emploi des travailleurs handicapés au sein des deux ministères
 
+<!-- tableau id=p416-t329 pages=416 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p416-t329 pages=416 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

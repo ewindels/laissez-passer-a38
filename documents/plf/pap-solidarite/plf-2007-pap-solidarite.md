@@ -3023,14 +3023,11 @@ Le dispositif de l’aide sociale à l’enfance est défini par des lois et dé
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n°1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants (du point de vue du contribuable) |
-| L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement. Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions. INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. |
-<!-- /tableau -->
+L’indicateur retenu porte sur la mise à disposition au plus grand nombre de parents, où qu’ils résident sur le territoire, d’au moins deux actions d’accompagnement. Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions.
+
+### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans.
 
 <!-- tableau id=p126-t337 pages=126 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -3129,11 +3126,7 @@ INDICATEUR 3.1 : Proportion de familles adoptantes passées par l’Agence fran�
 
 Précisions méthodologiques : Ces données ne sont pas disponibles avant 2007 compte tenu de la mise en place de l’Agence française de l’adoption, intervenue au cours du premier semestre 2006. De ce fait, l’agence ne pourra être opérationnelle en tant qu’intermédiaire pour l’adoption sur quelques pays qu’au second semestre 2006 et ne devrait être pleinement opérationnelle sur l’ensemble des pays parties à la Convention de la Haye du 29 mai 1993 qu’au printemps 2007. Source des données : mission de l’adoption internationale - ministère des affaires étrangères. Périodicité de l’indicateur : annuelle.
 
-<!-- tableau id=p128-t487 pages=128 -->
-| OBJECTIF n°4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants |
-| --- |
-| relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux (du point de vue du citoyen et de l’usager) |
-<!-- /tableau -->
+### OBJECTIF n°4 : Mieux repérer et mieux prendre en charge des situations de risque pour les enfants relevant de la protection de l’enfance et les personnes accueillie dans les établissements sociaux et médico-sociaux (du point de vue du citoyen et de l’usager)
 
 L’objectif vise à développer la prévention et le repérage des risques en direction des enfants et des adultes vulnérables.
 
@@ -4071,10 +4064,7 @@ Précisions méthodologiques : Cet indicateur qui comporte plusieurs données co
 
 En favorisant l’intégration professionnelle, les revenus d’activité progressent. L’aménagement des conditions de cumul partiel, dégressif avec le montant du revenu d’activité, doit permettre une amélioration sensible de la situation financière des personnes. Cet objectif consiste principalement à mettre en cohérence les mesures d’aide au revenu d’existence, à savoir le minimum social qu’est l’AAH, avec l’incitation à l’activité professionnelle. L’indicateur n°2 de 2006 “ devenir des bénéficiaires de l’AAH cinq ans après leur entrée dans le dispositif ” est supprimé dans l’attente de pouvoir être renseigné (disponibilité des données prévues en 2008 car il faut attendre que l’ENIAMS – échantillon national inter régimes d’allocataires de minima sociaux – de la DREES atteigne l’âge de cinq ans).
 
-<!-- tableau id=p163-t625 pages=163 -->
-| INDICATEUR 3.1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2; distinction entre flux et stock) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2; distinction entre flux et stock)
 
 <!-- tableau id=p163-t666 pages=163 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |

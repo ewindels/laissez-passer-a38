@@ -448,17 +448,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR Évolution des vitesses moyennes
 
 <!-- tableau id=p021-t312 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 80,8 | 79,6 | en baisse | en baisse | en baisse | en baisse |
@@ -483,10 +479,10 @@ La campagne 2018 de mesures de vitesses indique une légère baisse de la vites
 
 Sur les routes limitées à 80 km/h depuis mi-2018, la vitesse moyenne pratiquée sur l’année baisse de -2 km/h. En agglomération (vitesse maximale autorisée [VMA] 50 km/h), la tendance à la baisse en centre-ville et dans les traversées de petites agglomérations se confirme (-3 km/h depuis 2015). Toutefois les taux de dépassement de la VMA restent élevés sur les axes urbains (32 % en traversée de petites agglomérations et 38 % en entrée-sortie d’agglomérations moyennes).
 
-### INDICATEUR
+### INDICATEUR Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p022-t265 pages=22 -->
-Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,10 +599,10 @@ Accord bilatéral
 
 Suisse : accord de Genève entré en vigueur en 2009 (décret n° 2009-836 du 7 juillet 2009)
 
-### INDICATEUR
+### INDICATEUR Disponibilité des radars
 
 <!-- tableau id=p023-t748 pages=23 -->
-Disponibilité des radars (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,10 +626,10 @@ Pour 2020, la cible de disponibilité des radars reste fixée à 93 %.
 
 ### Assurer la gestion des droits à conduire et l'information des titulaires de permis de conduire quant à leur solde de points
 
-### INDICATEUR
+### INDICATEUR Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p024-t430 pages=24 -->
-Nombre total de lettres de restitution et de retrait de points (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,11 +1236,11 @@ L’objectif « assurer le déploiement de la généralisation du procès-verba
 
 Cet indicateur permet de mesurer la performance de traitement de la chaîne automatisée des messages d’infraction (MIF) issus de la verbalisation électronique opérée par les services de l’État (police et gendarmerie nationales).
 
-### INDICATEUR
-
-Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) (du point de vue du citoyen)
+### INDICATEUR Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- tableau id=p042-t397 pages=42 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères) | % | 96 | 98,1 | 96 | 96 | 96 | 96 |

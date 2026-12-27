@@ -679,17 +679,13 @@ Enfin, la France a poursuivi ses efforts afin de refonder l’action des Nations
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Construire l’Europe
 
-|  |
-| --- |
-| OBJECTIF N° 1 Construire l’Europe |
-| INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Encadrement UE | % | 11 | 11 | 11 | 11 | 9.9 | 11 |
@@ -760,16 +756,11 @@ Face à la crise sécuritaire, le Conseil européen informel du 12 février 2015
 
 ### Renforcer la sécurité internationale et la sécurité des Français
 
-<!-- tableau id=p030-t152 pages=30 -->
-Renforcer la sécurité internationale et la sécurité des Français
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de hauts responsables étrangers en activité, formés par la France (sous l'égide de la DCSD) | % | 44,5 | 42,5 | 44,3 | 43,9 | 42,2 | 47,2 |
@@ -914,16 +905,11 @@ Promouvant une approche exhaustive de la sécurité des activités spatiales, ci
 
 ### Promouvoir le multilatéralisme
 
-<!-- tableau id=p035-t562 pages=35 -->
-Promouvoir le multilatéralisme
-
-|  |
-| --- |
-| INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p035-t644 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des mandats des opérations de maintien de la paix (OMP) | % | 20 | 31 | 35 | n.d.* | 27 | 25 |
@@ -3826,17 +3812,13 @@ Il a continué de se mobiliser en faveur du numérique, à travers l’enrichiss
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t127 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde |
-| INDICATEUR 1.1 Diffusion de la langue française |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diffusion de la langue française
 
 <!-- tableau id=p107-t308 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Nombre d'établissements Label FrancÉducation | Nombre | 32 | 56 | 50 | N.D. | 91 | 65 |
@@ -3931,16 +3913,11 @@ Les nouvelles conditions d’attribution du label sont à l’origine d’une fo
 
 ### Renforcer le développement international
 
-<!-- tableau id=p109-t507 pages=109 -->
-Renforcer le développement international
-
-|  |
-| --- |
-| INDICATEUR 2.1 Appui au commerce extérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Appui au commerce extérieur
 
 <!-- tableau id=p109-t588 pages=109 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Solde du commerce extérieur | milliards d'euros | -61,5 | -58,3 | -49,8 | s.o. | -45,7 | - |
@@ -4041,16 +4018,11 @@ Encore inconnus à ce jour, les chiffres du tourisme pour 2015 devront donc pren
 
 ### Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p113-t152 pages=113 -->
-Améliorer le pilotage et l'efficience dans la gestion des crédits
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p113-t232 pages=113 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 205,7 | 194 | 205,7 | 196 | 191 | 205,7 |
@@ -6498,17 +6470,13 @@ La tendance – déjà constatée les années précédentes – d’accroissemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t127 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p172-t308 pages=172 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 11,8 | 11,5 | 11-12 | 11 | 11,5 | 10 |

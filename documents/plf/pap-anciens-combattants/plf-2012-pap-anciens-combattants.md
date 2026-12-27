@@ -495,9 +495,9 @@ L'objectif, consistant à sensibiliser chaque classe d'âge par une journée dé
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JDC
 
+<!-- tableau id=p025-t447 pages=25 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p025-t447 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -2090,9 +2090,9 @@ Par ailleurs, la sous-direction des pensions va s’engager dans une procédure 
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p067-t483 pages=67 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p067-t483 pages=67 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

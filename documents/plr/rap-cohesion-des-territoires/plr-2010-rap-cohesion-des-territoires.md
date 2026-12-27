@@ -755,12 +755,7 @@ ACTION n° 04 : Rapatriés
 
 #### OBJECTIF n° 1 : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p031-t244 pages=31 -->
-OBJECTIF n° 1 : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
-
-| INDICATEUR 1.1 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi
 
 <!-- tableau id=p031-t280 pages=31 -->
 (du point de vue du citoyen)
@@ -1863,12 +1858,7 @@ ACTION n° 02 : Information relative au logement et accompagnement des publics e
 
 #### OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
 
-<!-- tableau id=p069-t232 pages=69 -->
-OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
-
-| INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p069-t268 pages=69 -->
 (du point de vue du contribuable)
@@ -2931,10 +2921,7 @@ En ce qui concerne l’année 2010 (résultats au 1er janvier 2011), il s’agit
 <!-- p. 102 -->
 <!-- entete-page: 102 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
-<!-- tableau id=p102-t124 pages=102 -->
-| INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux (en PLUS, PLAI et PLS) en zone tendue, moyennement tendue et détendue |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux (en PLUS, PLAI et PLS) en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p102-t160 pages=102 -->
 (du point de vue du contribuable)
@@ -6459,10 +6446,7 @@ Commentaires techniques
 
 Source des données : Agence nationale de l’habitat (Anah). Mode de calcul : L’indicateur est renseigné à partir des données saisies par les services instructeurs dans l’application OP@L (outil de pilotage d’aides au logement) de l’Anah. L’énergie économisée est calculée selon la méthode de « calcul conventionnel des consommations des logements pour le diagnostic de la performance », dite 3CL/DPE (développée par le ministère chargé du logement) ou selon la méthode Dialogie (développée par l’ADEME). OBJECTIF n° 3 : Gérer de manière efficace le fonds d’aide à la rénovation thermique des logements privés
 
-<!-- tableau id=p208-t457 pages=208 -->
-| INDICATEUR 3.1 : Pourcentage de logements repérés donnant lieu à traitement étendu dans le cadre du fonds |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Pourcentage de logements repérés donnant lieu à traitement étendu dans le cadre du fonds
 
 <!-- tableau id=p208-t494 pages=208 -->
 (du point de vue de l’usager)

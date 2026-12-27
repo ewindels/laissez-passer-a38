@@ -1124,9 +1124,9 @@ Dans un contexte de forte concurrence entre principaux ports européens, la capa
 
 ### INDICATEUR 4.1 : Part modale des transports non routiers
 
+<!-- tableau id=p036-t404 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t404 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9893,9 +9893,9 @@ La notion de « sécurité industrielle » est directement corrélée aux risque
 
 ### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p292-t522 pages=292 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p292-t522 pages=292 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -10033,9 +10033,9 @@ Le MEDDE évalue en amont la dangerosité et l’impact des substances et produi
 
 ### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p296-t157 pages=296 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p296-t157 pages=296 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14416,9 +14416,9 @@ La nécessaire évolution de l’économie et de la société pour répondre aux
 
 ### INDICATEUR 1.1 : Mettre en oeuvre la stratégie nationale 2014-2020 en faveur de la transition écologique et du développement durable
 
+<!-- tableau id=p421-t450 pages=421 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p421-t450 pages=421 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14462,9 +14462,9 @@ Compte tenu des résultats enregistrés en 2012, la prévision pour 2013 est fix
 
 ### INDICATEUR 1.2 : Réaliser dans des délais raisonnables la publication des textes d’application des lois et des textes transposant les directives européennes
 
+<!-- tableau id=p422-t467 pages=422 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p422-t467 pages=422 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14516,9 +14516,9 @@ Les priorités d’action du plan « administration exemplaire » (PAE) adopté 
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p423-t643 pages=423 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p423-t643 pages=423 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14668,9 +14668,9 @@ Compte tenu des performances des véhicules récemment mis sur le marché, la pr
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p426-t563 pages=426 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p426-t563 pages=426 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14819,9 +14819,9 @@ Les prévisions 2013, 2014 et la valeur cible finale 2015 sont maintenues à 7,5
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p429-t617 pages=429 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p429-t617 pages=429 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14856,9 +14856,9 @@ Les ministères entendent maintenir leurs efforts notamment dans une approche de
 
 ### INDICATEUR 3.3 : Taux d’emploi des travailleurs handicapés au sein des deux ministères
 
+<!-- tableau id=p430-t429 pages=430 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p430-t429 pages=430 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

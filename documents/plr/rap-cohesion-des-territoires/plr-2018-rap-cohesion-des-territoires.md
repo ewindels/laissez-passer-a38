@@ -688,17 +688,13 @@ Le programme 177 comprend un budget opérationnel de programme (BOP) pour la DGC
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | % | 14 | 12 | 16 | 14 | 11 | 18 |
@@ -789,16 +785,11 @@ Par ailleurs, on observe qu’un double mouvement minore les effets du plan. D�
 
 ### Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p029-t416 pages=29 -->
-Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p029-t497 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrats pluriannuels d'objectifs et de moyens signés entre les opérateurs locaux et l'État | % | 12 | 14 | 14 | 18 | ND | 50 |
@@ -1563,17 +1554,13 @@ En 2018, l’État a donc poursuivi ses efforts pour favoriser l’accès au log
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t127 pages=55 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Aider les ménages modestes à faire face à leurs dépenses de logement |
-| INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p055-t320 pages=55 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes seules sans enfant | % | 24,8 | 25,2 | 24,6 | 25,3 | nd | 24,5 |
@@ -2228,17 +2215,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-|  |
-| --- |
-| OBJECTIF N° 1 Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p077-t320 pages=77 -->
+(du point de vue du citoyen)
+
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP 2019 s.o. | 2018 Réalisation s.o | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,6 | 8,22 | 7,2 | 7,4 | 8.64 | 6,8 |
@@ -2354,16 +2337,11 @@ La poursuite de la mobilisation du contingent réservé de l’État et la mobil
 
 ### Promouvoir la mixité sociale au sein des agglomérations
 
-<!-- tableau id=p080-t305 pages=80 -->
-Promouvoir la mixité sociale au sein des agglomérations
-
-|  |
-| --- |
-| INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p080-t410 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de communes soumises au taux de 20% |  | 497 | 474 | 277 | 441 | 351 | 199 |
@@ -2400,16 +2378,11 @@ Il est, en outre, à noter que certaines communes déficitaires rencontrent des 
 
 ### Améliorer et adapter la qualité du parc privé
 
-<!-- tableau id=p082-t152 pages=82 -->
-Améliorer et adapter la qualité du parc privé
-
-|  |
-| --- |
-| INDICATEUR 3.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p082-t233 pages=82 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements financés au titre d’opérations programmées OPAH-RU, PIG LHI et ORCOD-IN et dans le cadre de la lutte contre l’habitat indigne (LHI) ou très dégradé (TD) | % | SO | SO | 73 | SO | 76 | 73 |
@@ -2438,16 +2411,11 @@ En 2018, l’Anah a enfin contribué à la rénovation de 21 074 logements (cont
 
 ### Soutenir l’accession sociale à la propriété
 
-<!-- tableau id=p083-t268 pages=83 -->
-Soutenir l’accession sociale à la propriété
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+par catégorie de revenus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bénéficiaires du PTZ+par catégorie de revenus
 
 <!-- tableau id=p083-t349 pages=83 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bénéficiaires du PTZ+à revenus modestes (tranche 1) | % | 45 | 43 | 45 | 45 | 43 | 45 |
@@ -2470,16 +2438,11 @@ Source de données :  Ministère de la Cohésion des territoires/DGALN Données 
 
 ### Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
-<!-- tableau id=p084-t152 pages=84 -->
-Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p084-t245 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation énergétique globale des logements, corrigée des variations climatiques | TWh | 470 | 467 | 475 | 485 | nd | 451 |
@@ -2521,16 +2484,11 @@ Enfin, la TVA à taux réduit à 5,5% s’applique pour tous les travaux de rén
 
 ### Promouvoir la planification, la connaissance et le développement des territoires
 
-<!-- tableau id=p085-t244 pages=85 -->
-Promouvoir la planification, la connaissance et le développement des territoires
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p085-t325 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux global de pénétration de la planification stratégique à l'échelle du SCOT | % | 82,5 | 86,9 | 90 | 88 | 89 | 95 |
@@ -4884,17 +4842,13 @@ La rationalisation des moyens de fonctionnement portés par le programme 112 s�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p152-t127 pages=152 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p152-t320 pages=152 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés ou maintenus par les entreprises bénéficiaires de la PAT pour 100 000€ de PAT attribués | nombre | 10,7 | 26 | 33 | 33 | 33 | 17 |
@@ -4948,16 +4902,11 @@ Le second indicateur vise à mettre en évidence la pertinence des zones priorit
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p153-t630 pages=153 -->
-Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p153-t723 pages=153 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) | % | 85 | 85 | 92 | 92 | 89 | 100 |
@@ -6469,17 +6418,13 @@ Le programme des interventions territoriales de l’État (PITE) est composé de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p198-t127 pages=198 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne
 
-|  |
-| --- |
-| OBJECTIF N° 1 Reconquérir la qualité de l'eau en Bretagne |
-| INDICATEUR 1.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p198-t308 pages=198 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes | mg/L | 39,7 | 38,5 | 33 | 37,32 | 39,2 | 30 |
@@ -6520,16 +6465,11 @@ La tendance générale doit être déterminée sur plusieurs années consécutiv
 
 ### Assurer une remise à niveau des équipements structurants de la Corse
 
-<!-- tableau id=p199-t152 pages=199 -->
-Assurer une remise à niveau des équipements structurants de la Corse
-
-|  |
-| --- |
-| INDICATEUR 2.1 Qualité des équipements structurants de la Corse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p199-t233 pages=199 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gain de temps de parcours sur les grands axes routiers de Corse | Unité de temps | 2h45 | 2h40 | 2h50 | 2h45 | 2h40 | 2h55 |
@@ -6551,16 +6491,11 @@ La mise en service de la déviation de PROPRIANO envisagée en 2018 a été repo
 
 ### Préserver la biodiversité, les habitats et le caractère de zone humide du Marais poitevin
 
-<!-- tableau id=p199-t506 pages=199 -->
-Préserver la biodiversité, les habitats et le caractère de zone humide du Marais poitevin
-
-|  |
-| --- |
-| INDICATEUR 3.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone
 
 <!-- tableau id=p199-t599 pages=199 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone | ratio | 1,07 | 1,01 | 1,1 | ND | 1 | 1,1 |
@@ -6619,16 +6554,11 @@ En raison du retard pris par l’État dans l’instruction des dossiers MAEC 20
 
 ### Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
 
-<!-- tableau id=p201-t220 pages=201 -->
-Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
-
-|  |
-| --- |
-| INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p201-t313 pages=201 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance orientés des denrées végétales | % | 1,5 | 2,31 | 0,6% | 2,30 | 3,75% | 0,5 |
@@ -7876,17 +7806,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p234-t127 pages=234 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p234-t320 pages=234 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 59 | 60,4 | 60,6 | SO | SO | 64,8 |
@@ -7928,16 +7854,11 @@ A la date de rédaction de ce rapport, les données de 2018 relatives à cet ind
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-<!-- tableau id=p235-t220 pages=235 -->
-Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+dans un quartier prioritaire de la politique de la ville (QPV) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p235-t313 pages=235 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en collège REP+dans un QPV (a) | % | 76,8 | 80,3 | 78,5 | SO | 75.7 | 79,9 |
@@ -7974,16 +7895,11 @@ Les taux de réussite au diplôme national du brevet depuis la session 2015 sont
 
 ### Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-<!-- tableau id=p236-t164 pages=236 -->
-Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Écart de revenu et d’emploi entre les QPV et celui des agglomérations environnantes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Écart de revenu et d’emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p236-t245 pages=236 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations | % | 47,1 | 46,4 | 49,5 | SO | SO | 50,5 |
@@ -8013,16 +7929,11 @@ A la date de rédaction de ce rapport, les données de 2018 relatives à cet ind
 
 ### Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU et le NPNRU
 
-<!-- tableau id=p237-t152 pages=237 -->
-Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU et le NPNRU
-
-|  |
-| --- |
-| INDICATEUR 4.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine
 
 <!-- tableau id=p237-t245 pages=237 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions (en flux cumulé et dans les zones de tension A et Abis) dans le cadre du PNRU | % | 121 | 121 | 121 | SO | 122 | 121 |

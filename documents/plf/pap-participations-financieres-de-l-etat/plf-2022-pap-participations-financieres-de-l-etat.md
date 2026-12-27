@@ -547,10 +547,10 @@ Précisions méthodologiques :
 
 - Pour les représentants de l’État, il s'agit de la part des administratrices féminines dans l'ensemble des administrateurs nommés et proposés par l'État.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p021-t550 pages=21 -->
-1.1 – Rentabilité opérationnelle des capitaux employés (ROCE) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,10 +584,10 @@ L’augmentation des capitaux employés est due à l’augmentation des capitaux
 
 La prévision 2021, portant sur les comptes combinés 2021, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2022. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers de sociétés soumises aux conditions économiques futures.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Suivi et maîtrise de l'endettement
 
 <!-- tableau id=p022-t390 pages=22 -->
-1.2 – Suivi et maîtrise de l'endettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -637,10 +637,10 @@ iv. les augmentations de capital (+2,0 Mds€) principalement pour l’EPIC Bpif
 
 La prévision 2021, portant sur les comptes combinés 2021, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2022. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers de sociétés soumises aux conditions économiques futures.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
 <!-- tableau id=p023-t495 pages=23 -->
-1.3 – Taux de rendement de l'actionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,10 +708,10 @@ La recherche du meilleur coût repose sur une sélection, après une mise en con
 
 Le succès des opérations de cessions résulte également de l’intérêt qu’elles suscitent auprès des investisseurs et notamment chez les particuliers. Les opérations de cessions des participations de l’État constituent un vecteur très important d’animation et d’attractivité du marché d'actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p025-t227 pages=25 -->
-2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +774,10 @@ En 2021, à la date de rédaction du PAP 2022, une seule opération de cessions 
 
 Concernant l’indicateur 2.1, l’écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération ne peut être anticipée pour 2021 et les années suivantes ; la survenance de toute opération de cession quelle qu’elle soit en 2021 et à moyenne échéance étant, qui plus est, fortement dépendante d’un redressement progressif de la situation de marché dans un contexte de transition avant un retour à la normale.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
 <!-- tableau id=p026-t272 pages=26 -->
-2.2 – Taux des commissions versées par l'État à ses conseils (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,10 +1369,10 @@ C’est ainsi qu’en 2022, la dotation auprès de la Caisse de la Dette publiqu
 
 Les deux indicateurs permettent de mesurer la contribution des dotations du programme à la diminution de la dette nette et de la charge d’intérêt nette des APU, qu’il s’agisse directement de l’État ou d’autres participations du périmètre APU.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p043-t596 pages=43 -->
-1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,10 +1394,10 @@ La dette est établie en données nettes, afin d’éliminer l’impact du déca
 
 Bien qu’aucune recette de cession ne soit attendue en 2022, l’État souhaite amortir progressivement à partir de 2022 le surcroît de dette résultant de la crise sanitaire liée à la COVID -19 en dotant la Caisse de la dette publique à hauteur de 1,9 Md€ avec un abondement préalable du CAS « Participations financières de l’État» à partir du Budget général (Programme 369).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- tableau id=p044-t260 pages=44 -->
-1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

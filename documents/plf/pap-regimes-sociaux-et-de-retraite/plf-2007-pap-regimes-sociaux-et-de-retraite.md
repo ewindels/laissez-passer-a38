@@ -1082,10 +1082,7 @@ INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
 | € | 1 423 | 1 513 | 1 424 | 1 566 | 1 510 | 1 510 |
 <!-- /tableau -->
 
-<!-- tableau id=p048-t457 pages=48 -->
-| INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale. |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale.
 
 <!-- tableau id=p048-t498 pages=48 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
@@ -1681,10 +1678,7 @@ La présentation de l’action 07 est identique à la présentation de l’actio
 
 Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements.
 
-<!-- tableau id=p070-t269 pages=70 -->
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p070-t311 pages=70 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -1706,10 +1700,7 @@ INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droit
 | % à deux mois | % | 98,3 | ND | 97 | 97 * | 97 * | 97 * |
 <!-- /tableau -->
 
-<!-- tableau id=p070-t552 pages=70 -->
-| INDICATEUR 1.3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p070-t594 pages=70 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

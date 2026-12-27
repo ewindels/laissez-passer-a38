@@ -3003,16 +3003,13 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 
 #### Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-<!-- tableau id=p091-t253 pages=91 -->
-Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
+Programme 143 : Enseignement technique agricole
 
-|  |
-| --- |
-| Programme 143 : Enseignement technique agricole INDICATEUR 9.1 Taux de réussite aux examens  [Programme 143] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 9.1 Taux de réussite aux examens  [Programme 143]
 
 <!-- tableau id=p091-t362 pages=91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne pondérée nationale | % | 85.9 | 83,8 | 84 | 84 | 84 | 84 |
@@ -3040,16 +3037,13 @@ L’enseignement technique agricole a présenté au total 1247 élèves aux quat
 
 #### Réduire les inégalités d'accès à la pratique sportive
 
-<!-- tableau id=p092-t152 pages=92 -->
-Réduire les inégalités d'accès à la pratique sportive
+Programme 219 : Sport
 
-|  |
-| --- |
-| Programme 219 : Sport INDICATEUR 10.1 Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires [Programme 219] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 10.1 Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires [Programme 219]
 
 <!-- tableau id=p092-t273 pages=92 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de licences DOM | Milliers | 365 | 376 | 360 | 386 | 399 | 412 |
@@ -4920,16 +4914,13 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 
 #### Evaluer objectivement la prévention de la délinquance
 
-<!-- tableau id=p146-t152 pages=146 -->
-Evaluer objectivement la prévention de la délinquance
+Programme 176 : Police nationale Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 176 : Police nationale Programme 152 : Gendarmerie nationale INDICATEUR 13.1 Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes volontaires à l'intégrité physique des personnes (AVIP) constatés en zone police  [Programme 176] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 13.1 Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes volontaires à l'intégrité physique des personnes (AVIP) constatés en zone police  [Programme 176]
 
 <!-- tableau id=p146-t288 pages=146 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses (DOM-COM) | Nombre | 5263 | 3804 | En baisse | En baisse | En baisse | En baisse |
@@ -5137,16 +5128,13 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages et 
 
 #### Renforcer l'activité des services pour mieux combattre la délinquance
 
-<!-- tableau id=p150-t170 pages=150 -->
-Renforcer l'activité des services pour mieux combattre la délinquance
+Programme 176 : Police nationale Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 176 : Police nationale Programme 152 : Gendarmerie nationale INDICATEUR 14.1 Taux d'élucidation ciblés  [Programme 176] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 14.1 Taux d'élucidation ciblés  [Programme 176]
 
 <!-- tableau id=p150-t294 pages=150 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élucidation des vols avec violence (DOM-COM) | % | 15.3 | 18,5 | En hausse | En hausse | En hausse | En hausse |
@@ -5408,16 +5396,13 @@ Afin d’atteindre un taux de service externe supérieur conforme à l’objecti
 
 #### Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
-<!-- tableau id=p154-t557 pages=154 -->
-Renforcer l'efficacité dans la lutte contre l'insécurité routière
+Programme 176 : Police nationale Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 176 : Police nationale Programme 152 : Gendarmerie nationale INDICATEUR 15.1 Nombre de tués à trente jours en zone police (DOM)  [Programme 176] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 15.1 Nombre de tués à trente jours en zone police (DOM)  [Programme 176]
 
 <!-- tableau id=p154-t681 pages=154 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de tués à 30 jours en zone police | Nombre | 56 | 48 | En baisse | Stable | En baisse | En baisse |
@@ -5499,16 +5484,13 @@ Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et 
 
 #### Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes
 
-<!-- tableau id=p156-t164 pages=156 -->
-Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes
+Programme 207 : Sécurité et éducation routières
 
-|  |
-| --- |
-| Programme 207 : Sécurité et éducation routières INDICATEUR 16.1 Nombre annuel des tués (France métropolitaine et départements d'outre-mer)  [Programme 207] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 16.1 Nombre annuel des tués (France métropolitaine et départements d'outre-mer)  [Programme 207]
 
 <!-- tableau id=p156-t273 pages=156 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués (France métropolitaine) | Nombre | 3 477 |  | En baisse |  |  | En baisse |
@@ -8008,16 +7990,13 @@ Dans les prochaines années, la différence de mobilité dans le parc social ent
 
 #### Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-<!-- tableau id=p234-t365 pages=234 -->
-Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
+Programme 204 : Prévention, sécurité sanitaire et offre de soins
 
-|  |
-| --- |
-| Programme 204 : Prévention, sécurité sanitaire et offre de soins INDICATEUR 20.1 Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans  [Programme 204] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 20.1 Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans  [Programme 204]
 
 <!-- tableau id=p234-t486 pages=234 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans | % | 29.3 |  | 42.8 |  |  | 50 |
@@ -10002,16 +9981,13 @@ L’opérateur pivot en charge de la mise en œuvre de la politique française d
 
 #### Améliorer la connaissance et la conservation des patrimoines
 
-<!-- tableau id=p293-t605 pages=293 -->
-Améliorer la connaissance et la conservation des patrimoines
+Programme 175 : Patrimoines
 
-|  |
-| --- |
-| Programme 175 : Patrimoines INDICATEUR 24.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 24.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques  [Programme 175]
 
 <!-- tableau id=p293-t726 pages=293-294 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne nationale | % | 18.87 | 18,31 | >=15 | >=15 | >=15 | >=15 |
@@ -10038,16 +10014,13 @@ Les résultats obtenus en 2014 (18 %), 2015 (15,5 %) et 2016 (24,2 2% compte ten
 
 #### Donner des bases économiques et professionnelles solides à la création
 
-<!-- tableau id=p294-t588 pages=294 -->
-Donner des bases économiques et professionnelles solides à la création
+Programme 131 : Création
 
-|  |
-| --- |
-| Programme 131 : Création INDICATEUR 25.1 Effort de conventionnement avec les structures subventionnées  [Programme 131] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 25.1 Effort de conventionnement avec les structures subventionnées  [Programme 131]
 
 <!-- tableau id=p294-t697 pages=294 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne nationale | % |  |  |  |  |  |  |

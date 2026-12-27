@@ -3119,14 +3119,11 @@ A l’instar de l’action précédente, cette action n’a pas de contenu physi
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés (du point de vue du citoyen) |
-| Cet objectif est lié à la participation des armées à la politique extérieure de la France. Il s’appuie sur leur capacité à assurer des tâches de commandement en opérations à caractère international : il s'agit de satisfaire, dans une dimension politique et stratégique, aux obligations prises par la France dans le cadre de l’Union européenne et de l’OTAN. Cet objectif et les indicateurs associés sont amenés à évoluer compte tenu de leur atteinte envisagée en 2008. INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier |
-<!-- /tableau -->
+Cet objectif est lié à la participation des armées à la politique extérieure de la France. Il s’appuie sur leur capacité à assurer des tâches de commandement en opérations à caractère international : il s'agit de satisfaire, dans une dimension politique et stratégique, aux obligations prises par la France dans le cadre de l’Union européenne et de l’OTAN. Cet objectif et les indicateurs associés sont amenés à évoluer compte tenu de leur atteinte envisagée en 2008.
+
+### INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
 <!-- tableau id=p099-t348 pages=99 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -7839,14 +7836,11 @@ Dans ce contexte, l'action sociale s'inscrit comme un élément important de la 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p211-t127 pages=211 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Respecter les échéances juridiques ou légales (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Respecter les échéances juridiques ou légales (du point de vue du citoyen) |
-| Cet objectif s’attache à mesurer la qualité des services rendus par l’administration à travers le respect des échéances portant sur la fonction juridique. INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois. |
-<!-- /tableau -->
+Cet objectif s’attache à mesurer la qualité des services rendus par l’administration à travers le respect des échéances portant sur la fonction juridique.
+
+### INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
 <!-- tableau id=p211-t325 pages=211 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

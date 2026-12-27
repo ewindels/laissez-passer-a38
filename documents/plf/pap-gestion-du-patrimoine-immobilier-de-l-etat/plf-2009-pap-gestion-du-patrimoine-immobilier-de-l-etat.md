@@ -666,10 +666,7 @@ Un objectif de recensement de 250 immeubles susceptibles de faire l’objet d’
 
 L’indicateur 1.2  vise à évaluer le respect par France Domaine du programme de cessions.
 
-<!-- tableau id=p035-t372 pages=35 -->
-| INDICATEUR 1.1 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente sur le programme national des cessions de l’année |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente sur le programme national des cessions de l’année
 
 <!-- tableau id=p035-t414 pages=35 -->
 (du point de vue du citoyen)
@@ -681,10 +678,7 @@ L’indicateur 1.2  vise à évaluer le respect par France Domaine du programme 
 
 Source des données : France Domaine. Le service France Domaine lance en fin d’année un recensement des biens inutiles aux services et qui peuvent faire l’objet d’une cession dans l’année qui suit. Les services locaux du domaine et les ministères établissent ainsi une liste de biens pouvant être vendus l’année suivante. Sur cette liste, il est mesuré la part vendue dans l’année qui suit. Cet indicateur identifie donc la rapidité des cessions réalisées par France Domaine.
 
-<!-- tableau id=p035-t574 pages=35 -->
-| INDICATEUR 1.2 : Rendement moyen d’occupation des locaux (sur les opérations ayant fait l’objet d’une demande de remploi) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Rendement moyen d’occupation des locaux (sur les opérations ayant fait l’objet d’une demande de remploi)
 
 <!-- tableau id=p035-t616 pages=35 -->
 (du point de vue du contribuable)

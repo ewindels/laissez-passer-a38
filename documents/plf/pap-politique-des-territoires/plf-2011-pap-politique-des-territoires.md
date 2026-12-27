@@ -772,10 +772,7 @@ Précisions méthodologiques
 
 Source de données : Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés à l’échéance de la réalisation du programme. Explications sur la construction : La méthode de calcul de cet indicateur a été modifiée par rapport au PAP 2010 et les valeurs corrigées en conséquence. Rapport entre les emplois effectivement créés ou maintenus à la fin de la réalisation du programme et les créations ou les maintiens d’emplois prévus dans les conventions d’attribution de la PAT. (5 ans au plus après le début du programme). Lecture et pertinence : La PAT est un outil d’intervention géographiquement ciblé sur les zones les plus fragiles et dont l’attribution est conditionnée au maintien et à la création d’emplois et à la réalisation d’investissements. L’indicateur proposé permet de suivre l’effet induit de la PAT en faveur de l’emploi et de vérifier la pertinence des choix de la commission interministérielle d’aide à la localisation des activités (CIALA) au vu des résultats des décisions d’aide en termes d’emploi.
 
-<!-- tableau id=p035-t660 pages=35 -->
-| INDICATEUR 1.2 : Pourcentage des dossiers de demande PAT pour lesquels le délai d’instruction est inférieur à 90 jours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Pourcentage des dossiers de demande PAT pour lesquels le délai d’instruction est inférieur à 90 jours
 
 <!-- tableau id=p035-t696 pages=35 -->
 (du point de vue de l’usager)
@@ -845,10 +842,7 @@ Précisions méthodologiques
 
 Source des données : Agence de services et paiements (ASP) Explications sur la construction : Cet indicateur est nouveau en 2011 et se substitue à l’ancien indicateur 2.1 relatif au taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires. Ce dispositif national visant à redynamiser les sites concernés par la restructuration des unités territoriales de défense a été mis en œuvre à partir de 2009. Les premiers contrats de redynamisation de site (CRSD) ou plans locaux de restructuration (PLR) de défense n’ont été signé qu’au cours du deuxième semestre 2009, ce qui explique l’absence de prévisions sur les années antérieures à 2010. La faiblesse des prévisions d’emploi en 2010 est pour une part liée au calendrier des signatures des CRSD ou PLR mais aussi par le fait que la plupart des créations d’emplois attendues est subordonnée à la réalisation préalable d’un certain nombre d’investissements ou d’aménagements sur les sites concernés. Sont pris en compte les emplois directs créés par chacune des actions des CRSD et des PLR. L’indicateur est mesuré pendant la durée du dispositif local (3-5 ans). Les préfectures assurent la collecte des données par l’intermédiaire des maîtres d’ouvrage ou par les entreprises puis les saisissent dans le logiciel PRESAGE pour chacune des actions des dispositifs locaux. L’infocentre de PRESAGE permet l’agrégation des données concernant chacune des actions. Lecture et pertinence : Les rapports de l’infocentre de PRESAGE permettent une présentation des données totalisées au niveau national mais aussi par CRSD, par PLR, par région et  par type d’actions. Cependant, le recueil des informations par voie déclarative peut être sujet à erreur. De plus, il peut y avoir des confusions entre les notions d’emplois directs, indirects, induits et maintenus.
 
-<!-- tableau id=p037-t335 pages=37 -->
-| INDICATEUR 2.2 : Ecart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Ecart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p037-t371 pages=37 -->
 (du point de vue du citoyen)
@@ -862,10 +856,7 @@ Précisions méthodologiques
 
 Source des données : INSEE Explications sur la construction : Ecart entre le taux de création de nouvelles entreprises étendue aux reprises et aux réactivations d’entreprises dans les communes métropolitaines (hors DOM) relevant des zonages AFR (aides à finalité régionale) ou ZRR (zone de revitalisation rurale) et le taux de création de nouvelles entreprises en France entière, hors DOM. Cette comparaison concerne les secteurs de l’industrie, du commerce, des services,  de la construction, de la finance, des activités immobilières, des sociétés civiles et certains établissements publics. Lecture et pertinence : L’indicateur est ciblé exclusivement sur deux zonages permettant des exonérations fiscales au titre de l’aménagement du territoire. Les DOM ont été exclus du périmètre car ils sont zonés en totalité pour les AFR. En 2007, il y a eu un changement des bases statistiques à cause d’une modification du système d’observation des créations d’entreprises. En 2008, l’INSEE n’a pas actualisé ces bases statistiques et l’indicateur n’a pu être renseigné. Depuis 2009, l’INSEE a fourni ces mêmes statistiques en y incluant tant les reprises et les réactivations d’entreprises, que l’inclusion de nouveaux secteurs économiques comme la construction et le secteur financier.
 
-<!-- tableau id=p037-t629 pages=37 -->
-| INDICATEUR 2.3 : Nombre d’emplois directs créés et maintenus chez les maîtres d’ouvrage d’un pôle d’excellence rurale (PER) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Nombre d’emplois directs créés et maintenus chez les maîtres d’ouvrage d’un pôle d’excellence rurale (PER)
 
 <!-- tableau id=p037-t665 pages=37 -->
 (du point de vue du citoyen)

@@ -399,9 +399,9 @@ Source des données : DG Trésor / Oséo Mode de calcul : Périmètre des entrep
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p022-t157 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t157 pages=22 -->
 indicateur de la mission
 
 | a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2010 Réalisation › 14,0 (génération 2005) | 2011 Réalisation › 8,7 (génération 2006) | 2012 Prévision PAP 2012 › >=10 | 2012 Prévision actualisée › >=5 (génération 2007) | 2013 Prévision › >=10 (génération 2008) | 2015 Cible › >=10 (génération 2010) |
@@ -3897,10 +3897,7 @@ Les données économiques globales issues de la comptabilité nationale et les i
 
 - Indices économiques conjoncturels : le règlement de la Commission européenne sur les statistiques de court terme (STS) vise à harmoniser la production de ces indicateurs et à réduire leur délai de mise à disposition. Il définit le calendrier de livraison des indicateurs à Eurostat. L'objectif est de stabiliser de façon durable la ponctualité de l'INSEE. La cible de l'indicateur concernant la diffusion des comptes trimestriels et celle concernant la diffusion des indices économiques conjoncturels sont abaissées à 0 jour, l’objectif étant une diffusion de l’ensemble de ces données pérennisée sans aucun retard. Ces valeurs correspondent aux nombres de jours de retard cumulés entre les dates de diffusion effectives et les dates définies dans les engagements européens. Chaque année, 60 transmissions d’indicateurs sont effectuées vers Eurostat. De multiples incidents sont susceptibles d’impacter les délais de transmission, qu’ils soient relatifs à l’application informatique, à la chaîne de calcul des indices, à la disponibilité des serveurs ou à de possibles erreurs matérielles. La cible fixée pour 2013 se base sur la réalisation de 2011, en visant à reproduire ce même bon résultat de façon pérenne.
 
-<!-- tableau id=p117-t550 pages=117 -->
-| INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p117-t591 pages=117 -->
 (du point de vue du citoyen)
@@ -3926,9 +3923,9 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p118-t385 pages=118 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p118-t385 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

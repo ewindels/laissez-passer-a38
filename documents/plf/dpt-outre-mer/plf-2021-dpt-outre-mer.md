@@ -3939,17 +3939,13 @@ Les réalisations pour l’année 2019 font État d’une nouvelle baisse de la 
 
 ### Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
 
-<!-- tableau id=p115-t248 pages=115 -->
-Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
+### OBJECTIF DPT-968 Favoriser la poursuite d'études ou l'insertion professionnelle des jeunes à l'issue de leur scolarité secondaire
 
-|  |
-| --- |
-| OBJECTIF DPT-968 Favoriser la poursuite d'études ou l'insertion professionnelle des jeunes à l'issue de leur scolarité secondaire |
-| INDICATEUR DPT-968-1428 DPT-Taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR DPT-968-1428 DPT-Taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur
 
 <!-- tableau id=p115-t416 pages=115 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne nationale (tous établissements d'enseignement supérieur) | % | 76,2 | 78 | 80 | 80 | 82 | 84 |

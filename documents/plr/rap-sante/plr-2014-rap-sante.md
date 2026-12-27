@@ -407,17 +407,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t127 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer la participation des usagers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer la participation des usagers |
-| INDICATEUR 1.1 Taux de participation des associations aux instances de santé publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de participation des associations aux instances de santé publique
 
 <!-- tableau id=p021-t308 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des associations aux instances nationales de santé publique | % | 71,6 | 77,2 | 75 | - | 75 | > ou = 80 |
@@ -459,16 +455,11 @@ Pareillement, les agences régionales de santé nous font part :
 
 ### OBJECTIF N° 2 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-<!-- tableau id=p022-t294 pages=22 -->
-OBJECTIF N° 2 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
 <!-- tableau id=p022-t374 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA | % | 13 | 11 | 12 | 12 | 11 | < ou = 12 |
@@ -575,16 +566,11 @@ L’indicateur de quantité moyenne d’alcool pur consommé par personne est im
 
 ### OBJECTIF N° 3 Développer les bonnes pratiques alimentaires et la pratique d'une activité physique
 
-<!-- tableau id=p025-t356 pages=25 -->
-OBJECTIF N° 3 Développer les bonnes pratiques alimentaires et la pratique d'une activité physique
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de reconnaissance des campagnes de l'INPES portant sur la nutrition |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de reconnaissance des campagnes de l'INPES portant sur la nutrition
 
 <!-- tableau id=p025-t438 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de reconnaissance des campagnes de l'INPES portant sur la nutrition | % | 29 | 53 | 53 | 53 | 53 | > ou = 60 |
@@ -623,16 +609,11 @@ Les enquêtes réalisées par l’INPES montrent que les repères nutritionnels 
 
 ### OBJECTIF N° 4 Réduire les risques liés à des facteurs environnementaux
 
-<!-- tableau id=p026-t492 pages=26 -->
-OBJECTIF N° 4 Réduire les risques liés à des facteurs environnementaux
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p026-t584 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'unités de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité | % | 1,85 | 2,98 (échantillon de 17 ARS) | 1,25 | 2 | 4,13 (échantillon de 20 ARS) | < ou = 2 |
@@ -697,16 +678,11 @@ Enfin, cette politique s’inscrit dans plusieurs programmes interministériels 
 
 ### OBJECTIF N° 5 Améliorer le système de défense sanitaire en vue de faire face aux menaces
 
-<!-- tableau id=p029-t138 pages=29 -->
-OBJECTIF N° 5 Améliorer le système de défense sanitaire en vue de faire face aux menaces
-
-|  |
-| --- |
-| INDICATEUR 5.1 Pourcentage cumulé des plans nationaux et des procédures ayant fait l’objet d’une révision ou d’un retour d’expérience sur une période de 3 ans |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Pourcentage cumulé des plans nationaux et des procédures ayant fait l’objet d’une révision ou d’un retour d’expérience sur une période de 3 ans
 
 <!-- tableau id=p029-t232 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage cumulé des plans nationaux et des procédures ayant fait l’objet d’une révision ou d’un retour d’expérience sur une période de 3 ans | % | 60 | 80 | 100 |  | 80 | 100 |
@@ -733,16 +709,11 @@ La direction générale de la santé a pour objectif le déploiement de la polit
 
 ### OBJECTIF N° 6 Améliorer l'accès à la greffe
 
-<!-- tableau id=p030-t138 pages=30 -->
-OBJECTIF N° 6 Améliorer l'accès à la greffe
-
-|  |
-| --- |
-| INDICATEUR 6.1 Nombre annuel de donneurs d'organes décédés et prélevés / nombre annuel de donneurs décédés à l'hôpital et recensés dans Cristal Action |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Nombre annuel de donneurs d'organes décédés et prélevés / nombre annuel de donneurs décédés à l'hôpital et recensés dans Cristal Action
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel de donneurs d'organes décédés et prélevés / nombre annuel de donneurs décédés à l'hôpital et recensés dans Cristal Action | % | 48.1 | 48.8 | 49 | 49 | 46.7 | à la hausse |
@@ -779,16 +750,11 @@ L’indicateur pour sa part est néanmoins en baisse en 2014 par rapport à 2013
 
 ### OBJECTIF N° 7 Améliorer les fonctions de contrôle et de police sanitaire
 
-<!-- tableau id=p031-t292 pages=31 -->
-OBJECTIF N° 7 Améliorer les fonctions de contrôle et de police sanitaire
-
-|  |
-| --- |
-| INDICATEUR 7.1 Délai de traitement des autorisations de mise sur le marché (AMM) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p031-t372 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANSM : Délai moyen AMM nationale | nombre de jours | 166 | 169 | 140 | - | 177 | < ou = 110 |
@@ -808,16 +774,11 @@ Le délai moyen AMM nationale s’est dégradé en 2014, passant de 169 jours en
 
 ### OBJECTIF N° 8 Optimiser le pilotage de l'offre de soins
 
-<!-- tableau id=p032-t138 pages=32 -->
-OBJECTIF N° 8 Optimiser le pilotage de l'offre de soins
-
-|  |
-| --- |
-| INDICATEUR 8.1 Qualité de la projection annuelle réalisée chaque mois par l'Agence technique de l'information sur l'hospitalisation (ATIH) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Qualité de la projection annuelle réalisée chaque mois par l'Agence technique de l'information sur l'hospitalisation (ATIH)
 
 <!-- tableau id=p032-t232 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre la prévision et la réalisation de l'évolution des dépenses d'assurance maladie liées à l'activité des établissements de santé. | % | -0,14<p<+0,3 | 0,08<p<+0,6 | -0,2<p<+0,6 | -0,03<p<+0,09 | -0,03<p<+0,09 | -0,2<p<+0,6 |
@@ -854,16 +815,11 @@ Ainsi, l’écart constaté en pourcentage est compris entre -0.03% ; +0.09%. L�
 
 ### OBJECTIF N° 9 Adapter la formation des étudiants en fonction des besoins de santé
 
-<!-- tableau id=p033-t138 pages=33 -->
-OBJECTIF N° 9 Adapter la formation des étudiants en fonction des besoins de santé
-
-|  |
-| --- |
-| INDICATEUR 9.1 Pourcentage des étudiants en médecine s'orientant vers la médecine générale de premier recours |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Pourcentage des étudiants en médecine s'orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p033-t220 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des étudiants en médecine s'orientant vers la médecine générale de premier recours | % | 46,8 | 48,2 | 50 |  | 46,4 | 50 |
@@ -3766,17 +3722,13 @@ L’année 2014 a été marquée par un niveau d’activité soutenu du service 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles |
-| INDICATEUR 1.1 Délai moyen d'attribution de l'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen d'attribution de l'AME
 
 <!-- tableau id=p108-t320 pages=108 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 31 | 40 | orientation à la baisse | orientation à la baisse | 50 | orientation à la baisse |
@@ -3838,16 +3790,11 @@ En outre, l’effet pédagogique des contrôles effectués semble confirmé puis
 
 ### OBJECTIF N° 2 Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-<!-- tableau id=p110-t330 pages=110 -->
-OBJECTIF N° 2 Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p110-t410 pages=110 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois | % | 43 | 64 | 100 | 75 | 76 | 100 |

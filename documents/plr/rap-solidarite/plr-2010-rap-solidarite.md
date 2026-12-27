@@ -694,9 +694,9 @@ ACTION n° 02 : Expérimentation sociale et autres expériences en matière soci
 
 #### INDICATEUR 1.1 : Part des bénéficiaires du RSA sans emploi qui reprennent une activité
 
+<!-- tableau id=p031-t265 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t265 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -755,9 +755,9 @@ Cet indicateur est disponible mensuellement. Il varie toutefois de façon cycliq
 
 #### INDICATEUR 2.1 : Taux de pauvreté monétaire ancré dans le temps
 
+<!-- tableau id=p032-t536 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t536 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1817,9 +1817,9 @@ Les résultats des trois premiers sous-indicateurs révèlent une activité ains
 
 #### INDICATEUR 3.1 : Taux de sortie des mesures de protection judiciaire
 
+<!-- tableau id=p065-t212 pages=65 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p065-t212 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2887,9 +2887,9 @@ ACTION n° 06 : Pilotage du programme
 
 #### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p098-t277 pages=98 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p098-t277 pages=98 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

@@ -9369,9 +9369,9 @@ Les cibles au-delà de 2024 de ces deux sous-indicateurs, en termes de coûts (<
 
 #### 2.2 – Adéquation de l'offre de lancement européenne avec les besoins européens
 
+<!-- tableau id=p279-t542 pages=279 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p279-t542 pages=279 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

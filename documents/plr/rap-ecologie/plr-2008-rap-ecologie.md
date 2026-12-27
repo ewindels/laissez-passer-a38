@@ -989,17 +989,13 @@ ACTION n° 03 : Politique technique, action internationale et soutien au program
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer le niveau de sécurité et de qualité de service du réseau routier national
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le niveau de sécurité et de qualité de service du réseau routier national |
-| INDICATEUR 1.1 : Part du réseau routier national dans l’accidentologie totale sur le réseau routier français |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part du réseau routier national dans l’accidentologie totale sur le réseau routier français
 
 <!-- tableau id=p031-t262 pages=31 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de tués à 30 jours et blessés hospitalisés de plus de 24 heures | % | NC | 11,8 | 16 | 16 | 10,8 | 16 |
@@ -2044,17 +2040,13 @@ ACTION n° 04 : Gestion du trafic et information des usagers
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p062-t127 pages=62 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes |
-| INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p062-t262 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer) | Nombre | 4 942 | 4 838 | < 4 400 | < 4 400 | 4 444 | < 4 250 |
@@ -3624,17 +3616,13 @@ ACTION n° 06 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses |
-| INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
 
 <!-- tableau id=p102-t286 pages=102 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions | % | \+ 6,3 | \+17,4 | - 2,2 | - 4 | - 3,9 | < + 3 |
@@ -3695,12 +3683,7 @@ Cet indicateur concerne les opérations devant faire l'objet d'une évaluation e
 
 #### OBJECTIF n° 2 : Améliorer l’entretien et la qualité des infrastructures de transports ferroviaires, fluviales, portuaires et maritimes
 
-<!-- tableau id=p104-t190 pages=104 -->
-OBJECTIF n° 2 : Améliorer l’entretien et la qualité des infrastructures de transports ferroviaires, fluviales, portuaires et maritimes
-
-| INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés)
 
 <!-- tableau id=p104-t233 pages=104 -->
 (du point de vue du contribuable)
@@ -5018,17 +5001,13 @@ ACTION n° 01 : Désendettement de RFF
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer une gestion au meilleur coût de la dette ferroviaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion au meilleur coût de la dette ferroviaire |
-| INDICATEUR 1.1 : Coût moyen de la dette des établissements publics ferroviaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Coût moyen de la dette des établissements publics ferroviaires
 
 <!-- tableau id=p147-t262 pages=147 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen du stock de la dette de RFF | % | 4,76 | 5,05 | 5,2 | so | 5,1 | 5,2 |
@@ -5627,17 +5606,13 @@ ACTION n° 05 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p167-t127 pages=167 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement |
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p167-t274 pages=167 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98 | 98,02 | >97 | >98 | 98,31 | >98 |
@@ -6964,17 +6939,13 @@ ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p212-t127 pages=212 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien |
-| INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction
 
 <!-- tableau id=p212-t274 pages=212 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction. | % | 18 | 9 | 8 | - | non disponible | 6 |
@@ -8083,17 +8054,13 @@ ACTION n° 02 : Recherche dans le domaine météorologique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p248-t127 pages=248 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe |
-| INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures
 
 <!-- tableau id=p248-t274 pages=248 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat du Modèle Arpège de Météo-France | m | 17,1 | 16,9 | <16 | 16,5 | 16,3 | <16 |
@@ -8233,10 +8200,7 @@ Le périmètre comptable des activités commerciales de l’établissement a év
 
 L’exercice 2008 s’est achevé avec une réduction de 2,4 M€ du chiffre d’affaires hors taxes qui revient au niveau de 2006 à 41,9 M€ (-5,4%) pour une recette de 44,3 M€ enregistrée en 2007. Ce bilan global, qui résulte principalement d’une forte diminution des appels (-20% soit -3,7 M€) vers les kiosques téléphoniques et minitel offrant un accès aux bulletins météorologiques départementaux, masque cependant certains éléments positifs ressortant de l’analyse des différents postes de recettes. Il faut en effet d’abord noter la poursuite de la progression des recettes Internet (+11%) à 4,1 M€, chiffre en retrait par rapport aux prévisions mais qui reste satisfaisant compte tenu des opérations de mise en place d’un nouveau site Internet en cours d’année. Une progression plus forte est d’ailleurs attendue en 2009. Par ailleurs, les produits professionnels poursuivent leur croissance à 21,3 M€ HT (+3,9%). Ceux-ci représentaient 18,9 M€ HT en 2004 et ont donc progressé de 2,4 M€ sur les 4 années du contrat d’objectifs 2005-2008 (+12,7%). On notera, concernant l’appréciation de Météo-France par ses usagers, le maintien à un bon niveau des résultats du taux de confiance des français dans les prévisions météorologiques ainsi que le résultat positif obtenu sur la satisfaction des clients professionnels ayant fait appel à Météo-France. Globalement et si le bilan de l’année 2008 peut apparaître négatif par rapport à l’indicateur retenu, il n’en reste pas moins que de nombreux éléments positifs figurent dans le bilan de l’exercice, et notamment le maintien du site de Météo-France parmi les trente sites Internet les plus visités. OBJECTIF n° 4 : Maintenir au meilleur niveau mondial le Centre national de recherche météorologique, dans le domaine de la modélisation opérationnelle du temps et du changement climatique
 
-<!-- tableau id=p252-t442 pages=252 -->
-| INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Nombre de publications de niveau international par les chercheurs de l’établissement public
 
 <!-- tableau id=p252-t485 pages=252 -->
 (du point de vue du citoyen)
@@ -8996,17 +8960,13 @@ ACTION n° 06 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p276-t127 pages=276 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir l’aménagement équilibré des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir l’aménagement équilibré des territoires |
-| INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p276-t274 pages=276 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | taux global de pénétration de la planification dans les territoires urbains | % | 43 | 46 | 58 | 49 | 48,2 | 80 |
@@ -9186,12 +9146,7 @@ S’agissant de l’indicateur 4-1, l’objectif pour 2009 est de maintenir ces 
 
 #### OBJECTIF n° 5 : Apporter aux collectivités une assistance pour leur permettre d’exercer leurs compétences en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
 
-<!-- tableau id=p282-t190 pages=282 -->
-OBJECTIF n° 5 : Apporter aux collectivités une assistance pour leur permettre d’exercer leurs compétences en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
-
-| INDICATEUR 5.1 : Indicateur de satisfaction des élus pour les prestations de l’État en ingénierie d’appui territorial |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.1 : Indicateur de satisfaction des élus pour les prestations de l’État en ingénierie d’appui territorial
 
 <!-- tableau id=p282-t233 pages=282 -->
 (du point de vue de l’usager)
@@ -10261,17 +10216,13 @@ ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p314-t127 pages=314 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques |
-| INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000
 
 <!-- tableau id=p314-t262 pages=314 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Age moyen | ans | 7,9 | 7,2 | 7,0 | 6,9 | 6,5 | 6 |
@@ -10317,15 +10268,15 @@ Commentaires techniques
 
 L’indicateur « nombre de licences » permet de déterminer la diffusion du référentiel à grande échelle (RGE). Son calcul s’effectue en évaluant un nombre « virtuel » de licences correspondant aux postes départementaux de RGE existants. Cet indicateur est créé à l’occasion du le PLF 2008. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p315-t356 pages=315 -->
-|  |
-| --- |
-| Malgré la progression de la diffusion de licences au moyen d’Internet, l’indicateur revient au niveau de 2006 (-182) compte tenu de la situation économique défavorable de fin 2008, qui a conduit un certain nombre d’acheteurs à différer ou annuler leurs commandes. OBJECTIF n° 3 : Optimiser l’équilibre des sources de financement de l’opérateur |
-| INDICATEUR 3.1 : Taux de ressources propres par an, et budget annuel de l’IGN |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Malgré la progression de la diffusion de licences au moyen d’Internet, l’indicateur revient au niveau de 2006 (-182) compte tenu de la situation économique défavorable de fin 2008, qui a conduit un certain nombre d’acheteurs à différer ou annuler leurs commandes.
+
+#### OBJECTIF n° 3 : Optimiser l’équilibre des sources de financement de l’opérateur
+
+#### INDICATEUR 3.1 : Taux de ressources propres par an, et budget annuel de l’IGN
 
 <!-- tableau id=p315-t519 pages=315 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de ressources propres | % | 54,4 | 60,1 | 54,0 | 57,9 | 56,6 | 55 |
@@ -11285,17 +11236,13 @@ ACTION n° 09 : Contrôle de la sûreté nucléaire et de la radioprotection
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p346-t127 pages=346 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et naturels majeurs
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter l’exposition aux risques technologiques et naturels majeurs |
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
 <!-- tableau id=p346-t274 pages=346 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l’inspection (en ETPT) | ratio | 24,9 | 25 | 25 | 25 | 24,4 | 26 |
@@ -14824,17 +14771,13 @@ ACTION n° 04 : Prestations à certains retraités des mines
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p445-t127 pages=445 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables |
-| INDICATEUR 1.1 : Effet des certificats d’économies d’énergie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Effet des certificats d’économies d’énergie
 
 <!-- tableau id=p445-t274 pages=445 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) | % | 0,03 | 1,1 | 2,9 | 2,9 | 3,24 | 2,9 |
@@ -17019,17 +16962,13 @@ ACTION n° 25 : Commission nationale du débat public
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p505-t127 pages=505 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer les délais d’élaboration et la qualité de la règlementation nationale, communautaire et internationale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les délais d’élaboration et la qualité de la règlementation nationale, communautaire et internationale |
-| INDICATEUR 1.1 : Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours
 
 <!-- tableau id=p505-t286 pages=505 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours | % | 86 | 89 | 87 | 88 | 71,4 | 90 |

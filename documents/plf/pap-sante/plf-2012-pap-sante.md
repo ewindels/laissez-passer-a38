@@ -1051,9 +1051,9 @@ Sur les thématiques liées au dépistage du cancer du sein et au diagnostic du 
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p046-t504 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t504 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1099,9 +1099,9 @@ Enfin, les données collectées s’arrêtent au 30 septembre 2010. Il manque do
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p047-t481 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t481 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1147,9 +1147,9 @@ Source des données : Institut national de la statistique et des études économ
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p048-t387 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t387 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1252,10 +1252,7 @@ Pareillement, l’eau issue des installations de production et acheminée jusqu�
 
 La mise à disposition de la population d’une eau de bonne qualité sanitaire participe à la bonne santé de la population : la loi relative à la politique de santé publique et le plan national Santé-Environnement II fixent des objectifs contribuant à la garantie d’une eau distribuée de qualité. L’indicateur présenté ci-dessous obéit à une disposition réglementaire et constitue une information obligatoirement transmise à la commission européenne ; les cas de non-conformité peuvent donner lieu à contentieux.
 
-<!-- tableau id=p050-t605 pages=50 -->
-| INDICATEUR 4.1 : Pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité
 
 <!-- tableau id=p050-t642 pages=50 -->
 (du point de vue de l’usager)

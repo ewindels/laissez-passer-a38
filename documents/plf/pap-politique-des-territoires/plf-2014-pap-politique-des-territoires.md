@@ -1825,10 +1825,7 @@ L’objectif principal de l’action 8 du PITE consiste à réduire l’expositi
 
 Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
-<!-- tableau id=p068-t269 pages=68 -->
-| INDICATEUR 4.1 : Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p068-t306 pages=68 -->
 (du point de vue du citoyen)

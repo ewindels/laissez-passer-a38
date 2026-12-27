@@ -673,16 +673,11 @@ Il est par ailleurs noté une baisse du nombre de fédérations sportives prése
 
 ### Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
-<!-- tableau id=p029-t252 pages=29 -->
-Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rang sportif de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p029-t332 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2016 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été | rang | 6 | 6 | 5 | 5 | 5 | 5 |

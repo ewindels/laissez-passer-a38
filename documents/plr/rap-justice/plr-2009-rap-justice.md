@@ -918,17 +918,13 @@ ACTION n° 08 : Support à l’accès au droit et à la justice
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile |
-| INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
 <!-- tableau id=p034-t262 pages=34 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 16,16 | 15,1 | 16 | 15,2 | 15,3 | <16 |
@@ -1175,10 +1171,7 @@ Source des données : Casier judiciaire national, Exploitation des données stat
 
 Mode de calcul : Il s’agit du nombre de décisions pénales rejetées par le Casier judiciaire national sur l’ensemble des décisions qui lui sont envoyées dans l’année. Le taux de rejet correspond aux décisions dont le contenu fait obstacle à leur enregistrement par le Casier judiciaire national. Il peut s’agir d’erreur sur la forme (erreur sur l’état civil, fautes de frappes, ...) ou sur le fond (erreur sur la légalité de la peine, sur sa durée, ...) Pour cet indicateur comme pour le suivant (2.3), l’attention des chefs de cour a été vivement appelée lors des derniers dialogues de gestion, afin de les sensibiliser à un suivi systématique de ces indicateurs (publiés trimestriellement) et à réagir rapidement en cas de trop forte augmentation. La même demande de vigilance sera répétée dans le cadre des dialogues de gestion 2010.
 
-<!-- tableau id=p039-t213 pages=39 -->
-| INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
 
 <!-- tableau id=p039-t255 pages=39 -->
 (du point de vue de l’usager)
@@ -1212,10 +1205,7 @@ Source des données : Les données sont enregistrées par le greffe de la Cour d
 
 Mode de calcul : Il s’agit du nombre d’affaires pénales faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues en appel (décisions en matière criminelle, correctionnelle, d’application des peines et d’instruction), et non plus rapporté aux seuls pourvois portés devant la Cour de cassation. Ne sont pas comptabilisées, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Les données concernant l’activité pénale des cours d’appel sont disponibles en juillet n+1.
 
-<!-- tableau id=p039-t652 pages=39 -->
-| INDICATEUR 2.5 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.5 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p039-t694 pages=39 -->
 (du point de vue du contribuable)
@@ -3874,17 +3864,13 @@ ACTION n° 04 : Soutien et formation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p116-t127 pages=116 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires |
-| INDICATEUR 1.1 : Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l’établissement) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l’établissement)
 
 <!-- tableau id=p116-t274 pages=116 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’évasions sous garde pénitentiaire directe | Ratio | 1,98 | 0,8 | < 3,5 | <3,5 | 3,4 | < 3 |
@@ -4117,10 +4103,7 @@ Commentaires techniques
 
 6 régions pénitentiaires disposent de lits dans des unités hospitalières sécurisées interrégionales. Le taux d’occupation des UHSI stagne par rapport à 2008. La moyenne de 66 % cache des disparités régionales fortes, allant de 44 % à 80 %, liées à des politiques locales. 2 régions, Lyon et Marseille, affichent un taux respectif de 75 % 80 % dépassant largement l’objectif fixé de 70 % en 2009. 2 autres régions, Lille et Paris, n’atteigne pas l’objectif fixé car leur zone de desserte apparaît insuffisante. Ainsi, l’UHSI de Lille qui affiche un taux d’occupation de 56% devrait pouvoir optimiser le taux d’occupation de la structure du fait de l’extension du ressort de l’UHSI à la région Picardie. Il convient de rappeler que l’administration pénitentiaire n’a pas la  maîtrise de cet indicateur dans la mesure où les admissions en UHSI relèvent de l’autorité médicale. Parallèlement, il faut noter que les extractions médicales ont augmenté entre 2008 et 2009 de plus de 10 %. Précisions méthodologiques : Sources de données : DAP/Sous-direction des personnes placées sous main de justice - bureau des politiques sociales et d’insertion (bureau référent) Fréquence : annuelle au 31 décembre. OBJECTIF n° 6 : Favoriser les conditions d’insertion professionnelle des détenus
 
-<!-- tableau id=p122-t574 pages=122 -->
-| INDICATEUR 6.1 : Pourcentage de détenus bénéficiant d’une formation générale ou professionnelle (avec un nombre d’heures plancher) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.1 : Pourcentage de détenus bénéficiant d’une formation générale ou professionnelle (avec un nombre d’heures plancher)
 
 <!-- tableau id=p122-t617 pages=122 -->
 (du point de vue du citoyen)
@@ -4142,10 +4125,7 @@ Il est rappelé que pour l’enseignement, l’unité de mesure est l’heure de
 
 Les deux ratios de cet indicateur sont calculés à partir des données de l’enquête réalisée une fois par an sur une semaine de référence où les personnes comptabilisées doivent être inscrites au cours de manière régulière. En 2009, 14 277 personnes ont été scolarisées lors de cette semaine de référence, ce chiffre reste constant par rapport à 2008. Par contre en raison de la baisse de la population pénale hébergée par rapport à l’année passée, le taux de scolarisation augmente de 22,8% à 23,4%. Le nombre d’heures d’encadrement de l’enseignement est en 2009 de 487 008 «heures-groupe», en augmentation de 4 % par rapport à 2008 du fait de la création de 12 nouveaux postes d’enseignants. Compte tenu du taux relativement constant de scolarisation autour de 23% depuis quelques années, et en raison des nouvelles dispositions prévues par l’article 27 de la loi pénitentiaire : cet article qui instaure une obligation d’activités, notamment pour les condamnés illettrés ou non francophones, le taux de scolarisation dans les prochaines années pourrait être porté au-delà du réalisé actuel. Précisions méthodologiques : Le numérateur comptabilise le nombre de détenus suivant un cours d’enseignement général ou effectuant un stage de formation professionnelle au cours d’une semaine de référence. Les deux catégories de formation (élèves, stagiaires rémunérés ou non rémunérés de la formation professionnelle) seront distinguées. Les personnes comptabilisées doivent être inscrites aux cours de manière régulière. Le dénominateur comptabilise le nombre de personnes écrouées et présentes dans l’établissement au 1er jour de la semaine de référence. L’évolution de cet indicateur dépend du taux de l’effectif des personnes détenues, élément qui n'est pas maîtrisé par l'administration pénitentiaire. Par ailleurs, plusieurs autres éléments ont également une incidence : en période de surpopulation, l’organisation des formations peut être perturbée en maison d’arrêt ; la structure du parc limite le développement de la formation (exemple : dans les très petites maisons d’arrêt où l’installation d’une formation est impossible), tandis que l’âge, et plus particulièrement le vieillissement de la population, peut être un facteur d’inappétence en matière de formation. Sources de données : Les données sont extraites de l’applicatif ATF de GIDE DAP/Sous-direction des personnes placées sous main de justice - bureau du travail, de la formation et de l’emploi (bureau référent). Fréquence : annuelle.
 
-<!-- tableau id=p123-t362 pages=123 -->
-| INDICATEUR 6.2 : Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.2 : Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle)
 
 <!-- tableau id=p123-t404 pages=123 -->
 (du point de vue du citoyen)
@@ -5832,17 +5812,13 @@ ACTION n° 04 : Formation (Ecole nationale de Protection judiciaire de la jeunes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p169-t127 pages=169 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Optimiser le parcours du jeune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le parcours du jeune |
-| INDICATEUR 1.1 : Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p169-t274 pages=169 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures d’investigation civil | jours | 17 | 15 | 12 | 14 | 15 | < 12 |
@@ -7678,17 +7654,13 @@ ACTION n° 04 : Médiation familiale et espaces de rencontre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p219-t127 pages=219 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle |
-| INDICATEUR 1.1 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d’aide juridictionnelle est supérieur à deux mois |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d’aide juridictionnelle est supérieur à deux mois
 
 <!-- tableau id=p219-t274 pages=219 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d’aide juridictionnelle est supérieur à deux mois | % | 22 | 19 | 14 | 15 | 18 | inférieur à 10 |
@@ -7725,15 +7697,15 @@ Mode de calcul : Le mode de calcul de cet indicateur a évolué depuis juillet 2
 
 Le changement de méthode implique une rupture dans la série des réalisations, car les données 2007 n’ont pas été reconstituées. Dans le tableau les données 2007 et 2008 sont comparables, et les données 2009 sont calculées selon la nouvelle méthode. Dans l’analyse des résultats, le commentaire porte sur les données 2009 et les données 2008 recalculées selon la nouvelle méthode ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p220-t195 pages=220 -->
-|  |
-| --- |
-| Le coût de traitement moyen calculé selon la méthode retenue pour 2009 s’élève à 17,18 € pour 2008 (17,23 € au RAP 2008 avec la méthode antérieure) contre 17,09 € en 2009. La baisse du coût moyen induite par la diminution des effectifs affectés à un nombre d’affaires est légèrement atténuée par la hausse de la masse salariale (0,4%). OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Le coût de traitement moyen calculé selon la méthode retenue pour 2009 s’élève à 17,18 € pour 2008 (17,23 € au RAP 2008 avec la méthode antérieure) contre 17,09 € en 2009. La baisse du coût moyen induite par la diminution des effectifs affectés à un nombre d’affaires est légèrement atténuée par la hausse de la masse salariale (0,4%).
+
+#### OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
+
+#### INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 <!-- tableau id=p220-t382 pages=220 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle | % | 8 | 8,6 | 10 | 8 | 8 | 12 |
@@ -8693,10 +8665,7 @@ ACTION n° 10 : Action sociale ministérielle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p252-t188 pages=252 -->
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société
 
 #### INDICATEUR 1.1 : Taux de publication des décrets d’application des lois
 
@@ -8745,17 +8714,15 @@ Il s’agit du coût de la rémunération des personnels affectés au départeme
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p254-t126 pages=254 -->
-ANALYSE DES RÉSULTATS
+La différence constatée entre la réalisation 2008 et la réalisation 2009 correspond à l’affectation de personnels d’encadrement supplémentaire, au sein du département des ressources humaines, lié à la réorganisation du secrétariat général.
 
-|  |
-| --- |
-| La différence constatée entre la réalisation 2008 et la réalisation 2009 correspond à l’affectation de personnels d’encadrement supplémentaire, au sein du département des ressources humaines, lié à la réorganisation du secrétariat général. OBJECTIF n° 3 : Optimiser la gestion des projets immobiliers |
-| INDICATEUR 3.1 : Respect des délais de livraison des opérations pour les opérations livrées dans l’année en pourcentage (pour les opérations supérieures à 1 M€ et hors opérations PPP) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### OBJECTIF n° 3 : Optimiser la gestion des projets immobiliers
+
+#### INDICATEUR 3.1 : Respect des délais de livraison des opérations pour les opérations livrées dans l’année en pourcentage (pour les opérations supérieures à 1 M€ et hors opérations PPP)
 
 <!-- tableau id=p254-t288 pages=254 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépassement de la durée en valeur absolue pour les opérations judiciaires | Mois | 35 | 154 | 116 | 77 | 31 | 10 |

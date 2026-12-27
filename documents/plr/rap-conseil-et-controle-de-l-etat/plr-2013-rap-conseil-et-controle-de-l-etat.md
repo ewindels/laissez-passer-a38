@@ -465,9 +465,9 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p023-t265 pages=23 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p023-t265 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1935,9 +1935,9 @@ Le CESE consolide sa politique d’accueil des évènements au CESE. Les évène
 
 ### INDICATEUR 1.1 : Production intellectuelle du CESE
 
+<!-- tableau id=p065-t277 pages=65 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p065-t277 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2931,9 +2931,9 @@ Le taux de prise en compte des corrections proposées par la Cour, soit 78 %, es
 
 ### INDICATEUR 2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
+<!-- tableau id=p088-t478 pages=88 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p088-t478 pages=88 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

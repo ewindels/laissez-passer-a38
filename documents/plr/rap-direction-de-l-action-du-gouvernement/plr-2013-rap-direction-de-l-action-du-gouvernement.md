@@ -418,9 +418,9 @@ Enfin, du point de vue de l’usager, le secrétariat général de la défense e
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p018-t265 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t265 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -527,9 +527,9 @@ Le nombre de visiteurs uniques mensuels de la toile gouvernementale s’est éle
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p021-t692 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t692 pages=21 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -547,9 +547,9 @@ Sources des données : Les données sont fournies par la division des systèmes 
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p022-t298 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t298 pages=22 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -570,9 +570,9 @@ Sources des données : Les données sont fournies par la division du patrimoine 
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p023-t157 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t157 pages=23 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -607,9 +607,9 @@ Sources des données Les données sont fournies par la division du patrimoine et
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p024-t169 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t169 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -623,9 +623,9 @@ Sources des données Les données sont fournies par la sous-direction des ressou
 
 ### INDICATEUR 3.6 : Efficience de la fonction achat
 
+<!-- tableau id=p024-t473 pages=24 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p024-t473 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -877,9 +877,9 @@ La prise en compte de la dimension SI dès la conception des politiques publique
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p034-t250 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t250 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4245,10 +4245,7 @@ La visibilité du CCNE dans les médias a été légèrement supérieure aux pr�
 
 La hausse de la fréquentation du site internet du CCNE est liée d’une part, à cette actualité et d’autre part, à la refonte du site qui a permis d’en améliorer l’ergonomie. OBJECTIF n° 3 : Renforcer l’efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
-<!-- tableau id=p121-t339 pages=121 -->
-| INDICATEUR 3.1 : Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Pour les services de télévision et de radio, nombre de fréquences nouvelles autorisées, conventionnées et nombre de modifications réalisées
 
 <!-- tableau id=p121-t376 pages=121 -->
 (du point de vue de l’usager)
@@ -4442,9 +4439,9 @@ Compte tenu de leurs limites intrinsèques et pour mieux faire écho aux nouveau
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p126-t238 pages=126 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p126-t238 pages=126 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4463,9 +4460,9 @@ Défenseur des droits Sources des données : Les données sont fournies par le d
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p127-t157 pages=127 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p127-t157 pages=127 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4489,9 +4486,9 @@ Conseil supérieur de l’audiovisuel (CSA) Sous-indicateur 3 : « ratio d’ent
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p128-t377 pages=128 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p128-t377 pages=128 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4512,9 +4509,9 @@ Mode de calcul : Les résultats sont obtenus à partir du quotient suivant : Num
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p129-t231 pages=129 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p129-t231 pages=129 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

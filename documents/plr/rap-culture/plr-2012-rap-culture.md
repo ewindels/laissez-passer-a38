@@ -677,9 +677,9 @@ On appelle fonds accessibles, les fonds classés. Les fonds sont dits classés l
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p026-t327 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t327 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4806,9 +4806,9 @@ Les perspectives stratégiques du programme « Création » s’articulent autou
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p134-t265 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t265 pages=134 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7685,9 +7685,9 @@ Le ministère approfondira ses partenariats interministériels, dans le cadre de
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p216-t265 pages=216 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p216-t265 pages=216 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7715,9 +7715,9 @@ L’enquête sur l’insertion des diplômés 2009 affiche un résultat supérie
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p217-t602 pages=217 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p217-t602 pages=217 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7736,10 +7736,7 @@ NB2 : l’augmentation d’1/2 point du résultat de l’indicateur revient à f
 
 Sources des données : l’outil de collecte et d’analyse ministériel OPUS permet de centraliser les informations des DRAC. Les données des années 2010, 2011 et 2012 portent sur 23 DRAC ; pour 2012, trois DRAC  n’ont pas été en mesure de renseigner les indicateurs relatifs à l’éducation artistique et culturelle (Guyane, Haute-Normandie, Réunion). Les données relatives au nombre d’enfants scolarisés dans les différentes régions sont issues des informations fournies aux DRAC par le ministère de l’Éducation nationale.
 
-<!-- tableau id=p218-t181 pages=218 -->
-| INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p218-t218 pages=218 -->
 (du point de vue de l’usager)
@@ -7824,9 +7821,9 @@ Ont été comptabilisées les dépenses de fonctionnement courant sur l'action 2
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p221-t432 pages=221 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p221-t432 pages=221 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7849,9 +7846,9 @@ Il est à noter que, conformément aux règles arrêtées par la direction du bu
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p221-t696 pages=221 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p221-t696 pages=221 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7887,9 +7884,9 @@ Source des données : Sous-direction des systèmes d’information.
 
 ### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p222-t330 pages=222 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p222-t330 pages=222 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7910,9 +7907,9 @@ Périmètre : Ces données sont calculées pour les neuf sites de l’administra
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p222-t600 pages=222 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p222-t600 pages=222 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

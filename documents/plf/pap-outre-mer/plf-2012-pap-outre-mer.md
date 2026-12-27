@@ -594,9 +594,9 @@ Concernant le deuxième sous-indicateur, l’écart constaté en 2010 entre le t
 
 #### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p026-t561 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t561 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -643,9 +643,9 @@ L’indicateur 2.2 mesure, en référence à la convention d’objectifs et de m
 
 #### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p028-t326 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t326 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -2166,9 +2166,9 @@ La politique conduite par le ministère en charge de l’outre-mer au travers de
 
 #### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p073-t582 pages=73 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p073-t582 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -2198,10 +2198,7 @@ N.B.:
 
 - L’indicateur porte, à compter du PAP 2009, sur le dispositif de la convention d’action foncière (CAFO) mis en place en 2009 en remplacement de la convention de programmation urbaine (CPU) qui n’a pas pu être mise en œuvre.
 
-<!-- tableau id=p074-t155 pages=74 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p074-t191 pages=74 -->
 (du point de vue de l’usager)

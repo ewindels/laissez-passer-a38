@@ -1327,9 +1327,9 @@ En 2025, le budget du FAST a été revu à la baisse (2,2 M€ en AE contre 3,4 
 
 #### 9.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p039-t399 pages=39 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p039-t399 pages=39 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -1366,9 +1366,9 @@ L’augmentation est cependant limitée par la libération prévue du site du 19
 
 #### 9.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p040-t190 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t190 pages=40 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -1402,9 +1402,9 @@ Un taux global de glissement calendaire ou budgétaire, de 20 %, est la norme au
 
 #### 9.3 – Efficience de la fonction achat
 
+<!-- tableau id=p040-t697 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t697 pages=40 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

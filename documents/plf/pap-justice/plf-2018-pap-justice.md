@@ -636,17 +636,13 @@ La constitution de pôles de compétence au sein des tribunaux de grande instanc
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'efficacité de la justice
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'efficacité de la justice |
-| INDICATEUR 1.1 mission Délai moyen de traitement des procédures civiles, hors procédures courtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p023-t290 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 15,7 | 16,4 | 15,5 | 15,5 | 15,5 | 15,5 |
@@ -1174,16 +1170,11 @@ L’aspect conjoncturel de la hausse des deux taux de cassation est corrigé dan
 
 ### Rendre plus efficaces la réponse pénale, l'exécution et l'aménagement des peines
 
-<!-- tableau id=p041-t152 pages=41 -->
-Rendre plus efficaces la réponse pénale, l'exécution et l'aménagement des peines
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)
 
 <!-- tableau id=p041-t232 pages=41 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avec les mesures de rappel à la loi | % | 40,9 | 42 | 43,5 | 42,5 | 43,5 | 45 |
@@ -1337,16 +1328,11 @@ Enfin, le développement de la dématérialisation est susceptible de permettre 
 
 ### Moderniser la gestion de la justice
 
-<!-- tableau id=p045-t312 pages=45 -->
-Moderniser la gestion de la justice
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale
 
 <!-- tableau id=p045-t392 pages=45 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale | € | 347 | 366 | 280 | 310 | 310 | 300 |
@@ -7221,17 +7207,13 @@ S'agissant de la politique immobilière de l'administration centrale, plusieurs 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p197-t127 pages=197 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien |
-| INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p197-t290 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart budgétaire agrégé (immobilier judiciaire) | % | SO | 2,55 | 2.09 | 3,57 | 4,04 | 2,25 |

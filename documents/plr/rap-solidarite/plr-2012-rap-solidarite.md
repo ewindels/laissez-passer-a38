@@ -508,9 +508,9 @@ Le programme est décliné en un seul budget opérationnel de programme (BOP) na
 
 #### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
 
+<!-- tableau id=p021-t277 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t277 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -522,12 +522,9 @@ Commentaires techniques
 
 Chaque reprise d’emploi est comptabilisée, même si elle ne concerne qu’une activité de quelques heures au cours du trimestre. La méthode de calcul de cet indicateur a changé depuis le RAP 2011 et tient compte désormais d’une moyenne sur quatre trimestres. Il s’agit de la moyenne sur les 4 trimestres du ratio : (Foyers présents en T-1 avec revenus d’activité de la Déclaration Trimestrielle de Revenu (DTR) nuls et présents en T avec revenus d’activité de la DTR non nuls) / (Foyers bénéficiaires du socle seul en T-1) La réalisation 2012 est de 7,1 %, obtenue sur la base des trimestres T4 2011 à T3 2012. Comme chaque année, on ne dispose que fin mars de la donnée de décembre qui permettrait d’indiquer la moyenne sur la période T1 2012 à T4 2012. Toutefois, l’année dernière, le chiffre de décembre n’avait pas modifié la moyenne calculée 3 mois plus tôt (7,3 %). On peut donc d’ores et déjà considérer que cet indicateur est une nouvelle fois en baisse.
 
-<!-- tableau id=p021-t489 pages=21 -->
 Source des données : fichiers CNAF, CCMSA et ASP
 
-| INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire
 
 <!-- tableau id=p021-t525 pages=21 -->
 (du point de vue du citoyen)
@@ -1682,9 +1679,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 #### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p055-t367 pages=55 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p055-t367 pages=55 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2727,9 +2724,9 @@ INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d’ac
 
 #### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p088-t277 pages=88 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p088-t277 pages=88 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5363,9 +5360,9 @@ Le taux de consommation des crédits de personnel (titre 2) s’est élevé à 9
 
 #### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p162-t265 pages=162 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p162-t265 pages=162 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5381,9 +5378,9 @@ Le ratio d’efficience de la gestion des ressources humaines correspond au rati
 
 #### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p162-t540 pages=162 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p162-t540 pages=162 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5412,9 +5409,9 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 
 #### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p163-t388 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t388 pages=163 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5454,9 +5451,9 @@ Source des données : direction des affaires financières, informatiques, immobi
 
 #### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p164-t409 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t409 pages=164 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5472,9 +5469,9 @@ Mode de calcul : ce ratio retient les coûts d’entretien courant. Ceux-ci comp
 
 #### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p164-t663 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t663 pages=164 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5513,9 +5510,9 @@ Le résultat propre au ratio d’entretien courant, légèrement supérieur à c
 
 #### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p166-t212 pages=166 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p166-t212 pages=166 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5534,10 +5531,7 @@ Mode de calcul : pour le sous-indicateur 3.1.1 Le délai moyen est calculé ains
 
 - directive A échue en février de l’année n-1, transposée en février de l’année n : 12 - directive B échue en juin de l’année n, transposée en décembre de l’année n : 6 - directive C échue en juin de l’année n-2, toujours pas transposée en décembre de l’année n : 31 - directive D transposée l’année n avec 2 mois d’avance, pas de “ bonus ” : 0 - directive E échue l’année n-3 et transposée en n-1 : non prise en compte (comptabilisée sur l’indicateur de l’année n-1) Total du retard des 4 directives (ABCD) = 49. Toutes les directives échues en l’année n (décembre inclus) ou les années précédentes et non encore transposées sont prises en compte. Exemple: 15 directives échues pour un total de 350 mois. Calcul de l’indice : (49+350)/(4+15) = 21 mois La valeur exacte de l’indicateur pour une année donnée est établie en tout début de l’année suivante.
 
-<!-- tableau id=p166-t586 pages=166 -->
-| INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p166-t627 pages=166 -->
 (du point de vue du citoyen)

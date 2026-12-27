@@ -769,17 +769,13 @@ L’Autorité de régulation des communications électroniques et des postes (AR
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises |
-| INDICATEUR 1.1 mission Ecart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Ecart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p029-t320 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par Bpifrance financement et le taux de croissance de la valeur ajoutée des entreprises comparables | points | 8 (génération 2010) | 6,6 (génération 2011) | >=10 (génération 2012) | >=10 (génération 2012) | 8,7 | >=10 (génération 2014) |
@@ -885,16 +881,11 @@ Le taux de survie des entreprises similaires est estimé sur la base de la derni
 
 ### Améliorer la qualité et l'efficacité du soutien aux entreprises à l'exportation
 
-<!-- tableau id=p031-t206 pages=31 -->
-Améliorer la qualité et l'efficacité du soutien aux entreprises à l'exportation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export
 
 <!-- tableau id=p031-t288 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience du dispositif d'Ubifrance de soutien aux entreprises à l'export | ratio | 15,8 | 15,02 | ND | SO | ND | ND |
@@ -938,16 +929,11 @@ Il convient de souligner qu’en parallèle, le contrat d’objectifs et de perf
 
 ### Assurer le fonctionnement loyal et sécurisé des marchés
 
-<!-- tableau id=p032-t170 pages=32 -->
-Assurer le fonctionnement loyal et sécurisé des marchés
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC)
 
 <!-- tableau id=p032-t262 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) | % | 41,5 | 42,3 | 41,5 | 42 | 42,4 | 42 |
@@ -988,16 +974,11 @@ L’indicateur 3.2 illustre la volonté de la DGCCRF d’exploiter pleinement le
 
 ### Promouvoir l'offre touristique de qualité et le tourisme social
 
-<!-- tableau id=p033-t152 pages=33 -->
-Promouvoir l'offre touristique de qualité et le tourisme social
-
-|  |
-| --- |
-| INDICATEUR 4.1 Impact des politiques sociales de l'ANCV |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Impact des politiques sociales de l'ANCV
 
 <!-- tableau id=p033-t232 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre cumulé de bénéficiaires de l'action sociale | nombre | 226 325 | 227 100 | 233 500 | 250 000 | 238 400 | 253 340 |
@@ -3917,17 +3898,13 @@ Ce programme a ainsi permis de s’engager auprès des collectivités à cofinan
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t127 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022 |
-| INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- tableau id=p106-t320 pages=106 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 | % | 9 | 25 | 40 | 38 | 38 | 60 |
@@ -4274,17 +4251,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t127 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p119-t332 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des comptes trimestriels | Jours | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -4318,16 +4291,11 @@ Les indices économiques conjoncturels ont eux aussi été envoyés à Eurostat 
 
 ### Traiter l'enquête de recensement dans les délais qui assurent la qualité
 
-<!-- tableau id=p120-t152 pages=120 -->
-Traiter l'enquête de recensement dans les délais qui assurent la qualité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits
 
 <!-- tableau id=p120-t244 pages=120 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -4352,16 +4320,11 @@ Comme les autres années, les trois phases du processus se sont déroulées conf
 
 ### Alléger la charge de réponse des entreprises aux enquêtes statistiques
 
-<!-- tableau id=p121-t152 pages=121 -->
-Alléger la charge de réponse des entreprises aux enquêtes statistiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA)
 
 <!-- tableau id=p121-t244 pages=121 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) | temps en mn | < 55 min | < 53 min | <= 50 min | <= 50 min | < 50 min | <= 50 min |
@@ -4386,16 +4349,11 @@ L'effet de ces dispositions est mesuré par le calcul du temps médian de répon
 
 ### Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
 
-<!-- tableau id=p122-t158 pages=122 -->
-Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
-
-|  |
-| --- |
-| INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- tableau id=p122-t250 pages=122 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 en Euros constants (base 100 en 2006) | indice | 91,0 | 102,4 | <= 102 | 105,0 | 106,3 | <= 100 |
@@ -5593,17 +5551,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p152-t127 pages=152 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p152-t332 pages=152 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du PIB |  |  |  |  |  |  |  |
@@ -5674,16 +5628,11 @@ En ce qui concerne l’indicateur 1.3  : La prévision 2014 effectuée en PLF 20
 
 ### Contribuer à l'accessibilité et à la clarté de la norme fiscale
 
-<!-- tableau id=p154-t354 pages=154 -->
-Contribuer à l'accessibilité et à la clarté de la norme fiscale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p154-t436 pages=154 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | 57,65 | 74,32 | 75 | 75 | 86,6 | ND |
@@ -5704,16 +5653,11 @@ En 2015, les textes législatifs en matière fiscale requéraient la publication
 
 ### Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
-<!-- tableau id=p155-t152 pages=155 -->
-Assurer l'efficacité du réseau international de la Direction générale du Trésor
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
 <!-- tableau id=p155-t244 pages=155 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des services économiques (SE) mettant à disposition du public, notamment les entreprises, via le site internet de la DG Trésor, une information économique actualisée de leur pays de résidence | % | ND | 81 | 85 | 85 | 79 | 95 |
@@ -5731,16 +5675,11 @@ La proportion de services économiques mettant une information économique perti
 
 ### Assurer un traitement efficace du surendettement
 
-<!-- tableau id=p155-t536 pages=155 -->
-Assurer un traitement efficace du surendettement
-
-|  |
-| --- |
-| INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p155-t617 pages=155 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier sur l'ensemble de la procédure | mois | 4,09 | 4,03 | 3,9 | 3,9 | 3,77 | 3,84 |

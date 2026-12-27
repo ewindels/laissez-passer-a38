@@ -702,9 +702,9 @@ La comparaison entre 2010 et 2011 fait apparaître une baisse de 1,4 % du chiffr
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p030-t486 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t486 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2012 Cible PAP 2011 |
@@ -726,9 +726,9 @@ Les règles régissant le fonds d’aide aux quotidiens d’information politiqu
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p031-t157 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t157 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
@@ -3905,9 +3905,9 @@ La quasi intégralité des productions propres de la chaîne (magazines, JT, fla
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p135-t212 pages=135 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p135-t212 pages=135 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |

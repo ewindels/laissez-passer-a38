@@ -456,9 +456,9 @@ En outre, dans son discours du 29 novembre 2012, lors de l’assemblée pléniè
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p021-t503 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t503 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -492,9 +492,9 @@ Source des données : Institut national de veille sanitaire (InVS).
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p022-t169 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t169 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -509,9 +509,9 @@ I - Taux de participation au dépistage organisé du cancer du sein pour les fem
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p022-t487 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t487 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

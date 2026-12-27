@@ -380,17 +380,13 @@ INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et cond
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t128 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
 
-|  |
-| --- |
-| OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire |
-| INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p020-t337 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | 66,9 | 68,8 | 68,7 | 69,24 | non disponible | >65 |
@@ -833,17 +829,13 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t128 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Renforcer l'orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l'agriculture
 
-|  |
-| --- |
-| OBJECTIF 1 Renforcer l'orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l'agriculture |
-| INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- tableau id=p035-t289 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programmes pluriannuels : part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l'agriculture | % | 93,3 | 92 | 90 | 90 | 93 | 90 |

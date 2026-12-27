@@ -659,9 +659,9 @@ La formation diplômante est un sous-ensemble de ce qu’on peut définir de man
 
 ### INDICATEUR 1.1 : Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale
 
+<!-- tableau id=p028-t169 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t169 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1161,9 +1161,9 @@ La prime d’excellence scientifique (PES) créée en juillet 2009 contribue à 
 
 ### INDICATEUR 3.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p038-t567 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t567 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1768,9 +1768,9 @@ La prévision 2014 est une évolution tendancielle moyenne calculée en vue de l
 
 ### INDICATEUR 5.4 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p051-t169 pages=51 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p051-t169 pages=51 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -7190,9 +7190,9 @@ La présence de la science française au meilleur niveau international se manife
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p189-t514 pages=189 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p189-t514 pages=189 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -7439,9 +7439,9 @@ L'Espace européen de la recherche (EER), conçu au sens large, regroupe des pol
 
 ### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne
 
+<!-- tableau id=p199-t169 pages=199 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p199-t169 pages=199 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -10588,9 +10588,9 @@ Le second indicateur bibliométrique (1.2) est qualitatif : il mesure l’influe
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p295-t584 pages=295 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p295-t584 pages=295 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -10775,9 +10775,9 @@ Cet objectif et ses deux indicateurs sont communs avec le programme 172 :
 
 ### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p302-t462 pages=302 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p302-t462 pages=302 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -12585,9 +12585,9 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p354-t351 pages=354 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p354-t351 pages=354 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -13946,10 +13946,7 @@ Au vu des ratios actuellement constatés, un objectif de 1 brevet au moins par m
 
 Via son volet espace, le programme « Écosystèmes d’excellence » doit permettre à la France de conserver son leadership dans le secteur spatial au plan européen. Les moyens supplémentaires mobilisés dans ce cadre devront permettre l’augmentation du volume de la coiffe du lanceur Ariane 5 pour élargir son exploitation dans l’attente de la mise en service du lanceur Ariane 6 ainsi que l’adaptation des filières actuelles de satellites géostationnaires à la propulsion électrique.
 
-<!-- tableau id=p392-t265 pages=392 -->
-| INDICATEUR 4.1 : Part du marché « ouvert » des lancements de satellites prise par la nouvelle version d’Ariane 5 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part du marché « ouvert » des lancements de satellites prise par la nouvelle version d’Ariane 5
 
 <!-- tableau id=p392-t302 pages=392 -->
 (du point de vue de l’usager)
@@ -14474,9 +14471,9 @@ L’objectif n°1 porte à la fois sur l’excellence de la recherche, qui tradu
 
 ### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p413-t487 pages=413 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p413-t487 pages=413 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -16951,9 +16948,9 @@ Les prévisions et la cible sont des extrapolations de la valeur de l’indice d
 
 ### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p496-t441 pages=496 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p496-t441 pages=496 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -18525,10 +18522,7 @@ Par ailleurs, un effort prioritaire a été consenti aux actions de recherche et
 
 Le ministère de la défense a entrepris une réforme de sa gouvernance de la science, recherche et technologie (S&T), qui a été validée en 2013. L’un des principes de cette nouvelle gouvernance est l’augmentation du périmètre d’intervention, en ajoutant aux études amont les activités menées sur subventions, et ceci afin de garantir la cohérence des actions menées et l’optimisation de l’emploi des ressources. Il s’agit, dans le cadre d’une concertation et d’une coopération du ministère avec la recherche civile, et avec les deux opérateurs bénéficiaires du programme (CNES et CEA), d’élaborer des projets de recherche duale d’intérêt défense bien identifiés, notamment par des orientations données à des programmes civils ou par l’adaptation de technologies civiles pour répondre à des besoins défense, à court et moyen terme. Le programme contribue également au cofinancement d’activités d’études et de recherche à caractères scientifique et technologique, qui permettent à la Défense de connaître très en amont les avancées de la recherche civile susceptibles d’être exploitées à plus ou moins long terme dans les systèmes d’armes.
 
-<!-- tableau id=p539-t418 pages=539 -->
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p539-t454 pages=539 -->
 (du point de vue du citoyen)
@@ -20227,9 +20221,9 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 
 ### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p593-t375 pages=593 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p593-t375 pages=593 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

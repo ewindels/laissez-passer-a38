@@ -788,12 +788,7 @@ ACTION n° 02 : Amélioration des dispositifs en faveur de l’emploi des person
 
 ### OBJECTIF n° 1 : Favoriser l’accès et le retour à l’emploi
 
-<!-- tableau id=p031-t232 pages=31 -->
-OBJECTIF n° 1 : Favoriser l’accès et le retour à l’emploi
-
-| INDICATEUR 1.1 : Taux de retour à l’emploi durable des publics prioritaires et des personnes résidant en ZUS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de retour à l’emploi durable des publics prioritaires et des personnes résidant en ZUS
 
 <!-- tableau id=p031-t274 pages=31 -->
 (du point de vue du citoyen)
@@ -913,10 +908,7 @@ Ratio (budget de la nouvelle institution consacré à l’intermédiation) / (no
 
 *La cible 2011 ne pourra être précisée qu’à l’issue des travaux menés par le comité technique rattaché au comité de suivi de la convention tripartite signée en avril 2009 par l’Etat, Pôle emploi et l’Unédic et la mise en place progressive d’une comptabilité analytique au sein de Pôle emploi. Source des données : Pôle emploi
 
-<!-- tableau id=p035-t175 pages=35 -->
-| INDICATEUR 2.4 : Nombre de seniors de plus de 50 ans ayant bénéficié d’une mise en relation positive sur le nombre de seniors inscrits comme demandeurs d’emploi |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Nombre de seniors de plus de 50 ans ayant bénéficié d’une mise en relation positive sur le nombre de seniors inscrits comme demandeurs d’emploi
 
 <!-- tableau id=p035-t217 pages=35 -->
 (du point de vue de l’usager)
@@ -930,10 +922,7 @@ Commentaires techniques
 
 Ratio entre le nombre de seniors de plus de 50 ans ayant bénéficié d’une mise en relation positive dans l’année et le nombre de seniors inscrits comme demandeurs d’emploi de catégorie 1, 2 et 3 au début de l’année considérée. Evolution de l’indicateur dans le PAP 2010 : cet indicateur n’a pas été reconduit au sein du PAP joint au PLF 2010 et est remplacé par un sous-indicateur « seniors de plus de 50 ans inscrits à Pôle emploi » dans l’indicateur 1.1. Source des données : Pôle emploi
 
-<!-- tableau id=p035-t418 pages=35 -->
-| INDICATEUR 2.5 : Pourcentage de demandeurs d’emploi satisfaits des services rendus par l’opérateur unique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.5 : Pourcentage de demandeurs d’emploi satisfaits des services rendus par l’opérateur unique
 
 <!-- tableau id=p035-t460 pages=35 -->
 (du point de vue de l’usager)
@@ -1078,10 +1067,7 @@ Proportion de salariés en contrats aidés (CIE, CAE et CAV) qui ont été reçu
 <!-- p. 39 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 39 -->
 
-<!-- tableau id=p039-t134 pages=39 -->
-| INDICATEUR 3.4 : Taux d’insertion dans l’emploi durable des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.4 : Taux d’insertion dans l’emploi durable des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie)
 
 <!-- tableau id=p039-t177 pages=39 -->
 (du point de vue du citoyen)
@@ -3626,17 +3612,13 @@ ACTION n° 03 : Développement de l’emploi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p111-t127 pages=111 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle (objectif transversal)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’effectivité du contrôle de la formation professionnelle (objectif transversal) |
-| INDICATEUR 1.1 : Part de la masse financière contrôlée sur la masse contrôlable |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part de la masse financière contrôlée sur la masse contrôlable
 
 <!-- tableau id=p111-t262 pages=111 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la masse financière contrôlée sur la masse contrôlable | % | 2,50 | 2,69 | 3,20 | 2,80 | 4,43 | 3,40 |
@@ -3672,12 +3654,7 @@ L’Etat est, dans sa fonction régalienne de contrôle, garant de la bonne util
 
 ### OBJECTIF n° 2 : Développer la GPEC dans les PME au bénéfice des salariés les plus fragilisés par les mutations économiques
 
-<!-- tableau id=p113-t190 pages=113 -->
-OBJECTIF n° 2 : Développer la GPEC dans les PME au bénéfice des salariés les plus fragilisés par les mutations économiques
-
-| INDICATEUR 2.1 : Part des entreprises de moins de 300 salariés ayant engagé une démarche de GPEC 6 mois après avoir bénéficié d’un appui conseil |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des entreprises de moins de 300 salariés ayant engagé une démarche de GPEC 6 mois après avoir bénéficié d’un appui conseil
 
 <!-- tableau id=p113-t233 pages=113 -->
 (du point de vue du contribuable)
@@ -5958,17 +5935,13 @@ ACTION n° 04 : Lutte contre le travail illégal
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p182-t127 pages=182 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Cibler l’activité de contrôle des services d’inspection du travail sur des priorités de la politique du travail
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Cibler l’activité de contrôle des services d’inspection du travail sur des priorités de la politique du travail |
-| INDICATEUR 1.1 : Part des contrôles portant sur 5 priorités de la politique du travail |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des contrôles portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p182-t274 pages=182 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrôles portant sur 5 priorités de la politique du travail | % | 31,81 | 31,31 | 35 | 32 | 30,66 | 35 |
@@ -7392,17 +7365,13 @@ ACTION n° 07 : Fonds social européen - Assistance technique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p219-t127 pages=219 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la qualité du pilotage du niveau régional et des opérateurs |
-| INDICATEUR 1.1 : Part des crédits déconcentrés gérés au niveau régional |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des crédits déconcentrés gérés au niveau régional
 
 <!-- tableau id=p219-t262 pages=219 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 111 amélioration de la qualité de l’emploi et des relations du travail | % | 84 | 87 | 86 |  | 82 | 100 |
@@ -7530,10 +7499,7 @@ Le schéma stratégique de gestion des ressources humaines de la mission, arrêt
 
 La combinaison de ces orientations conduit à mener une politique de réduction des effectifs assortie d’une requalification des effectifs. Plus particulièrement, l’application de l’objectif interministériel en matière de diminution de l’emploi public conduit à mettre davantage en lumière les déséquilibres territoriaux. En effet, dans un contexte de réduction globale des effectifs, le taux de vacances national moyen tend à se réduire significativement, entraînant mécaniquement une dégradation du résultat de l’indicateur 2.2, sans pour autant que la situation réelle dans ces régions ne soit dégradée en termes de ressources humaines. Enfin, la mission Travail et Emploi pérennise ses objectifs en faveur des travailleurs handicapés. Ainsi, en 2009, elle maintient la part des bénéficiaires de l’obligation d’emploi à un niveau supérieur aux obligations légales grâce à la mise en œuvre d’un plan de recrutement spécifique qui favorise l’insertion professionnelle de ces travailleurs. OBJECTIF n° 3 : Améliorer l’accueil et l’information des publics
 
-<!-- tableau id=p222-t314 pages=222 -->
-| INDICATEUR 3.1 : Part des personnes déclarant bien connaître les grandes orientations du ministère pour lutter contre le chômage |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Part des personnes déclarant bien connaître les grandes orientations du ministère pour lutter contre le chômage
 
 <!-- tableau id=p222-t357 pages=222 -->
 (du point de vue de l’usager)

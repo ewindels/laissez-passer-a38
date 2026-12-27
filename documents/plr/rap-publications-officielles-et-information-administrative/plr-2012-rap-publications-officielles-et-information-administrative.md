@@ -603,12 +603,7 @@ La DILA a franchi en 2012 une nouvelle étape de modernisation de la diffusion l
 
 ##### OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
-<!-- tableau id=p024-t178 pages=24 -->
-OBJECTIF n° 2 : Optimiser la production et la diffusion des données
-
-| INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public » |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
 <!-- tableau id=p024-t215 pages=24 -->
 (du point de vue du contribuable)
@@ -1523,9 +1518,9 @@ La vérification d’aptitude (VA) clôturant ce projet devrait être signée au
 
 ##### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p050-t265 pages=50 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p050-t265 pages=50 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1543,9 +1538,9 @@ Commentaires : L’acquisition de nouveaux postes s’inscrit depuis 2012 dans l
 
 ##### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p050-t455 pages=50 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p050-t455 pages=50 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1563,9 +1558,9 @@ Commentaires : Il est tenu compte du nombre de fiches de paie établies chaque m
 
 ##### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
+<!-- tableau id=p050-t639 pages=50 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p050-t639 pages=50 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1590,9 +1585,9 @@ Comme les années précédentes, ce sont trois ratios interministériels qui son
 
 ##### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
+<!-- tableau id=p051-t551 pages=51 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p051-t551 pages=51 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

@@ -463,14 +463,11 @@ Cette action retrace l’activité des services administratifs placés auprès d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Réduire les délais de jugement (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Réduire les délais de jugement (du point de vue de l’usager) |
-| La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock. INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock. |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock.
+
+### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock.
 
 <!-- tableau id=p024-t313 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |

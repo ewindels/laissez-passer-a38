@@ -10196,9 +10196,9 @@ A ce stade de la procédure alors qu’on observe jusqu’alors une stabilisatio
 
 #### 1.2 – Efficience de la gestion immobilière
 
+<!-- tableau id=p284-t187 pages=284 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p284-t187 pages=284 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -10226,9 +10226,9 @@ A partir de 2025, lorsque le ministère aura été regroupé à la suite de la l
 
 #### 1.3 – Indicateur transversal d'efficience de la fonction achats
 
+<!-- tableau id=p284-t543 pages=284 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p284-t543 pages=284 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

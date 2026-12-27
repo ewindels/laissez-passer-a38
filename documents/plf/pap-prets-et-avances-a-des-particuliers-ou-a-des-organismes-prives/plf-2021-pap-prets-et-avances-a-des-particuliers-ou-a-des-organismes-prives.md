@@ -616,10 +616,10 @@ Il convient enfin de noter qu’en 2020, deux types de prêts FDES ont été acc
 <!-- p. 26 -->
 <!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p026-t158 pages=26 -->
-1.1 – Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,10 +660,10 @@ Les premiers prêts participatifs du FDES sont attendus pour septembre 2020.
 <!-- p. 27 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 27 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p027-t199 pages=27 -->
-1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,10 +1596,10 @@ Le caractère stratégique des entreprises bénéficiaires s’apprécie notamm
 
 A la création du dispositif, le nombre de bénéficiaires a été estimé à 500 entreprises. Il est estimé à 150 d’ici la fin 2020. En cas de poursuite du dispositif, suite par ailleurs à son élargissement aux ETI, le nombre de bénéficiaires pourrait atteindre 500.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de défaillance des entreprises soutenues au 31/12/2020, au 31/12/2021, au 31/12/2022
 
 <!-- tableau id=p066-t428 pages=66 -->
-1.1 – Taux de défaillance des entreprises soutenues au 31/12/2020, au 31/12/2021, au 31/12/2022 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1623,10 +1623,10 @@ Compte tenu de l’aide apportée à ces entreprises en 2020, il est attendu un 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 67 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Effet de levier sur l’apport d’autres financements
 
 <!-- tableau id=p067-t158 pages=67 -->
-1.2 – Effet de levier sur l’apport d’autres financements (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,10 +1649,10 @@ Par ailleurs, les Régions disposent de budgets d’intervention très limités 
 
 Sur les premiers dossiers, l’effet de levier est conforme aux prévisions. Plus précisément, soit l’État intervient seul (effet de levier nul) soit pour boucler le plan de financement (effet de levier potentiellement supérieur à 20%). Cela étant, l’élargissement aux ETI devrait aboutir à un atterrissage conforme aux prévisions.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de recouvrement
 
 <!-- tableau id=p067-t490 pages=67 -->
-1.3 – Taux de recouvrement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1674,10 +1674,10 @@ Compte tenu de l’aide apportée à ces entreprises en 2020, et des profils d�
 <!-- p. 68 -->
 <!-- entete-page: 68 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué
 
 <!-- tableau id=p068-t158 pages=68 -->
-1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1706,10 +1706,10 @@ En cas de prolongation du dispositif, la part des entreprises industrielles de 5
 
 Le dispositif vise à soutenir les entreprises en leur apportant en urgence la liquidité nécessaire pour éviter un état de cessation des paiements. Une mesure de son efficacité sera d’apprécier le montant moyen des avances et prêts accordés par salarié concerné et le nombre d’emplois et d’entreprises sauvés grâce à ce dispositif.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Montant moyen des avances ou prêts par emploi concerné
 
 <!-- tableau id=p068-t576 pages=68 -->
-2.1 – Montant moyen des avances ou prêts par emploi concerné (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1735,10 +1735,10 @@ Au 31 août 2020, la moyenne constatée est de 15 140 € par emplois.
 <!-- p. 69 -->
 <!-- entete-page: PLF 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 69 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d’entreprises soutenues
 
 <!-- tableau id=p069-t182 pages=69 -->
-2.2 – Nombre d’entreprises soutenues (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1759,10 +1759,10 @@ Il était estimé à la création du dispositif au début de la crise sanitaire 
 
 En vue d'une prolongation du dispositif, la prévision d’entreprises soutenues pour 2021 est de 350.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d’emplois soutenus
 
 <!-- tableau id=p069-t453 pages=69 -->
-2.3 – Nombre d’emplois soutenus (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

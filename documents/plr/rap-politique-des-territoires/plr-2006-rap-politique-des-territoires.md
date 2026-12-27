@@ -719,14 +719,9 @@ ACTION n° 07 : Information et communication
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Accroître les suites données aux rapports ou expertises d’inspection (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Accroître les suites données aux rapports ou expertises d’inspection (du point de vue de l’usager) |
-| INDICATEUR 1.1 : % des recommandations des inspections ou du Conseil général des ponts et chaussées (CGPC) ayant donné lieu à des suites dans un délai de 24 mois |
-<!-- /tableau -->
+### INDICATEUR 1.1 : % des recommandations des inspections ou du Conseil général des ponts et chaussées (CGPC) ayant donné lieu à des suites dans un délai de 24 mois
 
 Unité 2004 Réalisation
 
@@ -742,14 +737,15 @@ Cible PAP 2006
 
 %
 
-<!-- tableau id=p029-t405 pages=29 -->
-Commentaires techniques : La construction de cet  indicateur s’est heurtée à des difficultés méthodologiques. Il n’a pas été repris dans le PAP 2007. ANALYSE DES RÉSULTATS
+Commentaires techniques : La construction de cet  indicateur s’est heurtée à des difficultés méthodologiques. Il n’a pas été repris dans le PAP 2007.
 
-|  |
-| --- |
-| La construction de cet indicateur s’est heurtée à des difficultés méthodologiques. Le PAP 2006 n’avait pas prévu de valeur cible pour cet objectif et il n’est pas possible de présenter une valeur observée dans le RAP. Cet indicateur n’a pas été retenu dans le PAP 2007 du nouveau programme SPPE. OBJECTIF n° 2 : Améliorer la diffusion des éléments stratégiques, prospectifs et statistiques  au public, aux pouvoirs publics et aux acteurs des politiques du ministère et du débat public (du point de vue du citoyen et de l’usager) |
-| INDICATEUR 2.1 : Taux de croissance du nombre de consultations des informations publiées. |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+La construction de cet indicateur s’est heurtée à des difficultés méthodologiques. Le PAP 2006 n’avait pas prévu de valeur cible pour cet objectif et il n’est pas possible de présenter une valeur observée dans le RAP. Cet indicateur n’a pas été retenu dans le PAP 2007 du nouveau programme SPPE.
+
+### OBJECTIF n° 2 : Améliorer la diffusion des éléments stratégiques, prospectifs et statistiques  au public, aux pouvoirs publics et aux acteurs des politiques du ministère et du débat public (du point de vue du citoyen et de l’usager)
+
+### INDICATEUR 2.1 : Taux de croissance du nombre de consultations des informations publiées.
 
 <!-- tableau id=p029-t579 pages=29 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -2169,14 +2165,9 @@ ACTION n° 06 : Soutien au programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p075-t127 pages=75 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir l’aménagement durable et solidaire des territoires (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir l’aménagement durable et solidaire des territoires (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Indice de perception par les acteurs concernés de l’efficacité des interventions de l’Etat dans le domaine de la planification et de l’aménagement. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indice de perception par les acteurs concernés de l’efficacité des interventions de l’Etat dans le domaine de la planification et de l’aménagement.
 
 Unité 2004 Réalisation
 
@@ -3206,14 +3197,9 @@ ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p112-t127 pages=112 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques (du point de vue du citoyen et de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques (du point de vue du citoyen et de l’usager) |
-| INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000.
 
 <!-- tableau id=p112-t274 pages=112 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -3257,12 +3243,11 @@ INDICATEUR 2.1 : Disponibilité des composantes du RGE.
 
 Commentaires techniques : Le pourcentage du territoire où une composante est disponible est le ratio de la surface de cette composante disponible aux utilisateurs sur la surface totale du territoire national que couvrira le RGE. Pour la composante parcellaire, le dénominateur correspond à la surface du territoire couvert par le plan cadastral sous forme numérique (soit à peu près la moitié du territoire). Pour la composante adresse, l’indicateur porte, conformément au COM, sur la disponibilité d’une première version. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p113-t403 pages=113 -->
-|  |
-| --- |
-| L'objectif pour la composante topographique est quasiment atteint en 2006. La base complète (100% du territoire) devrait être disponible à la fin du premier semestre 2007. L'indicateur relatif à la BD Parcellaire est en léger retard en 2006 (53% réalisé contre une prévision de 60%). Des livraisons non conformes aux spécifications de la part des sous-traitants ont retardé la disponibilité de cette base de données. La valeur 2006 pour la composante adresse est, quant à elle, conforme à la prévision. OBJECTIF n° 3 : Optimiser l’équilibre des sources de financement (du point de vue du contribuable) |
-| INDICATEUR 3.1 : Respect de l’équilibre prévu de financement de l’Institut géographique national (IGN). |
-<!-- /tableau -->
+L'objectif pour la composante topographique est quasiment atteint en 2006. La base complète (100% du territoire) devrait être disponible à la fin du premier semestre 2007. L'indicateur relatif à la BD Parcellaire est en léger retard en 2006 (53% réalisé contre une prévision de 60%). Des livraisons non conformes aux spécifications de la part des sous-traitants ont retardé la disponibilité de cette base de données. La valeur 2006 pour la composante adresse est, quant à elle, conforme à la prévision.
+
+### OBJECTIF n° 3 : Optimiser l’équilibre des sources de financement (du point de vue du contribuable)
+
+### INDICATEUR 3.1 : Respect de l’équilibre prévu de financement de l’Institut géographique national (IGN).
 
 <!-- tableau id=p113-t577 pages=113 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4123,14 +4108,9 @@ ACTION n° 04 : Soutien au programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p142-t127 pages=142 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat. |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat.
 
 <!-- tableau id=p142-t286 pages=142 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4139,12 +4119,9 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Montant des apports financiers des partenaires en valeur absolue | M€ | 32,7 | 33,3 | 33 | 34 | 41,4 | 33 |
 <!-- /tableau -->
 
-<!-- tableau id=p142-t408 pages=142 -->
 Commentaires techniques : ces chiffres sont provisoires car les comptes consolidés du GIE Maison de la France n’ont pas encore été finalisés.
 
-| INDICATEUR 1.2 : Effet de levier induit par la subvention de l’État au G.I.P. ODIT-France sur d’autres sources de financement. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Effet de levier induit par la subvention de l’État au G.I.P. ODIT-France sur d’autres sources de financement.
 
 <!-- tableau id=p142-t450 pages=142 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4155,10 +4132,7 @@ Commentaires techniques : ces chiffres sont provisoires car les comptes consolid
 
 Le GIP ODIT-France a réalisé l’objectif qui lui était assigné quant à la part des partenariats pour le financement des études qu’il a conduit en 2006. En outre, s’agissant des ventes de publication, des recettes liées aux journées techniques, aux séminaires et aux rencontres, à l’assistance à maîtrise d’ouvrage et au produit des cotisations des membres, elles ont nettement dépassé l’objectif du PAP 2006 (0,892 M€) puisqu’elles s’établissent à 0,940 M€.
 
-<!-- tableau id=p142-t600 pages=142 -->
-| INDICATEUR 1.3 : Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme.
 
 <!-- tableau id=p142-t642 pages=142 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4174,14 +4148,13 @@ Commentaires techniques : La réalisation 2006 est en légère diminution par ra
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p143-t136 pages=143 -->
-ANALYSE DES RÉSULTATS
+Globalement, il apparaît que l’objectif assigné aux trois opérateurs visant à mobiliser des partenariats financiers a été atteint. En effet, la diversification des financements a connu une progression importante entre 2005 et 2006.
 
-|  |
-| --- |
-| Globalement, il apparaît que l’objectif assigné aux trois opérateurs visant à mobiliser des partenariats financiers a été atteint. En effet, la diversification des financements a connu une progression importante entre 2005 et 2006. OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Promotion de l’image touristique de la France et de ses savoir-faire. INDICATEUR 2.1 : Nombre de connexions au site "franceguide.com". |
-<!-- /tableau -->
+### OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 01 : Promotion de l’image touristique de la France et de ses savoir-faire.
+
+### INDICATEUR 2.1 : Nombre de connexions au site "franceguide.com".
 
 <!-- tableau id=p143-t308 pages=143 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4219,14 +4192,13 @@ Commentaires techniques : Il convient de préciser que les valeurs du 2ème sous
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p144-t126 pages=144 -->
-ANALYSE DES RÉSULTATS
+L’action de Maison de la France est mesurée notamment par la performance du site et par la valorisation des retombées dans la presse des opérations que le groupement d’intérêt économique entreprend. Pour 2006, les réalisations sont très proches des valeurs actualisées lors du PAP 2007.
 
-|  |
-| --- |
-| L’action de Maison de la France est mesurée notamment par la performance du site et par la valorisation des retombées dans la presse des opérations que le groupement d’intérêt économique entreprend. Pour 2006, les réalisations sont très proches des valeurs actualisées lors du PAP 2007. OBJECTIF n° 3 : Favoriser l’amélioration de l’offre touristique pour répondre aux attentes du marché et orienter la demande en accompagnant les démarches qualité (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Économie du tourisme. INDICATEUR 3.1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle. |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Favoriser l’amélioration de l’offre touristique pour répondre aux attentes du marché et orienter la demande en accompagnant les démarches qualité (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 02 : Économie du tourisme.
+
+### INDICATEUR 3.1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle.
 
 <!-- tableau id=p144-t310 pages=144 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -5578,14 +5550,11 @@ ACTION n° 04 : Soutien
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p186-t127 pages=186 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser la compétitivité et la création d’emplois dans les territoires. (du point de vue du citoyen, de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser la compétitivité et la création d’emplois dans les territoires. (du point de vue du citoyen, de l’usager et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Attractivité et développement économique. INDICATEUR 1.1 : Rapport des taux d’évolution d’offres d’emploi entre les zones PAT industrie sur lesquelles un projet a été récemment primé et l’ensemble du territoire national |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Attractivité et développement économique.
+
+### INDICATEUR 1.1 : Rapport des taux d’évolution d’offres d’emploi entre les zones PAT industrie sur lesquelles un projet a été récemment primé et l’ensemble du territoire national
 
 <!-- tableau id=p186-t296 pages=186 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -6802,14 +6771,11 @@ ACTION n° 08 : Accueil des demandeurs d’asile en Rhône-Alpes
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p226-t127 pages=226 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’efficacité et la sécurité du transport fluvial ainsi que l’intermodalité voie fluviale/voie ferrée, en préservant la biodiversité de la bande rhénane (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’efficacité et la sécurité du transport fluvial ainsi que l’intermodalité voie fluviale/voie ferrée, en préservant la biodiversité de la bande rhénane (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Le Rhin et la bande rhénane - Alsace. INDICATEUR 1.1 : Part du  rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Le Rhin et la bande rhénane - Alsace.
+
+### INDICATEUR 1.1 : Part du  rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens
 
 <!-- tableau id=p226-t296 pages=226 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

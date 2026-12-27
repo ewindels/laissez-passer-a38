@@ -1530,10 +1530,7 @@ La réussite de la politique contractuelle outre-mer repose également sur la ca
 
 Précisions méthodologiques : Source des données : Préfectures, hauts commissariats, administrations supérieures. Explications sur la construction de l’indicateur : L’indicateur se mesure chaque année, en cumulé à partir de la première année du contrat. Est calculée, pour chaque dispositif contractualisé, la différence entre le taux de cofinancement de l’Etat sur les opérations engagées depuis le début de l’exécution du contrat et le taux de cofinancement moyen de l’Etat prévu sur le contrat. Interprétation de la donnée : Une valeur nulle signifie que l’Etat respecte le taux de cofinancement théorique prévu au contrat, une valeur positive indique que la participation de l’Etat est supérieure à celle attendue et une valeur négative correspond à la situation inverse. Remarque : cet indicateur sera renseigné dans le PAP 2009.
 
-<!-- tableau id=p061-t590 pages=61 -->
-| INDICATEUR 2.2 : Montant de l’investissement privé mobilisé par euro public investi dans des opérations contractualisées |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.2 : Montant de l’investissement privé mobilisé par euro public investi dans des opérations contractualisées
 
 <!-- tableau id=p061-t632 pages=61 -->
 (du point de vue du contribuable)

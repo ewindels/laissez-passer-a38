@@ -528,17 +528,13 @@ Enfin, les travaux de modernisation et de déploiement des outils de contrôle t
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la prise en charge des demandeurs d'asile |
-| INDICATEUR 1.1 Part des demandeurs d'asile et autres personnes autorisées hébergées |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des demandeurs d'asile et autres personnes autorisées hébergées
 
 <!-- tableau id=p024-t308 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile et autres personnes autorisées hébergées | % | ND | ND | 70 | 55 | 53 | 75 |
@@ -591,16 +587,11 @@ La réalisation de 2016 (85 %) est inférieure à la cible de 2016 (90,5 %) en r
 
 ### Réduire les délais de traitement de la demande d'asile
 
-<!-- tableau id=p025-t632 pages=25 -->
-Réduire les délais de traitement de la demande d'asile
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p025-t714 pages=25 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de décisions rendues dans l'année par équivalent temps plein d'agent instructeur | Dossier | 428 | 413 | 412-420 | 390 | 407 | 412-420 |
@@ -632,16 +623,11 @@ Le délai moyen de traitement d’un dossier s’élève à 183 jours à la fin 
 
 ### Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
-<!-- tableau id=p026-t602 pages=26 -->
-Améliorer l'efficacité de la lutte contre l'immigration irrégulière
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de mesures de reconduites à la frontière exécutées
 
 <!-- tableau id=p026-t684 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de mesures de reconduites à la frontière exécutées | Mesure de reconduite | 19 942 | 18 873 | * | * | 15648 | * |
@@ -2096,17 +2082,13 @@ D’autres aides complètent l’accompagnement des bénéficiaires d’une prot
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer les conditions d'accueil et d'intégration des étrangers |
-| INDICATEUR 1.1 mission Efficience de la formation linguistique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficience de la formation linguistique
 
 <!-- tableau id=p064-t308 pages=64 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'assiduité des bénéficiaires d'une prescription linguistique | % | ND | ND | 90 | SO | 91,7 | 95 |
@@ -2136,16 +2118,11 @@ Concernant le coût moyen de gestion de la formation linguistique, il est confor
 
 ### Améliorer l'efficacité du traitement des dossiers de naturalisation
 
-<!-- tableau id=p065-t152 pages=65 -->
-Améliorer l'efficacité du traitement des dossiers de naturalisation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p065-t232 pages=65 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne d'instruction d'un dossier de naturalisation | Jour | 268 | 289 | 270 | 300 | 322 | 260 |

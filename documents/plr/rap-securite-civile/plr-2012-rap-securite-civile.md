@@ -458,9 +458,9 @@ Un nouvel indicateur sera donc proposé pour le PLF2014 : l’objectif d’effic
 
 ### INDICATEUR 2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
+<!-- tableau id=p019-t589 pages=19 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p019-t589 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -538,9 +538,9 @@ Mode de calcul : La valeur de l’indicateur est égale à la division de la dur
 
 ### INDICATEUR 3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
+<!-- tableau id=p021-t496 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t496 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -658,9 +658,9 @@ Le taux d’intervention des équipes non prépositionnées est plus que satisfa
 
 ### INDICATEUR 6.1 : Capacité opérationnelle des moyens nationaux
 
+<!-- tableau id=p024-t437 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t437 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2184,9 +2184,9 @@ Les résultats du calcul donnent l’indice des colonnes mobilisées en fonction
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p063-t157 pages=63 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p063-t157 pages=63 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2274,9 +2274,9 @@ L’indicateur relatif à l’ENSOSP a été redéfini, pour faire suite à un a
 
 ### INDICATEUR 2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p064-t632 pages=64 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p064-t632 pages=64 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

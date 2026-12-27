@@ -774,10 +774,7 @@ Les prêts pour le développement économique et social octroyés par le CIRI et
 
 S’agissant des modalités de construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices suivant le lancement de la restructuration. Le taux de remboursement des prêts pour le développement économique et social accordés en n-3 permet ainsi d’apprécier la pertinence des analyses des comités.
 
-<!-- tableau id=p037-t408 pages=37 -->
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p037-t444 pages=37 -->
 (du point de vue du contribuable)

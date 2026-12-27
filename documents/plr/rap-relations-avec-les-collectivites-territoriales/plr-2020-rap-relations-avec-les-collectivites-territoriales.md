@@ -433,17 +433,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t128 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités
 
-|  |
-| --- |
-| OBJECTIF 1 – Promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités |
-| INDICATEUR    mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p017-t286 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25% et 35% | % | 44,89 | 37,73 | 55 | 55 | 43,45 | 55 |
@@ -455,10 +451,10 @@ Source des données : préfectures
 
 Explications sur la construction de l’indicateur : Les informations du premier indicateur sont établies à partir d’une comptabilisation du nombre d'opérations subventionnées se situant dans une fourchette de taux de subvention compris entre 25 % et 35 % du montant total du projet. L’objectif fixé est adressé aux préfectures.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p017-t520 pages=17 -->
-1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -474,10 +470,10 @@ Explications sur la construction de l’indicateur  : il s'agit du pourcentage q
 <!-- p. 18 -->
 <!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p018-t163 pages=18 -->
-1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +490,10 @@ L’indicateur représente le délai moyen écoulé entre la date d’attributio
 
 Les articles R. 2334-28 et R. 2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention (pour des opérations pouvant être réalisées à brève échéance, le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération (exceptionnellement, ce délai peut être prorogé de deux ans par décision du préfet).
 
-### INDICATEUR
+### INDICATEUR 1.4 – Effet de levier de la DSIL
 
 <!-- tableau id=p018-t441 pages=18 -->
-1.4 – Effet de levier de la DSIL (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +506,10 @@ Source des données  : préfectures
 
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la DSIL, par l’ensemble des préfets de région, et du montant annuel total des subventions accordés par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
-### INDICATEUR
+### INDICATEUR 1.5 – Effet de levier de la DPV
 
 <!-- tableau id=p018-t636 pages=18 -->
-1.5 – Effet de levier de la DPV (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,17 +1376,13 @@ INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t128 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle
 
-|  |
-| --- |
-| OBJECTIF 1 – Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle |
-| INDICATEUR 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p043-t298 pages=43 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 7,83 | 9,73 | 8 | 8,96 | 9,55 | 6 |

@@ -422,17 +422,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t128 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités
 
-|  |
-| --- |
-| OBJECTIF 1 Promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités |
-| INDICATEUR 1.1     mission Pourcentage de projets bénéficiant d'un effet de levier optimisé |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p017-t289 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25% et 35% | % | 49,92 | 44,89 | 55 | 55 | 37,73 | 55 |
@@ -444,10 +440,10 @@ Source des données : préfectures
 
 Explications sur la construction de l’indicateur : Les informations du premier indicateur sont établies à partir d’une comptabilisation du nombre d'opérations subventionnées se situant dans une fourchette de taux de subvention compris entre 25 % et 35 % du montant total du projet. L’objectif fixé est adressé aux préfectures.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p017-t496 pages=17 -->
-Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,10 +456,10 @@ Source des données : préfectures
 
 Explications sur la construction de l’indicateur  : il s'agit du pourcentage que représente le volume des subventions accordées à des projets concourant à la transition écologique sur le volume total des engagements notifiés au titre de la DSIL et de la DETR.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p017-t727 pages=17 -->
-Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,17 +1333,13 @@ INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p045-t128 pages=45 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle
 
-|  |
-| --- |
-| OBJECTIF 1 Garantir un traitement rapide des demandes d'indemnisation pour les collectivités touchées par une catastrophe naturelle |
-| INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p045-t301 pages=45 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 10,5 | 7,83 | 8 | 10 | 9,73 | 6 |

@@ -8799,9 +8799,9 @@ L’atteinte de l’objectif est actuellement mesurée par quatre indicateurs :
 
 #### 1.1 – Taux de féminisation dans les nominations sur les emplois dits supérieurs
 
+<!-- tableau id=p254-t444 pages=254 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p254-t444 pages=254 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8830,9 +8830,9 @@ La loi du 19 juillet 2023 vient renforcer l’accès des femmes aux responsabili
 
 #### 1.2 – Taux de dématérialisation des démarches de subvention et taux de satisfaction usager sur les démarches en ligne
 
+<!-- tableau id=p255-t192 pages=255 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p255-t192 pages=255 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8857,9 +8857,9 @@ Précisions méthodologiques
 
 #### 1.3 – Délai global de paiement
 
+<!-- tableau id=p255-t580 pages=255 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p255-t580 pages=255 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8882,9 +8882,9 @@ Assurer un maintien du DGP (Délai Global de Paiement) en cohérence avec la cib
 
 #### 1.4 – Index égalité professionnelle
 
+<!-- tableau id=p256-t288 pages=256 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p256-t288 pages=256 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

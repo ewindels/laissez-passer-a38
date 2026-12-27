@@ -545,17 +545,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune |
-| INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p022-t320 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 13,9 | 11,5 | 15 |  | 9,7 | 15 |
@@ -584,16 +580,11 @@ Les principaux travaux de R&T conduits en coopération en 2018 portent d’une p
 
 ##### Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
 
-<!-- tableau id=p023-t164 pages=23 -->
-Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'avis émis dans les délais prescrits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 2.1 Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p023-t245 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'avis émis dans les délais prescrits | % | 98,8 | 97,05 | 98 | 93 | 92,7 | 98 |
@@ -656,16 +647,11 @@ Indicateur 2.2 : Le taux de sites du domaine militaire et des sites industriels 
 
 ##### Développer les capacités scientifiques technologiques et industrielles nécessaires à la défense
 
-<!-- tableau id=p024-t447 pages=24 -->
-Développer les capacités scientifiques technologiques et industrielles nécessaires à la défense
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de progression des technologies spécifiques nécessaires à la défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 3.1 Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p024-t528 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de progression des technologies spécifiques nécessaires à la défense | % | 89 | 82 | 80 | 80 | 84,5 | 80 |
@@ -720,16 +706,11 @@ Les travaux concernant les jalons non franchis en 2018 se poursuivront et devrai
 
 ##### Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
-<!-- tableau id=p025-t468 pages=25 -->
-Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
-
-|  |
-| --- |
-| INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+##### INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p025-t549 pages=25 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’instruction "Défense" des demandes de licence | nbre de jours | 19 | 19 | 20 | 20 | 26,5 | 20 |
@@ -3376,17 +3357,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t127 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF N° 1 Assurer la fonction stratégique connaissance-anticipation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la fonction stratégique connaissance-anticipation |
-| INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p084-t300 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 85 | 85 | 85 | 85 | 85 | 85 |
@@ -3416,16 +3393,11 @@ Sous-indicateur 1.1.2 « satisfaction de besoin du renseignement d’intérêt m
 
 ##### Assurer la fonction stratégique de prévention
 
-<!-- tableau id=p085-t282 pages=85 -->
-Assurer la fonction stratégique de prévention
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité du pré-positionnement des forces |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 2.1 Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p085-t363 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des forces pré-positionnées engagées dans les opérations dans un délai inférieur à 5 jours | % | 90 | 93 | 90 | 94 | 94 | 90 |
@@ -3455,16 +3427,11 @@ Djibouti, Cameroun, Ouganda, Gabon, Côte d’Ivoire, Madagascar, Émirats Arabe
 
 ##### Assurer la fonction stratégique de protection (sauvegarde)
 
-<!-- tableau id=p086-t244 pages=86 -->
-Assurer la fonction stratégique de protection (sauvegarde)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p086-t337 pages=86 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de réalisation des contrats pour l'armée de terre | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -3524,16 +3491,11 @@ Le réseau de communication nationale SOCRATE est une composante majeure de l’
 
 ##### Assurer la fonction stratégique intervention
 
-<!-- tableau id=p088-t441 pages=88 -->
-Assurer la fonction stratégique intervention
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p088-t522 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Armée de terre | % | 70 | 85 | 90 | 85 | 85 | 90 |
@@ -3650,16 +3612,11 @@ Le résultat est affecté par les indisponibilités INTRACED. Néanmoins, la ré
 
 ##### Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
 
-<!-- tableau id=p091-t481 pages=91 -->
-Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
-
-|  |
-| --- |
-| INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p091-t562 pages=91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (anciennement "JPAO") | jours | 72 | 81 | 81 | 81 | 81 | entre 70 et 80 |
@@ -3777,16 +3734,11 @@ La performance de l’agrégat « appui opérationnel » dépasse les prévision
 
 ##### Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
 
-<!-- tableau id=p096-t543 pages=96 -->
-Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
-
-|  |
-| --- |
-| INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement »
 
 <!-- tableau id=p096-t624 pages=96 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience de la fonction restauration – hébergement | € | 2 291 | 2 289 | 2 300 | 2 300 | 2 291 | NA |
@@ -7852,17 +7804,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p185-t127 pages=185 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF N° 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM |
-| INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p185-t308 pages=185 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de reclassement du personnel militaire | % | 60,3 | 59,1 | 63 |  | 60,5 | 63 |
@@ -8017,16 +7965,11 @@ Les projets à fort enjeu ministériel font l'objet d'un suivi régulier en CSIA
 
 ##### Développer la politique mémorielle et culturelle du ministère afin de favoriser la transmission de l'esprit de défense
 
-<!-- tableau id=p189-t151 pages=189 -->
-Développer la politique mémorielle et culturelle du ministère afin de favoriser la transmission de l'esprit de défense
-
-|  |
-| --- |
-| INDICATEUR 4.1 Ressources propres des trois musées rapportées à leur coût de fonctionnement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 4.1 Ressources propres des trois musées rapportées à leur coût de fonctionnement
 
 <!-- tableau id=p189-t232 pages=189 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musée de l'armée | % | 61 | 56 | 67 |  | 56 | 67 |
@@ -14083,17 +14026,13 @@ La LFI 2019 marque l’entrée dans la loi de programmation 2019-2025, première
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p325-t127 pages=325 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF N° 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1 mission Taux de réalisation des équipements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 mission Taux de réalisation des équipements
 
 <!-- tableau id=p325-t320 pages=325 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales du système de forces dissuasion | % | 100 | ND | 90 |  | 100 | 90 |
@@ -14215,16 +14154,11 @@ En ce qui concerne l’évolution des délais de réalisation, le résultat hors
 
 ##### Assurer une efficience maximale de la dépense d'équipement des forces
 
-<!-- tableau id=p329-t230 pages=329 -->
-Assurer une efficience maximale de la dépense d'équipement des forces
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficience du processus de paiement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p329-t311 pages=329 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2019 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 8,04 | 5,04 | 10 | 10 | 7,74 | 10 |

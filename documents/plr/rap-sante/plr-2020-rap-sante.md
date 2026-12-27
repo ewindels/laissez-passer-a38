@@ -529,17 +529,13 @@ La crise sanitaire liée à la pandémie de la Covid-19 a fortement mobilisé l�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t128 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'État de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'État de santé de la population et réduire les inégalités territoriales et sociales de santé |
-| INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p020-t286 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus | % | 51 | 51 | 60 | 52 | 54 (p) | 60 |
@@ -559,10 +555,10 @@ L’indicateur est constitué par le rapport entre le nombre de personnes âgée
 
 La valeur 2020 est provisoire. L’estimation finale sera disponible en avril 2021.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p020-t583 pages=20 -->
-1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +592,10 @@ La donnée 2019 a été actualisée. Elle n'était pas disponible lors du PAP 20
 
 Les données 2020 seront disponibles au cours du 2ème trimestre 2021.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p021-t342 pages=21 -->
-1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,10 +655,10 @@ Les résultats du baromètre 2018 font État d’une baisse de la prévalence du
 
 ### 2 – Prévenir et maîtriser les risques sanitaires
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p022-t688 pages=22 -->
-2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,10 +686,10 @@ Nombre d’unités de distribution (UDI) d’eau potable présentant des dépass
 
 Compte tenu des aléas liés à l’échantillonnage et au contexte de la production des eaux, cet indicateur se fonde sur le respect des limites de qualité microbiologique (Escherichia coli et entérocoques) pour 95 % des prélèvements réalisés annuellement dans le cadre du contrôle sanitaire.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p023-t382 pages=23 -->
-2.2 – Pourcentage de signalements traités en 1h (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +718,10 @@ Le calcul de cet indicateur est basé sur le rapport du nombre de signalements t
 
 La donnée 2019 a été actualisée. Elle n'était pas définitive lors du PAP 2021.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p023-t718 pages=23 -->
-2.3 – Délai de traitement des autorisations de mise sur le marché (AMM) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2318,17 +2314,13 @@ Parallèlement, le délai moyen de présentation des décisions s’est situé, 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la délivrance de l'aide médicale de l'État dans des conditions appropriées de délais et de contrôles |
-| INDICATEUR 1.1 – Délai moyen d'instruction des demandes d'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p064-t290 pages=64 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 25 | 24 | 20 | 33 | 30 | 20 |
@@ -2342,10 +2334,10 @@ Mode de calcul  : du 01/01/19 au 30/09/19 : moyenne des délais enregistrés, 
 
 Le délai moyen d’instruction des dossiers correspond à celui qui s’écoule entre la date de réception du dossier complet par la CPAM ou CGSS et la date de notification par courrier de la décision d’attribution ou de refus.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés
 
 <!-- tableau id=p064-t494 pages=64 -->
-1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2406,10 +2398,10 @@ Dans ce contexte, selon les dernières données disponibles, les contrôles sur 
 
 ### 2 – Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p066-t450 pages=66 -->
-2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2424,10 +2416,10 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p066-t638 pages=66 -->
-2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

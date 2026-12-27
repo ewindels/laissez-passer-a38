@@ -445,9 +445,9 @@ L’État, les collectivités territoriales et leurs groupements, les fédérati
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p021-t255 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t255 pages=21 -->
 indicateur de la mission
 
 | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
@@ -692,9 +692,9 @@ Le double projet des sportifs de haut niveau devra être encore mieux suivi par 
 
 ### INDICATEUR 3.1 : Rang sportif de la France
 
+<!-- tableau id=p026-t484 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t484 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2016 Cible |
@@ -2713,9 +2713,9 @@ Le service civique a deux objectifs : offrir à toute personne volontaire l'oppo
 
 ### INDICATEUR 1.1 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
+<!-- tableau id=p087-t729 pages=87 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p087-t729 pages=87 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

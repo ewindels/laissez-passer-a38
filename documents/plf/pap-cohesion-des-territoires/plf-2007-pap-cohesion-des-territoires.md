@@ -3106,11 +3106,7 @@ Un certain nombre de dépenses concourent globalement à la mise en œuvre de la
 
 Objectif concourant à la politique transversale « Inclusion sociale ». Un des objectifs fondamentaux des politiques publiques en matière de logement est de rendre la plus effective possible la liberté de choix de leur logement par les ménages. Par le ciblage de sa programmation des aides au logement (cf. indicateurs 2 et 3), l’Etat s’efforce, directement ou à travers les conventions de délégation de compétence, d’agir prioritairement dans les zones où la demande est particulièrement forte par rapport à l’offre (zones dites tendues), afin de réduire à terme le délai d’attente d’un logement social (cf. indicateur 1). Les pouvoirs publics interviennent sur l’ensemble de la chaîne du logement (locatif/accession, parc public/parc privé). Les aides accordées par l’Etat, bien que ciblées en direction de certaines populations ou en faveur de certains types de logements, ont vocation à accroître globalement le nombre de logements et à permettre leur adaptation aux caractéristiques de la demande. Cependant, en cas de fortes tensions sur les marchés immobiliers, ce sont les plus modestes qui se heurtent aux plus grandes difficultés. Cela se traduit, en règle générale, par un allongement de la durée d’attente d’un logement social. Les résultats obtenus en matière d’accroissement de l’offre de logements accessibles aux ménages disposant de ressources modestes se mesurent à l’aune de la satisfaction de la demande de logements locatifs sociaux. Il n’en demeure pas moins que, tout particulièrement dans les zones tendues, il convient d’agir sur l’ensemble des segments du marché immobilier. C’est pourquoi le développement d’un parc de logements privés à loyers maîtrisés constitue, lui aussi, un enjeu majeur.
 
-<!-- tableau id=p126-t504 pages=126 -->
-| INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la |
-| --- |
-| demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |
-<!-- /tableau -->
+### INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
 <!-- tableau id=p126-t558 pages=126 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
@@ -3139,10 +3135,7 @@ INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et
 
 Précisions méthodologiques : Les zones tendues, moyennement tendues et détendues auxquelles l’indicateur fait référence correspondent respectivement aux zones A, B et C du dispositif dit « amortissement Robien » institué par la loi du 2 juillet 2003 urbanisme et habitat. Les logements financés correspondent aux décisions de financement prises dans l’année. Source des données : ministère de l’emploi, de la cohésion sociale et du logement.
 
-<!-- tableau id=p127-t315 pages=127 -->
-| INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat (ANAH) par zones (en zone tendue, moyennement tendue et détendue) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat (ANAH) par zones (en zone tendue, moyennement tendue et détendue)
 
 <!-- tableau id=p127-t356 pages=127 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |

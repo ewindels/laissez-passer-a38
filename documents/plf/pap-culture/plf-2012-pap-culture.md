@@ -978,13 +978,11 @@ Le ministère de la culture et de la communication a notamment pour mission d'as
 <!-- p. 39 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 39 -->
 
-<!-- tableau id=p039-t127 pages=39 -->
-| INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation |
-| --- |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p039-t148 pages=39 -->
+(du point de vue du citoyen)
+
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | % | Chiffres disponibles non significatifs | 33 | 60 | 45 | 60 |
@@ -1182,9 +1180,9 @@ On appelle fonds accessibles les fonds classés. Les fonds sont dits classés lo
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p042-t402 pages=42 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p042-t402 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5025,9 +5023,9 @@ Les grandes unités de production s’engagent contractuellement auprès du mini
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p138-t687 pages=138 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p138-t687 pages=138 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8096,9 +8094,9 @@ L’objectif est l’amélioration de l’adéquation entre formation et emploi,
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p231-t157 pages=231 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p231-t157 pages=231 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8147,9 +8145,9 @@ Il est par ailleurs à noter que les critères d’obtention de ce label sont en
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p233-t169 pages=233 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p233-t169 pages=233 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8236,9 +8234,9 @@ Sources des données : service des ressources humaines et service des affaires f
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p236-t449 pages=236 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p236-t449 pages=236 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8266,9 +8264,9 @@ Sources des données : service des ressources humaines, directions centrales et 
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p237-t157 pages=237 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p237-t157 pages=237 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8301,9 +8299,9 @@ Le périmètre retenu comprend l'administration centrale, les services à compé
 
 ### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p237-t512 pages=237 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p237-t512 pages=237 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8335,9 +8333,9 @@ Périmètre : ces données sont calculées pour les bâtiments de l’administra
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p238-t169 pages=238 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p238-t169 pages=238 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

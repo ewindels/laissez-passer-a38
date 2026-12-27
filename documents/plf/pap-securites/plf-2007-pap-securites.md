@@ -2437,14 +2437,9 @@ L’action 5 permet de prendre en compte la spécificité de l’institution en 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique) (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique) (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de crimes et délits constatés
 
 <!-- tableau id=p086-t275 pages=86 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

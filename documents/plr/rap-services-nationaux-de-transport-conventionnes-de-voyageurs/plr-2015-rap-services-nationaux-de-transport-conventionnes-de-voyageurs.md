@@ -287,17 +287,13 @@ Alain Vidalies a fixé l’échéance au 1er juillet 2016 comme prochain point d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p016-t308 pages=16 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 6,14 | 5,27 | 5,41 | 5,41 | 6,14 | 5,41 |
@@ -336,16 +332,11 @@ Ce taux reste à confirmer sur la base des éléments qui seront communiqués pa
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p017-t306 pages=17 -->
-Améliorer la qualité et la régularité des services nationaux de transport conventionnés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p017-t388 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 89,2 | 89,5 | 90 | 90 | 89,4 | 90 |
@@ -743,17 +734,13 @@ Enfin, lors des annonces du 19 février 2016, le secrétaire d’État a indiqu�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant |
-| INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p030-t308 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au matériel roulant rapportée aux véhicules-kilomètres | € / véhicules-km | 3,06 | 3,52 | 3,18 | 3,18 | 3,37 | 3,18 |

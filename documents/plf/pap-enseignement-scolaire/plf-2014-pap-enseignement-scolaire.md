@@ -763,9 +763,9 @@ L’année 2013 est une année de transition dans l'attente de la réorganisatio
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences 1 et 3 du socle commun (palier 2)
 
+<!-- tableau id=p031-t289 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t289 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2475,9 +2475,9 @@ Dans le cadre de la réforme du lycée, la rénovation des filières STI2D et ST
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p081-t267 pages=81 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p081-t267 pages=81 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2548,9 +2548,9 @@ Cet indicateur est destiné à vérifier, dans une optique de démocratisation d
 
 ### INDICATEUR 1.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p083-t372 pages=83 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p083-t372 pages=83 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2586,9 +2586,9 @@ En complément, les Réseaux Formation Qualification Emploi (FOQUALE), mis en pl
 
 ### INDICATEUR 1.4 : Taux d’accès au diplôme national du brevet
 
+<!-- tableau id=p084-t366 pages=84 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p084-t366 pages=84 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6783,9 +6783,9 @@ L’année 2013 est une année de transition dans l’attente de la réorganisat
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2)
 
+<!-- tableau id=p198-t314 pages=198 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p198-t314 pages=198 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6908,9 +6908,9 @@ La fixation des prévisions et des cibles pour les compétences 1 et 3 s’appui
 
 ### INDICATEUR 2.2 : Taux d’accès au diplôme national du brevet
 
+<!-- tableau id=p201-t627 pages=201 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p201-t627 pages=201 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6945,14 +6945,11 @@ Le rajeunissement global de la population scolaire des collèges et, en particul
 
 - celui d’un collège qui soit un lieu de différenciation pédagogique et fasse la place à des actions de soutien pour les élèves les plus fragiles. Si de telles actions sont d’ores et déjà en place (accompagnement personnalisé en 6e ; programme personnalisés de réussite éducative (PPRE) ; « PPRE passerelles » et stages de remise à niveau facilitant l’entrée au collège des élèves les plus fragiles), elles bénéficieront des nouvelles marges de manœuvre laissées aux collèges dans la gestion de leur dotation et, dans les établissements comptant une forte proportion d’élèves en difficultés, de moyens supplémentaires. C’est sur la base de ces éléments que la cible de 82 % fixée pour 2015 a été confirmée et la prévision 2014 établie à 81,5 %.
 
-<!-- tableau id=p202-t504 pages=202 -->
-| INDICATEUR 2.3 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 2.3 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 <!-- tableau id=p202-t550 pages=202 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -7022,9 +7019,9 @@ Pour les trois premiers sous-indicateurs, les prévisions pour 2013 et 2014, ain
 
 ### INDICATEUR 2.5 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p204-t281 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t281 pages=204 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9176,9 +9173,9 @@ Une gestion dynamique des ressources humaines répondant à un objectif d’effi
 
 ### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p262-t169 pages=262 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p262-t169 pages=262 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9234,9 +9231,9 @@ Ainsi, les taux de stabilité des équipes d’enseignants d’Aix-Marseille, de
 
 ### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p264-t441 pages=264 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p264-t441 pages=264 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9373,9 +9370,9 @@ Il est à noter qu’à ce stade, les prévisions sur les deux sous-indicateurs 
 
 ### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p267-t157 pages=267 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p267-t157 pages=267 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9400,13 +9397,11 @@ L’écart récurrent observé entre l’administration centrale et les services
 
 - une répartition des dépenses de renouvellement du parc informatique sur un nombre de postes bureautiques moindre en administration centrale. Le poids des charges fixes ou d’investissement est plus élevé sur le ratio pour l’administration centrale.
 
-<!-- tableau id=p267-t583 pages=267 -->
-| INDICATEUR 3.3 : Efficience de la gestion immobilière |
-| --- |
-| (du point de vue du contribuable) indicateur transversal |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
 <!-- tableau id=p267-t613 pages=267 -->
+(du point de vue du contribuable) indicateur transversal
+
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface : ratio SUB/SHON | % | 82 | 80 | 80 | 79 | 79 | > 82 |
@@ -9590,9 +9585,9 @@ Cependant, par rapport au PAP 2013, le déroulement de l’opération de Nancy-M
 
 ### INDICATEUR 3.5 : Efficience de la fonction achat
 
+<!-- tableau id=p272-t157 pages=272 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p272-t157 pages=272 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -12275,9 +12270,9 @@ Après une hausse sensible et constante depuis 2007, de 79 % en 2007 à 84,9 % e
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p344-t510 pages=344 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p344-t510 pages=344 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

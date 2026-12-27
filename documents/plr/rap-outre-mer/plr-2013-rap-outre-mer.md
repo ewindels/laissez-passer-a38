@@ -363,9 +363,9 @@ Opérateur unique du programme, LADOM met en œuvre des parcours de formation et
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p016-t277 pages=16 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p016-t277 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -418,9 +418,9 @@ Ainsi, au regard de la situation en métropole, les mesures d’exonérations de
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p018-t224 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t224 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2504,9 +2504,9 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 
 ### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
+<!-- tableau id=p074-t265 pages=74 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p074-t265 pages=74 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

@@ -441,17 +441,13 @@ L’année 2015 a constitué le premier exercice du programme 119 dans sa nouvel
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF N° 1 Promouvoir les projets de développement local |
-| INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35% |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de projets dont le taux de subvention au titre de la DETR se situe entre 25% et 35% | % | 47,70 | 48,32 | 60 | 55 | 51,34 | 60 |
@@ -1383,17 +1379,13 @@ Les résultats de ce bilan stratégique témoignent de la capacité de la DGCL �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t127 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les délais de parution des textes d'application relevant de la responsabilité de la DGCL
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les délais de parution des textes d'application relevant de la responsabilité de la DGCL |
-| INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- tableau id=p049-t308 pages=49 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL. | Mois | 8,5 | 6 | 6 | 6 | 6 | 6 |

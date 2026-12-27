@@ -527,9 +527,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
+<!-- tableau id=p022-t277 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t277 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -556,9 +556,9 @@ Mode de calcul :
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p023-t169 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t169 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -717,9 +717,9 @@ L’efficacité de l’emploi des compagnies républicaines de sécurité (CRS) 
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p027-t508 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t508 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -805,9 +805,9 @@ En 2013, les forces de la Police nationale ont contribué à l’objectif de lut
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p029-t518 pages=29 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p029-t518 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -824,10 +824,7 @@ Les prévisions des taux d’élucidation des principaux indicateurs de la déli
 <!-- p. 30 -->
 <!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
-<!-- tableau id=p030-t124 pages=30 -->
-| INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p030-t160 pages=30 -->
 (du point de vue du citoyen)
@@ -2956,9 +2953,9 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p090-t169 pages=90 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p090-t169 pages=90 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3127,9 +3124,9 @@ Le RAP 2013 intègre l'allongement de la durée entre deux recyclages des EGM (p
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p095-t565 pages=95 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p095-t565 pages=95 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3229,9 +3226,9 @@ Les indices d’efficacité des opérations de contrôle de vitesse hors systèm
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p099-t212 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t212 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4751,12 +4748,7 @@ Le bilan provisoire 2013 de l’accidentalité routière fait état de 3 258 per
 
 ### OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
 
-<!-- tableau id=p144-t244 pages=144 -->
-OBJECTIF n° 1 : Mobiliser l’ensemble de la société sur la sécurité routière pour réduire le nombre d’accidents et de tués sur les routes
-
-| INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p144-t280 pages=144 -->
 (du point de vue du citoyen)

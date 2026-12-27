@@ -492,17 +492,13 @@ ACTION n° 02 : Aides à la presse
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse |
-| INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients)
 
 <!-- tableau id=p024-t262 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2012 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique | Nbre | 281 | 313 | 308 | 308 | 314 | Variation positive de l’indicateur |
@@ -1295,17 +1291,13 @@ ACTION n° 01 : Chaîne d’information internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p052-t127 pages=52 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer la présence française dans le paysage audiovisuel mondial |
-| INDICATEUR 1.1 : Audience potentielle de France 24 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Audience potentielle de France 24
 
 <!-- tableau id=p052-t262 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience potentielle de France 24 | millions de foyers | 73 | 85 | 82 | nd | 90 | 90 |
@@ -2149,17 +2141,13 @@ ACTION n° 01 : Audiovisuel extérieur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p080-t127 pages=80 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Conforter la présence française et francophone dans le paysage audiovisuel mondial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conforter la présence française et francophone dans le paysage audiovisuel mondial |
-| INDICATEUR 1.1 : Audience de TV5 Monde et de RFI |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
 
 <!-- tableau id=p080-t262 pages=80 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience cumulée hebdomadaire de TV5 Monde | millions | 73,7 | 74,3 | 75 |  | 54 | 75 |

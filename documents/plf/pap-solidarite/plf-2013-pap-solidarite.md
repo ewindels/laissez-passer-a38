@@ -430,9 +430,9 @@ La mise en œuvre du RSA vise à faire du travail le levier majeur pour sortir d
 
 ### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
+<!-- tableau id=p019-t511 pages=19 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p019-t511 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1391,9 +1391,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 ### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p049-t336 pages=49 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p049-t336 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2286,9 +2286,9 @@ Outre qu’ils sont déterminants pour la satisfaction de l’attente des usager
 
 ### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p077-t573 pages=77 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p077-t573 pages=77 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4234,9 +4234,9 @@ Le contexte général de la réforme des politiques publiques et en particulier 
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p136-t157 pages=136 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p136-t157 pages=136 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4251,9 +4251,9 @@ Source des données : DRH Le ratio d’efficience de la gestion des ressources h
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p136-t467 pages=136 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p136-t467 pages=136 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4305,9 +4305,9 @@ Cet indicateur interministériel, nouvellement présenté au PAP, permet la déc
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p138-t585 pages=138 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p138-t585 pages=138 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4331,10 +4331,7 @@ L'ensemble de la dépense bureautique est pris en compte y compris l'équipement
 
 - d’un coût moyen par catégorie arrondi du RAP n-1. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base du nombre de PC fixes et portables ou, si le nombre de postes est supérieur au nombre d’ETPT, sur la base des ETPT. Source des données : DAFIIS-SDSI. Le champ de l’indicateur est étendu depuis le PAP 2011 aux dépenses bureautiques des ARS. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base des ETP, le nombre de poste bureautiques (PC fixes ou portables) étant en effet supérieur au nombre d’ETPT. Cet indicateur sera supprimé à partir de 2014 pour les ARS, n’étant pas repris dans les prochains contrats pluriannuels d’objectifs et de moyens (CPOM) conclus avec les agences. En effet, d’autres indicateurs plus transversaux et plus significatifs sont retenus pour mesurer l’efficience de gestion des ARS. Source des données : DAFIIS-SDAF-ARS.
 
-<!-- tableau id=p139-t338 pages=139 -->
-| INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges immobilières)
 
 <!-- tableau id=p139-t374 pages=139 -->
 (du point de vue du contribuable)
@@ -4352,9 +4349,9 @@ Les dépenses de fonctionnement courant prises en compte pour le calcul de l’i
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p139-t636 pages=139 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p139-t636 pages=139 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4375,9 +4372,9 @@ Source des données : DAFIIS / SDSGI
 
 ### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p140-t238 pages=140 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p140-t238 pages=140 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4396,9 +4393,9 @@ A partir du PAP 2011, par souci d’uniformité entre les programmes, l’indica
 
 ### INDICATEUR 2.5 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p140-t678 pages=140 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p140-t678 pages=140 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4419,9 +4416,9 @@ Les ministères sociaux se caractérisent par une forte activité réglementaire
 
 ### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p141-t539 pages=141 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p141-t539 pages=141 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

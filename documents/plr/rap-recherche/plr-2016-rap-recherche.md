@@ -1215,17 +1215,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p043-t127 pages=43 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Répondre aux besoins de qualification supérieure par la formation tout au long de la vie
 
-|  |
-| --- |
-| OBJECTIF N° 1 Répondre aux besoins de qualification supérieure par la formation tout au long de la vie |
-| INDICATEUR 1.1 mission Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p043-t320 pages=43 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale | % | 48,5 | 49,2 | 49,3 | 49,8 | nd | 50 |
@@ -1439,16 +1435,11 @@ Le nombre total de validation des acquis de l’expérience (VAE, sous-indicateu
 
 ### Améliorer la réussite des étudiants
 
-<!-- tableau id=p048-t482 pages=48 -->
-Améliorer la réussite des étudiants
-
-|  |
-| --- |
-| INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p048-t562 pages=48 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des sortants du supérieur sans diplôme post-bac | % | 22 (p) | nd | 16,8 | 16,8 | nd | 16 |
@@ -1624,16 +1615,11 @@ S’agissant, enfin, de la réussite en doctorat (sous-indicateur 2.2.5) l’obj
 
 ### Produire des connaissances scientifiques au meilleur niveau international
 
-<!-- tableau id=p053-t152 pages=53 -->
-Produire des connaissances scientifiques au meilleur niveau international
-
-|  |
-| --- |
-| INDICATEUR 3.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p053-t232 pages=53 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l'Union européenne | % | 8,4 | 8,4 | 8,3 | 8,2 | 8,3 (provisoire) | 8,2 |
@@ -1716,16 +1702,11 @@ Les éléments suivants peuvent être ajoutés pour mieux comprendre l’évolut
 
 ### Améliorer le transfert et la valorisation des résultats de la recherche
 
-<!-- tableau id=p055-t454 pages=55 -->
-Améliorer le transfert et la valorisation des résultats de la recherche
-
-|  |
-| --- |
-| INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p055-t535 pages=55 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle | k€ | 19 394 | nd | 20 719 | 20 719 | nd | 21 000 |
@@ -1812,16 +1793,11 @@ Il est vraisemblable que les actions liées aux investissements d’avenir (IA) 
 
 ### Renforcer l'ouverture européenne et internationale des établissements
 
-<!-- tableau id=p057-t300 pages=57 -->
-Renforcer l'ouverture européenne et internationale des établissements
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations
 
 <!-- tableau id=p057-t394 pages=57 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inscrits en master | % | 15 | 14,6 | 15,25 | 15,0 | 14,4 | 15,3 |
@@ -2017,16 +1993,11 @@ Enfin, les opérateurs du programme 150 n’ont pas su maintenir au cours de cet
 
 ### Améliorer l'efficience des opérateurs
 
-<!-- tableau id=p062-t509 pages=62 -->
-Améliorer l'efficience des opérateurs
-
-|  |
-| --- |
-| INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p062-t590 pages=62 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des mentions à faibles effectifs (L): inférieur à 50 | % | 35,4 | 35,7 | 31,8 | 36,1 | 33,9 | 30 |
@@ -6311,17 +6282,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p163-t127 pages=163 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales |
-| INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p163-t320 pages=163 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employeurs, cadres, professions intermédiaires | % | 80 | 78 | 81 | 81 | 78 | 82 |
@@ -6422,16 +6389,11 @@ Par ailleurs, la politique conduite par le ministère vise à renforcer la pours
 
 ### Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
 
-<!-- tableau id=p166-t432 pages=166 -->
-Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts
-
-|  |
-| --- |
-| INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p166-t512 pages=166 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de places pour 100 étudiants boursiers | Nombre | 25,8 | 25,5 | 26,8 | 25,9 | 25,4 | 26,8 |
@@ -6569,16 +6531,11 @@ L’évolution des grands postes de charges est la suivante :
 
 ### Développer le suivi de la santé des étudiants
 
-<!-- tableau id=p169-t636 pages=169 -->
-Développer le suivi de la santé des étudiants
-
-|  |
-| --- |
-| INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- tableau id=p169-t716 pages=169 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel | % | 25 | 25 | 26 | 26 | 21,5 | 27 |
@@ -8211,17 +8168,13 @@ Les objectifs de ce programme sont particulièrement ambitieux et ont été éno
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p213-t127 pages=213 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Produire des connaissances scientifiques au meilleur niveau international
 
-|  |
-| --- |
-| OBJECTIF N° 1 Produire des connaissances scientifiques au meilleur niveau international |
-| INDICATEUR 1.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p213-t308 pages=213 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications de référence internationale des opérateurs du programme dans la production scientifique mondiale | % | 1,84 | 1,82 | 1,85 | 1,82 | 1,79 (valeur provisoire) | 1,80 |
@@ -8293,16 +8246,11 @@ Enfin, si on examine l'évolution de la position de la France dans l'espace euro
 
 ### Promouvoir le transfert et l'innovation
 
-<!-- tableau id=p215-t610 pages=215 -->
-Promouvoir le transfert et l'innovation
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p215-t691 pages=215 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des redevances sur titre de propriété intellectuelle | M€ | 44,25 | 52,77 | 40 | 40,45 | 43,31 | 46 |
@@ -8381,16 +8329,11 @@ Les entreprises de leur côté sont symétriquement incitées à accroître leur
 
 ### Participer activement à la construction de l'Europe de la recherche
 
-<!-- tableau id=p218-t512 pages=218 -->
-Participer activement à la construction de l'Europe de la recherche
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p218-t604 pages=218 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne | % | Total 7ème PCRD : 2,9 | H2020 : 3,2 | H2020 : 2,1 | H2020 : 2,8 | H2020 : 2,4 | 3,1 |
@@ -8468,16 +8411,11 @@ Dans ce cadre, et alors que nous n’en sommes encore qu’au début d’Horizon
 
 ### Développer le rayonnement international de la recherche française
 
-<!-- tableau id=p221-t468 pages=221 -->
-Développer le rayonnement international de la recherche française
-
-|  |
-| --- |
-| INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p221-t548 pages=221 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de chercheurs étrangers dans les recrutements | % | 28 | 31 | 30 | 32 | 32,0 (valeur provisoire) | 33 |
@@ -13857,17 +13795,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p349-t127 pages=349 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Intensifier le rayonnement international de la recherche et de la technologie spatiales françaises |
-| INDICATEUR 1.1 Production scientifique des opérateurs du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p349-t308 pages=349 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part française des publications de référence internationale liées à la recherche spatiale dans la production mondiale | % | 4,7 | 4,3 | 4,7 | 4,6 | 4,2 (valeur provisoire) | >= 4,8 |
@@ -13908,16 +13842,11 @@ Indicateur 1.1 (Production scientifique) La production scientifique française (
 
 ### Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable
 
-<!-- tableau id=p351-t152 pages=351 -->
-Garantir à la France et à l’Europe un accès à l’espace libre, compétitif et fiable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p351-t232 pages=351 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du marché « ouvert » des lancements de satellites prise par Arianespace. | % | 50 | 56 | ND | ND | 65 | >= 50 |
@@ -13954,16 +13883,11 @@ Par ailleurs Arianespace a également bénéficié de l’appréciation du dolla
 
 ### Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p352-t306 pages=352 -->
-Maîtriser les technologies et les coûts dans le domaine spatial
-
-|  |
-| --- |
-| INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p352-t386 pages=352 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen des coûts | % | 1,6 | 0,7 | 3 | 2,1 | 0,9 | 3 |
@@ -14015,16 +13939,11 @@ Les revues d’exploitation de ces missions ont une nouvelle fois démontré la 
 
 ### Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p354-t164 pages=354 -->
-Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p354-t256 pages=354 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites de communication ou de navigation | Nombre | 229 | 239 | 240 | 244 | 246 | >=245 |
@@ -14048,16 +13967,11 @@ S’agissant des satellites d’observation, le nombre de satellites ou d’inst
 
 ### Parfaire l’intégration européenne de la recherche spatiale française
 
-<!-- tableau id=p355-t152 pages=355 -->
-Parfaire l’intégration européenne de la recherche spatiale française
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p355-t232 pages=355 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 73 | 72 | 72 | 71 | 71 (valeur provisoire) | >= 70 |
@@ -15151,17 +15065,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p384-t127 pages=384 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international et assurer l’efficience de la recherche
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international et assurer l’efficience de la recherche |
-| INDICATEUR 1.1 Production scientifique des instituts de recherche du programme |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p384-t320 pages=384 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de publications dans des revues scientifiques internationales par chercheur | Nb | 0,73 | 0,73 | 0,72 | 0,93 | 0,84 | 0,72 |
@@ -15292,16 +15202,11 @@ En 2016, cet indicateur est stable par rapport à 2015, mais il s’établit en 
 
 ### Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés
 
-<!-- tableau id=p387-t370 pages=387 -->
-Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p387-t464 pages=387 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 16,78 | 17,85 | 20,48 | 20,96 | 19,2 | 21,02 |
@@ -15360,16 +15265,11 @@ Sous-indicateur 2.1.8 (financement des recherches sur les nouvelles technologies
 
 ### Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle
 
-<!-- tableau id=p389-t617 pages=389 -->
-Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle
-
-|  |
-| --- |
-| INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p389-t698 pages=389 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte des jalons du CEA conformément au calendrier prévu | % | nd | nd | nd |  | 100 | ND |
@@ -15391,16 +15291,11 @@ Sous-indicateur 3.1.1 (taux d’atteinte des jalons) Les jalons retenus entre le
 
 ### Soutenir par la recherche, le développement des nouvelles technologies de l’énergie (NTE) et de l’efficacité énergétique
 
-<!-- tableau id=p390-t426 pages=390 -->
-Soutenir par la recherche, le développement des nouvelles technologies de l’énergie (NTE) et de l’efficacité énergétique
-
-|  |
-| --- |
-| INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- tableau id=p390-t519 pages=390 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de brevets CEA déposés dans l'année dans le domaine des NTE | Nombre | 263 | 254 | 230 | 230* | 266* | 230 |
@@ -15455,16 +15350,11 @@ Les ressources propres tirées de la valorisation de la recherche dans le domain
 
 ### Produire les connaissances scientifiques et l'expertise nécessaires au maintien d'un très haut niveau de protection contre les risques nucléaires et radiologiques
 
-<!-- tableau id=p392-t164 pages=392 -->
-Produire les connaissances scientifiques et l'expertise nécessaires au maintien d'un très haut niveau de protection contre les risques nucléaires et radiologiques
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p392-t256 pages=392 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des bénéficiaires de l’expertise de l’IRSN (services de l’Etat et autorités de sûreté) | % | 97 | 97 | 90 | >90 | 95,5 | >90 |
@@ -17768,17 +17658,13 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p453-t127 pages=453 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité |
-| INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p453-t320 pages=453 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance depuis 2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d'un pôle de compétitivité et celui des entreprises des mêmes secteurs | Points | 0,86 | 0,86 | >=0,86 | SO | ND | >=0,86 |
@@ -17821,16 +17707,11 @@ Les pôles de compétitivité et le financement apporté par le Fonds unique int
 
 ### Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche
 
-<!-- tableau id=p454-t304 pages=454 -->
-Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p454-t396 pages=454 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Part du montant des contrats de recherche et des partenariats rapporté à l’ensemble des ressources consacrées à la recherche | % | 49 | 43,3 | 47 | 44 | 42 | >=48 |
@@ -17869,16 +17750,11 @@ Le volume des ressources propres en recherche a légèrement  diminué en 2016, 
 
 ### Contribuer au développement des entreprises technologiquement innovantes
 
-<!-- tableau id=p455-t338 pages=455 -->
-Contribuer au développement des entreprises technologiquement innovantes
-
-|  |
-| --- |
-| INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
 <!-- tableau id=p455-t432 pages=455 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance à 3 ans du CA des entreprises soutenues par les aides à l'innovation de Bpifrance Financement et celui des entreprises similaires | Points | 6,7 | 10,1 | >0 | >0 | 8,0 | >0 |
@@ -17917,16 +17793,11 @@ L’indicateur 3.2 permet de mesurer l’efficacité des incubateurs et disposit
 
 ### Développer l'efficience et l'attractivité des formations des écoles du programme
 
-<!-- tableau id=p456-t517 pages=456 -->
-Développer l'efficience et l'attractivité des formations des écoles du programme
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût unitaire de formation par étudiant |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût unitaire de formation par étudiant
 
 <!-- tableau id=p456-t598 pages=456 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par étudiant | indice | 93,2 | 91,2 | 92,5 | 91 | 90 | 92 |
@@ -20300,17 +20171,13 @@ Par ailleurs, compte tenu de la parution tardive du décret de transfert de cré
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p512-t127 pages=512 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'orientation des programmes de recherche civile répondant à des besoins de la défense
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'orientation des programmes de recherche civile répondant à des besoins de la défense |
-| INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p512-t332 pages=512 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées. | % | 85,8 | 81,6 | 87 | 85,2 | 82,6 | 87 |
@@ -21130,17 +20997,13 @@ OBJECTIF 2 Renforcer l'autonomie financière des établissements publics diffusa
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p534-t127 pages=534 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique |
-| INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques et virtuels d'Universcience, opérateur de la culture scientifique et technique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques et virtuels d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p534-t332 pages=534 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fréquentation physique | Nombre de millions | 3,26 | 2,55 | 3,20 | 2,71 | 2,76 | 3,4 |
@@ -21215,16 +21078,11 @@ Enfin, concernant Explora, on relève un fort taux de satisfaction, très supér
 
 ### Renforcer l'autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l'amélioration de la part de leurs ressources propres
 
-<!-- tableau id=p536-t164 pages=536 -->
-Renforcer l'autonomie financière des établissements publics diffusant la culture scientifique et technique notamment par l'amélioration de la part de leurs ressources propres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p536-t244 pages=536 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Universcience | % | 21,3 | 24,3 | 22,5 | 22,5 | 25,3 | >22 |
@@ -22391,17 +22249,13 @@ OBJECTIF 1 Former des ingénieurs, des vétérinaires et des paysagistes répond
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p567-t127 pages=567 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international
 
-|  |
-| --- |
-| OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international |
-| INDICATEUR 1.1 Taux d’insertion des diplômés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p567-t320 pages=567 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des diplômés dans les 18 mois suivant l'obtention du diplôme | % | 90,8 | 88,7 | 90,5 | 90,5 | 89,9 | 90,5 |
@@ -22420,16 +22274,11 @@ Commentaires techniques
 
 ### Organiser les formations dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p567-t653 pages=567 -->
-Organiser les formations dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'Etat (cursus de référence) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p567-t734 pages=567 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par étudiant pour l'Etat (cursus de référence) | € | 14 379 | 14 437 | 14 650 | 14 600 | ND | 14 200 |
@@ -22450,16 +22299,11 @@ Les éléments pour 2016 seront transmis ultérieurement par la DGER, et seront 
 
 ### Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
-<!-- tableau id=p568-t312 pages=568 -->
-Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p568-t394 pages=568 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques | % | 21,1 | 22,3 | 21,1 | 22,3 | 21,4 | 22,5 |

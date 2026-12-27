@@ -439,9 +439,9 @@ Par ailleurs, un plan « VIH/Sida et IST 2010-2014 » en direction des populatio
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p022-t430 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t430 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -481,9 +481,9 @@ Ce sous-indicateur correspond à une véritable préoccupation de santé publiqu
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p023-t645 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t645 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -507,9 +507,9 @@ Taux de participation au dépistage organisé du cancer du sein pour les femmes 
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p024-t566 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t566 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -798,10 +798,7 @@ Le nombre de postes offerts aux ECN pour la médecine générale est au final to
 
 Le but visé est de s'assurer, conformément à l’objectif précité du ministère chargé de la santé de garantir une offre de soins ambulatoires de premier recours, qu'un minimum de 50 % des étudiants en médecine se dirige vers la médecine générale de premier recours à l’issue des ECN.
 
-<!-- tableau id=p032-t673 pages=32 -->
-| INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 9.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p032-t710 pages=32 -->
 (du point de vue du citoyen)

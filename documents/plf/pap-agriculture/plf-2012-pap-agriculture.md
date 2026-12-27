@@ -1067,9 +1067,9 @@ Ces dispositifs permettent également d’offrir une meilleure lisibilité au co
 
 #### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p039-t610 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t610 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1149,10 +1149,7 @@ Les mesures agro-environnementales (MAE) donnent lieu à un contrat de cinq ans 
 <!-- p. 42 -->
 <!-- entete-page: 42 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p042-t124 pages=42 -->
-| INDICATEUR 3.1 : Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000 |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000
 
 <!-- tableau id=p042-t160 pages=42 -->
 (du point de vue du citoyen)
@@ -1215,9 +1212,9 @@ Cet objectif correspond à la mise en œuvre de la politique en faveur des terri
 
 #### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p043-t607 pages=43 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p043-t607 pages=43 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5241,9 +5238,9 @@ Source des données : les données relatives aux contrôles de l’utilisation d
 
 #### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p164-t419 pages=164 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p164-t419 pages=164 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7486,9 +7483,9 @@ Le chantier de modernisation du SIRH constitue un levier et instrument particuli
 
 #### INDICATEUR 2.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p225-t403 pages=225 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p225-t403 pages=225 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7526,9 +7523,9 @@ Le ministère poursuit par ailleurs sa politique de rationalisation de l’impla
 
 #### INDICATEUR 3.1 : Coût immobilier et d’entretien du poste de travail en administration centrale
 
+<!-- tableau id=p226-t504 pages=226 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p226-t504 pages=226 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7554,10 +7551,7 @@ Source de données : bureau du patrimoine immobilier du ministère. Mode de calc
 
 Explication des prévisions : Dans l’attente de l’achèvement du projet Picpus, fixé à fin 2015, l’objectif du ministère, toutes choses égales par ailleurs, est de rechercher une gestion optimale de la transition et une maîtrise de la dépense.
 
-<!-- tableau id=p227-t153 pages=227 -->
-| INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
 <!-- tableau id=p227-t189 pages=227 -->
 (du point de vue du contribuable)
@@ -7590,9 +7584,9 @@ Sources des données : les données sont issues du suivi comptable et budgétair
 
 #### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p228-t157 pages=228 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p228-t157 pages=228 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7639,9 +7633,9 @@ La maîtrise des grands projets informatiques constitue un objectif majeur du mi
 
 #### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p229-t339 pages=229 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p229-t339 pages=229 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7675,9 +7669,9 @@ Malgré ces difficultés, le ministère a adopté un plan triennal d’action su
 
 #### INDICATEUR 3.6 : Délais de publication des textes d’application des lois
 
+<!-- tableau id=p229-t651 pages=229 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p229-t651 pages=229 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

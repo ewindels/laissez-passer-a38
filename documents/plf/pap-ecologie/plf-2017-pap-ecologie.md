@@ -13693,16 +13693,11 @@ La maquette du programme 345 est inchangée.
 
 ### Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
 
-<!-- tableau id=p402-t277 pages=402 -->
-Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
-
-|  |
-| --- |
-| INDICATEUR 1.1 Nombre de ménages bénéficiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de ménages bénéficiaires
 
 <!-- tableau id=p402-t358 pages=402 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de ménages bénéficiaires | Nombre | 2 500 000 | 3 240 000 | SO | 3 460 000 | 3 520 000 | 3 520 000 |

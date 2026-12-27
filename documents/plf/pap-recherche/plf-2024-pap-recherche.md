@@ -10763,9 +10763,9 @@ Comme définies dans le COP État-CNES 2022-2025, les cibles au-delà de 2024 de
 
 #### 2.2 – Adéquation de l'offre de lancement européenne avec les besoins européens
 
+<!-- tableau id=p307-t704 pages=307 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p307-t704 pages=307 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

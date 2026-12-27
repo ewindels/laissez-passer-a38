@@ -420,14 +420,9 @@ ACTION n° 05 : Autres produits directs indirects et divers
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
 
 <!-- tableau id=p023-t286 pages=23 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -946,14 +941,9 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Permettre aux usagers de bénéficier de leurs droits le plus rapidement possible (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 <!-- tableau id=p044-t286 pages=44 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

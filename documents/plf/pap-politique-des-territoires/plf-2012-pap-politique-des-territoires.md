@@ -859,10 +859,7 @@ Source des données : DATAR
 
 Explications sur la construction : Pour chaque dossier, mesure du délai (en jours calendaires) entre la date d’arrivée du dossier complet de la demande de subvention et la date de la CIALA statuant sur le dossier. Lecture et pertinence : Les bornes retenues pour la mesure du délai (dépôt de la demande et avis de la CIALA) permettent de recentrer sur la responsabilité de la DATAR, sous réserve de l’existence de délais incompressibles dus à l’instruction par l’organisme chargé de l’expertise financière, les préfectures de région, les autres ministères sollicités.
 
-<!-- tableau id=p035-t211 pages=35 -->
-| INDICATEUR 1.3 : Taux de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Taux de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII
 
 <!-- tableau id=p035-t247 pages=35 -->
 (du point de vue du citoyen)
@@ -968,10 +965,7 @@ Précisions méthodologiques
 
 Source des données : DATAR – PRESAGE Explications sur la construction : Rapport entre les crédits CPER programmés dans PRESAGE et l’ensemble des crédits CPER engagés. Lecture et pertinence : L’indicateur est limité aux crédits d’État, le suivi des crédits des régions dans PRESAGE étant en cours de négociation.
 
-<!-- tableau id=p037-t526 pages=37 -->
-| INDICATEUR 3.2 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
 <!-- tableau id=p037-t563 pages=37 -->
 (du point de vue de l’usager)

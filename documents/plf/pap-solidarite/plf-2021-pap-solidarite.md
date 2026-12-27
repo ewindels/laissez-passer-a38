@@ -845,10 +845,10 @@ C’est pourquoi l’État a instauré à compter du 1er avril 2019 une aide fi
 
 Cet indicateur mesure le nombre maximum d'élèves sur un quadrimestre bénéficiant de ce tarif plancher pour les repas servis en cantines scolaires.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre d’élèves bénéficiant de repas à la cantine à un tarif inférieur ou égal à 1€
 
 <!-- tableau id=p027-t564 pages=27 -->
-1.1 – Nombre d’élèves bénéficiant de repas à la cantine à un tarif inférieur ou égal à 1€ (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,10 +872,10 @@ Suite aux actions de communication qui seront mises en œuvre en 2020-2021 sur c
 
 ### 2 – Inciter à l'activité et au maintien dans l'emploi
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi
 
 <!-- tableau id=p028-t312 pages=28 -->
-2.1 – Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -932,10 +932,10 @@ Pour le sous-indicateur 2.1.3, une reprise est également visée, l’objectif d
 
 Le sous-indicateur 2.1.4 vise à mesurer le maintien dans l’emploi : plus l’indicateur est élevé, plus la prime joue un rôle dans le maintien dans l’emploi. Les pouvoirs publics mobilisent des moyens conséquents pour permettre une reprise ou un maintien en activité de toutes les personnes en situation de précarité (par exemple avec le plan de soutien au secteur de l’insertion par l’activité économique). L’augmentation de la cible de cet indicateur est toutefois modérée, aucune modification paramétrique de la prime d’activité n’étant envisagée (tel le recul du point de sortie de la prime d’activité en conséquence de la revalorisation exceptionnelle opérée en 2019).
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
 <!-- tableau id=p029-t488 pages=29 -->
-2.2 – Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,10 +983,10 @@ Le sous-indicateur 2.2.2, inférieur au premier par construction nous renseigne 
 
 Le sous-indicateur 2.2.3, se veut également ambitieux puisqu’il cible 73,5 % de femmes bénéficiaires de la prime d’activité ouvrant droit à une bonification en 2020. Cet objectif s’inscrit en effet dans le cadre plus large des politiques menées en faveur de l’égalité professionnelle entre les femmes et les hommes et s’inscrit dans la volonté politique de favoriser le maintien dans l’emploi des femmes.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.3 – Taux de sortie de la prime d'activité pour dépassement de ressources
 
 <!-- tableau id=p030-t541 pages=30 -->
-2.3 – Taux de sortie de la prime d'activité pour dépassement de ressources (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,10 +1018,10 @@ Suite au recul du « point de sortie » de la prime d’activité en lien avec
 
 L’objectif vise à développer le dispositif national d’alerte sur les situations de danger ou de risque de danger (SNATED) auxquelles peuvent être exposés les enfants. Ce dispositif vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED)
 
 <!-- tableau id=p031-t272 pages=31 -->
-3.1 – Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,10 +1056,10 @@ Cet objectif vise à apprécier l’adéquation entre les moyens alloués et l�
 
 Les évolutions constatées ainsi que les cibles proposées s’inscrivent pleinement dans une politique volontariste de convergence tarifaire.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.1 – Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- tableau id=p032-t203 pages=32 -->
-4.1 – Coût moyen des mesures de protection exercées par les services tutélaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,10 +2184,10 @@ Le système d’information commun des MDPH est conçu pour améliorer le servic
 
 Pour un meilleur service aux usagers, il va être complété d’un télé-service, permettant la dématérialisation de la demande. Un service MDPH en ligne conçu avec l’appui d’une startup d’État et la DITP est en cours de déploiement. 65 MDPH ont choisi ce téléservice dont 45 l’ont déjà ouvert à leurs usagers. Il doit concourir également à accélérer le délai de traitement.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p066-t688 pages=66 -->
-1.1 – Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,10 +2247,10 @@ Enfin, face au constat d’un égal accès aux formations dans le cadre d'un fin
 <!-- p. 68 -->
 <!-- entete-page: 68 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Qualité de l'accueil, de la formation et de l'accompagnement en ESAT
 
 <!-- tableau id=p068-t203 pages=68 -->
-2.1 – Qualité de l'accueil, de la formation et de l'accompagnement en ESAT (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2290,10 +2290,10 @@ L’objectif consiste principalement à mettre en cohérence les mesures d’aid
 <!-- p. 69 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 69 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- tableau id=p069-t177 pages=69 -->
-3.1 – Part des allocataires de l'AAH percevant une rémunération d'activité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2342,11 +2342,11 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 
 Les écoutants du 3977 assurent une première écoute de la situation signalée par l’appelant, lui apportent les informations utiles et lui proposent si nécessaire une orientation vers le réseau de proximité, pour un suivi et un accompagnement de la situation à l’échelon local en lien avec les partenaires. La plate-forme nationale et l’ensemble des relais de proximité sont en relation permanente, notamment via un système d’information commun sécurisé qui permet une continuité dans l’accompagnement et le suivi de chaque situation.
 
-### INDICATEUR
-
-4.1 – Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés (du point de vue de l'usager)
+### INDICATEUR 4.1 – Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p070-t323 pages=70 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les personnes adultes handicapées | % | 75 | 74 | 78 | 78 | 80 | 80 |
@@ -3122,10 +3122,10 @@ Il est à relever un impact de la crise sanitaire de la Covid-19 sur le service 
 
 Enfin, il a été noté, que malgré l’effort budgétaire important apporté par le secrétariat d’État en charge de l’égalité aux centres afin qu’ils puissent s’équiper d’ordinateurs et de téléphones professionnels permettant des échanges à distance avec le public, l’entretien en face-à-face dans la phase d’information et d’accompagnement des personnes reste primordial pour asseoir la confiance indispensable à la bonne compréhension des situations et à la relation d’information et d’aide.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p097-t439 pages=97 -->
-1.1 – Taux d'appels traités par la permanence téléphonique nationale de référence (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3157,10 +3157,10 @@ Cet objectif de qualité de service à hauteur de 80 % est maintenu en 2021, co
 <!-- p. 98 -->
 <!-- entete-page: 98 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Accompagnement offert par les CIDFF
 
 <!-- tableau id=p098-t172 pages=98 -->
-1.2 – Accompagnement offert par les CIDFF (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,10 +3208,10 @@ Les administrations en charge de l’égalité professionnelle et salariale insc
 
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l'égalité professionnelle
 
 <!-- tableau id=p099-t531 pages=99 -->
-2.1 – Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l'égalité professionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3246,10 +3246,10 @@ Dans ce cadre, la formation des professionnels représente comme un préalable e
 
 La transmission de la culture de l’égalité est définie de manière large, ouvrant ainsi toutes les possibilités d’échanges et d’actions sur ce sujet afin de sensibiliser et de former des publics variés : professionnels des différentes politiques publiques, réseaux professionnels, jeunes, etc. Ce sont principalement les crédits délégués au réseau déconcentré  qui permettent de financer ces actions, soit par le réseau des directions régionales et délégations départementales droits des femmes lui-même soit, par le financement d’associations spécialisées.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Développement de la culture de l'égalité
 
 <!-- tableau id=p100-t488 pages=100 -->
-3.1 – Développement de la culture de l'égalité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4063,10 +4063,10 @@ Les modalités de calcul des économies achats ont d’ailleurs été fortement 
 
 De fait, elle s’inscrit parallèlement à la mise en place d’une nouvelle approche interministérielle à travers le lancement du Plan achat de l’État (PAE). Il s’agit d’une démarche très ambitieuse portée par la direction des achats de l’État (DAE) et dont le comité de pilotage est présidé par le Secrétaire général du gouvernement, visant à mieux structurer et à professionnaliser la fonction achats dans l’ensemble des ministères et à générer des économies budgétaires substantielles. La démarche s’appuie sur un audit et devrait déboucher au printemps 2021 sur un plan d’économie quadriennal. Dans l’attente, la DAE n’a pas engagé un travail de redéfinition préalable des objectifs de performance économique pour 2021.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Respect des coûts et délais des grands projets
 
 <!-- tableau id=p123-t349 pages=123 -->
-2.4 – Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4115,10 +4115,10 @@ L'indicateur 3.1 est piloté par la direction de la recherche, des études, de l
 
 L'axe privilégié est celui du délai de fourniture des données, essentiel au pilotage des politiques publiques.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p124-t478 pages=124 -->
-3.1 – Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

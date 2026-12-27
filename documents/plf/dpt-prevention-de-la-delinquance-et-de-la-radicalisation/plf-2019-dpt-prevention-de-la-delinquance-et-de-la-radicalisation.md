@@ -239,16 +239,13 @@ Mieux préparer et mieux prendre en charge les situations de risque pour les enf
 
 ### Réduire l'insécurité
 
-<!-- tableau id=p013-t312 pages=13 -->
-Réduire l'insécurité
+Programme 152 : Gendarmerie nationale Programme 176 : Police nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale Programme 176 : Police nationale INDICATEUR 1.1 Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police  [Programme 176] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police  [Programme 176]
 
 <!-- tableau id=p013-t448 pages=13 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de crimes et délits en matière d'atteintes aux biens constatés | nombre | 1 493 335 | 1 469 734 | en baisse | en baisse | en baisse | en baisse |
@@ -488,14 +485,9 @@ Afin d’atteindre un taux de service externe supérieur conforme à l’objecti
 
 ### LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE
 
-<!-- tableau id=p019-t185 pages=19 -->
-LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE
+LA DIVERSIFICATION ET L'AMÉLIORATION DE LA RÉPONSE PÉNALE
 
-|  |
-| --- |
-| LA DIVERSIFICATION ET L'AMÉLIORATION DE LA RÉPONSE PÉNALE |
-| OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE |
-<!-- /tableau -->
+### OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 ### OBJECTIF N° 2
 
@@ -509,16 +501,13 @@ LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE
 
 ### Favoriser les conditions d'insertion professionnelle des détenus
 
-<!-- tableau id=p019-t538 pages=19 -->
-Favoriser les conditions d'insertion professionnelle des détenus
+Programme 107 : Administration pénitentiaire
 
-|  |
-| --- |
-| Programme 107 : Administration pénitentiaire INDICATEUR 3.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle  [Programme 107] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle  [Programme 107]
 
 <!-- tableau id=p019-t647 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes détenues bénéficiant d'une formation générale ou professionnelle | % | ND | ND | 20 | 20 | 21 | 22 |
@@ -595,16 +584,13 @@ La DAP a mis en place en 2018 une mission pour « Réorganiser et développer le
 
 ### Optimiser la prise en charge des mineurs délinquants
 
-<!-- tableau id=p022-t152 pages=22 -->
-Optimiser la prise en charge des mineurs délinquants
+Programme 182 : Protection judiciaire de la jeunesse
 
-|  |
-| --- |
-| Programme 182 : Protection judiciaire de la jeunesse INDICATEUR 4.1 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi  [Programme 182] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi  [Programme 182]
 
 <!-- tableau id=p022-t273 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de jeunes qui dans l’année qui suit la sortie de la mesure n’ont ni récidivé, ni réitéré et le total des jeunes pris en charge dans les services de la PJJ au pénal sortis en N-1 | % | NC | NC | NC | NC | NC | NC |
@@ -651,16 +637,13 @@ L’absence d’interfaçage entre CASSIOPEE et PARCOURS ainsi qu’entre PARCOU
 
 ### Développer l'efficacité des dispositifs permettant l'accompagnement et l'indemnisation des victimes
 
-<!-- tableau id=p023-t579 pages=23 -->
-Développer l'efficacité des dispositifs permettant l'accompagnement et l'indemnisation des victimes
+Programme 101 : Accès au droit et à la justice
 
-|  |
-| --- |
-| Programme 101 : Accès au droit et à la justice INDICATEUR 5.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales [Programme 101] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales [Programme 101]
 
 <!-- tableau id=p023-t700 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes reçues par les BAV rapporté au nombre total de victimes dans les affaires jugées par les TGI dans leurs formations pénales | % | 42,8 | 47,6 | >44 | >48 | >49 | >47 |
@@ -695,29 +678,21 @@ En revanche, concernant le second sous-indicateur, la valeur observée en 2017 (
 
 ### L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
 
-<!-- tableau id=p025-t185 pages=25 -->
-L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
+LA PRÉVENTION PAR L'ÉDUCATION
 
-|  |
-| --- |
-| LA PRÉVENTION PAR L'ÉDUCATION |
-| OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE |
-<!-- /tableau -->
+### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 ### OBJECTIF N° 6
 
 ### Conduire le maximum d'élèves au niveau de compétences attendues en fin de scolarité et à l'obtention des diplômes correspondants
 
-<!-- tableau id=p025-t391 pages=25 -->
-Conduire le maximum d'élèves au niveau de compétences attendues en fin de scolarité et à l'obtention des diplômes correspondants
+Programme 141 : Enseignement scolaire public du second degré
 
-|  |
-| --- |
-| Programme 141 : Enseignement scolaire public du second degré INDICATEUR 6.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun  [Programme 141] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun  [Programme 141]
 
 <!-- tableau id=p025-t512 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) - total | % | s.o. | s.o | s.o | s.o | 80 | 80 |
@@ -756,16 +731,11 @@ Les résultats des évaluations de fin de 3e seront renseignés au RAP 2019, la 
 
 ### Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
-<!-- tableau id=p027-t164 pages=27 -->
-Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
-
-|  |
-| --- |
-| INDICATEUR 7.1 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP  [Programme 140] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP  [Programme 140]
 
 <!-- tableau id=p027-t260 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart entre REP+ et hors REP+/REP | élèves par classe | -1,56 | -3,07 | -3,7 | -5,0 | -5,3 | -5,5 |
@@ -805,16 +775,13 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 
 ### Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
-<!-- tableau id=p028-t539 pages=28 -->
-Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
+Programme 141 : Enseignement scolaire public du second degré
 
-|  |
-| --- |
-| Programme 141 : Enseignement scolaire public du second degré INDICATEUR 8.1 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP  [Programme 141] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP  [Programme 141]
 
 <!-- tableau id=p028-t660 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart entre REP+ et hors REP+/REP | élèves par division | -3,7 | -4 | -5,5 | -4,5 | -5,5 | -6,5 |
@@ -850,16 +817,13 @@ Ces mesures soutiendront une augmentation de la « proportion d’enseignants av
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficultés
 
-<!-- tableau id=p030-t139 pages=30 -->
-Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficultés
+Programme 147 : Politique de la ville
 
-|  |
-| --- |
-| Programme 147 : Politique de la ville INDICATEUR 9.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)  [Programme 147] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)  [Programme 147]
 
 <!-- tableau id=p030-t260 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en collège REP+ dans un QPV (a) | % | 76,8 | 80,3 | 78,5 |  | 79.5 | 79,9 |
@@ -900,16 +864,13 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 
 ### Faire respecter l'école et ses obligations
 
-<!-- tableau id=p031-t236 pages=31 -->
-Faire respecter l'école et ses obligations
+Programme 230 : Vie de l'élève
 
-|  |
-| --- |
-| Programme 230 : Vie de l'élève INDICATEUR 10.1 Taux d’absentéisme des élèves  [Programme 230] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 10.1 Taux d’absentéisme des élèves  [Programme 230]
 
 <!-- tableau id=p031-t345 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 3,5 | 3,6 | 2,8 | 3,3 | 3 | 2,6 |
@@ -988,29 +949,21 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 
 ### L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES
 
-<!-- tableau id=p034-t185 pages=34 -->
-L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES
+LA SANTÉ
 
-|  |
-| --- |
-| LA SANTÉ |
-| OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE |
-<!-- /tableau -->
+### OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 ### OBJECTIF N° 11
 
 ### Promouvoir la santé des élèves
 
-<!-- tableau id=p034-t379 pages=34 -->
-Promouvoir la santé des élèves
+Programme 230 : Vie de l'élève
 
-|  |
-| --- |
-| Programme 230 : Vie de l'élève INDICATEUR 11.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année  [Programme 230] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année  [Programme 230]
 
 <!-- tableau id=p034-t500 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) élèves des écoles en REP+ | % | 44,5 | 52 | 75 | 65 | 80 | 95 |
@@ -1048,16 +1001,13 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 
 ### Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-<!-- tableau id=p035-t461 pages=35 -->
-Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
+Programme 129 : Coordination du travail gouvernemental
 
-|  |
-| --- |
-| Programme 129 : Coordination du travail gouvernemental INDICATEUR 12.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues  [Programme 129] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues  [Programme 129]
 
 <!-- tableau id=p035-t570 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues | % | 70,5 | 69 | 70 | 70 | 71 | 70 |
@@ -1137,16 +1087,13 @@ Le nouvel objectif 2018 en début de plan s’établit à 55%. Cette prévision 
 
 ### Mieux préparer et mieux prendre en charge les situations de risque pour les enfants relevant de la protection de l'enfance et des personnes accueillies dans les établissements sociaux et médico sociaux
 
-<!-- tableau id=p037-t557 pages=37 -->
-Mieux préparer et mieux prendre en charge les situations de risque pour les enfants relevant de la protection de l'enfance et des personnes accueillies dans les établissements sociaux et médico sociaux
+Programme 304 : Inclusion sociale et protection des personnes
 
-|  |
-| --- |
-| Programme 304 : Inclusion sociale et protection des personnes INDICATEUR 13.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 13.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304]
 
 <!-- tableau id=p037-t678 pages=37 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels traités par un écoutant du SNATED (pour 100 appels décrochés par le pré-accueil) | % | 15,6 | 14,5 | 15,6 | 15 | 15 | 15,6 |

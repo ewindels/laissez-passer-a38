@@ -782,10 +782,7 @@ Afin de limiter au strict minimum l’impact de la trésorerie sur l’endetteme
 <!-- p. 32 -->
 <!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
-<!-- tableau id=p032-t134 pages=32 -->
-| OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 8 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
 #### INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions)
 
@@ -1861,17 +1858,13 @@ ACTION n° 05 : Autres garanties
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p064-t274 pages=64 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 2,93 | 2,95 | 2-4,5 | 2-4,5 | 2,61 | 2 - 4,5 |
@@ -2827,17 +2820,13 @@ ACTION n° 02 : Instruments de financement du logement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p096-t127 pages=96 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accès des organismes de logement social à une ressource financière attractive |
-| INDICATEUR 1.1 : Pourcentage des ressources des fonds d’épargne employé au financement du logement social (flux de l’année) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage des ressources des fonds d’épargne employé au financement du logement social (flux de l’année)
 
 <!-- tableau id=p096-t274 pages=96 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des ressources centralisées aux fonds d’épargne et employées au financement du logement social | % | 58,5 | 53,2 | 60 | 60 | 56,4 | ≥ 60 |

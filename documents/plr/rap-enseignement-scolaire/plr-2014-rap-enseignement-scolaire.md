@@ -711,17 +711,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Proportion d'élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun
 
 <!-- tableau id=p030-t320 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) - total | % | n.d. | n.d | 81,5 | 81 | 80,8 | s.o. |
@@ -927,16 +923,11 @@ La professionnalisation des différents intervenants (enseignants et accompagnan
 
 #### OBJECTIF N° 2 Disposer d’un potentiel d’enseignants qualitativement adapté
 
-<!-- tableau id=p035-t138 pages=35 -->
-OBJECTIF N° 2 Disposer d’un potentiel d’enseignants qualitativement adapté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de spécialisation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de spécialisation
 
 <!-- tableau id=p035-t232 pages=35 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de spécialisation | % | 70,7 | 71,5 | 73 | so | 71 | 74 |
@@ -1013,16 +1004,11 @@ Cependant, malgré des efforts logistiques et stratégiques, des obstacles persi
 
 #### OBJECTIF N° 3 Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p037-t138 pages=37 -->
-OBJECTIF N° 3 Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p037-t220 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 | Nb | 19 | 21 | 21 | 21 | 21 | 23 |
@@ -2489,17 +2475,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 mission Taux d’accès au baccalauréat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Taux d’accès au baccalauréat
 
 <!-- tableau id=p074-t320 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | % | 77,2 | 73,8 | 74 | 77,3 | 77,4 | 75 |
@@ -2938,16 +2920,11 @@ Par ailleurs, le rapport « Lutter contre les stéréotypes filles / garçons : 
 
 #### OBJECTIF N° 2 Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p085-t194 pages=85 -->
-OBJECTIF N° 2 Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p085-t274 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 72 | 75,4 | 77 | 77 | n.d. | 78 |
@@ -3101,16 +3078,11 @@ Les différents leviers mis en œuvre doivent être renforcés afin de pouvoir a
 
 #### OBJECTIF N° 3 Disposer d’un potentiel d’enseignants qualitativement adapté
 
-<!-- tableau id=p088-t614 pages=88 -->
-OBJECTIF N° 3 Disposer d’un potentiel d’enseignants qualitativement adapté
-
-|  |
-| --- |
-| INDICATEUR 3.1 Efficacité et efficience du remplacement des personnels enseignants du second degré |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Efficacité et efficience du remplacement des personnels enseignants du second degré
 
 <!-- tableau id=p088-t694 pages=88 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de remplacement | % | 97,3 | 97,5 | 97 | 97 | 97,2 | 97 |
@@ -3193,16 +3165,11 @@ L’évolution de la « Proportion des personnels qui enseignent au collège au 
 
 #### OBJECTIF N° 4 Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p090-t470 pages=90 -->
-OBJECTIF N° 4 Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p090-t550 pages=90 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 | Nombre | 26 | 28 | 28 | 28 | 27 | 29 |
@@ -5219,17 +5186,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p140-t127 pages=140 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité |
-| INDICATEUR 1.1 Taux d’absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
 <!-- tableau id=p140-t308 pages=140 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 2,7 | 2,8 | 2,2 | 2,6 | 3,3 | 2 |
@@ -5373,16 +5336,11 @@ Le thème du développement de la vie lycéenne a été introduit en 2014 dans l
 
 #### OBJECTIF N° 2 Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
 
-<!-- tableau id=p145-t138 pages=145 -->
-OBJECTIF N° 2 Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
 <!-- tableau id=p145-t220 pages=145 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) ensemble des élèves | % | 79,8 | 79,3 | 86 | 83 | 75,8 | 90 |
@@ -7178,17 +7136,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p189-t127 pages=189 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE1, les compétences 1 et 3 du palier 1 du socle commun
 
 <!-- tableau id=p189-t320 pages=189 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) | % | n.d | n.d | 89 | 88,5 | 88 | s.o. |
@@ -7296,16 +7250,11 @@ Contrairement à ce qui avait été annoncé au PAP 2015, l’application BE1D n
 
 #### OBJECTIF N° 2 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-<!-- tableau id=p191-t354 pages=191 -->
-OBJECTIF N° 2 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Proportion d'élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun
 
 <!-- tableau id=p191-t436 pages=191 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compétence 1 (maîtrise de la langue française) | % | 88,4 (± 2,6) | 87,9 (± 2,1) | 90,5 | s.o | s.o | 93 |
@@ -7661,16 +7610,11 @@ Comme l’indique la loi d’orientation et de programmation pour la refondation
 
 #### OBJECTIF N° 3 Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p198-t464 pages=198 -->
-OBJECTIF N° 3 Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 
 <!-- tableau id=p198-t544 pages=198 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 72 | 75,4 | 77 | 77 | n.d | 78 |
@@ -7812,16 +7756,11 @@ La feuille de route de la « conférence sociale pour l’emploi » des 7 et 8 j
 
 #### OBJECTIF N° 4 Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
-<!-- tableau id=p201-t304 pages=201 -->
-OBJECTIF N° 4 Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 4.1 Evolution de la scolarisation des élèves handicapés dans l'enseignement primaire et secondaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Evolution de la scolarisation des élèves handicapés dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p201-t384 pages=201 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. 1er degré - Taux de couverture des notifications d’affectation en CLIS | % | 88,9 | 89,4 | 92,3 | 91,2 | 89,3 | 94 |
@@ -9388,17 +9327,13 @@ Les résultats 2014 illustrent la politique de gestion des moyens et de maîtris
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p242-t127 pages=242 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire |
-| INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p242-t320 pages=242 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Postes enseignants du premier degré | nombre | 960 | 1 390 | < 500 | < 950 | 1 288 | < 400 |
@@ -9694,16 +9629,11 @@ Il convient de rappeler que les enseignants en situation de surnombre disciplina
 
 #### OBJECTIF N° 3 Optimiser les moyens des fonctions support
 
-<!-- tableau id=p250-t138 pages=250 -->
-OBJECTIF N° 3 Optimiser les moyens des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense de fonctionnement par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p250-t220 pages=250 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement courant : moyenne nationale | euro | 1 169 | 1 136 | 1 038 | < 1 100 | 1 184 | < 1 000 |
@@ -13001,17 +12931,13 @@ Dans les zones tendues en matière de logement, le comité interministériel des
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p328-t127 pages=328 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Développer une offre de places en internat adaptée aux besoins
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer une offre de places en internat adaptée aux besoins |
-| INDICATEUR 1.1 Part des populations cibles parmi les internes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Part des populations cibles parmi les internes
 
 <!-- tableau id=p328-t308 pages=328 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'internes dont les familles appartiennent aux PCS défavorisées | % | 35,2% | 35,4% | 36% | SO | 35,0% | 36,5% |
@@ -13053,16 +12979,11 @@ C’est pourquoi la priorité, définie en 2012, en direction des collégiens r�
 
 #### OBJECTIF N° 2 Favoriser la réussite scolaire de tous les élèves
 
-<!-- tableau id=p329-t278 pages=329 -->
-OBJECTIF N° 2 Favoriser la réussite scolaire de tous les élèves
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de redoublement des élèves internes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Taux de redoublement des élèves internes
 
 <!-- tableau id=p329-t358 pages=329 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de redoublement des élèves internes de 6ème | % | n.d | n.d | 1,5 | SO | n.d | 1 |
@@ -13139,16 +13060,11 @@ Faute de savoir isoler les résultats scolaires des internes dans les bases de d
 
 #### OBJECTIF N° 3 Respecter le coût cible moyen d'investissement
 
-<!-- tableau id=p331-t138 pages=331 -->
-OBJECTIF N° 3 Respecter le coût cible moyen d'investissement
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût moyen d'investissement Etat par place |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Coût moyen d'investissement Etat par place
 
 <!-- tableau id=p331-t220 pages=331 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen d'investissement par place créée (création ex-nihilo ou réhabilitation, hors labellisation), au stade de l'engagement interministériel | euros | 30 700 | 20 358 | n.d. | SO | 20 884 | 25 000 |
@@ -13460,17 +13376,13 @@ L'enseignement technique agricole reste constamment attaché à la maîtrise des
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p342-t127 pages=342 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Taux de réussite aux examens
 
 <!-- tableau id=p342-t320 pages=342 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 79,7 | 76,8 | - | - | 76,6 | - |
@@ -13531,16 +13443,11 @@ Le taux d’insertion professionnelle à 33 mois pour les CAPA interrogés en 20
 
 #### OBJECTIF N° 2 Développer et optimiser la mise en oeuvre des missions spécifiques de l'enseignement agricole
 
-<!-- tableau id=p344-t257 pages=344 -->
-OBJECTIF N° 2 Développer et optimiser la mise en oeuvre des missions spécifiques de l'enseignement agricole
-
-|  |
-| --- |
-| INDICATEUR 2.1 Conventionnement pour l'animation des territoires et le développement agricole |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Conventionnement pour l'animation des territoires et le développement agricole
 
 <!-- tableau id=p344-t338 pages=344 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de conventions avec des partenaires extérieurs (en moyenne, par établissement) | Nombre | 84,9 | 87,8 | 83,0 | SO | 93,5 | 83,0 |
@@ -13559,16 +13466,11 @@ L’indicateur 2.1  mesure l’implication des établissements publics dans les 
 
 #### OBJECTIF N° 3 Optimiser la gestion de la formation initiale scolaire
 
-<!-- tableau id=p345-t138 pages=345 -->
-OBJECTIF N° 3 Optimiser la gestion de la formation initiale scolaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût unitaire de formation par élève |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Coût unitaire de formation par élève
 
 <!-- tableau id=p345-t220 pages=345 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par élève dans les lycées publics | € | 8 565 | 9 124 | 8 750 | 9 250 | 9 340 | 8 800 |

@@ -590,14 +590,9 @@ ACTION n° 04 : Qualité de la vie et handicaps
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Rédiger et publier dans les meilleurs délais les textes d’application des lois et de transposition de directives européennes (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rédiger et publier dans les meilleurs délais les textes d’application des lois et de transposition de directives européennes (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier.
 
 <!-- tableau id=p026-t286 pages=26 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -657,14 +652,15 @@ INDICATEUR 3.1 : Délai moyen de traitement des certificats de décès
 | Délai moyen de traitement et d’analyse des certificats de décès | An ou mois | 3 ans | 2,5 ans | 2,5 ans |  | 2 ans | 11 mois |
 <!-- /tableau -->
 
-<!-- tableau id=p028-t366 pages=28 -->
-Commentaires techniques : Des expérimentations sur la dématérialisation des certificats de décès sont en cours. ANALYSE DES RÉSULTATS
+Commentaires techniques : Des expérimentations sur la dématérialisation des certificats de décès sont en cours.
 
-|  |
-| --- |
-| Cet objectif n’a pas été maintenu dans le PAP 2007. Il demeure un véritable enjeu pour la Direction générale de la Santé, la priorité étant désormais au déploiement de la certification électronique. OBJECTIF n° 4 : Réduire la prévalence des pratiques addictives (du point de vue du citoyen) |
-| INDICATEUR 4.1 : Consommation annuelle d’alcool par habitant de plus de 15 ans. |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Cet objectif n’a pas été maintenu dans le PAP 2007. Il demeure un véritable enjeu pour la Direction générale de la Santé, la priorité étant désormais au déploiement de la certification électronique.
+
+## OBJECTIF n° 4 : Réduire la prévalence des pratiques addictives (du point de vue du citoyen)
+
+## INDICATEUR 4.1 : Consommation annuelle d’alcool par habitant de plus de 15 ans.
 
 <!-- tableau id=p028-t504 pages=28 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2932,14 +2928,11 @@ ACTION n° 03 : Coopération internationale
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t127 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Coordination interministérielle des volets préventif, sanitaire et répressif. INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Coordination interministérielle des volets préventif, sanitaire et répressif.
+
+## INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
 <!-- tableau id=p106-t308 pages=106 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

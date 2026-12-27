@@ -427,10 +427,10 @@ La maquette de performance n'a pas été modifiée par rapport à l'exercice 201
 
 ### Développer l'innovation pédagogique
 
-### INDICATEUR
+### INDICATEUR Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p018-t363 pages=18 -->
-Part des établissements scolaires/écoles impliqués dans des projets collaboratifs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -463,10 +463,10 @@ L'indicateur 2.1. permet de prendre en compte l’effet des regroupements univer
 
 L'indicateur 2.2 permet de mesurer sur le long terme la politique de soutien aux universités intensives en recherche à travers l’action IdEx mais aussi à travers les actions LabEx, IDEFI – indirectement - et, à plus long terme, Grandes universités de recherche - directement.
 
-### INDICATEUR
+### INDICATEUR Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p019-t363 pages=19 -->
-Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,10 +505,10 @@ S'agissant du deuxième sous-indicateur, l’année 2018 est marquée par une fo
 
 A compter de 2018, le calcul de l’indicateur tient compte dès l’année n des variations de position des établissements français dans le classement de l'Université de Leiden de la même année n. Pour les années précédentes, c’était la position de l’année n-2 qui était prise en compte.
 
-### INDICATEUR
+### INDICATEUR Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p020-t452 pages=20 -->
-Evolution de la part de la production scientifique issue des IDEX et ISITE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,10 +536,10 @@ Les évolutions sont conformes à deux phénomènes concomitants :
 
 ### Ouvrir les établissements à de nouveaux modes de gestion
 
-### INDICATEUR
+### INDICATEUR Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p021-t233 pages=21 -->
-Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1121,10 @@ Une des principales missions des SATT, IRT et ITE est de regrouper les acteurs d
 
 L'indicateur 1.2. a pour objectif de déterminer la capacité des SATT à parvenir à l’équilibre de leurs comptes, voire à dégager des bénéfices. Ce taux de couverture permet donc de mesurer l’évolution de l’atteinte de cet objectif et de participer à des stratégies de développement des SATT et de réductions des coûts.
 
-### INDICATEUR
+### INDICATEUR Part de brevets déposés par les SATT, les IRT et les ITE
 
 <!-- tableau id=p038-t470 pages=38 -->
-Part de brevets déposés par les SATT, les IRT et les ITE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,10 +1146,10 @@ A titre d'illustration, de 2012 à 2018, les SATT ont déposé 2352 brevets, les
 <!-- p. 39 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 39 -->
 
-### INDICATEUR
+### INDICATEUR Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres
 
 <!-- tableau id=p039-t175 pages=39 -->
-Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,10 +1180,10 @@ La tendance devrait à nouveau s’améliorer à compter de 2020 dans ces condit
 
 ### Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-### INDICATEUR
+### INDICATEUR Taux de réussite commerciale des démonstrateurs
 
 <!-- tableau id=p039-t643 pages=39 -->
-Taux de réussite commerciale des démonstrateurs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1724,10 +1724,10 @@ La maquette de performance n'a pas été modifiée par rapport à l'exercice 201
 
 ### Accélérer la croissance des PME et des ETI
 
-### INDICATEUR
+### INDICATEUR Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p058-t368 pages=58 -->
-Taux de pérennité des entreprises soutenues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,10 +1763,10 @@ L'objectif pour 2019 et 2020 est de maintenir ce taux supérieur ou égal à 15 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 59 -->
 
-### INDICATEUR
+### INDICATEUR Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p059-t158 pages=59 -->
-Investissements en capital innovation en proportion du PIB (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,10 +1793,10 @@ Le capital innovation a atteint son niveau record à hauteur de 1,6 Md€ en 201
 
 ### Soutenir la modernisation des entreprises françaises
 
-### INDICATEUR
+### INDICATEUR Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p059-t637 pages=59 -->
-Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -797,16 +797,13 @@ Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au d
 
 ### Lutter contre la pauvreté et réduire les inégalités
 
-<!-- tableau id=p032-t324 pages=32 -->
-Lutter contre la pauvreté et réduire les inégalités
+Programme 209 : Solidarité à l'égard des pays en développement
 
-|  |
-| --- |
-| Programme 209 : Solidarité à l'égard des pays en développement INDICATEUR 1.1 Part des engagements du FED sur les priorités stratégiques françaises  [Programme 209] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des engagements du FED sur les priorités stratégiques françaises  [Programme 209]
 
 <!-- tableau id=p032-t433 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des engagements du FED dans les pays prioritaires de la France | % | 32,85 | 22,86* | 20 | 20 | 20 | 20 |
@@ -858,16 +855,13 @@ Les engagements du FED sur les questions relatives à l'égalité des genres son
 
 ### Préserver les biens publics mondiaux
 
-<!-- tableau id=p034-t377 pages=34 -->
-Préserver les biens publics mondiaux
+Programme 209 : Solidarité à l'égard des pays en développement
 
-|  |
-| --- |
-| Programme 209 : Solidarité à l'égard des pays en développement INDICATEUR 2.1 Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID [Programme 209] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID [Programme 209]
 
 <!-- tableau id=p034-t498 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits bilatéraux pour la stabilité internationale et réponse aux fragilités (sortie de crise, action d’urgence, FAV) | % | 12 | 23 | SO | 24 | 24 | 25 |
@@ -931,16 +925,13 @@ L'action de la France en matière de santé se fait principalement par le canal 
 
 ### Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
-<!-- tableau id=p036-t480 pages=36 -->
-Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
+Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
-|  |
-| --- |
-| Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France INDICATEUR 3.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés  [Programme 852] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés  [Programme 852]
 
 <!-- tableau id=p036-t600 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de pays qui présentent un risque faible ou modéré de surendettement parmi les bénéficiaires d’un allègement de dette au titre de l'initiative en faveur des pays pauvres très endettés (indicateur restreint aux pays pour lesquels la France était l’un des cinq premiers créanciers) | % | 75 | 64 | 61 | 61 | 61 | 61 |
@@ -974,16 +965,13 @@ Cette tendance de vulnérabilités accrues sur la dette publique risque de se po
 
 ### Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-<!-- tableau id=p038-t312 pages=38 -->
-Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
+Programme 110 : Aide économique et financière au développement
 
-|  |
-| --- |
-| Programme 110 : Aide économique et financière au développement INDICATEUR 4.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires  [Programme 110] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires  [Programme 110]
 
 <!-- tableau id=p038-t433 pages=38 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 62 | 58 | 65 | 68 | 65 | 65 |
@@ -1020,16 +1008,13 @@ La détermination de cibles pour cet indicateur doit tenir compte du fait que so
 
 ### Contribuer au développement du Sud par le partenariat scientifique et technologique
 
-<!-- tableau id=p039-t152 pages=39 -->
-Contribuer au développement du Sud par le partenariat scientifique et technologique
+Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
-|  |
-| --- |
-| Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires INDICATEUR 5.1 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme  [Programme 172] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme  [Programme 172]
 
 <!-- tableau id=p039-t273 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme | % | 10,3 | 10,8 | SO | 11,3 | 11,7 | 12 |
@@ -1058,16 +1043,13 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 
 ### Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
 
-<!-- tableau id=p040-t164 pages=40 -->
-Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français
+Programme 851 : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
-|  |
-| --- |
-| Programme 851 : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France INDICATEUR 6.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.  [Programme 851] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.  [Programme 851]
 
 <!-- tableau id=p040-t297 pages=40 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature (mesuré l'année de l'imputation) | % | 67 | 83 | 80 | 60 | 75 | 100 |
@@ -1100,16 +1082,13 @@ La prévision 2018 (concernant les 5 protocoles signés en 2016) est actualisée
 
 ### Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
-<!-- tableau id=p041-t312 pages=41 -->
-Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
+Programme 110 : Aide économique et financière au développement
 
-|  |
-| --- |
-| Programme 110 : Aide économique et financière au développement INDICATEUR 7.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État  [Programme 110] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État  [Programme 110]
 
 <!-- tableau id=p041-t433 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État | € | 13,5 | 14,9 | 14 | 12,4 | 7 | 7 |
@@ -1164,16 +1143,13 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 
 ### Renforcement des partenariats et évolution de la performance des opérateurs
 
-<!-- tableau id=p043-t199 pages=43 -->
-Renforcement des partenariats et évolution de la performance des opérateurs
+Programme 209 : Solidarité à l'égard des pays en développement
 
-|  |
-| --- |
-| Programme 209 : Solidarité à l'égard des pays en développement INDICATEUR 9.1 Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale [Programme 209] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale [Programme 209]
 
 <!-- tableau id=p043-t320 pages=43 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale | % | 4,5** | 5,1** | 5,4 | 5,4 | 5,9 | 6,4 |

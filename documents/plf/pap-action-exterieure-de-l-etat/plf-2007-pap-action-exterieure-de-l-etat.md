@@ -667,10 +667,7 @@ Alors que le débat sur l’avenir institutionnel de l’UE se poursuit pour sav
 
 La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour que se poursuive la construction européenne. L’Union Européenne doit retrouver un élan lui permettant de maintenir et renforcer sa cohésion interne et d’accroître son rôle sur la scène internationale. Elle doit aussi veiller à sa sécurité et organiser ses relations extérieures avec son nouveau voisinage. La France promeut de manière prioritaire l’Europe des projets et des résultats proche des citoyens de manière à favoriser leur adhésion au projet européen en redonnant à celui-ci un sens et une lisibilité. Elle se prépare à assurer la présidence de l’Union Européenne au second semestre 2008.
 
-<!-- tableau id=p031-t240 pages=31 -->
-| INDICATEUR 2.1 : Evaluation au sein des instances européennes du progrès des intérêts français concernant les principaux dossiers européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Evaluation au sein des instances européennes du progrès des intérêts français concernant les principaux dossiers européens
 
 <!-- tableau id=p031-t282 pages=31 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
@@ -836,10 +833,7 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 
 - la crise du Liban, qui pourrait conduire à la création d’une Force internationale dont les contours ne sont cependant, à l’été 2006, pas encore définis, ce qui rend impossible l’évaluation de son impact éventuel sur le programme.
 
-<!-- tableau id=p034-t415 pages=34 -->
-| INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France.
 
 <!-- tableau id=p034-t457 pages=34 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |

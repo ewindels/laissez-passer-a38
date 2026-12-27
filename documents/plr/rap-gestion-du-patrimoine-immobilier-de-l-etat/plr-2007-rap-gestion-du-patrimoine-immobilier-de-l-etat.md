@@ -670,17 +670,13 @@ ACTION n° 01 : Contribution au désendettement de l’État
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la qualité des évaluations domaniales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la qualité des évaluations domaniales |
-| INDICATEUR 1.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- tableau id=p027-t274 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros | Ratio | n.d. | 1,14 | 1,3 | 1,12 | 1,216 | 1,2 |
@@ -1085,17 +1081,13 @@ ACTION n° 01 : Dépenses immobilières
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État |
-| INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine
 
 <!-- tableau id=p041-t274 pages=41 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine | Nombre | n.d. | 310 | 100 | 300 | 346 | 100 |

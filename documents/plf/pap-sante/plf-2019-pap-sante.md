@@ -1903,17 +1903,15 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles |
-| Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l’AME dans des délais raisonnables afin d’éviter une éventuelle dégradation de leur état de santé ou des refus de soins. Il vise également à assurer une bonne gestion du dispositif en promouvant la mise en place de contrôles approfondis pour éviter les fraudes. INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l’AME dans des délais raisonnables afin d’éviter une éventuelle dégradation de leur état de santé ou des refus de soins. Il vise également à assurer une bonne gestion du dispositif en promouvant la mise en place de contrôles approfondis pour éviter les fraudes.
+
+### INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p059-t344 pages=59 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 25 | 25 | 25 | 25 | 25 | 20 |
@@ -1958,16 +1956,11 @@ Cet indicateur mesure l’échantillon de dossiers d’AME contrôlés par les s
 
 ### Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-<!-- tableau id=p060-t247 pages=60 -->
-Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p060-t340 pages=60 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de 6 mois | % | 80 | 79 | 80 | 80 | 90 | 90 |

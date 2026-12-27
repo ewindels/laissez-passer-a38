@@ -1493,16 +1493,13 @@ Source des données LADOM
 
 ### Sécuriser l'emploi par l'anticipation des mutations économiques
 
-<!-- tableau id=p059-t575 pages=59 -->
-Sécuriser l'emploi par l'anticipation des mutations économiques
+Programme 103 : Accompagnement des mutations économiques et développement de l'emploi
 
-|  |
-| --- |
-| Programme 103 : Accompagnement des mutations économiques et développement de l'emploi INDICATEUR 11.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC  [Programme 103] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC  [Programme 103]
 
 <!-- tableau id=p059-t696 pages=59 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC | % | 83 | 91 | 90 | 90 | 90 | 90 |
@@ -2007,16 +2004,13 @@ Dans le cadre de la mise en place du numéro unique de référence à destinatio
 
 ### Réduire l'insécurité
 
-<!-- tableau id=p078-t152 pages=78 -->
-Réduire l'insécurité
+Programme 152 : Gendarmerie nationale Programme 176 : Police nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale Programme 176 : Police nationale INDICATEUR 17.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie  [Programme 152] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 17.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie  [Programme 152]
 
 <!-- tableau id=p078-t288 pages=78 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre des violences physiques crapuleuses | Nombre | 13 070 | 12 960 | en baisse | en baisse | en baisse | en baisse |

@@ -383,9 +383,9 @@ Le programme traduit également les priorités sectorielles définies par le CIC
 
 #### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p018-t289 pages=18 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p018-t289 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2064,9 +2064,9 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 
 #### INDICATEUR 1.1 : Lutte contre la pauvreté
 
+<!-- tableau id=p060-t265 pages=60 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p060-t265 pages=60 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4955,9 +4955,9 @@ Depuis 2007, la France a cherché à établir des relations partenariales avec d
 
 #### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
+<!-- tableau id=p129-t289 pages=129 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p129-t289 pages=129 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

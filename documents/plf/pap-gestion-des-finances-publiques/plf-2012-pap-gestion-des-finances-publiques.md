@@ -1103,9 +1103,9 @@ Le premier objectif de la DGFiP est d’améliorer significativement le service 
 
 ### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p049-t589 pages=49 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p049-t589 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1256,10 +1256,7 @@ Précisions méthodologiques
 
 Exprimé en taux, cet indicateur comprend, au dénominateur, le nombre total des opérations de contrôle fiscal externe au titre d’une année. Au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal externe ayant détectées des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance déclarative après mise en demeure) et leur niveau (il est nécessaire soit qu’elles dépassent un montant de 7 500 euros et qu’elles représentent plus de 30 % des droits éludés, soit qu'elles représentent plus de 50 % du total des pénalités appliquées intérêts de retard compris). La cible de 29 % fixée à l'horizon 2013 se veut un bon compromis entre la volonté de la DGFiP d'être présente sur tous les créneaux de la fraude, y compris ceux où le niveau de recouvrement des créances se révèle plus faible, et les finalités budgétaires de l'activité du contrôle fiscal qui n'en demeurent pas moins importantes. Source de données : DGFiP
 
-<!-- tableau id=p053-t658 pages=53 -->
-| INDICATEUR 4.2 : Taux de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2
 
 <!-- tableau id=p053-t695 pages=53 -->
 (du point de vue du contribuable)
@@ -1437,10 +1434,7 @@ Précisions méthodologiques
 
 L’indicateur rapporte le nombre total d’accords locaux de dématérialisation conclus avec les ordonnateurs du secteur public local dans chacun des trois domaines concernés par le champ de mise en œuvre de la dématérialisation (paye - titres de recettes et pièces justificatives de recette – mandats et pièces justificatives de dépense) au volume total du potentiel ciblé, à savoir les régions, les départements, les communes de plus de 20 000 habitants, les communautés urbaines, les hôpitaux de plus de 600 lits (et plus de 300 lits pour le volet titres de recette) et les offices publics de l’habitat. Le panel de collectivités cibles comprend en outre six collectivités de petite taille par département. Il représente 4730 conventions ciblées, pour les trois champs de dématérialisation. Il est précisé que l’indicateur déclaré auditable, dés l’origine, par l’inspection générale des finances, est servi à partir des accords locaux de dématérialisation signés au cas par cas entre les trois acteurs (ordonnateur local, comptable et DRFiP/DDFiP, et chambre régionale des comptes compétente). L’indicateur ne prend donc pas en compte tous les accords locaux de dématérialisation signés, alors même qu’on constate une forte proportion de collectivités de taille modeste qui s’engagent avec leur comptable dans la dématérialisation. Le niveau de la cible 2013 acte un ralentissement temporaire du rythme de progression de la dématérialisation consécutivement à la mise à disposition d'une solution technique source potentielle de nouveaux progrès (passage industrialisé au protocole d'échange standard (PES)) selon un calendrier différé. Source des données : DGFiP
 
-<!-- tableau id=p059-t406 pages=59 -->
-| INDICATEUR 8.2 : Taux brut de recouvrement des recettes des collectivités locales - hors fiscalité et dotations |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 8.2 : Taux brut de recouvrement des recettes des collectivités locales - hors fiscalité et dotations
 
 <!-- tableau id=p059-t443 pages=59 -->
 (du point de vue du contribuable)
@@ -3868,9 +3862,9 @@ La cible retenue pour 2012 (>=85%) signifie qu’au moins 85% des mesures RGPP (
 
 ### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p121-t421 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t421 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5813,9 +5807,9 @@ Cet indicateur doit permettre de mesurer les efforts des ministères économique
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p180-t179 pages=180 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p180-t179 pages=180 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5951,9 +5945,9 @@ Suite à la création du SAE en 2009, la méthodologie de calcul de l’indicate
 
 ### INDICATEUR 5.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p184-t435 pages=184 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p184-t435 pages=184 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5973,9 +5967,9 @@ Le ratio d’efficience de la gestion des ressources humaines, indicateur interm
 
 ### INDICATEUR 5.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p184-t722 pages=184 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p184-t722 pages=184 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -6005,9 +5999,9 @@ Le ratio d’efficience bureautique mesure le coût direct annuel moyen du poste
 
 ### INDICATEUR 5.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p185-t482 pages=185 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p185-t482 pages=185 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7825,9 +7819,9 @@ La DGDDI s’efforce depuis plusieurs années de diminuer le temps de passage en
 
 ### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p238-t616 pages=238 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p238-t616 pages=238 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10301,9 +10295,9 @@ L’indicateur global est calculé à partir de trois ratios « engagements réa
 
 ### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
+<!-- tableau id=p313-t548 pages=313 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p313-t548 pages=313 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10431,10 +10425,7 @@ La prévision 2011 a été revue à la baisse par rapport à celle indiquée en 
 <!-- p. 317 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 317 -->
 
-<!-- tableau id=p317-t124 pages=317 -->
-| INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p317-t160 pages=317 -->
 (du point de vue du contribuable)

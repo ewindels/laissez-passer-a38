@@ -371,11 +371,11 @@ Le volet performance du programme n'évolue pas en 2020 : l’objectif « orie
 
 L’objectif principal du programme consiste à fournir aux agriculteurs les éléments à caractère scientifique, organisationnel et technique permettant de faire évoluer leur activité vers une agriculture performante, du point de vue économique, environnemental et sanitaire. Pour répondre à cet objectif, l’implication des organismes chargés du conseil aux agriculteurs est évaluée au travers des moyens humains qu’ils lui consacrent. L’indicateur mesure ainsi la part des effectifs en équivalents temps-plein (ETP) consacrée, par les organismes bénéficiaires du programme 775, aux deux thématiques prioritaires principales du Programme national de développement agricole et rural (PNDAR).
 
-### INDICATEUR
-
-Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 (du point de vue du citoyen)
+### INDICATEUR Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p019-t600 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | 67,2 | 69,17 | 68,7 | 72 | 72 | > 65 |
@@ -814,10 +814,10 @@ Pour les travaux financés par les appels à projets, l’amélioration de la qu
 
 - le RMT est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et de transfert.
 
-### INDICATEUR
+### INDICATEUR Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- tableau id=p034-t682 pages=34 -->
-Part des financements correspondant aux priorités retenues pour l'évolution qualitative (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

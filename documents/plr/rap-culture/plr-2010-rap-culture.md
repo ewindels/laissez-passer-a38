@@ -1188,9 +1188,9 @@ L’indicateur calcule le rapport entre le métrage linéaire des fonds classés
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p045-t589 pages=45 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p045-t589 pages=45 -->
 indicateur de la mission
 
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
@@ -4405,9 +4405,9 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p131-t265 pages=131 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p131-t265 pages=131 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -7254,9 +7254,9 @@ ACTION n° 07 : Fonctions de soutien du ministère
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p211-t265 pages=211 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p211-t265 pages=211 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -7282,9 +7282,9 @@ Depuis l’instauration du Répertoire National de la Certification Professionne
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p212-t557 pages=212 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p212-t557 pages=212 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

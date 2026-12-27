@@ -2874,10 +2874,7 @@ Précisions méthodologiques
 
 Mode de calcul : La notion de logement indigne recouvre ici les logements soumis à un risque de saturnisme, les logements insalubres ou menaçant ruine ainsi qu’un certain nombre d’hôtels meublés, que leurs services effectifs et leurs conditions d’occupation rendent indignes. Cet indicateur recouvre l’habitat indigne au sens strict de sa définition juridique (article 84 de la loi du 25 mars 2010). Des actions de prévention sont également menées par l’Anah au titre de la lutte contre l’habitat indigne (traitement de l’habitat très dégradé). Il est rappelé que le traitement des copropriétés en difficulté ne ressort pas du périmètre de cet indicateur. Niveau de l’indicateur : La baisse de la prévision 2010 et de la cible 2011 se justifie par l’élargissement des actions de l’Anah à l’habitat très dégradé, dans le cadre de la lutte contre l’habitat indigne. Dans l’ensemble, c’est plus de la moitié des subventions accordées par l’Anah qui sont attribuées au titre de l’habitat indigne et très dégradé. Source des données : Agence nationale de l’habitat (Anah).
 
-<!-- tableau id=p108-t261 pages=108 -->
-| INDICATEUR 3.2 : Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Taux de logements aidés par l’Anah en vue d’une adaptation aux besoins des personnes âgées ou handicapées
 
 <!-- tableau id=p108-t297 pages=108 -->
 (du point de vue de l’usager)

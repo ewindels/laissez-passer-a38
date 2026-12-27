@@ -483,9 +483,9 @@ La maîtrise des délais de jugement constitue la préoccupation majeure des jur
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p019-t378 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t378 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -783,9 +783,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p031-t348 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t348 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2692,14 +2692,11 @@ La prise en charge sanitaire des personnes détenues est organisée autour du pr
 
 Le développement des aménagements de peine est une des actions majeures menées par l’administration pénitentiaire pour favoriser la réinsertion des personnes condamnées et prévenir la récidive. La poursuite de cet objectif prend différentes formes. Les services pénitentiaires d’insertion et de probation (SPIP) entretiennent et élargissent un réseau partenarial sur l’ensemble du territoire national pour augmenter et diversifier les structures d’accueil de placements à l’extérieur. Des moyens importants sont également mis en œuvre pour développer le placement sous surveillance électronique et augmenter le nombre de places de semi-liberté. Il s’agit soit d’éviter l’incarcération (aménagement de peine ab initio), soit de lutter contre les « sorties sèches » de prison dans une optique de prévention de la récidive et de réinsertion sociale et d’adapter la réponse pénale à la gravité de la délinquance. Il convient de préciser que la libération conditionnelle n’est pas comptabilisée dans l’indicateur 3.1 puisqu’elle concerne des personnes qui ne sont pas sous écrou, mais qu’elle n’en reste pas moins une mesure d’aménagement de peine importante avec 7 980 mesures prononcées en 2012 (soit une augmentation de 6,7 % en un an).
 
-<!-- tableau id=p087-t365 pages=87 -->
-| INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 <!-- tableau id=p087-t411 pages=87 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4074,10 +4071,7 @@ L’indicateur 1.1 mesure dans le champ de l’exécution des mesures éducative
 <!-- p. 134 -->
 <!-- entete-page: 134 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
-<!-- tableau id=p134-t124 pages=134 -->
-| INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p134-t160 pages=134 -->
 (du point de vue de l’usager)
@@ -4097,9 +4091,9 @@ La PJJ a pour objectif que les actions d’éducation qu’elle conduit permette
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p134-t500 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t500 pages=134 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5261,10 +5255,7 @@ Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions re
 
 La prévision 2014 et la cible 2015, qui varient peu par rapport à la prévision actualisée pour 2013, sont justifiées par la circonstance que les variations annuelles du nombre de dossiers traités, qui découlent du nombre de demandes d’aide juridictionnelle déposées, sont difficilement prévisibles puisque, sur les 7 dernières années, les évolutions annuelles s’inscrivent entre - 3,3 % et + 4 %.
 
-<!-- tableau id=p170-t604 pages=170 -->
-| OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Améliorer le taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 Pour s’assurer de l’atteinte de l’objectif, l’indicateur mesure le taux des dépenses mises en recouvrement contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie. Les dépenses d’aide juridictionnelle recouvrables contre la partie condamnée aux dépens correspondent à la rétribution des auxiliaires de justice prêtant leur concours au titre de l’aide juridictionnelle ou aux frais de procédure avancés par l’État en matières civile et administrative et d’assistance de parties civiles. Ne sont pas recouvrables : -les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
 
@@ -6213,9 +6204,9 @@ La prévision pour 2014 prend en compte les mesures de transfert des crédits T2
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p200-t586 pages=200 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p200-t586 pages=200 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6270,9 +6261,9 @@ Le dépassement budgétaire figurant dans la cible estimée pour 2015 tient comp
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p202-t365 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t365 pages=202 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6314,9 +6305,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p203-t642 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t642 pages=203 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6337,9 +6328,9 @@ L’indicateur d’efficience de la gestion des ressources humaines traduit les 
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p204-t279 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t279 pages=204 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

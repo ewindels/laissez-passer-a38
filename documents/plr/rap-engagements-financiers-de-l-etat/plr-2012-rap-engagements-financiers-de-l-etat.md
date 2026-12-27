@@ -398,9 +398,9 @@ Source des données : Agence France Trésor
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p017-t411 pages=17 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p017-t411 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2531,16 +2531,11 @@ Enfin, en matière d’assurance-vie, l’année 2012 a été marquée par un no
 
 ### OBJECTIF n° 1 : Favoriser l’investissement dans le logement
 
-<!-- tableau id=p078-t232 pages=78 -->
-OBJECTIF n° 1 : Favoriser l’investissement dans le logement
-
-| INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville |
-| --- |
-<!-- /tableau -->
-
-(du point de vue de l’usager)
+### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
 <!-- tableau id=p078-t277 pages=78 -->
+(du point de vue de l’usager)
+
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

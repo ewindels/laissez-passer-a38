@@ -934,16 +934,13 @@ Le nouveau calcul 2018, qui regroupe dans un sous-indicateur le 1 er pilier de l
 
 ### Mieux contrôler les activités de pêche
 
-<!-- tableau id=p037-t246 pages=37 -->
-Mieux contrôler les activités de pêche
+Le contrôle des pêches maritimes par les États membres est un enjeu majeur de la Politique Commune des Pêches (PCP). Son pilotage consiste d’une part à cibler les contrôles et d’autre part à mobiliser des moyens logistiques portés par d’autres programmes ( moyens humains et nautiques de la Direction des Affaires Maritimes, de la DGDDI, de la Marine nationale) de façon à répondre aux objectifs définis au niveau européen.
 
-|  |
-| --- |
-| Le contrôle des pêches maritimes par les États membres est un enjeu majeur de la Politique Commune des Pêches (PCP). Son pilotage consiste d’une part à cibler les contrôles et d’autre part à mobiliser des moyens logistiques portés par d’autres programmes ( moyens humains et nautiques de la Direction des Affaires Maritimes, de la DGDDI, de la Marine nationale) de façon à répondre aux objectifs définis au niveau européen. INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p037-t376 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’inspections de navires de pêche en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle | % | 100 | 100 | 100 | 100 | 100 | 100 |

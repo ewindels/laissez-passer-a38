@@ -961,17 +961,13 @@ ACTION n° 05 : Actions en faveur de l’innovation, de l’expérimentation soc
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Renforcer la cohésion sociale par une réduction de la pauvreté
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la cohésion sociale par une réduction de la pauvreté |
-| INDICATEUR 1.1 : Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil
 
 <!-- tableau id=p035-t262 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart entre le niveau de vie moyen des personnes sous le seuil de pauvreté et ce seuil | % | 18,2 | nd | 16,5 | 16,5 |  | 7 |
@@ -1011,15 +1007,15 @@ Les délais de collecte et d’analyse de données qui proviennent d’enquêtes
 
 Commentaire technique Sous-indicateur 2.1.1 : la valeur 2007 ne sera pas disponible avant mai 2008 et pourrait figurer dans le PAP 2009 et non dans le RAP 2007. Source des données : INSEE – enquête emploi en continu (EEC) - périodicité annuelle Sous-indicateur n° 2.1.2 : Selon la dernière enquête de la DREES publiée en mai 2007, les adolescents scolarisés en classe de troisième en 2003-2004 présentaient une surcharge pondérale de 16,8%, dont 4,4% d’obésité. Les données sont disponibles selon les périodicités suivantes : tous les cinq ans pour l’ensemble des enfants : tous les trois ans pour les enfants âgés de respectivement 6,10 et 15 ans (cycle triennal DREES sur la santé scolaire). La valeur 2007 pour ce sous-indicateur ne peut être renseignée à ce stade pour cette population du fait de la périodicité de l’enquête DREES. Source des données : Enquête DREES Cet indicateur fait l’objet d’un réexamen en 2008, dans la perspective de la détermination du volet performance du PAP 2009, et suite aux travaux engagés en 2007 sur la fixation d’objectifs chiffrés de la pauvreté dont le principe a été retenu lors du Comité interministériel de lutte contre l’exclusion du 12 mai 2006.Commentaires techniques : ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p036-t487 pages=36 -->
-|  |
-| --- |
-| Compte-tenu de la non disponibilité des données en 2007 il n’est pas possible d’analyser les résultats de l’objectif. OBJECTIF n° 3 : Promouvoir l’insertion des jeunes |
-| INDICATEUR 3.1 : Pourcentage de jeunes insérés dans un emploi durable (CDI) à 25 ans révolus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Compte-tenu de la non disponibilité des données en 2007 il n’est pas possible d’analyser les résultats de l’objectif.
+
+##### OBJECTIF n° 3 : Promouvoir l’insertion des jeunes
+
+##### INDICATEUR 3.1 : Pourcentage de jeunes insérés dans un emploi durable (CDI) à 25 ans révolus
 
 <!-- tableau id=p036-t613 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de jeunes insérés dans un emploi durable (CDI) à 25 ans révolus | % | 53,9 | 52,4 |  | nd |  |  |
@@ -1032,17 +1028,15 @@ Commentaires techniques : Il s'agit de la part des CDI dans l'emploi salarié de
 
 ##### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p037-t156 pages=37 -->
-ANALYSE DES RÉSULTATS
+La part des jeunes âgés de plus de 25 ans et occupant un emploi durable (CDI) a baissé d’un point et demi de 2005 à 2006 pour s’établir à 52,4% de l’ensemble de l’emploi salarié.
 
-|  |
-| --- |
-| La part des jeunes âgés de plus de 25 ans et occupant un emploi durable (CDI) a baissé d’un point et demi de 2005 à 2006 pour s’établir à 52,4% de l’ensemble de l’emploi salarié. OBJECTIF n° 4 : Favoriser l’accès de tous aux savoirs de base |
-| INDICATEUR 4.1 : Pourcentage de personnes adultes confrontées à de fortes difficultés face à l’écrit |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### OBJECTIF n° 4 : Favoriser l’accès de tous aux savoirs de base
+
+##### INDICATEUR 4.1 : Pourcentage de personnes adultes confrontées à de fortes difficultés face à l’écrit
 
 <!-- tableau id=p037-t290 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes adultes confrontées à de fortes difficultés face à l’écrit | % | 9 | 9 | 8,5 | 8,5 | 9* | 7,2 |
@@ -1050,15 +1044,15 @@ ANALYSE DES RÉSULTATS
 
 Commentaires techniques : * Les données pour le calcul de l’indicateur sont issues de L’enquête Information et vie quotidienne (IVQ) conduite en 2004 et 2005 par l’INSEE avec la collaboration de l’ANLCI. Cette enquête n’est pas annuelle, c’est la raison pour laquelle la dernière valeur connue (2006) est donnée pour 2007. De plus, cet indicateur fait l’objet d’un réexamen en 2008, dans la perspective de la détermination du volet performance du PAP 2009, et suite aux travaux engagés en 2007 sur la fixation d’objectifs chiffrés de la pauvreté dont le principe a été retenu lors du Comité interministériel de lutte contre l’exclusion du 12 mai 2006. Sources des données : INSEE (enquête IVQ) - Agence nationale de lutte contre l’illettrisme ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p037-t479 pages=37 -->
-|  |
-| --- |
-| Compte-tenu de la non disponibilité des données en 2007 il n’est pas possible d’analyser les résultats de l’objectif. OBJECTIF n° 5 : Améliorer l’accès à la santé et aux soins |
-| INDICATEUR 5.1 : Taux de renoncement aux soins pour raisons financières |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Compte-tenu de la non disponibilité des données en 2007 il n’est pas possible d’analyser les résultats de l’objectif.
+
+##### OBJECTIF n° 5 : Améliorer l’accès à la santé et aux soins
+
+##### INDICATEUR 5.1 : Taux de renoncement aux soins pour raisons financières
 
 <!-- tableau id=p037-t605 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de renoncement aux soins pour raisons financières | % | nd | 14 | 10,2 | 10,2 | 14* | 10 |
@@ -1071,17 +1065,15 @@ Commentaires techniques : * Les données récentes sont issues de l’enquête S
 
 ##### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p038-t126 pages=38 -->
-ANALYSE DES RÉSULTATS
+Les résultats de l’enquête SPS 2006 affichent une stabilité de l’indicateur associé à l’objectif. En effet, L'évolution du Taux de renoncement aux soins pour raisons financières (14% en 2006 contre 13% en 2004) ne doit pas s’interpréter comme une hausse, compte tenu des marges d'erreur possibles. L’écart du renoncement par genre reste identique (17% pour les femmes et 12% pour les hommes). En revanche, le taux de renoncement est maximal dans la tranche d’âge des 41-65 ans (16%) et minimal au-delà de 65 ans (7 %).
 
-|  |
-| --- |
-| Les résultats de l’enquête SPS 2006 affichent une stabilité de l’indicateur associé à l’objectif. En effet, L'évolution du Taux de renoncement aux soins pour raisons financières (14% en 2006 contre 13% en 2004) ne doit pas s’interpréter comme une hausse, compte tenu des marges d'erreur possibles. L’écart du renoncement par genre reste identique (17% pour les femmes et 12% pour les hommes). En revanche, le taux de renoncement est maximal dans la tranche d’âge des 41-65 ans (16%) et minimal au-delà de 65 ans (7 %). OBJECTIF n° 6 : Promouvoir la qualité du logement |
-| INDICATEUR 6.1 : Nombre de logements sortis de l’indignité |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### OBJECTIF n° 6 : Promouvoir la qualité du logement
+
+##### INDICATEUR 6.1 : Nombre de logements sortis de l’indignité
 
 <!-- tableau id=p038-t300 pages=38 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de logements sortis de l’indignité | nbre | 7142 | 6106 | 4900 | 7500 | 7441 | 8000 |
@@ -1142,10 +1134,7 @@ Commentaires techniques : L’indicateur a été révisé à la baisse mi-2007, 
 
 - d’autre part, une meilleure identification / interprétation de ces items dans l’outil de collecte des données.
 
-<!-- tableau id=p040-t599 pages=40 -->
-| INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi
 
 <!-- tableau id=p040-t642 pages=40 -->
 (du point de vue de l’usager)
@@ -1319,10 +1308,7 @@ Commentaires techniques : Dans le cadre de la loi portant reconnaissance de la N
 
 - option 3 : sortie du dispositif en contrepartie du versement d’un capital de 30.000 €, le versement du capital s’effectuant sur les exercices 2005, 2006 et 2007 en fonction de l’âge des bénéficiaires.
 
-<!-- tableau id=p046-t406 pages=46 -->
-| INDICATEUR 13.2 : Pourcentage des enfants de harkis inscrits dans le dispositif qui bénéficient d’un retour vers l’emploi |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 13.2 : Pourcentage des enfants de harkis inscrits dans le dispositif qui bénéficient d’un retour vers l’emploi
 
 <!-- tableau id=p046-t449 pages=46 -->
 (du point de vue du citoyen)
@@ -2389,17 +2375,13 @@ ACTION n° 05 : Haute autorité de lutte contre les discriminations et pour l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Améliorer l’efficacité du traitement des recours hiérarchiques visant des décisions de refus d’autorisation de travail de travailleurs étrangers ou de regroupement familial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’efficacité du traitement des recours hiérarchiques visant des décisions de refus d’autorisation de travail de travailleurs étrangers ou de regroupement familial |
-| INDICATEUR 1.1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année. |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année.
 
 <!-- tableau id=p086-t274 pages=86 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée moyenne | jours | - | - |  | 30 | 20 |  |
@@ -3784,17 +3766,13 @@ ACTION n° 03 : Protection des enfants et des familles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p132-t127 pages=132 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Aider les parents à exercer plus aisément leur rôle de parents et à réaliser l’éducation de leurs enfants |
-| INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans.
 
 <!-- tableau id=p132-t286 pages=132 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans. | % |  |  | 90 |  | 74 | 100 |
@@ -3823,10 +3801,7 @@ L’insuffisance de résultat par rapport à la cible 2007 à savoir 74% contre 
 
 Commentaires techniques : Source des données relatives aux allocataires avec intéressement ou contrats aidés : CNAF (fichier FILEAS) et CNASEA (pour les emplois aidés) Source des données relatives aux allocataires avec revenus d’activité sans intéressement : elles sont estimées à partir de l’échantillon national des allocataires de la CNAF. Les données relatives à l’année n sont disponibles en fin de premier trimestre de l’année n+2. Les données relatives aux allocataires avec revenus d’activité sans intéressement pour l’année 2007 ne seront connues qu’à la fin du premier trimestre 2009. Indépendamment de cette contrainte technique, cette composante de l’indicateur n’a pas été retenue dans le cadre du PAP 2008. En effet, si la donnée revêt un intérêt statistique, elle résulte de facteurs dépassant largement le champ des leviers dont dispose le responsable du programme et, partant, ne permet pas de mesurer la performance de ce dernier. Ainsi, afin de mieux visualiser l’objectif de cet indicateur, la configuration du tableau a été améliorée dans le cadre du PAP 2008. Il s’agira en effet, de mesurer la proportion d’allocataires qui bénéficient de dispositifs mis en place pour favoriser le retour à l’emploi (intéressement, contrats aidés) et non de mesurer le taux d’emploi des bénéficiaires comme pourrait le laisser entendre la présentation actuelle du tableau.
 
-<!-- tableau id=p133-t516 pages=133 -->
-| INDICATEUR 2.2 : Devenir des bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, au bout d’un an |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Devenir des bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, au bout d’un an
 
 <!-- tableau id=p133-t558 pages=133 -->
 (du point de vue du citoyen)
@@ -4999,17 +4974,13 @@ ACTION n° 06 : Pilotage du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p171-t127 pages=171 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’effectivité et la qualité des décisions des commissions des droits et de l’autonomie |
-| INDICATEUR 1.1 : Délai moyen de traitement des dossiers |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Délai moyen de traitement des dossiers
 
 <!-- tableau id=p171-t274 pages=171 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des dossiers | mois |  |  | 4 | 4 | 3,7 | 3,8 |
@@ -6178,17 +6149,13 @@ ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p211-t127 pages=211 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources |
-| INDICATEUR 1.1 : Indice de satisfaction des bénéficiaires de la CMUc |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 <!-- tableau id=p211-t262 pages=211 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des bénéficiaires de la CMUc | /10 | 7,9 | 7,9 | 8 | 8 | 7,6 | 8 |
@@ -7168,17 +7135,13 @@ ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p244-t127 pages=244 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches |
-| INDICATEUR 1.1 : Proportion d’accords collectifs (de branche ou d’entreprise) incluant une clause visant à la réduction des inégalités / nombre total d’accords |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion d’accords collectifs (de branche ou d’entreprise) incluant une clause visant à la réduction des inégalités / nombre total d’accords
 
 <!-- tableau id=p244-t286 pages=244 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’accords de branche | % | 3,28 | 3,08 | 5 |  | 4,02 (p) | 6 |
@@ -8396,12 +8359,7 @@ ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 ##### OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat
 
-<!-- tableau id=p280-t244 pages=280 -->
-OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat
-
-| INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO). |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
 
 <!-- tableau id=p280-t286 pages=280 -->
 (du point de vue du contribuable)

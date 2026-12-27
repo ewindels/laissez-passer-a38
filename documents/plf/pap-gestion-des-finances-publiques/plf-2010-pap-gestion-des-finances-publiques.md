@@ -1112,9 +1112,9 @@ La création de la DGFiP permet de mieux exercer les missions de l’ex-DGI et d
 
 ##### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p049-t157 pages=49 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p049-t157 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1258,10 +1258,7 @@ Précisions méthodologiques
 
 Exprimé en taux, cet indicateur comprend au dénominateur, le total des opérations de contrôle fiscal externe, au titre d’une année et, au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal externe ayant détecté des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance déclarative après mise en demeure) et le niveau de ces dernières (il est nécessaire qu’elles dépassent un montant de 7 500 euros et qu’elles représentent plus de 30 % des droits éludés). Une cible en progression illustre la priorité gouvernementale de lutte contre les fraudes fiscales les plus graves. Source de données : DGFiP
 
-<!-- tableau id=p052-t529 pages=52 -->
-| INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2
 
 <!-- tableau id=p052-t566 pages=52 -->
 (du point de vue du contribuable)
@@ -4286,9 +4283,9 @@ Cet objectif vise à rendre visible pour le citoyen les actions qu’entreprend 
 
 ##### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p138-t439 pages=138 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p138-t439 pages=138 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -5924,10 +5921,7 @@ La recherche d’un meilleur exercice des missions, dans un contexte marqué par
 
 Les actions de formation continue suivies par ces agents répondent à trois grands objectifs : d’abord faciliter l’exercice de leur métier, leur permettre ensuite de s’insérer dans les différents mouvements de réforme, les aider enfin à acquérir individuellement des compétences nouvelles. Le contenu et l’ampleur de ces actions est donc largement dépendant de la réalisation de grands projets structurants liés aux évolutions des techniques et procédures « métier » et à la mise en œuvre de la RGPP (par exemple création de la DGFiP, refonte des outils et processus budgétaires, nouveaux systèmes d’information RH…). Faire en sorte que 70 % des agents de catégorie C suivent chaque année une action de formation dans les différents services des directions économique et financière représente un enjeu fort. Maintenir ce taux représente un effort d’autant plus significatif que la pyramide des âges de la catégorie C est plus concentrée que celle des autres catégories sur les classes d’âge comprises entre 50 et 60 ans. Par ailleurs, l’indicateur retenu ne peut mesurer que l’un des aspects de l’efficacité de la politique de formation et une réflexion est engagée pour le compléter par un indicateur qui permettrait de donner une vision plus qualitative. Le troisième indicateur, nouvellement introduit dans ce PAP 2010, présente le taux d’emploi des personnes handicapées au sein des ministères. Celui-ci s’élevait à 4,67 % au 1er janvier 2007. Le plan pluriannuel pour la période 2009-2012 poursuit l’effort engagé en 2008, qui s’est traduit par un quasi-doublement des recrutements par rapport à 2007, avec une perspective de recrutements, toutes catégories d’emplois confondues, permettant d’atteindre un taux d’emploi de 6 % en 2012, conforme à l’obligation légale.
 
-<!-- tableau id=p194-t371 pages=194 -->
-| INDICATEUR 3.1 : Nombre d’entretiens d’évaluation et d’entretiens professionnels réalisés au premier trimestre rapporté à l’effectif total |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.1 : Nombre d’entretiens d’évaluation et d’entretiens professionnels réalisés au premier trimestre rapporté à l’effectif total
 
 <!-- tableau id=p194-t407 pages=194 -->
 (du point de vue de l’usager)
@@ -8412,9 +8406,9 @@ La diminution globale du temps d’acheminement des marchandises constitue un en
 
 ##### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p267-t329 pages=267 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p267-t329 pages=267 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -9916,9 +9910,9 @@ Le degré d’avancement est apprécié sur trois points :
 
 ##### INDICATEUR 1.2 : Part de l’encadrement concernée par le dispositif de rémunération à la performance
 
+<!-- tableau id=p312-t157 pages=312 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p312-t157 pages=312 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |

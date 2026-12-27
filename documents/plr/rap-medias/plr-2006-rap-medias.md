@@ -456,14 +456,9 @@ ACTION n° 02 : Aides à la presse
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer au développement de l’Agence France-Presse (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients). |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients).
 
 <!-- tableau id=p024-t262 pages=24 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1176,14 +1171,9 @@ ACTION n° 01 : Chaîne d’information internationale
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Etendre la zone de distribution de la CFII (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Etendre la zone de distribution de la CFII (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de foyers couverts par la diffusion du signal sur les régions cibles |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de foyers couverts par la diffusion du signal sur les régions cibles
 
 <!-- tableau id=p051-t262 pages=51 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |

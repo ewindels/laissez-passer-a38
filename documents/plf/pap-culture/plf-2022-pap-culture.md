@@ -695,10 +695,10 @@ En matière d’archéologie préventive, deux principes guident les activités 
 
 Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ouvrage État en suivant le respect des coûts des opérations réalisées pour son compte par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à l’OPPIC sous convention de mandat.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p025-t222 pages=25 -->
-1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,11 +717,11 @@ N1 = Somme des crédits de paiements (CP) exécutés en DRAC sur les titres 3 et
 
 N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la restauration des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour les travaux de restauration des bâtiments (classés ou inscrits) au cours de l’année civile considérée (crédits d’investissement uniquement) (en euros).
 
-### INDICATEUR
-
-1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives (du point de vue du citoyen)
+### INDICATEUR 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p025-t514 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic | % | 8,48 | 8,86 | entre 6 et 8 | entre 6 et 8 | entre 6 et 8 | entre 6 et 8 |
@@ -749,10 +749,10 @@ N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction a
 <!-- p. 26 -->
 <!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p026-t158 pages=26 -->
-1.3 – Qualité de la maîtrise d'ouvrage État (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,10 +796,10 @@ Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il con
 
 Tout en veillant à maintenir une fréquentation élevée de ses institutions, le ministère s’engage à apporter aux visiteurs des institutions et des sites patrimoniaux une offre de qualité et cherche sans cesse à améliorer leur satisfaction. La mesure de cette dernière fait l’objet d’une enquête organisée par la direction générale des patrimoines et de l’architecture dans les établissements sous sa tutelle, afin d’analyser l’appréciation que les visiteurs ont des apports culturels, des aides à la visite, du confort et des services proposés. Il convient d’indiquer que l’année 2020 est la première année de mise en place du sous-indicateur 2.3.1 « Taux de visiteurs ayant déclaré être « très satisfaits » de leur visite », les deux sous-indicateurs du PAP portant sur la satisfaction des publics ont été simplifiés et fusionnés au sein de ce même sous-indicateur.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p027-t463 pages=27 -->
-2.1 – Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,10 +837,10 @@ I1 = somme des visites des 18-25 ans résidents de l’Union européenne ayant f
 
 I2 = somme des visites payantes et gratuites (collections permanentes, expositions culturelles, offres culturelles) des musées nationaux, des monuments nationaux ouverts à la visite gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Accessibilité des collections au public
 
 <!-- tableau id=p028-t331 pages=28 -->
-2.2 – Accessibilité des collections au public (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +887,10 @@ L’indicateur évolue en PLF 2022 pour refléter le taux de réalisation de l�
 <!-- p. 29 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p029-t163 pages=29 -->
-2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,10 +926,10 @@ Le ministère s’engage également à encourager le développement du taux de r
 <!-- p. 30 -->
 <!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p030-t189 pages=30 -->
-3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -950,10 +950,10 @@ N1 = montant total des crédits mobilisés (en AE) par les partenaires publics o
 
 N2 = montant total des participations financières apportées par le ministère chargé de la culture (donc hors dépense fiscale) (en AE) sur les MH n'appartenant pas à l’État.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p030-t440 pages=30 -->
-3.2 – Taux de ressources propres des institutions patrimoniales et architecturales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3960,17 +3960,13 @@ Le programme 131 a par ailleurs été retenu comme programme expérimentateur po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p116-t128 pages=116 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création |
-| Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p116-t340 pages=116 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la programmation de créations dans les fauteuils mis en vente | % | 45 | 43 | >43 | >43 | >44 | >45 |
@@ -4005,10 +4001,10 @@ La prévision 2022 est fixée à plus de 44 % de créations dans la programmati
 
 Les indicateurs présentés mesurent l’équilibre financier des principaux opérateurs du programme et la part de la rémunération des artistes dans les budgets des institutions subventionnées.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Équilibre financier des opérateurs
 
 <!-- tableau id=p117-t265 pages=117 -->
-2.1 – Équilibre financier des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4053,10 +4049,10 @@ Par ailleurs, les structures sont encouragées à développer la part de l’aut
 
 La prévision 2021 supérieure à 27 % fixée au PAP 2021 est légèrement révisée à la baisse (25 %) afin de tenir compte d’une part des prévisions de recettes en budget initial, intégrant une baisse de ressources propres liées tant au contexte sanitaire qu’à l’inscription des ressources publiques issues de la relance, et d’autre part de la poursuite des effets de la crise, qu’il s’agisse de la fermeture au premier trimestre 2021 ou des perspectives de reprise progressive sur le reste de l’année (-10 %). La prévision 2022 (35 %) et la cible 2023 (40 %) sont également ajustées pour intégrer un effet de long terme, en particulier concernant l’Opéra national de Paris qui est un contributeur majeur à cet indicateur et pourrait être durablement affecté (incertitudes sur les spectateurs internationaux, risque élevé en matière de mécénat, etc.).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p118-t385 pages=118 -->
-2.2 – Promotion de l'emploi artistique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4103,10 +4099,10 @@ Le montant des acquisitions réalisées auprès des galeries a été plus import
 
 Le ministère de la Culture entend développer la fréquentation des lieux culturels subventionnés et notamment celle de la jeunesse. Les indicateurs retenus mesurent le niveau de fréquentation de ces institutions et la proportion du public scolaire et jeune au sein du public total.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Fréquentation des lieux subventionnés
 
 <!-- tableau id=p119-t500 pages=119 -->
-3.1 – Fréquentation des lieux subventionnés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4179,10 +4175,10 @@ Dans le secteur des arts visuels, pour les mêmes raisons, la prévision 2021 re
 
 La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat avec les collectivités territoriales, l’État doit veiller à ce que le public bénéficie d'une offre de spectacles diversifiée, sur l'ensemble du territoire, fidèle à la vitalité de la création, dans un contexte de concentration accrue de l’offre et des opérateurs culturels. Les indicateurs retenus permettent d’évaluer l’irrigation territoriale des institutions subventionnées ainsi que le niveau de diffusion et de représentation des œuvres produites dans le secteur du spectacle vivant.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Effort de diffusion territoriale
 
 <!-- tableau id=p121-t360 pages=121 -->
-4.1 – Effort de diffusion territoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4225,10 +4221,10 @@ Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deu
 
 La réalisation 2020 n’ayant connu qu’une subtile baisse (de 82 % à 81 %), la prévision actualisée 2021 est revue à la hausse pour atteindre 80 % au lieu des 75 % prévus en PAP 2021. Il en est de même pour la prévision 2022 fixant un taux supérieur à 80 %. Le développement de galeries d’expositions au sein des nouveaux locaux des FRAC de seconde génération pourrait à l’avenir augmenter la proportion des manifestations hors les murs, grâce à une meilleure visibilité et valorisation de leur action ainsi qu’à un renforcement de leurs équipes.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p122-t320 pages=122 -->
-4.2 – Intensité de représentation et de diffusion des spectacles (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6361,10 +6357,10 @@ L’insertion professionnelle des diplômés continue de bénéficier des effort
 
 Selon l’enquête 2018 sur l’insertion des diplômés 2015 de l’ESC, l'insertion professionnelle est en régression par rapport à 2017 ; soit 80 % de diplômés 2015 insérés dans un emploi en rapport avec la formation reçue contre 82,34 % d’insertion pour les diplômés 2014. Le taux d'activité professionnelle (dans le champ et hors du champ du diplôme) diminue également passant de 87,66 % à 84,36 %.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p190-t580 pages=190 -->
-1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6424,10 +6420,10 @@ Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissa
 <!-- p. 192 -->
 <!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 361 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d’inscription au pass Culture
 
 <!-- tableau id=p192-t172 pages=192 -->
-2.1 – Taux d’inscription au pass Culture (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6446,10 +6442,10 @@ Par ailleurs, la généralisation du pass Culture a l’ensemble du territoire �
 
 Cette tendance optimiste doit toutefois être tempérée à double titre. Il est en effet d’une part encore difficile de mobiliser certains jeunes dont il a été démontré qu’ils accédaient moins facilement à l’information concernant le pass Culture (jeunes issus des quartiers de la politique de la ville, jeunes sortis du système scolaire, etc.). D’autre part, les effets de la situation sanitaire continuent à se faire sentir avec une partie de l’offre disponible plus difficilement accessible.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p192-t612 pages=192 -->
-2.2 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6471,10 +6467,10 @@ L’éducation artistique et culturelle trouve désormais toute sa place à l’
 
 Cette dynamique sera encouragée en 2022. Elle pourrait être contrarié par la réalité des protocoles sanitaires qui s’appliqueront à l’école et au collège. Toutefois, et sous réserve du maintien de l’ouverture des lieux culturels, une cible de 80 % semble un objectif atteignable.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Mesure de l'effort en faveur des territoires prioritaires ( % des crédits)
 
 <!-- tableau id=p193-t336 pages=193 -->
-2.3 – Mesure de l'effort en faveur des territoires prioritaires ( % des crédits) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6520,10 +6516,10 @@ L'établissement public du Palais de la Découverte et de la Cité des sciences 
 
 Universcience accueille, sur ses deux sites, une part très importante de jeune public, jouant ainsi son rôle dans la démocratisation de l'accès à la culture scientifique et technique.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p194-t267 pages=194 -->
-3.1 – Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6542,10 +6538,10 @@ Mode de calcul : La fréquentation physique de l'établissement s'entend comme 
 
 La crise sanitaire continue d'avoir un impact marqué sur la fréquentation de l’établissement, impliquant que la prévision actualisée pour 2021 soit revue à la baisse. En effet, l’établissement a été fermé au public au cours du premier quadrimestre 2021, hypothèse qui n’avait pas été intégrée dans la définition de la cible initiale. Par ailleurs, la prévision pour 2022 et la cible pour 2023 sont définies à des niveaux conservatoires au regard des incertitudes liées au contexte sanitaire. Elles seront ajustées en fonction du rythme de sortie de crise.  Il convient par ailleurs de signaler que ces prévisions intègrent également l'effet de la fermeture pour travaux du Palais de la découverte dans le cadre du projet de nouveau Grand Palais – Palais de la découverte.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p194-t618 pages=194 -->
-3.2 – Taux de satisfaction des visiteurs d'Universcience (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6573,10 +6569,10 @@ En l’absence de visibilité sur l’impact du contexte sanitaire s’agissant 
 
 Le ministère de la Culture encourage ses opérateurs à améliorer le taux de leurs ressources propres, quel que soit leur domaine d’activité (patrimoine, spectacle vivant, ou culture scientifique). Les leviers d'action pour y parvenir sont la politique tarifaire dans le respect de l'objectif d'égal accès de tous à la culture, une promotion active, la recherche de mécénat, le développement de la fréquentation notamment par une proposition culturelle diversifiée et des activités annexes (concessions, location d'espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d'éléments de négociations pour le droit et la tarification d'utilisation de celles-ci, etc.).
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p195-t429 pages=195 -->
-4.1 – Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9166,10 +9162,10 @@ L'atteinte de l'objectif est actuellement mesurée par six indicateurs  :
 
 Mis à part le premier indicateur, propre à quelques ministères, l'ensemble de ces indicateurs est transversal et relève de recommandations interministérielles applicables à tous les ministères.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p267-t482 pages=267 -->
-1.1 – Coût des fonctions soutien par ETP (hors charges immobilières) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

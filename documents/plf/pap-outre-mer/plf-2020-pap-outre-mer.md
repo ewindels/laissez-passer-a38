@@ -466,10 +466,10 @@ Cet objectif d’efficacité socio-économique, rattaché à l’action n°01 «
 
 L’indicateur retenu permet de mesurer l’effet des exonérations de cotisations patronales de sécurité sociale sur l’évolution de l’emploi salarié dans les DOM. Le premier sous-indicateur mesure l’écart entre l’évolution de l’emploi dans les secteurs d’activité exonérés et l’évolution dans l’ensemble des secteurs dans les DOM. Il est complété par un deuxième sous-indicateur qui compare la performance du dispositif ultramarin par rapport aux entreprises hexagonales analogues.
 
-### INDICATEUR mission
+### INDICATEUR mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p021-t450 pages=21 -->
-Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,10 +531,10 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 
 L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où ce dispositif est présent. Il est composé de deux sous-indicateurs.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p023-t198 pages=23 -->
-Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,10 +579,10 @@ Concernant le taux de sorties anticipées (sous-indicateur 2.1.2), la tendance �
 <!-- p. 24 -->
 <!-- entete-page: 24 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p024-t175 pages=24 -->
-Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1963,10 +1963,10 @@ La politique conduite par le ministère des outre-mer au travers de l’action n
 
 L’indicateur relatif à la « fluidité du parc de logements sociaux », mesure à la fois la demande et la tension sur le parc social ultramarin ainsi que l’efficacité des réponses apportées. Il est identique à l’indicateur 1.1 du programme 135 « Urbanisme, territoires et amélioration de l’habitat », utilisé pour suivre l’action de l’État dans l’Hexagone. Une comparaison des situations est ainsi rendue possible.
 
-### INDICATEUR mission
+### INDICATEUR mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p064-t431 pages=64 -->
-Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2031,10 +2031,10 @@ La prévision est maintenue à 9 % pour 2019.
 
 Cet objectif est transversal à plusieurs actions du programme. L’aménagement et le développement durable des territoires sont des priorités des actions n°02 « Aménagement du territoire » et n°08 « Fonds exceptionnel d’investissement » qui permettent au ministère des outre-mer de contribuer directement au financement des infrastructures et équipements publics collectifs dans les collectivités d’outre-mer. L’aide à la reconversion de l’économie polynésienne (ex-dotation globale de développement économique - DGDE), imputée sur l’action n°06 « Collectivités territoriales », répond également, pour sa part consacrée aux investissements prioritaires de la Polynésie française, à cette préoccupation.
 
-### INDICATEUR
+### INDICATEUR Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p065-t718 pages=65 -->
-Montant de l'investissement généré par un euro de subvention du programme 123 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

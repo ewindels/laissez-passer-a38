@@ -474,17 +474,13 @@ Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, ils perm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 – Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Évolution des vitesses moyennes
 
 <!-- tableau id=p022-t318 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 78,3 | 78,8 | en baisse | en baisse | en baisse | en baisse |
@@ -511,10 +507,10 @@ La moyenne des vitesses des véhicules de tourisme mesurées de jour sur les ré
 
 Les taux de dépassement de la vitesse maximale autorisée (VMA) sont très élevés sur les axes urbains (55  % en traversée de petites agglomérations et 58 % en entrée-sortie d’agglomérations moyennes). Il est de 39 % sur les routes limitées à 80km/h ; mais désormais seuls 13 % des véhicules roulent au-delà de 90 km/h contre 20 % en 2017 quand la VMA était de 90 km/h.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p023-t413 pages=23 -->
-1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,10 +636,10 @@ Accord bilatéral
 
 Suisse : accord de Genève entré en vigueur en 2009 (décret n° 2009-836 du 7 juillet 2009)
 
-### INDICATEUR
+### INDICATEUR 1.3 – Disponibilité des radars
 
 <!-- tableau id=p025-t445 pages=25 -->
-1.3 – Disponibilité des radars (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -667,10 +663,10 @@ Pour 2022, la cible de disponibilité des radars est fixée à 93 %.
 
 ### 2 – Assurer la gestion des droits à conduire et l'information des titulaires de permis de conduire quant à leur solde de points
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p026-t240 pages=26 -->
-2.1 – Nombre total de lettres de restitution et de retrait de points (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1376,10 +1372,10 @@ L’objectif « assurer le déploiement de la généralisation du procès-verba
 
 Cet indicateur permet de mesurer la performance de traitement de la chaîne automatisée des dossiers d’infraction (DIF) issus de la verbalisation électronique opérée par les services de l’État (police et gendarmerie nationales).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention
 
 <!-- tableau id=p044-t366 pages=44 -->
-1.1 – Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

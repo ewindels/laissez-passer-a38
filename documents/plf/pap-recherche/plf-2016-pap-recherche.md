@@ -10385,16 +10385,13 @@ A l’horizon 2020, l’ambition est un coût au kg diminué grâce aux efforts 
 
 ### OBJECTIF N° 3 Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p295-t318 pages=295 -->
-OBJECTIF N° 3 Maîtriser les technologies et les coûts dans le domaine spatial
+L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales.
 
-|  |
-| --- |
-| L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales. INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p295-t424 pages=295 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen des coûts | % | 2 | 1,6 | 2,5 | 2,5 | 3 | 3 |
@@ -10415,16 +10412,13 @@ Les prévisions prennent en compte la connaissance actuelle de la situation des 
 
 ### OBJECTIF N° 4 Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p296-t216 pages=296 -->
-OBJECTIF N° 4 Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
+Un des buts fondamentaux de la recherche spatiale est de préparer la mise en place de systèmes spatiaux d’application de service. Ce sont donc ces derniers qui en représentent le mieux la valorisation.
 
-|  |
-| --- |
-| Un des buts fondamentaux de la recherche spatiale est de préparer la mise en place de systèmes spatiaux d’application de service. Ce sont donc ces derniers qui en représentent le mieux la valorisation. INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p296-t334 pages=296 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites de communication ou de navigation | Nombre | 223 | 229 | SO | 235 | 240 | >=245 |
@@ -10441,16 +10435,13 @@ La bonne dynamique de construction de satellites et de charges utiles réalisés
 
 ### OBJECTIF N° 5 Parfaire l’intégration européenne de la recherche spatiale française
 
-<!-- tableau id=p296-t611 pages=296 -->
-OBJECTIF N° 5 Parfaire l’intégration européenne de la recherche spatiale française
+Un programme spatial complet doit associer nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
-|  |
-| --- |
-| Un programme spatial complet doit associer nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES. INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p296-t729 pages=296-297 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 74 | 73 | 72 | 72 | 72 | >= 70 |
@@ -11522,16 +11513,13 @@ Pour l’INERIS, la part des contrats européens dépend fortement des cofinance
 
 ### OBJECTIF N° 2 Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés
 
-<!-- tableau id=p325-t476 pages=325 -->
-OBJECTIF N° 2 Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés
+L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité.
 
-|  |
-| --- |
-| L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité. INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p325-t594 pages=325-326 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 15,84 | 16,78 | 18,89 | 20,37 | 20,48 | 21,02 |
@@ -17034,16 +17022,13 @@ Le dispositif de performance est reconduit à l’identique au PAP 2016.
 
 ### OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international
 
-<!-- tableau id=p480-t261 pages=480 -->
-OBJECTIF N° 1 Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international
+L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle, enquêté en début de chaque année auprès des étudiants des deux dernières promotions.
 
-|  |
-| --- |
-| L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle, enquêté en début de chaque année auprès des étudiants des deux dernières promotions. INDICATEUR 1.1 Taux d’insertion des diplômés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p480-t368 pages=480 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des diplômés dans les 18 mois suivant l'obtention du diplôme | % | 89,4 | 90,8 | 90,0 | 90,5 | 90,5 | 90,5 |

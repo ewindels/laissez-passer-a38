@@ -10832,16 +10832,13 @@ Pour 2016, hors Vega, le coût au kilogramme en orbite se serait élevé approxi
 
 ### Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p312-t518 pages=312 -->
-Maîtriser les technologies et les coûts dans le domaine spatial
+L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales.
 
-|  |
-| --- |
-| L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales. INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p312-t624 pages=312 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen des coûts | % | 0,7 | 0,9 | 2,5 | 2,66 | 3,0 | 3 |
@@ -10904,16 +10901,13 @@ La bonne dynamique de construction de satellites et de charges utiles réalisés
 
 ### Parfaire l’intégration européenne de la recherche spatiale française
 
-<!-- tableau id=p314-t513 pages=314 -->
-Parfaire l’intégration européenne de la recherche spatiale française
+Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
-|  |
-| --- |
-| Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES. INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p314-t631 pages=314 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 72 | 71 (valeur provisoire) | 71 | 71 | 70,5 | 70 |
@@ -12025,16 +12019,13 @@ En 2016, dans le cadre des appels à projets H2020, le CSTB a déposé 17 dossie
 
 ### Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
 
-<!-- tableau id=p345-t349 pages=345 -->
-Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
+L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité.
 
-|  |
-| --- |
-| L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité. INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p345-t480 pages=345 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 17,85 | 19,2 | 20,87 | 19,94 | 20,14 | 20,88 |

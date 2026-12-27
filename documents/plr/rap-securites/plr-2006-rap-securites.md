@@ -726,14 +726,9 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Réduire la délinquance générale (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police
 
 <!-- tableau id=p028-t262 pages=28 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2828,14 +2823,9 @@ ACTION n° 05 : Exercice des missions militaires
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p090-t127 pages=90 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique) (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance globale (objectif stratégique) (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de crimes et délits constatés
 
 <!-- tableau id=p090-t262 pages=90 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |

@@ -378,17 +378,13 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État |
-| INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p020-t308 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio résultat opérationnel / capitaux employés (Exercice comptable) | % | 4,6 | -2,1 | ND | ND | ND* | ND |
@@ -466,16 +462,11 @@ La sous performance du portefeuille hors énergie en 2016 comparé au CAC 40 s�
 
 ### Assurer le succès des opérations de cessions des participations financières
 
-<!-- tableau id=p022-t152 pages=22 -->
-Assurer le succès des opérations de cessions des participations financières
-
-|  |
-| --- |
-| INDICATEUR 2.1 Écart entre les recettes de cessions et la valeur boursière des participations cédées |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p022-t232 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération | M€ | 100 | 127 | ND | ND | ND | 0 |
@@ -982,17 +973,13 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p037-t127 pages=37 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU) |
-| INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p037-t308 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette des administrations publiques (Etat et hors Etat) | M€ | -1 500 | -800 | -2 000* | 0 | 0 | ND |

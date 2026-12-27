@@ -4600,10 +4600,7 @@ Le recensement des marins (titulaire d’un titre professionnel maritime) navigu
 <!-- p. 156 -->
 <!-- entete-page: 156 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue du contribuable)
@@ -10352,9 +10349,9 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 ##### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p352-t512 pages=352 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p352-t512 pages=352 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -10405,10 +10402,7 @@ Précisions méthodologiques
 
 Les Plans de Prévention des Risques Technologiques (PPRT) sont prescrits puis approuvés par arrêté préfectoral. L’objectif final est d’approuver 420 PPRT prévus par la réglementation autour des établissements classés Seveso avec servitudes. L’indicateur est donc obtenu en divisant le nombre de PPRT approuvés depuis la publication du décret du 7 septembre 2005 par 420. Une circulaire du ministre d’Etat à la fin du mois de janvier 2009 a demandé aux préfets une accélération du calendrier de réalisation des PPRT. Il est anticipé en conséquence une progression substantielle du nombre de PPRT approuvés fin 2011. Une mobilisation des services régionaux (DREAL) et départementaux (préfectures, DDT(M)) est indispensable pour parvenir à atteindre de tels objectifs. Un consensus rapide avec les collectivités, associées à l’élaboration des PPRT, est également nécessaire.
 
-<!-- tableau id=p353-t607 pages=353 -->
-| INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée. |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 <!-- tableau id=p353-t643 pages=353 -->
 (du point de vue du citoyen)
@@ -10445,9 +10439,9 @@ Le MEEDDM évalue en amont la dangerosité et l’impact des substances et produ
 
 ##### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p354-t567 pages=354 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p354-t567 pages=354 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -15188,9 +15182,9 @@ La politique de sensibilisation, de mobilisation et d’accompagnement des pouvo
 
 ##### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p500-t411 pages=500 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p500-t411 pages=500 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

@@ -432,17 +432,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir la production agricole sous signes officiels de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir la production agricole sous signes officiels de qualité |
-| INDICATEUR 1.1 mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) | % | 3,82 | 3,93 | 5 | 6 | 4,1 | 6 |
@@ -479,16 +475,11 @@ Le programme « Ambition Bio 2017 » lancé par le gouvernement en 2014 a mobili
 
 ### OBJECTIF N° 2 Renforcer l’organisation économique et assurer la compétitivité des filières agricoles et agroalimentaires sur les marchés national et international
 
-<!-- tableau id=p018-t254 pages=18 -->
-OBJECTIF N° 2 Renforcer l’organisation économique et assurer la compétitivité des filières agricoles et agroalimentaires sur les marchés national et international
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des regroupements d’organisations de producteurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Évolution des regroupements d’organisations de producteurs
 
 <!-- tableau id=p018-t336 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % d'organisations de producteurs ayant fait l'objet d'une démarche de regroupement (cumul) | % (cumul 2002-2009) | 21,73 | 22,79 | 25 | SO | 24,35 | 28 |
@@ -538,16 +529,11 @@ S’agissant de l’assurance récolte, les résultats relatifs à la campagne d
 
 ### OBJECTIF N° 3 Concilier activités économiques et préservation des milieux
 
-<!-- tableau id=p020-t138 pages=20 -->
-OBJECTIF N° 3 Concilier activités économiques et préservation des milieux
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000
 
 <!-- tableau id=p020-t232 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des surfaces agricoles en zone Natura 2000 sous engagement MAE sur le total des surfaces agricoles en zone Natura 2000 | % | 45,96 | 45,98 | 48 | 46 | 45,98 (provisoire) | 57 |
@@ -564,16 +550,11 @@ La réalisation de cet indicateur en 2014 n’est pas connue à ce stade, les pa
 
 ### OBJECTIF N° 4 Favoriser l’attractivité des territoires ruraux
 
-<!-- tableau id=p020-t644 pages=20 -->
-OBJECTIF N° 4 Favoriser l’attractivité des territoires ruraux
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Taux de renouvellement des chefs d’exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Taux de renouvellement des chefs d’exploitation
 
 <!-- tableau id=p020-t725 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'installations aidées rapporté au nombre de départs. | % | 63,36 | 62 | 52 | 58 | 58,20 (provisoire) | 52 |
@@ -638,16 +619,11 @@ S’agissant de la part des exploitations en zones défavorisées, les données 
 
 ### OBJECTIF N° 5 Mettre en oeuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p022-t458 pages=22 -->
-OBJECTIF N° 5 Mettre en oeuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 5.1 Coût de gestion des aides PAC |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Coût de gestion des aides PAC
 
 <!-- tableau id=p022-t540 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de mise en oeuvre des aides du 1er pilier / montant des soutiens 1er pilier reçus. | % | 2,44 | 2,45 | 2,43 | 2,43 | 2,49 | 2,5 |
@@ -3401,17 +3377,13 @@ La récolte attendue de bois commercialisée en 2014 (35,93 millions de mètres 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois |
-| INDICATEUR 1.1 Récolte annuelle de bois commercialisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Récolte annuelle de bois commercialisée
 
 <!-- tableau id=p087-t308 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Récolte annuelle de bois commercialisée | Millions de m3 | 35,20 | 35,85 | 40,40 | SO | 35,93 (estimation) | 43 |
@@ -3446,16 +3418,11 @@ Si l’estimation pour 2014 se révélait proche de la récolte réelle, un éca
 
 ### OBJECTIF N° 2 Améliorer la gestion durable des forêts relevant du régime forestier
 
-<!-- tableau id=p088-t416 pages=88 -->
-OBJECTIF N° 2 Améliorer la gestion durable des forêts relevant du régime forestier
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part des surfaces des forêts publiques aménagées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des surfaces des forêts publiques aménagées
 
 <!-- tableau id=p088-t498 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Forêts domaniales métropolitaines | % | 99 | 99,30 | 100 | 99,30 | 99,02 | 100 |
@@ -3481,16 +3448,11 @@ L’aménagement des surfaces constitue un socle de la gestion durable et multif
 
 ### OBJECTIF N° 3 Dynamiser la gestion des forêts privées
 
-<!-- tableau id=p089-t282 pages=89 -->
-OBJECTIF N° 3 Dynamiser la gestion des forêts privées
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan
 
 <!-- tableau id=p089-t376 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan | % | 81 | 83,60 | 82,30 | 82,30 | 83,7 (provisoire) | 82,5 |
@@ -3513,16 +3475,11 @@ D’autre part, il convient de signaler que le contrat d’objectifs et de perfo
 
 ### OBJECTIF N° 4 Développer la prévention des risques et améliorer la protection de la forêt
 
-<!-- tableau id=p090-t218 pages=90 -->
-OBJECTIF N° 4 Développer la prévention des risques et améliorer la protection de la forêt
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants » |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants »
 
 <!-- tableau id=p090-t300 pages=90 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’extinction des feux de forêt « naissants » | % | 78 | 80,50 | 80 | SO | 80,50 (provisoire) | 80 |
@@ -4906,17 +4863,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p125-t127 pages=125 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Prévenir et réduire les risques sanitaires liés à la production primaire dans le respect de l'environnement et de l'activité économique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Prévenir et réduire les risques sanitaires liés à la production primaire dans le respect de l'environnement et de l'activité économique |
-| INDICATEUR 1.1 Taux de non conformité au regard de l'application de la réglementation en matière d’utilisation des produits phytopharmaceutiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de non conformité au regard de l'application de la réglementation en matière d’utilisation des produits phytopharmaceutiques
 
 <!-- tableau id=p125-t332 pages=125 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de non conformité au regard des bonnes pratiques d’utilisation des produits phytopharmaceutiques | % | 2,22 | 2,9 | 2,3 | SO | 3,4 | 2,2 |
@@ -5094,16 +5047,11 @@ Le résultat 2014 dépasse la cible prévisionnelle initiale avec un taux de ré
 
 ### OBJECTIF N° 2 Prévenir et réduire les risques sanitaires liés aux denrées alimentaires
 
-<!-- tableau id=p129-t138 pages=129 -->
-OBJECTIF N° 2 Prévenir et réduire les risques sanitaires liés aux denrées alimentaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’infection à Salmonella Enteritidis et Salmonella Typhimurium des élevages de poules pondeuses |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’infection à Salmonella Enteritidis et Salmonella Typhimurium des élevages de poules pondeuses
 
 <!-- tableau id=p129-t232 pages=129 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de troupeaux de poules pondeuses d’oeufs de consommation dans lesquels un portage de salmonella a été identifié. | % | 1,44 | 0,9 | 1,4 | SO | 1,2 | 1,3 |
@@ -5127,16 +5075,11 @@ L'objectif de l'Union européenne est une réduction de la prévalence des séro
 
 ### OBJECTIF N° 3 S’assurer de la maîtrise des systèmes de contrôle sanitaire dans le cadre d’une organisation efficiente
 
-<!-- tableau id=p129-t631 pages=129 -->
-OBJECTIF N° 3 S’assurer de la maîtrise des systèmes de contrôle sanitaire dans le cadre d’une organisation efficiente
-
-|  |
-| --- |
-| INDICATEUR 3.1 Efficience du contrôle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Efficience du contrôle
 
 <!-- tableau id=p129-t712 pages=129 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d'une inspection sous démarche qualité | euro | 518 | 528 | 510 | SO | 530 | 500 |
@@ -5178,16 +5121,11 @@ La priorité affichée par le directeur général de l’alimentation depuis 201
 
 ### OBJECTIF N° 4 Assurer à la population une alimentation de bonne qualité
 
-<!-- tableau id=p130-t572 pages=130 -->
-OBJECTIF N° 4 Assurer à la population une alimentation de bonne qualité
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’élèves bénéficiant de l’action "un fruit pour la récré" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’élèves bénéficiant de l’action "un fruit pour la récré"
 
 <!-- tableau id=p130-t653 pages=130 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’élèves bénéficiant de l’action "un fruit pour la récré" | % | 8,9 | 11 | 12 | 12 | 11,85 | 12 |
@@ -7493,17 +7431,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p182-t127 pages=182 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faciliter et simplifier l'accès des usagers aux données et procédures du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faciliter et simplifier l'accès des usagers aux données et procédures du ministère |
-| INDICATEUR 1.1 Taux de pénétration des téléprocédures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de pénétration des téléprocédures
 
 <!-- tableau id=p182-t308 pages=182 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de pénétration des téléprocédures | % | 71 | 80 | 75 | 89 | 91 | 75 |
@@ -7523,16 +7457,11 @@ Les résultats 2014 sont bien supérieurs à ceux de 2013 et à la prévision 20
 
 ### OBJECTIF N° 2 Optimiser l'efficience de la gestion des ressources humaines et accompagner les agents dans l'évolution de leurs missions
 
-<!-- tableau id=p183-t150 pages=183 -->
-OBJECTIF N° 2 Optimiser l'efficience de la gestion des ressources humaines et accompagner les agents dans l'évolution de leurs missions
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p183-t232 pages=183 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 2,10 | 2,04 | 2,05 | 1.99 | 2,04 | 1,97 |
@@ -7549,16 +7478,11 @@ Le ratio global est stable à 2,04 % pour 2014. Il s'inscrit dans un contexte ma
 
 ### OBJECTIF N° 3 Etre une administration exemplaire
 
-<!-- tableau id=p183-t584 pages=183 -->
-OBJECTIF N° 3 Etre une administration exemplaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Efficience de la fonction immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Efficience de la fonction immobilière
 
 <!-- tableau id=p183-t665 pages=183 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût immobilier et d'entretien du poste de travail en administration centrale | € | 11 440 | 12 197 | 12 746 | SO | 11 062 | 12 445 |
@@ -7710,16 +7634,11 @@ Le « Délai de publication des textes d'application des lois » est conforme à
 
 ### OBJECTIF N° 4 Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
-<!-- tableau id=p188-t260 pages=188 -->
-OBJECTIF N° 4 Mettre en oeuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
-
-|  |
-| --- |
-| INDICATEUR 4.1 Efficience des services |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Efficience des services
 
 <!-- tableau id=p188-t340 pages=188 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'ETPT support en DRAAF et FAM | % | 11,30 | 11,17 | 12,00 | SO | 11,34 | 12,00 |

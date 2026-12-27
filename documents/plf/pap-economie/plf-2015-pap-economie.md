@@ -412,9 +412,9 @@ Bpifrance financement accompagne les PME lors de leur création, de leur transmi
 
 ### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
+<!-- tableau id=p022-t613 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t613 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3256,10 +3256,7 @@ Les objectifs et indicateurs présentés pour le triennal 2015-2017 se situent d
 
 Les données économiques globales issues de la comptabilité nationale et les indices économiques conjoncturels sont essentiels au pilotage macroéconomique national et au pilotage monétaire de la zone euro. La qualité et la rapidité de la production de ces informations, ainsi que la ponctualité de leur diffusion témoignent du respect par la France de ses engagements européens en matière de statistiques économiques. La non-ponctualité est susceptible d’entrainer des sanctions financières. Deux types de données statistiques font l’objet d’un suivi quant à leurs délais de diffusion, à travers deux sous-indicateurs : - Données de comptabilité nationale : dans un contexte où les délais sont de plus en plus tendus, deux versions des comptes nationaux trimestriels sont diffusées : la publication des comptes simplifiés d‘une part, qui répond aussi à l'engagement de fourniture d'une estimation précoce du PIB, et les comptes détaillés d’autre part. - Indices économiques conjoncturels : le règlement de la Commission européenne sur les statistiques de court terme (STS) vise à harmoniser la production de ces indicateurs et à réduire leur délai de mise à disposition. Il définit le calendrier de livraison des indicateurs à Eurostat.
 
-<!-- tableau id=p109-t487 pages=109 -->
-| INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p109-t528 pages=109 -->
 (du point de vue du citoyen)

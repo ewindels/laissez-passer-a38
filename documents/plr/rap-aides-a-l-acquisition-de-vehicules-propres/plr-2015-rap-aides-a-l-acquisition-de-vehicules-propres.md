@@ -227,17 +227,13 @@ Pour la mise en œuvre du dispositif, a été créé le fonds d’aide à l’ac
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p015-t127 pages=15 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs |
-| INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p015-t308 pages=15 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions moyennes de CO2 des véhicules neufs | g/km | 117 | 114 | 109 | 110 | 111,2 | 102 |
@@ -534,17 +530,13 @@ Ce dispositif a pour but d’accélérer le renouvellement du parc automobile en
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Retirer du marché les véhicules les plus polluants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Retirer du marché les véhicules les plus polluants |
-| INDICATEUR 1.1 Nombre de véhicules bénéficiaires d'aides au retrait de véhicules polluants |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de véhicules bénéficiaires d'aides au retrait de véhicules polluants
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de voitures ayant bénéficié d'aides au retrait de véhicules polluants | nombre | 5893 | 2642 | / | SO | 3230 | / |

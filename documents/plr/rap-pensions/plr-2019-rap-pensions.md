@@ -934,17 +934,13 @@ Enfin, dans le cadre du renouvellement du label « statistique publique » obt
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t128 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR)
 
-|  |
-| --- |
-| OBJECTIF 1 Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) |
-| INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p032-t277 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite | € | 15,24 | 17,30 | 17 | 16,92 | ND | 16,5 |
@@ -965,10 +961,10 @@ Les données relatives au nombre de ressortissants portent sur les affiliés au 
 
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p032-t638 pages=32 -->
-Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,10 +999,10 @@ La réalisation de l’année 2019 sera communiquée au titre du PAP 2021.
 
 ### Optimiser la prévision de dépenses et recettes des pensions
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p033-t455 pages=33 -->
-Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1546,17 +1542,13 @@ De plus, les cotisations salariales s’établissent à 89,1 M€ fin 2019, cont
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p048-t128 pages=48 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Maîtriser les coûts de la gestion administrative inclus dans la dépense totale
 
-|  |
-| --- |
-| OBJECTIF 1 Maîtriser les coûts de la gestion administrative inclus dans la dépense totale |
-| INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p048-t272 pages=48 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation | k€ | 1269 | 1437 | 1475 | 1562 | 1287 | 1431 |
@@ -1574,10 +1566,10 @@ Aussi, il s’agit plutôt ici d’apprécier le coût du processus de contrôle
 
 L’indicateur est établi en droit constaté.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p048-t554 pages=48 -->
-Dépenses de gestion pour 100€ de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1629,10 +1621,10 @@ La mise en œuvre du contrôle de liquidation dépend structurellement des dossi
 
 ### Optimiser le taux de recouvrement
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p051-t208 pages=51 -->
-Taux de récupération des indus et trop-versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1662,10 +1654,10 @@ La prévision retient un taux de 90 % en raison de l’existence de certaines cr
 
 ### Optimiser la prévision de dépenses et recettes des pensions
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p052-t224 pages=52 -->
-Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

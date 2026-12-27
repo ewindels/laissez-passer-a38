@@ -648,9 +648,9 @@ Les subventions allouées par le CNDS pour un montant inférieur à 5.000 € co
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p032-t516 pages=32 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p032-t516 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -860,9 +860,9 @@ Le sport de compétition mondial est l’objet d’une concurrence toujours plus
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p038-t669 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t669 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -2820,9 +2820,9 @@ La sélection des projets correspond à la date de réunion du Conseil de gestio
 
 ### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p103-t363 pages=103 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p103-t363 pages=103 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

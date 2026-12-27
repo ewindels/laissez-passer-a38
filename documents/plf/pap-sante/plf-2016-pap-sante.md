@@ -421,16 +421,11 @@ Deux nouveaux indicateurs sont introduits, car ils traduisent davantage les prio
 
 ### OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-<!-- tableau id=p021-t659 pages=21 -->
-OBJECTIF N° 1 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
-
-|  |
-| --- |
-| INDICATEUR 1.1 Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p021-t740 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus | % | 53.1 | 51.9 |  | 48.5 | 50 | 75 |
@@ -549,16 +544,11 @@ Axe 3 – Pour agir sur l’économie du tabac :
 
 ### OBJECTIF N° 2 Prévenir et maîtriser les risques sanitaires
 
-<!-- tableau id=p024-t378 pages=24 -->
-OBJECTIF N° 2 Prévenir et maîtriser les risques sanitaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p024-t472 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité pour les paramètres biologiques | % | 14.4 | 14.9 | 14,5 | 14.5 | 14.25 | 14 |
@@ -3168,17 +3158,15 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t127 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la délivrance de l'aide médicale de l'Etat dans des conditions appropriées de délais et de contrôles |
-| Les délais de traitement rapides des demandes d’aide médicale d’Etat (AME) doivent permettre l’accès aux soins des bénéficiaires potentiels, dans un objectif de santé publique. Cet objectif doit être concilié avec une politique de contrôle adaptée, nécessaire pour garantir que les droits à l’AME ne bénéficient qu’aux personnes qui en remplissent les conditions légales. INDICATEUR 1.1 Délai moyen d'attribution de l'AME |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+Les délais de traitement rapides des demandes d’aide médicale d’Etat (AME) doivent permettre l’accès aux soins des bénéficiaires potentiels, dans un objectif de santé publique. Cet objectif doit être concilié avec une politique de contrôle adaptée, nécessaire pour garantir que les droits à l’AME ne bénéficient qu’aux personnes qui en remplissent les conditions légales.
+
+### INDICATEUR 1.1 Délai moyen d'attribution de l'AME
 
 <!-- tableau id=p097-t351 pages=97 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des dossiers | jours | 40 | 50 | orientation à la baisse | orientation à la baisse | orientation à la baisse | 25 |
@@ -3228,16 +3216,11 @@ Pourcentage des dossiers contrôlés par entretien et ayant conduit à un refus 
 
 ### OBJECTIF N° 2 Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-<!-- tableau id=p098-t394 pages=98 -->
-OBJECTIF N° 2 Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p098-t474 pages=98 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois | % | 64 | 76 | 80 | 75 | 85 | 90 |

@@ -293,17 +293,13 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser les conditions de prise de fonction et d'exercice des missions des agents de l'État à l'étranger
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser les conditions de prise de fonction et d'exercice des missions des agents de l'État à l'étranger |
-| INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d'avance des agents de l'État en fonction à l'étranger pour la prise en location d'un logement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d'avance des agents de l'État en fonction à l'étranger pour la prise en location d'un logement
 
 <!-- tableau id=p017-t332 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours entre la date de réception de la demande et la date de validation par l'ordonnateur | Jours | 1,20 | 2,66 | 4 | SO | 1,47 | 4 |
@@ -602,17 +598,13 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social | Ratio | 4,5 | 4,2 | 5 | 4,2 | 3 | 5 |
@@ -925,17 +917,13 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Préparer et accompagner la production de véhicules électriques ou hybrides, et d'équipements dédiés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Préparer et accompagner la production de véhicules électriques ou hybrides, et d'équipements dédiés |
-| INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l'innovation de la filière automobile. |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l'innovation de la filière automobile.
 
 <!-- tableau id=p039-t332 pages=39 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio montants des prêts octroyés / montants des autres apports | Ratio | 1 | - | - | - | - | - |
@@ -1268,14 +1256,9 @@ OBJECTIF 1 Oeuvrer au financement de l'économie dans le cadre des priorités de
 
 ### Oeuvrer au financement de l'économie dans le cadre des priorités des actions "Prêts verts", "Prêts à l'industrialisation", "Prêts à la robotisation", "Prêts aux usages et technologies numériques" et "Prêts aux projets territoriaux intégrés pour la transition énergétique" du programme.
 
-<!-- tableau id=p052-t251 pages=52 -->
-Oeuvrer au financement de l'économie dans le cadre des priorités des actions "Prêts verts", "Prêts à l'industrialisation", "Prêts à la robotisation", "Prêts aux usages et technologies numériques" et "Prêts aux projets territoriaux intégrés pour la transition énergétique" du programme.
+### INDICATEUR 1.1 Nombre d'entreprises bénéficiant d'un prêt
 
-|  |
-| --- |
-| INDICATEUR 1.1 Nombre d'entreprises bénéficiant d'un prêt |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+(du point de vue du citoyen)
 
 Unité 2012 Réalisation
 
@@ -1301,16 +1284,11 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 
 ### OBJECTIF N° 2 Soutenir les investissements dans le parc industriel français concourant au renforcement de la performance environnementale et de la compétitivité
 
-<!-- tableau id=p052-t534 pages=52 -->
-OBJECTIF N° 2 Soutenir les investissements dans le parc industriel français concourant au renforcement de la performance environnementale et de la compétitivité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de projets d'investissement bénéficiant du soutien de l'État grâce aux prêts de l'action "Prêts verts" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de projets d'investissement bénéficiant du soutien de l'État grâce aux prêts de l'action "Prêts verts"
 
 <!-- tableau id=p052-t626 pages=52 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets d'investissement bénéficiant du soutien de l'État | Nombre de projets |  |  | ND | ND | 0 | 550 |
@@ -1337,16 +1315,11 @@ Les délais nécessaires à la mise en place opérationnelle du dispositif et no
 
 ### OBJECTIF N° 3 Soutenir l'industrialisation des résultats de projets de recherche et développement
 
-<!-- tableau id=p053-t342 pages=53 -->
-OBJECTIF N° 3 Soutenir l'industrialisation des résultats de projets de recherche et développement
-
-|  |
-| --- |
-| INDICATEUR 3.1 Volume du chiffre d'affaires développé grâce à l'action "Prêts à l'industrialisation" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Volume du chiffre d'affaires développé grâce à l'action "Prêts à l'industrialisation"
 
 <!-- tableau id=p053-t422 pages=53 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume du chiffre d'affaires directement lié aux prêts à l'industrialisation | millions d'euros |  |  | ND | ND | ND | ND |
@@ -1358,16 +1331,11 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 
 ### OBJECTIF N° 4 Soutenir la modernisation des moyens de production sur le territoire par les prêts à la robotisation
 
-<!-- tableau id=p053-t630 pages=53 -->
-OBJECTIF N° 4 Soutenir la modernisation des moyens de production sur le territoire par les prêts à la robotisation
-
-|  |
-| --- |
-| INDICATEUR 4.1 Volume du chiffre d'affaires développé grâce au déploiement des robots soutenus grâce aux prêts |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Volume du chiffre d'affaires développé grâce au déploiement des robots soutenus grâce aux prêts
 
 <!-- tableau id=p053-t711 pages=53 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume du chiffre d'affaires développé grâce au déploiement des robots soutenus dans le programme | millions d'euros |  |  | ND | ND | ND | 320 |
@@ -1382,16 +1350,11 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 
 ### OBJECTIF N° 5 Favoriser le développement de l'économie numérique
 
-<!-- tableau id=p054-t216 pages=54 -->
-OBJECTIF N° 5 Favoriser le développement de l'économie numérique
-
-|  |
-| --- |
-| INDICATEUR 5.1 Part des prêts bénéficiant à des PME dans le cadre de l'action "Prêts aux usages et technologies du numérique" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Part des prêts bénéficiant à des PME dans le cadre de l'action "Prêts aux usages et technologies du numérique"
 
 <!-- tableau id=p054-t308 pages=54 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des aides bénéficiant à des PME parmi les aides octroyées aux entreprises | % |  |  | ND | ND | ND | 60 |

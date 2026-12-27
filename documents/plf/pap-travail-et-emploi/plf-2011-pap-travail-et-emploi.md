@@ -1036,9 +1036,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p037-t398 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t398 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -1137,12 +1137,9 @@ Les données sont obtenues en faisant le rapport entre le nombre de jeunes entr�
 
 Les données couvrent le périmètre de la France entière.
 
-<!-- tableau id=p038-t467 pages=38 -->
 Source des données : DARES (Parcours III) pour le CIVIS, EPIDe / DGEFP pour l’EPIDe et DGEFP pour le contrat d’autonomie.
 
-| INDICATEUR 3.3 : Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique (EI, ETTI, AI) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique (EI, ETTI, AI)
 
 <!-- tableau id=p038-t504 pages=38 -->
 (du point de vue du citoyen)
@@ -3588,9 +3585,9 @@ Numérateur : nombre de créations d’emplois (CDD – CDI – interim – cré
 
 ### INDICATEUR 3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p105-t719 pages=105 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p105-t719 pages=105 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3609,9 +3606,9 @@ Numérateur : nombre de salariés reclassés au bout de 12 mois (reclassement = 
 
 ### INDICATEUR 3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p106-t251 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t251 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3722,10 +3719,7 @@ L’indicateur a pour finalité d’identifier la croissance de l’emploi dans 
 
 - des salariés du particulier employeur (A), source DARES, - des effectifs des organismes prestataires agréés (B) transmis par les DDTEFP à la DARES, - et des assistantes maternelles (C), source BIPE et IRCEM. A – Nombre annuel d’heures travaillées par les salariés des particuliers employeurs. Ce nombre est déterminé à partir des données fournies par l’IRCEM B – Nombre annuel des heures travaillées par les salariés des structures agréées prestataires. Ce nombre est calculé à partir des données du tableau de bord des politiques de l’emploi publié mensuellement par la DARES. C – Nombre annuel d’heures travaillées par les assistantes maternelles employées par les particuliers employeurs. Ce nombre est déterminé à partir des données fournies par l’IRCEM (nombre d’assistantes maternelles * 39 heures hebdomadaires * 47 semaines) et confirmées par BIPE. L’indicateur est calculé comme suit : (A + B + C de l’année N) – (A + B + C de l’année N-1) * 100 (A + B +C de l’année N-1) Source de données : 2008 : DARES 2009 : *Estimation ANSP. Pas de données consolidées disponibles sur l'ensemble du champ des services à la personne à la suite d’un changement de système d'information sur les OASP. Les données désormais saisies dans Nova (extranet de l'ANSP) sont en cours d'expertise et de redressement. Une donnée consolidée par la DARES sera disponible lors du rapport annuel de performances 2010.
 
-<!-- tableau id=p109-t518 pages=109 -->
-| INDICATEUR 5.2 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées
 
 <!-- tableau id=p109-t554 pages=109 -->
 (du point de vue du citoyen)
@@ -5612,10 +5606,7 @@ Précisions méthodologiques
 
 Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensemble du réseau ANACT/ARACT consacrée à chaque thématique, au regard du temps opérationnel total. La part des interventions du réseau ANACT consacrées à la santé au travail en 2009 (47 %) est liée à l’accroissement conjoncturel de l’activité opérationnelle du réseau dans le cadre de la prévention des risques psycho-sociaux. Le réseau souhaite néanmoins progresser sur la prise en compte de ces questions au sein de son activité dans les prochaines années. Sources des données : DGT / ANACT
 
-<!-- tableau id=p163-t345 pages=163 -->
-| INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides
 
 <!-- tableau id=p163-t382 pages=163 -->
 (du point de vue du citoyen)
@@ -5670,9 +5661,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p164-t513 pages=164 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p164-t513 pages=164 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

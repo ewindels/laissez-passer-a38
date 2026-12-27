@@ -406,16 +406,13 @@ L’évolution des charges d’exploitation brutes intègre en 2018 le coût de 
 
 ### Veiller au maintien du pluralisme de la presse
 
-<!-- tableau id=p021-t152 pages=21 -->
-Veiller au maintien du pluralisme de la presse
+Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
-|  |
-| --- |
-| Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste. INDICATEUR 2.1 mission Diffusion de la presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p021-t270 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion de la presse écrite d'IPG nationale et locale (quotidiens payants et gratuits et magazines hebdomadaires) | base 100 en 2007 | 77,9 | 80,7 | 76,5 | 81,2 | 77,8 | 74,2 |

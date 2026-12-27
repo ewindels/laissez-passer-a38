@@ -700,16 +700,11 @@ La construction du PAP 2018 n’intègre pas d’évolution de la maquette. Pour
 
 ### Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p027-t309 pages=27 -->
-Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p027-t390 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | % | 14 | 14 | 17 | 15 | 16 | 18 |
@@ -806,16 +801,11 @@ La proportion de places en logement adapté par rapport au nombre de places d’
 
 ### Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-<!-- tableau id=p030-t152 pages=30 -->
-Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
-
-|  |
-| --- |
-| INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrats pluriannuels d'objectifs et de moyens signés entre les opérateurs locaux et l'État | % | 5 | 12 | 7 | 13 | 14 | 50 |
@@ -4382,17 +4372,13 @@ D’autres dispositifs peuvent venir compléter cet accompagnement : le fonds de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p148-t127 pages=148 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir la compétitivité et l'attractivité des territoires |
-| INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p148-t302 pages=148 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'emplois créés ou maintenus par les entreprises bénéficiaires de la PAT pour 100 000€ de PAT attribués | nombre | 10 | 10,7 | 25 | 25 | 33 | 17 |
@@ -4473,16 +4459,11 @@ En raison de ces éléments, l’écart du taux de création d’entreprises en 
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-<!-- tableau id=p150-t406 pages=150 -->
-Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p150-t500 pages=150 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) | % | 77 | 85 | 85 | 90 | 92 | 100 |
@@ -6517,17 +6498,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p209-t127 pages=209 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'activité et la mixité fonctionnelle des territoires urbains prioritaires |
-| INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p209-t302 pages=209 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 56 | Non disponible | 66 | 59,3 | 60,6 | 64,8 |
@@ -6563,16 +6540,11 @@ La prévision 2017 et la cible 2020 de réduction de l'écart des densités d'é
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-<!-- tableau id=p210-t194 pages=210 -->
-Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p210-t286 pages=210 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en collège REP+ dans un QPV (a) | % | 73,2 | 76,8 | 81 | 77,5 | 78,5 | 79,9 |
@@ -6611,16 +6583,11 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 
 ### Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-<!-- tableau id=p211-t260 pages=211 -->
-Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Écart de revenu et d’emploi entre les QPV et celui des agglomérations environnantes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Écart de revenu et d’emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p211-t342 pages=211 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations | % | 47,5 | Non disponible | 50 | 49 | 49,5 | 50,5 |
@@ -6654,16 +6621,11 @@ Pour le PAP 2018, un nouveau sous-indicateur relatif à l'écart entre le taux d
 
 ### Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU et le NPNRU
 
-<!-- tableau id=p212-t458 pages=212 -->
-Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU et le NPNRU
-
-|  |
-| --- |
-| INDICATEUR 4.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine
 
 <!-- tableau id=p212-t552 pages=212 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions (en flux cumulé et dans les zones de tension A et Abis) dans le cadre du PNRU | % | 121 | 121 | 121 | 121 | 121 | 121 |

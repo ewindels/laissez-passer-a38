@@ -3630,9 +3630,9 @@ L’indicateur vise à améliorer la sobriété hydrique et le pilotage des fonc
 
 #### 3.1 – Gains relatifs aux actions achat des ministères et des établissements publics et organismes de l’État
 
+<!-- tableau id=p101-t198 pages=101 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p101-t198 pages=101 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -3663,9 +3663,9 @@ Les cibles 2025 à 2027 s’appuient sur les résultats constatés au cours des 
 
 #### 3.2 – Efficience de la gestion immobilière
 
+<!-- tableau id=p101-t626 pages=101 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p101-t626 pages=101 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

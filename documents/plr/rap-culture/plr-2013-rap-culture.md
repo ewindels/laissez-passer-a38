@@ -554,12 +554,9 @@ Mode de calcul : I = N1/N2 exprimé en % avec :
 
 N1 : Nombre de biens récolés en cumulé total (total items (TI) = nombre des unités individuelles (UI) récolées + nombre des unités estimées (UE) récolées) à la fin de l'année n ;
 
-<!-- tableau id=p023-t547 pages=23 -->
 N2 : Nombre de biens à récoler en cumulé total (total items (TI) = nombre des unités individuelles (UI) à récoler + nombre des unités estimées (UE) à récoler) à la fin de l'année n.
 
-| INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Part des crédits d’entretien par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p023-t583 pages=23 -->
 (du point de vue du contribuable)
@@ -725,9 +722,9 @@ N2 = nombre de services d'archives publiques du périmètre considéré.
 
 #### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p026-t696 pages=26-27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t696 pages=26-27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4512,9 +4509,9 @@ Les orientations stratégiques du programme « Création » s'articulent pour le
 
 #### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p130-t265 pages=130 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p130-t265 pages=130 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7028,9 +7025,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p213-t265 pages=213 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p213-t265 pages=213 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7080,9 +7077,9 @@ Pour 100 diplômés (hors poursuite d'une formation), la situation se répartit 
 
 #### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p214-t446 pages=214 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p214-t446 pages=214 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7198,9 +7195,9 @@ Sources des données : service des ressources humaines / bureau du budget et de 
 
 #### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p217-t563 pages=217 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p217-t563 pages=217 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7226,9 +7223,9 @@ Sources des données : service des ressources humaines
 
 #### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p218-t157 pages=218 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p218-t157 pages=218 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7263,9 +7260,9 @@ Source des données : Sous-direction des systèmes d’information.
 
 #### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p218-t495 pages=218 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p218-t495 pages=218 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7301,9 +7298,9 @@ Le site de Montpensier a été rétrocédé au Conseil Constitutionnel en octobr
 
 #### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p219-t169 pages=219 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p219-t169 pages=219 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7325,9 +7322,9 @@ Sources des données : Service des ressources humaines. NB : le résultat de cet
 
 #### INDICATEUR 3.6 : Indicateur transversal d’efficience de la fonction achats
 
+<!-- tableau id=p219-t385 pages=219 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p219-t385 pages=219 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

@@ -577,14 +577,9 @@ ACTION n° 02 : Mesures d’insertion et aides directes à l’emploi
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Encourager la création d’emplois durables dans le secteur marchand (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Encourager la création d’emplois durables dans le secteur marchand (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
 
 <!-- tableau id=p026-t286 pages=26 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -1805,14 +1800,9 @@ ACTION n° 05 : Culture, jeunesse et sports
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mieux répondre au besoin de logement social (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mieux répondre au besoin de logement social (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux de logements neufs livrés dans un délai de 3 ans |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de logements neufs livrés dans un délai de 3 ans
 
 <!-- tableau id=p074-t262 pages=74 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -2764,14 +2754,9 @@ ACTION n° 03 : Soutien et état-major
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p109-t127 pages=109 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 :  Optimiser les procédures de notification des montants des dotations aux collectivités territoriales (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Optimiser les procédures de notification des montants des dotations aux collectivités territoriales (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
 
 <!-- tableau id=p109-t286 pages=109 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2818,12 +2803,11 @@ Commentaires techniques : Ce résultat recouvre de fortes disparités, les poste
 
 - Administration centrale : 75 jours - Polynésie française : 73 jours - Nouvelle-Calédonie : 99 jours - Mayotte : 73 jours - Wallis et Futuna : 60 jours - TAAF : 36 jours ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p110-t513 pages=110 -->
-|  |
-| --- |
-| Cet indicateur, beaucoup trop aléatoire au regard de l’action de l’administration, n’est pas reconduit en 2007. La difficulté  à trouver le bon profil des candidats appelés à servir outre-mer est renforcée par l’éloignement des territoires et le nombre restreint de candidatures. Un nouvel indicateur axé sur la mobilité des agents en administration centrale a été arrêté pour 2007, la mobilité étant un critère représentatif d’une gestion dynamique des ressources humaines. OBJECTIF n° 4 : Optimiser les processus de gestion (du point de vue du contribuable) |
-| INDICATEUR 4.1 : Coût moyen de fonctionnement par agent |
-<!-- /tableau -->
+Cet indicateur, beaucoup trop aléatoire au regard de l’action de l’administration, n’est pas reconduit en 2007. La difficulté  à trouver le bon profil des candidats appelés à servir outre-mer est renforcée par l’éloignement des territoires et le nombre restreint de candidatures. Un nouvel indicateur axé sur la mobilité des agents en administration centrale a été arrêté pour 2007, la mobilité étant un critère représentatif d’une gestion dynamique des ressources humaines.
+
+### OBJECTIF n° 4 : Optimiser les processus de gestion (du point de vue du contribuable)
+
+### INDICATEUR 4.1 : Coût moyen de fonctionnement par agent
 
 <!-- tableau id=p110-t674 pages=110 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

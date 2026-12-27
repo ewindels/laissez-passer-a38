@@ -661,10 +661,7 @@ Dénominateur : parc total de véhicules. Numérateur et dénominateur prennent 
 
 Cet objectif répond à l’action 2 du programme, relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques. La disponibilité recherchée est à la fois celle des hommes et des matériels. L’indicateur est centré sur la disponibilité des personnels. À effectif constant, l’amélioration de l’indicateur traduit l’optimisation de la structure (pertinence de l’alternance des périodes de formation, de permissions et de disponibilité durant l’année, stabilisation des jeunes recrues).
 
-<!-- tableau id=p029-t265 pages=29 -->
-| INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables)
 
 <!-- tableau id=p029-t302 pages=29 -->
 (du point de vue du contribuable)
@@ -686,9 +683,9 @@ Cet objectif répond à l’action 3 du programme, relative aux secours à perso
 
 ### INDICATEUR 3.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
+<!-- tableau id=p029-t704 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t704 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -778,9 +775,9 @@ En 2009 : 12 400.
 
 ### INDICATEUR 4.2 : Délai moyen d’intervention sur colis piégé
 
+<!-- tableau id=p031-t532 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t532 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2027,9 +2024,9 @@ Si les colonnes curatives sont à la hausse, cela peut signifier une erreur d’
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p065-t157 pages=65 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p065-t157 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2133,9 +2130,9 @@ Cet objectif, qui répond également à l’action 2 “ Coordination des acteur
 
 ### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p067-t157 pages=67 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p067-t157 pages=67 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

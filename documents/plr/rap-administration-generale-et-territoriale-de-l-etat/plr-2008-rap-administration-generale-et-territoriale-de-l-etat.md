@@ -875,17 +875,13 @@ ACTION n° 05 : Intégration des Hauts-Commissariats et représentations de l’
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la prévention dans le domaine de la sécurité civile |
-| INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
 
 <!-- tableau id=p029-t262 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de plans de prévention des risques naturels (PPRN) approuvés | % | 59 | 66 | 71 | 71 | 70 | 100 |
@@ -3442,17 +3438,13 @@ ACTION n° 05 : Vie associative et soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p103-t127 pages=103 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p103-t262 pages=103 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Municipales 2008 | €/électeur inscrit |  |  | 2,84 | 2,86 | 2,57 | 2,84 |
@@ -4569,17 +4561,13 @@ ACTION n° 06 : Conseil juridique et traitement du contentieux
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p132-t127 pages=132 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la fonction juridique du ministère en ce qui concerne l’outre-mer |
-| INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de textes d’application des lois publiés dans les délais
 
 <!-- tableau id=p132-t262 pages=132 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de textes d’application des lois publiés dans les délais. | % | 69 | 66 | 85 | 75 | 83 | 100 |
@@ -4589,15 +4577,15 @@ Commentaires techniques
 
 L’indicateur est le rapport entre le nombre de lois ou décrets « autonomes », le nombre d’ordonnances prises en vertu d’une habilitation législative et le nombre de décrets d’application des lois et des ordonnances effectivement publiés dans les délais (numérateur) et le nombre de textes à prendre dans l’année ( dénominateur). ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p132-t406 pages=132 -->
-|  |
-| --- |
-| Les résultats sont en progression par rapport à 2007 (83% en 2008 contre 66% en 2007). Le taux obtenu en 2008 est très proche de la cible initialement fixée, soit 85%. OBJECTIF n° 2 : Améliorer la performance du ministère en systèmes d’information et de communication |
-| INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+Les résultats sont en progression par rapport à 2007 (83% en 2008 contre 66% en 2007). Le taux obtenu en 2008 est très proche de la cible initialement fixée, soit 85%.
+
+### OBJECTIF n° 2 : Améliorer la performance du ministère en systèmes d’information et de communication
+
+### INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications
 
 <!-- tableau id=p132-t558 pages=132 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de respect des échéances de livraison | % | 59 | 70 | 70 | 70 | 69 | 80 |

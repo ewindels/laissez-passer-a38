@@ -432,10 +432,7 @@ La prévision actualisée 2014 a été revue à la baisse compte tenu des résul
 
 L’objectif vise à mesurer les effets des politiques mises en œuvre par le CGET pour la redynamisation des territoires confrontés à des difficultés économiques ou géographiques. La création et le maintien d’emplois dans les zones fragilisées est essentiel dans la réalisation de cet objectif, notamment pour les territoires confrontés aux restructurations des sites de défense. L’accès aux services publics ou collectifs pour tous les citoyens est une condition nécessaire pour la redynamisation des territoires. A cet égard, les maisons de services au public constituent un dispositif novateur pour une progression de l’accessibilité des services.
 
-<!-- tableau id=p026-t490 pages=26 -->
-| INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p026-t527 pages=26 -->
 (du point de vue du citoyen)
@@ -2340,9 +2337,9 @@ Le revenu par unité de consommation est un indicateur qui permet mesurer la pr�
 
 ### INDICATEUR 3.1 : Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations
 
+<!-- tableau id=p091-t392 pages=91 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p091-t392 pages=91 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

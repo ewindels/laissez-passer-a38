@@ -665,17 +665,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t127 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Rendre des décisions de qualité dans des délais raisonnables en matière civile
 
-|  |
-| --- |
-| OBJECTIF N° 1 Rendre des décisions de qualité dans des délais raisonnables en matière civile |
-| INDICATEUR 1.1 mission Délai moyen de traitement des procédures, par type de juridiction |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai moyen de traitement des procédures, par type de juridiction
 
 <!-- tableau id=p021-t308 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 15,1 | 15,2 | 15,5 | 15,3 | 15,5 | 15,5 |
@@ -1007,16 +1003,11 @@ Il n’est pas encore possible de renseigner cet indicateur. Par ailleurs, la di
 
 ### OBJECTIF N° 2 Rendre des décisions de qualité dans des délais raisonnables en matière pénale
 
-<!-- tableau id=p029-t210 pages=29 -->
-OBJECTIF N° 2 Rendre des décisions de qualité dans des délais raisonnables en matière pénale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai moyen de traitement des procédures pénales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai moyen de traitement des procédures pénales
 
 <!-- tableau id=p029-t290 pages=29 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Jours | 163 | 169 | 170 | 170 | 175 | 170 |
@@ -1222,16 +1213,11 @@ Les années 2011 et 2012 ont été marquées par un recours plus important aux p
 
 ### OBJECTIF N° 3 Amplifier et diversifier la réponse pénale et améliorer l'exécution des décisions pénales
 
-<!-- tableau id=p033-t152 pages=33 -->
-OBJECTIF N° 3 Amplifier et diversifier la réponse pénale et améliorer l'exécution des décisions pénales
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Taux de réponse pénale (TGI) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Taux de réponse pénale (TGI)
 
 <!-- tableau id=p033-t232 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse pénale (TGI) | % | 90,1 | 89,4 | 89,8 | ND | 88,6 | 90,0 |
@@ -1367,16 +1353,11 @@ L’indicateur ne peut être renseigné du fait d’une indisponibilité des don
 
 ### OBJECTIF N° 4 Maîtriser la croissance des frais de justice
 
-<!-- tableau id=p036-t138 pages=36 -->
-OBJECTIF N° 4 Maîtriser la croissance des frais de justice
-
-|  |
-| --- |
-| INDICATEUR 4.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale
 
 <!-- tableau id=p036-t220 pages=36 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale | € | 312 | 342 | 290 | 315 | 358 | 250 |
@@ -1415,16 +1396,11 @@ Dans le détail :
 
 ### OBJECTIF N° 5 Développer la communication électronique
 
-<!-- tableau id=p037-t138 pages=37 -->
-OBJECTIF N° 5 Développer la communication électronique
-
-|  |
-| --- |
-| INDICATEUR 5.1 Nombre d'utilisations de la visioconférence |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Nombre d'utilisations de la visioconférence
 
 <!-- tableau id=p037-t206 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cours d'appel | Nombre d'utilisation | 5 955 | 5 320 | 6 200 |  | ND | 6 300 |
@@ -4188,17 +4164,13 @@ La direction de l’administration pénitentiaire a également préparé courant
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t127 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité des établissements pénitentiaires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité des établissements pénitentiaires |
-| INDICATEUR 1.1 Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement)
 
 <!-- tableau id=p101-t308 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'évasions sous garde pénitentiaire directe | Ratio | 2,2 | 1,9 | < 2 |  | 3,2 | < 2 |
@@ -4281,16 +4253,11 @@ Le suivi par l’ENAP de ce dispositif dans le cadre de la formation initiale à
 
 ### OBJECTIF N° 2 Améliorer les conditions de détention
 
-<!-- tableau id=p103-t230 pages=103 -->
-OBJECTIF N° 2 Améliorer les conditions de détention
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'occupation des places en maison d'arrêt |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'occupation des places en maison d'arrêt
 
 <!-- tableau id=p103-t310 pages=103 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'occupation des places en maison d'arrêt | % | 131 | 134 | 133 | 134 | 134 | 133 |
@@ -4452,16 +4419,11 @@ De plus, l’affectation des patients détenus en UHSA et en UHSI ne relève pas
 
 ### OBJECTIF N° 3 Prévenir la récidive et accompagner les PPSMJ
 
-<!-- tableau id=p107-t166 pages=107 -->
-OBJECTIF N° 3 Prévenir la récidive et accompagner les PPSMJ
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 <!-- tableau id=p107-t260 pages=107 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine (Placements sous surveillance électronique/Placements extérieurs/Semi-liberté) | % | 20 | 22 | 23 | 23 | 21,4 | 23,5 |
@@ -4531,16 +4493,11 @@ Le pourcentage de propositions d’aménagement de peine avec avis favorable du 
 
 ### OBJECTIF N° 4 Favoriser les conditions d’insertion professionnelle des détenus
 
-<!-- tableau id=p109-t138 pages=109 -->
-OBJECTIF N° 4 Favoriser les conditions d’insertion professionnelle des détenus
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle
 
 <!-- tableau id=p109-t220 pages=109 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes détenues stagiaires de la formation professionnelle | % | nd | 18,46 | 9,2 | 18,50 | 15,94 | 10,2 |
@@ -4594,16 +4551,11 @@ Le taux moyen de personnes détenues bénéficiant d'une activité rémunérée 
 
 ### OBJECTIF N° 5 Améliorer la qualité de la prise en charge du condamné en milieu ouvert
 
-<!-- tableau id=p110-t530 pages=110 -->
-OBJECTIF N° 5 Améliorer la qualité de la prise en charge du condamné en milieu ouvert
-
-|  |
-| --- |
-| INDICATEUR 5.1 Pourcentage de personnes condamnées à un sursis avec mise à l'épreuve ayant respecté l'obligation d'indemniser les victimes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Pourcentage de personnes condamnées à un sursis avec mise à l'épreuve ayant respecté l'obligation d'indemniser les victimes
 
 <!-- tableau id=p110-t624 pages=110 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes condamnées à un sursis avec mise à l’épreuve ayant respecté l’obligation d’indemniser les victimes | % | 57,7 | 54,5 | 60,5 | 57,0 | 53,3 | 61 |
@@ -6421,17 +6373,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p155-t127 pages=155 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Consolider l'amélioration de la qualité de la prise en charge des mineurs délinquants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Consolider l'amélioration de la qualité de la prise en charge des mineurs délinquants |
-| INDICATEUR 1.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p155-t308 pages=155 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de milieu ouvert pénal | jours | 12 | 11 | 9 |  | 11 | <9 |
@@ -6514,16 +6462,11 @@ La mise en œuvre de l’article 12-3 n’a pas encore produit tous ses effets :
 
 ### OBJECTIF N° 2 Contribuer, par l'investigation, à la qualité de la décision judiciaire
 
-<!-- tableau id=p158-t138 pages=158 -->
-OBJECTIF N° 2 Contribuer, par l'investigation, à la qualité de la décision judiciaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délais de prise en charge des mesures judiciaires d'investigation éducatives (MJIE) (imputables aux services du secteur public et du secteur associatif habilité) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délais de prise en charge des mesures judiciaires d'investigation éducatives (MJIE) (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p158-t232 pages=158 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - MJIE pénales et civiles | jours | 11 | 10 | 9 |  | 12 | <9 |
@@ -6546,16 +6489,11 @@ Pour ce qui concerne les délais relatifs à l’article 12-3 les résultats son
 
 ### OBJECTIF N° 3 Optimiser l’emploi des moyens humains, financiers et matériels
 
-<!-- tableau id=p159-t138 pages=159 -->
-OBJECTIF N° 3 Optimiser l’emploi des moyens humains, financiers et matériels
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de prescription et d’occupation des établissements |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de prescription et d’occupation des établissements
 
 <!-- tableau id=p159-t220 pages=159 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de prescription des Etablissements de placement éducatif EPE-UEHC du secteur public. | % | 85 | 86 | 85 |  | 86 | 90 |
@@ -6618,16 +6556,11 @@ Indicateur 3.3. : Coût complet des mesures judiciaires par journée ou par acte
 
 ### OBJECTIF N° 4 Contribuer à la protection de l'enfance en danger
 
-<!-- tableau id=p161-t306 pages=161 -->
-OBJECTIF N° 4 Contribuer à la protection de l'enfance en danger
-
-|  |
-| --- |
-| INDICATEUR 4.1 Part des audits des établissements et services réalisés conjointement avec les Conseils généraux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part des audits des établissements et services réalisés conjointement avec les Conseils généraux
 
 <!-- tableau id=p161-t388 pages=161 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre d’audits réalisés conjointement avec les Conseils généraux et le nombre d’établissements et services prenant en charge des mineurs en danger devant être audités dans l’année | % | 22 | 15 | 30 |  | 20 | 33 |
@@ -8036,17 +7969,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p196-t127 pages=196 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer le délai de traitement des demandes d'aide juridictionnelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer le délai de traitement des demandes d'aide juridictionnelle |
-| INDICATEUR 1.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à deux mois |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à deux mois
 
 <!-- tableau id=p196-t320 pages=196 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à deux mois | % | 12 | 15 | 10 | 10 | 12 | <10 |
@@ -8065,16 +7994,11 @@ Les bureaux d’aide juridictionnelle (BAJ) sont chargés de traiter les demande
 
 ### OBJECTIF N° 2 Maîtriser les coûts de gestion d’un dossier d’aide juridictionnelle
 
-<!-- tableau id=p197-t138 pages=197 -->
-OBJECTIF N° 2 Maîtriser les coûts de gestion d’un dossier d’aide juridictionnelle
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût de traitement d'une décision d'aide juridictionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût de traitement d'une décision d'aide juridictionnelle
 
 <!-- tableau id=p197-t220 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de traitement d'une décision d'aide juridictionnelle | € | 16,10 | 15,95 | <16 | <16 | 15,81 | <16 |
@@ -8096,16 +8020,11 @@ L’indicateur retenu mesure le coût du traitement d’un dossier d’aide juri
 
 ### OBJECTIF N° 3 Améliorer le taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
 
-<!-- tableau id=p197-t538 pages=197 -->
-OBJECTIF N° 3 Améliorer le taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
 
 <!-- tableau id=p197-t619 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle | % | 1,6 | 6,5 | 10 | 8 | 6,2 | >10 |
@@ -8136,16 +8055,11 @@ Lors de chaque dialogue de gestion avec les responsables de budget opérationnel
 
 ### OBJECTIF N° 4 Développer une réponse de qualité aux besoins d’information juridique des citoyens dans les Maisons de Justice et du Droit
 
-<!-- tableau id=p198-t491 pages=198 -->
-OBJECTIF N° 4 Développer une réponse de qualité aux besoins d’information juridique des citoyens dans les Maisons de Justice et du Droit
-
-|  |
-| --- |
-| INDICATEUR 4.1 Enquête de satisfaction |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Enquête de satisfaction
 
 <!-- tableau id=p198-t572 pages=198 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes se déclarant satisfaites de l’accueil | % | 98 | 98 | >95 |  | nd | >95 |
@@ -8165,16 +8079,11 @@ Compte tenu de la constance dans le temps et du niveau élevé de cet indicateur
 
 ### OBJECTIF N° 5 Développer l’efficacité des dispositifs permettant l'accompagnement et l’indemnisation des victimes
 
-<!-- tableau id=p199-t262 pages=199 -->
-OBJECTIF N° 5 Développer l’efficacité des dispositifs permettant l'accompagnement et l’indemnisation des victimes
-
-|  |
-| --- |
-| INDICATEUR 5.1 Indice de satisfaction des victimes d'infraction(s) sur l'aide apportée |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Indice de satisfaction des victimes d'infraction(s) sur l'aide apportée
 
 <!-- tableau id=p199-t342 pages=199 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de satisfaction des victimes d'infraction(s) sur l'aide apportée | % | 76 | 85 | 76 | 76 | 74 | 76 |
@@ -9306,17 +9215,13 @@ Le ministère de la justice est également le ministère du droit. Dans le cadre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p230-t127 pages=230 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Publier, dans les meilleurs délais, les décrets d'application des lois
 
-|  |
-| --- |
-| OBJECTIF N° 1 Publier, dans les meilleurs délais, les décrets d'application des lois |
-| INDICATEUR 1.1 Taux d'application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'application des lois
 
 <!-- tableau id=p230-t308 pages=230 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de mise en application des mesures d'application des lois promulguées depuis le début de la législature (au civil) | jours | 191 | nd | 180 | 180 | 216 | 180 |
@@ -9350,16 +9255,11 @@ En matière civile, la direction des affaires civiles et du sceau (DACS) a, au c
 
 ### OBJECTIF N° 2 Optimiser la gestion des projets immobiliers
 
-<!-- tableau id=p231-t328 pages=231 -->
-OBJECTIF N° 2 Optimiser la gestion des projets immobiliers
-
-|  |
-| --- |
-| INDICATEUR 2.1 Performance de la production immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Performance de la production immobilière
 
 <!-- tableau id=p231-t408 pages=231 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets (immobilier judiciaire) | Nbre | 25 | 22 | 23 | 22 | 22 | 19 |
@@ -9400,16 +9300,11 @@ Entre le début de la 14e législature et le 31 décembre 2014, douze lois compo
 
 ### OBJECTIF N° 3 Optimiser la gestion des moyens
 
-<!-- tableau id=p233-t138 pages=233 -->
-OBJECTIF N° 3 Optimiser la gestion des moyens
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense de soutien logistique par agent d’administration centrale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense de soutien logistique par agent d’administration centrale
 
 <!-- tableau id=p233-t220 pages=233 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense de soutien logistique par agent d’administration centrale. | € | 16 405 | 16 115 | 13 653 | 13 773 | 14742 | 16 500 |
@@ -9480,16 +9375,11 @@ Les principaux gains achats ont été réalisés sur les prestations informatiqu
 
 ### OBJECTIF N° 4 Optimiser la gestion des moyens informatiques et de télécommunications
 
-<!-- tableau id=p234-t480 pages=234 -->
-OBJECTIF N° 4 Optimiser la gestion des moyens informatiques et de télécommunications
-
-|  |
-| --- |
-| INDICATEUR 4.1 Performance des projets informatiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Performance des projets informatiques
 
 <!-- tableau id=p234-t560 pages=234 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets | nombre | 3 | 4 | 4 | 4 | 4 | 4 |
@@ -11629,17 +11519,13 @@ Le Conseil s’est attaché, dans la conduite de l’ensemble de ses missions, �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p288-t127 pages=288 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire |
-| INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p288-t308 pages=288 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Propositions CSM siège | jour | 56 | 53 | 70 | 60 | 49 | 70 |
@@ -11665,16 +11551,11 @@ La cible, identique à la prévision 2014, reflète un fonctionnement dans leque
 
 ### OBJECTIF N° 2 Assurer la transparence de l'exercice de l'autorité judiciaire en garantissant le respect de son indépendance
 
-<!-- tableau id=p289-t150 pages=289 -->
-OBJECTIF N° 2 Assurer la transparence de l'exercice de l'autorité judiciaire en garantissant le respect de son indépendance
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai d'examen de la recevabilité des plaintes des justiciables |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai d'examen de la recevabilité des plaintes des justiciables
 
 <!-- tableau id=p289-t232 pages=289 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d'examen de la recevabilité des plaintes des justiciables | jour | 150 | 140 | 120 | 120 | 99 | 120 |
@@ -11696,16 +11577,11 @@ En dépit de ces résultats encourageants, le début d’une nouvelle mandature 
 
 ### OBJECTIF N° 3 Optimiser la gestion du Conseil supérieur de la magistrature
 
-<!-- tableau id=p289-t584 pages=289 -->
-OBJECTIF N° 3 Optimiser la gestion du Conseil supérieur de la magistrature
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense de fonctionnement par membre |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense de fonctionnement par membre
 
 <!-- tableau id=p289-t665 pages=289 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense de fonctionnement par membre | euros | 26 345 | 53 084 | 63 314 | 70 255 | 51 949 | 76 861 |

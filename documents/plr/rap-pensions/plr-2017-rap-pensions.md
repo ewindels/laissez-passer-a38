@@ -871,17 +871,13 @@ L'extension de ce parcours usagers rénové est appuyé par un dispositif de com
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) |
-| INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p034-t308 pages=34 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite | € | 16,47 | 15,78 | 13,8 | 15,75 | ND | 14,0 |
@@ -932,16 +928,11 @@ Les résultats 2017 des indicateurs 1.1 et 1.2 ne sont pas disponibles à la dat
 
 ### Optimiser la prévision de dépenses et recettes des pensions
 
-<!-- tableau id=p035-t328 pages=35 -->
-Optimiser la prévision de dépenses et recettes des pensions
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p035-t421 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution | % | 0,33 | 0,19 | 0,8 | 0,22 | 0,16 | - |
@@ -1675,17 +1666,13 @@ La performance du programme met en évidence globalement une amélioration des i
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p056-t127 pages=56 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Maîtriser les coûts de la gestion administrative inclus dans la dépense totale
 
-|  |
-| --- |
-| OBJECTIF N° 1 Maîtriser les coûts de la gestion administrative inclus dans la dépense totale |
-| INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p056-t308 pages=56 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation | Millier d'euros | 1495 | 1155 | 1350 | 1280 | 1269 | 1500 |
@@ -1730,16 +1717,11 @@ S’agissant du rapport entre la rémunération versée par l’État à la CDC 
 
 ### Optimiser le taux de recouvrement
 
-<!-- tableau id=p057-t398 pages=57 -->
-Optimiser le taux de recouvrement
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de récupération des indus et trop-versés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p057-t478 pages=57 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FSPOEIE : taux de récupération des indus et trop-versés | % | 98,5 | 85,7 | 90 | 90 | 87,8 | 90 |
@@ -1766,16 +1748,11 @@ Il convient de souligner que l’ancien indicateur 2.2 « taux de recouvrement d
 
 ### Optimiser la prévision de dépenses et recettes des pensions
 
-<!-- tableau id=p058-t230 pages=58 -->
-Optimiser la prévision de dépenses et recettes des pensions
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p058-t322 pages=58 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution | % | -1,2 | -1 | <=1 | <=1 | 0,95 | <=1 |

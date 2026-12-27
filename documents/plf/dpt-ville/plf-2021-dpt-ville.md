@@ -553,11 +553,11 @@ En 2019 (inventaire au 1er janvier 2018), le nombre de communes soumises à une 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2021 AMÉLIORER L'HABITAT ET LE CADRE DE VIE Ville DPT 23 -->
 
-### INDICATEUR 2619
-
-Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) [Programme 135] (du point de vue du citoyen)
+### INDICATEUR 2619 Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) [Programme 135]
 
 <!-- tableau id=p023-t202 pages=23 -->
+(du point de vue du citoyen)
+
 | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | % | 14,06 | 14,2 | 15,76 | 15.17% | 16.13% |
@@ -629,11 +629,11 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit depuis 2014 dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, désormais approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
-### INDICATEUR 14945
-
-Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain [Programme 135] (du point de vue du citoyen)
+### INDICATEUR 14945 Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain [Programme 135]
 
 <!-- tableau id=p024-t710 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2019 | 2020 Prévision actualisée | 2021 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain | % | 14 | 15,9 | 20 | 17 | 20 | 25 |

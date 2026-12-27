@@ -428,9 +428,9 @@ Les prévisions  2013 et la cible 2015 laissent présager un développement mod�
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p021-t157 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t157 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -449,9 +449,9 @@ Sources des données  : Tableaux de suivi des éditeurs - validation par l’OJD
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p021-t428 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t428 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -3013,9 +3013,9 @@ Cet indicateur mesure le nombre de vidéos vues sur les sites de France 24, RFI 
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p106-t228 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t228 pages=106 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

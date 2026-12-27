@@ -787,17 +787,15 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t128 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à l’électrification des sites isolés dans les zones non desservies par les réseaux d’électricité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à l’électrification des sites isolés dans les zones non desservies par les réseaux d’électricité |
-| Les aides de ce programme contribuent à assurer l’alimentation électrique des populations, y compris lorsqu’une solution filaire n’est pas envisageable, notamment dans les DROM, en encourageant par ailleurs des solutions permettant le développement des énergies renouvelables. Cet objectif est mesuré par un indicateur retraçant l’historique de la desserte en électricité des sites isolés en métropole et en outre-mer. INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les aides de ce programme contribuent à assurer l’alimentation électrique des populations, y compris lorsqu’une solution filaire n’est pas envisageable, notamment dans les DROM, en encourageant par ailleurs des solutions permettant le développement des énergies renouvelables. Cet objectif est mesuré par un indicateur retraçant l’historique de la desserte en électricité des sites isolés en métropole et en outre-mer.
+
+### INDICATEUR 1.1 Sites isolés ayant bénéficié d'une desserte en électricité en métropole
 
 <!-- tableau id=p031-t338 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sites isolés en métropole ayant bénéficié d'une desserte en électricité par le biais d'un financement du CAS Facé | nombre | 23 | 5 | 20 | 20 | 20 | 20 |

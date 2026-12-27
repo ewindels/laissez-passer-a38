@@ -753,9 +753,9 @@ Le second indicateur cherche à mesurer l’évolution du mode de diffusion de l
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p034-t575 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t575 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2012 Cible |
@@ -773,9 +773,9 @@ Le premier sous-indicateur représente la diffusion payée annuelle (France + é
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p035-t157 pages=35 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p035-t157 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
@@ -3756,9 +3756,9 @@ La combinaison d’indicateurs relatifs à l’audience des sociétés de l'audi
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p119-t257 pages=119 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p119-t257 pages=119 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |

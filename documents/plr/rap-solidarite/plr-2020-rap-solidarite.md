@@ -748,17 +748,13 @@ Les décrets d’application de la réforme (décrets du 30 décembre 2020, publ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t128 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'activité et au maintien dans l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'activité et au maintien dans l'emploi |
-| INDICATEUR    mission 1.1 – Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi
 
 <!-- tableau id=p025-t286 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 8,4 | 8,8 | 8,2 | 9,0 | 8,3 | 10,5 |
@@ -798,10 +794,10 @@ Source des données : fichiers de la Caisse nationale des allocations familiales
 <!-- p. 26 -->
 <!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
 <!-- tableau id=p026-t158 pages=26 -->
-1.2 – Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,10 +828,10 @@ Au dénominateur : hombre de foyers en couple et bénéficiaires de la PA.
 
 Source des données  : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de sortie de la prime d'activité pour dépassement de ressources
 
 <!-- tableau id=p026-t513 pages=26 -->
-1.3 – Taux de sortie de la prime d'activité pour dépassement de ressources (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +906,10 @@ La revalorisation exceptionnelle de la prime d’activité opérée en 2019 a co
 
 ### 2 – Améliorer le repérage des enfants en danger ou en risque de danger
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED)
 
 <!-- tableau id=p028-t516 pages=28 -->
-2.1 – Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -946,10 +942,10 @@ Pour mémoire, le service, suite à un appel, qualifie la situation traitée en 
 
 ### 3 – Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- tableau id=p029-t348 pages=29 -->
-3.1 – Coût moyen des mesures de protection exercées par les services tutélaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2839,17 +2835,13 @@ INDICATEUR 4.1 Taux d'appels téléphoniques traités par le dispositif d'accuei
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p079-t128 pages=79 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Accroître l'effectivité et la qualité des décisions prises au sein des MDPH
 
-|  |
-| --- |
-| OBJECTIF 1 – Accroître l'effectivité et la qualité des décisions prises au sein des MDPH |
-| INDICATEUR 1.1 – Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p079-t290 pages=79 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart type des taux départementaux des premiers accords d’allocation aux adultes handicapés (AAH) pour mille habitants de 20 à 62 ans |  | 1,7 | 1,5 | 1,5 | 1.5 | 3,0 | = 1,5 |
@@ -2897,10 +2889,10 @@ De la même manière, sur ce même échantillon de 78 MDPH ayant répondu en 201
 
 ### 2 – Développer l'insertion professionnelle des travailleurs handicapés - usagers des ESAT
 
-### INDICATEUR
+### INDICATEUR 2.1 – Qualité de l'accueil, de la formation et de l'accompagnement en ESAT
 
 <!-- tableau id=p080-t520 pages=80 -->
-2.1 – Qualité de l'accueil, de la formation et de l'accompagnement en ESAT (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2963,10 +2955,10 @@ En 2020, la double crise sanitaire et économique est à l’origine d’une dé
 
 ### 3 – Accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation aux adultes handicapés (AAH)
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- tableau id=p082-t226 pages=82 -->
-3.1 – Part des allocataires de l'AAH percevant une rémunération d'activité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3021,11 +3013,11 @@ En 2020, 2 072 contrats CDD Tremplin ont ainsi été recensés sur l'ensemble de
 
 ### 4 – Lutter contre les situations de maltraitance des personnes vulnérables
 
-### INDICATEUR
-
-4.1 – Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés (du point de vue de l'usager)
+### INDICATEUR 4.1 – Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p083-t680 pages=83 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les personnes adultes handicapées | % | 75 | 74 | 78 | 78 | Non déterminé | 78 |
@@ -4037,17 +4029,13 @@ Les déclinaisons locales du programme relèvent des directrices régionales et 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p118-t128 pages=118 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la qualité de service en matière d'aide aux personnes victimes de violence
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la qualité de service en matière d'aide aux personnes victimes de violence |
-| INDICATEUR 1.1 – Taux d'appels traités par la permanence téléphonique nationale de référence |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p118-t274 pages=118 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FNSF (Fédération nationale solidarité femmes) | % | 79,7 | 84,1 | 100 | 80 | 60,3 | 100 |
@@ -4063,10 +4051,10 @@ Appels traitables : appels de nature à pouvoir être traités (appels entrants)
 
 Source des données : rapports d’activité FNSF.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Accompagnement offert par les CIDFF
 
 <!-- tableau id=p118-t471 pages=118 -->
-1.2 – Accompagnement offert par les CIDFF (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4112,10 +4100,10 @@ On notera toutefois, le redémarrage du CIDFF de Guyane à partir de septembre 2
 
 ### 2 – Mesurer l'effet de levier de crédits du programme 137 sur le financement des actions en faveur de l'égalité professionnelle
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l'égalité professionnelle
 
 <!-- tableau id=p119-t616 pages=119 -->
-2.1 – Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l'égalité professionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4150,10 +4138,10 @@ La réalisation est inférieure à la prévision actualisée mais est conforme �
 
 ### 3 – Mesurer l'impact de la culture de l'égalité
 
-### INDICATEUR
+### INDICATEUR 3.1 – Développement de la culture de l'égalité
 
 <!-- tableau id=p120-t400 pages=120 -->
-3.1 – Développement de la culture de l'égalité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5004,17 +4992,13 @@ La consommation finale des crédits en hors titre 2 s’est élevée à 804,61 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p145-t128 pages=145 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Faire de la Gestion des Ressources Humaines (GRH) un levier de performance
 
-|  |
-| --- |
-| OBJECTIF 1 – Faire de la Gestion des Ressources Humaines (GRH) un levier de performance |
-| INDICATEUR 1.1 – Ratio d'efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p145-t274 pages=145 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience de la gestion des ressources humaines | % | 3,68 | 3,96 | 3,68 | 3,68 | 4,02 | 3,1 |
@@ -5035,10 +5019,10 @@ L’effectif géré est l’effectif sous plafond d’emplois intégralement gé
 
 A noter que la méthodologie interministérielle d’élaboration du ratio d’efficience de la GRH exclut de l’assiette des effectifs gérés les agents mis à disposition d’autres administrations ou affectés auprès d’opérateurs, notamment auprès des agences régionales de santé (ARS) ou des opérateurs Sport (CREPS, Ecoles…) alors même que les services gestionnaires RH assurent la gestion administrative d’une partie des effectifs de ces opérateurs. Les données n’intègrent pas non plus la population des ATSS (personnels administratifs, techniques de service social et de santé présents dans le secteur jeunesse et sport) qui relèvent pour leur gestion du ministère de l’éducation nationale. Du fait de cette méthodologie, seuls 63,8 % des agents effectivement gérés sont pris en compte dans le ratio en 2020 . Par conséquent, comme le prévoient les instructions ministérielles, le nombre des effectifs gérants est minoré par application d’un coefficient de 63,8 % à l’ensemble de l’effectif.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p145-t672 pages=145 -->
-1.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5097,10 +5081,10 @@ Dans le cadre plus global de la politique interne de promotion de la diversité 
 
 ### 2 – Accroître l'efficience de la gestion des moyens
 
-### INDICATEUR
+### INDICATEUR 2.1 – Ratio d'efficience bureautique
 
 <!-- tableau id=p147-t480 pages=147 -->
-2.1 – Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5127,10 +5111,10 @@ Conformément à la méthodologie interministérielle, le dénominateur est éta
 <!-- p. 148 -->
 <!-- entete-page: 148 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Efficience de la gestion immobilière
 
 <!-- tableau id=p148-t163 pages=148 -->
-2.2 – Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5163,10 +5147,10 @@ L'indicateur résulte du rapport entre la surface utile nette (SUN) en m2 et les
 
 L'indicateur résulte du rapport entre la surface utile nette (SUN) en m2 et les postes de travail. Les données sont communiquées par les ARS.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Efficience de la fonction achat
 
 <!-- tableau id=p148-t581 pages=148 -->
-2.3 – Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5182,10 +5166,10 @@ Mode de calcul : La méthode interministérielle de calcul des économies achats
 <!-- p. 149 -->
 <!-- entete-page: PLR 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 149 -->
 
-### INDICATEUR
+### INDICATEUR 2.4 – Respect des coûts et délais des grands projets
 
 <!-- tableau id=p149-t174 pages=149 -->
-2.4 – Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5285,10 +5269,10 @@ Ce projet porte sur la mutualisation de l’ensemble des outils des Samu-Centres
 
 ### 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
-### INDICATEUR
+### INDICATEUR 3.1 – Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p151-t688 pages=151 -->
-3.1 – Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

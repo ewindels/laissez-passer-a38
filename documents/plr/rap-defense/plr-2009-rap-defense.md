@@ -930,17 +930,13 @@ ACTION n° 06 : Diplomatie de défense
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune |
-| INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective, de recherche et de technologie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p030-t286 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne des études prospectives et stratégiques | % | ND | ND | 10 | 5 | 14 | 20 |
@@ -4816,17 +4812,13 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t127 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Assurer la fonction stratégique intervention dans l’hypothèse de la montée en puissance maximale des capacités militaires prévues par le Livre Blanc
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la fonction stratégique intervention dans l’hypothèse de la montée en puissance maximale des capacités militaires prévues par le Livre Blanc |
-| INDICATEUR 1.1 : Taux de satisfaction de la fonction stratégique connaissance / anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Taux de satisfaction de la fonction stratégique connaissance / anticipation
 
 <!-- tableau id=p119-t274 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité de veille stratégique | % | NC | 65 | 80 | 70 | 69 | 85 |
@@ -10184,12 +10176,7 @@ ACTION n° 10 : Restructurations
 
 ###### OBJECTIF n° 1 : Respecter les échéances juridiques ou légales
 
-<!-- tableau id=p250-t232 pages=250 -->
-OBJECTIF n° 1 : Respecter les échéances juridiques ou légales
-
-| INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services du ministère, pris ou modifiés dans le délai de six mois |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services du ministère, pris ou modifiés dans le délai de six mois
 
 <!-- tableau id=p250-t274 pages=250 -->
 (du point de vue du citoyen)
@@ -15933,17 +15920,13 @@ ACTION n° 12 : Parts étrangères et programmes civils
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p383-t127 pages=383 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+###### OBJECTIF n° 1 : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1 : Taux de réalisation des équipements du système de forces dissuasion |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+###### INDICATEUR 1.1 : Taux de réalisation des équipements du système de forces dissuasion
 
 <!-- tableau id=p383-t274 pages=383 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d’armement principales du système de forces | % | 100 | 66,7 | 97,5 | 92,3 | 67,2 | 98 |
@@ -16217,17 +16200,15 @@ Sources des données : Cet indicateur est constitué à partir des informations 
 
 ###### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p389-t419 pages=389 -->
-ANALYSE DES RÉSULTATS
+L’objectif a été dépassé. Le résultat de cet indicateur témoigne du maintien à haut niveau de la coopération européenne. Les principaux contributeurs sont les domaines spatial, aérien et naval.
 
-|  |
-| --- |
-| L’objectif a été dépassé. Le résultat de cet indicateur témoigne du maintien à haut niveau de la coopération européenne. Les principaux contributeurs sont les domaines spatial, aérien et naval. OBJECTIF n° 3 : Assurer une efficience maximale de la dépense d’équipement des forces |
-| INDICATEUR 3.1 : Qualité de la dépense pour l’équipement des forces |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+###### OBJECTIF n° 3 : Assurer une efficience maximale de la dépense d’équipement des forces
+
+###### INDICATEUR 3.1 : Qualité de la dépense pour l’équipement des forces
 
 <!-- tableau id=p389-t596 pages=389 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 15,5 | 9,2 | 20,5 | 20,5 | 8,26 | 19,3 |

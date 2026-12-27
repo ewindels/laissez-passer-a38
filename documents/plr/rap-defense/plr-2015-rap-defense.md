@@ -729,17 +729,13 @@ Enfin, conformément aux dispositions du pacte défense PME, l’effort annuel c
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune |
-| INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p027-t320 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne des études opérationnelles et technico - opérationnelles | % | 11,18 | 11,5 | 10 | s.o | 11,7 | 10 |
@@ -799,16 +795,11 @@ Cette performance résulte de la conduite en coopération de plusieurs grandes �
 
 ### Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
 
-<!-- tableau id=p028-t342 pages=28 -->
-Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DPSD)
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'avis émis dans les délais prescrits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p028-t424 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'avis émis dans les délais prescrits | % | 96,3 | 96 | 96 | 90 | 77,7 | 97 |
@@ -869,16 +860,11 @@ S’agissant du taux des sites du domaine militaire et des sites industriels et 
 
 ### Développer les capacités scientifiques technologiques et industrielles nécessaires à la défense
 
-<!-- tableau id=p029-t526 pages=29 -->
-Développer les capacités scientifiques technologiques et industrielles nécessaires à la défense
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de progression des technologies spécifiques nécessaires à la défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p029-t608 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de progression des technologies spécifiques nécessaires à la défense | % | 82 | 67 | 80 | 80 | 83 | 80 |
@@ -935,16 +921,11 @@ Les travaux concernant les autres jalons se poursuivront et devraient permettre 
 
 ### Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
-<!-- tableau id=p030-t632 pages=30 -->
-Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
-
-|  |
-| --- |
-| INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p030-t712 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d’instruction "Défense" des demandes de licence | Nombre de jours | nc | 24 | 18 | 20 | 22 | 18 |
@@ -3116,17 +3097,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p085-t127 pages=85 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la fonction stratégique connaissance-anticipation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la fonction stratégique connaissance-anticipation |
-| INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p085-t308 pages=85 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 86 | 85 | 85 | 85 | 85 | 85 |
@@ -3154,16 +3131,11 @@ Sous-indicateur 1.1.2 : « Satisfaction du besoin de renseignement d’intérêt
 
 ### Assurer la fonction stratégique de prévention
 
-<!-- tableau id=p086-t166 pages=86 -->
-Assurer la fonction stratégique de prévention
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficacité du pré-positionnement des forces |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p086-t248 pages=86 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des forces pré-positionnées engagées dans les opérations dans un délai inférieur à 5 jours | % | 88 | 90 | 90 | 90 | 90 | 90 |
@@ -3201,16 +3173,11 @@ Formation des forces étrangères par les forces pré-positionnées En 2015, les
 
 ### Assurer la fonction stratégique de protection (sauvegarde)
 
-<!-- tableau id=p087-t152 pages=87 -->
-Assurer la fonction stratégique de protection (sauvegarde)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p087-t244 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de réalisation des contrats pour l'armée de terre | % | (98) | 99 | 100 | 95 | 95 | 100 |
@@ -3287,16 +3254,11 @@ DIRISI : L’excellente disponibilité (99,95 %) est obtenue grâce à de nombre
 
 ### Assurer la fonction stratégique intervention
 
-<!-- tableau id=p089-t279 pages=89 -->
-Assurer la fonction stratégique intervention
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p089-t360 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Armée de terre | % | (98/100/80) | 92 | 88 | 50 | 75 | 90 |
@@ -3434,16 +3396,11 @@ L’objectif annuel est presque atteint. Le léger écart provient d’une panne
 
 ### Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
 
-<!-- tableau id=p093-t164 pages=93 -->
-Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
-
-|  |
-| --- |
-| INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p093-t244 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (anciennement "JPAO") | jours | (120) | 84 | 83 | 64 | 64 | 84 |
@@ -3607,16 +3564,11 @@ Armée de l’air Le nombre d’aéronefs disponibles en 2015 est globalement co
 
 ### Faire valoir les positions françaises afin de peser sur les choix internationaux et d'en maîtriser les coûts
 
-<!-- tableau id=p098-t412 pages=98 -->
-Faire valoir les positions françaises afin de peser sur les choix internationaux et d'en maîtriser les coûts
-
-|  |
-| --- |
-| INDICATEUR 6.1 Taux d'interopérabilité OTAN / UE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Taux d'interopérabilité OTAN / UE
 
 <!-- tableau id=p098-t494 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'interopérabilité OTAN / UE | % | 98 | 93 | 93 | SO | 93 | 93 |
@@ -3647,16 +3599,11 @@ Le taux d’interopérabilité réalisé en 2015 est conforme à la prévision d
 
 ### Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
 
-<!-- tableau id=p099-t164 pages=99 -->
-Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
-
-|  |
-| --- |
-| INDICATEUR 7.1 Efficience de la fonction « restauration-hébergement » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Efficience de la fonction « restauration-hébergement »
 
 <!-- tableau id=p099-t244 pages=99 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience de la fonction restauration – hébergement | € | 2 300 | 2 230 | 1 935 | 1 935 | 1 935 | 1 935 |
@@ -7373,17 +7320,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p193-t127 pages=193 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM |
-| INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p193-t308 pages=193 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de reclassement du personnel militaire | % | 68 | 64 | 75 | 64 | 60,2 | 75 |
@@ -7468,16 +7411,11 @@ Ceci étant, la déclinaison des orientations présidentielles en matière de pr
 
 ### Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
-<!-- tableau id=p195-t152 pages=195 -->
-Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Respect des délais et des coûts des grands projets d'infrastructure |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p195-t232 pages=195 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets (coût initial > 2 M€) | nombre | nc | nc | ~60 | SO | 56 | ~60 |
@@ -7523,16 +7461,11 @@ Pour maîtriser les risques liés aux dépassements tant en coûts qu’en déla
 
 ### Rationaliser le développement des projets informatiques
 
-<!-- tableau id=p196-t308 pages=196 -->
-Rationaliser le développement des projets informatiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 transversal Respect des délais et des coûts des projets informatiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 transversal Respect des délais et des coûts des projets informatiques
 
 <!-- tableau id=p196-t389 pages=196 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets (coût initial > 5 M€) | nombre | nc | nc | 6 | 7 | 7 | 4 |
@@ -7572,16 +7505,11 @@ Les projets ARES et COMP@S figurent sur la liste des projets à forts enjeux et,
 
 ### Développer la politique mémorielle et culturelle du ministère afin de favoriser la transmission de l'esprit de défense
 
-<!-- tableau id=p197-t304 pages=197 -->
-Développer la politique mémorielle et culturelle du ministère afin de favoriser la transmission de l'esprit de défense
-
-|  |
-| --- |
-| INDICATEUR 4.1 Ressources propres des trois musées rapportées à leur coût de fonctionnement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Ressources propres des trois musées rapportées à leur coût de fonctionnement
 
 <!-- tableau id=p197-t384 pages=197 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Musée de l'armée | % | 69 | 64 | 67 | 62 | 62 | 67 |
@@ -7627,16 +7555,11 @@ Le musée s'est attaché à poursuivre la recherche d'économie sur son fonction
 
 ### Renforcer l'efficience du soutien sur des fonctions cibles
 
-<!-- tableau id=p199-t152 pages=199 -->
-Renforcer l'efficience du soutien sur des fonctions cibles
-
-|  |
-| --- |
-| INDICATEUR 5.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 5.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p199-t232 pages=199 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience RH (gérants/gérés) | % | 2,68 | 2,87 | 2,82 | 2,86 | 2,81 | 2,81 |
@@ -13571,17 +13494,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p329-t127 pages=329 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1 mission Taux de réalisation des équipements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de réalisation des équipements
 
 <!-- tableau id=p329-t320 pages=329 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales du système de forces dissuasion | % | 100 | 100 | 90 | 90 | 100 | 90 |
@@ -13718,16 +13637,11 @@ Concernant l’évolution des délais de réalisation (le délai moyen de réali
 
 ### Assurer une efficience maximale de la dépense d'équipement des forces
 
-<!-- tableau id=p332-t582 pages=332 -->
-Assurer une efficience maximale de la dépense d'équipement des forces
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficience du processus de paiement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p332-t664 pages=332 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 4,32 | 4,38 | 10 | 10 | 8,51 | 10 |

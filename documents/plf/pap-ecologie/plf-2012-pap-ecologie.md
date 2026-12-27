@@ -1505,9 +1505,9 @@ Dans un contexte de forte concurrence entre principaux ports européens, la capa
 
 #### INDICATEUR 4.1 : Part modale des transports non routiers
 
+<!-- tableau id=p060-t356 pages=60 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p060-t356 pages=60 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4902,10 +4902,7 @@ Le recensement des marins (titulaire d’un titre professionnel maritime) navigu
 <!-- p. 156 -->
 <!-- entete-page: 156 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue du contribuable)
@@ -11497,9 +11494,9 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 #### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p365-t524 pages=365 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p365-t524 pages=365 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -11584,9 +11581,9 @@ Le MEDDTL évalue en amont la dangerosité et l’impact des substances et produ
 
 #### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p368-t157 pages=368 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p368-t157 pages=368 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -16863,9 +16860,9 @@ La politique de sensibilisation, de mobilisation et d’accompagnement des pouvo
 
 #### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p521-t424 pages=521 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p521-t424 pages=521 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -16901,9 +16898,9 @@ De plus, l’obtention du critère « Agenda 21 » induit des dépenses d’acco
 
 #### INDICATEUR 1.2 : Réaliser dans des délais raisonnables la publication des textes d’application des lois et des textes transposant les directives européennes
 
+<!-- tableau id=p522-t179 pages=522 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p522-t179 pages=522 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -16953,9 +16950,9 @@ Faisant suite aux travaux du « Grenelle de l’environnement », le Premier min
 
 #### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p523-t157 pages=523 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p523-t157 pages=523 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -17027,9 +17024,9 @@ Explication des valeurs cibles :
 
 #### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p524-t157 pages=524 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p524-t157 pages=524 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -17195,9 +17192,9 @@ Le recueil des données se fera auprès des CMC qui tiendront un tableau de bord
 
 #### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p526-t486 pages=526 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p526-t486 pages=526 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -17234,9 +17231,9 @@ La poursuite des réformes découlant de la révision générale des politiques 
 
 #### INDICATEUR 3.3 : Taux d’emploi des travailleurs handicapés au sein du MEDDTL
 
+<!-- tableau id=p527-t262 pages=527 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p527-t262 pages=527 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

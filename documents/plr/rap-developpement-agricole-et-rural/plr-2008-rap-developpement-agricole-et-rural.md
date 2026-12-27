@@ -468,17 +468,13 @@ ACTION n° 02 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial |
-| INDICATEUR 1.1 : Nombre d’engagements formalisés portant une démarche d’agriculture durable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’engagements formalisés portant une démarche d’agriculture durable
 
 <!-- tableau id=p023-t286 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’engagements formalisés portant une démarche d’agriculture durable | Nombre | 84 092 | 85 628 | - | 159 000 | 153 774 | 175 000 |
@@ -907,17 +903,13 @@ ACTION n° 02 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p039-t127 pages=39 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Développer et renforcer les partenariats entre les organismes de recherche, les établissements d’enseignement supérieur et technique et les organismes de développement et de transfert de technologie, par la création d’unités mixtes technologiques (UMT) au service de l’innovation
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer et renforcer les partenariats entre les organismes de recherche, les établissements d’enseignement supérieur et technique et les organismes de développement et de transfert de technologie, par la création d’unités mixtes technologiques (UMT) au service de l’innovation |
-| INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective » |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- tableau id=p039-t298 pages=39 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Financements de projets impliquant un organisme partenaire d’une unité mixte technologique (UMT) ou d’un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective » | % | 36,9 | 34 | 50 | 36 | 72,4 | 50 |

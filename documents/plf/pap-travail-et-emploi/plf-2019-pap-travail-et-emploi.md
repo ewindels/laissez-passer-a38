@@ -517,17 +517,15 @@ Cette expérimentation fera l’objet d’une évaluation 12 mois avant son term
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi |
-| L’objectif ici poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif ici poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi.
+
+### INDICATEUR 1.1 Nombre de retours à l'emploi
 
 <!-- tableau id=p024-t325 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nombre | 3 944 897 | 4 135 046 ( à sept 2017) | \+3 % | \+3% | \+3% | \+3 % |

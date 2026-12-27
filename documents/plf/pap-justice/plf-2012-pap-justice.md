@@ -713,9 +713,9 @@ Sans être réductible à un indicateur strictement qualitatif, le taux de cassa
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p032-t369 pages=32 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p032-t369 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -940,9 +940,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p039-t291 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t291 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3210,9 +3210,9 @@ En 2012, l’évolution proposée (+12 points par rapport à 2007) s’appuie su
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p099-t691 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t691 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5148,10 +5148,7 @@ Cet indicateur découle de l’objectif fixé dans la loi d’orientation et de 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 155 -->
 
-<!-- tableau id=p155-t124 pages=155 -->
-| INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation
 
 <!-- tableau id=p155-t160 pages=155 -->
 (du point de vue de l’usager)
@@ -5165,14 +5162,11 @@ Précisions méthodologiques
 
 La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur la voie de l'insertion sociale et professionnelle. Cet indicateur ne permet pas d’évaluer de façon qualitative les effets de l’accompagnement mis en œuvre. L’inscription dans un dispositif de formation est cependant un préalable nécessaire. Source des données : le taux indiqué en 2009 est tiré d’une estimation faite par l’Inspection des services de la DPJJ dans un rapport d’évaluation sur les activités de jour et d’insertion de 2007. Celui de 2010 est extrapolé ainsi que les prévisions 2011. Ils sont avant tout indicatifs. Le renseignement de cet indicateur sera rendu possible en 2012 par le déploiement en cours du nouveau logiciel Game 2010. Le résultat 2012 pourra conduire à revoir les estimations et prévisions antérieures et en conséquence la cible 2013. Mode de calcul : ratio entre le nombre de mineurs pris en charge par les services du secteur public de la PJJ, en milieu ouvert et en hébergement, et inscrits dans un dispositif d’insertion de la PJJ ou de formation de droit commun (Éducation nationale, formation professionnelle, formations proposées par les missions locales…) et le nombre total de jeunes pris en charge par ces services et établissements.
 
-<!-- tableau id=p155-t400 pages=155 -->
-| INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
 <!-- tableau id=p155-t445 pages=155 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5201,10 +5195,7 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 <!-- p. 156 -->
 <!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
-<!-- tableau id=p156-t124 pages=156 -->
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p156-t160 pages=156 -->
 (du point de vue de l’usager)
@@ -5394,10 +5385,7 @@ Le sous-indicateur relatif à la mesure judiciaire d’investigation éducative 
 
 Le sous-indicateur a été précisé pour le PAP 2012 afin de mieux mesurer la réalisation des programmes d’audit. La mission de protection judiciaire de l'enfance en danger consiste en la mise en œuvre de mesures d'assistance éducative lorsque "la santé, la sécurité ou la moralité d'un mineur non émancipé sont en danger ou que les conditions de son éducation ou de son développement physique, affectif, intellectuel et social sont gravement compromises" (Article 375 du code civil). Cette mission a pour objectif général, de faire cesser le danger en apportant aide et conseil à la famille, et en suivant l’évolution du mineur (mesure d’assistance éducative en milieu ouvert) et/ou en prenant en charge physiquement le mineur (placement). En recentrant ces missions sur la prise en charge des mineurs dans le cadre pénal, la DPJJ ne met plus en œuvre directement les mesures d’assistance éducatives que sont l’AEMO et le placement. Ces mesures sont prioritairement exercées par les établissements et services du secteur associatif, habilités à cette fin par les préfets sur instruction de la DPJJ et par les conseils généraux. La loi du 5 mars 2007 réformant la protection de l’enfance a fait du président du conseil général la première autorité en charge de la protection de l’enfance, réservant l’intervention du juge des enfants aux situations les plus graves et les plus conflictuelles. La circulaire du 6 mai 2010 relative au rôle de l’institution judiciaire dans la mise en œuvre de la réforme de la protection de l’enfance est venue préciser les axes et modalités de contribution de la PJJ à la politique de protection de l’enfance : participation aux protocoles organisant le recueil et le traitement des informations préoccupantes par les cellules départementales (CRIP), participation aux travaux des observatoires départementaux de la protection de l’enfance et signature de conventions avec les conseils généraux pour la mise en œuvre d’audits conjoints des établissements et services. La PJJ, qui reste un acteur incontournable en matière de protection de l’enfance, doit notamment faire en sorte que les prises en charge soient de bonne qualité dans le secteur associatif. C’est pourquoi, le critère d'efficacité retenu, est la part des audits des établissements et services réalisés conjointement avec les Conseils généraux. Cet indicateur relatif à la part d’audits conjoints réalisés avec les Conseils généraux permet de mesurer le niveau de coordination et de collaboration avec cet acteur central de la protection de l’enfance.
 
-<!-- tableau id=p161-t576 pages=161 -->
-| INDICATEUR 4.1 : Part des audits des établissements et services réalisés conjointement avec les Conseils généraux |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part des audits des établissements et services réalisés conjointement avec les Conseils généraux
 
 <!-- tableau id=p161-t613 pages=161 -->
 (du point de vue du citoyen)
@@ -8033,9 +8021,9 @@ Ce taux est constitué du rapport entre le nombre pondéré des sites déployés
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p242-t650 pages=242 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p242-t650 pages=242 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8077,9 +8065,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p243-t720 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t720 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8098,14 +8086,11 @@ Mode de calcul : il s’agit d’un ratio entre les effectifs gérants en ETPT (
 
 Commentaires : L’indicateur d’efficience de la gestion des ressources humaines traduit les spécificités de la mission « Justice », notamment l’éclatement de la gestion des ressources humaines entre chacun des programmes et des niveaux de déconcentration de cette gestion très différents d’un programme à l’autre. La prévision est stable en 2012. Elle devrait évoluer à la baisse lors du déploiement de l’Opérateur national de paye au sein du ministère de la Justice à partir de 2015.
 
-<!-- tableau id=p244-t267 pages=244 -->
-| INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p244-t312 pages=244 -->
+(du point de vue du citoyen)
+
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

@@ -539,17 +539,13 @@ Afin de transmettre aux jeunes générations les valeurs républicaines et civiq
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF N° 1 Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé |
-| INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC
 
 <!-- tableau id=p025-t320 pages=25 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qualité de la prestation offerte par la DSN et par les armées | % | 88,5 | 89,8 | 86 | 87 | 87,3 | 87 |
@@ -1376,15 +1372,11 @@ La dernière phase des travaux de refonte du code des pensions militaires d’in
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t127 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR 1.1 mission Délai moyen de traitement d'un dossier de pension militaire d'invalidité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai moyen de traitement d'un dossier de pension militaire d'invalidité
+
+(du point de vue de l'usager)
 
 Unité 2014 Réalisation
 
@@ -1443,16 +1435,11 @@ L’objectif à terme de la DRH-MD reste de traiter l’ensemble des dossiers to
 
 ### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p051-t212 pages=51 -->
-Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p051-t292 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 17 584 | 18 065 | 18 500 | 18 300 | 18 509 | 18 200 |
@@ -1491,16 +1478,11 @@ L’objectif est de professionnaliser et d’industrialiser encore plus les opé
 
 ### Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
-<!-- tableau id=p052-t152 pages=52 -->
-Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p052-t232 pages=52 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de cartes et titres traités par agent | Nombre | 1 318 | 1 367 | 950 | 1 000 | 1 225 | 1 000 |
@@ -1531,16 +1513,11 @@ Par ailleurs des mesures de simplification ont été arrêtées pour faciliter l
 
 ### Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
-<!-- tableau id=p053-t164 pages=53 -->
-Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p053-t244 pages=53 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de la journée d'un pensionnaire de l'INI | € | 397 | 418 | 408 | 401 | 418 | 410 |
@@ -3502,17 +3479,13 @@ L’objectif prioritaire demeure de régler les dossiers avec un profond souci d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p103-t127 pages=103 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables |
-| INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p103-t332 pages=103 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français) après émission de la recommandation | Mois | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |

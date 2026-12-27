@@ -394,17 +394,13 @@ Le format des cérémonies a été adapté, donnant lieu à une nouvelle approch
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF 1 – Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé |
-| INDICATEUR    mission 1.1 – Taux de satisfaction du jeune au regard de la JDC |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de satisfaction du jeune au regard de la JDC
 
 <!-- tableau id=p016-t286 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intérêt de la JDC du point de vue du jeune | % | 88,2 | 84 | 84 | 84 | 87,47 | 84 |
@@ -433,10 +429,10 @@ Source des données : les données sont issues des réponses des jeunes França
 
 Explications sur la construction de l’indicateur  : en fin de JDC, il est demandé aux jeunes de réagir à l’affirmation : « La JDC m’a donné une meilleure image de la défense et des armées » : les réponses « d’accord » ou « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût moyen par participant
 
 <!-- tableau id=p016-t648 pages=16 -->
-1.2 – Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +497,10 @@ Ainsi, la baisse de 20 % du nombre de jeunes reçus en JDC par rapport à la ci
 
 ### 2 – Favoriser l'insertion professionnelle des jeunes éloignés de l'emploi
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p018-t338 pages=18 -->
-2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,17 +1334,13 @@ L’Institution nationale des invalides (INI) a poursuivi en 2020 le vaste progr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t128 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF 1 – Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR    mission 1.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p042-t274 pages=42 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement du flux de dossiers de pension militaire d'invalidité | jours | 220 | 228 | 220 | 230 | 263 | 220 |
@@ -1387,10 +1379,10 @@ Cependant, le déploiement du portail PMI s’est poursuivi en 2020, contribuant
 
 ### 2 – Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p043-t209 pages=43 -->
-2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1430,10 +1422,10 @@ Les résultats enregistrés sont donc à mettre en perspective avec le contexte 
 
 ### 3 – Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p044-t209 pages=44 -->
-3.1 – Nombre moyen de dossiers de cartes et titres traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,10 +1442,10 @@ Mode de calcul :
 
 Sources des données : services départementaux, d’outre-mer et d’Afrique du Nord de l'ONAC-VG
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p044-t466 pages=44 -->
-3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1490,10 @@ La crise sanitaire a influé sur le délai de traitement des titres et cartes d�
 
 ### 4 – Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
-### INDICATEUR
+### INDICATEUR 4.1 – Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p045-t482 pages=45 -->
-4.1 – Coût de la journée d'un pensionnaire de l'INI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3938,17 +3930,13 @@ L’objectif prioritaire demeure de régler les dossiers avec un profond souci d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t128 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables |
-| INDICATEUR 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p101-t302 pages=101 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français) après émission de la recommandation | mois | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |

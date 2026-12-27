@@ -500,14 +500,11 @@ Le secteur de l’insertion par l’activité économique crée directement  de 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser le développement de secteurs à forts potentiels d’emplois (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser le développement de secteurs à forts potentiels d’emplois (du point de vue du citoyen) |
-| L’indicateur fournit une mesure de la situation de l’emploi dans le secteur de la restauration relativement à l’ensemble des secteurs marchands. INDICATEUR 1.1 : Croissance de l’emploi dans le secteur HCR comparé à l’ensemble des secteurs |
-<!-- /tableau -->
+L’indicateur fournit une mesure de la situation de l’emploi dans le secteur de la restauration relativement à l’ensemble des secteurs marchands.
+
+### INDICATEUR 1.1 : Croissance de l’emploi dans le secteur HCR comparé à l’ensemble des secteurs
 
 <!-- tableau id=p029-t294 pages=29 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -1427,14 +1424,11 @@ Pour les jeunes confrontés à l’addition d’obstacles multiples (familiaux, 
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p063-t127 pages=63 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la coordination des acteurs locaux (du point de vue du citoyen) |
-| Le service public de l’emploi, ainsi que les organismes qui y participent ou peuvent y concourir constituent un élément fondamental de la lutte contre le chômage. Leur action concertée et l’amélioration des services rendus aux demandeurs d’emploi qui en découlera constituent une priorité de la politique gouvernementale. A ce titre, les mesures de rapprochement prises par l’ANPE et l’Unédic en matière de politique immobilière  et / ou dans le cadre des maisons de l’emploi, constituent  un axe majeur d’amélioration de la performance du service public de l’emploi. INDICATEUR 1.1 : Proportion de guichets uniques ANPE/ASSEDIC et localisations ANPE / ASSEDIC inférieures à 200 m |
-<!-- /tableau -->
+Le service public de l’emploi, ainsi que les organismes qui y participent ou peuvent y concourir constituent un élément fondamental de la lutte contre le chômage. Leur action concertée et l’amélioration des services rendus aux demandeurs d’emploi qui en découlera constituent une priorité de la politique gouvernementale. A ce titre, les mesures de rapprochement prises par l’ANPE et l’Unédic en matière de politique immobilière  et / ou dans le cadre des maisons de l’emploi, constituent  un axe majeur d’amélioration de la performance du service public de l’emploi.
+
+### INDICATEUR 1.1 : Proportion de guichets uniques ANPE/ASSEDIC et localisations ANPE / ASSEDIC inférieures à 200 m
 
 <!-- tableau id=p063-t335 pages=63 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
@@ -3096,14 +3090,11 @@ La reconnaissance des compétences acquises, quelles que soient les modalités d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p116-t127 pages=116 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n°1 : Assurer l’effectivité du contrôle de la formation professionnelle (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Assurer l’effectivité du contrôle de la formation professionnelle (du point de vue du citoyen et du contribuable) |
-| La masse financière contrôlable s’élève à environ 20 milliards d'euros annuellement. Le contrôle est réalisé par des inspecteurs et contrôleurs du travail assermentés. La crédibilité du contrôle des fonds de la formation professionnelle nécessite de pouvoir réaliser le contrôle d’une part significative des fonds à contrôler. INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle |
-<!-- /tableau -->
+La masse financière contrôlable s’élève à environ 20 milliards d'euros annuellement. Le contrôle est réalisé par des inspecteurs et contrôleurs du travail assermentés. La crédibilité du contrôle des fonds de la formation professionnelle nécessite de pouvoir réaliser le contrôle d’une part significative des fonds à contrôler.
+
+### INDICATEUR 1.1 : Proportion des entités contrôlées par rapport à l’ensemble du champ de contrôle
 
 <!-- tableau id=p116-t311 pages=116 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
@@ -3337,10 +3328,7 @@ Le ministère agit à un double titre : comme autorité certificatrice et comme 
 
 Au niveau ministériel, un plan d’action de l’ensemble des ministères concernés (14 ministères dont 7 certificateurs) est en cours d’élaboration afin d’améliorer l’information sur le droit individuel à la VAE et d’organiser au niveau régional des plans concertés de développement de la VAE associant l’ensemble des acteurs concernés (partenaires sociaux, Conseils régionaux). Il est prévu pour le PLF 2008 de proposer des indicateurs de performance, en particulier relatifs à la simplification des procédures. Les indicateurs de performance retenus mesurent à la fois l’attractivité de la certification, son adaptation aux besoins du marché du travail, l’efficacité de l’organisation de l’offre de VAE.
 
-<!-- tableau id=p123-t249 pages=123 -->
-| INDICATEUR 7.1 : Taux de réussite à l’examen à l’issue d’une formation de l’AFPA et des centres agréés (uniquement pour le titre professionnel) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.1 : Taux de réussite à l’examen à l’issue d’une formation de l’AFPA et des centres agréés (uniquement pour le titre professionnel)
 
 <!-- tableau id=p123-t291 pages=123 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

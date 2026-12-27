@@ -5112,9 +5112,9 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 
 #### 2.1 – Efficience de la fonction immobilière
 
+<!-- tableau id=p161-t697 pages=161-162 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p161-t697 pages=161-162 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -5180,9 +5180,9 @@ L’augmentation du taux d’écart budgétaire s’explique quant à lui par l�
 
 #### 2.2 – Efficience de la fonction achat
 
+<!-- tableau id=p163-t281 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t281 pages=163 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -5244,9 +5244,9 @@ L’hypothèse retenue pour les exercices 2026 à 2028 est le maintien d’un ta
 
 #### 2.3 – Efficience de la fonction informatique
 
+<!-- tableau id=p164-t360 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t360 pages=164 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

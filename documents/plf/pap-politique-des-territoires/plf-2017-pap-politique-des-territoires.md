@@ -2807,16 +2807,11 @@ La maquette de performance du P147 ne fait pas l’objet d’évolutions par rap
 
 ### Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 
-<!-- tableau id=p095-t249 pages=95 -->
-Renforcer la mixité fonctionnelle des territoires urbains prioritaires
-
-|  |
-| --- |
-| INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p095-t342 pages=95 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 50,2 | 56 | 61 | 61 | 66 | 66 |
@@ -2848,16 +2843,11 @@ En outre, le pourcentage d’évolution de ces densités est plus élevé dans l
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-<!-- tableau id=p096-t228 pages=96 -->
-Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
-
-|  |
-| --- |
-| INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p096-t322 pages=96 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite au brevet des collèges des élèves scolarisés en collège REP+ dans un QPV (a) | % | 73,4 | 73,2 | 78 | 76 | 81 | 81 |
@@ -2888,16 +2878,11 @@ Néanmoins, depuis la fin 2015, le déploiement des programmes de réussite édu
 
 ### Lutter contre les concentrations de pauvreté
 
-<!-- tableau id=p097-t240 pages=97 -->
-Lutter contre les concentrations de pauvreté
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations
 
 <!-- tableau id=p097-t334 pages=97 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations | % | 47,4 | 47,5 | 48 | 48 | 50 | 50 |
@@ -2924,16 +2909,11 @@ Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et ce
 
 ### Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
 
-<!-- tableau id=p098-t192 pages=98 -->
-Améliorer la qualité de l'habitat pour les habitants des quartiers concernés par le PNRU
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p098-t284 pages=98 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des démolitions par des reconstructions en flux cumulé en zone A | % | 113 | 121 | 121 | 121 | 121 | 121 |

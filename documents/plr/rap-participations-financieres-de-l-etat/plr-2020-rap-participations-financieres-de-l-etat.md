@@ -593,17 +593,13 @@ A ce titre les opérations les plus significatives intervenues en 2020 sont les 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Veiller à l'augmentation de la valeur des participations financières de l'État
 
-|  |
-| --- |
-| OBJECTIF 1 – Veiller à l'augmentation de la valeur des participations financières de l'État |
-| INDICATEUR 1.1 – Rentabilité opérationnelle des capitaux employés (ROCE) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p023-t274 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio résultat opérationnel / capitaux employés (Exercice comptable) | % | 4,6 | 4,7 | Non déterminé | Non déterminé | Non déterminé | Non déterminé |
@@ -619,10 +615,10 @@ Pour rappel : à compter de l’exercice 2016, la Rentabilité Opérationnelle 
 
 Par ailleurs, l'APE ayant mis à jour son système de combinaison en 2018 pour les comptes consolidés 2017, une modification de méthodologie a été effectuée concernant le calcul de la dette nette. La dette nette prend en compte, à compter de l’exercice 2017, les actifs liquides d’EDF en diminution de la dette soit, au titre de l’exercice 2017, 18,9 Mds€ (22,2 Mds€ au titre de l’exercice 2016).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Suivi et maîtrise de l'endettement
 
 <!-- tableau id=p023-t548 pages=23 -->
-1.2 – Suivi et maîtrise de l'endettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,10 +636,10 @@ Mode de calcul  : les données contribuant à la formation de l’endettement n
 <!-- p. 24 -->
 <!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
 <!-- tableau id=p024-t158 pages=24 -->
-1.3 – Taux de rendement de l'actionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,10 +713,10 @@ Dans ce contexte exceptionnel, les reports et les annulations de dividendes ont 
 
 ### 2 – Assurer le succès des opérations de cessions des participations financières
 
-### INDICATEUR
+### INDICATEUR 2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p026-t214 pages=26 -->
-2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,10 +767,10 @@ De par leur nature (titres non cotés), ces opérations de cessions ne sont pas 
 <!-- p. 27 -->
 <!-- entete-page: PLR 2020 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 27 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
 <!-- tableau id=p027-t163 pages=27 -->
-2.2 – Taux des commissions versées par l'État à ses conseils (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1432,17 +1428,13 @@ En 2020, compte tenu du contexte économique lié à la crise sanitaire ayant fo
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p045-t128 pages=45 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer au désendettement de l'État et d'administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer au désendettement de l'État et d'administrations publiques (APU) |
-| INDICATEUR 1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p045-t274 pages=45 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette des administrations publiques (État et hors État) | M€ | -100 | 0 | -2000* | 0 | Sans objet | Non déterminé |
@@ -1458,10 +1450,10 @@ La dette est établie en données nettes, afin d’éliminer l’impact du déca
 
 * sous réserve des conditions de marché
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- tableau id=p045-t519 pages=45 -->
-1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

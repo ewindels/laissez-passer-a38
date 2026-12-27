@@ -990,9 +990,9 @@ ACTION n° 08 : Support à l’accès au droit et à la justice
 
 #### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p036-t265 pages=36 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p036-t265 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1467,9 +1467,9 @@ La réalisation de cet objectif est évaluée grâce à l’évolution de l’in
 
 #### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p045-t315 pages=45 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p045-t315 pages=45 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4544,9 +4544,9 @@ Il s’agit d’un nouvel indicateur introduit au PLF 2011. Mode de calcul : le 
 
 #### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p134-t224 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t224 pages=134 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -6604,10 +6604,7 @@ Il convient de noter que la globalité de l’intervention éducative en détent
 <!-- p. 190 -->
 <!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
-<!-- tableau id=p190-t124 pages=190 -->
-| INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux d’inscription des mineurs pris en charge dans un dispositif d’insertion ou de formation
 
 <!-- tableau id=p190-t160 pages=190 -->
 (du point de vue de l’usager)
@@ -6631,9 +6628,9 @@ Mode de calcul : Nombre de mineurs (hors investigation, TIG et réparation) déc
 
 #### INDICATEUR 1.4 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p190-t500 pages=190 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p190-t500 pages=190 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

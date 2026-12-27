@@ -324,16 +324,11 @@ Pour 2017, l’État retient une stabilité du trafic grâce à notamment une po
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p017-t459 pages=17 -->
-Améliorer la qualité et la régularité des services nationaux de transport conventionnés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p017-t540 pages=17 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 89,5 | 89,4 | En attente arbitrages | 88,5 | 88 | 90 |

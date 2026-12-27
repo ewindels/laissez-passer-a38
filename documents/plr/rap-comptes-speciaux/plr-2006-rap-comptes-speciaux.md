@@ -771,14 +771,9 @@ ACTION n° 04 : Fonction support
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
 <!-- tableau id=p033-t274 pages=33 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -875,11 +870,7 @@ INDICATEUR 2.2 : Nombre de sélections et de prix obtenus dans les principaux fe
 
 Source des données : CNC : Direction du cinéma, Service des aides sélectives à la production et à la distribution / Direction des affaires européennes et internationales. Commentaire technique : les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto et San Sebastian.
 
-<!-- tableau id=p035-t584 pages=35 -->
-| INDICATEUR 2.3 : Part des séances de projection de films recommandés "art et essai" dans les salles |
-| --- |
-| classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement |
-<!-- /tableau -->
+## INDICATEUR 2.3 : Part des séances de projection de films recommandés "art et essai" dans les salles classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement
 
 <!-- tableau id=p035-t638 pages=35 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -926,12 +917,7 @@ Dans un contexte globalement favorable, les aides et le soutien à la création 
 
 ## OBJECTIF n° 3 : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire (du point de vue du citoyen et du contribuable)
 
-<!-- tableau id=p037-t199 pages=37 -->
-OBJECTIF n° 3 : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire (du point de vue du citoyen et du contribuable)
-
-| INDICATEUR 3.1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
 
 <!-- tableau id=p037-t241 pages=37 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -957,11 +943,7 @@ INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur 
 
 Source des données : CNC : Direction du cinéma / Service de l’exploitation. Commentaires techniques : l’effet de levier est calculé en rapportant le montant des aides sélectives dans les zones rurales et les unités urbaines de moins de 30 000 habitants au montant total des travaux réalisés par les salles dans cette même zone géographique. Le nombre de projets financés est indiqué à titre indicatif.
 
-<!-- tableau id=p037-t637 pages=37 -->
-| INDICATEUR 3.3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de |
-| --- |
-| l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen |
-<!-- /tableau -->
+## INDICATEUR 3.3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
 
 <!-- tableau id=p037-t691 pages=37 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1002,12 +984,7 @@ Enfin, concernant l’évaluation de l’action entreprise par l’Agence de dé
 
 ## OBJECTIF n° 4 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales (du point de vue du citoyen et du contribuable)
 
-<!-- tableau id=p039-t190 pages=39 -->
-OBJECTIF n° 4 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales (du point de vue du citoyen et du contribuable)
-
-| INDICATEUR 4.1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 4.1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
 
 <!-- tableau id=p039-t232 pages=39 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -1730,14 +1707,9 @@ ACTION n° 04 : Fonction support
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p061-t127 pages=61 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés
 
 <!-- tableau id=p061-t262 pages=61 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2854,14 +2826,9 @@ ACTION n° 02 : Aide au financement du permis de conduire des jeunes
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Évolution des vitesses moyennes |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p099-t274 pages=99 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4020,14 +3987,9 @@ ACTION n° 02 : Fonction support
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
 
 <!-- tableau id=p136-t286 pages=136 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -4747,14 +4709,9 @@ ACTION n° 02 : Dépenses immobilières
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p163-t127 pages=163 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Identifier et remédier aux cas de sous-optimisation du patrimoine immobilier de l’État (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines
 
 <!-- tableau id=p163-t286 pages=163 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -6442,14 +6399,9 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p226-t127 pages=226 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
 <!-- tableau id=p226-t274 pages=226 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -7095,14 +7047,9 @@ ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établisseme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p248-t127 pages=248 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Optimiser la prévision de dépenses et recettes des pensions (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser la prévision de dépenses et recettes des pensions (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
 
 <!-- tableau id=p248-t274 pages=248 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -8783,14 +8730,9 @@ ACTION n° 02 : Avances du Trésor à d’autres services de l’État ou organi
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p310-t127 pages=310 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le respect des conditions de financement et de durée des avances du Trésor (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p310-t274 pages=310 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -9379,14 +9321,9 @@ ACTION n° 05 : Institut national de l’audiovisuel
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p332-t127 pages=332 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation diversifiée (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30 |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30
 
 <!-- tableau id=p332-t286 pages=332 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
@@ -11451,14 +11388,11 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p392-t127 pages=392 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Mettre les avances à disposition des collectivités locales à une date certaine (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Mettre les avances à disposition des collectivités locales à une date certaine (du point de vue de l’usager) |
-| Objectif rattaché à l’action n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes. INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes.
+
+## INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
 
 <!-- tableau id=p392-t293 pages=392 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -12052,14 +11986,11 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p412-t127 pages=412 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Permettre la réalisation de projets de développement durable dans les pays émergents, faisant appel au savoir-faire français (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure. INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation) |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure.
+
+## INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- tableau id=p412-t305 pages=412 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -12413,14 +12344,9 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p424-t127 pages=424 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p424-t286 pages=424 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -13212,14 +13138,9 @@ ACTION n° 05 : Prêts pour le développement économique et social
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p453-t127 pages=453 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- tableau id=p453-t286 pages=453 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |

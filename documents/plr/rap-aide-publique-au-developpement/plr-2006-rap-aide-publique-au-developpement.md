@@ -472,14 +472,9 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France.
 
 <!-- tableau id=p022-t286 pages=22 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -2113,12 +2108,7 @@ ACTION n° 06 : Aide aux populations touchées par les crises
 
 ## OBJECTIF n° 1 : Contribuer à l’atteinte des Objectifs du Millénaire adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable (du point de vue du citoyen et du contribuable)
 
-<!-- tableau id=p066-t256 pages=66 -->
-OBJECTIF n° 1 : Contribuer à l’atteinte des Objectifs du Millénaire adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable (du point de vue du citoyen et du contribuable)
-
-| INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
 <!-- tableau id=p066-t298 pages=66 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -2357,10 +2347,7 @@ La politique mise en place depuis 2001 pour renforcer l’attractivité de la Fr
 
 Les mesures adoptées plus récemment, l’adoption de la charte de qualité pour l’accueil des boursiers du gouvernement français, l’allègement des mesures administratives liées à l’entrée au séjour et  à l’emploi des étudiants étrangers en France, introduit par la loi du 24 juillet 2006 et enfin le lancement de CampusFrance, agence pour la mobilité internationale universitaire et scientifique, ne devraient produire leurs effets qu’à partir de 2008. La réalisation 2006 (indicateur 3-6) traduit la qualité scientifique des programmes de recherche concernés. Au regard du réalisé 2006, il convient de revoir à la hausse la valeur cible. OBJECTIF n° 4 : Faire valoir les thèses françaises en matière de développement durable et de biens publics mondiaux au sein des organisations et des conférences internationales (du point de vue du contribuable)
 
-<!-- tableau id=p072-t392 pages=72 -->
-| INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
 
 <!-- tableau id=p072-t434 pages=72 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |

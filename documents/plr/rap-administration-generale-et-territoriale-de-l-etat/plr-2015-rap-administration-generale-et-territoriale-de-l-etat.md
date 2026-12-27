@@ -655,17 +655,13 @@ En matière de coordination interministérielle (délai d’instruction des doss
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la prévention dans le domaine de la sécurité nationale
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la prévention dans le domaine de la sécurité nationale |
-| INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p025-t320 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'élaboration des plans communaux de sauvegarde dans les communes soumises à obligation légale | % | 60 | 64,7 | 65 | 66 | 71,8 | 70 |
@@ -756,16 +752,11 @@ S’agissant du taux de préfectures ayant activé leur centre opérationnel dé
 
 ### Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
 
-<!-- tableau id=p027-t282 pages=27 -->
-Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les préfectures
 
 <!-- tableau id=p027-t363 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les préfectures | ‰ | 0,37 | 0,50 | 0,50 | 0,50 | 0,48 | 0,50 |
@@ -821,16 +812,11 @@ S’agissant du pourcentage de permis de conduire délivrés dans un délai de 2
 
 ### Moderniser et rationaliser le contrôle de légalité
 
-<!-- tableau id=p028-t443 pages=28 -->
-Moderniser et rationaliser le contrôle de légalité
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de contrôle des actes prioritaires reçus en préfecture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de contrôle des actes prioritaires reçus en préfecture
 
 <!-- tableau id=p028-t524 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrôle des actes prioritaires reçus en préfecture | % | 93 | 89,6 | 97 | 100 | 89,6 | 100 |
@@ -890,16 +876,11 @@ Le résultat obtenu en 2015 pour cet indicateur (46 %) est supérieur à l’obj
 
 ### Améliorer la coordination des actions interministérielles
 
-<!-- tableau id=p030-t152 pages=30 -->
-Améliorer la coordination des actions interministérielles
-
-|  |
-| --- |
-| INDICATEUR 4.1 Délai d'instruction des dossiers ICPE et loi sur l'eau |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Délai d'instruction des dossiers ICPE et loi sur l'eau
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai d'instruction des dossiers ICPE et loi sur l'eau | Jours | 313 | 285 | 315 | 320 | 273 | 250 |
@@ -927,16 +908,11 @@ Cet indicateur peu représentatif de la mission « administration générale et 
 
 ### Développer les actions de modernisation et de qualité
 
-<!-- tableau id=p030-t624 pages=30 -->
-Développer les actions de modernisation et de qualité
-
-|  |
-| --- |
-| INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- tableau id=p030-t705 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 | % | SO | SO | 100 | 100 | 95 | 100 |
@@ -2545,17 +2521,13 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p068-t127 pages=68 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF N° 1 Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p068-t308 pages=68 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 - Municipales 2014 | €/électeur inscrit | - | 3,10 |  |  |  |  |
@@ -2651,16 +2623,11 @@ La hausse de cet indicateur, par comparaison aux dernières élections régional
 
 ### Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
 
-<!-- tableau id=p070-t552 pages=70 -->
-Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délai de traitement des comptes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délai de traitement des comptes
 
 <!-- tableau id=p070-t633 pages=70 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai séparant la date limite de remise des comptes (30 juin) et la date de transmission des documents à la direction des journaux officiels pour publication | Mois | 5 | 5 | 5 | 5 | 5 | 5 |
@@ -3710,17 +3677,13 @@ Au-delà de cette opération majeure, le ministère poursuit sa politique de rat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la fonction juridique du ministère |
-| INDICATEUR 1.1 Contentieux étrangers : taux de dossiers gagnés (sur nombre de dossiers présentés) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contentieux étrangers : taux de dossiers gagnés (sur nombre de dossiers présentés)
 
 <!-- tableau id=p098-t308 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contentieux étrangers : taux de dossiers gagnés (sur nombre de dossiers présentés) | % | 75 | 79 | 77 | 81 | 81 | 79 |
@@ -3747,16 +3710,11 @@ Les données permettant d’établir cet indicateur sont issues de recensements 
 
 ### Rendre la gestion efficiente
 
-<!-- tableau id=p099-t152 pages=99 -->
-Rendre la gestion efficiente
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p099-t232 pages=99 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 76 | 77,50 | 80 | 80 | 77,8 | 80 |

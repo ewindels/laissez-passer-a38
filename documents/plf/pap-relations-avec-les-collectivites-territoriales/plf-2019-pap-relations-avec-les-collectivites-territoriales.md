@@ -1358,10 +1358,10 @@ Le travail de répartition des dotations est l’une des missions fondamentales 
 
 - les dates de communication des dotations sur Internet.
 
-### INDICATEUR 1.1
+### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p049-t414 pages=49 -->
-Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,10 +1380,10 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 La prévision pour 2019 reste stable et correspond à la cible fixée pour 2020 ; des écarts de résultats peuvent néanmoins être enregistrés d’une année sur l’autre.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p049-t705 pages=49 -->
-Dates de communication des dotations (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1414,11 +1414,11 @@ Cette péréquation peut être verticale (de l’échelon national vers l’éch
 
 - les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
 
-### INDICATEUR 2.1
-
-Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p050-t564 pages=50 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
@@ -1448,11 +1448,11 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 La prévision 2019 est en légère hausse par rapport à la prévision 2018, du fait des mesures prévues en PLF 2019.
 
-### INDICATEUR 2.2
-
-Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+### INDICATEUR 2.2 Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p051-t333 pages=51 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 prévision | 2020 cible |

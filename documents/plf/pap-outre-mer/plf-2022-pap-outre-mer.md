@@ -394,10 +394,10 @@ Cet objectif d’efficacité socio-économique, rattaché à l’action n°01 «
 
 L’indicateur compare la performance du dispositif ultramarin par rapport aux entreprises hexagonales analogues.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p018-t431 pages=18 -->
-1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -451,10 +451,10 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 
 L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où ce dispositif est présent. Il est composé de trois sous-indicateurs.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p019-t638 pages=19 -->
-2.1 – Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +510,10 @@ Malgré les incertitudes qui pèsent encore sur les économies ultramarines, il 
 
 Enfin, le sous-indicateur 2.1.2 « Taux d'insertion des volontaires féminines du SMA » permet de mieux mesurer l'impact du SMA dans le cadre de la politique de promotion de l'égalité hommes-femmes. Le SMA s'est fixé, comme objectif global de féminisation des effectifs des volontaires, une cible de 30 %. Cette cible a été atteinte en 2020.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p020-t689 pages=20 -->
-2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,10 +2009,10 @@ La politique conduite par le ministère des outre-mer au travers de l’action n
 
 L’indicateur relatif à la « fluidité du parc de logements sociaux », mesure à la fois la demande et la tension sur le parc social ultramarin ainsi que l’efficacité des réponses apportées. Il est identique à l’indicateur 1.1 du programme 135 « Urbanisme, territoires et amélioration de l’habitat », utilisé pour suivre l’action de l’État dans l’Hexagone. Une comparaison des situations est ainsi rendue possible.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p067-t418 pages=67 -->
-1.1 – Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2069,10 +2069,10 @@ A ce titre, l'indicateur comprend deux sous-indicateurs, portant respectivement 
 
 L’aménagement et le développement durable des territoires soutenu par ses actions sont des priorités qui permettent au ministère des outre-mer de contribuer directement au financement des infrastructures et équipements publics collectifs dans les collectivités d’outre-mer.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de réalisation des projets d'investissement du programme 123
 
 <!-- tableau id=p068-t546 pages=68 -->
-2.1 – Taux de réalisation des projets d'investissement du programme 123 (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

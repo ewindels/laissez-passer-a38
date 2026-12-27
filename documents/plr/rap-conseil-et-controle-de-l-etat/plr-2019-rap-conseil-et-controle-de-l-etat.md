@@ -558,17 +558,13 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF 1 Réduire les délais de jugement |
-| INDICATEUR 1.1     mission Délai moyen constaté de jugement des affaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p022-t272 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | au Conseil d'État | année | 7 mois et 12 jours | 7 mois et 27 jours | 9 mois | 8 mois 16 jours | 7 mois et 20 jours | 9 mois |
@@ -586,11 +582,11 @@ Pour la Cour nationale du droit d’asile, les données statistiques sont établ
 
 Mode de calcul: somme des délais de jugement des dossiers de l’année (y compris référés, procédures d’urgence, ordonnances et affaires dont le jugement est enserré dans des délais particulaires) en données nettes des séries / Nombre d’affaires de ce type réglées durant l’année en données nettes des séries.
 
-### INDICATEUR 1.2
-
-Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile (du point de vue de l'usager)
+### INDICATEUR 1.2 Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile
 
 <!-- tableau id=p022-t619 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'État | % | 2,3 | 2,6 | 2,5 | 2,3 | 1,7 | < 3 |
@@ -655,10 +651,10 @@ Les nouvelles créations d’emplois prévues en 2020 (59 emplois dont 32 rappor
 
 ### Maintenir la qualité des décisions juridictionnelles
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux d'annulation des décisions juridictionnelles
 
 <!-- tableau id=p024-t306 pages=24 -->
-Taux d'annulation des décisions juridictionnelles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -705,11 +701,11 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 
 ### Améliorer l'efficience des juridictions
 
-### INDICATEUR 3.1
-
-Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile (du point de vue du contribuable)
+### INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile
 
 <!-- tableau id=p025-t422 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'État | Nb | 85 | 85 | 85 | 85 | 86 | 85 |
@@ -741,10 +737,10 @@ Les données nettes désignent l’ensemble des requêtes enregistrées et trait
 <!-- p. 26 -->
 <!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Nombre d'affaires réglées par agent de greffe
 
 <!-- tableau id=p026-t158 pages=26 -->
-Nombre d'affaires réglées par agent de greffe (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,10 +799,10 @@ Pour les agents de greffe, l’indicateur est calculé en tenant compte des agen
 
 ### Assurer l'efficacité du travail consultatif
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- tableau id=p027-t374 pages=27 -->
-Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1996,17 +1992,13 @@ En ce qui concerne la performance, on doit noter que les résultats 2019 sont po
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t128 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR 1.1     mission Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Production intellectuelle du CESE
 
 <!-- tableau id=p058-t289 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | Nb | 27 | 31 | 25 | 29 | 28 | 25 |
@@ -2019,10 +2011,10 @@ Le premier indicateur concerne les avis votés par l’assemblée quel que soit 
 
 Source des données : CESE
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Activités partenariales
 
 <!-- tableau id=p058-t491 pages=58 -->
-Activités partenariales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2034,10 +2026,10 @@ Commentaires techniques
 
 Source des données: CESE (pour le nombre d'événements sur la base de son propre suivi et pour le nombre de visiteurs effectifs sur la base des estimations fournies par les organisateurs des différents événements).
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux
 
 <!-- tableau id=p058-t697 pages=58 -->
-Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,10 +2062,10 @@ Année après année, le site internet du CESE poursuit sa progression en termes
 
 ### Assurer le bon fonctionnement de l'institution
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Assiduité aux réunions
 
 <!-- tableau id=p059-t587 pages=59 -->
-Assiduité aux réunions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2090,10 +2082,10 @@ Source des données   : CESE
 <!-- p. 60 -->
 <!-- entete-page: 60 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Fonctionnement
 
 <!-- tableau id=p060-t158 pages=60 -->
-Fonctionnement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2107,10 +2099,10 @@ Les dépenses de fonctionnement stricto sensu correspondent aux crédits du titr
 
 Sources des données  : CESE
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- tableau id=p060-t372 pages=60 -->
-Gestion environnementale de l'institution (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2972,17 +2964,13 @@ Ces résultats démontrent l’engagement des juridictions financières sur des 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p081-t128 pages=81 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Garantir la qualité des comptes publics
 
-|  |
-| --- |
-| OBJECTIF 1 Garantir la qualité des comptes publics |
-| INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p081-t272 pages=81 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 13,5 | 33 | 15-25 | 15-25 | 16 | 15-25 |
@@ -2999,10 +2987,10 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 
 - au dénominateur, le montant total des produits de fonctionnement figurant dans l’ensemble des comptes soumis au contrôle. Pour des raisons de disponibilité des données, le taux d’une année est calculé sur la base de données de l’avant-dernier exercice (n-2).
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
 <!-- tableau id=p081-t498 pages=81 -->
-Effets sur les comptes des travaux de certification (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3067,10 +3055,10 @@ Mode de calcul :  Le taux est constitué par le rapport entre :
 
 Depuis 2017, le calcul de l’indicateur intègre au champ du suivi des recommandations les recommandations des chambres régionales et territoriales des comptes. En effet, le nouvel article L. 243-9 du code des juridictions financières issu de la loi n° 2015-991 du 7 août 2015 (loi NOTRe) a instauré le suivi des recommandations formulées par les chambres régionales et territoriales des comptes auprès des ordonnateurs visés par la loi. Il impose en effet aux ordonnateurs des collectivités territoriales et des établissements publics de coopération intercommunale à fiscalité propre, dont la gestion a été examinée par les chambres régionales des comptes, de présenter devant leur assemblée délibérante un rapport sur les actions qu’ils ont entreprises à la suite des observations de la chambre régionale des comptes, dans un délai d’un an à compter de la présentation du rapport d’observations définitives devant cette même assemblée.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Délais des travaux d'examen de la gestion
 
 <!-- tableau id=p083-t341 pages=83 -->
-Délais des travaux d'examen de la gestion (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3111,10 +3099,10 @@ S’agissant des chambres régionales et territoriales des comptes, le délai de
 
 ### Assister les pouvoirs publics
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p084-t448 pages=84 -->
-Réalisation des travaux demandés par les pouvoirs publics dans les délais (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3127,10 +3115,10 @@ Source des données  : Cour des comptes (Service du Rapport Public et des Progr
 
 Mode de calcul  : Dans le cas des « rapports obligatoires » prévus par la LOLF et la LOLFSS, le délai pris comme référence est celui résultant de ces textes. Dans le cas des travaux réalisés en application de l’article L. 132-7 du code des juridictions financières, ce délai est celui convenu entre la Cour et le Premier ministre. Dans celui des travaux réalisés au titre des articles LO. 132-3-1, L. 132-5 et L. 132-6 du code des juridictions financières, il s’agit de celui convenu entre la Cour et le Parlement.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Nombre d'auditions au Parlement
 
 <!-- tableau id=p084-t652 pages=84 -->
-Nombre d'auditions au Parlement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3160,10 +3148,10 @@ Par rapport à 2017, les réalisations 2018 et 2019 présentent un accroissement
 
 ### Informer les citoyens
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Nombre de retombées presse
 
 <!-- tableau id=p085-t429 pages=85 -->
-Nombre de retombées presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,10 +3165,10 @@ Source des données  : Revue de presse des juridictions financières, Cour des 
 
 Mode de calcul : Pour la Cour, est recensé le nombre annuel total des retombées presse, toutes citations de la Cour et de son Premier président, sans limitation de délai post-publication. Pour les chambres régionales et territoriales, est recensé le nombre annuel total des retombées presse, toutes citations des juridictions concernées. Avant 2019 le recensement des retombées presse pour les Chambres régionales et territoriales des comptes était effectué directement par les juridictions financières. Il s'agit depuis 2019 d'une comptabilisation nationale effectuée par un prestataire, avec une vision beaucoup plus exhaustive que ne pouvaient le faire les juridictions financières.
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Fréquentation du site Internet des juridictions financières
 
 <!-- tableau id=p085-t658 pages=85 -->
-Fréquentation du site Internet des juridictions financières (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3214,10 +3202,10 @@ Pour mémoire, le site internet a été profondément rénové en juin 2017. La 
 
 ### Sanctionner les irrégularités et la mauvaise gestion
 
-### INDICATEUR 5.1
+### INDICATEUR 5.1 Délais de jugement
 
 <!-- tableau id=p086-t625 pages=86 -->
-Délais de jugement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4588,17 +4576,13 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t128 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer à la qualité de l'élaboration des projets de textes financiers
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer à la qualité de l'élaboration des projets de textes financiers |
-| INDICATEUR 1.1 Avis rendus dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- tableau id=p119-t277 pages=119 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avis rendus dans les délais | % | 100 | 100 | 100 | 100 | 100 | 100 |

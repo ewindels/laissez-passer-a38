@@ -5950,9 +5950,9 @@ Il est piloté par la direction des ressources humaines du secrétariat généra
 
 #### 1.1 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p190-t417 pages=190 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p190-t417 pages=190 -->
 * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -6006,9 +6006,9 @@ Il permet la déclinaison ministérielle de l’indicateur « gains relatifs aux
 
 #### 2.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p192-t240 pages=192 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p192-t240 pages=192 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

@@ -800,17 +800,13 @@ ACTION n° 06 : Diplomatie de défense
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune |
-| INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective
 
 <!-- tableau id=p026-t274 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne en matière de prospective | % | 9,54 | 10,5 (13,3) | 16 | 16 | 10,1 | 18 |
@@ -4220,17 +4216,13 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer les moyens de prévention, notamment en matière de renseignement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les moyens de prévention, notamment en matière de renseignement |
-| INDICATEUR 1.1 : Taux de satisfaction des besoins exprimés en matière de renseignement d’intérêt militaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de satisfaction des besoins exprimés en matière de renseignement d’intérêt militaire
 
 <!-- tableau id=p108-t274 pages=108 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réactivité | % | 69 | 78 | 85 | 85 | 87 | 85 |
@@ -4258,10 +4250,7 @@ L’objectif est partiellement atteint :
 
 La mission de dissuasion nucléaire est défensive et a pour vocation de protéger les intérêts vitaux. Sa crédibilité repose sur la tenue d’une posture opérationnelle impliquant un dimensionnement suffisant des moyens. L’objectif de tenue de la posture de dissuasion a été rempli. Les indicateurs et les commentaires associés, liés à la tenue de la posture de dissuasion, sont classifiés. OBJECTIF n° 3 : Disposer d’une capacité d’intervention extérieure
 
-<!-- tableau id=p109-t359 pages=109 -->
-| INDICATEUR 3.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
 
 <!-- tableau id=p109-t402 pages=109 -->
 (du point de vue du citoyen)
@@ -4275,10 +4264,7 @@ La mission de dissuasion nucléaire est défensive et a pour vocation de protég
 
 Commentaires techniques l’objectif et l’indicateur associé du  PLF 2008 sont modifiés au PLF 2009 (ind 5.1) pour tenir compte du nouveau Livre blanc. Cet indicateur devient le taux de satisfaction des contrats opérationnels permettant de faire face à la lutte contre l’instabilité . Indicateur fiable et précis. Source des données : l’état-major de l’armée de terre est responsable de cet indicateur, construit à partir des données des formations opérationnelles. Explications sur la construction de l'indicateur : l’indicateur est le ratio des forces effectivement engagées (renfort des forces de présence, capacité de réaction immédiate, capacité de réaction « à temps ») par rapport à celles prévues dans les contrats opérationnels. Ces forces sont exprimées en nombre d’hommes pour permettre une lecture facile. La moyenne présentée intègre les cycles de préparation et d’engagement opérationnels.
 
-<!-- tableau id=p109-t626 pages=109 -->
-| INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
 <!-- tableau id=p109-t668 pages=109 -->
 (du point de vue du citoyen)
@@ -4300,10 +4286,7 @@ Modification en 2009 au même titre que l’objectif et l’indicateur de l’ar
 
 Cet indicateur décrit davantage la satisfaction quantitative des contrats opérationnels (nombre d’unités disponibles sous délais pour remplir les contrats) que leur satisfaction qualitative  En effet, le mode de construction de cet indicateur masque les indisponibilités ou le fonctionnement dégradé des systèmes d’armes et équipements qui sont les éléments clés de la tenue des contrats opérationnels. Sources des données : Etat-major de la marine (EMM). Explications sur la construction de l'indicateur : Le contrat est jugé non satisfait dès lors qu'il manque une unité du groupe pour le remplir. Le taux mesure le nombre de jours de satisfaction du contrat dans l'année. Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibilité moyenne du groupe aérien embarqué par rapport à la norme.
 
-<!-- tableau id=p110-t220 pages=110 -->
-| INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure (FRI, FRR, FAT) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure (FRI, FRR, FAT)
 
 <!-- tableau id=p110-t262 pages=110 -->
 (du point de vue du citoyen)
@@ -4386,10 +4369,7 @@ Explications sur la construction de l’indicateur, composés de deux sous-indic
 
 - sous-indicateur 41.2 : taux de formation du personnel français de l'OHQ ; ce taux mesure la proportion de personnel ayant suivi les formations permettant d’acquérir les aptitudes requises pour servir dans un état-major interalliés de niveau opératif ou stratégique.
 
-<!-- tableau id=p112-t630 pages=112 -->
-| INDICATEUR 4.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer) et capacités de ces derniers |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer) et capacités de ces derniers
 
 <!-- tableau id=p112-t672 pages=112 -->
 (du point de vue du citoyen)
@@ -4482,10 +4462,7 @@ Celui lié à la surveillance est une indication de présence qui donne le nombr
 
 Précision et fiabilité de l'évaluation de la réalisation 2008 : L’indicateur nécessite un recueil lourd de données décentralisées, et cette dispersion des sources engendre parfois des biais de mesure. Comme indiqué ci-dessus, l’indicateur évolue en 2009. Il intègre par ailleurs, le nouveau système Spationav de fusion de l’information.
 
-<!-- tableau id=p114-t476 pages=114 -->
-| INDICATEUR 5.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
 <!-- tableau id=p114-t519 pages=114 -->
 (du point de vue du citoyen)
@@ -4585,10 +4562,7 @@ L'activité, notamment opérationnelle est sous-tendue par les composantes amont
 
 - Armée de l’air : moyenne des heures de vols par pilote de chasse, de transport et d’hélicoptère en unité.
 
-<!-- tableau id=p116-t425 pages=116 -->
-| INDICATEUR 6.2 : Part des crédits de fonctionnement contribuant directement aux activités opérationnelles (hors OPEX et MISSINT) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.2 : Part des crédits de fonctionnement contribuant directement aux activités opérationnelles (hors OPEX et MISSINT)
 
 <!-- tableau id=p116-t468 pages=116 -->
 (du point de vue du contribuable)
@@ -9935,17 +9909,13 @@ ACTION n° 06 : Accompagnement de la politique des ressources humaines
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p236-t127 pages=236 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Respecter les échéances juridiques ou légales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Respecter les échéances juridiques ou légales |
-| INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services du ministère, pris ou modifiés dans le délai de six mois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services du ministère, pris ou modifiés dans le délai de six mois
 
 <!-- tableau id=p236-t274 pages=236 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation dans les six mois | % | 0 | sans objet | 100 | 100 | 33 | 100 |
@@ -14401,17 +14371,13 @@ ACTION n° 12 : Parts étrangères et programmes civils
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p342-t127 pages=342 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1 : Taux de réalisation des équipements du système de forces dissuasion |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de réalisation des équipements du système de forces dissuasion
 
 <!-- tableau id=p342-t274 pages=342 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d’armement principales du système de forces | % | 100 | 100 | 97,5 | 97,5 | 66,7 | 97,5 |
@@ -14538,25 +14504,22 @@ Cet indicateur est constitué à partir des informations fournies par le contrô
 
 L’indicateur mesure le taux de coopération européenne par le rapport entre la somme des paiements de l’année des opérations en coopération et la somme des paiements de l’année pour l’ensemble des systèmes de forces hors dissuasion. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p346-t407 pages=346 -->
-|  |
-| --- |
-| L’objectif a été atteint. Le résultat de cet indicateur témoigne d'un niveau de coopération européenne élevé dont les principaux contributeurs sont les domaines spatial, aérien et naval. OBJECTIF n° 3 : Assurer une efficience maximale de la dépense d’équipement des forces |
-| INDICATEUR 3.1 : Qualité de la dépense pour l’équipement des forces |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’objectif a été atteint. Le résultat de cet indicateur témoigne d'un niveau de coopération européenne élevé dont les principaux contributeurs sont les domaines spatial, aérien et naval.
+
+#### OBJECTIF n° 3 : Assurer une efficience maximale de la dépense d’équipement des forces
+
+#### INDICATEUR 3.1 : Qualité de la dépense pour l’équipement des forces
 
 <!-- tableau id=p346-t558 pages=346 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M d’ Euros | 15 | 15,5 | 16 | 16 | 9,2 | 16 |
 | Montant des intérêts moratoires versés/ montant des paiements | % | 0,18 | 0,20 | 0,19 | 0,19 | 0,12 | 0,19 |
 <!-- /tableau -->
 
-<!-- tableau id=p346-t651 pages=346 -->
-| INDICATEUR 3.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces
 
 <!-- tableau id=p346-t693 pages=346 -->
 (du point de vue du contribuable)

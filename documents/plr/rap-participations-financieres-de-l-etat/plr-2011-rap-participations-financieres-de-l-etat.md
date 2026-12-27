@@ -644,12 +644,7 @@ L’écart par rapport à la prévision mi-2011 s’explique par la baisse du r�
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
-<!-- tableau id=p024-t552 pages=24 -->
-OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
-
-| INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 <!-- tableau id=p024-t588 pages=24 -->
 (du point de vue du contribuable)

@@ -623,17 +623,13 @@ ACTION n° 04 : Communication
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de défense par une JAPD de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de défense par une JAPD de qualité et pour un coût maîtrisé |
-| INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
 <!-- tableau id=p024-t274 pages=24 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction de l’"usager" de la JAPD | % | 91,1 | 90,7 | 87 | 90 | 89 | 90 |
@@ -3199,17 +3195,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p091-t127 pages=91 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 <!-- tableau id=p091-t274 pages=91 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de pensions traités par agent | Nombre | 94 | 106 | 103 | 103 | 96 | 103 |
@@ -5535,17 +5527,13 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p148-t127 pages=148 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Améliorer le délai de paiement des dossiers d’indemnisation des victimes de spoliations dès l’émission des recommandations favorables
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le délai de paiement des dossiers d’indemnisation des victimes de spoliations dès l’émission des recommandations favorables |
-| INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après l’émission de la recommandation |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après l’émission de la recommandation
 
 <!-- tableau id=p148-t286 pages=148 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après l’émission de la recommandation | Mois | - | 5,3 | 4,5 |  | 4,5 | 4,5 |

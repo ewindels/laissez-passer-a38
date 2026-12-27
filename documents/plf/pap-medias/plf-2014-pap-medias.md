@@ -513,9 +513,9 @@ En revanche, le sous-indicateur 2.1.2 permet de constater que la diffusion de l�
 
 ### INDICATEUR 2.1 : Diffusion de la presse
 
+<!-- tableau id=p023-t157 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t157 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -538,9 +538,9 @@ L’indicateur relatif à la diffusion de la presse est mesuré en indices et su
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p023-t533 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t533 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -3084,9 +3084,9 @@ Nombre de visites des sites Internet Dans un contexte de mutations technologique
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p106-t531 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t531 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

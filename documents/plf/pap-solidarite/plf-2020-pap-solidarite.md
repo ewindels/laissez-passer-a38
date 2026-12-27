@@ -697,10 +697,10 @@ La maquette de performance du programme évolue en 2020 : deux nouveaux sous-in
 
 ### Inciter à l'activité et au maintien dans l'emploi
 
-### INDICATEUR mission
+### INDICATEUR mission Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi
 
 <!-- tableau id=p026-t420 pages=26 -->
-Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +755,10 @@ Pour le sous-indicateur 1.1.3 (nouveau), une reprise est également visée, l’
 
 Le sous-indicateur 1.1.4 vise à mesurer le maintien dans l’emploi : plus l’indicateur est élevé, plus la prime joue un rôle dans le maintien dans l’emploi.
 
-### INDICATEUR
+### INDICATEUR Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
 <!-- tableau id=p027-t580 pages=27 -->
-Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +810,10 @@ Au regard des premières années de mise en œuvre de la prestation, les objecti
 
 Le sous-indicateur 1.2.3 (nouveau), se veut également ambitieux puisqu’il cible 74  % de femmes bénéficiaires de la prime d’activité ouvrant droit à une bonification en 2020.
 
-### INDICATEUR
+### INDICATEUR Taux de sortie de la prime d'activité pour dépassement de ressources
 
 <!-- tableau id=p028-t567 pages=28 -->
-Taux de sortie de la prime d'activité pour dépassement de ressources (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,10 +853,10 @@ Suite au constat faisant état de réalisations supérieures aux cibles fixées,
 
 L’objectif vise à développer le dispositif national d’alerte sur les situations de danger ou de risque de danger (SNATED) auxquelles peuvent être exposés les enfants. Ce dispositif vise également à conseiller et orienter les professionnels et toute personne confrontée à de telles situations.
 
-### INDICATEUR
+### INDICATEUR Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED)
 
 <!-- tableau id=p029-t408 pages=29 -->
-Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,10 +891,10 @@ Cet objectif vise à apprécier l’adéquation entre les moyens alloués et l�
 
 Les évolutions constatées ainsi que les cibles proposées s’inscrivent pleinement dans une politique volontariste de convergence tarifaire.
 
-### INDICATEUR mission
+### INDICATEUR mission Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- tableau id=p030-t340 pages=30 -->
-Coût moyen des mesures de protection exercées par les services tutélaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2008,10 +2008,10 @@ Le système d’information commun des MDPH est conçu pour améliorer le servic
 
 Pour un meilleur service aux usagers, il va être complété d’un télé-service, permettant la dématérialisation de la demande. Un service MDPH en ligne conçu avec l’appui d’une startup d’État et la DITP est d’ores et déjà testé par trois MDPH et permet de faire une demande de compensation du handicap intégralement en ligne. Il doit concourir également à accélérer le délai de traitement.
 
-### INDICATEUR
+### INDICATEUR Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p062-t671 pages=62 -->
-Qualité des décisions de la commission des droits et de l'autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2085,10 +2085,10 @@ Le travail des ESAT pour rechercher des solutions d’insertion en milieu ordina
 
 Enfin, face au constat d’un égal accès aux formations dans le cadre des OPCO entre les femmes et les hommes, il a été décidé de modifier le sous-indicateur « Ratio d’égalité femmes-hommes des travailleurs handicapés en ESAT concernés par une formation dans le cadre des OPCO conventionnés par la direction générale de la cohésion sociale (DGCS) » par le sous-indicateur suivant : « Ratio d’égalité femmes-hommes pour l’accès en ESAT » permettant de mesurer l’égalité d’accès aux ESAT.
 
-### INDICATEUR
+### INDICATEUR Qualité de l'accueil, de la formation et de l'accompagnement en ESAT
 
 <!-- tableau id=p064-t445 pages=64 -->
-Qualité de l'accueil, de la formation et de l'accompagnement en ESAT (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,10 +2138,10 @@ La croissance des revenus d’activité des bénéficiaires de l’AAH est le si
 
 L’objectif consiste principalement à mettre en cohérence les mesures d’aide au revenu d’existence, à savoir le minimum social qu’est l’AAH, avec l’incitation à l’activité professionnelle et de favoriser l’inclusion des personnes en situation de handicap sur le marché du travail L’indicateur 3.1 « Part des allocataires de l’AAH percevant une rémunération d’activité », au travers de ses deux sous-indicateurs associés, permet de mesurer le niveau de réussite de cet objectif stratégique.
 
-### INDICATEUR
+### INDICATEUR Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- tableau id=p065-t665 pages=65 -->
-Part des allocataires de l'AAH percevant une rémunération d'activité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,11 +2193,11 @@ Les écoutants du 3977 assurent une première écoute de la situation signalée 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 67 -->
 
-### INDICATEUR
-
-Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés (du point de vue de l'usager)
+### INDICATEUR Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p067-t203 pages=67 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les personnes adultes handicapées | % | 71 | 75 | 78 | 78 | 78 | 78 |
@@ -2995,10 +2995,10 @@ L’objectif pour la fin de l’année 2019 est de maintenir un taux de 100 % d�
 <!-- p. 96 -->
 <!-- entete-page: 96 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p096-t177 pages=96 -->
-Taux d'appels traités par la permanence téléphonique nationale de référence (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3023,10 +3023,10 @@ Ces moyens ont été maintenus dans le cadre de la CPO 2017-2019 afin de lui per
 
 En juillet 2018, dans le cadre du label Grande Cause Nationale, des moyens complémentaires ont été alloués à la FNSF, pour répondre à une augmentation des appels constatée depuis la fin 2017. Ces financements supplémentaires ont été reconduits en 2019, permettant de renforcer l’équipe d’écoutantes du 3919 de 3 ETP, avec un objectif de qualité de service fixé désormais à 100 %.
 
-### INDICATEUR
+### INDICATEUR Accompagnement offert par les CIDFF
 
 <!-- tableau id=p096-t582 pages=96 -->
-Accompagnement offert par les CIDFF (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3081,10 +3081,10 @@ Les administrations en charge de l’égalité professionnelle et salariale insc
 
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
-### INDICATEUR
+### INDICATEUR Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l’égalité professionnelle
 
 <!-- tableau id=p098-t307 pages=98 -->
-Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l’égalité professionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3119,10 +3119,10 @@ Dans ce cadre, la formation des professionnels représente comme un préalable e
 
 La transmission de la culture de l’égalité est définie de manière large, ouvrant ainsi toutes les possibilités d’échanges et d’actions sur ce sujet afin de sensibiliser et de former des publics variés : professionnels des différentes politiques publiques, réseaux professionnels, jeunes, etc. Ce sont principalement les crédits délégués au réseau déconcentré  qui permettent de financer ces actions, soit par le réseau des directions régionales et délégations départementales droits des femmes lui-même soit, par le financement d’associations spécialisées.
 
-### INDICATEUR
+### INDICATEUR Développement de la culture de l'égalité
 
 <!-- tableau id=p099-t310 pages=99 -->
-Développement de la culture de l'égalité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3650,10 +3650,10 @@ De fait, le taux d’emploi direct constaté, est de 6,9% en 2018 (6,04% en 2017
 
 Les ministères sociaux mènent une politique volontariste, qui s’inscrit dans le cadre du label diversité obtenu en 2012, et renouvelé en mars 2018. La cible légale fixée à 6% est maintenue.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p116-t690 pages=116 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3694,10 +3694,10 @@ L’année 2018 a été marquée par une augmentation faciale du ratio s’expli
 
 En l’état actuel des données connues, et compte tenu de la difficulté d'anticiper finement les conséquences des réformes structurantes à venir, il est proposé de reconduire pour les prévisions 2019 et 2020, le ratio d’efficience de la gestion des ressources humaines de 3,68 constaté en 2018. Ces données sont présentées à périmètre constant. Elles seront bien entendu ajustées dès que de nouveaux chiffrages seront disponibles.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p117-t658 pages=117 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3762,10 +3762,10 @@ S’agissant des systèmes d’information et de communication (SIC), le périm�
 
 Dans les secteurs santé et solidarité, un grand projet rentre dans le champ de l’indicateur, celui de la modernisation des SI et de télécommunication des SAMU centre 15.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p119-t491 pages=119 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3804,10 +3804,10 @@ Grâce aux efforts constants de mutualisation engagés notamment par la mise en 
 
 L’année 2020 sera marquée par la mise en oeuvre d’une nouvelle offre d’accès distant évolutive, nécessitant d’importants travaux de sécurisation dans le domaine de la téléphonie mobile et de la messagerie électronique. L’effort maintenu de mutualisation permet toujours de générer des économies pérennes. De fait, à périmètre constant, la prévision 2020 reste conforme à la cible initiale.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p120-t267 pages=120 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3847,10 +3847,10 @@ Ainsi, le ratio prévisionnel 2019 actualisé prend en compte les dernières inf
 <!-- p. 121 -->
 <!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 121 -->
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p121-t172 pages=121 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3873,10 +3873,10 @@ Par exemple, une économie achat réalisée sur un marché interministériel de 
 
 Cette nouvelle approche implique une importante réingénierie concernant tant les périmètres que les méthodes de définition des objectifs et d’affectation des résultats. Ces travaux, engagés dès le premier semestre 2019, demandent un certain temps d’autant qu’ils devront intégrer les impacts de la refonte de l’organisation territoriale de l’Etat. Aussi, si un suivi de l’efficience achat reste systématiquement effectué en 2019, aucun objectif n’a été fixé à ce stade pour l’exercice. Enfin, les objectifs correspondants à la nouvelle approche ne sont pas encore fixés par la Direction des achats de l’État (DAE), ce qui ne permet pas de renseigner la cible 2020.
 
-### INDICATEUR
+### INDICATEUR Respect des coûts et délais des grands projets
 
 <!-- tableau id=p121-t631 pages=121 -->
-Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3915,10 +3915,10 @@ L'indicateur 3.1 est piloté par la direction de la recherche, des études, de l
 
 L'axe privilégié est celui du délai de fourniture de données, essentiel au pilotage des politiques publiques.
 
-### INDICATEUR
+### INDICATEUR Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p122-t578 pages=122 -->
-Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

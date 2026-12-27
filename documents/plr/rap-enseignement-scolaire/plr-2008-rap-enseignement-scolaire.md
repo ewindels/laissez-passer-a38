@@ -772,17 +772,13 @@ ACTION n° 07 : Personnels en situations diverses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 <!-- tableau id=p028-t286 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | en français | % |  | 85,2 ( ± 2,2 ) | 87 |  | 87,4 ( ± 1,8 ) | 90 |
@@ -809,10 +805,7 @@ Commentaires techniques
 
 *  Les élèves de CE1 vont passer des évaluations en français et en mathématiques en mai 2009 ; les résultats de ces évaluations, connus en juin, permettront d’obtenir une première évaluation de la proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle pour l’année scolaire 2008-2009.
 
-<!-- tableau id=p028-t625 pages=28 -->
-| INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
 <!-- tableau id=p028-t668 pages=28-29 -->
 (du point de vue du citoyen)
@@ -1017,10 +1010,7 @@ Commentaires techniques
 
 - Sources : MEN – DGRH - Champ : 1er degré public France métro + DOM - Mode de calcul : Cet indicateur est obtenu par exploitation nationale des bases de gestion académique. Il est calculé comme le nombre d’enseignants en activité ayant fait l’objet d’au moins une inspection pédagogique au cours des cinq dernières années scolaires rapporté au nombre d'enseignants en activité.
 
-<!-- tableau id=p033-t371 pages=33 -->
-| INDICATEUR 3.2 : Taux de prise en charge de l’enseignement des langues vivantes étrangères par les maîtres du 1er degré |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Taux de prise en charge de l’enseignement des langues vivantes étrangères par les maîtres du 1er degré
 
 <!-- tableau id=p033-t414 pages=33 -->
 (du point de vue de l’usager)
@@ -2456,17 +2446,13 @@ ACTION n° 13 : Personnels en situations diverses
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 : Taux d’accès au baccalauréat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
 <!-- tableau id=p072-t274 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | % | 64,2 | 64 | 64 | 64 | 63,6 | 65 |
@@ -2657,10 +2643,7 @@ Commentaires techniques
 
 * Ces sous indicateurs vont être évalués par une enquête réalisée par la DEPP en juin 2009 ; ils correspondront à l’année scolaire 2008-2009. Ils seront établis annuellement grâce à une évaluation standardisée passée par un échantillon représentatif d’élèves des classes de 3ème des collèges publics.
 
-<!-- tableau id=p076-t443 pages=76 -->
-| INDICATEUR 2.2 : Rapports des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques, en RAR / hors EP et en RRS / hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Rapports des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques, en RAR / hors EP et en RRS / hors EP
 
 <!-- tableau id=p076-t485 pages=76 -->
 (du point de vue du citoyen)
@@ -4575,17 +4558,13 @@ ACTION n° 05 : Accueil et service aux élèves
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Faire respecter l’école et ses obligations
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire respecter l’école et ses obligations |
-| INDICATEUR 1.1 : Taux d’absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’absentéisme des élèves
 
 <!-- tableau id=p126-t262 pages=126 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a : à l’école élémentaire | % |  |  | - |  |  | (*) |
@@ -4628,17 +4607,15 @@ Faire respecter l’école et ses obligations est la condition première d’un 
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p127-t349 pages=127 -->
-ANALYSE DES RÉSULTATS
+Après la diminution du taux de réalisation des bilans de santé observée en 2007, le taux de réalisation du bilan de santé de la 6ème année progresse de près de 3,5 points, soit de plus de 5 %, en 2008. L’accent mis sur l’importance des bilans de santé et le développement de politiques académiques plus actives de gestion de la ressource médico-scolaire devrait conduire à une nouvelle amélioration de ce taux dès 2009.
 
-|  |
-| --- |
-| Après la diminution du taux de réalisation des bilans de santé observée en 2007, le taux de réalisation du bilan de santé de la 6ème année progresse de près de 3,5 points, soit de plus de 5 %, en 2008. L’accent mis sur l’importance des bilans de santé et le développement de politiques académiques plus actives de gestion de la ressource médico-scolaire devrait conduire à une nouvelle amélioration de ce taux dès 2009. OBJECTIF n° 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective |
-| INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective
+
+### INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS)
 
 <!-- tableau id=p127-t537 pages=127 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS). | % |  |  | 5-10% |  | 10,3 | 25% |
@@ -5972,17 +5949,13 @@ ACTION n° 12 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t127 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun
 
 <!-- tableau id=p168-t286 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | proportion d’élèves maîtrisant en fin de CE1 les 3 compétences du palier 1 du socle commun | % |  |  |  |  | * |  |
@@ -7726,12 +7699,7 @@ ACTION n° 10 : Transports scolaires
 
 ### OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
 
-<!-- tableau id=p216-t232 pages=216 -->
-OBJECTIF n° 1 : Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire
-
-| INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 <!-- tableau id=p216-t274 pages=216 -->
 (du point de vue de l’usager)
@@ -10482,17 +10450,13 @@ ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p285-t127 pages=285 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel, ouvert à l’international, conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un enseignement général, technologique et professionnel, ouvert à l’international, conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 : Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réussite aux examens
 
 <!-- tableau id=p285-t274 pages=285 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 72.2 | 70.2 | - |  | 74.2 | - |
@@ -10507,10 +10471,7 @@ Commentaires techniques
 
 Sources des données : base nationale de données des examens gérée par la DGER, à laquelle sont rajoutées les données des examens organisés par l’Education nationale (Bac S et quelques Bacs professionnels). Explications sur la construction de l’indicateur : Le taux de réussite aux examens est le rapport entre le nombre d’élèves ayant été admis après l’ensemble des épreuves d’examen et le nombre d’élèves présents aux examens. Les données concernent l’ensemble des candidats (élèves, adultes et apprentis) aux examens par épreuves terminales, avec ou sans contrôle en cours de formation. Elles ne prennent pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue, qui ne sont pas intégrés pour l’instant au logiciel de suivi des examens. Les taux de réussite sont calculés par type de diplôme. Un taux de réussite global est ensuite calculé en faisant la moyenne des taux de réussite à chaque examen, pondérée par la part des présents à chaque examen dans l’ensemble des présents.
 
-<!-- tableau id=p285-t517 pages=285 -->
-| INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
 <!-- tableau id=p285-t559 pages=285 -->
 (du point de vue du citoyen)

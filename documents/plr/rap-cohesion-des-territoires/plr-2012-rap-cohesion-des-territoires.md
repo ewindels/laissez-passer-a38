@@ -571,12 +571,9 @@ Mode de calcul :
 
 L’écart type est calculé à partir du coût moyen national d’une place en CHRS. Les coûts régionaux correspondent au rapport entre les montants exécutés au titre de l’année 2012 sur la ligne budgétaire CHRS pour chaque région (CHORUS) et le nombre de places recensées sur une année, pour chaque région.
 
-<!-- tableau id=p023-t496 pages=23 -->
 Source des données : Données DCGS (enquête « Capacités AHI » au 31/12/2012) et remontées DRJSCS.
 
-| INDICATEUR 1.6 : Part des ménages hébergés grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.6 : Part des ménages hébergés grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois
 
 <!-- tableau id=p023-t537 pages=23 -->
 (du point de vue du contribuable)
@@ -2006,12 +2003,7 @@ INDICATEUR 1.1 Taux d’effort net moyen des ménages en locatif (avec charges) 
 
 ### OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
 
-<!-- tableau id=p068-t232 pages=68 -->
-OBJECTIF n° 1 : Aider les ménages modestes à faire face à leurs dépenses de logement
-
-| INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 <!-- tableau id=p068-t268 pages=68 -->
 (du point de vue du contribuable)
@@ -4739,10 +4731,7 @@ L’objectif de l’indicateur est de réduire significativement les écarts exi
 
 - d’autre part, entre les établissements des ZUS et les établissements hors ZUS (écart (b’)-(c’)). Commentaire : L’évolution de l’indicateur est influencée par l’extension progressive du champ géographique couvert par les équipes de réussite éducative. Au sein des ZUS, les quartiers les plus en difficulté ont été prioritairement ciblés au début du programme. Des problèmes de géoréférencement des établissements en ZUS n’ont pas permis pour 2011 d’isoler les taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE. La réalisation 2012 sera disponible à l’été 2013, après géoréférencement par l’Insee des fichiers de l’Education nationale pour l’année 2011-2012, et figurera dans le PAP 2014.
 
-<!-- tableau id=p150-t625 pages=150 -->
-| INDICATEUR 2.2 : Efficience de l’allocation de moyens consacrés à la réussite éducative et aux internats d’excellence |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Efficience de l’allocation de moyens consacrés à la réussite éducative et aux internats d’excellence
 
 <!-- tableau id=p150-t661 pages=150 -->
 (du point de vue du contribuable)

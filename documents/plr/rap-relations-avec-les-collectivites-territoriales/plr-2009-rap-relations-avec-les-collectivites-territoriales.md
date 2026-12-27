@@ -450,17 +450,13 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les projets de développement local |
-| INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35% |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p024-t262 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % des projets dont le taux de subvention au titre de la DGE se situe entre 25% et 35% | % | 52,77% | 54,65% | 60% | 60% | 55,02% | 65% |
@@ -1808,17 +1804,13 @@ ACTION n° 04 : Dotations Outre-Mer
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire les délais de parution des textes d’application relevant de la responsabilité de la DGCL
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de parution des textes d’application relevant de la responsabilité de la DGCL |
-| INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- tableau id=p077-t286 pages=77 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL. | Mois | 6,8 | 6 | 6 | 6 | 6 | 6 |

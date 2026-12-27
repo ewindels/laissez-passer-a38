@@ -3561,10 +3561,7 @@ Cet indicateur, exprimé en pourcentage, traduit par quatre sous-indicateurs les
 
 - autres intervenants (groupe de guerre des mines, détachement d’avions de patrouille maritime Atlantique, détachement de commandos marine). L'intervention périodique d’entretien et de réparation (IPER) programmée du Porte Avion Charles de Gaulle et sa remise en condition, suspendent le contrat du GAN partiellement en 2007, complètement en 2008 et partiellement en 2009, pour tenir compte de la nécessité de restaurer la qualification opérationnelle du groupement aérien (aux 18 mois d’arrêts du GAN, s’ajoutent 6 mois nécessaires pour requalifier les bâtiments et les pilotes avant qu’ils soient de nouveau déclarés aptes aux OPEX, ce qui conduit à une suspension du contrat opérationnel jusque juillet 2009 a priori). Les contraintes conjoncturelles de MCO des sous-marins nucléaires d'attaque (SNA), en raison du changement de cœur, sont susceptibles d'avoir un impact sur les contrats opérationnels en 2008. Les quatre sous-indicateurs retenus rendent compte de la performance selon une grille capacitaire adaptée à son milieu et à sa capacité inhérente de projection. Précisions méthodologiques : Cet indicateur évoluera en 2009 suite aux modifications de la publication interarmées (PIA) relative au contrat opérationnel. Source des données : l'état-major de la marine. Explications sur la construction de l’indicateur : Un contrat est jugé non satisfait dès lors qu’il manque une unité pour le remplir. Le taux mesure le nombre de jours de satisfaction des contrats dans l’année. Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibilité moyenne du groupe aérien embarqué par rapport à la norme.
 
-<!-- tableau id=p110-t626 pages=110 -->
-| INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure (FRI, FRR, FAT) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure (FRI, FRR, FAT)
 
 <!-- tableau id=p110-t669 pages=110 -->
 (du point de vue du citoyen)
@@ -12911,10 +12908,7 @@ Les programmes ou opérations d’armement concernés sont :
 
 - le sous-marin nucléaire lanceur d'engins SNLE NG, - le missile mer-sol balistique stratégique M51, - l’adaptation au M51 des SNLE, - la version K3 du Mirage 2000 N, - le missile air-sol moyenne portée amélioré, ASMP A. Nota : comme pour les tableaux suivants, il ne peut être défini de cible post 2008 avant la prochaine loi de programmation militaire. Les précisions méthodologiques sont regroupées infra à la fin de l'objectif 1.
 
-<!-- tableau id=p354-t667 pages=354 -->
-| INDICATEUR 1.2 : Taux de réalisation des équipements du système de forces commandement et maîtrise de l’information |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux de réalisation des équipements du système de forces commandement et maîtrise de l’information
 
 <!-- tableau id=p354-t709 pages=354-355 -->
 (du point de vue du citoyen)

@@ -789,17 +789,13 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR) |
-| INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
 <!-- tableau id=p031-t262 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo-liquidation | € | 625 | 648 | 655 | 715 | 746 | 730 |
@@ -1475,17 +1471,13 @@ ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établisseme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t127 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Maîtriser le besoin de financement du programme
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Maîtriser le besoin de financement du programme |
-| INDICATEUR 1.1 : Âge moyen de la radiation des cadres |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Âge moyen de la radiation des cadres
 
 <!-- tableau id=p051-t262 pages=51 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Âge moyen de la radiation des cadres | Âge | 59,5 | 59,3 | 59,5 | 59,6 | 59,7 | 59,5 |

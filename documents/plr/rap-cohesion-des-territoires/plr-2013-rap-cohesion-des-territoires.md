@@ -443,9 +443,9 @@ Source des données : la remontée d’informations est effectuée au moyen d’
 
 #### INDICATEUR 1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
 
+<!-- tableau id=p021-t180 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t180 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1670,10 +1670,7 @@ L’évolution des taux d’effort en 2013 par rapport à ceux de 2012 n’est p
 
 Ces évolutions s’expliquent par la revalorisation des paramètres représentatifs de la dépense de logement des barèmes des aides au logement au 1er janvier 2013 selon l’évolution de l’IRL (2,15 %), après une revalorisation plus faible appliquée en 2012, selon un taux forfaitaire de 1 %. La diminution du taux d’effort observée pour les ménages salariés s’explique par une augmentation de plus de 2 % du SMIC entre 2012 et 2013. Pour ce qui concerne le cas spécifique des étudiants, les planchers de ressources appliqués à ces derniers ont également été revalorisés selon le même taux de 2,15 % au 1er janvier 2013 et arrondis à la centaine d’euros la plus proche. Cette revalorisation a conduit, au 1er janvier 2013, à une hausse de 200 € du plancher de ressources appliqués aux étudiants non boursiers, contre une hausse de 100 € pour les étudiants boursiers, ce qui explique l’augmentation du taux d’effort des étudiants non boursiers. OBJECTIF n° 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-<!-- tableau id=p065-t314 pages=65 -->
-| INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement
 
 <!-- tableau id=p065-t351 pages=65 -->
 (du point de vue du contribuable)
@@ -2761,10 +2758,7 @@ Source des données : Ministère de l'égalité des territoires et du logement /
 
 Mode de calcul : Cet indicateur mesure le rapport : - Numérateur : Population appartenant à une aire urbaine comprenant une agglomération (unité urbaine) de plus de 50 000 habitants et couverte par un schéma directeur (SD) en vigueur (approuvé) ou un schéma de cohérence territoriale (SCoT) approuvé (métropole et DOM) - Dénominateur : Population appartenant à une aire urbaine comprenant une agglomération (unité urbaine) de plus de 50 000 habitants (métropole et DOM) Pour les DOM, où il n’y a pas d’aire urbaine, ce sont directement les unités urbaines de plus de 50 000 habitants qui sont prises en compte.
 
-<!-- tableau id=p102-t525 pages=102 -->
-| INDICATEUR 6.3 : Capacité d’accueil salariés et habitants sur les pôles de développement urbain d’intérêt national |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 6.3 : Capacité d’accueil salariés et habitants sur les pôles de développement urbain d’intérêt national
 
 <!-- tableau id=p102-t562 pages=102 -->
 (du point de vue du citoyen)

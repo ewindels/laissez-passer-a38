@@ -532,17 +532,13 @@ Le programme 862 permet de financer des prêts du Fonds pour le développement �
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p025-t308 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social | Ratio | 5 | 7,3 | 5 | 3,4 | 0,59 | 5 |

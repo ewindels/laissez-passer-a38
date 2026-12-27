@@ -790,17 +790,13 @@ ACTION n° 04 : Instruments de pilotage et d’étude
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires |
-| INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p030-t262 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT | % | 87,30 | 97,70 | 90 | 90 | 95 | >= 90 |
@@ -2047,17 +2043,13 @@ ACTION n° 07 : Plan Durance multi-usages - Provence-Alpes-Côte d’Azur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t127 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’intermodalité voie fluviale / voie ferrée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’intermodalité voie fluviale / voie ferrée |
-| INDICATEUR 1.1 : Part du rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part du rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens
 
 <!-- tableau id=p069-t274 pages=69 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens | % | 12 % | 7.5 % | 12 % |  | 8.1 % | 15% |

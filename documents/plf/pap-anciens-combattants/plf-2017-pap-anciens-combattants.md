@@ -1141,16 +1141,13 @@ Le traitement prioritaire des dossiers des blessés graves en OPEX en moins de 1
 
 ### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p041-t464 pages=41 -->
-Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
+Cet objectif de performance vise à montrer les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS).
 
-|  |
-| --- |
-| Cet objectif de performance vise à montrer les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS). INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p041-t570 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 17 584 | 18 065 | 18 500 | 18300 | 18500 | 18 200 |

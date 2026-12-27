@@ -524,17 +524,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir le programme d’émission dans les meilleures conditions d'efficience et de sécurité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir le programme d’émission dans les meilleures conditions d'efficience et de sécurité |
-| INDICATEUR 1.1 Adjudications non couvertes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Adjudications non couvertes
 
 <!-- tableau id=p020-t308 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Adjudications non couvertes | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -578,16 +574,11 @@ Sur 32 adjudications d’OAT opérées en 2015, le taux de couverture moyen s’
 
 ### Piloter la durée de vie moyenne de la dette à travers un programme de swaps de taux d'intérêt
 
-<!-- tableau id=p021-t238 pages=21 -->
-Piloter la durée de vie moyenne de la dette à travers un programme de swaps de taux d'intérêt
-
-|  |
-| --- |
-| INDICATEUR 2.1 Impact des swaps de taux d'intérêt sur la durée de vie moyenne de la dette |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Impact des swaps de taux d'intérêt sur la durée de vie moyenne de la dette
 
 <!-- tableau id=p021-t318 pages=21 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduction de la durée de vie moyenne de la dette négociable de l'Etat induite par les swaps de taux d'intérêt | Jour | 3 | 1 | – | – | 0 | – |
@@ -610,16 +601,11 @@ En conséquence, le portefeuille de swaps s’est progressivement réduit. Il es
 
 ### Optimiser la gestion de la trésorerie en fonction des conditions de marché
 
-<!-- tableau id=p022-t152 pages=22 -->
-Optimiser la gestion de la trésorerie en fonction des conditions de marché
-
-|  |
-| --- |
-| INDICATEUR 3.1 Solde du compte de l’Etat à la Banque de France en fin de journée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p022-t232 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de journées où la cible fixée au départ pour le solde a été atteinte | % | 91 | 90 | 85 | 85 | 86 | 85 |
@@ -657,16 +643,11 @@ S’agissant des taux d’intérêt, dans un environnement de liquidité abondan
 
 ### Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
-<!-- tableau id=p023-t164 pages=23 -->
-Améliorer l’information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux d’annonce des correspondants du Trésor |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux d’annonce des correspondants du Trésor
 
 <!-- tableau id=p023-t244 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annonce par les correspondants du Trésor de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor | % | 98 | 98 | 96 | 96 | 98 | 96 |
@@ -693,16 +674,11 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
 ### Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
-<!-- tableau id=p024-t164 pages=24 -->
-Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
-
-|  |
-| --- |
-| INDICATEUR 5.1 Qualité du système de contrôle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Qualité du système de contrôle
 
 <!-- tableau id=p024-t244 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cadre général d'activité | Nombre d'occurrences | 0 | 1 | 0 | 0 | 0 | 0 |
@@ -1500,17 +1476,13 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t127 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |
-| INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p050-t320 pages=50 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Appliqué au stock | indice | 2,83 | 2,71 | 2-4,5 | 2,6 | 3,05 | 2-4,5 |
@@ -1546,16 +1518,11 @@ Les cibles pour la procédure publique d’assurance-crédit sont atteintes grâ
 
 ### Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
 
-<!-- tableau id=p051-t256 pages=51 -->
-Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure
-
-|  |
-| --- |
-| INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p051-t338 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année). | M€ | 8,87 | 10,19 | >0 | >0 | 7,57 | >0 |
@@ -1607,16 +1574,11 @@ L’objectif de satisfaction de la demande des entreprises en couverture de chan
 
 ### Encourager les PME à prospecter les marchés extérieurs
 
-<!-- tableau id=p052-t554 pages=52 -->
-Encourager les PME à prospecter les marchés extérieurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effet de levier de l’assurance-prospection |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p052-t636 pages=52 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l’assurance-prospection. | Ratio (*) | 13,46 | 12,59 | 20 | 20 | 12,91 | 20 |
@@ -1672,16 +1634,11 @@ L’assurance-prospection permet d’encourager les PME à prospecter les march�
 
 ### Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques
 
-<!-- tableau id=p054-t230 pages=54 -->
-Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques
-
-|  |
-| --- |
-| INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p054-t323 pages=54 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bons risques en nombre d’entreprises (cautions) | % | 2,38 | 4,11 | 3 | 2 | 1,61 | 3 |
@@ -2380,17 +2337,13 @@ En conséquence, la stratégie du programme Épargne ne se limite pas aux dispos
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne |
-| INDICATEUR 1.1 mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p074-t308 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de l'exonération d'impôt sur le revenu et de prélèvements sociaux du livret A et du LDD | M€ | 1730 | 1523 | 1638 | 1209 | 1189 | 1911 |
@@ -2473,16 +2426,11 @@ Pour évaluer la performance de la dépense budgétaire proprement dite, on peut
 
 ### Encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
 
-<!-- tableau id=p076-t316 pages=76 -->
-Encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p076-t410 pages=76 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des placements des assureurs finançant les entreprises | % | 58%* | 58%* | >55 | s.o | 58% | >55 |
@@ -3428,17 +3376,13 @@ Le premier versement du MES à la Grèce est intervenu le 20 août et s’est é
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées
 
-|  |
-| --- |
-| OBJECTIF N° 1 S'assurer que les conditionnalités des programmes mis en place par les États membres en difficulté en échange des prêts consentis par le MES sont respectées |
-| INDICATEUR 1.1 Taux de revues positives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de revues positives
 
 <!-- tableau id=p108-t320 pages=108 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de revues positives | % | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -3900,17 +3844,13 @@ Parmi ces bénéficiaires, huit entités (dont six collectivités de moins de 10
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire l'exposition aux emprunts à risque des collectivités territoriales et établissements publics locaux
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire l'exposition aux emprunts à risque des collectivités territoriales et établissements publics locaux |
-| INDICATEUR 1.1 Nombre de subventions accordées à des collectivités de moins de 10 000 habitants |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de subventions accordées à des collectivités de moins de 10 000 habitants
 
 <!-- tableau id=p126-t320 pages=126 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de subventions accordées à des collectivités de moins de 10 000 habitants | Nombre | s. o. | s. o. | 100 | 65 | 8 | 100 |

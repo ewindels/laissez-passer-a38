@@ -627,9 +627,9 @@ Depuis la création de la Caisse autonome, en 2007, l’ensemble des coûts de g
 
 #### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p026-t549 pages=26 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p026-t549 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -687,9 +687,9 @@ Le coût de gestion (a) représente le budget de gestion administrative voté pa
 
 #### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p028-t157 pages=28 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p028-t157 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1286,9 +1286,9 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 
 #### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pension retraite
 
+<!-- tableau id=p048-t157 pages=48 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p048-t157 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -2055,9 +2055,9 @@ La nature « fermée » du régime des mines et de celui de la SEITA conduit à 
 
 #### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pensions (tous droits)
 
+<!-- tableau id=p070-t379 pages=70 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p070-t379 pages=70 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

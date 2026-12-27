@@ -533,9 +533,9 @@ Les perspectives de croissance pour 2014 et 2015 laissent entière la VA des dis
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p022-t219 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t219 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -3765,9 +3765,9 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p114-t409 pages=114 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p114-t409 pages=114 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

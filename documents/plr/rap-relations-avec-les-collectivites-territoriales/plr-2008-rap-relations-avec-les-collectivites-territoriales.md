@@ -456,17 +456,13 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir les projets de développement local
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir les projets de développement local |
-| INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35% |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p022-t262 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % des projets dont le taux de subvention au titre de la DGE se situe entre 25% et 35% | % | 46,79% | 52,77% | 65% | 55% | 54,65% | 65% |
@@ -1855,17 +1851,13 @@ ACTION n° 03 : Dotation générale de décentralisation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir un rétablissement rapide des collectivités déstabilisées par des circonstances exceptionnelles |
-| INDICATEUR 1.1 : Délai séparant la décision de subvention de la fin de réalisation du projet |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p074-t274 pages=74 -->
+(du point de vue du contribuable)
+
 | Délai moyen de réalisation des opérations achevées dans l’année | Unité › Années | 2006 Réalisation › 3 ans | 2007 Réalisation › 3 ans et 4 mois | 2008 Prévision PAP 2008 › < 2 ans et 6 mois | 2008 Prévision mi 2008 › Indicateur abandonné dans le PAP 2009 | 2008 Réalisation › 3 ans et 6 mois | 2009 Cible PAP 2008 › < 2 et 6 mois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des opérations achevées dans le délai de cinq ans | % | 86% | 87,15 % | 99% | Indicateur abandonné dans le PAP 2009 | 93 % | 100% |
@@ -2539,17 +2531,13 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
 
-<!-- tableau id=p099-t152 pages=99 -->
-CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
+### OBJECTIF n° 1 : Accroître le degré d’intégration des groupements
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître le degré d’intégration des groupements |
-| INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle).
 
 <!-- tableau id=p099-t299 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Communautés d’agglomération | % | 0,32 | 0,28 | 0,29 | 0,30 | 0,30 |
@@ -2635,17 +2623,13 @@ Les premiers résultats de l’étude quinquennale ont été communiqués à la 
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
-<!-- tableau id=p102-t138 pages=102 -->
-CONCOURS FINANCIERS AUX DÉPARTEMENTS
+### OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités |
-| INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p102-t273 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Volumes financiers relatifs consacrés à la péréquation (en % de la DGF) | % | 9,18 | 9,77 | 10,44 | 10,93 | 11 |
@@ -2680,17 +2664,13 @@ Les premiers résultats de l’étude quinquennale ont ainsi été communiqués 
 
 ## CONCOURS FINANCIERS AUX RÉGIONS
 
-<!-- tableau id=p104-t141 pages=104 -->
-CONCOURS FINANCIERS AUX RÉGIONS
+### OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la péréquation des ressources entre collectivités |
-| INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p104-t276 pages=104 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | En % de la DGF | % | 1,94 | 2,26 | 2,55 | 2,86 | 2,75 |

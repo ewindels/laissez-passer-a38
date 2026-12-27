@@ -12586,9 +12586,9 @@ Le remplacement : le MENJ s’est engagé à améliorer le remplacement des pro
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p324-t468 pages=324 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p324-t468 pages=324 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -12803,9 +12803,9 @@ La cible de coût moyen de fonctionnement immobilier par agent est estimée à m
 
 #### 3.2 – Ratio d'efficience bureautique
 
+<!-- tableau id=p329-t501 pages=329 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p329-t501 pages=329 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -12855,9 +12855,9 @@ Cette stratégie implique une hausse du coût unitaire d’équipement et un ren
 
 #### 3.3 – Efficience de la gestion immobilière
 
+<!-- tableau id=p330-t504 pages=330 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p330-t504 pages=330 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -12967,9 +12967,9 @@ En ce qui concerne les services déconcentrés, le ratio prévisionnel 2023 rela
 
 #### 3.4 – Respect des coûts et délais des grands projets
 
+<!-- tableau id=p332-t698 pages=332 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p332-t698 pages=332 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -13071,9 +13071,9 @@ Les sous-indicateurs de la cible 2022 n’intégraient pas le projet relatif au 
 
 #### 3.5 – Efficience de la fonction achat
 
+<!-- tableau id=p335-t204 pages=335 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p335-t204 pages=335 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

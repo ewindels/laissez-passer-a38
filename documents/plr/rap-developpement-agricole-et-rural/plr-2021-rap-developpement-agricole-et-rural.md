@@ -406,11 +406,11 @@ Il faut noter :
 
 #### 1 – Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
 
-#### INDICATEUR
-
-1.1 – Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie », « Anticipation et adaptation aux dynamiques globales de changement " du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 (du point de vue du citoyen)
+#### INDICATEUR 1.1 – Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie », « Anticipation et adaptation aux dynamiques globales de changement " du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p020-t381 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | 72 | 72,07 | >70 |  | 70 | >75 |

@@ -511,17 +511,13 @@ ii) La mise en place d’une Europe qui protège a été et continuera à être 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité internationale et la sécurité des Français
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité internationale et la sécurité des Français |
-| INDICATEUR 1.1 Évaluation de la politique de coopération, de sécurité et de défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p023-t308 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de hauts responsables étrangers en activité, formés par la France (sous l'égide de la DCSD) | % | 43 | 40 | 40,2 | SO | 40 | 44,5 |
@@ -680,16 +676,11 @@ Le nombre de visites sur l’ensemble des pages des Conseils aux voyageurs a bai
 
 ### Promouvoir le multilatéralisme et construire l'Europe
 
-<!-- tableau id=p027-t651 pages=27 -->
-Promouvoir le multilatéralisme et construire l'Europe
-
-|  |
-| --- |
-| INDICATEUR 2.1 Optimiser l'effort français en faveur du maintien de la paix |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p027-t732 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des mandats des opérations de maintien de la paix (OMP) | % | 25 | 67 | 20 | 67 | 23 | 20 |
@@ -3475,17 +3466,13 @@ La promotion et la défense des intérêts français dans la conception et le d�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p101-t127 pages=101 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'influence culturelle de la France en Europe et dans le monde |
-| INDICATEUR 1.1 Diffusion de la langue française |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diffusion de la langue française
 
 <!-- tableau id=p101-t308 pages=101 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Nombre d’élèves inscrits dans un cursus bilingue au sein d’un établissement Label FrancEducation | Nombre | 65 000 | 95 743 | 115 000 | ND | 110 000 | 150 000 |
@@ -3584,16 +3571,11 @@ L'application n'a pas évolué en 2018 ni fait l'objet d'un financement, mais el
 
 ### Renforcer le développement international
 
-<!-- tableau id=p104-t310 pages=104 -->
-Renforcer le développement international
-
-|  |
-| --- |
-| INDICATEUR 2.1 Appui au commerce extérieur |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Appui au commerce extérieur
 
 <!-- tableau id=p104-t391 pages=104 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Solde du commerce extérieur hors énergie | milliards d'euros | -34,5 | -41,2 | -48,0 | N.D. | -32,5 | N.D. |
@@ -3722,16 +3704,11 @@ En 2018, la Banque de France a annoncé une importante révision des recettes de
 
 ### Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p108-t152 pages=108 -->
-Améliorer le pilotage et l'efficience dans la gestion des crédits
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dynamisation des ressources externes
 
 <!-- tableau id=p108-t233 pages=108 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 161 | 165 | 154 | N.D. | 175 | 154 |
@@ -6469,17 +6446,13 @@ En fin de gestion, 11,3 M€ en AE et 11,7 M€ en CP ont ainsi été annulés s
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p174-t127 pages=174 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p174-t308 pages=174 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 11,5 | 11,7 | 10 | 11,5 | 13 | 10 |

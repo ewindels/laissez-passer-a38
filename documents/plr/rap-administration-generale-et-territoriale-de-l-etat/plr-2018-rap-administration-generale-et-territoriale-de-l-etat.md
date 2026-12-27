@@ -430,17 +430,13 @@ INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les centre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la prévention des risques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la prévention des risques |
-| INDICATEUR 1.1 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p018-t312 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité | % | 90,6 | 86,6 | 96 | 95 | 91,9 | 96 |
@@ -549,16 +545,11 @@ La sécurité nationale constitue une priorité pour les préfectures qui assure
 
 ### Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
 
-<!-- tableau id=p020-t406 pages=20 -->
-Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part
 
 <!-- tableau id=p020-t511 pages=20 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part | ‰ | 0,57 | 0,72 | 2,7 | 0,8 | 1,3 | 3 |
@@ -634,16 +625,11 @@ Le résultat de l’indicateur est de 96,6 % en 2018, dépassant la prévision a
 
 ### Moderniser et rationaliser le contrôle de légalité et le contrôle budgétaire
 
-<!-- tableau id=p022-t514 pages=22 -->
-Moderniser et rationaliser le contrôle de légalité et le contrôle budgétaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de contrôle des actes des collectivités locales et établissements publics |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p022-t595 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrôle des actes prioritaires reçus en préfecture | % | 90,6 | 90 | 95 | 92 | 90,4 | 97 |
@@ -730,16 +716,11 @@ Le taux d’actes transmis via le système d’information @CTES atteint 60,5 % 
 
 ### Développer les actions de modernisation et de qualité
 
-<!-- tableau id=p024-t540 pages=24 -->
-Développer les actions de modernisation et de qualité
-
-|  |
-| --- |
-| INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- tableau id=p024-t621 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0 | % | 98 | SO | SO | SO | SO | SO |
@@ -2586,17 +2567,13 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t127 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF N° 1 Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p069-t308 pages=69 -->
+(du point de vue du contribuable)
+
 | 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP 2019 s.o. | 2018 Réalisation | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales 2015 | €/électeur inscrit | 3,42 | s.o. | s.o. | s.o. |  | s.o. |
@@ -3558,17 +3535,13 @@ Au titre de l’immobilier d’administration centrale, le ministère a poursuiv
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p093-t127 pages=93 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la fonction juridique du ministère |
-| INDICATEUR 1.1 mission Taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p093-t308 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour le contentieux des étrangers devant les juridictions administratives et judiciaires | % | 80 | 78,11 | 81 |  | 79,51 | 82 |
@@ -3606,16 +3579,11 @@ Pour évaluer le taux de réussite des « autres contentieux » devant les jurid
 
 ### Améliorer la performance des fonctions supports
 
-<!-- tableau id=p094-t267 pages=94 -->
-Améliorer la performance des fonctions supports
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p094-t348 pages=94 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 82,32 | 85,8 | 85 | 86 | 85,5 | 90 |

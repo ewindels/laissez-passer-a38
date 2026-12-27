@@ -404,14 +404,11 @@ Service à compétence nationale depuis l’intégration des artificiers de la p
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n°1 : Assurer un appui aérien à la lutte contre les feux de forêts (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Assurer un appui aérien à la lutte contre les feux de forêts (du point de vue du contribuable) |
-| Cet objectif répond à l’action 1, « Participation à la lutte contre les feux de forêts », du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance. INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-<!-- /tableau -->
+Cet objectif répond à l’action 1, « Participation à la lutte contre les feux de forêts », du programme. Les taux de disponibilité opérationnelle (indicateur n°1) sont les taux contractuels du marché de maintenance des avions de la sécurité civile. Les avions étant utilisés dans des conditions extrêmes (interventions sur feux de forêts), la flotte vieillit vite. Maintenir sa disponibilité opérationnelle requiert donc des efforts importants de maintenance.
+
+## INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p025-t349 pages=25 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |

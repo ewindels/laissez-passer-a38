@@ -859,17 +859,13 @@ ACTION n° 09 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal) |
-| INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
 
 <!-- tableau id=p027-t262 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des impôts acquittés spontanément à la DGI | % | 98,75* | ND** | 98-98,5 | 98-98,5 | 98,03 | 98-98,5 |
@@ -958,10 +954,7 @@ En 2007, les résultats obtenus en matière de mise en oeuvre effective des enga
 
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales. La réalisation 2005 correspond à l'ancien périmètre. Depuis 2006, la définition de l’indicateur est plus restrictive : seuls sont retenus dans le périmètre les cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance déclarative après mise en demeure) et le niveau de ces dernières (il est nécessaire qu’elles dépassent un montant de 7500 euros et qu’elles représentent plus de 30% des droits éludés).
 
-<!-- tableau id=p030-t359 pages=30 -->
-| INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2.
 
 <!-- tableau id=p030-t402 pages=30 -->
 (du point de vue du citoyen)
@@ -3086,17 +3079,13 @@ ACTION n° 05 : Prestations d’appui et support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration |
-| INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
 
 <!-- tableau id=p087-t262 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public. | % | 50,92 | 53,34 | 51,25 | 52 | 53,77 | 52 |
@@ -3262,12 +3251,9 @@ Commentaires techniques : Cet indicateur vise à mesurer les gains induits par l
 | Dépenses de fonctionnement du plateau technique de base par agent. | En K€ | 3,66 | 3,61 | 4 |  |  | 4 |
 <!-- /tableau -->
 
-<!-- tableau id=p092-t555 pages=92 -->
 Commentaires techniques : Cet indicateur n’est pas disponible en 2007 et a été abandonné dans le PAP 2008.
 
-| INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total.
 
 <!-- tableau id=p092-t598 pages=92 -->
 (du point de vue du contribuable)

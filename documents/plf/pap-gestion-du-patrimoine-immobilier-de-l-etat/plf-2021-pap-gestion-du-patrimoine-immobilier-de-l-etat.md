@@ -552,10 +552,10 @@ Toutefois, une évaluation basée sur la valeur nette comptable des bureaux remi
 
 Le point de départ de l'indicateur est la date de remise au Domaine, à partir de laquelle il est constaté que le bien n'est plus utile à l'activité de l'administration occupante, et qu’est donnée à la DIE la possibilité de rechercher une nouvelle destination à l'immeuble. Le délai de 36 mois est celui durant lequel, dans le cadre de la gestion immobilière, une solution viable peut généralement être adoptée. Seuls sont concernés les bureaux, cœur de la politique immobilière de l’État, à l'exclusion de biens spécifiques (biens militaires, médico-sociaux ou d'enseignement en particulier).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p028-t608 pages=28 -->
-1.1 – Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

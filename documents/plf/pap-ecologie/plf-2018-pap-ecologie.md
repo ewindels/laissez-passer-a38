@@ -7919,16 +7919,13 @@ Sous-indicateur 1.2.3 Cet indicateur reflète la capacité de l’établissement
 
 ### Cérema : devenir le centre de ressources et d'expertises partagé entre l'Etat et les collectivités territoriales, en appui aux politiques publiques d'aménagement durable des territoires
 
-<!-- tableau id=p235-t614 pages=235 -->
-Cérema : devenir le centre de ressources et d'expertises partagé entre l'Etat et les collectivités territoriales, en appui aux politiques publiques d'aménagement durable des territoires
+Un des axes majeurs fixés dans le projet stratégique du Cérema, approuvé en 2015 par le conseil d’administration de l’établissement, était le développement de partenariats avec les collectivités territoriales, notamment en mobilisant une part croissante de la SCSP (objectif de 10 % en 2020) pour déployer de nouvelles offres à destination de celles-ci.
 
-|  |
-| --- |
-| Un des axes majeurs fixés dans le projet stratégique du Cérema, approuvé en 2015 par le conseil d’administration de l’établissement, était le développement de partenariats avec les collectivités territoriales, notamment en mobilisant une part croissante de la SCSP (objectif de 10 % en 2020) pour déployer de nouvelles offres à destination de celles-ci. INDICATEUR 2.1 Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales
 
 <!-- tableau id=p235-t732 pages=235 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de l'activité du Cérema réalisée dans le cadre d'actions de partenariat et d'innovation (API) en relation avec les collectivités territoriales | % | 2,0 | 5,0 | SO | 6,0 | 7,0 | 9,0 |

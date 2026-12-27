@@ -760,17 +760,13 @@ Les principales opérations immobilières financées en 2019 sur le CAS sont les
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t128 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser le parc immobilier de l'Etat
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser le parc immobilier de l'Etat |
-| INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p030-t277 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus, rapportée à l'ensemble des surfaces des bureaux domaniaux de l'Etat | % m² SUB | 22,55 | 23 | 21 | 22,5 | 34,87 | 20 |

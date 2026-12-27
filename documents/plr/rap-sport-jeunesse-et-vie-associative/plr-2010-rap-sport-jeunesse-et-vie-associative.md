@@ -818,9 +818,9 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p031-t277 pages=31 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p031-t277 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1001,9 +1001,9 @@ Par rapport à 2009, les résultats constatés en 2010 montrent une stabilité d
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p038-t212 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t212 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3162,12 +3162,7 @@ ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et d
 
 ### OBJECTIF n° 1 : Soutenir les initiatives et les projets des jeunes
 
-<!-- tableau id=p098-t232 pages=98 -->
-OBJECTIF n° 1 : Soutenir les initiatives et les projets des jeunes
-
-| INDICATEUR 1.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir"
 
 <!-- tableau id=p098-t268 pages=98 -->
 (du point de vue du citoyen)
@@ -3354,9 +3349,9 @@ Source des données : Fonds d’expérimentations pour la jeunesse.
 
 ### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p102-t394 pages=102 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p102-t394 pages=102 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4917,10 +4912,7 @@ Commentaires techniques
 
 Cet indicateur interministériel correspond au ratio effectifs gérants / effectifs gérés. Il a été calculé en tenant compte de la gestion commune des programmes 124 et 210. L’effectif gérant est exprimé en ETP et l’effectif géré en unités physiques. Le ratio est obtenu en rapportant le nombre de gérants (383 ETP) à l’effectif intégralement géré (12.269 agents). Il est signalé que les changements de périmètre intervenus entre 2009 et 2010 (gestion commune des programmes 124 et 210 et mise en place des ARS notamment) conduisent à d’importantes évolutions tant du nombre de gérés que du nombre de gérants. En conséquence, les ratios 2010 et 2009 ne sont pas totalement homogènes. Cet indicateur ne couvre que les effectifs intégralement gérés, à savoir les agents affectés en administration centrale et dans les directions chargées de la cohésion sociale, de la jeunesse et des sports. Sont donc exclus du périmètre de l’indicateur les agents affectés en ARS ainsi que, pour le secteur sport-jeunesse la population des personnels administratifs, techniques, ouvriers et de service (ATOS) qui relèvent pour leur gestion du ministère de l’éducation nationale. Source des données : DRH
 
-<!-- tableau id=p149-t495 pages=149 -->
-| INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p149-t531 pages=149 -->
 (du point de vue du citoyen)

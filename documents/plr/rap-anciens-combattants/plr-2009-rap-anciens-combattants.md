@@ -667,17 +667,13 @@ ACTION n° 02 : Politique de mémoire
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de défense par une JAPD de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Sensibiliser chaque classe d’âge à l’esprit de défense par une JAPD de qualité et pour un coût maîtrisé |
-| INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
 <!-- tableau id=p027-t274 pages=27 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction de l’"usager" de la JAPD | % | 90,7 | 89 | 90 | 80 | 81,5 | >= 90 |
@@ -2557,17 +2553,13 @@ ACTION n° 05 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p071-t127 pages=71 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Liquider les dossiers au moindre coût, avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 <!-- tableau id=p071-t274 pages=71 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de pensions traités par agent | Nombre | 106 | 96 | 103 | sans objet | 90 | 103 |
@@ -5086,17 +5078,13 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p128-t127 pages=128 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer le délai de paiement des dossiers d’indemnisation des victimes de spoliations après l’émission des recommandations favorables
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le délai de paiement des dossiers d’indemnisation des victimes de spoliations après l’émission des recommandations favorables |
-| INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après émission de la recommandation |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après émission de la recommandation
 
 <!-- tableau id=p128-t286 pages=128 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après émission de la recommandation | Mois | 5,3 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |
@@ -5110,10 +5098,7 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 
 L’objectif prioritaire pour l’année 2009 était de régler les dossiers avec un profond souci d’équité et d’apporter une réponse aux intéressés dans les délais aussi satisfaisants que possible. L’objectif 2009 est maintenu.
 
-<!-- tableau id=p128-t643 pages=128 -->
-| INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après émission de la recommandation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après émission de la recommandation
 
 <!-- tableau id=p128-t686 pages=128 -->
 (du point de vue de l’usager)

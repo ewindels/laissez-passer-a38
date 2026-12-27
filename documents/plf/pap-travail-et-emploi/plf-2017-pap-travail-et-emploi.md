@@ -555,16 +555,13 @@ L’organisation du volet performance du programme 102 reste inchangé pour l’
 
 ### Favoriser l’accès et le retour à l’emploi
 
-<!-- tableau id=p026-t262 pages=26 -->
-Favoriser l’accès et le retour à l’emploi
+Cet objectif consiste, d’une part, en l’amélioration des perspectives de retour à l’emploi des demandeurs d’emploi et en particulier des publics les plus fragiles, notamment en prévenant l’éloignement durable du marché du travail, et d’autre part, en la mise en place des conditions d’un retour à l’emploi.
 
-|  |
-| --- |
-| Cet objectif consiste, d’une part, en l’amélioration des perspectives de retour à l’emploi des demandeurs d’emploi et en particulier des publics les plus fragiles, notamment en prévenant l’éloignement durable du marché du travail, et d’autre part, en la mise en place des conditions d’un retour à l’emploi. INDICATEUR 1.1 Nombre de retours à l’emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de retours à l’emploi
 
 <!-- tableau id=p026-t380 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l’emploi | Nombre | 3 613 870 | 3 729 507 | \+2 % | \+2 % | \+2,5 % | \+3 % |

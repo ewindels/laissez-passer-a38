@@ -8004,9 +8004,9 @@ AAE : La DRHAAE assure un pilotage mensuel des échéances contractuelles afin d
 
 #### 2.1 – Respect des délais et des coûts des grands projets d'infrastructure
 
+<!-- tableau id=p214-t449 pages=214 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p214-t449 pages=214 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8044,9 +8044,9 @@ La modernisation des fonctions immobilières et infrastructures ministérielles 
 
 #### 2.2 – Respect des délais et des coûts des projets informatiques
 
+<!-- tableau id=p215-t292 pages=215 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p215-t292 pages=215 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8086,9 +8086,9 @@ Les écarts en hausse s’expliquent d’une part par l’évolution naturelle d
 
 #### 2.3 – Efficience de la fonction achat
 
+<!-- tableau id=p216-t190 pages=216 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p216-t190 pages=216 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

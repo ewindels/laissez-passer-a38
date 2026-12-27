@@ -607,17 +607,13 @@ Les fonds ont été versés par la CDC fin 2015 sur le fonds de concours créé 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative
 
-|  |
-| --- |
-| OBJECTIF N° 1 Moderniser la diffusion légale en développant l’offre numérique et rendre plus efficace la contribution à l’information administrative |
-| INDICATEUR 1.1 Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » ) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » )
 
 <!-- tableau id=p026-t320 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visiteurs sur le site BOAMP | Visiteurs uniques | 149 000 | 174 000 | 160 000 |  | 164 098 | 170 000 |
@@ -664,16 +660,11 @@ Dans un objectif de développement et d’amélioration des services publics num
 
 ### Optimiser la production et la diffusion des données
 
-<!-- tableau id=p027-t587 pages=27 -->
-Optimiser la production et la diffusion des données
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p027-t668 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de la visite sur le site Légifrance | € | 0,20 | 0,16 | 0,21 | 0,16 | ND | 0,25 |
@@ -1323,16 +1314,11 @@ Le taux d’emploi de travailleurs handicapés en 2015 (4,1 %) est légèrement 
 
 ### Rationaliser l’occupation du parc immobilier
 
-<!-- tableau id=p048-t604 pages=48 -->
-Rationaliser l’occupation du parc immobilier
-
-|  |
-| --- |
-| INDICATEUR 2.1 transversal Efficience de la gestion immobilière |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p048-t684 pages=48 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio SUN / SUB | % | 51 | 51 | 52 |  | 52 | 52 |

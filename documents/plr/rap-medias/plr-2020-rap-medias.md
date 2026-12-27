@@ -470,17 +470,13 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer au développement de l'Agence France-Presse et à la qualité de sa gestion |
-| INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t274 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du chiffre d'affaires vidéo | % | 10,6 | 9,1 | Non connu | 16 | 12,6 | Sans objet |
@@ -499,10 +495,10 @@ Le chiffre d’affaires des régions hors Europe exclut la France, l’Europe, e
 
 Sources des données  : AFP.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Croissance des charges
 
 <!-- tableau id=p022-t601 pages=22 -->
-1.2 – Croissance des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -538,10 +534,10 @@ Les charges de personnel seraient maîtrisées et se réduiraient de -2,2 % pri
 
 ### 2 – Veiller au maintien du pluralisme de la presse
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Diffusion de la presse
 
 <!-- tableau id=p023-t584 pages=23 -->
-2.1 – Diffusion de la presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,10 +572,10 @@ Le sous-indicateur 2.1.2 quantifie l’évolution du nombre de visites des sites
 
 ### 3 – Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-### INDICATEUR
+### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p024-t524 pages=24 -->
-3.1 – Effet de levier des aides directes d'investissement à la presse (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +588,10 @@ L’effet de levier de l’aide à l’investissement du fonds stratégique pour
 
 Source des données : DGMIC
 
-### INDICATEUR
+### INDICATEUR 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p024-t731 pages=24 -->
-3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,10 +623,10 @@ En 2020, 99 % des aides directes ont profité aux titres d’information politi
 
 ### 4 – Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p025-t670 pages=25 -->
-4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,17 +1918,13 @@ En ce qui concerne le secteur du cinéma, le dispositif de soutien exceptionnel 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t128 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR    mission 1.1 – Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p064-t274 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nb | 926 231 | 920 818 | 920 000 | 385 000 | 338 068 | 920 000 |
@@ -1956,10 +1948,10 @@ Sources des données :
 
 3e ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p064-t631 pages=64 -->
-1.2 – Amélioration de l'accès au document écrit (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2002,10 +1994,10 @@ Bien évidemment, la crise sanitaire a profondément impacté les bibliothèques
 
 ### 2 – Soutenir la création et la diffusion du livre
 
-### INDICATEUR
+### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p066-t354 pages=66 -->
-2.1 – Renouvellement de la création éditoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2023,10 +2015,10 @@ Sources des données :
 
 2e ligne : base bibliographique Electre. La classification Dewey, utilisée par la base bibliographique Electre, qui recense tous les ouvrages commercialisés en France, permet de cerner finement les secteurs considérés comme relevant de la vente lente : art et bibliophilie, littérature classique, littérature étrangère, littérature scientifique et technique, philosophie, sciences humaines et sociales, poésie et théâtre.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p066-t631 pages=66 -->
-2.2 – Part de marché des librairies indépendantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

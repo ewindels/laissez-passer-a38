@@ -413,10 +413,10 @@ Cet objectif d’efficacité socio-économique, rattaché à l’action n°01 «
 
 L’indicateur compare la performance du dispositif ultramarin par rapport aux entreprises hexagonales analogues.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p018-t597 pages=18 -->
-1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -471,10 +471,10 @@ L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’inse
 <!-- p. 20 -->
 <!-- entete-page: 20 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p020-t177 pages=20 -->
-2.1 – Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +532,10 @@ La crise sanitaire va également avoir des effets sur la performance du disposit
 
 Enfin, il est à noter que le nouveau sous-indicateur (2.1.2 "Taux d'insertion des volontaires féminines du SMA") fait son apparition pour mieux mesurer l'impact du SMA dans le cadre de la politique de promotion de l'égalité hommes-femmes. Le SMA s'est fixé comme objectif global de féminisation des effectifs des volontaires une cible de 30 %.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p021-t317 pages=21 -->
-2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2007,10 +2007,10 @@ La politique conduite par le ministère des outre-mer au travers de l’action n
 
 L’indicateur relatif à la « fluidité du parc de logements sociaux », mesure à la fois la demande et la tension sur le parc social ultramarin ainsi que l’efficacité des réponses apportées. Il est identique à l’indicateur 1.1 du programme 135 « Urbanisme, territoires et amélioration de l’habitat », utilisé pour suivre l’action de l’État dans l’Hexagone. Une comparaison des situations est ainsi rendue possible.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p065-t587 pages=65 -->
-1.1 – Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,10 +2072,10 @@ L’aménagement et le développement durable des territoires soutenu par ses ac
 <!-- p. 67 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conditions de vie outre-mer Programme n° 123 67 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de réalisation des projets d'investissement du programme 123
 
 <!-- tableau id=p067-t177 pages=67 -->
-2.1 – Taux de réalisation des projets d'investissement du programme 123 (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

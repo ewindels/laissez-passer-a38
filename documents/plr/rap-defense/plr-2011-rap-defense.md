@@ -5141,9 +5141,9 @@ La posture de dissuasion nucléaire a été tenue dans la continuité tout au lo
 
 ### INDICATEUR 2.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p129-t577 pages=129 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p129-t577 pages=129 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2009 Réalisation › 98/100/100 › 17/70/41 › 71/40/73/81 | 2010 Réalisation › 98,6/100/95 › 53/79/32 › 69/77/60/57 | 2011 Prévision PAP 2011 › 100/100/95 › 75/75/52/50 › 65/75/67/54 | 2011 Prévision mi 2011 › 98,5/100/82,5 › 75/75/50/50 › 70/50/65/70 | 2011 Réalisation › 98,5/100/82,6 › 67/100/33/50 › 81/53/69/80 | 2013 Cible PAP 2011 › 100/100/90 › 75/75/50/50 › 65/65/67/54 |
@@ -9810,9 +9810,9 @@ ACTION n° 10 : Restructurations
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p245-t277 pages=245 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p245-t277 pages=245 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -16287,9 +16287,9 @@ ACTION n° 12 : Parts étrangères et programmes civils
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p392-t277 pages=392 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p392-t277 pages=392 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -16569,9 +16569,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p396-t573 pages=396 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p396-t573 pages=396 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

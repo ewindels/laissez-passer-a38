@@ -767,10 +767,7 @@ Précisions méthodologiques
 
 Premier sous-indicateur : moyenne mensuelle sur l’année du nombre de demandeurs d’emploi indemnisés et non indemnisés ayant fait l’objet par Pôle emploi d’une décision de radiation ou d’un signalement sans radiation, rapporté au nombre de demandeurs d’emploi. Deuxième sous-indicateur : nombre de dossiers reçus rapporté au nombre de dossiers transmis par Pôle emploi. Sont considérés comme reçus les dossiers transmis par Pôle emploi dont la recevabilité a été acceptée par les services déconcentrés. Seuls les dossiers concernant les motifs dits « prioritaires » sont pris en compte (refus d’élaborer ou d’actualiser le PPAE, refus d’ORE, fausses déclarations). Troisième sous-indicateur : nombre de dossiers traités par les services déconcentrés rapporté au nombre de dossiers recevables. Sont considérés comme reçus les dossiers transmis par Pôle emploi dont la recevabilité a été acceptée par les services déconcentrés. Sont considérés comme traités les dossiers ayant fait l’objet d’une décision de suppression ou de réduction du revenu de remplacement ainsi que les dossiers n’ayant pas abouti à une sanction. Seuls les dossiers concernant les motifs dits « prioritaires » sont pris en compte (refus d’élaborer ou d’actualiser le PPAE, refus d’ORE, fausses déclarations). Source : Pôle emploi et services déconcentrés (DDTEFP jusqu’à la mise en place des DIRECCTE)
 
-<!-- tableau id=p032-t350 pages=32 -->
-| INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs
 
 <!-- tableau id=p032-t386 pages=32 -->
 (du point de vue du contribuable)
@@ -906,9 +903,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion.
 
+<!-- tableau id=p035-t286 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t286 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3467,9 +3464,9 @@ Numérateur : nombre de conventions de cellule de reclassement entreprises (conv
 
 ### INDICATEUR 3.3 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p106-t681 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t681 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3488,9 +3485,9 @@ Sources des données : Le SI PSE est opérationnel depuis le second semestre 200
 
 ### INDICATEUR 3.4 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p107-t207 pages=107 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p107-t207 pages=107 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3596,10 +3593,7 @@ L’indicateur a pour finalité d’identifier la croissance de l’emploi dans 
 
 A – Nombre annuel d’heures travaillées par les salariés des particuliers employeurs. Ce nombre est déterminé à partir des données fournies par l’IRCEM B – Nombre annuel des heures travaillées par les salariés des structures agréées prestataires. Ce nombre est calculé à partir des données du tableau de bord des politiques de l’emploi publié mensuellement par la DARES. C – Nombre annuel d’heures travaillées par les assistantes maternelles employées par les particuliers employeurs. Ce nombre est déterminé à partir des données fournies par l’IRCEM (nombre d’assistantes maternelles * 39 heures hebdomadaires * 47 semaines) et confirmées par BIPE. (A + B + C de l’année N) – (A + B + C de l’année N-1)  * 100 (A + B +C de l’année N-1) Source de données : ANSP, BIPE, IRCEM
 
-<!-- tableau id=p110-t261 pages=110 -->
-| INDICATEUR 5.2 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées.
 
 <!-- tableau id=p110-t297 pages=110 -->
 (du point de vue du citoyen)
@@ -5404,9 +5398,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p160-t642 pages=160 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p160-t642 pages=160 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

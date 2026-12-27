@@ -1032,10 +1032,7 @@ Précisions méthodologiques :
 
 - Sources : MEN - DEP - Champ : Enseignements public et privé sous contrat, France métropolitaine + DOM Cet indicateur compare la « fluidité » des parcours scolaires en élémentaire entre les réseaux ambition réussite, les réseaux de réussite scolaire et le reste du secteur public. Il est construit à partir du flux d’élèves venant des écoles publiques de chacun de ces ensembles qui entrent en 6ème dans les établissements publics et privés, avec un âge supérieur à l’âge « normal ».
 
-<!-- tableau id=p038-t438 pages=38 -->
-| INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.5 : Ecarts des taux d’encadrement (nombre d’élèves par classe) entre RAR, RRS, et hors EP
 
 <!-- tableau id=p038-t481 pages=38 -->
 (du point de vue du citoyen)
@@ -3191,10 +3188,7 @@ Précisions méthodologiques :
 <!-- p. 102 -->
 <!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
-<!-- tableau id=p102-t113 pages=102 -->
-| INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en RAR - hors EP et en RRS - hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.4 : Ecart des taux d’encadrement en collège (Elèves par division) en RAR - hors EP et en RRS - hors EP
 
 <!-- tableau id=p102-t156 pages=102 -->
 (du point de vue du citoyen)
@@ -3534,10 +3528,7 @@ Précisions méthodologiques :
 
 - absences non remplacées d'enseignants pour formation, - absences non remplacées d'enseignants pour des raisons individuelles : raisons médicales, congés statutaires (activités syndicales, congés d'adoption, autorisations d'absence). Ces deux dernières catégories de raisons sont regroupées dans le deuxième sous - indicateur « pour absence d’enseignants non remplacées ». La structure des répondants respecte la structure de l'échantillon.
 
-<!-- tableau id=p109-t481 pages=109 -->
-| INDICATEUR 7.4 : Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.4 : Pourcentage de collèges et de lycées professionnels à faibles effectifs (moins de 200 élèves)
 
 <!-- tableau id=p109-t524 pages=109 -->
 (du point de vue du contribuable)
@@ -6686,10 +6677,7 @@ Cet objectif majeur traduit l’ambition de la communauté nationale pour l’é
 
 - d'une part, en référence aux éléments constitutifs des repères définis pour le premier et le deuxième palier du socle commun, repères qui précisent les compétences de base qu’il est indispensable que chaque élève maîtrise à chaque stade, - d’autre part, en référence aux programmes de l’école qui définissent les objectifs des enseignements. Pour ce qui concerne les langues vivantes étrangères, le référentiel choisi en fin de CM2 est le niveau A1 du cadre européen commun de référence, ce qui permettra à terme de situer le niveau de nos élèves parmi l'ensemble européen. Une attention particulière est portée à l’évolution de l’enseignement de l’allemand. S'agissant de la maîtrise des technologies de l’information et de la communication, la référence est le B2i (Brevet informatique et Internet) ; l'attestation du niveau 1 du B2i étant délivrée après évaluation de chaque élève selon un protocole fixé au niveau national.
 
-<!-- tableau id=p209-t583 pages=209 -->
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les 3 compétences du palier 1 du socle commun
 
 <!-- tableau id=p209-t625 pages=209 -->
 (du point de vue du citoyen)
@@ -10935,10 +10923,7 @@ Précisions méthodologiques :
 
 - Commentaires : Les premières valeurs, relatives à l’année 2006, ont été inscrites dans le RAP 2006. La méthode de calcul tient compte des emplois en dotation dans les établissements et du coût standard de ces emplois par catégorie. Les emplois mis en dotation dans les établissements ne sont pris en compte que pour la quote-part qui est au service de la formation au sens strict. Les emplois au titre de la vie scolaire, par exemple, ne sont pris en compte que partiellement pour tenir compte des besoins liés à l’hébergement et à la restauration des élèves internes et demi-pensionnaires. Les valeurs prévisionnelles, en augmentation de 1% par an, tiennent compte d’une part de l’augmentation du coût standard des différentes catégories d’agents (valeur du point d’indice, G.V.T. ...) et d’autre part de l’amélioration de la productivité.
 
-<!-- tableau id=p325-t597 pages=325 -->
-| INDICATEUR 2.2 : Taux d’heures d’enseignement délivrées devant moins de 11 élèves (enseignement public) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Taux d’heures d’enseignement délivrées devant moins de 11 élèves (enseignement public)
 
 <!-- tableau id=p325-t640 pages=325 -->
 (du point de vue du contribuable)

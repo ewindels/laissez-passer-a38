@@ -534,9 +534,9 @@ Le recouvrement des recettes publiques s’appuie sur :
 
 ### INDICATEUR 1.1 : Taux de déclaration et de recouvrement spontanés (civisme)
 
+<!-- tableau id=p023-t525 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t525 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4769,9 +4769,9 @@ L’objectif de 70 % des agents de catégorie C suivant chaque année une action
 
 ### INDICATEUR 3.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p126-t244 pages=126 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p126-t244 pages=126 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4878,9 +4878,9 @@ L’indicateur relatif à l’efficience immobilière répond aux exigences fix�
 
 ### INDICATEUR 5.1 : Gains relatifs aux actions achat interministérielles animées par le SAE
 
+<!-- tableau id=p129-t333 pages=129 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p129-t333 pages=129 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4902,9 +4902,9 @@ Les gains attendus de la réforme des achats de l’État sont d’ordre quantit
 
 ### INDICATEUR 5.2 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p130-t157 pages=130 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p130-t157 pages=130 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4922,9 +4922,9 @@ Les ministères économiques et financiers à l’instar de tous les autres mini
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p130-t472 pages=130 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p130-t472 pages=130 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4959,9 +4959,9 @@ Plusieurs facteurs sont susceptibles d’atténuer, dans un premier temps, l’a
 
 ### INDICATEUR 5.4 : Ratio d’efficience bureautique
 
+<!-- tableau id=p131-t306 pages=131 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p131-t306 pages=131 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4987,9 +4987,9 @@ Depuis 2008, des évolutions ont été apportées à la définition du dénomina
 
 ### INDICATEUR 5.5 : Efficience de la gestion immobilière
 
+<!-- tableau id=p132-t157 pages=132 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p132-t157 pages=132 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6442,9 +6442,9 @@ L’indice global de dématérialisation (indicateur 2.2) mesure les progrès du
 
 ### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p172-t304 pages=172 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p172-t304 pages=172 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -8780,10 +8780,7 @@ Au regard de la nécessité de conduire un pilotage stratégique des politiques 
 
 La prévision du PAP 2014 devrait se situer à un niveau comparable aux prévisions précédentes, soit 56 %, du fait de la poursuite des chantiers répondant aux objectifs de convergence ou d’harmonisation interministérielle. Les conclusions des travaux de l’agenda social de la fonction publique qui interviendront en 2014 ainsi que la mise en œuvre des plans de chaque programme ministériel de modernisation et de simplification permettront de définir de nouveaux engagements réciproques et d’affiner la cible à partir de 2015.
 
-<!-- tableau id=p242-t312 pages=242 -->
-| INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique s’inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p242-t348 pages=242 -->
 (du point de vue du contribuable)

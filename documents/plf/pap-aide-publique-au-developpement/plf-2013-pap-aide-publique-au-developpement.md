@@ -316,9 +316,9 @@ Le nouvel indicateur 1.2 « Répartition des engagements multilatéraux selon le
 
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p018-t595 pages=18 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p018-t595 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1587,9 +1587,9 @@ Le document cadre définit des cibles de répartition des ressources budgétaire
 
 ### INDICATEUR 3.1 : Concentration des subventions
 
+<!-- tableau id=p057-t248 pages=57 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p057-t248 pages=57 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

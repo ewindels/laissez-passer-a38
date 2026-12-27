@@ -343,9 +343,9 @@ La JDC au service d’une politique globale en faveur de la jeunesse. En liaison
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JDC
 
+<!-- tableau id=p018-t277 pages=18 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p018-t277 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1771,9 +1771,9 @@ Par ailleurs, les excellents résultats obtenus par l’ONAC-VG en 2012 –  ma�
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p054-t265 pages=54 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p054-t265 pages=54 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

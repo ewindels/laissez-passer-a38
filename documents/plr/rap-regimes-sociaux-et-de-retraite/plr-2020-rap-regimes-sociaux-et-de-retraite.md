@@ -387,17 +387,13 @@ Les rapports d’activité des deux caisses de retraite retracent de manière d�
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t128 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 – Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif de développement de l'emploi |
-| INDICATEUR 1.1 – Niveau des embauches de conducteurs en contrepartie des départs en CFA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p016-t286 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs en CFA sur la période (a) | Nb | 2 324 | 2193 | Sans objet | 2400 | 2395 | Sans objet |
@@ -434,10 +430,10 @@ En revanche, il faut noter que Klésia a reçu en début d’année plus de 3000
 
 ### 2 – Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d'efficacité de gestion
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p017-t246 pages=17 -->
-2.1 – Dépenses de gestion pour 1 € de prestations servies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,10 +448,10 @@ Source des données  : CPRPSNCF
 
 Mode de calcul : rapport entre l’ensemble des coûts de gestion (dépenses de personnel, des services informatiques et d’entretien, frais d’administration générale ainsi que charges de trésorerie) et le montant de prestations (hors charges techniques, dotations aux provisions…).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p017-t452 pages=17 -->
-2.2 – Coût unitaire d'une primo liquidation de pension de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,10 +464,10 @@ Source des données  : CPRPSNCF
 
 Mode de calcul : rapport entre les frais de personnel (coûts directs exprimés par la masse salariale) et le nombre de liquidations effectuées sur l’année.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p017-t631 pages=17 -->
-2.3 – Taux de récupération des "indus" (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -537,10 +533,10 @@ Il est important de noter que la cause principale des indus ne résulte pas d’
 
 ### 3 – Contribuer à l'équilibre du régime de retraite de la RATP, avec un objectif d'efficacité de gestion
 
-### INDICATEUR
+### INDICATEUR 3.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p019-t221 pages=19 -->
-3.1 – Dépenses de gestion pour 1 € de prestations servies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +551,10 @@ Source des données  : CRPRATP
 
 Mode de calcul : rapport entre les frais de personnel, d’exploitation, d’informatique et de communication propres à la caisse et le volume des prestations servies (charges de pensions et de compensation).
 
-### INDICATEUR
+### INDICATEUR 3.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p019-t447 pages=19 -->
-3.2 – Coût unitaire d'une primo liquidation de pension de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +567,10 @@ Source des données : CRPRATP
 
 Mode de calcul : rapport entre les frais de personnel affecté à la production (coûts directs exprimés par la masse salariale) et le nombre de liquidations effectuées dans l’année.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p019-t659 pages=19 -->
-3.3 – Taux de récupération des "indus" (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,17 +1102,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t128 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser le régime de protection sociale des marins
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser le régime de protection sociale des marins |
-| INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pension retraite |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p033-t278 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo liquidation de pension retraite | € | 718 | 767 | 722 | 786 | 809 | 705 |
@@ -1128,10 +1120,10 @@ Source des données  : Enim
 
 Mode de calcul  : l’indicateur est construit depuis 2003. La méthode est basée sur celle de l’indicateur RE600 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Il représente les charges directes et indirectes de personnel (y compris du siège) des agents chargés des primo liquidations, rapportées au nombre de primo liquidations (y compris réversions).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p033-t486 pages=33 -->
-1.2 – Dépenses de gestion pour 1 € de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,10 +1138,10 @@ Source des données  : Enim
 
 Mode de calcul : cet indicateur représente la totalité des coûts de soutien de l’action pension de retraite divisée par la totalité des dépenses de pensions (pensions légales vieillesse, compte 65614). La méthode de calcul des coûts de gestion est basée sur celle de l’indicateur CG100 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Le périmètre pris en compte à ce titre est celui des frais directs et indirects de personnel et de fonctionnement,
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de recouvrement « global »
 
 <!-- tableau id=p033-t710 pages=33 -->
-1.3 – Taux de recouvrement « global » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,17 +1817,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p051-t128 pages=51 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la gestion des régimes
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la gestion des régimes |
-| INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p051-t274 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de retraite des mines | € | 175 | 180 | 195 | 195 | 205 | 195 |
@@ -1852,10 +1840,10 @@ Régime de retraite des mines : l’indicateur rapporte les seuls coûts de per
 
 Régime de retraite de la SEITA : le coût unitaire de la primo-liquidation en tant qu’acte de gestion est un des éléments du calcul global de la rémunération de l’APC qui repose sur un tarif par acte de gestion et intègre également les coûts de fonctionnement pour l’APC. L’indicateur repose donc sur un calcul de coût complet et non sur la présentation de la seule masse salariale. La progression du coût de primo-liquidation est donc celle du coût unitaire de l’acte de gestion fixé par l’APC, revalorisé chaque année en fonction de l’inflation prévisionnelle et ajusté en fin d’exercice sur la base du coût constaté.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 1€ de prestations servies (caisse des mines)
 
 <!-- tableau id=p051-t536 pages=51 -->
-1.2 – Dépenses de gestion pour 1€ de prestations servies (caisse des mines) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1875,10 +1863,10 @@ Ce ratio ne prend pas en compte les prestations légales versées par la Caisse 
 <!-- p. 52 -->
 <!-- entete-page: 52 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA)
 
 <!-- tableau id=p052-t158 pages=52 -->
-1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1903,10 +1891,10 @@ S"agissant des frais de gestion, la part qu'ils représentent par rapport à la 
 
 ### 2 – Optimiser le taux de recouvrement
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de récupération des indus et trop versés
 
 <!-- tableau id=p052-t579 pages=52 -->
-2.1 – Taux de récupération des indus et trop versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

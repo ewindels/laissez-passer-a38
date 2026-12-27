@@ -588,16 +588,13 @@ Par ailleurs, en ce qui concerne l’indicateur 3.2 « Taux d’insertion dans l
 
 ### OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
 
-<!-- tableau id=p027-t599 pages=27 -->
-OBJECTIF N° 1 Favoriser l'accès et le retour à l'emploi
+Cet objectif vise, d’une part, à améliorer les perspectives de retour à l’emploi des demandeurs d’emploi et en particulier des publics les plus fragiles, notamment en prévenant l’éloignement durable du marché du travail, et, d’autre part, à mettre en place les conditions d’un retour à l’emploi.
 
-|  |
-| --- |
-| Cet objectif vise, d’une part, à améliorer les perspectives de retour à l’emploi des demandeurs d’emploi et en particulier des publics les plus fragiles, notamment en prévenant l’éloignement durable du marché du travail, et, d’autre part, à mettre en place les conditions d’un retour à l’emploi. INDICATEUR 1.1 Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de retours à l'emploi
 
 <!-- tableau id=p027-t717 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nombre | ND | ND | SO | \+1% | \+2% | \+3% |

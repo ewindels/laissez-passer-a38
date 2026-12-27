@@ -312,17 +312,13 @@ moyenne, dans le cadre de cette politique, est freinée depuis 2017 avec une lé
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t128 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réduction des émissions moyennes de CO2 des véhicules neufs
 
-|  |
-| --- |
-| OBJECTIF 1 Réduction des émissions moyennes de CO2 des véhicules neufs |
-| INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p017-t272 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Émissions moyennes de CO2 des véhicules neufs | gCO2/km | 110,9 | 111,7 | 109 | 112 | 111,5 | 95 |

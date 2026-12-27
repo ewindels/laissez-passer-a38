@@ -11231,16 +11231,13 @@ A l’horizon 2020, l’ambition est un coût au kg diminué grâce aux efforts 
 
 #### Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p325-t370 pages=325 -->
-Maîtriser les technologies et les coûts dans le domaine spatial
+L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales.
 
-|  |
-| --- |
-| L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales. INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p325-t476 pages=325 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecart moyen des coûts | % | 1,6 | 0,7 | 3 | 2,1 | 2,5 | 3 |
@@ -11275,16 +11272,13 @@ Plus précisément :
 
 #### Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p326-t320 pages=326 -->
-Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
+Un des buts fondamentaux de la recherche spatiale est de préparer la mise en place de systèmes spatiaux d’application de service. Ce sont donc ces derniers qui en représentent le mieux la valorisation.
 
-|  |
-| --- |
-| Un des buts fondamentaux de la recherche spatiale est de préparer la mise en place de systèmes spatiaux d’application de service. Ce sont donc ces derniers qui en représentent le mieux la valorisation. INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p326-t438 pages=326 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites de communication ou de navigation | Nombre | 229 | 239 | 240 | 244 | 250 | >=245 |
@@ -12397,16 +12391,13 @@ L'IFSTTAR poursuit sa progression en matière de contrats générant des ressour
 
 #### Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
 
-<!-- tableau id=p358-t562 pages=358 -->
-Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
+L’indicateur 2.1 mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité. Il mesure la part des ressources apportées à l’IFPEN par les redevances sur titre de propriété intellectuelle.
 
-|  |
-| --- |
-| L’indicateur 2.1 mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité. Il mesure la part des ressources apportées à l’IFPEN par les redevances sur titre de propriété intellectuelle. INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p358-t692 pages=358-359 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 16,78 | 17,85 | 20,48 | 20,96 | 20,87 | 21,02 |
@@ -18026,16 +18017,13 @@ Le coût de formation est composé des subventions aux écoles de l’enseigneme
 
 #### Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
-<!-- tableau id=p523-t164 pages=523 -->
-Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
+Le but est de maintenir une part suffisante de l’activité en faveur de l’appui aux politiques publiques et des secteurs professionnels, dans le prolongement de la recherche académique.
 
-|  |
-| --- |
-| Le but est de maintenir une part suffisante de l’activité en faveur de l’appui aux politiques publiques et des secteurs professionnels, dans le prolongement de la recherche académique. INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p523-t270 pages=523 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques | % | 21,1 | 22,3 | 21,1 | 22,3 | 22,5 | 22,5 |

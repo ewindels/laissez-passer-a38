@@ -372,17 +372,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer l'efficacité et l'attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer l'efficacité et l'attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 Contribution à l'exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution à l'exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p018-t272 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 8,8 | 9,6 | 9,2 | Sans objet | 8,6 (provisoire) | 15,4 |
@@ -419,10 +415,10 @@ Les contributions à l’exploitation prises en compte pour le calcul des indica
 <!-- p. 19 -->
 <!-- entete-page: PLR 2019 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux de remplissage
 
 <!-- tableau id=p019-t158 pages=19 -->
-Taux de remplissage (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,10 +472,10 @@ La valeur de cet indicateur reste à confirmer sur la base des éléments qui se
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p020-t386 pages=20 -->
-Régularité des services nationaux de transport conventionnés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -932,17 +928,13 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t128 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer l'utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer l'utilisation du matériel roulant |
-| INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p035-t277 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au matériel roulant rapportée aux véhicules-kilomètres | €/véhicules-km | 3,41 | 3,8 | 3,4 | Sans objet | 3,6 | 4,1 |
@@ -970,10 +962,10 @@ Les trains-kilomètres utilisés pour le calcul des indicateurs « réalisés 
 
 Les contributions au matériel roulant correspondent, pour les années 2017, 2018 et 2019, aux montants affectés en LFI au programme 786 (le cas échéant, ajustés suite à la LFR) Pour la cible 2020, la contribution au matériel roulant a été estimée lors des travaux de projection financière menés en 2017.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- tableau id=p035-t693 pages=35 -->
-Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -502,17 +502,13 @@ La DILA bénéficie également d’un savoir-faire en matière d’édition et d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la production et la diffusion des données
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la production et la diffusion des données |
-| INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p023-t272 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « BOAMP.fr » | visites | 3 205 125 | 3219901 | 3000000 | 3 200 000 | 3 180 777 | 3300000 |
@@ -530,10 +526,10 @@ Commentaires : cet indicateur répond à la recommandation de développer et de
 
 Cet indicateur composite permet d’avoir une meilleure mesure du trafic sur le site et de ses services.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p023-t510 pages=23 -->
-Optimiser et sécuriser la production du Journal officiel (JO) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -548,10 +544,10 @@ Mode de calcul  : le nombre de rectificatifs publiés au Journal officiel imput
 
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être «  mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte. STILA est la plate-forme de production du système de l’information légale et administrative. Cet outil vise à améliorer l’accès au droit, notamment par la production sécurisée et la diffusion du JO Lois et décrets sur le site legifrance.gouv.fr dans les délais impartis.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Ouverture des données publiques de la DILA
 
 <!-- tableau id=p023-t758 pages=23 -->
-Ouverture des données publiques de la DILA (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +567,10 @@ Commentaires : Les jeux de données ouverts par la DILA sont assez variés, tant
 
 Les jeux de données sont mis à disposition gratuitement et sous licence ouverte.
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- tableau id=p024-t321 pages=24 -->
-Développer l'édition numérique des publications de la DILA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,17 +1126,13 @@ La DILA a poursuivi ses efforts d’économies sur ses dépenses de fonctionneme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p042-t128 pages=42 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser les fonctions soutien
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser les fonctions soutien |
-| INDICATEUR 1.1 Ratio d'efficience bureautique |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p042-t272 pages=42 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 1 457 | 1980 | 1829 | 1 807 | 1 738 | 1644 |
@@ -1156,10 +1148,10 @@ Au dénominateur : nombre total de postes de travail (fixes et portables) gér�
 
 Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-traitée auprès d’un prestataire extérieur. La DILA a gardé la charge de l’achat de ses postes informatiques.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p042-t496 pages=42 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,10 +1168,10 @@ Commentaires : Le ratio interministériel d’efficience de la gestion des resso
 
 Il est tenu compte de la moyenne du nombre de fiches de paie établies chaque mois pour l’effectif géré.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p042-t715 pages=42 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1232,10 +1224,10 @@ Une charte a été signée par tous les responsables de département et la direc
 
 ### Rationaliser l'occupation du parc immobilier
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- tableau id=p044-t336 pages=44 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

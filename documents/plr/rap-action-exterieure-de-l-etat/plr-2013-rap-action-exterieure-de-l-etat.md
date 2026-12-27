@@ -484,9 +484,9 @@ Tout au long de cette année, la France aura promu une approche volontariste en 
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p025-t265 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t265 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -910,9 +910,9 @@ Commissaire aux droits de l'Homme. La France prendra de nouvelles initiatives en
 
 ### INDICATEUR 4.1 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p056-t273 pages=56 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p056-t273 pages=56 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -938,9 +938,9 @@ Bilan 2013 :
 
 ### INDICATEUR 4.2 : Efficience de la fonction support
 
+<!-- tableau id=p056-t594 pages=56 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p056-t594 pages=56 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -970,9 +970,9 @@ Mode de calcul : Le sous-indicateur 4.2.1. « Ratio d’efficience de la fonctio
 
 ### INDICATEUR 4.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p057-t672 pages=57 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p057-t672 pages=57 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1090,9 +1090,9 @@ La construction de l’ambassade franco-allemande au Bangladesh requiert un long
 
 ### INDICATEUR 4.5 : Efficience de la fonction achat
 
+<!-- tableau id=p060-t309 pages=60 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p060-t309 pages=60 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3332,9 +3332,9 @@ La valeur 2013 est constituée en partie de données provisoires, susceptibles d
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p126-t157 pages=126 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p126-t157 pages=126 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5806,9 +5806,9 @@ En 2013, le programme 151 a poursuivi les missions qui lui sont rattachées à t
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p196-t265 pages=196 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p196-t265 pages=196 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

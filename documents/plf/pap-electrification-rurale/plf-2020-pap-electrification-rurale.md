@@ -345,10 +345,10 @@ Le soutien aux autorités organisatrices assurant la maîtrise d’ouvrage sur l
 
 L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils nus déposés grâce aux aides du CAS Facé, l’autre ciblé sur l’évolution des départs mal alimentés (DMA) résorbé grâce aux subventions du CAS. La part d'amélioration du réseau issue des travaux réalisés par les AODE sans l'aide du CAS est également renseignée à des fins de comparaison.
 
-### INDICATEUR
+### INDICATEUR Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p019-t419 pages=19 -->
-Sécurisation des réseaux basse tension en fils nus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +366,10 @@ Les données portant sur le stock de fils nus et le nombre de fils nus déposés
 
 L'indicateur devrait être à la cible en 2020 et en progression de 0,1 point de pourcentage sur un an. De manière générale, la sécurisation des fils nus grâce au soutien des aides d'électrification rurale progresse régulièrement sur la période sous revue, signe d'une amélioration progressive de la sécurité du réseau. Elle est par ailleurs près de cinq fois supérieure à la part de fil nu déposé sans l’aide financière du CAS Facé.
 
-### INDICATEUR
+### INDICATEUR Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p019-t727 pages=19 -->
-Résorption des départs mal alimentés (DMA) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

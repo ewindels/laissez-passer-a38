@@ -401,17 +401,15 @@ Ils concernent notamment les frais de déplacement des experts du comité d’é
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial |
-| L’objectif principal du programme vise à fournir aux agriculteurs les éléments à caractère scientifique et technique leur permettant de faire évoluer leur activité vers une agriculture durable. Leur prise de conscience se traduit par leur adhésion aux différentes démarches engagées sur ce thème (indicateur n° 1). INDICATEUR 1.1 : Nombre d’engagements formalisés portant sur une démarche d’agriculture durable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif principal du programme vise à fournir aux agriculteurs les éléments à caractère scientifique et technique leur permettant de faire évoluer leur activité vers une agriculture durable. Leur prise de conscience se traduit par leur adhésion aux différentes démarches engagées sur ce thème (indicateur n° 1).
+
+### INDICATEUR 1.1 : Nombre d’engagements formalisés portant sur une démarche d’agriculture durable
 
 <!-- tableau id=p022-t358 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’engagements formalisés portant sur une démarche d’agriculture durable | Nombre | 84 092 | 85 628 | 68 000 | 159 000 | 170 300 | 180 000 |

@@ -579,17 +579,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive |
-| INDICATEUR 1.1 mission Pratique sportive des publics prioritaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de licences des jeunes de 14 à 20 ans | % | 54,7 | 56,1 | 55,1 | 56,5 | 56,4 | 55,5 |
@@ -682,16 +678,11 @@ Ce résultat s’explique par les mesures qui ont été prises en 2018 visant à
 
 ### Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
-<!-- tableau id=p028-t610 pages=28 -->
-Promouvoir la rigueur financière et l'efficacité des fédérations sportives
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p028-t691 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de fédérations sportives présentant une situation financière fragile | nombre | 7 | 5 | 7 | 2 | 3 | 7 |
@@ -751,16 +742,11 @@ Il convient toutefois de rappeler que le fragile équilibre économique d’une 
 
 ### Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
-<!-- tableau id=p030-t306 pages=30 -->
-Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rang sportif de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p030-t387 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été | rang | 6 | 6 | 6 | 5 | 5 | 5 |
@@ -994,16 +980,11 @@ Au total les sortants de liste au 31/10/2016 représentent 1013 sportifs de haut
 
 ### Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p035-t608 pages=35 -->
-Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
-
-|  |
-| --- |
-| INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p035-t701 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de sportifs de haut niveau ayant bénéficié d’un suivi médical complet | % | 78 | 80 | 90 | 85 | 81 | 100 |
@@ -1056,16 +1037,11 @@ Pour les contrôles réalisés sur les autres sportifs de catégorie 2, le taux 
 
 ### Adapter la formation aux évolutions des métiers
 
-<!-- tableau id=p037-t345 pages=37 -->
-Adapter la formation aux évolutions des métiers
-
-|  |
-| --- |
-| INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p037-t438 pages=37 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme du champ sport | % | 74,1 | 74,7 | 79 | 76 | 71,8 | 80 |
@@ -3272,17 +3248,13 @@ INDICATEUR 1.3 Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p094-t127 pages=94 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes |
-| INDICATEUR 1.1 mission Part des jeunes peu ou pas diplômés engagés dans le service civique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des jeunes peu ou pas diplômés engagés dans le service civique
 
 <!-- tableau id=p094-t308 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de jeunes de niveau VI ou V parmi les jeunes qui commencent une mission de service civique | % | 25 | 24,4 | 26 | ND | 24.7 | 28 |
@@ -3350,16 +3322,11 @@ L’indicateur montre une progression régulière. Le résultat très satisfaisa
 
 ### Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
 
-<!-- tableau id=p096-t339 pages=96 -->
-Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p096-t432 pages=96 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) | % | 22 | 21 | 23 | 22 | 25 | 25 |
@@ -3406,16 +3373,11 @@ A l’avenir, rien ne permet d’affirmer que ce taux de 52 % constitue un palie
 
 ### Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM)
 
-<!-- tableau id=p098-t152 pages=98 -->
-Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p098-t233 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de contrôles effectués et le nombre d'accueils avec hébergement | % | 10,2 | 9,4 | 11 | 11 | 10.5 | 12 |

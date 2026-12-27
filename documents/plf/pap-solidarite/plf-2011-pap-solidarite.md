@@ -595,9 +595,9 @@ La mise en œuvre du RSA vise à refaire du travail le levier majeur qu’il n�
 
 ##### INDICATEUR 1.1 : Part des bénéficiaires du RSA sans emploi qui reprennent une activité
 
+<!-- tableau id=p033-t637 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t637 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
@@ -1427,9 +1427,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 ##### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p065-t325 pages=65 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p065-t325 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2362,14 +2362,11 @@ Outre qu’ils sont déterminants pour la satisfaction de l’attente des usager
 
 - préparation de la migration des systèmes d’information OPALES et ITAC vers le nouveau système de gestion de l’information. Le calcul effectif des indicateurs est ainsi affecté par ces délais de mise en œuvre en 2009 et 2010. Par ailleurs, le taux de dispersion des décisions d’AAH constitue une information importante pour mesurer les écarts de pratiques entre MDPH et pour mesurer l’action de l’État pour garantir l’équité territoriale en la matière. L’harmonisation des pratiques est une priorité pour 2011.
 
-<!-- tableau id=p099-t566 pages=99 -->
-| INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
-
-(du point de vue de l’usager)
+##### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p099-t612 pages=99 -->
+(du point de vue de l’usager)
+
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2389,10 +2386,7 @@ Sous-indicateurs : 157.1.1.1 et 157.1.1.2 :
 
 Remarque sur les sources de données : le délai prévu par la loi est de 4 mois. La remontée d’information est effectuée soit au moyen d’enquêtes auprès des MDPH, soit au moyen des systèmes d’information MDPH prévus à l’articles L 247-2 du code de l'action sociale et des familles dès leur mise en service. Sous-indicateur 157.1.1.3 Ce sous-indicateur a pour objectif de documenter, appréhender, et objectiver dans les trois ans, département par département, leur taux d’accord d’AAH, tout en prenant en compte les variables de contexte local qui peuvent interférer sur ce taux. La prévision 2011 a été évaluée sur la base des résultats d’une étude conduite par un groupe technique réuni par la DGCS et composé de la DREES, de la CNSA ainsi que de représentants de MDPH. Les écarts entre les taux départementaux peuvent s'expliquer partiellement par des caractéristiques exogènes. La DREES a d'ailleurs procédé à une modélisation statistique (régression multiple au niveau des départements) à partir d’un ensemble de variables départementales influençant significativement les taux d’accord : structure socio-économique ; tensions sur le marché du travail ; niveau de ressources financières des ménages, prévalence du handicap chez des adultes (à défaut d’indicateur de cette nature à partir de variables comme par exemple, part des pensions d’invalidité du régime général pour 1000 personnes de 20 à 59 ans, part des rentes d’accidents du travail et de maladies professionnelles, taux de bénéficiaires d’AEEH parmi les moins de 20 ans , taux de demandeurs de prestations « handicap » reçus par les MDPH pour mille habitants de 20 à 59 ans…) Limites et biais : étude réalisée sur les données de 57 départements pour lesquels existait l’information ; nécessité d’approfondir et de mesurer l’impact réel des variables utilisées, ou omises. Un complément d’étude, actuellement en cours, est donc nécessaire, Sous-indicateur : 157.1.1.4 Mode de calcul : nombre de décisions d’infirmation rendues par les TCI en matière d’AAH / nombre de décisions prises par les CDAPH en matière d’AAH faisant l’objet d’un recours auprès des TCI.
 
-<!-- tableau id=p100-t312 pages=100 -->
-| INDICATEUR 1.2 : Qualité de l’application des mesures décidées par la commission des droits et de l’autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.2 : Qualité de l’application des mesures décidées par la commission des droits et de l’autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p100-t348 pages=100 -->
 (du point de vue de l’usager)

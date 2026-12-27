@@ -877,17 +877,13 @@ ACTION n° 03 : Politique technique, action internationale et soutien au program
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer le niveau de sécurité et de qualité de service du réseau routier national
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le niveau de sécurité et de qualité de service du réseau routier national |
-| INDICATEUR 1.1 : Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux
 
 <!-- tableau id=p029-t286 pages=29 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur le réseau routier national rapporté au nombre de tués à 30 jours et blessés hospitalisés de plus de 24 heures sur l’ensemble des réseaux | % |  |  | 8,2 | 16 | 11,8 | 8,2 |
@@ -981,10 +977,7 @@ Commentaires techniques : Cet indicateur reflète le coût kilométrique théori
 <!-- p. 31 -->
 <!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 31 -->
 
-<!-- tableau id=p031-t124 pages=31 -->
-| INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions.
 
 <!-- tableau id=p031-t166 pages=31 -->
 (du point de vue du contribuable)
@@ -1883,17 +1876,13 @@ ACTION n° 04 : Gestion du trafic et information des usagers
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p058-t127 pages=58 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le nombre d’accidents et de tués sur les routes |
-| INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p058-t262 pages=58 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués à un mois (France métropolitaine et départements d’outre-mer) | Nombre | 5 543 | 4 942 | < 5 002 | < 4 900 | 4 841 | < 4 250 |
@@ -3278,12 +3267,7 @@ ACTION n° 06 : Soutien au programme
 
 #### OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses
 
-<!-- tableau id=p101-t244 pages=101 -->
-OBJECTIF n° 1 : Réaliser les projets de desserte ferrée, fluviale, intermodale, portuaire et maritime planifiés par l’Etat en maîtrisant les dépenses
-
-| INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions
 
 <!-- tableau id=p101-t286 pages=101 -->
 (du point de vue du contribuable)
@@ -3489,10 +3473,7 @@ L’évolution de ce taux d’infraction témoigne sans doute plus d’un meille
 
 Commentaires techniques : UTI = unité de transport intermodal type conteneur ou semi-remorque L’indicateur est exprimé en UTI/€  réalisant le rapport entre le nombre de conteneurs transportés par transport combiné ou par voie fluviale (UTI) et le volume d’aide versé aux opérateurs de transport combiné (€) 1) Il convient tout d’abord de signaler que les aides de l’Etat pour chacun des modes ne constituent pas le seul levier du développement du transport combiné. D’autres facteurs importants interviennent, comme la conjoncture économique. Ensuite, il faut préciser que le volume des trafics comprend également les trafics de transport combiné non éligibles à une aide de l’Etat. 2) En tout état de cause, il n’est pas pertinent de comparer les données disponibles pour chacun des modes. 3) Pour ce qui concerne le transport fluvial, une baisse importante du trafic sur le Rhin (non couvert par l’aide) explique en grande partie la baisse du ratio depuis 2005. 4) Il convient de noter une évolution dans les aides à compter de 2006 par un renforcement du soutien à la massification qui augmente le niveau des subventions sans produire de façon immédiate une augmentation des trafics proportionnelle. Cette évolution conduit à une modification de la structure du ratio qui en affecte le résultat final. Alors que la prévision 2006 était de 7,7, le réalisé ne s’élève qu’à 5,8. Alors que la prévision 2006 était de 7,7, le réalisé ne s’élève qu’à 5,8. 5) La définition actuelle du régime d’aide est valable jusqu’au 31 décembre 2007. La prévision 2008 et la cible 2010 indiquées dans le PAP 2008 sont données à titre indicatif : le régime d’aide envisagé à partir du  01/01/2008 au 31/12/2012 (notifié à la CE) s’appuie sur le dispositif mis en œuvre sur la période 2003-2007 complétée par une aide au démarrage. Sources des données : Direction générale de la mer et des transports – données SNCF et données transmises par Voies Navigables de France.
 
-<!-- tableau id=p107-t662 pages=107 -->
-| INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 <!-- tableau id=p107-t704 pages=107-108 -->
 (du point de vue du citoyen)
@@ -4697,17 +4678,13 @@ ACTION n° 02 : Désendettement de la SNCF
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p148-t127 pages=148 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Assurer une gestion au meilleur coût de la dette ferroviaire
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer une gestion au meilleur coût de la dette ferroviaire |
-| INDICATEUR 1.1 : Coût moyen du stock de dette |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Coût moyen du stock de dette
 
 <!-- tableau id=p148-t262 pages=148 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût moyen du stock de la dette de RFF | % | 4,45 | 4,76 | 4,90 | 5,1 | 5,05 | sans objet |
@@ -5383,12 +5360,7 @@ ACTION n° 05 : Soutien au programme
 
 #### OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
 
-<!-- tableau id=p171-t232 pages=171 -->
-OBJECTIF n° 1 : Renforcer la sécurité maritime et la protection de l’environnement
-
-| INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p171-t274 pages=171 -->
 (du point de vue du citoyen)
@@ -6580,17 +6552,13 @@ ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p211-t127 pages=211 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Limiter les impacts environnementaux du transport aérien |
-| INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction.
 
 <!-- tableau id=p211-t274 pages=211 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction. | % | 10,8 | 18 | 9 | 12 | non disponible | 5,3 |
@@ -6685,11 +6653,7 @@ Enfin, le taux de négociations aéronautiques conclusives impliquant la France 
 
 Commentaires techniques : L’indicateur traduit l’effort de production et de productivité du BEA qui doit, conformément à la directive 94/56 CE du Conseil et aux recommandations de l’OACI, produire dans le délai de douze mois à compter de la survenance de l’accident ou de l’incident, des conclusions préliminaires ou définitives sur ses causes et ses circonstances.
 
-<!-- tableau id=p214-t458 pages=214 -->
-| INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été |
-| --- |
-| prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année. |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
 
 <!-- tableau id=p214-t513 pages=214 -->
 (du point de vue du citoyen)
@@ -7669,12 +7633,7 @@ ACTION n° 02 : Recherche dans le domaine météorologique
 
 #### OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe
 
-<!-- tableau id=p248-t232 pages=248 -->
-OBJECTIF n° 1 : Disposer du meilleur système de prévision météorologique à courte échéance sur l’Europe
-
-| INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
 
 <!-- tableau id=p248-t274 pages=248 -->
 (du point de vue de l’usager)
@@ -9003,17 +8962,13 @@ ACTION n° 22 : Personnels des services transférés aux collectivités territor
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p289-t127 pages=289 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Apporter un soutien de qualité à la mise en oeuvre des politiques publiques de l’équipement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Apporter un soutien de qualité à la mise en oeuvre des politiques publiques de l’équipement |
-| INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cible de 40 jours |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des paiements globaux réalisés en dessous du plafond cible de 40 jours
 
 <!-- tableau id=p289-t274 pages=289 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des paiements globaux réalisés en dessous du plafond cible de 40 jours | % | nc | 68 | 75 | 75 | 72,41 | 90 |

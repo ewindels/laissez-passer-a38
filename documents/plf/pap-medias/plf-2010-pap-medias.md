@@ -601,9 +601,9 @@ Cet objectif est décliné à travers deux indicateurs qui visent à mesurer con
 
 #### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p031-t657 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t657 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -621,9 +621,9 @@ Le premier sous indicateur représente la diffusion payée annuelle (France + é
 
 #### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p032-t206 pages=32 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p032-t206 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2104,9 +2104,9 @@ Dans le contexte de mutations technologiques et d’évolution des modes de cons
 
 #### INDICATEUR 1.1 : Audience réelle
 
+<!-- tableau id=p099-t646 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t646 pages=99 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |

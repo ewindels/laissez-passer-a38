@@ -414,9 +414,9 @@ Source des données : Agence France Trésor Cet indicateur est construit à part
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p016-t413 pages=16 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p016-t413 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1883,10 +1883,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 
 Le second indicateur choisi est le « taux de retour en fin de période de garantie ». Il concerne les contrats dont la période de garantie se termine contractuellement au cours de l’année considérée. Il permet de mesurer les retours de la prospection pendant les années où la Coface soutient la prospection de l’entreprise, et est donc calculé à la fin de l’échéancier d’indemnisation sur lequel se sont accordés l’entreprise et la Coface. Cet indicateur traduit l’efficacité de l’intervention publique sur une période plus courte que le premier et représente un indicateur de suivi intéressant, puisque la Coface ne peut agir que pendant la période de garantie. L’effet de levier de l’assurance prospection augmente de 14 % en 2013 pour atteindre 13,46 € par euro d’indemnité versé (contre 11,83 € en 2012). Cette augmentation traduit la hausse du chiffre d’affaires réalisé à l’export suite aux opérations de prospection accompagnées via l’assurance prospection. Elle reflète une meilleure efficacité des actions de prospection dans un contexte économique qui demeure difficile. Le taux de retour en fin de période de garantie est en légère baisse en 2013 à 19,55 % (contre 20,18 % en 2012). Cette évolution traduit un accroissement des dépenses de prospection des exportateurs plus important que l’augmentation de leur chiffre d’affaires à court terme. L’évolution de cet indicateur est toutefois faible et donc peu significative. L’objectif d’encouragement des PME à prospecter les marchés internationaux est largement atteint. En effet, le nombre d’entreprises bénéficiaires de l’assurance prospection a augmenté de façon importante en 2013 (+20 %), passant de 9 225 fin 2012 à 11 095 fin 2013. Cet accroissement du nombre de bénéficiaires de la procédure résulte pour partie de la mise en place de l’assurance prospection premiers pas (A3P) en mars 2012. Cette procédure simplifiée, destinée essentiellement aux petites entreprises primo-exportatrices, est un succès commercial, puisqu’elle enregistre à fin 2013 plus de 2 790 bénéficiaires (1 180 fin 2012). Parallèlement à la diffusion du dispositif, les réformes successives de l’assurance prospection ont permis d’améliorer la procédure, sa distribution et sa gestion. Ainsi, plus de 50 % des demandes sont aujourd’hui traitées en moins de 48 heures.
 
-<!-- tableau id=p056-t454 pages=56 -->
-| OBJECTIF n° 4 : Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 4 : Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’Etat sur les moins bons risques
 
 ### INDICATEUR 4.1 : Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
@@ -2731,9 +2728,9 @@ France accordés avant 1977, prêts consentis aux fonctionnaires, primes versée
 
 ### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
+<!-- tableau id=p082-t277 pages=82 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p082-t277 pages=82 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

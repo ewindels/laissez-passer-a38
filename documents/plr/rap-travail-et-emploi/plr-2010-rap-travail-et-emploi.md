@@ -1075,9 +1075,9 @@ Cette progression s’explique notamment par le fait que Pôle emploi a déploy�
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion.
 
+<!-- tableau id=p042-t486 pages=42 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p042-t486 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4103,12 +4103,7 @@ La politique « former plutôt que licencier » impulsée par l’État dans les
 
 ### OBJECTIF n° 3 : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique.
 
-<!-- tableau id=p131-t190 pages=131 -->
-OBJECTIF n° 3 : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique.
-
-| INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation
 
 <!-- tableau id=p131-t227 pages=131 -->
 (du point de vue du citoyen)
@@ -4146,9 +4141,9 @@ Source des données : SI PSE, système d’information a été déployé dans to
 
 ### INDICATEUR 3.3 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p131-t733 pages=131 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p131-t733 pages=131 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4169,9 +4164,9 @@ Mode de calcul :
 
 ### INDICATEUR 3.4 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p132-t254 pages=132 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p132-t254 pages=132 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -6534,9 +6529,9 @@ L’indicateur connaît un retrait sensible tant par rapport aux prévisions qu�
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p204-t212 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t212 pages=204 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

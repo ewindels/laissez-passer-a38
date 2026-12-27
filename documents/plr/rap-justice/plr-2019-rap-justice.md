@@ -756,17 +756,13 @@ Les actions mises en place pour maîtriser les dépenses de frais de justice, en
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t128 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer la qualité et l'efficacité de la justice
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer la qualité et l'efficacité de la justice |
-| INDICATEUR 1.1     mission Délai moyen de traitement des procédures civiles, hors procédures courtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p027-t272 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | mois | 15,9 | 15,5 | 16 | 16 | Non déterminé | 15,5 |
@@ -803,10 +799,10 @@ Pour le juge des enfants, il n’y a pas de mesure évaluative en février n+1, 
 <!-- p. 28 -->
 <!-- entete-page: 28 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Pourcentage des juridictions dépassant de 15% le délai moyen de traitement (cible) des procédures civiles
 
 <!-- tableau id=p028-t175 pages=28 -->
-Pourcentage des juridictions dépassant de 15% le délai moyen de traitement (cible) des procédures civiles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +837,10 @@ Le délai à partir duquel les juridictions sont estimées en difficulté et doi
 
 Une mesure provisoire est disponible en février n+1, une mesure définitive à fin avril n+1 pour les cours d’appel et tribunaux de grande instance et à fin juin n+1 pour les tribunaux d’instance.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Délai moyen de traitement des procédures pénales
 
 <!-- tableau id=p028-t545 pages=28 -->
-Délai moyen de traitement des procédures pénales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +866,10 @@ Les sources des données n’étant pas homogènes, le point de départ du déla
 <!-- p. 29 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 29 -->
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Nombre d'affaires civiles traitées par magistrat du siège
 
 <!-- tableau id=p029-t184 pages=29 -->
-Nombre d'affaires civiles traitées par magistrat du siège (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +911,10 @@ Concernant les tribunaux d’instance, le mode de calcul reste encore à défini
 <!-- p. 30 -->
 <!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.5
+### INDICATEUR 1.5 Nombre d'affaires pénales traitées par magistrat du siège et du parquet
 
 <!-- tableau id=p030-t158 pages=30 -->
-Nombre d'affaires pénales traitées par magistrat du siège et du parquet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,10 +952,10 @@ L'infocentre IRHIS ne peut pas encore fournir une mesure fiable des ETPT. Cet ou
 <!-- p. 31 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
-### INDICATEUR 1.6
+### INDICATEUR 1.6 Nombre d'affaires civiles et pénales traitées par fonctionnaire
 
 <!-- tableau id=p031-t158 pages=31 -->
-Nombre d'affaires civiles et pénales traitées par fonctionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,10 +998,10 @@ S’agissant des tribunaux d’instance, il n’est pas encore possible de rense
 <!-- p. 32 -->
 <!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.7
+### INDICATEUR 1.7 Taux de cassation (affaires civiles et pénales)
 
 <!-- tableau id=p032-t158 pages=32 -->
-Taux de cassation (affaires civiles et pénales) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,10 +1308,10 @@ Le dénominateur, représenté par le nombre d’affaires pénales rendues par l
 
 ### Rendre plus efficaces la réponse pénale, l'exécution et l'aménagement des peines
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux d'alternatives aux poursuites (TGI)
 
 <!-- tableau id=p040-t390 pages=40 -->
-Taux d'alternatives aux poursuites (TGI) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1334,10 @@ Les mesures alternatives aux poursuites (hors infractions en matière de stupéf
 
 La mesure de l’indicateur est annuelle : une mesure provisoire en avril n+1 et une mesure définitive en juin N+1.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Délai moyen de transmission des décisions au Casier judiciaire national
 
 <!-- tableau id=p040-t721 pages=40 -->
-Délai moyen de transmission des décisions au Casier judiciaire national (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1362,10 +1358,10 @@ Mode de calcul :
 
 Le délai moyen de transmission des décisions est calculé entre la date à laquelle la décision est devenue exécutoire et la date de réception de cette décision par le CJN. Ce délai moyen est calculé sur l’ensemble des décisions reçues au cours de l’année par le CJN, et non sur l’ensemble des condamnations prononcées dans l’année.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Taux d'exécution des peines d'emprisonnement ferme ou en partie ferme
 
 <!-- tableau id=p041-t273 pages=41 -->
-Taux d'exécution des peines d'emprisonnement ferme ou en partie ferme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,10 +1490,10 @@ Compte-tenu du fort lien entre les différents services concernés par l’exéc
 
 ### Moderniser la gestion de la justice
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale
 
 <!-- tableau id=p044-t492 pages=44 -->
-Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,10 +1519,10 @@ Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
 <!-- tableau id=p045-t163 pages=45 -->
-Nombre d'échanges dématérialisés des juridictions avec leurs partenaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3839,17 +3835,13 @@ OBJECTIF 1 Favoriser la réinsertion
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t128 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Favoriser la réinsertion
 
-|  |
-| --- |
-| OBJECTIF 1 Favoriser la réinsertion |
-| INDICATEUR 1.1     mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte
 
 <!-- tableau id=p106-t284 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte(Placements sous surveillance électronique/Placements extérieurs/Semi-liberté) | % | 21 | 21,5 | 25 | 20,5 | 21,8 | 26 |
@@ -3891,10 +3883,10 @@ PPSMJ: personnes placées sous main de justice
 
 Sources de données : statistiques DAP, sous-direction de l’expertise /bureau de la donnée
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Mesure de l'activité des services pénitentiaires d'insertion et de probation
 
 <!-- tableau id=p107-t193 pages=107 -->
-Mesure de l'activité des services pénitentiaires d'insertion et de probation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3921,10 +3913,10 @@ Sources de données : statistiques DAP, sous-direction de l’expertise /bureau 
 
 Fréquence : annuelle
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle
 
 <!-- tableau id=p107-t524 pages=107 -->
-Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3950,10 +3942,10 @@ Sources de données : ATIGIP et enquête EN (SDIP/DPSP)
 
 Fréquence : annuelle
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires
 
 <!-- tableau id=p108-t260 pages=108 -->
-Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,10 +3966,10 @@ Sources de données : ATIGIP
 
 Fréquence : mensuelle
 
-### INDICATEUR 1.5
+### INDICATEUR 1.5 Pourcentage de personnes condamnées à un SME ayant respecté l'obligation d'indemniser les victimes
 
 <!-- tableau id=p108-t560 pages=108 -->
-Pourcentage de personnes condamnées à un SME ayant respecté l'obligation d'indemniser les victimes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4084,10 +4076,10 @@ Source des données : agrégation de données mensuelles du bureau de la donnée
 
 Fréquence : mensuelle
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Nombre de détenus par cellule
 
 <!-- tableau id=p111-t495 pages=111 -->
-Nombre de détenus par cellule (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4102,10 +4094,10 @@ Sources de données : Sous direction de l’expertise / Bureau de la donnée
 
 Fréquence : mensuelle
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Taux d'établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues"
 
 <!-- tableau id=p111-t718 pages=111 -->
-Taux d'établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues" (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4125,10 +4117,10 @@ Sources de données : analyse statistiques de la sous-direction de la sécurité
 
 Fréquence : annuelle
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Taux d'occupation des structures dédiées au maintien des liens familiaux
 
 <!-- tableau id=p112-t334 pages=112 -->
-Taux d'occupation des structures dédiées au maintien des liens familiaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4146,10 +4138,10 @@ Sources de données : agrégation de données de la sous-direction de l’insert
 
 Fréquence : annuelle (au 31 décembre de l’année n)
 
-### INDICATEUR 2.5
+### INDICATEUR 2.5 Taux de recours à la visioconférence dans le cadre des extractions judiciaires
 
 <!-- tableau id=p112-t576 pages=112 -->
-Taux de recours à la visioconférence dans le cadre des extractions judiciaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4228,10 +4220,10 @@ Néanmoins, le recours à la visioconférence reste soumis à l’accord de la p
 
 ### Renforcer la sécurité des établissements pénitentiaires
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Nombre d'évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement)
 
 <!-- tableau id=p114-t512 pages=114 -->
-Nombre d'évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4249,10 +4241,10 @@ Sources de données : agrégation de données de la sous-direction de la sécuri
 <!-- p. 115 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 115 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Nombre d'actes de violence pour 1000 personnes détenues
 
 <!-- tableau id=p115-t163 pages=115 -->
-Nombre d'actes de violence pour 1000 personnes détenues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4268,10 +4260,10 @@ Sources de données : agrégation de données de la sous-direction de la sécuri
 
 Fréquence : annuelle
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- tableau id=p115-t431 pages=115 -->
-Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6355,17 +6347,13 @@ En 2019, la direction a structuré l’exploitation de certaines données telles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p167-t128 pages=167 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives
 
-|  |
-| --- |
-| OBJECTIF 1 Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives |
-| INDICATEUR 1.1     mission Part des jeunes âgés de moins de 17 ans à la clôture d'une mesure pénale qui n'ont ni récidivé, ni réitéré dans l'année qui a suivi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Part des jeunes âgés de moins de 17 ans à la clôture d'une mesure pénale qui n'ont ni récidivé, ni réitéré dans l'année qui a suivi
 
 <!-- tableau id=p167-t289 pages=167 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de jeunes qui dans l’année qui suit la sortie de la mesure n’ont ni récidivé, ni réitéré et le total des jeunes pris en charge dans les services de la PJJ au pénal sortis en N-1 | % | Non connu | Non connu | Non connu |  | Non connu | Non connu |
@@ -6396,10 +6384,10 @@ Sources des données  : Le panel des mineurs suivi en justice qui exploite le
 <!-- p. 168 -->
 <!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p168-t176 pages=168 -->
-Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6421,10 +6409,10 @@ MJIE : mesure judiciaire d’investigation éducative
 
 Source des données  : GAME 2010 pour le secteur public et IMAGES 7 pour le secteur associatif habilité.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p168-t494 pages=168 -->
-Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6475,10 +6463,10 @@ La perspective de la mise en place du logiciel PARCOURS, plus ergonomique et off
 
 ### Optimiser l'emploi des moyens humains, financiers et matériels
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux d'occupation et de prescription des établissements
 
 <!-- tableau id=p170-t232 pages=170 -->
-Taux d'occupation et de prescription des établissements (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6504,10 +6492,10 @@ Les modalités d’hébergement non-collectif, individualisé ou diversifié int
 
 NB : le périmètre du sous indicateur 1 a été étendu aux établissements du SAH habilités et tarifés exclusivement par l’État au titre de l’ordonnance du 2 février 1945 (prise en charge des mineurs délinquants).
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Prix des mesures judiciaires par journée
 
 <!-- tableau id=p170-t650 pages=170 -->
-Prix des mesures judiciaires par journée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7847,17 +7835,13 @@ Les subventions versées aux associations locales gérant un espace de rencontre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p207-t128 pages=207 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice |
-| INDICATEUR 1.1 Pourcentage de bureaux d'aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de bureaux d'aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours
 
 <!-- tableau id=p207-t284 pages=207 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours | % | 9,1 | 9,7 | <10 |  | 13,3 | <10 |
@@ -7886,10 +7870,10 @@ En 2019, 22 BAJ ont dépassé la valeur-plafond de 60 jours contre 16 en 2017 :
 
 ### Améliorer l'allocation des ressources consacrées à l'aide juridictionnelle
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Coût de traitement d'une décision d'aide juridictionnelle
 
 <!-- tableau id=p208-t208 pages=208 -->
-Coût de traitement d'une décision d'aide juridictionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7906,10 +7890,10 @@ Source des données  :
 
 Mode de calcul : rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions rendues, toutes natures confondues.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
 
 <!-- tableau id=p208-t428 pages=208 -->
-Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7951,10 +7935,10 @@ L'ensemble des bonnes pratiques doivent continuer d’être mises en œuvre, com
 
 ### Améliorer l'accompagnement des victimes d'infraction(s)
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- tableau id=p209-t488 pages=209 -->
-Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9165,17 +9149,13 @@ Le ministère de la justice a engagé un nouveau bail pour l’occupation des lo
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p241-t128 pages=241 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Optimiser la qualité et l'efficience des fonctions de soutien
 
-|  |
-| --- |
-| OBJECTIF 1 Optimiser la qualité et l'efficience des fonctions de soutien |
-| INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p241-t272 pages=241 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart budgétaire agrégé (immobilier judiciaire) | % | 3,47 | 3,87 | 1,71 | 12,09 | 8,2 | 2,25 |
@@ -9208,10 +9188,10 @@ Calcul du taux d'écart calendaire :
 
 Calcul du taux d'écart budgétaire : le coût effectif ou prévisionnel pris en compte est celui approuvé en conseil d’administration. L’ensemble des dépassements ou éventuellement des réfactions de coûts rapportés au total des coûts finaux estimés (CFE) approuvés en conseil d’administration sont intégrés.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dépense de soutien logistique par agent d'administration centrale
 
 <!-- tableau id=p241-t700 pages=241 -->
-Dépense de soutien logistique par agent d'administration centrale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9247,20 +9227,20 @@ Les principales dépenses prises en compte pour le calcul de l’indicateur conc
 
 Source des données : secrétariat général, service du pilotage et du soutien de proximité (SPSP).
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Efficience de la fonction achat
 
 <!-- tableau id=p242-t339 pages=242 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gains relatifs aux actions achat | M€ | 31,37 | 14,89 | 22 | 22 | 19,2 | 23 |
 <!-- /tableau -->
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Respect des coûts et des délais des grands projets informatiques
 
 <!-- tableau id=p242-t469 pages=242 -->
-Respect des coûts et des délais des grands projets informatiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9277,10 +9257,10 @@ Source des données : secrétariat général, service du numérique (SNum)
 <!-- p. 243 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 243 -->
 
-### INDICATEUR 1.5
+### INDICATEUR 1.5 Performance des SIC
 
 <!-- tableau id=p243-t158 pages=243 -->
-Performance des SIC (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9298,10 +9278,10 @@ Le dénominateur du ratio est valorisé en nombre de postes.
 
 Source des données : secrétariat général, service du numérique (SNum)
 
-### INDICATEUR 1.6
+### INDICATEUR 1.6 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p243-t460 pages=243 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9314,10 +9294,10 @@ Mode de calcul : le ratio s’obtient par le rapport des effectifs gérants sur 
 
 Sont donc inclus les agents détachés entrants et les agents mis à disposition sortants. Ne sont pas comptabilisés les agents détachés sortants et les agents mis à disposition entrants qui ne consomment pas le plafond d'emplois.
 
-### INDICATEUR 1.7
+### INDICATEUR 1.7 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p243-t666 pages=243 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11955,17 +11935,13 @@ Le plafond d’emplois autorisés en loi de finances, qui s’élevait à 22 éq
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p309-t128 pages=309 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire |
-| INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p309-t272 pages=309 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Propositions CSM siège | jours | 35 | 23 | 55 | 45 | 30 | 55 |

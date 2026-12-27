@@ -747,9 +747,9 @@ ACTION n° 02 : Expérimentation sociale et autres expériences en matière soci
 
 ##### INDICATEUR 1.1 : Part des bénéficiaires du RSA sans emploi qui reprennent une activité
 
+<!-- tableau id=p035-t265 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t265 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
@@ -1947,9 +1947,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 ##### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p075-t562 pages=75 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p075-t562 pages=75 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3213,9 +3213,9 @@ ACTION n° 06 : Pilotage du programme
 
 ##### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p114-t277 pages=114 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p114-t277 pages=114 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

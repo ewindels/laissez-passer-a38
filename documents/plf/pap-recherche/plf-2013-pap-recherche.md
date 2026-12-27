@@ -582,9 +582,9 @@ Dans la société de la connaissance, l'élévation du niveau de qualification d
 
 ### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur en formation initiale
 
+<!-- tableau id=p022-t729 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t729 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -607,9 +607,9 @@ L’indicateur 1.1 « Pourcentage d’une classe d’âge titulaire d’un dipl�
 
 ### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés
 
+<!-- tableau id=p023-t508 pages=23 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p023-t508 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -920,9 +920,9 @@ La prime d’excellence scientifique (PES) créée en juillet 2009 contribue à 
 
 ### INDICATEUR 3.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p030-t331 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t331 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -997,10 +997,7 @@ La production de connaissances par les opérateurs de recherche du programme doi
 
 Deux indicateurs d’efficience permettent de mesurer cet objectif. L’indicateur 4.1 mesure le développement de cette culture de la valorisation chez les opérateurs du programme : il permet une appréciation qualitative de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent. L’indicateur 4.2 complète cette approche en mesurant financièrement l’intensité du transfert des laboratoires de recherche vers les entreprises.
 
-<!-- tableau id=p033-t186 pages=33 -->
-| INDICATEUR 4.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p033-t222 pages=33 -->
 (du point de vue du contribuable)
@@ -1334,9 +1331,9 @@ Effectif total EC recrutés
 
 ### INDICATEUR 5.4 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p039-t368 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t368 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9004,9 +9001,9 @@ Les deux indicateurs bibliométriques sont complétés par un indicateur d’eff
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p211-t681 pages=211-212 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p211-t681 pages=211-212 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9191,9 +9188,9 @@ L'Espace européen de la recherche (EER), conçu au sens large, regroupe des pol
 
 ### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne
 
+<!-- tableau id=p218-t600 pages=218 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p218-t600 pages=218 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -12699,9 +12696,9 @@ Le second indicateur bibliométrique (1.2) est qualitatif : il mesure l’influe
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p309-t609 pages=309 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p309-t609 pages=309 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -12764,10 +12761,7 @@ Précisions méthodologiques
 
 Mode de calcul : le pourcentage du sous-indicateur 2.1.2 « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est obtenu en divisant le produit de ces redevances par le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le calcul est ensuite pondéré sous forme de moyenne triennale glissante : la réalisation 2011 est la moyenne des années 2009 à 2011. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes. Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
-<!-- tableau id=p311-t675 pages=311 -->
-| INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p311-t711 pages=311 -->
 (du point de vue du contribuable)
@@ -12851,9 +12845,9 @@ C’est également l’espace dans lequel se construit une grande part de la pol
 
 ### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p314-t536 pages=314 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p314-t536 pages=314 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -14757,9 +14751,9 @@ L’indicateur 1.1 (qui est repris au niveau de la mission) offre une triple mes
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p368-t393 pages=368 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p368-t393 pages=368 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -16139,9 +16133,9 @@ L’indicateur 1.4 mesure la part des financements européens dans les recettes 
 
 ### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p404-t502 pages=404 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p404-t502 pages=404 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -18379,9 +18373,9 @@ Mode de calcul : Le coût unitaire en euros par étudiant est établi en divisan
 
 ### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p473-t645 pages=473 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p473-t645 pages=473 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -19994,10 +19988,7 @@ Le plan à moyen terme (PMT), validé par le Conseil d’administration du CNES 
 
 En conséquence, malgré la légère progression26 enregistrée en 2011, la prévision 2013 et la cible 2015 sont revues à la baisse pour atteindre 87 % (contre 90 % cible 2013 initialement prévue au PAP 2012).
 
-<!-- tableau id=p515-t444 pages=515 -->
-| INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p515-t480 pages=515 -->
 (du point de vue du citoyen)
@@ -21583,9 +21574,9 @@ Après avoir bien résisté à la déprise constatée par ailleurs sur le march�
 
 ### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p564-t343 pages=564 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p564-t343 pages=564 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

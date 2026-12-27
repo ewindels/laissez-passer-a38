@@ -814,10 +814,7 @@ Il est proposé de mesurer cette action par deux indicateurs :
 
 S’agissant des modalités de construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices suivant le lancement de la restructuration. Le taux de remboursement des prêts pour le développement économique et social accordés en n-3 permet ainsi d’apprécier la pertinence des analyses des comités.
 
-<!-- tableau id=p039-t417 pages=39 -->
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p039-t459 pages=39 -->
 (du point de vue du contribuable)

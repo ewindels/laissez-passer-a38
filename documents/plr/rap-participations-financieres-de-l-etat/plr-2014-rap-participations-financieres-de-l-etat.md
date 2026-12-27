@@ -333,17 +333,13 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État
 
-|  |
-| --- |
-| OBJECTIF N° 1 Veiller à l'augmentation de la valeur des participations financières de l'État |
-| INDICATEUR 1.1 Rentabilité financière des capitaux propres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Rentabilité financière des capitaux propres
 
 <!-- tableau id=p018-t308 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat net / capitaux propres (Exercice comptable ; cf. indicateur 1.5) | % | 5,9 | 5,7 | ND | SO | Entre 2 et 3* | ND |
@@ -441,16 +437,11 @@ L’État prend naturellement en compte le contexte propre à certaines entrepri
 
 ### OBJECTIF N° 2 Assurer le succès des opérations de cessions des participations financières
 
-<!-- tableau id=p020-t402 pages=20 -->
-OBJECTIF N° 2 Assurer le succès des opérations de cessions des participations financières
-
-|  |
-| --- |
-| INDICATEUR 2.1 Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 <!-- tableau id=p020-t484 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre les recettes de cessions et leur valeur fixée par la CPT | M€ | 0 | 115 | > 0 | SO | 88,5 | > 0 |
@@ -973,17 +964,13 @@ Ce programme retrace les contributions apportées, à partir de la meilleure val
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU)
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au désendettement de l'État et d'administrations publiques (APU) |
-| INDICATEUR 1.1 Réduction de la dette et des charges d'intérêts des entités entrant dans le périmètre des APU hors État |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Réduction de la dette et des charges d'intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p035-t320 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diminution de la dette nette résultant des dotations | M€ | 0 | 0 | 0 | 0 | 0 | ND |

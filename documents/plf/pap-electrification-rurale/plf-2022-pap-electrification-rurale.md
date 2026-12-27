@@ -344,10 +344,10 @@ Le soutien aux autorités organisatrices assurant la maîtrise d’ouvrage sur l
 
 L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils nus déposés grâce aux aides du CAS Facé, l’autre ciblé sur l’évolution des départs mal alimentés (DMA) résorbé grâce aux subventions du CAS. La part d'amélioration du réseau issue des travaux réalisés par les AODE sans l'aide du CAS est également renseignée à des fins de comparaison.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p019-t420 pages=19 -->
-1.1 – Résorption des départs mal alimentés (DMA) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -372,10 +372,10 @@ L’évolution à la baisse de l’indicateur en 2020 (données au 31/12/2018 de
 <!-- p. 20 -->
 <!-- entete-page: 20 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p020-t158 pages=20 -->
-1.2 – Sécurisation des réseaux basse tension en fils nus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1412,9 +1412,9 @@ Les indicateurs antérieurs, qui ne permettaient plus une analyse appropriée da
 
 ### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p045-t390 pages=45 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p045-t390 pages=45 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1434,9 +1434,9 @@ Dans l’attente d’une évaluation plus précise des effets de ce nouveau marc
 
 ### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p045-t713 pages=45 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p045-t713 pages=45 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1455,9 +1455,9 @@ La situation de la DILA est encore caractérisée, d’une part, par les effets 
 
 ### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
+<!-- tableau id=p046-t364 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t364 pages=46 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1496,9 +1496,9 @@ La fermeture pour travaux du site Ségur, prévue en 2013 ou 2014, modifiera sen
 
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
+<!-- tableau id=p047-t200 pages=47 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p047-t200 pages=47 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

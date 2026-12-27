@@ -665,17 +665,13 @@ ACTION n° 07 : Réseau diplomatique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Défendre et représenter à l’étranger les intérêts de la France |
-| INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes
 
 <!-- tableau id=p026-t262 pages=26 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de connexions au site de France Diplomatie | Nombre | 14 193 309 | 18 453 359 | 22 500 000 | 16 000 000 | 17 039 741 | 26 000 000 |
@@ -686,10 +682,7 @@ Commentaires techniques
 
 Sous-indicateur « Volume de connexions au site de France-Diplomatie » : La défaillance chronique des outils de décompte des connexions ne peut restituer fidèlement l'activité et l'attractivité réelle du site France-Diplomatie. Une estimation, basée sur des éléments quantitatifs et statistiques, permet de limiter le taux d'erreur à 9%. Pour pallier ces soucis techniques, l’un des projets majeurs de 2009 sera la migration du site sur Spip 2.0. L'année 2008 a été l'occasion de rénover la ligne éditoriale du site en l'adaptant aux attentes des internautes. Les rubriques thématiques font de plus en plus l'objet d'une attention régulière de la part du Département ; de nouveaux contenus, tels que des interviews des principaux acteurs de la diplomatie française, sont proposés au public. Quoi qu'il en soit, une inflexion du nombre de connexions sur le site est à prévoir par rapport aux prévisions faites jusqu'ici. Sous-indicateur « Volume de connexions aux sites des Postes » : Ce sous-indicateur est la somme des consultations des sites Internet de nos postes à Athènes, Canberra, Sydney, Londres, Lima, Séoul et Washington. Les postes accordent de plus en plus d’importance à leur communication sur Internet et sont maintenant en demande de statistiques précises leur permettant de mieux connaître les attentes des internautes visitant leurs sites. Depuis la mi-2007, une campagne d’unification de l’outil statistique utilisé est en cours. Le lancement d'une nouvelle campagne d'adhésion de postes expérimentateurs permettra d'appréhender, plus globalement, l'attractivité des sites Internet des postes du réseau. Les résultats issus de l'exécution du PLF 2008 ne restituent qu'imparfaitement le nombre de connexions sur les sites Internet, du fait du changement d’outil statistique.
 
-<!-- tableau id=p026-t556 pages=26 -->
-| INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne
 
 <!-- tableau id=p026-t599 pages=26 -->
 (du point de vue du citoyen)
@@ -1009,10 +1002,7 @@ Bilan 2008 : l’année 2008 a donné lieu à des réalisations concrètes en ma
 
 - adoption par l’OSCE d’un guide des meilleures pratiques sur la lutte contre le trafic illicite d’armes légères par voie aérienne.
 
-<!-- tableau id=p041-t428 pages=41 -->
-| INDICATEUR 4.2 : Évaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Évaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France
 
 <!-- tableau id=p041-t470 pages=41 -->
 (du point de vue du citoyen)
@@ -3023,17 +3013,13 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir la langue française
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir la langue française |
-| INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
 <!-- tableau id=p102-t274 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Élèves inscrits dans les sections scolaires bilingues | Nombre | 65 318 | 85 857 | 66 000 | 88 000 | 99 407 | 67 000 |
@@ -5078,17 +5064,13 @@ ACTION n° 03 : Instruction des demandes de visa
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p163-t127 pages=163 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Veiller à la sécurité des Français à l’étranger |
-| INDICATEUR 1.1 : Évolution de la consultation du site "Conseils aux voyageurs" |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Évolution de la consultation du site "Conseils aux voyageurs"
 
 <!-- tableau id=p163-t262 pages=163 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visites méthode 2006 | Milliers | 3 192 | 4105 | 3 600 | 3600 | 3795 | 3 700 |

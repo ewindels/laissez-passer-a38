@@ -7602,16 +7602,13 @@ Les objectifs et les indicateurs n’ont pas fait l’objet de modification par 
 
 ### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-<!-- tableau id=p204-t274 pages=204 -->
-OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
+Deux indicateurs rattachés à des actions essentielles conduites par la ministre en charge de la fonction publique (la rénovation de la rémunération et les fusions et suppressions de corps) visent à rendre compte de sa performance dans ces domaines.
 
-|  |
-| --- |
-| Deux indicateurs rattachés à des actions essentielles conduites par la ministre en charge de la fonction publique (la rénovation de la rémunération et les fusions et suppressions de corps) visent à rendre compte de sa performance dans ces domaines. INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents des filières administrative, sociale et technique s'inscrivant dans un dispositif de simplification indemnitaire
 
 <!-- tableau id=p204-t404 pages=204 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents de catégorie B de la filière administrative s'inscrivant dans un dispositif de simplification indemnitaire | % | 0 | 0 | nd | 30 | 100 | 100 |

@@ -942,9 +942,9 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits constatés en zone Police
 
+<!-- tableau id=p032-t265 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t265 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -963,9 +963,9 @@ Cet indicateur n’est plus renseigné depuis l’édition du PAP 2011, afin que
 
 ### Évolution du nombre de crimes et délits en matière d'atteintes aux biens constatés en zone police
 
+<!-- tableau id=p032-t521 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t521 pages=32 -->
 indicateur de la mission
 
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
@@ -1012,9 +1012,9 @@ Les atteintes aux biens regroupent 36 index de l’état 4001 : vols à main arm
 
 ### Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p033-t194 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t194 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1094,9 +1094,9 @@ Les personnes mises en cause sont celles à l'encontre desquelles sont réunis, 
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits constatés en délinquance de proximité en zone Police
 
+<!-- tableau id=p034-t534 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t534 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1221,9 +1221,9 @@ Le taux d’emploi des CRS dépend des événements. Le recours aux compagnies r
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p038-t212 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t212 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1323,9 +1323,9 @@ Parallèlement aux activités de contrôle, la police nationale continue de mene
 
 ### INDICATEUR 4.1 : Taux global d’élucidation en zone Police
 
+<!-- tableau id=p040-t400 pages=40 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p040-t400 pages=40 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1366,9 +1366,9 @@ A compter de 2011, l’indicateur relatif au taux d’élucidation (grandes cat�
 
 Le taux d’élucidation en matière d’atteintes aux biens constitue une nouveauté, dont les résultats pour 2010 sont présentés ci-dessous : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p041-t223 pages=41 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p041-t223 pages=41 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1376,12 +1376,9 @@ indicateur de la mission
 | Atteintes aux biens | % | 13,87 | 14,25 | Non renseigné | 14,5 | 14,72 | Non renseigné |
 <!-- /tableau -->
 
-<!-- tableau id=p041-t339 pages=41 -->
 Commentaires techniques : voir supra
 
-| INDICATEUR 4.3 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p041-t375 pages=41 -->
 (du point de vue du citoyen)
@@ -1399,10 +1396,7 @@ Mode de calcul : nombre de traces identifiées au Fichier automatisé des emprei
 
 Le taux d'identification des traces papillaires exploitables recueillies sur les scènes d'infraction correspond au rapport entre le nombre d'identifications de traces réalisées par le FAED et le nombre de traces papillaires exploitées au FAED sur les différents sites existants, parmi les traces exploitables recueillies par les services sur les scènes d'infraction couvertes par l'investigation technique. Il renseigne sur un résultat opérationnel ayant un réel impact sur l’élucidation des crimes et délits. Il est directement lié à tous les maillons de la chaîne criminalistique et exige que les efforts du plan d’actions police technique et scientifique interviennent conjointement sur tous ces maillons (capacité de recueil des traces, qualité des traces recueillies, alimentation en signalisations de la base de référence du FAED, performances techniques du FAED et de ses spécialistes).
 
-<!-- tableau id=p041-t565 pages=41 -->
-| INDICATEUR 4.4 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.4 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
 <!-- tableau id=p041-t601 pages=41 -->
 (du point de vue du citoyen)
@@ -3583,9 +3577,9 @@ ACTION n° 05 : Exercice des missions militaires
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits constatés en zone Gendarmerie
 
+<!-- tableau id=p104-t265 pages=104 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p104-t265 pages=104 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3695,9 +3689,9 @@ Le dernier sous-indicateur fournit une information sur le volume annuel de perso
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits constatés en délinquance de proximité en zone Gendarmerie
 
+<!-- tableau id=p106-t512 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t512 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3843,9 +3837,9 @@ A très court terme, le CNEFG de Saint-Astier sera en mesure d'assurer intégral
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p112-t418 pages=112 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p112-t418 pages=112 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3926,9 +3920,9 @@ L’indice d’efficacité des opérations de contrôle de vitesse relevées dan
 
 ### INDICATEUR 4.1 : Taux global d’élucidation en zone Gendarmerie
 
+<!-- tableau id=p115-t335 pages=115 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p115-t335 pages=115 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3963,9 +3957,9 @@ Cet indicateur mesure le taux d’élucidation des crimes et délits constatés 
 
 Source des données : Pour chaque crime et délit, l’enquêteur renseigne un message d’information statistique (MIS) qu’il peut mettre à jour jusqu’à l’élucidation des faits. Les MIS sont collectés par les Brigades départementales de renseignements et d’investigations judiciaires (BDRIJ) de chaque groupement de gendarmerie départementale et intégrés dans les Bases départementales des statistiques de la délinquance (BDSD). Chaque mois M, les données intégrées durant le mois M-1 sont extraites des BDSD vers la Base nationale des statistiques de la délinquance (BNSD) puis validées par la direction générale avant d’être diffusées et disponibles dans l’Infocentre gendarmerie. Ces données concernent la métropole. Elles incluent les faits enregistrés par la gendarmerie maritime et la gendarmerie de l'air. Cet indicateur ne sera pas conservé dans les prochains rapports et projets annuels de performances en raison de l’adoption en 2010 d’une nouvelle présentation de l’activité des unités de gendarmerie et des services de police évoquée précédemment. A compter de 2011, l’indicateur relatif au taux d’élucidation (grandes catégories et délinquance de proximité) sera remplacé par un taux détaillé d’élucidation pour les principaux indicateurs de la délinquance : atteintes aux biens, atteintes volontaires à l’intégrité physique des personnes, escroqueries et infractions économiques et financières. Le taux d’élucidation en matière d’atteintes aux biens constitue une nouveauté dont les résultats pour 2010 sont présentés ci-dessous : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p116-t292 pages=116 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p116-t292 pages=116 -->
 Indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |

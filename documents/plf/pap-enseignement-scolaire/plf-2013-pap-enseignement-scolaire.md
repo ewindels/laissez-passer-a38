@@ -649,9 +649,9 @@ Mode de calcul : Cet indicateur était jusqu‘en 2011 renseigné grâce aux év
 
 #### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
+<!-- tableau id=p026-t274 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t274 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -956,10 +956,7 @@ Explication des valeurs cibles : le développement de la formation et de l’acc
 
 Les valeurs cibles ont été déterminées en fonction de la forte progression depuis 2008 (60,9 %) mais aussi de la relative difficulté à pourvoir ces postes dans le 1er degré. Néanmoins l’accent est mis sur l’effort de formation des personnels se destinant à accompagner des élèves handicapés dans leur scolarité.
 
-<!-- tableau id=p033-t412 pages=33 -->
-| INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Efficacité et efficience du remplacement des personnels enseignants en congés pour maladie ou maternité
 
 <!-- tableau id=p033-t449 pages=33 -->
 (du point de vue du contribuable)
@@ -2366,9 +2363,9 @@ il vise à préparer et accompagner l’orientation, à développer la compéten
 
 #### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p072-t673 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t673 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2398,9 +2395,9 @@ Explication des valeurs cibles : la prévision actualisée 2012, la prévision 2
 
 #### INDICATEUR 1.2 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p073-t473 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t473 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2426,9 +2423,9 @@ Ce nouvel indicateur a été créé au PAP 2012 afin de rendre compte des sortie
 
 #### INDICATEUR 1.3 : Taux d’accès au brevet
 
+<!-- tableau id=p074-t157 pages=74 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p074-t157 pages=74 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6537,10 +6534,7 @@ Le responsable du programme 139 est le directeur des affaires financières du mi
 
 Le socle commun de connaissances et de compétences, inscrit dans la loi n° 2005-380 du 23 avril 2005, est le cadre de référence de la scolarité obligatoire. Chaque élève doit parvenir à sa maîtrise au terme de sa scolarité. Les actions correspondantes du programme sont principalement les actions 1 et 2. Les indicateurs retenus concernent essentiellement les compétences acquises par les élèves à l’issue de la scolarité primaire. Les indicateurs 1.1 et 1.2 évaluent la maîtrise des compétences du socle commun, au nombre de deux en fin de CE1, et de sept en fin de CM2. Ils permettent de mesurer les acquis des élèves à chaque fin de cycle, moments clefs de leur scolarité élémentaire. Concernant les langues vivantes étrangères, le référentiel choisi en fin de CM2 est le niveau A1 du cadre européen commun de référence, ce qui permettra à terme de situer le niveau de nos élèves parmi l'ensemble européen. S'agissant de la maîtrise des technologies de l’information et de la communication, la référence est le B2i (brevet informatique et internet), l'attestation du niveau 1 du B2i étant délivrée après évaluation de chaque élève selon un protocole fixé au niveau national. Les indicateurs 1.3 (proportion d’élèves en retard à l’entrée de la sixième) et 1.4 (taux de redoublement) mesurent la fluidité des parcours scolaires. Les différentes modalités d’aide aux élèves et de personnalisation des parcours mises en place par la loi d’orientation de 2005 (PPRE), la réforme de l’école de 2008 (aide personnalisée, stage de remise à niveau) ou mises en place à la rentrée 2011 (PPRE « passerelles » en sixième) doivent permettre de faire baisser les taux de redoublement et, par là même, de réduire le retard à l’entrée au collège. En effet, de nombreuses études, dont celle menée par le Haut conseil de l’évaluation de l’école (HCE), ont montré le caractère inéquitable et inefficace du redoublement. Inefficace car il entraîne de moindres progrès des élèves et une perte de motivation. Inéquitable par sa grande variabilité géographique et par le fait qu’il touche beaucoup plus fréquemment les enfants de milieux modestes. L’objectif très volontariste de 8 % d’élèves entrant en sixième avec au moins un an de retard provient de la réforme de 2008 qui vise à diviser par deux ce pourcentage entre 2008 et 2013. La création dès la rentrée de 2012 de nouveaux emplois de professeurs des écoles et l’engagement présidentiel relatif au « plus de maîtres que de classes » permettront de renforcer les dispositifs d’aide aux élèves en difficulté. Le redoublement ne devrait subsister qu’en fin de cycle (CE1, CM2) et de manière exceptionnelle.
 
-<!-- tableau id=p180-t602 pages=180 -->
-| INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin de CE1, les compétences du palier 1 du socle commun
 
 <!-- tableau id=p180-t638 pages=180 -->
 (du point de vue du citoyen)
@@ -6560,14 +6554,11 @@ Source : MEN - DGESCO - DEPP Champ : Enseignement privé sous contrat, France m�
 
 Mode de calcul : Cet indicateur était jusqu‘en 2011 renseigné grâce aux évaluations nationales de CE1, passées en mai par tous les élèves, permettant de déterminer la proportion de ceux qui ont de bons ou de très bons acquis en français (lecture, compréhension, déchiffrage, vocabulaire) et en mathématiques (nombre, calcul, géométrie) ; ceci permettait d’estimer le pourcentage d’élèves qui, en fin de CE1, maîtrisaient les deux premières compétences du palier 1 du socle commun. La décision a été prise de ne plus faire remonter à l’administration centrale les résultats des évaluations de mai 2012 ; il n’est donc pas possible de renseigner cet indicateur pour 2012. Une réflexion et une concertation sont engagées dans le cadre de la préparation de la loi d’orientation et de programmation afin de développer au niveau national des instruments de mesure des résultats du système éducatif pour permettre de guider le pilotage ministériel et académique. Une nouvelle méthodologie sera donc élaborée pour 2013 et de nouvelles cibles déterminées pour 2013 et 2015 à partir du nouveau référentiel.
 
-<!-- tableau id=p181-t208 pages=181 -->
-| INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2) |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+#### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
 
 <!-- tableau id=p181-t253 pages=181 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6745,9 +6736,9 @@ Source : MEN – DEPP Champ : enseignements public + privé, France métropolita
 
 #### INDICATEUR 2.3 : Taux d’accès au brevet
 
+<!-- tableau id=p186-t157 pages=186 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p186-t157 pages=186 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6800,9 +6791,9 @@ Explication des valeurs cibles : les cibles ont été fixées en tablant notamme
 
 #### INDICATEUR 2.5 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p187-t197 pages=187 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p187-t197 pages=187 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6831,9 +6822,9 @@ Explication des valeurs cibles : pour contribuer à l’atteinte par l’Union e
 
 #### INDICATEUR 2.6 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p187-t505 pages=187 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p187-t505 pages=187 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8792,9 +8783,9 @@ Le MEN est le premier employeur public avec plus d’un million d’agents pour 
 
 #### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p239-t301 pages=239 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p239-t301 pages=239 -->
 indicateur transversal
 
 | Enseignants › Non enseignants | Unité › % | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 s.o | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8835,9 +8826,9 @@ Source : SG-DGRH (Annuaire EPP) Champ : France métropolitaine +DOM (enseignemen
 
 #### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p240-t688 pages=240 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p240-t688 pages=240 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8927,9 +8918,9 @@ Sources : SG-SAAM (données financières : source INDIA et CHORUS– données GR
 
 #### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p243-t242 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t242 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8962,9 +8953,9 @@ Le poids des charges fixes ou d’investissement est plus élevé sur le ratio p
 
 #### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p243-t693 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t693 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9042,9 +9033,9 @@ Le projet « Refonte GFC » résulte de la refonte du cadre budgétaire et compt
 
 #### INDICATEUR 3.5 : Efficience de la fonction achat
 
+<!-- tableau id=p246-t482 pages=246 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p246-t482 pages=246 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -11469,9 +11460,9 @@ Sources des données : base nationale de données des examens (DéciEA en juin e
 
 #### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p305-t313 pages=305 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p305-t313 pages=305 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

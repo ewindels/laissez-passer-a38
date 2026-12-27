@@ -8850,9 +8850,9 @@ Ainsi, une fois de plus, la qualité du management des projets opérés par le C
 
 #### 2.2 – Adéquation de l'offre de lancement européenne avec les besoins européens
 
+<!-- tableau id=p267-t344 pages=267 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p267-t344 pages=267 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -10848,9 +10848,9 @@ L’objectif 2 porte sur l’innovation et l’intégration de nouvelles technol
 
 #### 2.1 – Impact des exonérations sociales octroyées aux JEI sur leur développement : écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires
 
+<!-- tableau id=p329-t676 pages=329 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p329-t676 pages=329 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

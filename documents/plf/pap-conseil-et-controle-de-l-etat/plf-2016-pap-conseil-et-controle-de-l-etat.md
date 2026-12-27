@@ -616,16 +616,13 @@ La maquette n’a pas fait l’objet d’évolution au PAP 2016.
 
 ### OBJECTIF N° 1 Réduire les délais de jugement
 
-<!-- tableau id=p025-t249 pages=25 -->
-OBJECTIF N° 1 Réduire les délais de jugement
+La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock.
 
-|  |
-| --- |
-| La maîtrise des délais de jugement constitue la première préoccupation de la juridiction administrative. La réalisation de cet objectif est mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l'évolution d'indicateurs de délais et d'ancienneté du stock. INDICATEUR 1.1 Délai prévisible moyen de jugement des affaires en stock |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p025-t368 pages=25 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'Etat. | année | 7 mois et 25 jours | 6 mois et 2 jours | 8 mois et 15 jours | 8 mois et 15 jours | 8 mois | 8 mois |
@@ -697,16 +694,13 @@ La Cour nationale du droit d’asile poursuit sa politique de réduction du stoc
 
 ### OBJECTIF N° 2 Maintenir la qualité des décisions juridictionnelles
 
-<!-- tableau id=p027-t290 pages=27 -->
-OBJECTIF N° 2 Maintenir la qualité des décisions juridictionnelles
+L'effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d'indicateurs de taux d'annulation des décisions juridictionnelles. Le but fixé est de maintenir ce taux à un niveau assez faible.
 
-|  |
-| --- |
-| L'effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d'indicateurs de taux d'annulation des décisions juridictionnelles. Le but fixé est de maintenir ce taux à un niveau assez faible. INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p027-t420 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs. | % | 16,8 | 16,3 | <15 | 17 | 16 | <15 |
@@ -1635,16 +1629,11 @@ La maquette n’a pas fait l’objet d’évolution au PAP 2016.
 
 ### OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-<!-- tableau id=p053-t274 pages=53 -->
-OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
-
-|  |
-| --- |
-| INDICATEUR 1.1 Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Production intellectuelle du CESE
 
 <!-- tableau id=p053-t355 pages=53 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | nombre | 24 | 20 | 20 | 31 | 17 | 25 |
@@ -1704,16 +1693,11 @@ L’actualisation des cibles de l’année 2015 tient compte du nombre de colloq
 
 ### OBJECTIF N° 2 Assurer le bon fonctionnement de l'institution
 
-<!-- tableau id=p054-t613 pages=54 -->
-OBJECTIF N° 2 Assurer le bon fonctionnement de l'institution
-
-|  |
-| --- |
-| INDICATEUR 2.1 Assiduité aux réunions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Assiduité aux réunions
 
 <!-- tableau id=p054-t694 pages=54 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de présence en plénières | % | 74 | 70 | 74 | 70 | 70 | 75 |

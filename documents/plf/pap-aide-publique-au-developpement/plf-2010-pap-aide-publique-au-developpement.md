@@ -595,9 +595,9 @@ La détermination de cibles pour cet indicateur est rendue délicate par le fait
 
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p029-t422 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t422 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1698,9 +1698,9 @@ Avec la création de la Direction Générale de la Mondialisation, du Développe
 
 ### INDICATEUR 1.1 : Lutte contre la pauvreté.
 
+<!-- tableau id=p069-t378 pages=69 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p069-t378 pages=69 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -4422,14 +4422,11 @@ Cette action s’inscrit dans une dimension bilatérale et concerne des programm
 
 S’assurer que l'objectif de 20 accords relatifs à la gestion concertée des flux migratoires et de développement solidaire soit atteint en 2012 et que les actions financées dans le cadre des projets solidaires impliquent les migrants installés en France.
 
-<!-- tableau id=p152-t294 pages=152 -->
-| INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
 <!-- tableau id=p152-t339 pages=152 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

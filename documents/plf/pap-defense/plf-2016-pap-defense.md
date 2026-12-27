@@ -610,16 +610,13 @@ Le dispositif de performance du programme a été ajusté au PLF 2016 (suppressi
 
 #### OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-<!-- tableau id=p025-t346 pages=25 -->
-OBJECTIF N° 1 Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
+La prospective constitue l'élément fédérateur des différentes actions réunies au sein du programme. Elle concerne autant l'analyse stratégique (prospective géostratégique et géopolitique) que l'élaboration des systèmes de forces (prospective technico-opérationnelle) ou la définition des capacités technologiques et industrielles nécessaires à l'outil défense (prospective technologique).
 
-|  |
-| --- |
-| La prospective constitue l'élément fédérateur des différentes actions réunies au sein du programme. Elle concerne autant l'analyse stratégique (prospective géostratégique et géopolitique) que l'élaboration des systèmes de forces (prospective technico-opérationnelle) ou la définition des capacités technologiques et industrielles nécessaires à l'outil défense (prospective technologique). INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p025-t476 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne en matière de recherche et de technologie (études amont et subventions aux organismes de recherche) | % | 15,2 | 13,9 | 15 | 15 | 15 | 15 |
@@ -3196,16 +3193,13 @@ DIRISI :le résultat est issu des seules indisponibilités ayant un impact opér
 
 #### OBJECTIF N° 5 Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
 
-<!-- tableau id=p089-t280 pages=89 -->
-OBJECTIF N° 5 Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre blanc
+La préparation des forces nécessite de disposer d’équipements techniquement disponibles et d’un niveau quantitatif et qualitatif de préparation opérationnelle conforme aux normes organiques nécessaires à la satisfaction des contrats.
 
-|  |
-| --- |
-| La préparation des forces nécessite de disposer d’équipements techniquement disponibles et d’un niveau quantitatif et qualitatif de préparation opérationnelle conforme aux normes organiques nécessaires à la satisfaction des contrats. INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p089-t386 pages=89 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (anciennement "JPAO") | jours | (120) | 84 | 83 | 64 | 83 | 83 |
@@ -3364,16 +3358,11 @@ Les difficultés structurelles rencontrées sur les flottes de transport tactiqu
 
 #### OBJECTIF N° 6 Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
 
-<!-- tableau id=p093-t342 pages=93 -->
-OBJECTIF N° 6 Renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations
-
-|  |
-| --- |
-| INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement » |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement »
 
 <!-- tableau id=p093-t424 pages=93 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Efficience de la fonction restauration – hébergement | € | 2 300 | 2 230 | 1 935 | 1 935 | 1 926 | 1 926 |
@@ -6822,16 +6811,11 @@ L’actualisation de la loi de programmation militaire conduit à atténuer les 
 
 #### OBJECTIF N° 2 Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
-<!-- tableau id=p193-t374 pages=193 -->
-OBJECTIF N° 2 Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
-
-|  |
-| --- |
-| L’objectif est de suivre le respect des engagements en termes de coûts et de délais pris par le service d’infrastructure de la défense (SID) auprès de ses bénéficiaires. Il permet également d’apprécier la fiabilité des estimations réalisées par le SID lors des études d’avant-projet servant de base à ces engagements. INDICATEUR 2.1 transversal Respect des délais et des coûts des grands projets d'infrastructure |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’objectif est de suivre le respect des engagements en termes de coûts et de délais pris par le service d’infrastructure de la défense (SID) auprès de ses bénéficiaires. Il permet également d’apprécier la fiabilité des estimations réalisées par le SID lors des études d’avant-projet servant de base à ces engagements. INDICATEUR 2.1 transversal Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p193-t502 pages=193 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé | nombre | nc | nc | nc | nc | nc | nc |
@@ -12204,16 +12188,13 @@ Les facteurs d’optimisation du programme pour pallier les dérives calendaires
 
 #### OBJECTIF N° 2 Assurer une efficience maximale de la dépense d'équipement des forces
 
-<!-- tableau id=p331-t580 pages=331 -->
-OBJECTIF N° 2 Assurer une efficience maximale de la dépense d'équipement des forces
+Pour atteindre cet objectif, le ministère de la défense fait porter ses efforts principalement sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2).
 
-|  |
-| --- |
-| Pour atteindre cet objectif, le ministère de la défense fait porter ses efforts principalement sur : - l’efficacité des processus liés à la dépense (voir indicateur 2.1) ; - la fiabilité de ses prévisions financières (voir indicateur 2.2). INDICATEUR 2.1 Efficience du processus de paiement |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p331-t700 pages=331 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des intérêts moratoires versés | M Euros | 4,32 | 4,38 | 10 | 10 | 10 | 10 |

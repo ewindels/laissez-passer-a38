@@ -1994,10 +1994,7 @@ Source des données : ces données sont issues des documents comptables de  la C
 
 Il a été décidé d’unifier dans la mesure du possible les méthodologies utilisées pour construire les indicateurs du dispositif de performance de la mission régimes sociaux et de retraite afin d’en faciliter la lecture et la comparaison. Pour cela, le choix a été de retenir une méthodologie de référence qui est celle définie par la direction de la sécurité sociale (DSS) pour les indicateurs « benchmark ». L’indicateur du régime minier correspond ainsi à l’indicateur RE600 et rapporte le nombre de primoliquidations aux seuls coûts de personnel directement rattachés au processus de liquidation alors que l’ancien indicateur quant à lui raisonnait en « coûts complets » (salaire et fonctionnement). La méthodologie de l’indicateur présenté pour le régime de la SEITA n’a quant à elle pas été modifiée par rapport au PAP 2009, l’indicateur ne peut donc être directement comparé à celui des autres régimes de la mission. Pour le régime SEITA, le coût unitaire de la primo-liquidation en tant qu’acte de gestion est un des éléments du calcul global de la rémunération de l’APC (qui repose sur un tarif par acte de gestion et intègre également les coûts de fonctionnement pour l’APC). Il s’agit donc d’un coût complet et non de la seule masse salariale. La progression du coût de primo-liquidation est donc celle du coût unitaire de l’acte de gestion fixé par l’APC et revalorisé chaque année en fonction de l’inflation prévisionnelle. Il est donc stable en euros courants. A la fin de chaque gestion, l’écart entre le coût unitaire revalorisé sur une base prévisionnelle et le coût constaté fait l’objet d’une régularisation. Mode de calcul : montant des rémunérations versées à l’institution gestionnaire rapporté au nombre de dossiers de primo-liquidation de pension traités.
 
-<!-- tableau id=p071-t265 pages=71 -->
-| INDICATEUR 1.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p071-t302 pages=71 -->
 (du point de vue du contribuable)
@@ -2013,10 +2010,7 @@ Précisions méthodologiques
 
 Cet indicateur est construit selon la méthodologie définie pour l’indicateur CG112 du catalogue des indicateurs cibles communs. Le dénominateur correspond au coût de fonctionnement de l’activité de versement de la prestation (le périmètre à prendre en compte est stabilisé par la méthode). Les prestations servies correspondent aux seules prestations légales. En 2010, cet indicateur ne figure plus dans le catalogue du benchmark DSS. L’amélioration pour 2009 est due à la disparition des frais de gestion correspondant aux droits d’entrée dans le système d’information. Les prévisions pour les années 2010 et 2011 ont été réactualisées pour tenir compte du coût de la prestation de recouvrement fourni par le modèle de coûts de la Direction des retraites de la Caisse des dépôts. Aucune cible n’est indiquée au-delà de 2011, la rémunération de la caisse des dépôts sera en effet arrêtée lors de l’élaboration de la novelle COG dont il n’est pas possible d’anticiper les résultats. Source des données : Caisse des dépôts et consignations
 
-<!-- tableau id=p071-t561 pages=71 -->
-| INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p071-t597 pages=71 -->
 (du point de vue du contribuable)

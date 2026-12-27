@@ -732,9 +732,9 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t277 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t277 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -771,9 +771,9 @@ L’indicateur 1.1, « impact des exonérations de cotisations patronales de sé
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p030-t224 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t224 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -789,12 +789,9 @@ Mode de calcul :
 
 Le taux d’insertion est le rapport entre le nombre de volontaires insérés et le nombre de volontaires formés (fin de contrat) dans l’année.
 
-<!-- tableau id=p030-t385 pages=30 -->
 L’insertion se concrétise par l’accès à un emploi rémunéré (CDD, CDI) ou l’entrée dans un dispositif de formation professionnelle qualifiant.
 
-| INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p030-t422 pages=30 -->
 (du point de vue du citoyen)
@@ -2668,9 +2665,9 @@ ACTION n° 09 : Appui à l’accès aux financements bancaires
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p084-t277 pages=84 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p084-t277 pages=84 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2695,10 +2692,7 @@ N.B.:
 
 - La Guyane n’entre pas dans le périmètre de l’indicateur car la plus grande partie du foncier de Guyane appartient à l’Etat et la CAFO n’est donc pas un outil adapté. La Guyane n’apparaît d’ailleurs plus dans le tableau relatif à cet indicateur depuis le PAP 2010.
 
-<!-- tableau id=p084-t526 pages=84 -->
-| INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p084-t562 pages=84 -->
 (du point de vue de l’usager)
@@ -2782,10 +2776,7 @@ Interprétation de la donnée : Une valeur nulle signifie que l’État respecte
 
 - La préfecture de Guyane n’a pas été en mesure de calculer les engagements 2011 des partenaires institutionnels au contrat, empêchant le calcul de l’indicateur, marqué « NC ». De manière générale, la base de données « Présage », partagée entre l’Etat et les autres partenaires publics, n’est pas renseignée de manière exhaustive par l’ensemble des collectivités. Dès lors, la connaissance du montant total des engagements réalisés par l’ensemble des partenaires dans le cadre des contrats nécessite une action spécifique de l’Etat auprès de ses partenaires, qui demande des délais d’obtention et de retraitement de l’information qui se concilie difficilement avec ceux de rédaction des RAP.
 
-<!-- tableau id=p087-t301 pages=87 -->
-| INDICATEUR 2.2 : Part des subventions octroyées pour des opérations ayant trait à la protection et à la valorisation de l’environnement outre-mer |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Part des subventions octroyées pour des opérations ayant trait à la protection et à la valorisation de l’environnement outre-mer
 
 <!-- tableau id=p087-t337 pages=87 -->
 (du point de vue du citoyen)

@@ -3689,9 +3689,9 @@ Les indicateurs retenus pour l’outre-mer permettent de mesurer les efforts ent
 
 INDICATEUR 27.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p104-t326 pages=104 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p104-t326 pages=104 -->
 indicateur de la mission
 
 | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision DPT 2019 | 2019 Prévision actualisée | 2020 Prévision |

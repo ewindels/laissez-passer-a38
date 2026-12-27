@@ -524,16 +524,13 @@ Pour engager cette transition, la LTECV réforme la gouvernance de la politique 
 
 ### Réduire les émissions de gaz à effet de serre de la France
 
-<!-- tableau id=p021-t598 pages=21 -->
-Réduire les émissions de gaz à effet de serre de la France
+Programme 174 : Énergie, climat et après-mines
 
-|  |
-| --- |
-| Programme 174 : Énergie, climat et après-mines INDICATEUR 1.1 Emissions de gaz à effet de serre par habitant  [Programme 174] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Emissions de gaz à effet de serre par habitant  [Programme 174]
 
 <!-- tableau id=p021-t707 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions de gaz à effet de serre par habitant | MtCO2eq/hab | 6,34 | 6,33 | 5,72 | 6,10 | 6,00 | 5,47 |

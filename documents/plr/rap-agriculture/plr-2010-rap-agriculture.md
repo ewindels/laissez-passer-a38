@@ -1029,9 +1029,9 @@ ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p039-t277 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t277 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1161,9 +1161,9 @@ Le cas le plus parlant concerne le thon rouge, espèce sur laquelle la Commissio
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p043-t373 pages=43 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p043-t373 pages=43 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -5782,9 +5782,9 @@ Mode de calcul : Numérateur : nombre de points de contrôles relatifs à l’ut
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p171-t510 pages=171 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p171-t510 pages=171 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2018 Cible PAP 2010 |

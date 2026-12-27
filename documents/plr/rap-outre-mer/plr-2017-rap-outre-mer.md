@@ -505,17 +505,13 @@ Le nombre de prescriptions a atteint 4 315 mesures et 2 626 bénéficiaires, ces
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF N° 1 Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p022-t320 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre le taux de croissance de l'emploi salarié dans les entreprises d'outre-mer exonérées de cotisations sociales au titre d'une année et le taux de croissance de l'emploi salarié outre-mer au titre de la même année | Nombre décimal | -0,6 | -0,3 | 0,6 | 0,6 | -0,5 | 0,6 |
@@ -574,16 +570,11 @@ Au regard de la situation en France hexagonale, les mesures d’exonérations de
 
 #### Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
-<!-- tableau id=p024-t164 pages=24 -->
-Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 mission Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p024-t244 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion des volontaires stagiaires du SMA en fin de contrat | % | 76,3 | 77 | 78 | 78 | 77 | 78 |
@@ -2590,17 +2581,13 @@ L’État, par ailleurs, a continué d’accompagner le Régime de Solidarité T
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t127 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 mission Fluidité du parc de logements sociaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p082-t308 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio du nombre de demandeurs de logements sociaux (hors demande de mutations internes) en fin d'année N rapporté au nombre de relogements de demandeurs au cours de l'année N (hors mutations internes) en outre-mer | Ratio | 5,8 | 4,8 | 6 | SO | 4,9 | 7 |
@@ -2649,16 +2636,11 @@ Tous les départements d’outre-mer enregistrent une baisse significative de le
 
 #### Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
 
-<!-- tableau id=p084-t164 pages=84 -->
-Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p084-t244 pages=84 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions d'investissement | € | 2,4 | 2 | 2,1 | 2,1 | 2 | 2,1 |

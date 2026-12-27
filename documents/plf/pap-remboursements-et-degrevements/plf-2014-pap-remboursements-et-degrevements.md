@@ -251,10 +251,7 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 
 Le niveau de l’indicateur 1.2 s’est très sensiblement amélioré entre 2011 (65,3 jours) et 2012 (56,0 jours). Les prévisions et la cible 2015 sont stables, l’atteinte de l’objectif 2013 nécessitant la confirmation des progrès réalisés en 2012.
 
-<!-- tableau id=p015-t403 pages=15 -->
-| INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- tableau id=p015-t439 pages=15 -->
 (du point de vue de l’usager)

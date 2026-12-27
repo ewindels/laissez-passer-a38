@@ -242,16 +242,13 @@ Il est à noter que les formations aquacoles organisées par le Ministère de l'
 
 ### Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
 
-<!-- tableau id=p014-t198 pages=14 -->
-Réduire l'exposition des populations de Martinique et de Guadeloupe au chlordécone
+Programme 162 : Interventions territoriales de l'État
 
-|  |
-| --- |
-| Programme 162 : Interventions territoriales de l'État INDICATEUR 1.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché  [Programme 162] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché  [Programme 162]
 
 <!-- tableau id=p014-t319 pages=14 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance de la production halieutique | % | 8.73 |  | 5 |  |  | 3.5 |
@@ -290,16 +287,13 @@ L’objectif pour ce sous-indicateur est d’enregistrer une amélioration progr
 
 ### Disposer d'un système performant de prévision météorologique marine et de prévention des risques météorologiques en mer
 
-<!-- tableau id=p015-t232 pages=15 -->
-Disposer d'un système performant de prévision météorologique marine et de prévention des risques météorologiques en mer
+Programme 159 : Expertise, information géographique et météorologie
 
-|  |
-| --- |
-| Programme 159 : Expertise, information géographique et météorologie INDICATEUR 2.1 Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique  [Programme 159] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique  [Programme 159]
 
 <!-- tableau id=p015-t353 pages=15 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'évènements détectés avec une anticipation supérieure à 3 heures | % | 82 |  | >86 |  |  | >86 |
@@ -387,16 +381,13 @@ Ces deux actions concourent à l'objectif n°7 du DPT : mieux contrôler les act
 
 ### Préserver et restaurer la biodiversité marine
 
-<!-- tableau id=p018-t572 pages=18 -->
-Préserver et restaurer la biodiversité marine
+Programme 113 : Paysages, eau et biodiversité
 
-|  |
-| --- |
-| Programme 113 : Paysages, eau et biodiversité INDICATEUR 3.1 Préservation de la biodiversité ordinaire  [Programme 113] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Préservation de la biodiversité ordinaire  [Programme 113]
 
 <!-- tableau id=p018-t681 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'abondance des oiseaux communs, catégorie des oiseaux inféodés à certains milieux | % | 70 |  | 77 |  |  | 77 |
@@ -507,16 +498,13 @@ L’intégration des AMP créées par décision de ces collectivités du Pacifiq
 
 ### Préserver la biodiversité, les habitats et le caractère de zone humide du Marais Poitevin
 
-<!-- tableau id=p021-t605 pages=21 -->
-Préserver la biodiversité, les habitats et le caractère de zone humide du Marais Poitevin
+Programme 162 : Interventions territoriales de l'État
 
-|  |
-| --- |
-| Programme 162 : Interventions territoriales de l'État INDICATEUR 4.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone  [Programme 162] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone  [Programme 162]
 
 <!-- tableau id=p021-t726 pages=21-22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de la surface des prairies dans la zone du Marais poitevin par rapport à celle constatée dans les départements couvrant la zone | ratio | 1,07 | 1,01 | 1,1 | ND | ND | ND |
@@ -546,16 +534,13 @@ Compte tenu de la fin de l’action « Plan gouvernemental sur le Marais poitevi
 
 ### Renforcer la protection de l'environnement maritime
 
-<!-- tableau id=p022-t508 pages=22 -->
-Renforcer la protection de l'environnement maritime
+Programme 205 : Affaires maritimes
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes INDICATEUR 5.1 Taux d’identification des sources à l’origine de rejets illicites et polluants en mer  [Programme 205] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux d’identification des sources à l’origine de rejets illicites et polluants en mer  [Programme 205]
 
 <!-- tableau id=p022-t617 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’identification des navires à l’origine de rejets polluants et illicites en mer | % | 20 |  | >=5 | >=5 | >=5 | >=10 |
@@ -590,16 +575,13 @@ Cet indicateur relatif aux taux d’identification des sources à l’origine de
 
 ### Reconquérir la qualité de l'eau en Bretagne
 
-<!-- tableau id=p023-t400 pages=23 -->
-Reconquérir la qualité de l'eau en Bretagne
+Programme 162 : Interventions territoriales de l'État
 
-|  |
-| --- |
-| Programme 162 : Interventions territoriales de l'État INDICATEUR 6.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes [Programme 162] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes [Programme 162]
 
 <!-- tableau id=p023-t521 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes | mg/L | 39,7 | 38,5 | SO | 37,32 | 36,15 | 34,99 |
@@ -630,16 +612,13 @@ Dans le cadre des nouvelles modalités de calcul de l’indicateur depuis 2018, 
 
 ### Mieux contrôler les activités maritimes et en particulier la pêche
 
-<!-- tableau id=p024-t333 pages=24 -->
-Mieux contrôler les activités maritimes et en particulier la pêche
+Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme 205 : Affaires maritimes
 
-|  |
-| --- |
-| Programme 149 : Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture Programme 205 : Affaires maritimes INDICATEUR 7.1 Taux d’infractions constatées à la pêche  [Programme 205] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 7.1 Taux d’infractions constatées à la pêche  [Programme 205]
 
 <!-- tableau id=p024-t469 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'infractions constatées dans le contrôle des pêches | % | 7,2 | 7,4 | 7,5 | 7,5 | 7,5 | 7,5 |
@@ -688,16 +667,13 @@ Maintenir une réalisation à 100% est un enjeu majeur dans le cadre de la PCP, 
 
 ### Renforcer la sécurité maritime
 
-<!-- tableau id=p025-t617 pages=25 -->
-Renforcer la sécurité maritime
+Programme 205 : Affaires maritimes
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes INDICATEUR 8.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS  [Programme 205] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 8.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS  [Programme 205]
 
 <!-- tableau id=p025-t738 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 98,5 | 98,7 | >98 | >98 | >98 | >98 |
@@ -797,16 +773,13 @@ L’ENIM développe également une action sanitaire et sociale en direction du m
 
 ### Développer la part des modes alternatifs à la route: l'activité des grands ports maritimes
 
-<!-- tableau id=p029-t482 pages=29 -->
-Développer la part des modes alternatifs à la route: l'activité des grands ports maritimes
+Programme 203 : Infrastructures et services de transports
 
-|  |
-| --- |
-| Programme 203 : Infrastructures et services de transports INDICATEUR 9.1 Part de marché des grands ports maritimes  [Programme 203] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 9.1 Part de marché des grands ports maritimes  [Programme 203]
 
 <!-- tableau id=p029-t591 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % du trafic total | % | 13,1 | 13,2 | 13,0 | 13,2 | 13,1 | >13,8 |
@@ -847,16 +820,13 @@ Malgré une progression des trafics portuaires 2017, les cibles 2020 fixées à 
 
 ### Promouvoir la flotte de commerce et l'emploi maritime
 
-<!-- tableau id=p031-t152 pages=31 -->
-Promouvoir la flotte de commerce et l'emploi maritime
+Programme 205 : Affaires maritimes
 
-|  |
-| --- |
-| Programme 205 : Affaires maritimes INDICATEUR 10.1 Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale  [Programme 205] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 10.1 Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale  [Programme 205]
 
 <!-- tableau id=p031-t285 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'actifs maritimes parmi les élèves sortis de l'ENSM | % | 79,9 | 77,1 | 90 | 85 | 85 | 90 |
@@ -927,16 +897,13 @@ Pour tenir compte d’un contexte défavorable dans d’autres secteurs du trans
 
 ### Optimiser le régime de protection sociale des marins
 
-<!-- tableau id=p033-t152 pages=33 -->
-Optimiser le régime de protection sociale des marins
+Programme 197 : Régimes de retraite et de sécurité sociale des marins
 
-|  |
-| --- |
-| Programme 197 : Régimes de retraite et de sécurité sociale des marins INDICATEUR 11.1 Coût unitaire d’une primo liquidation de pension retraite  [Programme 197] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 11.1 Coût unitaire d’une primo liquidation de pension retraite  [Programme 197]
 
 <!-- tableau id=p033-t261 pages=33 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire d’une primo liquidation de pension retraite | € | 783 | 734 | 797 | 735 | 724 | 705 |
@@ -994,16 +961,13 @@ Le programme 302 « Facilitation et sécurisation des échanges » porte, dans s
 
 ### Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
 
-<!-- tableau id=p035-t211 pages=35 -->
-Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux
+Programme 302 : Facilitation et sécurisation des échanges
 
-|  |
-| --- |
-| Programme 302 : Facilitation et sécurisation des échanges INDICATEUR 12.1 Efficacité des contrôles douaniers et fiscaux  [Programme 302] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 12.1 Efficacité des contrôles douaniers et fiscaux  [Programme 302]
 
 <!-- tableau id=p035-t320 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de contentieux fiscaux à enjeu | Nombre | 3 565 | 3 384 | 3 500 | 3 500 | 3 700 | 4 000 |

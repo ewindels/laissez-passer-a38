@@ -556,9 +556,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p026-t289 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t289 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -575,10 +575,7 @@ Champ : Enseignement public, France métropolitaine + DOM Mode de calcul :
 
 Cet indicateur est établi annuellement (année zéro = 2007) grâce à une évaluation standardisée réalisée sur un échantillon représentatif d’élèves des CM2 des écoles publiques (environ 8 000 élèves par niveau). Il présente, pour le français comme pour les mathématiques, le pourcentage d’élèves atteignant le seuil retenu de compétences dans l'échantillon (les compétences retenues ne comprennent pas celles liées à l’expression orale et à l’expression écrite). La définition des compétences de base a été élaborée en référence aux programmes, dans la perspective de mesurer l’acquisition du socle commun de connaissances et de compétences. Un ensemble d’épreuves, sous forme de QCM, a été mis au point et expérimenté par des groupes d’experts de chaque discipline associés aux experts en évaluation de la direction de l’évaluation, de la prospective et de la performance (DEPP). Après analyse des résultats de l’expérimentation, un niveau d’exigence a été fixé, seuil à partir duquel on peut considérer que les élèves maîtrisent les compétences de base. Les indicateurs, construits selon la même méthodologie que celle mise en œuvre pour les enquêtes internationales sur les acquis des élèves, sont présentés avec leur intervalle de confiance à 95 %, indiquant la marge d’incertitude liée à l’échantillonnage ; il faut donc tenir compte de cette marge d’incertitude pour interpréter les éventuelles évolutions de l’indicateur. Cet indicateur qui avait perdu de sa pertinence depuis la mise en œuvre du socle commun, a été supprimé au PAP 2013 compte tenu de la fiabilisation de l’indicateur 1.3 « proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun au palier 2 », à partir du RAP 2011 pour les compétences 1 et 3 (cf précisions méthodologiques du 140.1.3).
 
-<!-- tableau id=p026-t563 pages=26 -->
-| INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CE1 les compétences du palier 1 du socle commun
 
 <!-- tableau id=p026-t604 pages=26 -->
 (du point de vue du citoyen)
@@ -751,12 +748,9 @@ Le programme ECLAIR a remplacé à la rentrée scolaire 2011 les réseaux « amb
 
 *RRS : réseaux de réussite scolaire
 
-<!-- tableau id=p031-t633 pages=31 -->
 *RAR : réseaux ambition réussite
 
-| INDICATEUR 2.3 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences de base en français et en mathématiques, entre ECLAIR et hors EP, et entre RRS et hors EP |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Ecarts des pourcentages d’élèves maîtrisant, en fin de CM2, les compétences de base en français et en mathématiques, entre ECLAIR et hors EP, et entre RRS et hors EP
 
 <!-- tableau id=p031-t670 pages=31 -->
 (du point de vue du citoyen)
@@ -2298,9 +2292,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p075-t277 pages=75 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p075-t277 pages=75 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2368,9 +2362,9 @@ Champ : Enseignements public + privé, France métropolitaine + DOM Il s’agit 
 
 ### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p076-t513 pages=76 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p076-t513 pages=76 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2398,10 +2392,7 @@ Champ : Enseignements public + privé. Jeunes âgés de 20 à 24 ans. Cet indica
 <!-- p. 77 -->
 <!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 77 -->
 
-<!-- tableau id=p077-t124 pages=77 -->
-| INDICATEUR 1.4 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
 <!-- tableau id=p077-t160 pages=77 -->
 (du point de vue du citoyen)
@@ -2423,9 +2414,9 @@ La réalisation 2012 sera disponible en données provisoires au printemps 2013.
 
 ### INDICATEUR 1.5 : Taux d’accès au brevet
 
+<!-- tableau id=p077-t380 pages=77 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p077-t380 pages=77 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2927,10 +2918,7 @@ Champ : Enseignements public + privé, France métropolitaine + DOM
 
 Ce taux est calculé comme suit : (Bacheliers  professionnels de la session N inscrits en STS public et privé l'année N / N+1) x 100 / (bacheliers professionnels session N). L'exploitation des différentes sources comporte des risques de double-comptes.
 
-<!-- tableau id=p090-t597 pages=90 -->
-| INDICATEUR 4.4 : Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.4 : Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d’emploi
 
 <!-- tableau id=p090-t634 pages=90 -->
 (du point de vue du citoyen)
@@ -3081,10 +3069,7 @@ Champ : Enseignement public, France métropolitaine + DOM Cet indicateur est con
 
 - les mieux dotées (dotation constatée - dotation théorique > 2 %), ou - les moins dotées (dotation théorique - dotation constatée > 2 %). Pour une plus grande équité entre les académies, l’objectif prioritaire est de ramener les écarts de dotation dans une fourchette de + ou -2 %. La cible correspond à un équilibre pour l’ensemble des académies.
 
-<!-- tableau id=p095-t602 pages=95 -->
-| INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 <!-- tableau id=p095-t639 pages=95 -->
 (du point de vue du contribuable)
@@ -7040,9 +7025,9 @@ Nombre d’élèves dans l’échantillon en 2012 : 3000.
 
 ### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p199-t617 pages=199 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p199-t617 pages=199 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7215,9 +7200,9 @@ La France participe au PISA (Programme International pour le Suivi des Acquis de
 
 ### INDICATEUR 2.4 : Taux d’accès au brevet
 
+<!-- tableau id=p203-t581 pages=203 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p203-t581 pages=203 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7272,9 +7257,9 @@ Pour la série STI, seules sont prises en compte, depuis 2012, les filles scolar
 
 ### INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p204-t598 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t598 pages=204 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7330,9 +7315,9 @@ La réalisation 2012 sera disponible en données provisoires au printemps 2013.
 
 ### INDICATEUR 2.8 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p205-t538 pages=205 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p205-t538 pages=205 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9346,9 +9331,9 @@ Les coûts moyens minimum et maximum (calculés sur 5 académies) ne sont pas re
 
 ### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p259-t682 pages=259 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p259-t682 pages=259 -->
 indicateur transversal
 
 | Enseignants | Unité › % | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation s.o | 2013 Cible PAP 2012 |
@@ -9410,9 +9395,9 @@ Taux de stabilité = (X / Y)*100.
 
 ### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p260-t598 pages=260 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p260-t598 pages=260 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9520,9 +9505,9 @@ Les dépenses d’investissement et d’immobilisation sont exclues du périmèt
 
 ### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p263-t479 pages=263 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p263-t479 pages=263 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9554,9 +9539,9 @@ Les données concernant les services déconcentrés ont été collectées au tra
 
 ### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p264-t157 pages=264 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p264-t157 pages=264 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12447,9 +12432,9 @@ Source des données : base nationale de données des examens (DéciEA en juin et
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p337-t577 pages=337 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p337-t577 pages=337 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

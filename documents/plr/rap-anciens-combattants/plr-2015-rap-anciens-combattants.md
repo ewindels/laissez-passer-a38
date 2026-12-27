@@ -510,17 +510,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
-|  |
-| --- |
-| OBJECTIF N° 1 Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé |
-| INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC
 
 <!-- tableau id=p022-t320 pages=22 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Qualité de la prestation offerte par la DSN et par les armées | % | 87,7 | 88,5 | 90 | 90 | 89,8 | 90 |
@@ -1345,17 +1341,13 @@ Enfin, les ressources du programme 169 ont été mobilisées pour accompagner le
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-|  |
-| --- |
-| OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles |
-| INDICATEUR 1.1 mission Délai moyen de traitement d'un dossier de pension militaire d'invalidité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai moyen de traitement d'un dossier de pension militaire d'invalidité
 
 <!-- tableau id=p044-t308 pages=44 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier de pension militaire d'invalidité (tous types d’instances confondues) | jours | 343 | 358 | 280 | 300 | 353 | 260 |
@@ -1408,16 +1400,11 @@ Par ailleurs, de nouvelles dispositions ont été prises :
 
 ### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p045-t318 pages=45 -->
-Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p045-t398 pages=45 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 17 435 | 17 584 | 18 000 | 18 000 | 18 065 | 18 200 |
@@ -1446,16 +1433,11 @@ Des opérations de démarchage téléphonique des professionnels de santé direc
 
 ### Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
-<!-- tableau id=p046-t230 pages=46 -->
-Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p046-t312 pages=46 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de cartes et titres traités par agent | Nombre | 898 | 1 318 | 900 | 950 | 1 367 | 1 000 |
@@ -1488,16 +1470,11 @@ L’organisation mise en place pour assurer la délivrance des cartes du combatt
 
 ### Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
-<!-- tableau id=p047-t164 pages=47 -->
-Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p047-t244 pages=47 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de la journée d'un pensionnaire de l'INI | € | 378 | 397 | 379 | 404 | 418 | 381 |
@@ -3215,17 +3192,13 @@ L’objectif prioritaire demeure de régler les dossiers avec un profond souci d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p091-t127 pages=91 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer le délai de paiement des dossiers d'indemnisation des victimes de spoliations après l'émission des recommandations favorables |
-| INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p091-t332 pages=91 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français) après émission de la recommandation | Mois | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |

@@ -1020,10 +1020,7 @@ Source des données : France Domaine
 
 Les résultats sont établis à partir du recensement que lance le service France Domaine, à la fin de chaque année, afin de déterminer les biens inutiles aux services et ceux qui peuvent faire l’objet d’une cession dans l’année qui suit. Les services locaux du domaine et les ministères établissent ainsi une liste de biens pouvant être vendus l’année suivante. C’est en considérant les cessions de l’année considérée avec la liste initiale que sont établis les pourcentages présentés ci-dessus. Cet indicateur identifie ainsi la rapidité des cessions réalisées par France Domaine.
 
-<!-- tableau id=p042-t450 pages=42 -->
-| INDICATEUR 1.2 : Rendement moyen d’occupation des locaux (sur les opérations ayant fait l’objet d’une demande de remploi) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Rendement moyen d’occupation des locaux (sur les opérations ayant fait l’objet d’une demande de remploi)
 
 <!-- tableau id=p042-t486 pages=42 -->
 (du point de vue du contribuable)

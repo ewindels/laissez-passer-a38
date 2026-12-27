@@ -1239,9 +1239,9 @@ La mise en place du programme 354 depuis 2020 puis la création au 1er janvier 2
 
 #### 5.1 – Optimisation de l'occupation de l'immobilier de bureau
 
+<!-- tableau id=p033-t632 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t632 pages=33 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -3600,9 +3600,9 @@ Les différents indicateurs transversaux présentés permettent de veiller à la
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p096-t594 pages=96 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p096-t594 pages=96 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -3669,9 +3669,9 @@ S’agissant de la durée moyenne de recrutement, un délai moyen de 116 jours a
 
 #### 2.2 – Efficience immobilière
 
+<!-- tableau id=p098-t190 pages=98 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p098-t190 pages=98 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -3775,9 +3775,9 @@ Cette dernière n’a pu se concrétiser en 2024 du fait des annulations de cré
 
 #### 2.3 – Efficience de la fonction achat
 
+<!-- tableau id=p100-t190 pages=100 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p100-t190 pages=100 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

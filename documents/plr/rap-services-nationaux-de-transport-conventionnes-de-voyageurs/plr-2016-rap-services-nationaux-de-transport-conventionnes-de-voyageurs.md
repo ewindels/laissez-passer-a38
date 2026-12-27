@@ -268,17 +268,13 @@ Le présent programme a essentiellement vocation à couvrir le financement de la
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p018-t308 pages=18 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 5,27 | 6,14 | ND | 6,19 | 8,83 | 5,41 |
@@ -319,16 +315,11 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p019-t318 pages=19 -->
-Améliorer la qualité et la régularité des services nationaux de transport conventionnés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p019-t398 pages=19 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 89,5 | 89,4 | En attente arbitrages | 88,5 | 87,9 | 90 |
@@ -693,17 +684,13 @@ Ces investissements s’ajoutent à ceux relatifs aux 34 rames neuves en cours d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant |
-| INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p032-t308 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au matériel roulant rapportée aux véhicules-kilomètres | € / véhicules-km | 3,52 | 3,37 | ND | 3,37 | 3,69 | 3,18 |

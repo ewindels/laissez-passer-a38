@@ -532,10 +532,10 @@ L’objectif présenté ci-dessous, « Assurer la transition énergétique dans 
 
 La rénovation ou la reconstruction des 38 cités administratives lauréates permettront de réduire la consommation énergétique de ces bâtiments, emblématiques de la présence de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État et les schémas directeurs immobiliers régionaux. En outre, la densification des locaux des cités lauréates, par l’intégration de nouveaux services, permettra de réduire les dépenses énergétiques de l’État dès lors que des biens locatifs ou domaniaux actuellement occupés par ces services seront libérés.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Économie d'énergie attendue
 
 <!-- tableau id=p021-t479 pages=21 -->
-1.1 – Économie d'énergie attendue (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -563,10 +563,10 @@ La prévision d'économie d'énergie attendue a été revu à la baisse en raiso
 
 Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 reposent sur des prévisions qui correspondent aux résultats attendus du programme une fois l'ensemble des opérations réalisées. Aussi, les résultats attendus du programme tels que transcrits par les indicateurs évoluent au fur et à mesure que la DIE affine ses prévisions.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimisation de la surface occupée
 
 <!-- tableau id=p022-t263 pages=22 -->
-1.2 – Optimisation de la surface occupée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +610,10 @@ Par ailleurs la cible 2023 est modifiée, en effet, les indicateurs du P348 repo
 
 Les dépenses du programme 348 s’inscrivent également dans le cadre d’un objectif de rationalisation des dépenses énergétiques de l’État. En ce sens, l'indicateur d’efficience permet de mesurer l’optimisation de l’utilisation des crédits par rapport aux gains énergétiques qu’ils permettent de réaliser.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience énergétique - Coût du kwhep économisé
 
 <!-- tableau id=p023-t266 pages=23 -->
-2.1 – Efficience énergétique - Coût du kwhep économisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1023,10 +1023,10 @@ Le sous-indicateur « retour sur investissement constaté des projets financés
 
 ### 1 – S'assurer d'un fonctionnement efficient du fonds pour la transformation de l'action publique
 
-### INDICATEUR
+### INDICATEUR 1.1 – Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p038-t543 pages=38 -->
-1.1 – Efficience du fonds pour la transformation de l'action publique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,10 +1063,10 @@ Le montant total alloué lors de la 1er session de sélection en avril 2021 (53 
 
 ### 2 – S'assurer de l'efficacité des projets financés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p039-t462 pages=39 -->
-2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,10 +1099,10 @@ L'évaluation de l'impact direct se fait sur la base du lien entre le projet et 
 
 55% des 101 projets lauréats FTAP existants impactent tout autant la qualité des services aux usagers que la qualité de travail des agents. Il est prévu dès lors qu'un projet est finalisé d'objectiver et de qualifier les gains usagers et agents obtenus.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Mise en œuvre des projets financés par le FTAP
 
 <!-- tableau id=p040-t248 pages=40 -->
-2.2 – Mise en œuvre des projets financés par le FTAP (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1580,10 @@ Un sous-indicateur permettant  de mesurer la part des femmes dans les intrapren
 
 ### 1 – Favoriser l'émergence de produits numériques utiles aux usagers et aux agents
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de problèmes investigués
 
 <!-- tableau id=p054-t729 pages=54 -->
-1.1 – Nombre de problèmes investigués (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1609,10 +1609,10 @@ L’objectif de la mission BETA à la DINUM est de diffuser cette approche dans 
 
 La mission BETA estime qu’avec 200 problèmes investigués selon l’approche startups d’État par an, l’essentiel des besoins numériques des ministères qui sont éligibles à cette approche pourrait être couvert. C’est pourquoi la cible fixée en 2022 est de 200 investigations, avec une trajectoire de forte croissance par rapport à 2021 (122 investigations terminées, compte tenu de la crise sanitaire) qui pourra être soutenue par la création de nouveaux incubateurs ministériels de startups d’État cette année : incubateur de la DGFIP, incubateur des Affaires étrangères.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de produits lancés par an
 
 <!-- tableau id=p055-t493 pages=55 -->
-1.2 – Nombre de produits lancés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,10 +1642,10 @@ En dépit de la forte croissance des investigations, la cible 2022 du nombre de 
 
 L’essentiel des produits lancés à partir de 2022 sera hébergé au sein d’incubateurs ministériels, puisque quasiment tous les ministères seront dotés de leur structure d’innovation. Ces incubateurs bénéficient du soutien de la DINUM.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de produits abandonnés par an
 
 <!-- tableau id=p056-t274 pages=56 -->
-1.3 – Nombre de produits abandonnés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,10 +1672,10 @@ Dans le programme BETA.GOUV.FR, les produits sont considérés comme « abandon
 
 Le programme beta.gouv.fr a pour objectif de limiter les risques d’investir dans des solutions numériques ayant un impact nul ou trop faible. En 2021, un des objectifs que s’est fixée la mission BETA de la DINUM est d’augmenter la part des abandons liés au faible impact mesuré de services numériques, dans une logique d’amélioration globale de la qualité des produits du portefeuille accompagné.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année
 
 <!-- tableau id=p056-t665 pages=56 -->
-1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1705,10 @@ La cible de cinq produits à impact national majeur est fixée au regard des pro
 
 ### 2 – Développer des méthodes de recrutement innovantes pour résoudre des défis publics
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre de profils atypiques dédiés à l'innovation numérique sélectionnés dans l'année
 
 <!-- tableau id=p057-t451 pages=57 -->
-2.1 – Nombre de profils atypiques dédiés à l'innovation numérique sélectionnés dans l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1739,10 +1739,10 @@ Concernant la part des femmes dans les recrutements, la bonne évolution des chi
 
 La cible 2022 des entrepreneurs d’intérêt général reste réaliste et en ligne avec la cible 2023.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de profils atypiques dédiés à l'innovation numérique recrutés dans l'administration à la suite de leur mission
 
 <!-- tableau id=p058-t289 pages=58 -->
-2.2 – Nombre de profils atypiques dédiés à l'innovation numérique recrutés dans l'administration à la suite de leur mission (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1769,10 +1769,10 @@ En 2021, seulement 30% des entrepreneurs d’intérêt général pérennisés on
 <!-- p. 59 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 59 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- tableau id=p059-t158 pages=59 -->
-2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2187,11 +2187,11 @@ L’absorption du « Fonds d’Accompagnement interministériel RH » (FAIRH) pa
 
 L'indicateur rattaché à cet objectif  vise à rendre compte de la performance de la DGAFP dans les fusions et suppressions de corps.
 
-### INDICATEUR
-
-1.1 – Nombre de corps de fonctionnaires relevant de l'État ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes (du point de vue de l'usager)
+### INDICATEUR 1.1 – Nombre de corps de fonctionnaires relevant de l'État ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes
 
 <!-- tableau id=p074-t285 pages=74 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de corps actifs au 31 décembre de l'année | Nombre de corps | 297 | 288 | 284 | 284 | 280 | 284 |
@@ -2224,10 +2224,10 @@ Ces classes préparatoires sont présentes sur tout le territoire, intégrées s
 
 Par suite, les prévisions de l’indicateur 2.1 retraçant l’évolution du coût complet du recrutement d’un élève à l’ENA et dans les IRA doivent s’entendre sous toutes réserves dès lors qu’elles n’intègrent pas les aspects de financement liés au nouveau standard de préparation.  Pour rappel, les structures hébergeant les Prépas Talents qui ont répondu à l’appel à manifestation d’intérêt au titre de l’année 2021 (AMI 2021) et ont été sélectionnées reçoivent au titre du programme 148 une subvention de 6 500 euros par place offerte ou nouvellement offerte. Ont ainsi été subventionnées 1 157 places pour l’année 2021, chiffre qui sera porté à 1 479 pour l’année 2022, toujours au titre de l’AMI 2021.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses consacrées au recrutement et à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p075-t329 pages=75 -->
-2.1 – Dépenses consacrées au recrutement et à la formation initiale dans les IRA et à l'ENA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2286,10 +2286,10 @@ Cet objectif porte sur l’amélioration de la qualité du service rendu aux usa
 
 Les prestations d’action sociale interministérielle contribuent en particulier à faciliter la conciliation entre la vie professionnelle et la vie privée des agents. La DGAFP fait appel à des prestataires extérieurs pour gérer certaines prestations d’action sociale interministérielle (chèque emploi service universel (CESU) garde d’enfants 0-6 ans notamment). A cet égard, le taux de satisfaction des bénéficiaires de certaines prestations d’action sociale (ici, le CESU garde d’enfants 0-6 ans) est retenu comme indicateur de mesure de la qualité du service rendu aux usagers en matière d’action sociale. Il convient donc de s’assurer que ce taux de satisfaction est suffisamment élevé et en progression afin qu’il soit en cohérence avec la qualité attendue du service rendu aux agents en matière d’action sociale.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de satisfaction des bénéficiaires de certaines prestations d’action sociale
 
 <!-- tableau id=p076-t706 pages=76 -->
-3.1 – Taux de satisfaction des bénéficiaires de certaines prestations d’action sociale (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2338,10 +2338,10 @@ Dans la fonction publique d’État, cette obligation s’applique distinctiveme
 
 Toutefois, l’indicateur 4.1 présente le taux de mise en œuvre des plans d’action égalité professionnelle dans les Ministères exclusivement.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Taux de mise en œuvre des plans d'action égalité professionnelle dans la fonction publique de l'État
 
 <!-- tableau id=p078-t260 pages=78 -->
-4.1 – Taux de mise en œuvre des plans d'action égalité professionnelle dans la fonction publique de l'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2379,10 +2379,10 @@ Afin de répondre à ces différents enjeux, le ministère de la transformation 
 
 - La Place de l’apprentissage et des stages : plate-forme de publication des offres d’apprentissage et de stage pour le périmètre fonction publique d’État. Le PASS est une offre de service à destination des employeurs publics afin de publier leurs offres et favorise la diffusion de l’offre d’apprentissage qui est proposée au sein de la fonction publique afin de susciter plus de candidatures et de favoriser le recrutement d’apprentis.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Délais de recrutement
 
 <!-- tableau id=p079-t222 pages=79 -->
-5.1 – Délais de recrutement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2422,10 +2422,10 @@ L’objectif de réduire la durée moyenne de publication des offres d’emploi 
 <!-- p. 80 -->
 <!-- entete-page: 80 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 5.2 – Recrutement des apprentis
 
 <!-- tableau id=p080-t163 pages=80 -->
-5.2 – Recrutement des apprentis (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2450,10 +2450,10 @@ De façon générale, en termes de leviers d’actions en faveur de l’apprenti
 
 Campagne 2021-2022 de recrutement d'apprentis au sein de la fonction publique de l'État - https://www.fonction-publique.gouv.fr/files/files/score/l-apprentissage/2021/campagne_apprentis_2021-2022.pdf
 
-### INDICATEUR
+### INDICATEUR 5.3 – Taux de mobilité structurelle : changement d'employeur
 
 <!-- tableau id=p080-t658 pages=80 -->
-5.3 – Taux de mobilité structurelle : changement d'employeur (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2483,10 +2483,10 @@ C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui �
 
 Le fonds d’accompagnement interministériel des ressources humaines fonctionne sur la base d’un processus de sélection en continu adapté aux calendriers propres à chaque projet de transformation de services. Le fonctionnement efficient du fonds doit permettre au porteur de projet de connaître dans un délai raisonnable les plafonds de co-financement par le fonds qui lui sont alloués par le comité de sélection.
 
-### INDICATEUR
+### INDICATEUR 6.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p081-t424 pages=81 -->
-6.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2523,10 +2523,10 @@ Cet objectif sera renseigné par un indicateur fondé sur le nombre d’agents a
 
 Suivre le nombre d’agents accompagnés demande d’assurer le suivi des projets co-financés, de collecter l’ensemble des données relatives aux actions d’accompagnement effectivement mises en œuvre et donc de mesurer l’efficience du FAIRH, programme spécifique d’accompagnement RH dans les projets de réorganisation ou de restructuration
 
-### INDICATEUR
+### INDICATEUR 7.1 – S'assurer de l'efficience des projets co-financés
 
 <!-- tableau id=p082-t316 pages=82 -->
-7.1 – S'assurer de l'efficience des projets co-financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

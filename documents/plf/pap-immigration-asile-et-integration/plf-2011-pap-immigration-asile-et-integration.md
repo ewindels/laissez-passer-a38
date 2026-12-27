@@ -763,9 +763,9 @@ Le ministère a signé le 9 décembre 2008, avec l'OFPRA, un contrat d'objectifs
 
 ### INDICATEUR 3.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p036-t418 pages=36 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p036-t418 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2337,9 +2337,9 @@ Une part importante des migrants primo-arrivants signataires du CAI (77,7 % en 2
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
 
+<!-- tableau id=p081-t169 pages=81 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p081-t169 pages=81 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

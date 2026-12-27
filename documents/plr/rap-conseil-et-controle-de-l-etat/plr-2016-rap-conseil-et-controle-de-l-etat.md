@@ -707,17 +707,13 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les délais de jugement |
-| INDICATEUR 1.1 mission Délai prévisible moyen de jugement des affaires en stock |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p026-t308 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'Etat. | année | 6 mois et 2 jours | 6 mois et 23 jours | 8 mois |  | 6 mois et 25 jours | 8 mois |
@@ -769,16 +765,11 @@ Devant le Conseil d’État 1.1 Le délai prévisible moyen de jugement des affa
 
 ### Maintenir la qualité des décisions juridictionnelles
 
-<!-- tableau id=p028-t152 pages=28 -->
-Maintenir la qualité des décisions juridictionnelles
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p028-t232 pages=28 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs. | % | 16,3 | 16 | 16 | 16 | 15 | <15 |
@@ -820,16 +811,11 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 
 ### Améliorer l’efficience des juridictions
 
-<!-- tableau id=p029-t182 pages=29 -->
-Améliorer l’efficience des juridictions
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile
 
 <!-- tableau id=p029-t274 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d'Etat | Nbre | 89 | 80 | 85 | 85 | 91 | 85 |
@@ -901,16 +887,11 @@ L’augmentation de la productivité des rapporteurs emporte mécaniquement une 
 
 ### Assurer l'efficacité du travail consultatif
 
-<!-- tableau id=p031-t152 pages=31 -->
-Assurer l'efficacité du travail consultatif
-
-|  |
-| --- |
-| INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- tableau id=p031-t244 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lois et ordonnances | % | 97 | 96 | 95 | 95 | 96 | 95 |
@@ -1970,17 +1951,13 @@ Enfin, pour pallier son manque de ressources sur le titre 3, a été conforté l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
-|  |
-| --- |
-| OBJECTIF N° 1 Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation |
-| INDICATEUR 1.1 mission Production intellectuelle du CESE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Production intellectuelle du CESE
 
 <!-- tableau id=p059-t320 pages=59 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'avis produits | nombre | 20 | 32 | 17 | 17 | 15 | 25 |
@@ -2016,16 +1993,11 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### Assurer le bon fonctionnement de l'institution
 
-<!-- tableau id=p060-t138 pages=60 -->
-Assurer le bon fonctionnement de l'institution
-
-|  |
-| --- |
-| INDICATEUR 2.1 Assiduité aux réunions |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Assiduité aux réunions
 
 <!-- tableau id=p060-t220 pages=60 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de présence en plénières | % | 70 | 70 | 70 | 70 | 73 | 75 |
@@ -2730,17 +2702,13 @@ Concernant les objectifs et indicateurs, certaines valeurs prévisionnelles ont 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p078-t127 pages=78 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir la qualité des comptes publics
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir la qualité des comptes publics |
-| INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p078-t308 pages=78 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 22 | 16 | 15-25 | 15-25 | 33 | 15-25 |
@@ -2805,16 +2773,11 @@ De manière générale, la méthodologie de cet indicateur devra être revue dan
 
 ### Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
-<!-- tableau id=p080-t152 pages=80 -->
-Contribuer à l'amélioration de la gestion publique et des politiques publiques
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p080-t244 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes et chambres régionales et territoriales des comptes | % | 69,8 | 70 | 75 | 75 | 72 | 75 |
@@ -2870,16 +2833,11 @@ Pour les chambres régionales et territoriales des comptes Le délai moyen des t
 
 ### Assister les pouvoirs publics
 
-<!-- tableau id=p081-t386 pages=81 -->
-Assister les pouvoirs publics
-
-|  |
-| --- |
-| INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p081-t466 pages=81 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | % | 95 | 100 | 95 | 95 | 100 | 95 |
@@ -2916,16 +2874,11 @@ S'agissant de l'indicateur 3.2 , l’année 2016 a été marquée par une progre
 
 ### Informer les citoyens
 
-<!-- tableau id=p082-t298 pages=82 -->
-Informer les citoyens
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre de retombées presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre de retombées presse
 
 <!-- tableau id=p082-t380 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | Nombre | 16 320 | 30 022 | 19 000 | 20 000 | 26 824 | 17 000 |
@@ -2981,16 +2934,11 @@ La fréquentation du site internet des juridictions financières s’est avéré
 
 ### Sanctionner les irrégularités et la mauvaise gestion
 
-<!-- tableau id=p083-t580 pages=83 -->
-Sanctionner les irrégularités et la mauvaise gestion
-
-|  |
-| --- |
-| INDICATEUR 5.1 Délais de jugement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Délais de jugement
 
 <!-- tableau id=p083-t662 pages=83 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour des comptes | Mois | 12 | 10,24 | 10 | 11 | 11,4 | 10 |
@@ -4231,17 +4179,13 @@ La loi organique du 17 décembre 2012 transpose en droit français les dispositi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p113-t127 pages=113 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à la qualité de l'élaboration des projets de textes financiers
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à la qualité de l'élaboration des projets de textes financiers |
-| INDICATEUR 1.1 Avis rendus dans les délais |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- tableau id=p113-t308 pages=113 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avis rendus dans les délais | % | 100 | 100 | 100 | 100 | 100 | 100 |

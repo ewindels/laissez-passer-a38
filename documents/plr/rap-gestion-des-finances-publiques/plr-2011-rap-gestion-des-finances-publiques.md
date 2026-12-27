@@ -1217,9 +1217,9 @@ ACTION n° 09 : Soutien
 
 ##### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p042-t265 pages=42 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p042-t265 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3990,9 +3990,9 @@ ACTION n° 08 : Régulation des jeux en ligne
 
 ##### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p118-t265 pages=118 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p118-t265 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -8568,9 +8568,9 @@ Le résultat de l’indicateur atteint également un niveau historiquement élev
 
 ##### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p237-t611 pages=237 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p237-t611 pages=237 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -11814,9 +11814,9 @@ L’indicateur global est calculé à partir de quatre ratios « engagements ré
 
 ##### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique concernée par le dispositif de rémunération à la performance
 
+<!-- tableau id=p332-t552 pages=332 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p332-t552 pages=332 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

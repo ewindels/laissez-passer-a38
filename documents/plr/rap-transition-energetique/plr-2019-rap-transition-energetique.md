@@ -378,17 +378,13 @@ Des appels d’offres annuels sont organisés depuis le début de l'année 2018 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030
 
-|  |
-| --- |
-| OBJECTIF 1 Contribuer à porter à 40% la part des énergies renouvelables (ENR) dans la production d'électricité en 2030 |
-| INDICATEUR 1.1 Part des ENR dans la production d'électricité (%) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t284 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ENR dans la production d'électricité | % | 18,4 | 22,7 | 20,3 | 20,8 | 20,7 | 22 à 24 selon le scénario bas ou haut de la PPE |
@@ -402,10 +398,10 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p018-t624 pages=18 -->
-Volume de bio-méthane injecté (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

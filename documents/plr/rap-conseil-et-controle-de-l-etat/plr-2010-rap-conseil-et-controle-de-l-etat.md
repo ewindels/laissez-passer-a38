@@ -787,9 +787,9 @@ ACTION n° 07 : Cour nationale du droit d’asile
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p030-t265 pages=30 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p030-t265 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -921,10 +921,7 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 
 Les taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs et des décisions de la Cour nationale du droit d’asile ont diminué. La légère progression du taux d’annulation par le Conseil d’État des jugements des arrêts des cours administratives, et par les cours administratives d’appel des jugements de tribunaux administratifs, est trop faible pour être significative. OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
-<!-- tableau id=p033-t391 pages=33 -->
-| INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel
 
 <!-- tableau id=p033-t427 pages=33 -->
 (du point de vue du contribuable)
@@ -2313,9 +2310,9 @@ Le nombre de réunions de sections et de plénières est déduit de l’indicate
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
+<!-- tableau id=p068-t668 pages=68 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p068-t668 pages=68 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -3229,9 +3226,9 @@ Pour les CRTC le taux est constitué par le rapport : nombre de premières commu
 
 ### INDICATEUR 2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
+<!-- tableau id=p093-t443 pages=93 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p093-t443 pages=93 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

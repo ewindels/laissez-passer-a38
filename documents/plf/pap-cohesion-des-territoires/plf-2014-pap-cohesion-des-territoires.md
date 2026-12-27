@@ -485,9 +485,9 @@ Sous-Indicateur 1 : Le public visé par ce sous-indicateur concerne les personne
 
 ### INDICATEUR 1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
 
+<!-- tableau id=p021-t527 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t527 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1326,9 +1326,9 @@ Les aides personnelles au logement visent à diminuer les dépenses de logement 
 
 ### INDICATEUR 1.1 : Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
+<!-- tableau id=p050-t351 pages=50 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p050-t351 pages=50 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1380,10 +1380,7 @@ Les évolutions attendues pour 2013 (prévision actualisée) sont une stabilisat
 
 L’État est un acteur majeur du droit au logement aux côtés des collectivités territoriales. Parmi les domaines dans lesquels s’exercent ses responsabilités, la prévention des expulsions constitue une priorité. Cet objectif suppose l’action conjuguée de multiples acteurs : services de l’État (préfectures et tribunaux civils), bailleurs sociaux ou représentants des bailleurs privés, huissiers, services sociaux départementaux ou communaux, associations, etc. Les services de l’État assurent la coordination, notamment dans le cadre des chartes de prévention des expulsions. L’État doit également veiller à ce que les populations les plus vulnérables, qui cumulent à la fois difficultés financières et situations de logements précaires, puissent accéder, dans les conditions de droit commun, à un logement autonome.
 
-<!-- tableau id=p051-t373 pages=51 -->
-| INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement
 
 <!-- tableau id=p051-t410 pages=51 -->
 (du point de vue du contribuable)
@@ -2107,9 +2104,9 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 
 ### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
+<!-- tableau id=p074-t574 pages=74 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p074-t574 pages=74 -->
 indicateur de la mission
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 s. o. | 2013 Prévision actualisée s. o. | 2014 Prévision s. o. | 2015 Cible s. o. |
@@ -4267,9 +4264,9 @@ L’ACSé et l’ANRU, opérateurs du programme, ont pour mission de traiter les
 
 ### INDICATEUR 3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
 
+<!-- tableau id=p145-t169 pages=145 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p145-t169 pages=145 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

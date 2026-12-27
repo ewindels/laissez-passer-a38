@@ -1868,10 +1868,7 @@ Indispensable au développement des pays les plus pauvres de la planète, cet ob
 
 - l’établissement de partenariats scientifiques durables.
 
-<!-- tableau id=p067-t692 pages=67 -->
-| INDICATEUR 3.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
 <!-- tableau id=p067-t734 pages=67-68 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

@@ -1246,9 +1246,9 @@ La variation rapide du nombre de primo-liquidations ne permet pas une adaptation
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p039-t714 pages=39 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p039-t714 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
@@ -1295,9 +1295,9 @@ Les anticipations de moindre recours à la décote et à la surcote en 2011 tien
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p041-t168 pages=41 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p041-t168 pages=41 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
@@ -1314,9 +1314,9 @@ Source des données : DGFiP - Service des retraites de l’État.
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p041-t384 pages=41 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p041-t384 pages=41 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
@@ -1889,9 +1889,9 @@ Dans la mesure où l’évolution de ces indicateurs dépend directement des par
 
 ### INDICATEUR 1.1 : Âge moyen à la radiation des cadres
 
+<!-- tableau id=p059-t438 pages=59 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p059-t438 pages=59 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
@@ -1907,9 +1907,9 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p059-t659 pages=59 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p059-t659 pages=59 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |

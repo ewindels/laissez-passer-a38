@@ -1576,9 +1576,9 @@ ACTION n° 15 : Pilotage et support du programme
 
 ##### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p049-t265 pages=49 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p049-t265 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1619,9 +1619,9 @@ Historique des valeurs :
 
 ##### INDICATEUR 1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p050-t169 pages=50 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p050-t169 pages=50 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
@@ -1682,10 +1682,7 @@ Historique des valeurs :
 | Réalisations 2007 | % | 77 | 70 | 62 | 82 | 88 | 65 | 85 | 77 |
 <!-- /tableau -->
 
-<!-- tableau id=p051-t370 pages=51 -->
-| INDICATEUR 1.3 : Pourcentage d’une classe d’âge accédant aux différents niveaux de diplôme de l’enseignement supérieur |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.3 : Pourcentage d’une classe d’âge accédant aux différents niveaux de diplôme de l’enseignement supérieur
 
 <!-- tableau id=p051-t406 pages=51 -->
 (du point de vue du citoyen)
@@ -3008,10 +3005,7 @@ II- Historique des données primaires (en K€)
 | Totaux | 5 958 | 4 415 206 | 7 103 | 4 413 400 | 11 743 | 4 489 647 | 15 978 | 4 817 280 | 12 651 | 5 346 820 |
 <!-- /tableau -->
 
-<!-- tableau id=p075-t685 pages=75 -->
-| INDICATEUR 9.2 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 9.2 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p075-t722 pages=75 -->
 (du point de vue du contribuable)
@@ -9489,10 +9483,7 @@ ACTION n° 04 : Pilotage et animation du programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p226-t188 pages=226 -->
-| OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales |
-| --- |
-<!-- /tableau -->
+##### OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales
 
 ##### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
@@ -21965,10 +21956,7 @@ La comparaison est effectuée entre les entreprises bénéficiaires du programme
 
 Un regroupement en strates d’entreprises de même type, représentatives en termes d’effectif global, est effectué. Le taux de croissance, entre les années n-4 et n-1, du chiffre d’affaires des entreprises aidées en année n-8 (engagement) par OSEO et des entreprises similaires est obtenu par la sommation des taux de croissance de chaque strate, pondérés par la part du chiffre d’affaires des entreprises de chaque strate dans le total du chiffre d’affaires de l’ensemble des entreprises considérées. La méthode de calcul ayant été fiabilisée sur cet indicateur, les résultats 2008 et 2009 ont dû être recalculées. Source des données : Le calcul est effectué par OSEO sur la base d'informations fournies par les services statistiques publics.
 
-<!-- tableau id=p568-t231 pages=568 -->
-| INDICATEUR 3.2 : Ecart entre le taux de pérennité à trois ans des entreprises technologiques aidées par les écoles, et celui des entreprises nouvelles |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.2 : Ecart entre le taux de pérennité à trois ans des entreprises technologiques aidées par les écoles, et celui des entreprises nouvelles
 
 <!-- tableau id=p568-t268 pages=568 -->
 (du point de vue du citoyen)
@@ -22009,10 +21997,7 @@ Mode de calcul :
 
 L’indicateur rapporte le total des remboursements perçus par OSEO jusqu’en année n sur les avances remboursables octroyées dans le cadre de son programmes Aides à l’innovation (hors aide au développement technologique-ADT) dont le dossier a été clos en année n, aux versements reçus par les entreprises bénéficiaires sur ces mêmes dossiers. En règle générale, les dossiers réussis d'avances remboursables clos en année n ont fait l'objet de versement depuis l'année n-10 jusqu'à l'année n-7 et de phases de remboursement jusqu'à l'année n selon un échéancier arrêté entre le porteur de projet et OSEO. (*) la réalisation 2008 correspond à l'indicateur "taux de remboursement en année n des aides à l'innovation engagées par OSEO innovation en année n-7" présent dans les documents budgétaires jusqu’au PAP 2009. L'analyse des échéanciers de remboursement a conduit à revoir les modalités de calcul de l'indicateur. Source des données : Le calcul est effectué par OSEO sur la base de ses propres données.
 
-<!-- tableau id=p569-t294 pages=569 -->
-| INDICATEUR 4.2 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO innovation |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.2 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO innovation
 
 <!-- tableau id=p569-t330 pages=569 -->
 (du point de vue du contribuable)

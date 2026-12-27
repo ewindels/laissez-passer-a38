@@ -480,9 +480,9 @@ L’indicateur d’application des lois se décompose lui-même en quatre sous-i
 
 ### INDICATEUR 1.1 : Taux d’application des lois
 
+<!-- tableau id=p018-t555 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t555 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -569,9 +569,9 @@ Concernant l’emploi des personnes handicapées, l'État s’est engagé depuis
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p021-t183 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t183 pages=21 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -590,9 +590,9 @@ L’offre des postes ne cesse de s’élargir (ordinateurs de bureau, smartphone
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p021-t663 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t663 pages=21 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -622,9 +622,9 @@ Ratio « SUB / SHON » : Les opérations de réaménagement des combles et de re
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p023-t157 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t157 pages=23 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -679,9 +679,9 @@ Projets immobiliers prévus livrés en 2013 d’un montant supérieur à 1 M€ 
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p024-t396 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t396 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -703,9 +703,9 @@ Les services du Premier ministre suivent le plan d’action fixé dans le cadre 
 
 ### INDICATEUR 3.6 : Efficience de la fonction achat
 
+<!-- tableau id=p024-t686 pages=24 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p024-t686 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -959,9 +959,9 @@ Pour l’année 2012, le taux français de déficit de transposition des directi
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p032-t157 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t157 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4308,9 +4308,9 @@ Pour les logiciels, les dépenses ont trait au seul acquittement des redevances 
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p116-t493 pages=116 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p116-t493 pages=116 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4397,9 +4397,9 @@ Pour le sous-indicateur 6, le ratio d’efficience immobilière (SUN / effectifs
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p118-t285 pages=118 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p118-t285 pages=118 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4448,14 +4448,11 @@ Les effectifs gérants du CSA correspondent aux ETPT affectés au département d
 
 Concernant les indicateurs de 2013 et 2015, la prévision est constamment à la baisse : les effectifs gérants seront maintenus au niveau actuel, alors que les effectifs gérés poursuivent une augmentation régulière (+13 ETPT en 2011, +12 ETPT en 2012, +10 ETPT en 2013 et +7 ETPT en 2014).
 
-<!-- tableau id=p119-t174 pages=119 -->
-| INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p119-t219 pages=119 -->
+(du point de vue du citoyen)
+
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

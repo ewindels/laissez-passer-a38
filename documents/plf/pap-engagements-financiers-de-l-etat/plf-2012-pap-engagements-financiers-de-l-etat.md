@@ -582,9 +582,9 @@ Source des données : Agence France Trésor
 
 #### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p030-t649 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t649 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3026,9 +3026,9 @@ La dépense budgétaire liée à l’épargne logement (paiement des primes) dé
 
 #### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
+<!-- tableau id=p102-t169 pages=102 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p102-t169 pages=102 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

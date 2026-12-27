@@ -558,9 +558,9 @@ L’indicateur est égal à la différence entre le taux de croissance de la pop
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p024-t614 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t614 pages=24 -->
 indicateur de la mission
 
 | a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2010 Réalisation › 13,4 (génération 2005) | 2011 Réalisation › 11,4 (génération 2006) | 2012 Prévision PAP 2012 › ≥ 10 | 2012 Prévision mi 2012 › >=5 (génération 2007) | 2012 Réalisation › 10,2 (génération 2007) | 2013 Cible PAP 2012 › ≥ 10 |
@@ -5711,12 +5711,7 @@ Dans le cadre « d’Insee Ambition 2015 », une nouvelle direction, la directio
 
 ### OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
 
-<!-- tableau id=p159-t244 pages=159 -->
-OBJECTIF n° 1 : Respecter les engagements de la France par rapport à l’Europe en termes de délais de diffusion des résultats économiques
-
-| INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p159-t280 pages=159 -->
 (du point de vue du citoyen)
@@ -5742,9 +5737,9 @@ L’indicateur rend compte des objectifs de qualité et de rapidité dans la pro
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p160-t224 pages=160 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p160-t224 pages=160 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

@@ -8701,16 +8701,13 @@ Limites et biais connus : les lancements des Vega et Soyouz étant pris en compt
 
 ### Maîtriser les technologies et les coûts dans le domaine spatial
 
-<!-- tableau id=p255-t152 pages=255 -->
-Maîtriser les technologies et les coûts dans le domaine spatial
+L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales.
 
-|  |
-| --- |
-| L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est aussi un élément de la maîtrise de la qualité et de la fiabilité des technologies spatiales. INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p255-t258 pages=255 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyenne des écarts des coûts | % | 1,93 | -2,2 | SO | < 3 | < 3 | 3 |
@@ -8747,16 +8744,13 @@ Les cibles pour ces différents sous-indicateurs sont fortement ambitieuses.
 
 ### Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p256-t375 pages=256 -->
-Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
+La mise en place de systèmes spatiaux d’application de services constitue un objectif en soi (intérêt sociétal du spatial) en même temps qu’un outil de valorisation économique de la recherche spatiale.
 
-|  |
-| --- |
-| La mise en place de systèmes spatiaux d’application de services constitue un objectif en soi (intérêt sociétal du spatial) en même temps qu’un outil de valorisation économique de la recherche spatiale. INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p256-t493 pages=256 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Satellites de communication ou de navigation | Nombre | 246 | 288 | 250 | 250 | 250 | 250 |
@@ -8782,16 +8776,13 @@ La dynamique de construction de satellites et de charges utiles réalisés par l
 
 ### Parfaire l’intégration européenne de la recherche spatiale française
 
-<!-- tableau id=p257-t152 pages=257 -->
-Parfaire l’intégration européenne de la recherche spatiale française
+Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
-|  |
-| --- |
-| Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES. INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p257-t270 pages=257 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 71 | 73 | 70,5 | 70,5 | 71 | 70 |
@@ -9597,13 +9588,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p280-t127 pages=280 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
-|  |
-| --- |
-| ÉVOLUTION DE LA MAQUETTE DE PERFORMANCE La maquette n’a pas subi d’évolution depuis la LFI 2018. OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international |
-<!-- /tableau -->
+ÉVOLUTION DE LA MAQUETTE DE PERFORMANCE La maquette n’a pas subi d’évolution depuis la LFI 2018. OBJECTIF N° 1 Développer l’excellence des instituts de recherche au niveau européen et international
 
 L’objectif n° 1 porte à la fois sur l’excellence de la recherche, qui traduit la capacité à atteindre un niveau de résultat, et sur l’efficience de la recherche, qui traduit la capacité à obtenir un résultat avec une moindre consommation de moyens.
 
@@ -9750,16 +9735,13 @@ En 2017, la part des contrats européens dans les recettes de recherche du CSTB 
 
 ### Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
 
-<!-- tableau id=p284-t164 pages=284 -->
-Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche
+L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité.
 
-|  |
-| --- |
-| L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité. INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p284-t278 pages=284 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, IRSN, IFSTTAR) | % | 19,2 | 21,28 | 20,14 | 20,93 | 20,99 | 20,88 |
@@ -14226,16 +14208,13 @@ L'évolution prévue pour 2019 correspond essentiellement à celle de l'impact d
 
 ### Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
-<!-- tableau id=p421-t164 pages=421 -->
-Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
+Le but est de maintenir une part suffisante de l’activité en faveur de l’appui aux politiques publiques et des secteurs professionnels, dans le prolongement de la recherche académique, dans une fourchette entre 20 et 25 %. L'indicateur couvre les deux tiers des crédits de l'action.
 
-|  |
-| --- |
-| Le but est de maintenir une part suffisante de l’activité en faveur de l’appui aux politiques publiques et des secteurs professionnels, dans le prolongement de la recherche académique, dans une fourchette entre 20 et 25 %. L'indicateur couvre les deux tiers des crédits de l'action. INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p421-t282 pages=421 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques | % | 21,4 | 20,5 | 22.5 | 22,5 | 22,5 | 22.5 |

@@ -413,10 +413,10 @@ L’objectif qui consiste à sensibiliser chaque classe d’âge par une journé
 
 - le « coût moyen par participant », dont le but est d’apprécier l’efficience de l’activité JDC.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de satisfaction du jeune au regard de la JDC
 
 <!-- tableau id=p018-t455 pages=18 -->
-Taux de satisfaction du jeune au regard de la JDC (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,10 +460,10 @@ Les cibles proposées pour les exercices 2019 et 2020 se sont basées sur les r�
 <!-- p. 20 -->
 <!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Coût moyen par participant
 
 <!-- tableau id=p020-t163 pages=20 -->
-Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +501,10 @@ L’objectif porté par le service militaire volontaire (SMV), service à compé
 <!-- p. 21 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 21 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p021-t177 pages=21 -->
-Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,10 +1211,10 @@ L’objectif est de mesurer le délai d’instruction des dossiers de pension mi
 
 Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience.
 
-### INDICATEUR mission
+### INDICATEUR mission Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p040-t441 pages=40 -->
-Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,10 +1254,10 @@ Néanmoins, il existe une forte tension sur la phase médico-administrative, cru
 
 Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la caisse nationale militaire de sécurité sociale (CNMSS).
 
-### INDICATEUR
+### INDICATEUR Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p041-t337 pages=41 -->
-Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,10 +1299,10 @@ L'évaluation des cibles 2019 et 2020 suit la même logique de définition que p
 
 L’objectif de performance de l’office national des anciens combattants et des victimes de guerre (ONAC-VG) aide à améliorer la qualité du service rendu aux bénéficiaires. Il s’agit d’une part de contrôler la productivité des agents pour l’instruction des demandes de cartes et titres, et d’autre part, de mesurer la réactivité du service dans l’instruction des dossiers à travers le délai d’attribution des cartes.
 
-### INDICATEUR
+### INDICATEUR Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p042-t272 pages=42 -->
-Nombre moyen de dossiers de cartes et titres traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1327,10 @@ Les méthodes d'évaluation appliquées au PAP 2019 tenaient compte de la mesure
 
 L'année 2020 sera marquée par la poursuite de l'application de la mesure prévue par la LFI 2015 et de la mesure d'attribution de la carte 1962-1964 dont le pic d’activité aura été atteint en 2019, ce qui explique une diminution du nombre moyen de dossiers de cartes et titres traités par agent à hauteur de 1 340.
 
-### INDICATEUR
+### INDICATEUR Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p042-t700 pages=42 -->
-Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,10 +1367,10 @@ L’objectif de performance fixé à l’Institution nationale des Invalides (IN
 
 La population étant relativement stable, l’évolution de cet indicateur a pour origine, d’une part, la variation du nombre de journées de traitement des pensionnaires au titre de leur affectation, d’autre part, l’évolution de la prise en charge rendue nécessaire en fonction du degré de handicap des nouveaux entrants (effectif dédié au patient) qui a pesé sur la masse salariale.
 
-### INDICATEUR
+### INDICATEUR Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p043-t597 pages=43 -->
-Coût de la journée d'un pensionnaire de l'INI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2952,10 +2952,10 @@ En vue d’apprécier la réactivité de l’État dans le paiement des dossiers
 
 Calculé entre la date d’émission de la recommandation favorable par la commission et la date de règlement au bénéficiaire final, le délai moyen de paiement des recommandations est de 4,5 mois pour les résidents français et de 5,5 mois pour les non-résidents.
 
-### INDICATEUR
+### INDICATEUR Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p083-t672 pages=83 -->
-Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

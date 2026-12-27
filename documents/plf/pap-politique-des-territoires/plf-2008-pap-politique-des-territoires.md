@@ -765,10 +765,7 @@ Précisions méthodologiques : Source des données : DIACT et prestataire extér
 <!-- p. 34 -->
 <!-- entete-page: 34 Aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
-<!-- tableau id=p034-t113 pages=34 -->
-| INDICATEUR 3.3 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.3 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
 <!-- tableau id=p034-t156 pages=34 -->
 (du point de vue de l’usager)
@@ -1843,11 +1840,7 @@ Une pondération sera attribuée ultérieurement au renforcement des zones de ka
 
 La modalité de calcul retenue est la suivante : Le numérateur vise à mesurer le nombre d’habitants en zone inondable ayant bénéficié d’une baisse d’aléa significative du fait de projets subventionnés visant à prévenir les inondations. La baisse d'aléa significative est avérée pour un riverain, dès lors qu’une réduction de la hauteur d’eau, de la vitesse du courant, de la durée de submersion ou de la fréquence d’inondation améliore significativement la situation de son habitation vis à vis d’une inondation quelconque. Au dénominateur, le montant des dépenses liées à des projets subventionnés correspond au total des AE engagées (crédits LFI + FPRNM) sur des opérations engagées depuis le 1er janvier 2004. Les AE engagées doivent être prises en compte dans l’indicateur au moment de l’engagement de l’opération. Le numérateur est de ce fait constitué par le total du nombre d’habitants en zone inondable qui ont bénéficié d’un engagement depuis le 1er janvier 2004
 
-<!-- tableau id=p070-t478 pages=70 -->
-| OBJECTIF n° 4 : Accélérer la mise en oeuvre des projets d’équipement et de services collectifs dans le |
-| --- |
-| cadre de l’objectif général fixé par l’article 53, relatif au programme exceptionnel d’investissements en faveur de la Corse, de la loi du 22 janvier 2002 |
-<!-- /tableau -->
+## OBJECTIF n° 4 : Accélérer la mise en oeuvre des projets d’équipement et de services collectifs dans le cadre de l’objectif général fixé par l’article 53, relatif au programme exceptionnel d’investissements en faveur de la Corse, de la loi du 22 janvier 2002
 
 Au-delà de l’objectif fixé par la loi, le P.E.I. s’est structuré autour d’une convention-cadre 2002/2016, signée par l’Etat et la Collectivité Territoriale de Corse (C.T.C.) le 22 avril 2002, puis d’une première convention d’application 2002-2006 signée le 26 octobre 2002. L’exécution de la première convention d’application est satisfaisante. Au 31 décembre 2006, le montant total de la programmation s’élevait à 486,8 M€, soit 5 M€ de plus que le total prévu dans la convention. Le taux d’engagement de la part revenant à l’Etat s’établissait à 80 % au 25 juin 2007, et le taux de mandatement atteignait 30%. Ces chiffres traduisent l’enjeu du PEI. Limité dans le temps, le programme exceptionnel d’investissements entend s’appuyer sur la mobilisation des acteurs locaux. Il s’inscrit dans un échéancier d’exécution dont le respect constitue un des éléments clefs de sa réussite. L'indicateur retenu vise donc à rendre compte de la mobilisation des partenaires du PEI, dans l’accomplissement de ce programme. Il s’attache à mesurer l’évolution des délais de réalisation des projets (clôture de l’opération ou de la tranche fonctionnelle) par rapport à la date de l’accusé de réception de dossier complet délivré par le préfet (au sens du décret de 1999). Il revêt un intérêt renforcé dans le cadre du lancement de la programmation relative à la deuxième convention d’application du PEI. Signée le 4 mai 2007, celle-ci prévoit un montant global de 1051 M€ d’opérations sur 7 ans (2007/2013), soit une augmentation de 25 % du rythme de programmation observé entre 2002 et 2006.
 

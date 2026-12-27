@@ -586,16 +586,13 @@ La valeur cible 2019 a été ajustée à 95,5 % pour prendre en compte l’objec
 
 ### Optimiser la lutte contre les feux de forêts en maîtrisant les coûts
 
-<!-- tableau id=p024-t415 pages=24 -->
-Optimiser la lutte contre les feux de forêts en maîtrisant les coûts
+Programme 161 : Sécurité civile
 
-|  |
-| --- |
-| Programme 161 : Sécurité civile INDICATEUR 6.1 Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"  [Programme 161] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"  [Programme 161]
 
 <!-- tableau id=p024-t524 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des incendies ne dépassant pas 5 hectares | % | 92,9 | 88,26 | 95,00 | 95 | 96 | 96,00 |

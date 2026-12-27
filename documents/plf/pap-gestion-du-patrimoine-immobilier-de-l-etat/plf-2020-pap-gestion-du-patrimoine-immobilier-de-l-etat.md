@@ -640,10 +640,10 @@ Les objectifs du programme 723 visent à rendre compte de la performance de la d
 
 « L’indicateur unique du programme évalue la proportion des surfaces de bureaux  remis au Domaine, inoccupées depuis 36 mois ou plus, par rapport au total des surfaces de bureaux domaniaux de l’État. Il vise à évaluer les surfaces du patrimoine de l’État à usage de bureaux qui n'ont pu être affectées à une administration, ou cédées ou mises en location, trois ans après leur remise à l'administration des Domaines. Cet indicateur, introduit pour l'exercice 2019, est en cohérence avec les orientations de la politique immobilière de l’État, qui recherche l'optimisation des surfaces, la cession vente ou a valorisation alternative des biens devenus inutiles, afin de financer des opérations immobilières ou de valoriser le patrimoine de l’État par l'établissement de redevances domaniales. Le point de départ de l'indicateur est la date de remise au Domaine, àà partir de laquelle il est constaté que le bien n'est plus utile à l'activité de l'administration occupante, et qu’est donnée à la DIE la possibilité de rechercher une nouvelle destination à l'immeuble. Le délai de 36 mois est celui durant lequel, dans le cadre de la gestion immobilière, une solution viable peut généralement être adoptée. Seuls sont concernés les bureaux , cœur de la politique immobilière de l’État, à l'exclusion de biens spécifiques (biens militaires, médico-sociaux ou d'enseignement en particulier). La surface utile brute est retenue de manière à intégrer non seulement l'espace de bureau proprement dit, mais également les surfaces accessoires (circulations horizontales…). »
 
-### INDICATEUR
+### INDICATEUR Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p030-t470 pages=30 -->
-Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

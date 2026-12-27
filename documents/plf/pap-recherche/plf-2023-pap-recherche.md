@@ -11166,9 +11166,9 @@ Depuis le rapport précédent, les estimations en termes d’écarts de coûts e
 
 #### 2.2 – Adéquation de l'offre de lancement européenne avec les besoins européens
 
+<!-- tableau id=p298-t278 pages=298 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p298-t278 pages=298 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

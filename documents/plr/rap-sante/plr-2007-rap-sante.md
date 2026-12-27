@@ -627,17 +627,13 @@ ACTION n° 04 : Qualité de la vie et handicaps
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître l’implication des citoyens dans la définition, la mise en oeuvre et le suivi de la politique de santé publique |
-| INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer.
 
 <!-- tableau id=p025-t274 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des associations aux instances auxquelles elles doivent participer. | % | 79 | 78 | 70 | 70 | 74 | 80 |
@@ -2004,17 +2000,13 @@ ACTION n° 03 : Modernisation du système de soins
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p074-t127 pages=74 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le pilotage de l’offre de soins |
-| INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
 
 <!-- tableau id=p074-t274 pages=74 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’atteinte des objectifs nationaux quantifiés figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH) | % | Sans objet | 60 | 25 | 50 | 41,9 | 100 |
@@ -2043,17 +2035,15 @@ Le premier bilan des dialogues de gestion fait ressortir un taux d’atteinte de
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p075-t444 pages=75 -->
-ANALYSE DES RÉSULTATS
+Le résultat du taux de suivi des recommandations de la Haute autorité de santé enregistré en 2007 est supérieur aux objectifs figurant au PAP 2007. Ainsi, sur 399 mesures de suivi examinées au cours de l’année 2007, 355 ont fait l’objet de levées, ce qui se traduit par un taux de levées des conditions mises à la certification par la Haute Autorité de Santé qui s’établit à 89 %.
 
-|  |
-| --- |
-| Le résultat du taux de suivi des recommandations de la Haute autorité de santé enregistré en 2007 est supérieur aux objectifs figurant au PAP 2007. Ainsi, sur 399 mesures de suivi examinées au cours de l’année 2007, 355 ont fait l’objet de levées, ce qui se traduit par un taux de levées des conditions mises à la certification par la Haute Autorité de Santé qui s’établit à 89 %. OBJECTIF n° 3 : Répondre aux besoins de formation des étudiants en médecine |
-| INDICATEUR 3.1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### OBJECTIF n° 3 : Répondre aux besoins de formation des étudiants en médecine
+
+#### INDICATEUR 3.1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
 
 <!-- tableau id=p075-t644 pages=75 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction à un an | % | 80 | 91,5 | 83 |  |  | 85 |
@@ -2981,17 +2971,13 @@ ACTION n° 03 : Coopération internationale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mobiliser l’ensemble des administrations et partenaires autour des objectifs du plan |
-| INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
 <!-- tableau id=p102-t286 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’objectifs mis en oeuvre comparé au nombre total d’objectifs du plan | % | 23 | 37 | 50 | 50 | 52 | 60 |
@@ -3001,11 +2987,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Cet objectif permet d’assurer la cohérence des différents axes de la lutte contre les drogues et les toxicomanies en facilitant l’émergence d’une véritable politique publique qui s’articule autour des 60 objectifs opérationnels du plan gouvernemental. La réalisation fin 2007 fait apparaître un total de 52 objectifs opérationnels sur les 50 prévus pris en compte dans les stratégies de chaque ministère. L’effort s’est particulièrement axé sur le volet préventif du plan pour lequel 14 des 16 objectifs du plan ont été intégrés dans la stratégie des ministères compétents (milieu du travail, sécurité routière) ainsi que sur le volet application de la loi et lutte contre le trafic pour lequel 16 des 17 objectifs opérationnels du plan ont été mis en œuvre en particulier l’évolution et le respect des législations relatives au tabac, l’évolution des dispositifs d’alternatives aux poursuites et l’adaptation du dispositif répressif au trafic local et international. OBJECTIF n° 2 : Renforcer la cohérence de la politique publique au niveau central et territorial
 
-<!-- tableau id=p102-t595 pages=102 -->
-| INDICATEUR 2.1 : Degré d’articulation des plans territoriaux et du réseau national des CIRDD avec les |
-| --- |
-| autres dispositifs locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville...) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Degré d’articulation des plans territoriaux et du réseau national des CIRDD avec les autres dispositifs locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville...)
 
 <!-- tableau id=p102-t650 pages=102 -->
 (du point de vue du citoyen)

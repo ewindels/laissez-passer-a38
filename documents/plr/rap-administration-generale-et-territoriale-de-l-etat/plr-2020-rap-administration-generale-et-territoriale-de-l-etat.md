@@ -597,17 +597,13 @@ INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la prévention des risques
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la prévention des risques |
-| INDICATEUR    mission 1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 <!-- tableau id=p021-t286 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI | % | 81,8 | 78,7 | 80 | 80 | 78,5 | 80 |
@@ -627,10 +623,10 @@ Depuis 2020, pour une meilleure représentativité du champ réglementaire des P
 
 Cet indicateur est renseigné semestriellement.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux d'établissements recevant du public et d'immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p021-t566 pages=21 -->
-1.2 – Taux d'établissements recevant du public et d'immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,10 +668,10 @@ Ce résultat, au-dessus de la prévision actualisée, met en évidence la mobili
 
 ### 2 – Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délais moyens de délivrance des titres
 
 <!-- tableau id=p022-t588 pages=22 -->
-2.1 – Délais moyens de délivrance des titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,11 +699,11 @@ Les deux premiers sous-indicateurs permettent de mesurer le délai de traitement
 
 Les réalisés 2018 et 2019, auparavant calculés en % de titres délivrés sous un seuil plafond, sont indiqués « sans objet » car non comparables aux prévisions à partir de 2020 du fait du changement de mode de calcul.
 
-### INDICATEUR
-
-2.2 – Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part (du point de vue de l'usager)
+### INDICATEUR 2.2 – Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p023-t264 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part | ‰ | 0,9 | 1,1 | 1,1 | 1,1 | 1,2 | 1 |
@@ -762,10 +758,10 @@ La légère augmentation du taux de dossiers de fraude documentaire détectés p
 
 ### 3 – Moderniser et rationaliser le contrôle de légalité et le contrôle budgétaire
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p024-t499 pages=24 -->
-3.1 – Taux de contrôle des actes des collectivités locales et établissements publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +788,10 @@ Ces deux sous-indicateurs sont renseignés semestriellement.
 <!-- p. 25 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 25 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p025-t158 pages=25 -->
-3.2 – Taux d'actes transmis via le système d'information @CTES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +847,10 @@ En outre, la décision ayant été prise de ne pas reporter la date d’entrée 
 
 ### 4 – Améliorer l'efficience de l'administration territoriale de l'État
 
-### INDICATEUR mission
+### INDICATEUR mission 4.1 – Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
 <!-- tableau id=p026-t598 pages=26 -->
-4.1 – Taux de préfectures certifiées ou labellisées sur le nouveau référentiel (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -874,10 +870,10 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 <!-- p. 27 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 4.2 – Ratio d'efficience bureautique
 
 <!-- tableau id=p027-t163 pages=27 -->
-4.2 – Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -905,10 +901,10 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - dénominateur : estimation du nombre de postes de travail bureautique (PC fixes et portables) des services du périmètre considéré.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.3 – Dépenses de fonctionnement par agent
 
 <!-- tableau id=p027-t543 pages=27 -->
-4.3 – Dépenses de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +927,10 @@ Modalités de calcul :
 <!-- p. 28 -->
 <!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 4.4 – Optimisation de l'occupation de l'immobilier de bureau
 
 <!-- tableau id=p028-t163 pages=28 -->
-4.4 – Optimisation de l'occupation de l'immobilier de bureau (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -972,10 +968,10 @@ Modalités de calcul :
 
 - dénominateur : surface utile nette (SUN) en m² des services déconcentrés de l’État dont les crédits relatifs à l’immobilier de l'occupant sont gérés par le programme 354. Il s'agit des surfaces de bureau exclusivement.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.5 – Taux de sites en multi-occupation sur le périmètre du programme 333
 
 <!-- tableau id=p028-t543 pages=28 -->
-4.5 – Taux de sites en multi-occupation sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +995,10 @@ Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 <!-- p. 29 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 29 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 4.6 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333
 
 <!-- tableau id=p029-t175 pages=29 -->
-4.6 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3286,17 +3282,13 @@ Dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, le ministère
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p081-t128 pages=81 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Organiser les élections au meilleur coût
 
-|  |
-| --- |
-| OBJECTIF 1 – Organiser les élections au meilleur coût |
-| INDICATEUR 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p081-t274 pages=81 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 - Municipales 2020 | €/électeur inscrit |  |  | 3,31 | 3,82 | Non disponible | Sans objet |
@@ -4218,17 +4210,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t128 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF 1 – Optimiser la fonction juridique du ministère |
-| INDICATEUR    mission 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p106-t286 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires | % | 79,06 | 76,32 | 80 | 80 | 77,80 | 80 |
@@ -4246,10 +4234,10 @@ L’indicateur couvre l’ensemble des structures du ministère de l’intérieu
 
 - Mode de calcul : (nombre de décisions gagnées / nombre de décisions notifiées) * 100
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p106-t563 pages=106 -->
-1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4372,10 +4360,10 @@ Par ailleurs, la mise en place de deux pôles d’appui juridique en matière de
 
 ### 2 – Améliorer la performance des fonctions supports
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p109-t326 pages=109 -->
-2.1 – Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4404,10 +4392,10 @@ Source des données : MI / DRH / SDASAP / BCVTPH.
 
 Mode de calcul : total des bénéficiaires de l'obligation d'emploi de 6 %rémunérés au 1er janvier de l'année écoulée, complété des unités déductibles liées aux dépenses faites durant l'année écoulée par le ministère de l'intérieur, en faveur du recrutement, de l'insertion professionnelle et du maintien dans l'emploi des personnes en situation de handicap, et auprès des établissements du secteur adapté employant des travailleurs en situation de handicap (ESAT ...) / effectif physique total du ministère rémunéré au 1er janvier de l'année écoulée. Le mode de calcul est fixé par la loi n° 2005-102 du 11 février 2005 et le décret n° 2006-501 du 3 mai 2006 modifié relatif au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP) ; il inclut les trois périmètres du ministère (secrétariat général, police nationale et personnels civils de la gendarmerie nationale).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Efficience informatique et bureautique
 
 <!-- tableau id=p109-t719 pages=109 -->
-2.2 – Efficience informatique et bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4441,10 +4429,10 @@ Source des données : MI / SG-DNUM – Exploitation d’enquêtes spécifiques e
 
 Mode de calcul : moyenne (année N-1 et N) du nombre de postes fonctionnels équipés (y compris outre-mer, immigration et sécurité routière)
 
-### INDICATEUR
+### INDICATEUR 2.3 – Efficience immobilière
 
 <!-- tableau id=p110-t415 pages=110 -->
-2.3 – Efficience immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4502,10 +4490,10 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imputé
 
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (P104 et 303) et de la délégation à la sécurité et à la circulation routières (P207), non prises en compte antérieurement, sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Efficience de la fonction achat
 
 <!-- tableau id=p111-t330 pages=111 -->
-2.4 – Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

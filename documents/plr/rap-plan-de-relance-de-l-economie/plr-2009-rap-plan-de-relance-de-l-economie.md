@@ -818,17 +818,13 @@ ACTION n° 04 : Patrimoine
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la mise en oeuvre rapide des dispositions du plan de relance de l’économie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la mise en oeuvre rapide des dispositions du plan de relance de l’économie |
-| INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs
 
 <!-- tableau id=p034-t262 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE pour l’Etat et les opérateurs au 31 mars 2009 | % |  |  | 4,0 % |  |
@@ -3422,17 +3418,13 @@ ACTION n° 07 : Distribution de chèques emploi-services universels préfinancé
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p096-t127 pages=96 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la mise en oeuvre rapide du plan de relance de l’économie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la mise en oeuvre rapide du plan de relance de l’économie |
-| INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs
 
 <!-- tableau id=p096-t262 pages=96 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE pour l’Etat et les opérateurs au 31 mars 2009 | % |  |  | 10,8 % |  |
@@ -5451,17 +5443,13 @@ ACTION n° 07 : Revenu supplémentaire temporaire d’activité
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la mise en oeuvre rapide des dispositions du plan de relance de l’économie
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la mise en oeuvre rapide des dispositions du plan de relance de l’économie |
-| INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat et les opérateurs
 
 <!-- tableau id=p147-t262 pages=147 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE pour l’Etat et les opérateurs au 31 mars 2009 | % |  |  | 2,3 % |  |

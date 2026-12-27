@@ -718,15 +718,11 @@ Enfin, l’ARCEP a poursuivi les chantiers identifiés dans le cadre de sa revue
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'efficacité des aides aux entreprises |
-| INDICATEUR 1.1 mission Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
+
+(du point de vue du citoyen)
 
 Unité 2015 Réalisation
 
@@ -823,16 +819,11 @@ Le résultat 2017 indique que le taux de survie à trois ans des entreprises cr�
 
 ### Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
-<!-- tableau id=p029-t636 pages=29 -->
-Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
-
-|  |
-| --- |
-| INDICATEUR 2.1 Efficience du financement public de Business France en matière d'internationalisation des entreprises |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Efficience du financement public de Business France en matière d'internationalisation des entreprises
 
 <!-- tableau id=p029-t716 pages=29 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du montant de la subvention publique par opération d'internationalisation d'entreprise (investissements et courants d'affaires) | % | -29,3 | \+0,6 | -3 | -3 | -16,3 | - 3 |
@@ -863,16 +854,11 @@ Depuis 2014, l’indicateur a enregistré une évolution de -40,4 %, confirmant 
 
 ### Assurer le fonctionnement loyal et sécurisé des marchés
 
-<!-- tableau id=p030-t412 pages=30 -->
-Assurer le fonctionnement loyal et sécurisé des marchés
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC)
 
 <!-- tableau id=p030-t506 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC) | % | 42,4 | 42,4 | 42,2 | 42,2 | 42,25 | 42,2 |
@@ -915,16 +901,11 @@ Le renforcement des pouvoirs des agents de la DGCCRF concernant les suites à do
 
 ### Promouvoir l'offre touristique de qualité et le tourisme social
 
-<!-- tableau id=p031-t442 pages=31 -->
-Promouvoir l'offre touristique de qualité et le tourisme social
-
-|  |
-| --- |
-| INDICATEUR 4.1 Impact des politiques sociales de l'ANCV |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Impact des politiques sociales de l'ANCV
 
 <!-- tableau id=p031-t524 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre cumulé de bénéficiaires de l'action sociale | nombre | 238 400 | 248 500 | n.a. | 250 000 | 234 464 | n.a. |
@@ -4251,15 +4232,11 @@ Lors de la conférence annuelle des territoires du 14 décembre 2017, le Gouvern
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p108-t127 pages=108 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022
 
-|  |
-| --- |
-| OBJECTIF N° 1 Couvrir intégralement la France en accès à très haut débit d'ici 2022 |
-| INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d’intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
+
+(du point de vue de l'usager)
 
 Unité 2015 Réalisation
 
@@ -4709,17 +4686,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p123-t127 pages=123 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Respecter les engagements de la France par rapport à l'Europe en termes de délais de diffusion des résultats économiques |
-| INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p123-t332 pages=123 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des comptes trimestriels | Jours | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -4753,16 +4726,11 @@ Les indices économiques conjoncturels ont eux aussi été envoyés à Eurostat 
 
 ### Traiter l'enquête de recensement dans les délais qui assurent la qualité
 
-<!-- tableau id=p124-t152 pages=124 -->
-Traiter l'enquête de recensement dans les délais qui assurent la qualité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits
 
 <!-- tableau id=p124-t244 pages=124 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de communes pour lesquelles l'enquête de recensement a été traitée dans les délais prescrits | % | 100 | 100 | 100 | SO | 99,99 | 100 |
@@ -4793,16 +4761,11 @@ Le décret authentifiant les populations légales a été signé le 29 décembre
 
 ### Alléger la charge de réponse des entreprises aux enquêtes statistiques
 
-<!-- tableau id=p125-t152 pages=125 -->
-Alléger la charge de réponse des entreprises aux enquêtes statistiques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA)
 
 <!-- tableau id=p125-t244 pages=125 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA) | temps en mn | < 50 min | < 50 min | <=50 min | SO | <=50 min | <= 50 min |
@@ -4833,16 +4796,11 @@ L'effet de ces dispositions est mesuré par le calcul du temps médian de répon
 
 ### Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
 
-<!-- tableau id=p126-t152 pages=126 -->
-Assurer l'efficience de la collecte régulière de l'Enquête Emploi en Continu (EEC)
-
-|  |
-| --- |
-| INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Indice d'évolution du coût unitaire de la collecte régulière de l'Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- tableau id=p126-t244 pages=126 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 en Euros constants (base 100 en 2006) | indice | 106,3 | 104,9 | 104 | SO | 107,4 | <= 100 |
@@ -6084,17 +6042,13 @@ OBJECTIF 1 Assurer la qualité de l’analyse et des prévisions présentées da
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p157-t127 pages=157 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales |
-| INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p157-t332 pages=157 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance du PIB |  |  |  |  |  |  |  |
@@ -6208,16 +6162,11 @@ Le montant des dépenses fiscales réalisé en 2017 ne sera disponible qu'au mom
 
 ### Contribuer à l'accessibilité et à la clarté de la norme fiscale
 
-<!-- tableau id=p160-t152 pages=160 -->
-Contribuer à l'accessibilité et à la clarté de la norme fiscale
-
-|  |
-| --- |
-| INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p160-t232 pages=160 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | 86,6 | 85,6 | 75 | 70 | 66,7 | 75 |
@@ -6252,16 +6201,11 @@ Certaines instructions, notamment relatives à l'impôt de solidarité sur la fo
 
 ### Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
-<!-- tableau id=p161-t152 pages=161 -->
-Assurer l'efficacité du réseau international de la Direction générale du Trésor
-
-|  |
-| --- |
-| INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
 <!-- tableau id=p161-t244 pages=161 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion des services économiques (SE) mettant à disposition du public, notamment les entreprises, via le site internet de la DG Trésor, une information économique actualisée de leur pays de résidence | % | 79 | 82 | 90 | 90 | 92 | 95 |
@@ -6285,16 +6229,11 @@ Au premier semestre 2018, les pages-pays seront refondus, dans la lignée de la 
 
 ### Assurer un traitement efficace du surendettement
 
-<!-- tableau id=p161-t631 pages=161 -->
-Assurer un traitement efficace du surendettement
-
-|  |
-| --- |
-| INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p161-t712 pages=161 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier sur l'ensemble de la procédure | mois | 3,77 | 3,88 | 3,70 | 3,94 | 4,11 | 3,84 |

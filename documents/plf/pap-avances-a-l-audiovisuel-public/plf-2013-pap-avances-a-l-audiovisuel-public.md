@@ -486,9 +486,9 @@ Les résultats enregistrés en 2011 et 2012 matérialisent les réalisations et 
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p020-t268 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t268 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1150,10 +1150,7 @@ Précisions méthodologiques
 
 Les dépenses de programmes sont comparées au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget du GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes. Prévisions 2013 et 2015 : malgré une baisse de la ressource publique la société s’efforcera de maintenir ses investissements dans la création au même niveau que 2012, la part du  total du budget  programmes devrait néanmoins diminuer à partir de 2012. Sources des données : ARTE France, et modifications de la trajectoire financière à partir de 2013, suite à la participation au redressement des finances publiques.
 
-<!-- tableau id=p038-t460 pages=38 -->
-| INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription
 
 <!-- tableau id=p038-t497 pages=38 -->
 (du point de vue de l’usager)

@@ -1329,9 +1329,9 @@ En 2023, la DILA a restitué 65 m² de surface de bureaux du site « Ségur ». 
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p050-t671 pages=50 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p050-t671 pages=50 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

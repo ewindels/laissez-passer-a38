@@ -2728,10 +2728,7 @@ L’objectif s’inscrit dans une logique de développement durable et dans le c
 
 Précisions méthodologiques : UTI = unité de transport intermodal type conteneur ou semi-remorque. 1) Il convient tout d’abord de signaler que les aides de l’État pour chacun des modes ne constituent pas le seul levier du développement du transport combiné. D’autres facteurs importants interviennent, comme la conjoncture économique. Ensuite, il faut préciser que le volume des trafics comprend également les trafics de transport combiné non éligibles à une aide de l’État. 2) En tout état de cause, il n’est pas pertinent de comparer les données disponibles pour chacun des modes. 3) Pour ce qui concerne le transport fluvial, une baisse importante du trafic sur le Rhin (non couvert par l'aide) explique en grande partie la baisse du ratio depuis 2005 4) Il convient de noter une évolution dans les aides à compter de 2006 par un renforcement du soutien à la massification qui augmente le niveau des subventions sans produire de façon immédiate une augmentation des trafics proportionnelle. Cette évolution conduit à une modification de la structure du ratio qui en affecte le résultat final. Alors que la prévision 2006 était de 7,7, le réalise ne s’élève qu’à 5,77. 5) La définition actuelle du régime d’aide est valable jusqu’au 31 décembre 2007. La prévision pour 2008 et la cible 2010 ne sont données qu’à titre indicatif et sous l’hypothèse d’une reconduction du dispositif d’aide actuel. Sources des données : direction générale de la mer et des transports – données SNCF et données transmises par Voies navigables de France.
 
-<!-- tableau id=p103-t520 pages=103 -->
-| INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 <!-- tableau id=p103-t563 pages=103 -->
 (du point de vue du citoyen)
@@ -3899,10 +3896,7 @@ Deux indicateurs permettent de s’assurer du respect de cet objectif :
 
 Précisions méthodologiques L’indicateur « Coût moyen de la dette » est le rapport entre les charges financières de l’année et l’encours moyen de la dette. Les prévisions 2008 sont données à titre indicatif compte tenu de l’évolution des conditions du marché. A titre d’illustration, les taux de référence à court et long terme (euribor 3 mois et taux de swap à 10 ans) ont oscillé durant l’été 2007 dans une fourchette de plus de 50 points de base (1pb=0,01 %) De même, il est difficile de donner une cible sur le coût moyen d’endettement en 2010 compte tenu de la sensibilité de l’indicateur aux conditions des marchés à cet horizon. Source de données : Les données sont obtenues par interrogation des systèmes d’information financière de RFF et de la SNCF.
 
-<!-- tableau id=p140-t595 pages=140 -->
-| INDICATEUR 1.2 : Ecart entre le coût de financement des établissements publics ferroviaires et celui de l’Etat |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Ecart entre le coût de financement des établissements publics ferroviaires et celui de l’Etat
 
 <!-- tableau id=p140-t638 pages=140 -->
 (du point de vue du contribuable)
@@ -4588,10 +4582,7 @@ Le dispositif de contrôle et de surveillance des affaires maritimes (270 agents
 
 Les ULAM réalisent tant en mer qu’à terre des contrôles sur la réglementation des pêches et de la plaisance ainsi que des visites de sécurité de navires de moins de 24 mètres. Les patrouilleurs (PAM) et les vedettes régionales (VR) des affaires maritimes réalisent essentiellement des contrôles des pêches à la mer. Comme l’ensemble des moyens nautiques de l’État, les moyens d’intervention du dispositif de contrôle et de surveillance sont également appelés à intervenir dans le cadre de la recherche, du sauvetage et de l’assistance en mer, de la police du pavillon, de la surveillance et de la police de la navigation et de la recherche et la constatation des délits de pollution. L’indicateur retenu permet d’évaluer l’effort des services des affaires maritimes dans le domaine du contrôle des pêches compte tenu des enjeux communautaires dans ce domaine. Le contrôle des activités maritimes et en particulier de la pêche a été renforcé en 2006 à la suite de la condamnation de la France par la Commission européenne dans le cadre du contentieux dit du « poisson sous-taille ». Un effort très important a été fait pour l’amélioration qualitative de l’organisation, notamment au travers de la formation des agents, du développement des systèmes d’informations mais aussi de l’amélioration du ciblage des actions et du redéploiement des moyens vers les contrôles à terre. Cet effort important qui a permis la levée de l’astreinte sera poursuivi en 2008 par le maintien de la mobilisation des agents et par le développement de nouveaux systèmes d’information permettant une meilleure coordination des moyens du contrôle. La priorité donnée aux contrôles approfondis et le meilleur ciblage des contrôles en 2006 ont conduit à l’augmentation du ratio au cours de l’année 2006 par rapport à 2005. Ces orientations devraient se poursuivre en 2007. En conséquence, et compte tenu de la création d’une nouvelle ULAM (Manche) et de la « montée en puissance » des ULAM récemment créées (Nord Pas-Calais Picardie et Gironde), le nombre de contrôles (20 000) devrait rester stable. La volonté exprimée par le ministère de l’agriculture et de la pêche (responsable de la politique de contrôle des pêches maritimes) d’améliorer le ciblage des contrôles a conduit à l’accroissement du ratio nombre d’infractions relevées/nombre de contrôles (10% en 2010 au lieu de 6% initialement).
 
-<!-- tableau id=p167-t404 pages=167 -->
-| INDICATEUR 4.1 : Rapport du nombre d’infractions constatées à la pêche sur le nombre total de contrôles des pêches |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Rapport du nombre d’infractions constatées à la pêche sur le nombre total de contrôles des pêches
 
 <!-- tableau id=p167-t446 pages=167 -->
 (du point de vue du citoyen)
@@ -5791,10 +5782,7 @@ Précisions méthodologiques Les infractions constatées en 2005 et 2006 concern
 
 Précisions méthodologiques : Les résultats antérieurs à 2006 prenaient en compte une partie du stock des questions reçues les années précédentes, ce qui n'était pas conforme à la définition de l'indicateur. Ce biais a été éliminé à partir de 2006. Cette correction ne permet pas de conserver les résultats antérieurs à 2006. Sources de données : Courriers reçus, appels téléphoniques et méls émanant des clients estimant que leurs droits n’ont pas été respectés par les transporteurs aériens.
 
-<!-- tableau id=p203-t535 pages=203 -->
-| INDICATEUR 3.3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre total d’accords aériens bilatéraux ou communautaires |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre total d’accords aériens bilatéraux ou communautaires
 
 <!-- tableau id=p203-t577 pages=203 -->
 (du point de vue du citoyen)
@@ -6880,10 +6868,7 @@ sur les produits et services que Météo-France obtient de ses filiales par rapp
 
 Précisions méthodologiques : Trois sous-indicateurs évaluent l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac. Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le dernier évalue l’évolution de la productivité des produits et services échangés par Météo-France avec ses filiales en calculant l’évolution par rapport à la référence de 2005 (indice 100) de la différence entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le terme de filiale est à prendre au sens large en intégrant aussi les sociétés dans lesquelles Météo-France a une participation non majoritaire. Les sociétés concernées par cet indicateur sont les suivantes : Météo-France International, Météorage, Predict Services. Ces différents indicateurs sont issus du compte financier et de la comptabilité analytique de l’établissement.
 
-<!-- tableau id=p238-t515 pages=238 -->
-| INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
 
 <!-- tableau id=p238-t558 pages=238 -->
 (du point de vue de l’usager)
@@ -9642,10 +9627,7 @@ Le MEDAD est chargé de la prévention des risques et pollutions industriels et 
 
 - la création de filières de traitements de produits en fin de vie.
 
-<!-- tableau id=p331-t510 pages=331 -->
-| INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
 <!-- tableau id=p331-t552 pages=331 -->
 (du point de vue du contribuable)
@@ -15137,17 +15119,15 @@ La Commission nationale du débat public (CNDP) est une autorité administrative
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p494-t127 pages=494 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer les délais d’élaboration et la qualité de la règlementation nationale, communautaire et internationale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les délais d’élaboration et la qualité de la règlementation nationale, communautaire et internationale |
-| Conformément aux orientations gouvernementales de 2003 de maîtrise de l’inflation normative et d’amélioration de la qualité de la réglementation, l’objectif se propose d’accentuer la production législative et réglementaire, tant sur le plan national que communautaire et international. L’indicateur est centré sur la mise en oeuvre du droit communautaire car la transposition des directives est un enjeu majeur pour le MEDAD. INDICATEUR 1.1 : Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Conformément aux orientations gouvernementales de 2003 de maîtrise de l’inflation normative et d’amélioration de la qualité de la réglementation, l’objectif se propose d’accentuer la production législative et réglementaire, tant sur le plan national que communautaire et international. L’indicateur est centré sur la mise en oeuvre du droit communautaire car la transposition des directives est un enjeu majeur pour le MEDAD.
+
+### INDICATEUR 1.1 : Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours
 
 <!-- tableau id=p494-t336 pages=494 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours | % | 76 |  | 86 | 86 | 87 | 90 |
@@ -15205,10 +15185,7 @@ Précisions méthodologiques : Questions fermées appelant une réponse du type 
 
 La mise en œuvre de la LOLF s’articule autour du rôle essentiel des responsables de programmes de politiques publiques. Ces derniers, afin d’atteindre au mieux leurs objectifs spécifiques, doivent contractualiser avec le programme SPEDAD un certain nombre de postes à pourvoir en précisant les compétences attendues. Le programme est jugé sur sa capacité à pourvoir ces postes par les différents moyens dont il dispose : recrutement (parmi lesquels les recrutements spécifiques tels que les travailleurs handicapés,…), formation initiale et continue, et promotion. L’objectif assigné est, par voie de conséquence, de répondre à cette demande en terme de compétences, de délai d’affectation et de qualité de recrutement.
 
-<!-- tableau id=p496-t255 pages=496 -->
-| INDICATEUR 3.1 : Écart moyen, en ETPT, rapporté aux arbitrages opérés par programme, dans le schéma des emplois et des recrutements ministériel, par catégorie d’agents (A, B, C). |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Écart moyen, en ETPT, rapporté aux arbitrages opérés par programme, dans le schéma des emplois et des recrutements ministériel, par catégorie d’agents (A, B, C).
 
 <!-- tableau id=p496-t297 pages=496 -->
 (du point de vue du contribuable)

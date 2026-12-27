@@ -950,9 +950,9 @@ ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p036-t277 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t277 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1086,9 +1086,9 @@ L’indicateur "part des surfaces contractualisées en zone NATURA 2000 dans la 
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p040-t212 pages=40 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p040-t212 pages=40 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -6175,9 +6175,9 @@ Les non conformités recensées correspondent à une sélection de points de con
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p173-t540 pages=173 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p173-t540 pages=173 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -8862,10 +8862,7 @@ Commentaires techniques
 
 Pour les grands projets immobiliers : Source des données : bureau du patrimoine immobilier du ministère. Mode de calcul de l'indicateur : nombre de projets : nombre de projets > 1 M€ lancés à la date de calcul de l'indicateur. Le pourcentage d'évolution compare la durée (ou le coût) cumulée prévisionnelle des projets à la date du calcul de l'indicateur, à la durée (ou le coût) cumulée prévisionnelle des projets, à la date de lancement des projets. Pour les grands projets informatiques : Sources des données : les données sont issues des revues d'assurance qualité réalisées pour chaque projet. Mode de calcul de l'indicateur : d'une part, l'indicateur mesure en pourcentage l'évolution de la durée prévisionnelle des projets à la date de calcul de l'indicateur, rapportée à la durée prévisionnelle des projets à leur lancement ; d'autre part, l'indicateur mesure en pourcentage l'évolution du coût prévisionnel des projets à la date de calcul de l'indicateur, rapportée au coût prévisionnel des projets à leur lancement. Le coût des projets inclut les coûts directs (externalisation de prestations de maîtrise d'œuvre, de recette...) et les coûts indirects (charges de personnel réalisant les fonctions de maître d'ouvrage et de maître d'œuvre). Les projets retenus sont les projets lancés à la date de calcul de l'indicateur dont le coût total estimé au lancement est supérieur à 1 M€. Une réévaluation des cibles a été effectuée à l’occasion du PAP 2012, portant les cibles pour 2013 à : 1 le « nombre de projets informatiques », < 10 le « pourcentage d’évolution de la durée des projets » et < 1,5 le « dépassement de coût cumulé ».
 
-<!-- tableau id=p247-t626 pages=247 -->
-| INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p247-t662 pages=247 -->
 (du point de vue du citoyen)

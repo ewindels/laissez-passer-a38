@@ -348,17 +348,13 @@ Les efforts d’économies réalisés par France Télévisions depuis septembre 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles
 
 <!-- tableau id=p018-t332 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles | % | > 100 | 71 * | n.d. | n.d. | n.d. ** | n.d. |
@@ -486,16 +482,11 @@ Enfin, l’audio-description est disponible, depuis fin 2013, sur la version mob
 
 ### OBJECTIF N° 2 S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p022-t170 pages=22 -->
-OBJECTIF N° 2 S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audience des chaînes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Audience des chaînes
 
 <!-- tableau id=p022-t250 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience des chaînes | % | 80 | 78 | > 75 | >75 | 76 | > 75 |
@@ -613,16 +604,11 @@ Le nombre de visites des sites internet témoigne de l’étendue de ces initiat
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p025-t152 pages=25 -->
-OBJECTIF N° 3 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p025-t232 pages=25 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 34,7 | 35 | < 36 | 34,9 | 35,3 | < 36 |
@@ -1188,17 +1174,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p044-t127 pages=44 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre de service public axée sur la création française et européenne dans un univers de média global |
-| INDICATEUR 1.1 Évolution des investissements dans la création rapportée à l'évolution de la ressource publique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Évolution des investissements dans la création rapportée à l'évolution de la ressource publique
 
 <!-- tableau id=p044-t320 pages=44 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des investissements dans la création rapportée à l'évolution de la ressource publique | % | 257 | 0* | 0* | 0* | 0* | 0* |
@@ -1326,16 +1308,11 @@ La progression régulière de cet indicateur depuis 2012 témoigne de la volont�
 
 ### OBJECTIF N° 2 S’adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p046-t643 pages=46 -->
-OBJECTIF N° 2 S’adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Audience
 
 <!-- tableau id=p046-t724 pages=46 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience | % | 20,7 | 20,7 | >=2013 | >=2013 | 20,2 | >=2014 |
@@ -1410,16 +1387,11 @@ L’audience web progresse de +2 % en 2014 (11 millions de visites/mois) et l’
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p048-t342 pages=48 -->
-OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p048-t422 pages=48 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 7,2 | 7,3 | 7,6 | 7,6 | 7.3 | 7,9 |
@@ -1804,17 +1776,13 @@ Note : la clôture des comptes 2014 de Radio France n'est pas effective au momen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p066-t127 pages=66 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global |
-| INDICATEUR 1.1 Diversité de la programmation musicale sur les antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Diversité de la programmation musicale sur les antennes de Radio France
 
 <!-- tableau id=p066-t320 pages=66 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Inter : part de nouveautés parmi les titres diffusés | % | 54,3 | 53,2 | >=55 | >=55 | 51,9 | >=55 |
@@ -1865,16 +1833,11 @@ En 2014, Radio France a poursuivi la mise en place d’une offre de musique en l
 
 ### OBJECTIF N° 2 S'adresser au public le plus large dans un environnement numérique
 
-<!-- tableau id=p067-t572 pages=67 -->
-OBJECTIF N° 2 S'adresser au public le plus large dans un environnement numérique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Audience des antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Audience des antennes de Radio France
 
 <!-- tableau id=p067-t652 pages=67-68 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience nationale cumulée sur un jour moyen |  | - | - |  | - | - |  |
@@ -1993,16 +1956,11 @@ En 2014, Radio France est légèrement au-dessus de l’objectif fixé dans le P
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p070-t418 pages=70 -->
-OBJECTIF N° 3 Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p070-t498 pages=70 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des charges de personnel dans les charges d'exploitation | % | 57,3 | 57,2 | 60 | 60,4 | 57,7* | <=60 |
@@ -2919,17 +2877,13 @@ En matière de gestion, les charges d’exploitation de l’Institut progressent
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p100-t127 pages=100 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p100-t308 pages=100 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 80 | 86 | 88 | 89 | 92 | 93 |
@@ -2970,16 +2924,11 @@ L’offre audio a été rendue disponible en ligne sur le service « Deezer », 
 
 ### OBJECTIF N° 2 Constituer et transmettre les savoirs et les compétences
 
-<!-- tableau id=p101-t256 pages=101 -->
-OBJECTIF N° 2 Constituer et transmettre les savoirs et les compétences
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p101-t338 pages=101 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'insertion professionnelle des diplômés | % | > 82 | 72 | > 70 | 75 | 76 | >70 |
@@ -2997,16 +2946,11 @@ Cette progression s’explique notamment par un marché de l’emploi redevenu p
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p101-t637 pages=101 -->
-OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des charges de personnels dans les charges d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des charges de personnels dans les charges d'exploitation
 
 <!-- tableau id=p101-t718 pages=101 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges de personnels rapportés aux charges d'exploitation | % | 53,7 | 57,1 | 56,6 | 54,6 | 57,1 | 59,1 |

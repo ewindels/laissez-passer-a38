@@ -460,10 +460,10 @@ Pour illustrer cet objectif, cinq indicateurs ont été retenus pour 2021 :
 <!-- p. 20 -->
 <!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p020-t172 pages=20 -->
-1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,10 +484,10 @@ Ces évolutions peuvent attester de la volonté des préfets de département de 
 
 Il est cependant proposé ici de renouveler le niveau de la cible de la DETR pour 2021, soit 55 %. En effet, cet indicateur a pour but d'équilibrer les attributions en évitant à la fois le saupoudrage et une trop grande concentration des subventions.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p020-t610 pages=20 -->
-1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +509,10 @@ La fixation de la cible de l'indicateur à 35 % correspond au poids de la contr
 
 Dans le cadre de l'axe « accélération de la transition écologique », sont particulièrement ciblés les projets concernant les domaines d'intervention suivants : la rénovation thermique des biens des collectivités, le développement des énergies renouvelables, le recyclage des déchets et le développement des transports en commun. L’abondement d’un milliard d’euros de DSIL, par la troisième loi de finances rectificative pour 2020, s’inscrit par ailleurs pleinement dans cet objectif, les projets relatifs à la transition écologique étant un des axes prioritaires d’emploi de ces crédits en 2020 et 2021.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p021-t345 pages=21 -->
-1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,10 +533,10 @@ L’objectif de limiter la durée des opérations à deux ans nécessite un effo
 
 Cet indicateur porte sur le délai séparant la décision de subvention de la fin de réalisation du projet subventionné au titre de la DETR (moins de 24 mois). En 2019, il est de 18,2 mois. Cela traduit la capacité de l’État à sélectionner les projets d'investissement murs parmi ceux qui sont présentés et portés par les collectivités locales.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.4 – Effet de levier de la DSIL
 
 <!-- tableau id=p021-t680 pages=21 -->
-1.4 – Effet de levier de la DSIL (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +558,10 @@ La fixation de la cible à 4,5 correspond à la réalisation constatée lors des
 
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSIL sur le budget de l’État, des projets d'un montant 4,5 fois plus élevés sont réalisés.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.5 – Effet de levier de la DPV
 
 <!-- tableau id=p022-t264 pages=22 -->
-1.5 – Effet de levier de la DPV (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1183,11 +1183,11 @@ Au 1er janvier 2016, le fonds de solidarité en faveur des collectivités territ
 
 Cette fusion a permis de créer une dotation unique, la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques. Elle est destinée à simplifier la mise en œuvre de la solidarité nationale auprès des collectivités territoriales et à améliorer l’efficacité et la lisibilité des procédures pour les services déconcentrés de l’État et les missions d’évaluation.
 
-### INDICATEUR
-
-1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries (du point de vue de l'usager)
+### INDICATEUR 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p041-t426 pages=41 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 7,83 | 9,73 | 8 | 8,96 | 8 | 6 |

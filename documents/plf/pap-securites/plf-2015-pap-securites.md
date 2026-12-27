@@ -551,9 +551,9 @@ La maquette de performance du PAP 2015 évolue dans un souci de simplification d
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone police
 
+<!-- tableau id=p022-t636 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t636 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -591,9 +591,9 @@ Afin d’orienter à la baisse les faits constatés en matière de violences phy
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone police
 
+<!-- tableau id=p023-t514 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t514 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -632,9 +632,9 @@ Le renforcement de l’activité des services pour mieux combattre la délinquan
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
+<!-- tableau id=p025-t170 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t170 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -861,9 +861,9 @@ L’indice d’efficacité du dépistage des stupéfiants sur les accidents corp
 
 ### INDICATEUR 4.1 : Nombre de tués en zone police
 
+<!-- tableau id=p030-t381 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t381 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2595,9 +2595,9 @@ L’indicateur 1.2 mesure l’évolution du niveau de délinquance en matière d
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie
 
+<!-- tableau id=p081-t242 pages=81 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p081-t242 pages=81 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2637,9 +2637,9 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie
 
+<!-- tableau id=p082-t231 pages=82 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p082-t231 pages=82 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2702,9 +2702,9 @@ Cet objectif consiste à renforcer la qualité de l’action opérationnelle et 
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
+<!-- tableau id=p084-t157 pages=84 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p084-t157 pages=84 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2982,9 +2982,9 @@ L’indicateur 4.4 « indice d’efficacité des opérations de contrôle de vit
 
 ### INDICATEUR 4.1 : Nombre de tués en zone Gendarmerie
 
+<!-- tableau id=p090-t194 pages=90 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p090-t194 pages=90 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5228,9 +5228,9 @@ Cet objectif répond à l’action 1 « Préparation et gestion des crises ». L
 
 ### INDICATEUR 1.1 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p151-t636 pages=151 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p151-t636 pages=151 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5293,9 +5293,9 @@ L’objectif n° 2 traduit la dualité des missions de la direction générale d
 
 ### INDICATEUR 2.1 : Taux de disponibilité des hélicoptères par flotte en base
 
+<!-- tableau id=p153-t157 pages=153 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p153-t157 pages=153 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5320,10 +5320,7 @@ Dénominateur : Nombre d’appareils en base sur l’année.
 
 La disponibilité à hauteur de 95 % des hélicoptères en base sur l’année correspond à une indisponibilité de 5 %, ce qui est un niveau ambitieux, afin de permettre de rendre le service de qualité attendu par les usagers.
 
-<!-- tableau id=p153-t364 pages=153 -->
-| INDICATEUR 2.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
 <!-- tableau id=p153-t401 pages=153 -->
 (du point de vue de l’usager)
@@ -5352,9 +5349,9 @@ L'objectif n° 3 reflète le dispositif de performance attaché à l'action 4 po
 
 ### INDICATEUR 3.1 : Taux d’évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
+<!-- tableau id=p154-t231 pages=154 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p154-t231 pages=154 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5420,9 +5417,9 @@ L’objectif n°4 reflète le dispositif de performance attaché à l’action 2
 
 ### INDICATEUR 4.1 : Taux d’utilisation de la réserve nationale par les préfectures et les SDIS
 
+<!-- tableau id=p155-t470 pages=155 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p155-t470 pages=155 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

@@ -7588,9 +7588,9 @@ Le taux d’écart budgétaire des opérations immobilières pénitentiaires pou
 
 #### 1.3 – Efficience de la fonction achat
 
+<!-- tableau id=p217-t409 pages=217 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p217-t409 pages=217 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -7621,9 +7621,9 @@ Concernant 2025, la cible reste identique à l’année 2024 car de nouvelles co
 
 #### 1.4 – Respect des coûts et des délais des grands projets informatiques
 
+<!-- tableau id=p218-t190 pages=218 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p218-t190 pages=218 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -7650,9 +7650,9 @@ Le PAP 2025 s’inscrit dans une volonté de mise en cohérence des grands proje
 
 #### 1.5 – Performance des SIC
 
+<!-- tableau id=p218-t586 pages=218 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p218-t586 pages=218 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

@@ -328,12 +328,7 @@ Dans ce contexte de concurrence accrue, le groupe France Télévisions voit sa p
 
 ### OBJECTIF n° 1 : Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
-<!-- tableau id=p018-t244 pages=18 -->
-OBJECTIF n° 1 : Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
-
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles
 
 <!-- tableau id=p018-t280 pages=18 -->
 (du point de vue du citoyen)
@@ -420,9 +415,9 @@ L’exercice 2013 voit les recettes nettes disponibles de France Télévisions s
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p021-t237 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t237 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1025,10 +1020,7 @@ Source des données : ARTE France
 
 Mode de calcul : Les dépenses de programmes d’ARTE France sont comparées au total des dépenses hors charges de diffusion et hors contribution au GEIE. On notera que le budget d’ARTE GEIE (auquel contribuent à parité les deux pôles ARTE France et ARTE Deutschland) intègre également pour une part le financement de programmes de la chaîne (ARTE GEIE apporte en moyenne 20 % des programmes et les deux pôles FR et ALL 40 % chacun).
 
-<!-- tableau id=p047-t490 pages=47 -->
-| INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription
 
 <!-- tableau id=p047-t531 pages=47 -->
 (du point de vue de l’usager)

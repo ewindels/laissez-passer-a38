@@ -449,17 +449,13 @@ ACTION n° 02 : Régimes de retraite des transports terrestres
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p020-t127 pages=20 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif d’efficacité de gestion
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à la compensation de la pénibilité des conditions de travail des conducteurs routiers, avec un objectif d’efficacité de gestion |
-| INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 <!-- tableau id=p020-t286 pages=20 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A l’échéance | % | 84 | 82 | 95 | 82 | 81 | 100 |
@@ -1104,17 +1100,13 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
 <!-- tableau id=p041-t274 pages=41 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dans le délai d’un mois suivant l’échéance | % | 41,9 | 42,4 | 45 | 45 | 43,2 | 50 |
@@ -1880,17 +1872,13 @@ ACTION n° 07 : Versements liés à la liquidation de l’ORTF
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t127 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire le délai moyen de traitement d’un dossier |
-| INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 <!-- tableau id=p067-t274 pages=67 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % au jour du paiement | % | 73.3 | 68,7 | 46,3 * | 74 | 79,7 | 46,3 * |

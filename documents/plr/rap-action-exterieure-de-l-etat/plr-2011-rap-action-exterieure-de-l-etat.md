@@ -993,9 +993,9 @@ ACTION n° 07 : Réseau diplomatique
 
 #### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p034-t265 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t265 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4271,9 +4271,9 @@ Il s’agit de données partielles, le chiffre définitif n’étant connu qu’
 
 #### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p126-t651 pages=126 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p126-t651 pages=126 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7151,9 +7151,9 @@ ACTION n° 03 : Instruction des demandes de visa
 
 #### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p201-t265 pages=201 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p201-t265 pages=201 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -8614,9 +8614,9 @@ ACTION n° 06 : Activités interministérielles
 
 #### INDICATEUR 1.1 : Niveau de satisfaction des personnes participant aux réunions organisées sous l’égide de la présidence française du G20 et du G8
 
+<!-- tableau id=p242-t277 pages=242 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p242-t277 pages=242 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |

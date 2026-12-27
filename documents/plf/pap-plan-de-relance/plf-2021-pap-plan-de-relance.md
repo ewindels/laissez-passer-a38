@@ -397,17 +397,13 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t128 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Écologie du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Écologie du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p018-t306 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |
@@ -432,10 +428,10 @@ L’objectif présenté ci-dessous permet de suivre l’un des axes forts du Pro
 
 La rénovation thermique des bâtiments publics financée par le plan de relance permettra de réduire la consommation énergétique de bâtiments de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, les schémas directeurs immobiliers régionaux et les SPSI des administrations centrale et déconcentrée.  Les bâtiments publics des collectivités sont également concernés et poursuivent les mêmes objectifs de décarbonation de l’empreinte immobilière des bâtiments publics.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Economie d’énergie attendue
 
 <!-- tableau id=p018-t743 pages=18-19 -->
-2.1 – Economie d’énergie attendue (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -474,10 +470,10 @@ La rénovation énergétique des logements privés est un axe important du plan 
 <!-- p. 20 -->
 <!-- entete-page: 20 Écologie Programme n° 362 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’
 
 <!-- tableau id=p020-t158 pages=20 -->
-3.1 – Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’ (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,10 +498,10 @@ Le suivi des modes complémentaires ou alternatifs à la route permet de mesurer
 
 La part modale des transports non routiers est un indicateur qui permet de mesurer chaque année le résultat atteint en part modale du vélo et des transports collectifs (urbains et interurbains) de voyageurs, d’une part, et des transports ferroviaires et fluviaux de marchandises, d’autre part. Il permet également d’apprécier concrètement la réalisation progressive des reports modaux du transport individuel vers le transport collectif de voyageurs et du transport de marchandises de la route vers le fluvial et le ferroviaire, ces modes de transport étant sobres en énergie et peu polluants, conformément aux objectifs de la loi relative à la transition énergétique pour la croissance verte. Le plan de relance vise le développement des parts modales de ces modes non routiers.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part modale des transports non routiers
 
 <!-- tableau id=p020-t667 pages=20 -->
-4.1 – Part modale des transports non routiers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,10 +575,10 @@ Le plan Vélo ayant pour objectif de tripler entre 2018 et 2024 la part modale d
 
 La France s’est fixée pour objectif de réduire ses émissions de gaz à effet de serre de 40  % entre 1990 et 2030. La poursuite de cet objectif passe entre autres par l’amélioration des performances environnementales et énergétiques des automobiles. La politique d'aide à l'acquisition de véhicules propres (bonus et malus CO2 automobile et prime à la conversion) vise à orienter les choix des consommateurs vers les véhicules à faibles émissions de CO2 et, corrélativement, à inciter les constructeurs automobiles à cibler leur offre sur les voitures propres et économes.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p022-t620 pages=22 -->
-5.1 – Émissions moyennes de CO2 des véhicules neufs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1518,17 +1514,13 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p050-t128 pages=50 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Compétitivité du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Compétitivité du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p050-t306 pages=50 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |
@@ -1556,10 +1548,10 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 <!-- p. 51 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 363 Compétitivité 51 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p051-t177 pages=51 -->
-2.1 – Écart de taux de pérennité à 3 ans des entreprises aidées (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1588,10 +1580,10 @@ L’objectif de cet indicateur est de montrer que l’action de Bpifrance s’in
 
 Le résultat 2018 indique que le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance en 2013 est de 12,9 points supérieur à celui des entreprises similaires,  estimé sur la base de la dernière enquête INSEE disponible sur la survie des entreprises en création. La prévision 2020 actualisée, la prévision 2021 et la cible sont fixées à 8 points, après la publication des récentes études de Bpifrance Financement sur le sujet.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Suivi des volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance
 
 <!-- tableau id=p051-t635 pages=51 -->
-2.2 – Suivi des volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,10 +1617,10 @@ Cet objectif se matérialise par le soutien à l'investissement des projets de r
 
 Cela passe également par un soutien aux projets  de localisation de l’activité industrielle dans les territoires. En effet, 70 % de l’industrie est située en dehors des grandes agglomérations et 71 % des investissements industriels étrangers sont localisés dans des communes de moins de 20 000 habitants. La crise a profondément affecté ce tissu industriel et risque de mettre durablement à l’arrêt l’investissement dans de nombreuses entreprises. Dans le cadre du Plan de relance, il a ainsi été décidé une action au plus près des territoires, afin de soutenir ces écosystèmes industriels locaux fragilisés et d’accélérer leurs projets d’investissements productifs, en particulier dans les Territoires d'industrie, contribuant à la relance de l’économie, la transition de l’industrie et la relocalisation de la production sur des segments stratégiques. Il prend la forme d’un soutien aux projets d’investissement à dimension industrielle, prêts à être engagés dès la fin de l’année 2020 et susceptibles d’avoir des retombées socio-économiques fortes pour les territoires. Les projets sont identifiés dans les régions. La démarche est co-construite entre l’État et les Régions, animée dans le cadre du programme Territoires d'industrie.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre d’emplois créés ou maintenus grâce aux dispositifs de relocalisations sectorielles ou territoriales
 
 <!-- tableau id=p052-t608 pages=52 -->
-3.1 – Nombre d’emplois créés ou maintenus grâce aux dispositifs de relocalisations sectorielles ou territoriales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,10 +1653,10 @@ Il est alors proposé une prévision basée sur un ratio estimatif du nombre d�
 
 Les mesures du volet Export du Plan de relance visent à renforcer la force de frappe des entreprises françaises à l’international dans le contexte de reprise de l’activité et de concurrence étrangère accrue. Les mesures portées par Business France, notamment les chèques VIE et les chèques relances Export, apportent un soutien financier aux PME et aux ETI dans leurs démarches de prospection à l’export et d’envoi de VIE en mission.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de missions VIE engagées dans les PME et ETI
 
 <!-- tableau id=p053-t469 pages=53 -->
-4.1 – Nombre de missions VIE engagées dans les PME et ETI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1678,10 @@ La mesure « Chèques VIE » entrant en vigueur au 1er janvier 2021. Le nombre
 <!-- p. 54 -->
 <!-- entete-page: 54 Compétitivité Programme n° 363 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Taux d’impact en termes de courant d’affaire du chèque export
 
 <!-- tableau id=p054-t158 pages=54 -->
-4.2 – Taux d’impact en termes de courant d’affaire du chèque export (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1714,10 +1706,10 @@ Le taux d’impact de 47 % correspond à l’objectif 2019 (année avant crise) 
 
 La numérisation des entreprises est un enjeu de compétitivité et de productivité de notre économie : la digitalisation des processus, la vente en ligne, la réputation et la notoriété sur internet, l’analyse des données, les choix informatiques (cloud) constituent un réservoir de croissance. La France est actuellement classée à la 11 e place en Europe pour l’intégration des technologies numériques par les entreprises (Digital Economy and Society Index, 2020).
 
-### INDICATEUR
+### INDICATEUR 5.1 – Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- tableau id=p054-t585 pages=54 -->
-5.1 – Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2751,17 +2743,13 @@ Enfin, des efforts sont également consentis en faveur de la recherche et de la 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p084-t128 pages=84 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Cohésion du plan de relance
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer la mise en œuvre rapide du volet Cohésion du plan de relance |
-| INDICATEUR 1.1 – Taux de consommation des crédits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p084-t302 pages=84 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des AE | % | Sans objet | Sans objet | Sans objet | Sans objet | 100 | Sans objet |
@@ -2782,10 +2770,10 @@ De la même manière, les crédits de paiements ont été ouverts au regard des 
 
 ### 2 – Contribuer à la sauvegarde de l'emploi dans les secteurs affectés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p084-t641 pages=84 -->
-2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,10 +2793,10 @@ Les prévisions ne peuvent être définies à ce stade mais l’indicateur perme
 
 Le dispositif est prévu pour 2021 ; aucune cible n'est donc définie pour 2023.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p085-t245 pages=85 -->
-2.2 – Nombre de salariés concernés par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2825,10 +2813,10 @@ Les crédits demandés permettraient de supporter le placement en activité part
 
 Le dispositif est prévu pour 2021 ; aucune cible n'est donc définie pour 2023.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p085-t499 pages=85 -->
-2.3 – Nombre d’heures chômées financées par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2856,10 +2844,10 @@ La formation professionnelle par la voie de l’alternance facilite l’insertio
 
 Dans le cadre du plan de relance, une aide aux employeurs d’apprentis et une aide à l’embauche des jeunes de moins de 26 ans sont notamment mises en place pour faciliter leur insertion professionnelle.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- tableau id=p086-t342 pages=86 -->
-3.1 – Faciliter l'insertion dans l'emploi des jeunes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

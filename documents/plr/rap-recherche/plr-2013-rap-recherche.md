@@ -783,9 +783,9 @@ Enfin la mise en œuvre de nouvelles règles de gestion budgétaire et comptable
 
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur en formation initiale
 
+<!-- tableau id=p025-t282 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t282 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -830,9 +830,9 @@ La cible 2015 reprend celle qui est inscrite dans la loi d’orientation et de p
 
 #### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés
 
+<!-- tableau id=p026-t157 pages=26 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p026-t157 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1264,9 +1264,9 @@ S’agissant, enfin, de la réussite en D (indicateur 2.5) l’objectif de rédu
 
 #### INDICATEUR 3.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p036-t212 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t212 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1658,9 +1658,9 @@ Synthèse graphique – Evolution comparée des recrutements effectués dans l�
 
 #### INDICATEUR 5.4 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p045-t379 pages=45 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p045-t379 pages=45 -->
 indicateur de la mission
 
 | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
@@ -8875,10 +8875,7 @@ S’agissant des mesures d’accompagnement des personnes handicapées, les éta
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p190-t188 pages=190 -->
-| OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales |
-| --- |
-<!-- /tableau -->
+#### OBJECTIF n° 1 : Contribuer à promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales
 
 #### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
@@ -8927,10 +8924,7 @@ Source des données : sous-direction des systèmes d’informations et des étud
 <!-- p. 191 -->
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 191 -->
 
-<!-- tableau id=p191-t124 pages=191 -->
-| INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p191-t160 pages=191 -->
 (du point de vue du citoyen)
@@ -10548,9 +10542,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p237-t265 pages=237 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p237-t265 pages=237 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -10812,9 +10806,9 @@ Les organismes de recherche du programme construisent un socle de production de 
 
 #### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne
 
+<!-- tableau id=p245-t224 pages=245 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p245-t224 pages=245 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -14207,9 +14201,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p335-t265 pages=335 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p335-t265 pages=335 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -14259,10 +14253,7 @@ L’absence de référence internationale pour les publications en sciences huma
 
 Le taux de citation à deux ans des opérateurs du programme se stabilise, après une bonne progression depuis la création du programme, à un niveau supérieur à la moyenne mondiale et même française, traduisant la qualité de leurs publications, ce qui constitue un signal remarquable qui peut être interprété comme une amélioration de la composante fondamentale et générique des recherches menées, résultat d’un renforcement de leur stratégie et de leur pilotage scientifique. OBJECTIF n° 2 : Contribuer à l’amélioration de la compétitivité des filières économiques associées par le transfert et la valorisation des résultats de la recherche
 
-<!-- tableau id=p337-t264 pages=337 -->
-| INDICATEUR 2.1 : Rentabilité de la valorisation : produit des redevances sur brevets, certificats d’obtention végétale, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Rentabilité de la valorisation : produit des redevances sur brevets, certificats d’obtention végétale, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle
 
 <!-- tableau id=p337-t301 pages=337 -->
 (du point de vue du contribuable)
@@ -14343,9 +14334,9 @@ La part des co-publications réalisées avec des partenaires scientifiques des p
 
 #### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p340-t320 pages=340 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p340-t320 pages=340 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -16444,9 +16435,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p395-t277 pages=395 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p395-t277 pages=395 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -16574,12 +16565,7 @@ La fiabilité des satellites développés par l’industrie française est globa
 
 #### OBJECTIF n° 4 : Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
 
-<!-- tableau id=p398-t626 pages=398 -->
-OBJECTIF n° 4 : Intensifier les efforts de valorisation de la recherche spatiale dans le but de répondre aux attentes de la société
-
-| INDICATEUR 4.1 : Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins d’application de service |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins d’application de service
 
 <!-- tableau id=p398-t663 pages=398 -->
 (du point de vue du citoyen)
@@ -17876,9 +17862,9 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 
 #### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p434-t277 pages=434 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p434-t277 pages=434 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -20436,9 +20422,9 @@ Cet indicateur concerne l’ensemble des écoles du programme (Groupe IMT, Supé
 
 #### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p512-t219 pages=512 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p512-t219 pages=512 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -24391,9 +24377,9 @@ La modernisation du pilotage des établissements d’enseignement supérieur pub
 
 #### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p622-t277 pages=622 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p622-t277 pages=622 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -24454,12 +24440,7 @@ Hormis la formation des paysagistes dont le coût unitaire reste stable, les for
 
 #### OBJECTIF n° 3 : Développer la valorisation de la recherche vers les secteurs professionnels et l’appui aux politiques publiques
 
-<!-- tableau id=p624-t190 pages=624 -->
-OBJECTIF n° 3 : Développer la valorisation de la recherche vers les secteurs professionnels et l’appui aux politiques publiques
-
-| INDICATEUR 3.1 : Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques
 
 <!-- tableau id=p624-t227 pages=624 -->
 (du point de vue du citoyen)

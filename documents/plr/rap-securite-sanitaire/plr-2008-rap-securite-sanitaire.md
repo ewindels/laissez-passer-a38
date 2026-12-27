@@ -670,12 +670,7 @@ ACTION n° 04 : Information et formation
 
 ### OBJECTIF n° 1 : Améliorer la préparation et la qualité de la gestion des alertes sanitaires
 
-<!-- tableau id=p025-t232 pages=25 -->
-OBJECTIF n° 1 : Améliorer la préparation et la qualité de la gestion des alertes sanitaires
-
-| INDICATEUR 1.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
 <!-- tableau id=p025-t274 pages=25 -->
 (du point de vue du citoyen)
@@ -889,12 +884,7 @@ On observe en 2008 une légère décélération du nombre de greffes d’organes
 
 ### OBJECTIF n° 6 : Améliorer la qualité de l’eau distribuée par les réseaux de service public
 
-<!-- tableau id=p031-t178 pages=31 -->
-OBJECTIF n° 6 : Améliorer la qualité de l’eau distribuée par les réseaux de service public
-
-| INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides
 
 <!-- tableau id=p031-t221 pages=31 -->
 (du point de vue de l’usager)
@@ -2580,17 +2570,13 @@ ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sani
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p080-t127 pages=80 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement |
-| INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires
 
 <!-- tableau id=p080-t286 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires. | % | 19,2 | 18,7 | 18,5 | 17,7 | 20,3 | 15,0 |

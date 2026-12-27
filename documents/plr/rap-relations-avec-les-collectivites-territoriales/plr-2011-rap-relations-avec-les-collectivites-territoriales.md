@@ -562,9 +562,9 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p026-t265 pages=26 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p026-t265 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2994,9 +2994,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
 
+<!-- tableau id=p111-t249 pages=111 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p111-t249 pages=111 -->
 indicateur de la mission
 
 |  | 2008 Réalisation | 2009 Réalisation | 2010 Prévision | 2010 Réalisation | 2011 Cible | 2011 Réalisation | 2012 Cible |
@@ -3071,9 +3071,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
+<!-- tableau id=p114-t468 pages=114 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p114-t468 pages=114 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Réalisation | 2011 Cible | 2011 Réalisation | 2012 Cible |

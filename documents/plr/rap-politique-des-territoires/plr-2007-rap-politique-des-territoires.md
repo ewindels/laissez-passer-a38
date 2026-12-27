@@ -770,17 +770,13 @@ ACTION n° 06 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p030-t127 pages=30 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir l’aménagement équilibré des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir l’aménagement équilibré des territoires |
-| INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p030-t274 pages=30 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | taux global de pénétration de la planification dans les territoires urbains | % | 36 | 43 | 40 | 52 | 46 | 80 |
@@ -940,10 +936,7 @@ Les résultats de l'indicateur 4-3 montrent assez peu d'évolution par rapport �
 
 - les points faibles concernent la facilité des projets pour les usagers (critère le moins bien noté avec un score de 57,0 %), le respect des délais usagers (57,2 %) et les informations aux usagers sur l’avancement des dossiers (58,0 %). La réforme du permis de construire et des autres autorisations d’urbanisme applicables depuis le 1er octobre 2007 a été conçue pour remédier à ces trois préoccupations, et notamment au respect des délais. OBJECTIF n° 5 : Apporter aux collectivités une assistance pour leur permettre d’exercer leurs compétences en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
 
-<!-- tableau id=p034-t438 pages=34 -->
-| INDICATEUR 5.1 : Indicateur de satisfaction des élus pour les prestations de l’État en ingénierie d’appui territorial. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.1 : Indicateur de satisfaction des élus pour les prestations de l’État en ingénierie d’appui territorial.
 
 <!-- tableau id=p034-t481 pages=34 -->
 (du point de vue de l’usager)
@@ -976,10 +969,7 @@ Commentaires techniques : L'indicateur mesure la part de l'IAT dont bénéficien
 
 Les données 2007 correspondent à ce jour, à la prévision 2007 actualisée (PAP 2008). Elles sont fiables à 60%. Une enquête est en cours de réalisation dont les résultats définitifs seront arrêtés à la fin du mois d'avril 2008.
 
-<!-- tableau id=p035-t153 pages=35 -->
-| INDICATEUR 5.3 : Part des missions d’assistance à maîtrise d’ouvrage au regard du total des missions d’ingénierie d’appui territorial |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.3 : Part des missions d’assistance à maîtrise d’ouvrage au regard du total des missions d’ingénierie d’appui territorial
 
 <!-- tableau id=p035-t195 pages=35 -->
 (du point de vue de l’usager)
@@ -2031,17 +2021,13 @@ ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t127 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir et améliorer la qualité des données géographiques et cartographiques |
-| INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Age des fonds cartographiques 1:25.000.
 
 <!-- tableau id=p067-t262 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Age moyen | ans | 8,8 | 7,9 | 7,5 | 7,5 | 7,2 | 6 |
@@ -2999,17 +2985,13 @@ ACTION n° 04 : Soutien au programme
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers |
-| INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat. |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat.
 
 <!-- tableau id=p099-t286 pages=99 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du partenariat dans le financement de Maison de la France | % | 52,6 | 52,9 | 55 | 55 | 55,3 | 60 |
@@ -3029,10 +3011,7 @@ Commentaires techniques : Les parts relatives dans le financement du GIE sont ap
 | par les actions de diffusion des connaissances réalisées par ODIT-France | M€ | 0,865 | 0,940 | 1 | 0,94 | 1,160 | 1 |
 <!-- /tableau -->
 
-<!-- tableau id=p099-t570 pages=99 -->
-| INDICATEUR 1.3 : Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme.
 
 <!-- tableau id=p099-t612 pages=99 -->
 (du point de vue du contribuable)
@@ -3050,17 +3029,15 @@ Commentaires techniques : cet indicateur a été supprimé en 2007, au cours de 
 
 #### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p100-t126 pages=100 -->
-ANALYSE DES RÉSULTATS
+L’objectif assigné au GIE Maison de la France et au GIP ODIT-France est atteint. L’évolution des indicateurs correspondants est favorable depuis 2004.
 
-|  |
-| --- |
-| L’objectif assigné au GIE Maison de la France et au GIP ODIT-France est atteint. L’évolution des indicateurs correspondants est favorable depuis 2004. OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques |
-| INDICATEUR 2.1 : Mesure de la performance du site de vente en ligne "franceguide.com". |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques
+
+#### INDICATEUR 2.1 : Mesure de la performance du site de vente en ligne "franceguide.com".
 
 <!-- tableau id=p100-t276 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de connexions au site "franceguide.com" | Nombre | 12 925 872 | 17 300 000 | 23 000 000 | 20 000 000 | 18 700 000 | 23 000 000 |
@@ -4503,17 +4480,13 @@ ACTION n° 04 : Instruments de pilotage et d’étude
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p143-t127 pages=143 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir la compétitivité et l’attractivité des territoires |
-| INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p143-t262 pages=143 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT | % | 74,89 | 87,30 | 85 | 87 | 97,70 | 85 |
@@ -5677,17 +5650,13 @@ ACTION n° 07 : Plan Durance multi-usages - Provence-Alpes-Côte d’Azur
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p179-t127 pages=179 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Favoriser l’intermodalité voie fluviale / voie ferrée
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’intermodalité voie fluviale / voie ferrée |
-| INDICATEUR 1.1 : Part du  rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part du  rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens
 
 <!-- tableau id=p179-t274 pages=179 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens | % | 15% | 12% | 28% | 10% | 7,5% | 28% |

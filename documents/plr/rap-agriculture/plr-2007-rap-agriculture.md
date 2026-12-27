@@ -915,17 +915,13 @@ ACTION n° 07 : Mise en oeuvre des politiques de l’agriculture et du développ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Concilier activités économiques et préservation des milieux |
-| INDICATEUR 1.1 : Surfaces contractualisées en Natura 2000 sur surfaces contractualisées en mesures agro-environnementales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Surfaces contractualisées en Natura 2000 sur surfaces contractualisées en mesures agro-environnementales
 
 <!-- tableau id=p034-t274 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surfaces contractualisées en Natura 2000 sur surfaces contractualisées en mesures agro-environnementales | % | 8,5 | 8,7 | 11,8 | 8,8 | 8,8 | 12 |
@@ -3266,17 +3262,13 @@ ACTION n° 04 : Gestion des aides nationales et communautaires
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p100-t127 pages=100 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer et promouvoir la production agricole sous signes officiels de qualité |
-| INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U).
 
 <!-- tableau id=p100-t274 pages=100 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U). | % | 1,99% (corrigée) | 2,00% (corrigée) | 3,0% | 2,45 | 2,03 (estimation) | 3,5% |
@@ -3284,10 +3276,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : Sources des données : Les données sont issues, d’une part, des statistiques produites par le SCEES (S.A.U.), d’autre part, des statistiques élaborées par l’Agence bio sur la base des notifications de surfaces transmises par les agriculteurs en application de la réglementation communautaire. NB : compte tenu du calendrier de disponibilité des données statistiques, la valeur de la SAU retenue au dénominateur est celle de l’année N-1. La valeur de la surface cultivée en agriculture biologique est, quant à elle, une estimation provisoire pour l’année N.
 
-<!-- tableau id=p100-t432 pages=100 -->
-| INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une Indication géographique protégée (IGP), par type de production. |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une Indication géographique protégée (IGP), par type de production.
 
 <!-- tableau id=p100-t474 pages=100 -->
 (du point de vue du citoyen)
@@ -4758,17 +4747,13 @@ ACTION n° 04 : Prévention des risques et protection de la forêt
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p147-t127 pages=147 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois |
-| INDICATEUR 1.1 : Valeur ajoutée du secteur "exploitations forestières et première transformation du bois". |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Valeur ajoutée du secteur "exploitations forestières et première transformation du bois".
 
 <!-- tableau id=p147-t262 pages=147 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Valeur ajoutée du secteur "exploitations forestières et première transformation du bois". | M€ | 1300 |  | 1400 |  | ND | 1500 |
@@ -4848,15 +4833,15 @@ La réalisation des aménagements en 2007 est supérieure aux prévisions mais r
 
 Commentaires techniques : sans plan simple de gestion (PSG) agréé, un propriétaire soumis à l'obligation de présenter un tel plan ne peut effectuer de coupe sans une autorisation préalable et ne peut pas bénéficier des aides de l'Etat. La présentation d'un PSG est la garantie d'un engagement du propriétaire dans une démarche de gestion durable de son patrimoine. Les statistiques d'approbation des PSG (source SCEES) permettent de calculer l'indicateur. Un effort particulier a été fourni en 2007 en matière de garanties de gestion durable des forêts privées grâce à la mise en place d’un nouveau contrat d’objectifs CNPPF-CRPF 2007-2011. La réalisation 2007 dépasse donc les prévisions. Sources des données : CNPPF, CRPF, IFN, SCEES. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p149-t407 pages=149 -->
-|  |
-| --- |
-| Les prévisions 2007 ont été largement dépassées et démontrent l'action dynamique des CNPPF/CRPF pour engager les propriétaires privés dans une démarche de gestion durable de leurs forêts. OBJECTIF n° 4 : Développer la prévention des risques et améliorer la protection de la forêt |
-| INDICATEUR 4.1 : Taux d’extinction des feux de forêt « naissants ». |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les prévisions 2007 ont été largement dépassées et démontrent l'action dynamique des CNPPF/CRPF pour engager les propriétaires privés dans une démarche de gestion durable de leurs forêts.
+
+##### OBJECTIF n° 4 : Développer la prévention des risques et améliorer la protection de la forêt
+
+##### INDICATEUR 4.1 : Taux d’extinction des feux de forêt « naissants ».
 
 <!-- tableau id=p149-t545 pages=149 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’extinction des feux de forêt « naissants ». | % | 77 | 84 | 77 | 77 | 81 (donnée provisoire) | 78 |
@@ -6155,17 +6140,13 @@ ACTION n° 04 : Moyens communs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p189-t127 pages=189 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Développer une politique informatique optimisant les relations du ministère  de l’agriculture et de la pêche avec les usagers |
-| INDICATEUR 1.1 : Indice de pénétration des téléprocédures |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Indice de pénétration des téléprocédures
 
 <!-- tableau id=p189-t274 pages=189 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de pénétration des téléprocédures | % | 19 | 29 | 45 | 45 | 44 | 62 |
@@ -6200,10 +6181,7 @@ Les programmes informatiques constituant une contribution directe à la politiqu
 
 - Quant à l'utilisation de l'identifiant unique, elle a même progressé plus vite qu'attendu. Ces résultats sont la conséquence de l'orientation prioritaire sur ces projets des moyens humains et budgétaires consacrés à l'informatique. OBJECTIF n° 2 : Optimiser la formation et la gestion des ressources humaines
 
-<!-- tableau id=p190-t459 pages=190 -->
-| INDICATEUR 2.1 : Evolution du coût de la journée stagiaire dans les programmes de formation continue (hors enseignement) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.1 : Evolution du coût de la journée stagiaire dans les programmes de formation continue (hors enseignement)
 
 <!-- tableau id=p190-t501 pages=190 -->
 (du point de vue du contribuable)

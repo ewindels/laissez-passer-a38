@@ -694,14 +694,9 @@ ACTION n° 07 : Formation
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile (du point de vue de l’usager et du contribuable) |
-| INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction.
 
 <!-- tableau id=p029-t274 pages=29 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -822,10 +817,7 @@ INDICATEUR 1.6 : Taux de cassation des affaires civiles
 
 Commentaires techniques : Le nombre de cassations totales ou partielles, avec ou sans renvois, a légèrement augmenté en 2006 (+2,6%) par rapport à 2005 alors  que les rejets, pris en compte au dénominateur, sont en diminution (-8,6%) ce qui explique le dépassement de la prévision 2006 de ce ratio.
 
-<!-- tableau id=p031-t460 pages=31 -->
-| INDICATEUR 1.7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein). |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
 
 <!-- tableau id=p031-t502 pages=31 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2460,14 +2452,9 @@ ACTION n° 05 : Formation (ENAP)
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p086-t127 pages=86 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement). |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
 
 <!-- tableau id=p086-t262 pages=86 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
@@ -3837,14 +3824,9 @@ ACTION n° 04 : Formation (Centre national de formation et d’études)
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p136-t127 pages=136 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Optimiser le parcours du jeune (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Optimiser le parcours du jeune (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs) |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
 
 <!-- tableau id=p136-t274 pages=136 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -5508,14 +5490,9 @@ ACTION n° 03 : Aide aux victimes
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p188-t127 pages=188 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Améliorer le délai de traitement des admissions à l’aide juridictionnelle (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Améliorer le délai de traitement des admissions à l’aide juridictionnelle (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’admissions à l’aide juridictionnelle. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’admissions à l’aide juridictionnelle.
 
 <!-- tableau id=p188-t274 pages=188 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -6654,14 +6631,9 @@ ACTION n° 08 : Ordre de la Libération
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p231-t127 pages=231 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux de publication des décrets d’application des lois. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de publication des décrets d’application des lois.
 
 <!-- tableau id=p231-t274 pages=231 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -6674,10 +6646,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : Au pénal : l’évaluation est fiable. Pour l’année 2006, le pourcentage mentionné a été calculé à partir des décrets d’application des lois pilotés par la DACG, qui sont intervenus dans les 6 mois suivants la publication des lois au Journal Officiel. La DACG a veillé à ce que les textes d’application des lois soient pris rapidement. Dans ces conditions, les prévisions ont été dépassées. La réalisation 2006 de l’indicateur est en conséquence tout à fait favorable. Au civil : après une année 2005 difficile, les résultats obtenus en 2006 sont nettement supérieurs aux objectifs, notamment en ce qui concerne le respect du délai de six mois. Toutefois, on ne peut s’attendre à une progression linéaire de cet indicateur dès lors qu’il est largement tributaire de l’activité législative de la direction, qui peut fortement varier d’une année sur l’autre.
 
-<!-- tableau id=p231-t490 pages=231 -->
-| OBJECTIF n° 2 : Assurer une réduction maximale du délai moyen d’affectation sur les postes de l’administration centrale ouverts au recrutement dans les programmes (du point de vue de l’usager) |
-| --- |
-<!-- /tableau -->
+## OBJECTIF n° 2 : Assurer une réduction maximale du délai moyen d’affectation sur les postes de l’administration centrale ouverts au recrutement dans les programmes (du point de vue de l’usager)
 
 ## INDICATEUR 2.1 : Délai moyen d’affectation d’un agent par type de recrutement.
 
@@ -6698,12 +6667,7 @@ Commentaires techniques : l’augmentation du délai de recrutement des contract
 
 ## OBJECTIF n° 3 : Assurer une gestion efficiente des personnels (du point de vue du contribuable)
 
-<!-- tableau id=p232-t158 pages=232 -->
-OBJECTIF n° 3 : Assurer une gestion efficiente des personnels (du point de vue du contribuable)
-
-| INDICATEUR 3.1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
 
 <!-- tableau id=p232-t199 pages=232 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -6716,10 +6680,7 @@ OBJECTIF n° 3 : Assurer une gestion efficiente des personnels (du point de vue 
 
 Commentaires techniques : l’augmentation du coût réalisé en 2006, par rapport à la prévision, résulte essentiellement de la réduction à la baisse du périmètre des agents gérés. OBJECTIF n° 4 : Optimiser la gestion des projets immobiliers (du point de vue de l’usager et du contribuable)
 
-<!-- tableau id=p232-t406 pages=232 -->
-| INDICATEUR 4.1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€) |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 4.1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
 
 <!-- tableau id=p232-t448 pages=232 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |

@@ -753,16 +753,13 @@ La cible retenue pour 2019 est une réduction de l'écart de la densité d’ét
 
 ### Favoriser l’accès et le retour à l’emploi en quartier prioritaire de la politique de la ville par une mobilisation des contrats
 
-<!-- tableau id=p032-t164 pages=32 -->
-Favoriser l’accès et le retour à l’emploi en quartier prioritaire de la politique de la ville par une mobilisation des contrats
+Programme 102 : Accès et retour à l'emploi
 
-|  |
-| --- |
-| Programme 102 : Accès et retour à l'emploi INDICATEUR 5.1 Taux de retour à l’emploi des personnes résidant en ZUS/QPV  [Programme 102] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Taux de retour à l’emploi des personnes résidant en ZUS/QPV  [Programme 102]
 
 <!-- tableau id=p032-t273 pages=32 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes résidant en QPV | % | 2,9 |  | 2,1 |  |  | 3,3 |

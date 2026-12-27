@@ -784,17 +784,13 @@ ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre les avances sur contributions directes locales à disposition des collectivités territoriales à une date certaine |
-| INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
 
 <!-- tableau id=p034-t274 pages=34 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des opérations de versement réalisé par le comptable à la date prévue | % | 100 | 99,58 | 100 | 100 | 99,92 | 100 |

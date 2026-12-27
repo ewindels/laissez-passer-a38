@@ -15775,9 +15775,9 @@ Concernant le fonctionnement des services, les actions de long cours déjà enta
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p433-t492 pages=433 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p433-t492 pages=433 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -15837,9 +15837,9 @@ La cible est stabilisée à 11,50 m² par agent.
 
 #### 1.2 – Efficience de la fonction achat
 
+<!-- tableau id=p434-t510 pages=434 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p434-t510 pages=434 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

@@ -926,10 +926,10 @@ dépenses complètes SRE au titre des PCMR + dépenses complètes CGR au titre d
 
 montant des PCMR (y compris soldes de réserves du régime de l’année correspondante) x 0,01
 
-### INDICATEUR
+### INDICATEUR Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p035-t377 pages=35 -->
-Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -980,10 +980,10 @@ La prévision actualisée 2019 et la cible 2020 sont en amélioration par rappor
 
 La comparaison avec des coûts de gestion qui seraient construits de manière similaire pour d’autres régimes de retraite est favorable au régime État. Elle doit évidemment être très prudente, eu égard aux différences de processus et de réglementation des régimes, de périmètre exact des activités prises en compte dans le champ de l'indicateur, et de taux facial de cotisations de retraite acquittées au titre des agents gestionnaires du régime.
 
-### INDICATEUR
+### INDICATEUR Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p036-t596 pages=36 -->
-Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,10 +1037,10 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 <!-- p. 39 -->
 <!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 39 -->
 
-### INDICATEUR
+### INDICATEUR Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p039-t189 pages=39 -->
-Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,10 +1538,10 @@ L’activité principale des régimes du FSPOEIE et du RATOCEM est le service de
 
 La gestion du régime des ouvriers d’État est confiée à la Caisse des dépôts et consignations, à l’exception du processus de liquidation qui est à la charge de l’employeur. La reconnaissance du droit, pour être effective, requiert son accord. Ainsi, lors du départ à la retraite de l’ouvrier d’État, la Caisse des dépôts et consignations contrôle et approuve les états de liquidation adressés par le ministère dont il relève.
 
-### INDICATEUR
+### INDICATEUR Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p054-t414 pages=54 -->
-Coût du processus de contrôle d'une liquidation (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1575,10 @@ La variation du coût global du contrôle de liquidation entre 2019 et 2020 est 
 
 Le coût unitaire 2019 est en retrait par rapport à 2018 puis augmente légèrement à horizon 2020 sous l’effet des coûts fixes notamment informatiques et des effets prix sur la période.
 
-### INDICATEUR
+### INDICATEUR Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p055-t243 pages=55 -->
-Dépenses de gestion pour 100€ de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1616,10 +1616,10 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 <!-- p. 56 -->
 <!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p056-t172 pages=56 -->
-Taux de récupération des indus et trop-versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,10 +1646,10 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 
 À titre d’information, l’âge moyen à la date de radiation des contrôles, calculé à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances, s’est établi sur le flux 2017 à 60,2 ans. Suite aux réformes des retraites passées, il devrait continuer à progresser en raison de l’allongement de la durée de cotisation et du recul des âges d’ouverture des droits à la retraite et d’annulation de la décote (réforme 2010).
 
-### INDICATEUR
+### INDICATEUR Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p056-t701 pages=56 -->
-Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

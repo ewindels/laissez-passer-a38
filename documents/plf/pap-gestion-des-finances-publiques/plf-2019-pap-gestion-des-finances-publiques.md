@@ -6698,17 +6698,15 @@ INDICATEUR 1.2 Nombre de corps de fonctionnaires relevant de l'État ou des éta
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p170-t127 pages=170 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique |
-| Deux indicateurs rattachés à des actions essentielles du programme « Fonction publique », visent à rendre compte de sa performance dans le domaine de la rénovation de la rémunération et les fusions et suppressions de corps. INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Deux indicateurs rattachés à des actions essentielles du programme « Fonction publique », visent à rendre compte de sa performance dans le domaine de la rénovation de la rémunération et les fusions et suppressions de corps.
+
+### INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP
 
 <!-- tableau id=p170-t327 pages=170 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant basculé dans le dispositif RIFSEEP | % | 100 |  | 100 | 85,8 | 90 | 100 |

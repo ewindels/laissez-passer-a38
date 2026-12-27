@@ -5813,17 +5813,15 @@ août 2003 de sécurité financière (article L. 821-6 du code de commerce). Cet
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p202-t127 pages=202 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société |
-| L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal. INDICATEUR 1.1 : Taux de publication des décrets d’application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal.
+
+## INDICATEUR 1.1 : Taux de publication des décrets d’application des lois
 
 <!-- tableau id=p202-t312 pages=202 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur brut : au civil, dans le délai de six mois | % | 31 | 45 | 60 | 60 | 65 | 70 |
@@ -5969,11 +5967,7 @@ La modernisation du ministère de la Justice s’appuie sur le déploiement d’
 
 Précisions méthodologiques : Sources des données : Sous-direction de l'informatique de la direction de l'administration générale et de l'équipement Explications sur la construction de l'indicateur : Total de la dépense relative au RPVJ rapporté au nombre de postes de travail au 31 décembre de l’année précédente. La valeur 2005 est non significative : le périmètre de prise en charge des dépenses du RPVJ a été modifié à compter du 1er janvier 2006. Pour 2007, il s’agit d’une prévision de dépenses. La valeur cible tient compte d’un objectif de réduction du coût de l’ordre de 4 % par an. L'augmentation continue jusqu'en 2007 est liée d'une part au développement du RPVJ et d'autre part à la prise en charge financière désormais quasi-intégrale par le BOP 213 SIC, conformément au schéma directeur informatique.
 
-<!-- tableau id=p207-t320 pages=207 -->
-| OBJECTIF n° 7 : Améliorer la communication sur les principes de la loi informatique et libertés pour |
-| --- |
-| permettre aux citoyens une meilleure connaissance de leurs droits en matière de protection des données personnelles |
-<!-- /tableau -->
+## OBJECTIF n° 7 : Améliorer la communication sur les principes de la loi informatique et libertés pour permettre aux citoyens une meilleure connaissance de leurs droits en matière de protection des données personnelles
 
 Un seul indicateur ne saurait être suffisant pour refléter l’efficience de l’action de la Commission, institution publique complexe et indépendante, au regard de ses finalités. Le présent indicateur de perception de leurs droits par les citoyens a été jugé comme étant le plus synthétique et le plus juste au regard des missions de la Cnil mais reste insuffisant. D’autres ratios reflétant la qualité de la gestion pourraient utilement venir compléter le présent indicateur.
 

@@ -664,17 +664,13 @@ ACTION n° 02 : Mesures d’insertion et aides directes à l’emploi
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Encourager la création d’emplois durables dans le secteur marchand
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Encourager la création d’emplois durables dans le secteur marchand |
-| INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
 
 <!-- tableau id=p025-t274 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer | % | 0.76 | 0.95 | 0.61 | ND | 0.90 | 0.61 |
@@ -778,10 +774,7 @@ Les demandeurs d’emploi de longue durée (DELD) et les allocataires du RMI fon
 
 - de la signature en 2006 de conventions d’objectifs destinées à assurer le financement d’un nombre relativement important de contrats d’avenir, dispositif entièrement financé par le ministère chargé de l’emploi et qui s’adresse à ce même public : environ 10 590 contrats d’avenir ont été conclus au cours de l’année 2007 (13 309 contrats en 2006), ce qui représente une part très importante de l’ensemble des contrats signés en métropole. OBJECTIF n° 4 : Promouvoir le secteur marchand au sein des mesures aidées
 
-<!-- tableau id=p029-t315 pages=29 -->
-| INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
 
 <!-- tableau id=p029-t358 pages=29 -->
 (du point de vue du contribuable)
@@ -1944,17 +1937,13 @@ ACTION n° 05 : Culture, jeunesse et sports
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p073-t127 pages=73 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mieux répondre au besoin de logement social
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mieux répondre au besoin de logement social |
-| INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
 
 <!-- tableau id=p073-t274 pages=73 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | % | ND | ND | 40 | 5 | 0 | 75 |
@@ -3176,17 +3165,13 @@ ACTION n° 03 : Soutien et état-major
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p114-t127 pages=114 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser les procédures de notification des montants des dotations aux collectivités territoriales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser les procédures de notification des montants des dotations aux collectivités territoriales |
-| INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
 
 <!-- tableau id=p114-t286 pages=114 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai de notification aux collectivités du montant des dotations prévues au titre de l’année | jours | ND | 101 | 100 | 41 | 41 | 90 |
@@ -3194,15 +3179,15 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : Les montants des principales dotations obligatoires de l’Etat aux collectivités territoriales sont délégués aux représentants de l’Etat concernés qui ensuite les notifient aux collectivités : sont concernés le territoire de Nouvelle-Calédonie, les provinces de Nouvelle-Calédonie, la Polynésie française, les communes de Mayotte. Compte tenu de la suppression du programme 160 « Intégration et valorisation de l’outre-mer » en 2008, l’indicateur est suivi à compter de 2008 dans le cadre du programme 123 « Conditions de vie outre-mer ». ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p114-t466 pages=114 -->
-|  |
-| --- |
-| L’exercice 2007 a bénéficié de l’expérience de l’année précédente. Ainsi, la notification des budgets opérationnels de programme (BOP) a pu être effectuée dès la fin de l’exercice 2006 à chaque responsable de budget opérationnel de programme. De ce fait, chaque responsable a pu notifier les montants aux différentes collectivités dans des délais rapides. C’est pour cette raison que la réalisation de cet indicateur est de bonne qualité cette année car tous les acteurs de la chaîne ont été réactifs. OBJECTIF n° 2 : Optimiser l’aide aux victimes et aux collectivités touchées par les catastrophes naturelles |
-| INDICATEUR 2.1 : Pourcentage de dossiers complets parvenus au ministère de l’outre-mer pour l’examen au comité des fonds de secours |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+L’exercice 2007 a bénéficié de l’expérience de l’année précédente. Ainsi, la notification des budgets opérationnels de programme (BOP) a pu être effectuée dès la fin de l’exercice 2006 à chaque responsable de budget opérationnel de programme. De ce fait, chaque responsable a pu notifier les montants aux différentes collectivités dans des délais rapides. C’est pour cette raison que la réalisation de cet indicateur est de bonne qualité cette année car tous les acteurs de la chaîne ont été réactifs.
+
+### OBJECTIF n° 2 : Optimiser l’aide aux victimes et aux collectivités touchées par les catastrophes naturelles
+
+### INDICATEUR 2.1 : Pourcentage de dossiers complets parvenus au ministère de l’outre-mer pour l’examen au comité des fonds de secours
 
 <!-- tableau id=p114-t652 pages=114 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dossiers concernant les particuliers, petites entreprises et artisans | % | 50 | ND | 80 | Néant | 100 | 85 |

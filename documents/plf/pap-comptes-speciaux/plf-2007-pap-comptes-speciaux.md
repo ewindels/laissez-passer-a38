@@ -1025,10 +1025,7 @@ INDICATEUR 3.1 : Fréquentation des salles en zone rurale et dans les unités ur
 
 Source des données : CNC : Direction du cinéma : Service des études, des statistiques et de la prospective.
 
-<!-- tableau id=p045-t567 pages=45 -->
-| INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
 <!-- tableau id=p045-t609 pages=45 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -1730,10 +1727,7 @@ INDICATEUR 2.1 : Pourcentage en volume et en montant des aides attribuées aux p
 
 Source des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital social ou des droits de vote est également actionnaire d’un ou de plusieurs diffuseurs hertziens, du câble ou du satellite.
 
-<!-- tableau id=p068-t497 pages=68 -->
-| INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
 <!-- tableau id=p068-t539 pages=68 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -2598,14 +2592,9 @@ Seule action du programme « Radars », l’action finance l’ensemble de la ch
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p107-t127 pages=107 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n°1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion (du point de vue du citoyen et du contribuable) |
-| INDICATEUR 1.1 : Évolution des vitesses moyennes |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p107-t274 pages=107 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -3035,14 +3024,9 @@ La nouvelle application doit permettre de satisfaire l’ensemble des besoins de
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p125-t127 pages=125 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n°1 : Moderniser le système informatique du fichier national du permis de conduire (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Moderniser le système informatique du fichier national du permis de conduire (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p125-t274 pages=125 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
@@ -9842,10 +9826,7 @@ INDICATEUR 1.2 : Audience cumulée hebdomadaire des chaînes de France Télévis
 
 Précision méthodologique : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (aucune donnée ne sera cependant disponible à court terme pour France 4, chaîne diffusée en numérique). Source des données : rapports de gestion 2004 et 2005 des sociétés ; calculs réalisés par Médiamétrie.
 
-<!-- tableau id=p420-t328 pages=420 -->
-| INDICATEUR 1.3 : Part des programmes de France Télévisions et d’ARTE France adaptés au public sourd et malentendant hors publicité et habillage antenne |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 1.3 : Part des programmes de France Télévisions et d’ARTE France adaptés au public sourd et malentendant hors publicité et habillage antenne
 
 <!-- tableau id=p420-t370 pages=420 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -9881,10 +9862,7 @@ L’objectif s’articule autour de deux indicateurs :
 
 - la part des dépenses de programmes dans les dépenses totales d’ARTE France : le coût de grille d’ARTE France dépend de la politique de programmation du GEIE ; il est donc plus pertinent de considérer le coût direct des programmes que le coût de grille. En 2007, la hausse des coûts techniques de diffusion liés au déploiement de la télévision numérique terrestre pourra impliquer une légère baisse de la part des dépenses de programmes parmi les dépenses totales de la chaîne.
 
-<!-- tableau id=p421-t386 pages=421 -->
-| INDICATEUR 2.1 : Part du coût de grille dans les charges opérationnelles des chaînes du groupe France Télévisions (hors coût de diffusion) |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 2.1 : Part du coût de grille dans les charges opérationnelles des chaînes du groupe France Télévisions (hors coût de diffusion)
 
 <!-- tableau id=p421-t427 pages=421 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |

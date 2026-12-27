@@ -789,10 +789,10 @@ Le ministère examine avec l’ensemble des partenaires les leviers à actionner
 
 Les crédits déconcentrés alloués par l'Agence nationale du Sport (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Pratique sportive des publics prioritaires
 
 <!-- tableau id=p030-t291 pages=30 -->
-1.1 – Pratique sportive des publics prioritaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,11 +835,11 @@ En raison des travaux de rénovation du HandiGuide et des impacts de la crise é
 
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée est identifié à 6 122 pour 2021. Cette identification résulte d'une consolidation, effectuée sur la base des données transmises par les DRAJES et prenant appui sur la nouvelle base méthodologique harmonisée pour le recueil de cet indicateur fin 2019 conformément aux objectifs de la Stratégie nationale sport santé 2019 – 2024. Toutefois, la campagne de sensibilisation continue auprès des fédérations sportives prévue en 2019/2020 a dû être à nouveau reportée pour la saison 2021/2022 en raison des incidences de la crise sanitaire et devrait permettre d’affiner le recueil des données et de faire progresser sensiblement l’indicateur en 2022.
 
-### INDICATEUR
-
-1.2 – Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires (du point de vue de l'usager)
+### INDICATEUR 1.2 – Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p031-t606 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 9,3 | 8,6 | 10 | 10 | 12 | 14 |
@@ -874,10 +874,10 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 
 - mettre en place un module de formation à la compréhension des comptes financiers dans le cadre de la formation continue des personnels de l’administration centrale et de la formation initiale d’adaptation à l’exercice de leurs missions des directeurs techniques nationaux nouvellement nommés dans la dynamique de la mise en place de l’Ecole des Cadres.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p032-t560 pages=32 -->
-2.1 – Nombre de fédérations sportives présentant une situation financière fragile ou dégradée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -932,10 +932,10 @@ Pour les données prévisionnelles de 2021 et 2022, sont comptabilisées les fé
 
 Les prévisions prennent ainsi en compte les tendances observées, les premières consolidations des documents comptables prévisionnels fournis par les fédérations sportives, mais surtout le contexte engendré par la situation sanitaire et les incidences sur l’activité sportive et économique des fédérations.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Indépendance financière des fédérations sportives
 
 <!-- tableau id=p033-t715 pages=33 -->
-2.2 – Indépendance financière des fédérations sportives (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -971,10 +971,10 @@ La qualité de « sportif de haut niveau » fait l’objet d’une reconnaissanc
 <!-- p. 35 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Rang sportif de la France
 
 <!-- tableau id=p035-t177 pages=35 -->
-3.1 – Rang sportif de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,10 +1124,10 @@ Sur la base de ces 39 épreuves, la France est 3e au rang des nations et 4eà l
 
 Compte tenu de la tenue des Jeux en 2021, le classement des nations en 2021 a peu de chances d’être également significatif. Bon nombre de sportifs peuvent faire l’impasse sur des championnats du Monde post JO pour se concentrer sur Paris 2024 avec une olympiade de 3 années seulement au lieu de 4. Pour autant, une analyse fédération par fédération sera réalisée par l’Agence nationale du Sport.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p038-t277 pages=38 -->
-3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,10 +1177,10 @@ Le désir d’obtenir des résultats sportifs au plus haut niveau peut parfois c
 
 Ainsi, l’État met en place une réglementation et des actions d’information et de formation afin de garantir la qualité de l’offre de services sportifs au plan de l’hygiène et de la sécurité des pratiques et de veiller à la préservation de la santé des sportifs. Les préfets de région et de département et leurs services procèdent à des contrôles sur place concernant l’application de cette réglementation. En outre, la préservation de la santé des pratiquants passe par une politique de prévention définie par le ministère. La compétence pour définir et mettre en œuvre les actions de lutte contre le dopage a été, quant à elle, confiée à l’Agence française de lutte contre le dopage (AFLD), autorité publique indépendante. Deux indicateurs sont associés à cet objectif.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p039-t666 pages=39 -->
-4.1 – Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1208,10 +1208,10 @@ Les difficultés que peuvent rencontrer certaines fédérations sportives dans l
 
 Les défauts de transmission des données de la part des centres et des fédérations se sont accrus également cette année en raison de la situation liée à la covid-19. En effet, certains sportifs n’ont pu réaliser la totalité de leurs examens médicaux et un certain nombre de fédérations n’ont pas transmis leurs résultats à date et l’indicateur 4.1 pour 2020 ne reflète pas l’exhaustivité des 3 catégories de sportifs listés. Les prévisions pour 2021 et 2022 se basent néanmoins sur une progression régulière du nombre de sportifs de haut niveau, des collectifs nationaux ou espoirs ayant satisfait aux obligations de suivi médical complet.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs
 
 <!-- tableau id=p040-t589 pages=40 -->
-4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1238,10 +1238,10 @@ Les cibles pour 2021 et 2022 sont assises sur l’hypothèse d’un maintien de 
 
 Une des principales finalités des formations professionnelles dans le champ du sport (Brevet Professionnel de la jeunesse, de l’Éducation Populaire et du Sport (BPJEPS), Diplôme d’État de la jeunesse, de l’Éducation Populaire et du sport (DEJEPS), Diplôme d’État supérieur de la Jeunesse, de l’Éducation Populaire et du Sport (DESJEPS)…), est de conduire à une insertion professionnelle réussie. L’évaluation doit donc reposer sur une observation des débuts de carrière afin d’identifier toutes les situations traversées par les diplômés entre leur sortie du système éducatif et la date de l’enquête : emploi, chômage, inactivité, formation ou études (indicateur 5.1).
 
-### INDICATEUR
+### INDICATEUR 5.1 – Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p041-t398 pages=41 -->
-5.1 – Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3189,10 +3189,10 @@ L'indicateur 1.3 vise à déterminer la part de jeunes ayant réalisé dans un d
 <!-- p. 96 -->
 <!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p096-t189 pages=96 -->
-1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3244,11 +3244,11 @@ La part de la population des jeunes issus des Quartiers Politique de la Ville (Q
 
 Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 soit 13 % et   la prévision pour 2022 de 14 % identique à la prévision initiale pour 2021.
 
-### INDICATEUR
-
-1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS) (du point de vue du citoyen)
+### INDICATEUR 1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p097-t263 pages=97 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS) | % | 29 | 27,6 | 29,5 | 29 | 29,50 | 30 |
@@ -3268,10 +3268,10 @@ La crise sanitaire ayant limité les possibilités de mobilité internationale c
 
 Dans ce contexte, les cibles prévisionnelles pour 2021 ont été ramenées au niveau de l'exécution constatée pour 2019 et  les prévisions pour 2022  limitées aux niveaux initialement prévus pour 2021.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Part de jeunes réalisant leur mission d’intérêt général dans les six mois suivant leur séjour de cohésion
 
 <!-- tableau id=p097-t735 pages=97 -->
-1.3 – Part de jeunes réalisant leur mission d’intérêt général dans les six mois suivant leur séjour de cohésion (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,11 +3320,11 @@ Un nouveau volet du FDVA a été mis en place, en 2018, pour permettre le financ
 <!-- p. 99 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 99 -->
 
-### INDICATEUR
-
-2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA (du point de vue du citoyen)
+### INDICATEUR 2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p099-t175 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) | % | 25 | 25 | 25,5 | 25,5 | 26,5 | 28 |
@@ -3385,10 +3385,10 @@ Les accueils collectifs de mineurs doivent offrir des vacances ou des temps de l
 
 Le sous-indicateur 3.1.1. mesure le rapport entre le nombre de contrôles effectués et le nombre d’accueils avec hébergement, c'est-à-dire les séjours de vacances et les accueils de scoutisme tels que définis par l’article R.227-1 du code de l’action sociale et des familles.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p100-t339 pages=100 -->
-3.1 – Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4568,10 +4568,10 @@ Pour 2020 et 2021, années qui marquent le lancement des chantiers de travaux, d
 
 - le lancement des travaux (hors phase Héritage postérieure aux compétitions olympiques et paralympiques).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- tableau id=p136-t708 pages=136 -->
-1.1 – Taux d'opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4613,10 +4613,10 @@ Concernant le cluster des médias, le juge des référés avait ordonné en avri
 <!-- p. 138 -->
 <!-- entete-page: 138 Jeux olympiques et paralympiques 2024 Programme n° 350 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
 <!-- tableau id=p138-t158 pages=138 -->
-1.2 – Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

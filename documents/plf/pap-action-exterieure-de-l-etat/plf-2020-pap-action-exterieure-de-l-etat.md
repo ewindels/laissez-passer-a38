@@ -647,10 +647,10 @@ Portées par la direction de la coopération de sécurité et de défense (DCSD)
 
 - Lancement de la phase pilote d’un programme « économie bleue et sécurité maritime » dans l’océan Indien, avec dès 2020, le développement des capacités de Madagascar en matière de police des pêches et de surveillance maritime depuis la terre.
 
-### INDICATEUR
+### INDICATEUR Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p024-t649 pages=24 -->
-Accroître la sécurité de la France au travers de celle de nos partenaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,10 +676,10 @@ Ainsi déterminée, la prévision 2019 « cible » de l’indicateur de la pol
 
 Pour 2020, l’accent mis sur le nécessaire retour en sécurité intérieure et l’anticipation des crises conduit la DCSD à prévoir de renforcer ses actions dans la lutte contre les migrations irrégulières, dans la prévention de nouvelles menaces telles que la cyber-insécurité, ainsi que dans l’accompagnement de la stratégie inclusive indopacifique, de la stratégie de réinvestissement dans les Balkans et du positionnement de la France au regard du projet « routes de la soie » chinois. Les actions prioritaires qui seront conduites pour atteindre ces objectifs amènent la DCSD à actualiser l’indicateur cible à hauteur de 74% pour 2020.
 
-### INDICATEUR
+### INDICATEUR Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p025-t373 pages=25 -->
-Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,10 +777,10 @@ L’Union européenne (UE) constitue notre premier cercle d’influence et une p
 
 - Par ailleurs, le volet bilatéral doit continuer de faire l’objet d’une attention particulière, qu’il s’agisse du dialogue régulier avec les États membres de la zone couverte par la direction de l’Union européenne ou du suivi avec plusieurs d’entre eux de partenariats stratégiques renouvelés qui s’inscrivent dans une perspective européenne.
 
-### INDICATEUR
+### INDICATEUR Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p028-t527 pages=28 -->
-Optimiser l'effort français en faveur du maintien de la paix (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,10 +817,10 @@ Pour 2020, un maintien de la pression baissière sur les budgets et effectifs pe
 
 Si l’on constate une légère tendance à la baisse des effectifs du Secrétariat à New-York (-2,8%), la France est moins affectée que d’autres, dont les États-Unis, par cette baisse. Elle perd neuf emplois en 2019 mais sa part demeure stable. L’élément majeur à noter est la progression très rapide des cadres chinois à New-York. La France qui était, depuis des années, la deuxième nationalité représentée parmi les administrateurs à New York, perd ce rang en 2019, qui revient à la Chine. Ce pays voit le nombre de ses administrateurs progresser de 24 en deux ans, alors que le volume des effectifs français sur cette période reste constant.
 
-### INDICATEUR
+### INDICATEUR Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux
 
 <!-- tableau id=p029-t467 pages=29 -->
-Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -861,10 +861,10 @@ Le troisième objectif présente cinq indicateurs interministériels qui témoig
 
 Les spécificités du ministère, notamment sa forte présence à l’étranger, rendent parfois difficile la démarche de comparaison entre les ministères. Malgré cela, le MEAE confirme sa volonté de généraliser la démarche de performance en faveur de laquelle il s’est clairement engagé en développant des outils de suivi en interne.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p030-t533 pages=30 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,10 +904,10 @@ Toutefois, de nouvelles dispositions entrant en vigueur le 1er janvier 2020 vont
 
 A ce stade, il ne nous est pas encore possible d’estimer l’impact de ces mesures.
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction support
 
 <!-- tableau id=p031-t575 pages=31 -->
-Efficience de la fonction support (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,10 +954,10 @@ En 2020, le ratio d’efficience bureautique devrait progresser de façon signif
 
 Le nombre de postes bureautiques s’élève en septembre 2019 à 15 441 postes, dont 13 972 pour le réseau EOLE France/étranger et 1 469  pour les développements logiciels et stations internet. Il devrait s’établir en fin d’année 2019 à 15 356. La hausse par rapport à la prévision initiale s’explique par l’augmentation du nombre de prestataires sur les projets majeurs.Le nombre de postes devrait se stabiliser à 15 256 en 2020.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p032-t688 pages=32 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,10 +1008,10 @@ Casterneau, ainsi que diverses opérations de maintenance (portails, ascenseurs,
 
 Pour l’étranger, plus de 300 opérations sont concernées, notamment certains projets d'envergure comme la restauration des façades des bâtiments du campus diplomatique de Chanakyapuri en Inde (estimée à 8,82 M€ sur cinq ans), le regroupement de la représentation permanente auprès de l’OSCE avec l’ambassade de France en Autriche (estimée à 4,0 M€ sur deux ans) et la rénovation du consulat général à New York (estimée à 4 M€ sur trois ans). En parallèle, le ministère mobilisera les ressources supplémentaires disponibles afin de mener une opération prioritaire pluriannuelle de mise à niveau des installations électriques des postes à l’étranger qui se trouvent dans les pays les plus à risques, ainsi que dans ceux où le climat et les conditions locales sont les plus pénalisants. Enfin la campagne de diagnostics amiante que le MEAE mène dans tout son réseau diplomatique, à raison de 1 M€ par an de 2018 à 2021, sera poursuivie.
 
-### INDICATEUR
+### INDICATEUR Respect des coûts et délais des grands projets d'investissement
 
 <!-- tableau id=p034-t334 pages=34 -->
-Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1094,10 @@ Le démarrage des travaux, initialement prévu en 2020, est reporté d’un an, 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p037-t163 pages=37 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3034,10 +3034,10 @@ De façon parallèle, la promotion de la langue française et de son enseignemen
 <!-- p. 88 -->
 <!-- entete-page: 88 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p088-t177 pages=88 -->
-Présence de la culture et des idées françaises à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,10 +3078,10 @@ Twitter et Instagram), ce qui permettra d'assurer la meilleure résonance possib
 
 En 2018, le nombre d'abonnés s'élève à plus de 4,5 millions sur les réseaux Facebook, Twitter et Instagram.
 
-### INDICATEUR
+### INDICATEUR Diffusion de la langue française
 
 <!-- tableau id=p089-t217 pages=89 -->
-Diffusion de la langue française (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,10 +3145,10 @@ La croissance de 60 000 candidats supplémentaires de la prévision actualisée
 
 La relative augmentation de 20 000 candidats supplémentaires de la prévision 2020 prend en compte l’impact sur le TCF pour la demande d'admission préalable (DAP) des coûts d’inscription différenciés dans les universités pour les étrangers et de la diminution constante de candidats au DILF.
 
-### INDICATEUR
+### INDICATEUR Enseignement français et coopération éducative
 
 <!-- tableau id=p090-t549 pages=90 -->
-Enseignement français et coopération éducative (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3233,10 +3233,10 @@ Sur le volet touristique, des objectifs de 100 millions de touristes accueillis 
 
 De plus, la France connaît actuellement une dynamique positive : dans un contexte de repli des investissements directs étrangers (IDE) en Europe en 2018, la France confirme son attractivité en se positionnant au 2 ème rang des pays d’accueil en Europe, place qu’elle avait perdue en 2010, selon le baromètre annuel établi par le cabinet EY. Avec 1 027 projets annoncés en 2018, la France s’impose notamment comme 1ère destination des investissements directs étrangers pour la recherche et développement et l’industrie, relayés par des événements portés au plus haut niveau de l’État tels que le sommet Choose France de Versailles ou l'initiative Tech For Good en mai. Il s'agit aujourd'hui de poursuivre et consolider cette dynamique en évaluant dans quelle mesure le réseau international de l’État et de son opérateur Business France contribue à cet objectif.
 
-### INDICATEUR
+### INDICATEUR Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p092-t564 pages=92 -->
-Attractivité de l'enseignement supérieur et de la recherche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3339,10 +3339,10 @@ Pour les pays hors Europe, un projet avec la France peut être un moyen de s’i
 
 La mise en place d'une nouvelle plateforme électronique de dépôt de projet prévue pour 2020 devrait permettre de renforcer l'attractivité des PHC pour les chercheurs.
 
-### INDICATEUR mission
+### INDICATEUR mission Attractivité touristique de la France
 
 <!-- tableau id=p094-t721 pages=94 -->
-Attractivité touristique de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3389,10 +3389,10 @@ Dans le cadre de la révision des méthodes d’évaluation des recettes tourist
 
 Malgré une baisse de la fréquentation touristique sur le premier semestre de l’année 2019, les recettes du tourisme international ne régressent pas, permettant d’escompter atteindre la cible fixée par le Gouvernement pour 2020.
 
-### INDICATEUR
+### INDICATEUR Attractivité de la France en termes d'investissements
 
 <!-- tableau id=p095-t621 pages=95 -->
-Attractivité de la France en termes d'investissements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,10 +3422,10 @@ Le chiffre 2018 porte sur un échantillon de partenaires commerciaux représenta
 
 Le ministre de l'Europe et des affaires étrangères en lien avec le ministère de l'économie et des finances est compétent pour définir et mettre en œuvre la politique du développement international de la France, notamment au titre du commerce extérieur et du tourisme. Face aux enjeux de redressement du commerce extérieur, la réforme en cours de finalisation du dispositif de soutien à l'export permet d'ores et déjà de rendre les services de l’État en administration centrale et dans le réseau plus lisibles et plus performants (mise en place du guichet unique à l'export, réorganisation du réseau de Business France à l'étranger, etc.).
 
-### INDICATEUR
+### INDICATEUR Accompagnement des acteurs économiques
 
 <!-- tableau id=p096-t455 pages=96 -->
-Accompagnement des acteurs économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3474,10 +3474,10 @@ Ces changements comprennent notamment les modification de réglementations local
 
 Les ambitions de notre pays dans le domaine de la diplomatie culturelle et d'influence nécessitent d’adapter nos modes d’intervention aux nouveaux enjeux de la mondialisation. Pour renforcer l’efficience dans la gestion des crédits et optimiser les leviers d'action, il convient notamment de dynamiser les ressources externes, aussi bien par la capacité de développement et de diversification des ressources des établissements à autonomie financières (EAF), et notamment la mise en place d’activités de cours, l’organisation de sessions d’examens (DELF/DALF/TCF), que par la mobilisation du mécénat des partenaires dans tous les domaines de compétences du réseau, le lancement de modules de formation professionnelle, et la location des espaces. La poursuite de la modernisation du réseau des établissements culturels devrait permettre un maintien des performances.
 
-### INDICATEUR
+### INDICATEUR Autofinancement et partenariats
 
 <!-- tableau id=p097-t677 pages=97 -->
-Autofinancement et partenariats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5303,10 +5303,10 @@ La maquette de performance du programme 151 évolue par rapport au PAP 2019. Le 
 
 ### Simplifier les démarches administratives
 
-### INDICATEUR
+### INDICATEUR Dématérialisation des services consulaires
 
 <!-- tableau id=p152-t414 pages=152 -->
-Dématérialisation des services consulaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5341,10 +5341,10 @@ Le taux actuel de dématérialisation des inscriptions au registre des Français
 
 ### Renforcer la qualité et l’efficience du service consulaire
 
-### INDICATEUR
+### INDICATEUR Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p153-t226 pages=153 -->
-Nombre de documents délivrés par ETPT (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5383,10 +5383,10 @@ Concernant le sous-indicateur 1 « Administration des Français (réseau) », 
 
 En ce qui concerne les sous-indicateurs 2 « Actes d'état civil : établissement et transcription (SCEC) », 3 « Actes d'état-civil : exploitation (SCEC) » et 4 « Visas (réseau) », les cibles sont restées stables par rapport à celles de 2017. L’essentiel des gains de productivité ont été réalisés au cours des cinq dernières années, notamment pour l’exploitation d’actes grâce à l’effort d’informatisation des dispositifs de demandes et de délivrance des copies et extraits. L'amélioration des données s'explique avant tout par l’augmentation des demandes à traiter, qui a atteint 10 %, par exemple, entre le premier semestre 2017 et 2018.
 
-### INDICATEUR mission
+### INDICATEUR mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p154-t251 pages=154 -->
-Délais de traitement des documents administratifs et des demandes de titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

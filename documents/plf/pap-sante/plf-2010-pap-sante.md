@@ -881,9 +881,9 @@ L’information et l’éducation du public sur les pratiques à risques conduis
 
 #### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p046-t244 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t244 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -898,9 +898,9 @@ La déclaration obligatoire (DO) de l’infection par le VIH comporte une inform
 
 #### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
 
+<!-- tableau id=p046-t506 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t506 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -915,9 +915,9 @@ Le taux indique le nombre de femmes de 50 à 74 ans dépistées dans le cadre du
 
 #### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p046-t696 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t696 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -936,9 +936,9 @@ Il existe une incertitude sur l’évaluation des consommations non taxées d’
 
 #### INDICATEUR 2.4 : Prévalence du tabagisme quotidien chez les jeunes
 
+<!-- tableau id=p047-t234 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t234 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

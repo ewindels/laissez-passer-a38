@@ -431,10 +431,10 @@ Le premier indicateur rend compte de l’accomplissement par l’Agence de ses m
 
 Le deuxième indicateur est un indicateur de gestion mesurant la croissance des charges d’exploitation du groupe AFP, afin de s’assurer de leur correcte maîtrise.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t450 pages=22 -->
-1.1 – Développement de produits et de marchés à fort potentiel de croissance (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,10 +475,10 @@ Ces chiffres issus de l'estimé à fin juin sont susceptibles d'évoluer signifi
 
 Dans l’ensemble, ces résultats sont l’effet de l’ensemble des efforts accomplis ces dernières années pour améliorer la production et les services proposés aux clients de l’Agence.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Croissance des charges
 
 <!-- tableau id=p023-t556 pages=23 -->
-1.2 – Croissance des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,10 +514,10 @@ Le COM de l'Agence prévoit un taux de croissance moyen des charges de personnel
 
 Cet objectif est décliné à travers un indicateur qui vise, d’une part à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et, d’autre part, à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Diffusion de la presse
 
 <!-- tableau id=p024-t498 pages=24 -->
-2.1 – Diffusion de la presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,10 +561,10 @@ L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres
 <!-- p. 26 -->
 <!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p026-t172 pages=26 -->
-3.1 – Effet de levier des aides directes d'investissement à la presse (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,10 +583,10 @@ Le résultat de l’année 2020 confirme que la hausse de l’effet de levier ob
 
 Le plan de filière et le plan de relance doivent permettre de stimuler l’incitation à l’investissement pour les années suivantes. Une augmentation plus importante de l’effet de levier, par rapport à 2019, n’est cependant pas prévue en raison de la hausse des taux d’aide sur l’ensemble des projets jusqu’à la fin de l’année 2022, dans le cadre d’un soutien exceptionnel. En effet, l’augmentation des taux d’aide induit mécaniquement une diminution de l’effet de levier. Les prévisions et cibles présentées pour l’effet de levier de 2022 et 2023, établies à 3,6, se rapprochent ainsi de la moyenne observée entre 2015 et 2018 (3,5).
 
-### INDICATEUR
+### INDICATEUR 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p026-t591 pages=26 -->
-3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,10 +641,10 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 %. Les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p028-t385 pages=28 -->
-4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1595,10 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 
 - Le second évalue les conditions de l’accès en ligne au patrimoine culturel de la bibliothèque numérique Gallica de la BnF.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p057-t460 pages=57 -->
-1.1 – Fréquentation des bibliothèques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,10 +1638,10 @@ La crise sanitaire a entraîné la fermeture des bibliothèques territoriales et
 
 Du fait de la crise sanitaire et de la reprise d’activité très progressive des bibliothèques territoriales, il est fait l’hypothèse d’une fréquentation des bibliothèques municipales abaissée à 6,8M d’usagers en 2021 et 9M en 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p058-t744 pages=58 -->
-1.2 – Amélioration de l'accès au document écrit (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1682,10 +1682,10 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 <!-- p. 60 -->
 <!-- entete-page: 60 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p060-t177 pages=60 -->
-2.1 – Renouvellement de la création éditoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1707,10 +1707,10 @@ Sources des données :
 
 - Le nombre de nouveautés dans les secteurs dits de « vente lente » a nettement diminué en 2020 en raison de la crise sanitaire, les éditeurs ayant dû ajuster leur programme de parutions dans tous les segments et procéder à des reports en 2021 voire 2022 ou à des annulations. Il est attendu que le nombre de nouveautés à rotation lente tende progressivement vers son niveau d’avant crise. Les difficultés de trésorerie des éditeurs publiant ces ouvrages devraient toutefois les conduire à une certaine prudence dans leur rythme de publication par rapport aux livres plus accessibles au grand public, ce qui expliquerait que le retour à une situation ordinaire ne soit pas atteint dès 2022.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p060-t721 pages=60 -->
-2.2 – Part de marché des librairies indépendantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

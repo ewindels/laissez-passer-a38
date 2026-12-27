@@ -328,10 +328,7 @@ En application des codes de la défense et de la sécurité intérieure, les pr�
 
 - l’autre mesurant le taux d’activation des centres opérationnels départementaux des préfectures. Cet indicateur mesure le taux de préfectures ayant activé leur centre opérationnel départemental au moins 12 jours dans l’année, soit un jour par mois en moyenne. La loi de modernisation de la sécurité civile du 13 août 2004, complétée par le décret 2005-1157 du 13 septembre 2005 relatif au plan ORSEC, a institué une structure opérationnelle fixe dans la chaîne de commandement départementale appelée centre opérationnel départemental (COD), complétée le cas échéant par un ou plusieurs postes de commandement opérationnel de préparation aux crises de toutes natures. Ainsi, il est possible de mesurer la préparation aux crises au regard de l’effectivité des plans particuliers d’intervention qui sont établis, en vue de la protection des populations, des biens et de l’environnement, pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe. De même, l’entraînement effectif des équipes est mesuré et garanti pour tous types de crises. La visibilité et l’efficacité des acteurs de l’État au sein de la communauté des acteurs de gestion de crises, notamment les collectivités locales et les grands opérateurs de services publics, est ainsi assurée.
 
-<!-- tableau id=p017-t308 pages=17 -->
-| INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p017-t348 pages=17 -->
 (du point de vue du citoyen)
@@ -351,10 +348,7 @@ Explication des valeurs cibles : la valeur cible a été fixée au regard de la 
 
 Commentaires : L'adoption d'un PCS est formalisée par un arrêté du maire. Le taux d'élaboration dépend néanmoins très souvent de l'accompagnement proposé par les services préfectoraux qui sensibilisent les maires à l'adoption du PCS, apportent un appui méthodologique et veillent à la cohérence du plan avec le dispositif ORSEC départemental.
 
-<!-- tableau id=p017-t563 pages=17 -->
-| INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p017-t604 pages=17 -->
 (du point de vue du citoyen)
@@ -383,9 +377,9 @@ Explication des valeurs cibles : la valeur cible 2013 fixée à 98% prend en com
 
 ### INDICATEUR 1.3 : Niveau de préparation aux crises
 
+<!-- tableau id=p018-t209 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t209 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -433,9 +427,9 @@ Explication des valeurs cibles : la valeur cible fixée à un taux de 0,45‰ do
 
 ### INDICATEUR 2.2 : Délais moyens de délivrance des titres
 
+<!-- tableau id=p019-t663 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t663 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2720,9 +2714,9 @@ Cet objectif est rattaché à l’action n°1 « État-major ». L’indicateur 
 
 ### INDICATEUR 1.1 : Délai moyen de publication des textes d’application des lois
 
+<!-- tableau id=p080-t303 pages=80 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p080-t303 pages=80 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2738,9 +2732,9 @@ Cet objectif vise à mesurer l’efficacité des moyens employés dans le cadre 
 
 ### INDICATEUR 2.1 : Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p080-t631 pages=80 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p080-t631 pages=80 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2763,9 +2757,9 @@ Commentaire : La variation observée à la baisse entre le réalisé 2011 et l�
 
 ### INDICATEUR 2.2 : Efficience informatique et bureautique
 
+<!-- tableau id=p081-t409 pages=81 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p081-t409 pages=81 -->
 indicateur transversal
 
 | Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité heure | 2010 Réalisation › 14h17 › 24h04 | 2011 Réalisation › 12h51 › 30h46 | 2012 Prévision PAP 2012 › 13h › 28h | 2012 Prévision actualisée › 13h › 26h | 2013 Prévision › 12h30 › 26h | 2015 Cible › 11h › 24h |
@@ -2785,9 +2779,9 @@ Source des données : MI / DSIC / SDES / BCPG Mode de calcul : Une extraction au
 
 ### INDICATEUR 2.3 : Efficience immobilière
 
+<!-- tableau id=p082-t264 pages=82 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p082-t264 pages=82 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2844,9 +2838,9 @@ Dans le PAP 2013, le nouveau périmètre de calcul de l’indicateur fait augmen
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p085-t449 pages=85 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p085-t449 pages=85 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

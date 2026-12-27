@@ -639,9 +639,9 @@ L’objectif n° 2 regroupe l’ensemble du périmètre d’actions des UIISC. C
 
 ### INDICATEUR 2.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
+<!-- tableau id=p027-t372 pages=27 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p027-t372 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -714,9 +714,9 @@ Mode de calcul : La valeur de l’indicateur est égale à la division de la dur
 
 ### INDICATEUR 3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
+<!-- tableau id=p028-t745 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t745 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -818,9 +818,9 @@ L’objectif n° 6 permet, avec l’indicateur « Capacité opérationnelle des 
 
 ### INDICATEUR 6.1 : Capacité opérationnelle des moyens nationaux
 
+<!-- tableau id=p031-t157 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t157 pages=31 -->
 indicateur de la mission
 
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
@@ -2065,15 +2065,11 @@ Compte tenu de l’importance du paramètre « anticipation » dans le cadre de 
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
-<!-- tableau id=p066-t297 pages=66 -->
-INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
-
-| (du point de vue du citoyen) |
-| --- |
-| indicateur de la mission |
-<!-- /tableau -->
-
 <!-- tableau id=p066-t314 pages=66 -->
+(du point de vue du citoyen)
+
+indicateur de la mission
+
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | ratio | 14,4 | 22,2 | 10 | 10 | 10 |
@@ -2174,9 +2170,9 @@ L’indicateur relatif à l’ENSOSP a été redéfini, pour faire suite à un a
 
 ### INDICATEUR 2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p068-t157 pages=68 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p068-t157 pages=68 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

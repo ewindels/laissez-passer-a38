@@ -848,18 +848,12 @@ Source des données : World Drink Trend, WARC Ltd, 2004.
 <!-- tableau id=p024-t466 pages=24 -->
 Indicateur n° 2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Non disponible | 27 | 29,6 | 28 | 27 | 24,3 |
-| % | Non disponible | 23,5 | 26,6 | 24 | 23 | 20 |
-| % | Non disponible | 31 | 39 | 34 | 32 | 25,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Population générale | % | Non disponible | 27 | 29,6 | 28 | 27 | 24,3 |
+| Femmes | % | Non disponible | 23,5 | 26,6 | 24 | 23 | 20 |
+| Jeunes 15/25 ans | % | Non disponible | 31 | 39 | 34 | 32 | 25,5 |
 <!-- /tableau -->
-
-Population générale
-
-Femmes
-
-Jeunes 15/25 ans
 
 ###### Précisions méthodologiques :
 

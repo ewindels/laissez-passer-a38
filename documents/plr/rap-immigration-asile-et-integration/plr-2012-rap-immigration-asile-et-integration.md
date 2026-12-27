@@ -418,9 +418,9 @@ Avec une hausse de 7,2 % en 2012 (soit 61 468 demandes), la demande d'asile a co
 
 ### INDICATEUR 2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p019-t432 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t432 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2222,9 +2222,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
 
+<!-- tableau id=p067-t282 pages=67 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p067-t282 pages=67 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

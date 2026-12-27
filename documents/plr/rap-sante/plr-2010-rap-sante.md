@@ -901,9 +901,9 @@ La participation des usagers s’exerce à différents niveaux (national, régio
 
 #### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p037-t496 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t496 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -925,9 +925,9 @@ Source des données : Institut de veille sanitaire (InVS).
 
 #### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
 
+<!-- tableau id=p038-t157 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t157 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -944,9 +944,9 @@ Source des données : Institut de veille sanitaire (InVS)
 
 #### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p038-t500 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t500 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -965,9 +965,9 @@ Les volumes d’alcool sont calculés à partir des recettes fiscales sur les bo
 
 #### INDICATEUR 2.4 : Prévalence du tabagisme quotidien chez les jeunes
 
+<!-- tableau id=p039-t157 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t157 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -5173,10 +5173,7 @@ Commentaires techniques
 
 Le délai d’instruction correspond au délai qui s’écoule entre la date de réception du dossier complet par l’organisme instructeur et la date de délivrance d’une attestation de droits. Cette information est recueillie mensuellement par le système d’information de la CNAMTS auprès de la totalité des CPAM et CGSS, organismes gestionnaires de l’aide médicale de l’État. La CNAMTS a mis en place, dans le cadre de ses travaux d’harmonisation de la gestion de l’AME, un dispositif de reporting qui est effectif depuis le second semestre 2007. A ce titre, des informations chiffrées relatives à l’activité de ce processus sont collectées trimestriellement auprès des CPAM et CGSS par le département « contrôle de gestion réseaux ». La CNAMTS pondère le délai moyen par le volume d’attestations de droits délivrées par chaque organisme gestionnaire de l’aide médicale de l’État et les résultats des CPAM et CGSS sont agrégés par la CNAMTS. L’indicateur, après l’évolution à la baisse de 2008 à 2009, passant de 27 à 24 jours a de nouveau légèrement progressé en 2010, avec un délai de 25 jours. Si les contraintes en matière de contrôle, en particulier celui des ressources (cf. indicateur 2.2), qui avaient expliqué l’allongement du délai entre 2007 et 2008 sont intégrées par les caisses, la mise en place progressive du titre d’admission sécurisé avec remise en mains propres au titulaire explique vraisemblablement cette évolution.
 
-<!-- tableau id=p161-t250 pages=161 -->
-| INDICATEUR 2.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
 <!-- tableau id=p161-t286 pages=161 -->
 (du point de vue du contribuable)

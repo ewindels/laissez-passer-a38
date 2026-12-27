@@ -877,17 +877,13 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 : Amélioration des procédures de protection |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Amélioration des procédures de protection
 
 <!-- tableau id=p032-t262 pages=32 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité de traitement des demandes de protection d’édifices | % | 20,81 | 25 | 26 | 35 | 22,41 | 40 |
@@ -3235,17 +3231,13 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p106-t127 pages=106 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Inciter à l’innovation et à la diversité de la création |
-| INDICATEUR 1.1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État.
 
 <!-- tableau id=p106-t274 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État. | % | 44,80 | 42,80 | > 45 | > 45 | 45,10 | > 45 |
@@ -3253,10 +3245,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Précisions méthodologiques : Source des données : suivi annuel des bénéficiaires de commandes, d’acquisitions et d’aides (DMDTS, DAP, CNAP, DLL et CNL). N1 / N2 en % où : N1 = Nombre de commandes musicales, de commandes aux auteurs, d’aides à la création dramatique, d’aides aux écritures chorégraphiques, de commandes et d’acquisitions d’œuvres d’art en arts plastiques et d’aides aux auteurs attribuées à des artistes pour la première fois et retenues en commissions au 31 décembre de l’année civile considérée ; N2 = Nombre total de commandes musicales, de commandes aux auteurs, d’aides à la création dramatique, d’aides aux écritures chorégraphiques, de commandes et d’acquisitions d’œuvres d’art en arts plastiques et d’aides aux auteurs retenues en commission au 31 décembre de l’année civile considérée.
 
-<!-- tableau id=p106-t468 pages=106 -->
-| INDICATEUR 1.2 : Taux d’entrée et taux de sortie des compagnies et des ensembles dans les dispositifs d’aide. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Taux d’entrée et taux de sortie des compagnies et des ensembles dans les dispositifs d’aide.
 
 <!-- tableau id=p106-t510 pages=106 -->
 (du point de vue du citoyen)
@@ -5378,17 +5367,13 @@ ACTION n° 07 : Fonctions de soutien du ministère
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p172-t127 pages=172 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur |
-| INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme.
 
 <!-- tableau id=p172-t286 pages=172 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecoles d’architecture | % | 73,3 | 73,5 | 73,8 | 75 | en cours | >75 |
@@ -5411,10 +5396,7 @@ L’objectif est l’amélioration de l’adéquation entre formation et emploi 
 <!-- p. 174 -->
 <!-- entete-page: 174 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
-<!-- tableau id=p174-t351 pages=174 -->
-| INDICATEUR 2.1 : Part des enfants et des jeunes d’âge scolaire ayant bénéficié d’une action éducative d’une structure subventionnée par le ministère de la Culture et de la Communication |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 2.1 : Part des enfants et des jeunes d’âge scolaire ayant bénéficié d’une action éducative d’une structure subventionnée par le ministère de la Culture et de la Communication
 
 <!-- tableau id=p174-t394 pages=174 -->
 (du point de vue du citoyen)
@@ -5468,10 +5450,7 @@ Le choix de cet objectif est issu de la volonté de veiller à maintenir l'égal
 
 L’augmentation des résultats de l’indicateur est due, outre l’augmentation du nombre de sites et d’établissements labellisés, à l’accroissement de leur fréquentation (les sites labellisés du CMN ont en 2007 vu leur fréquentation augmenter significativement en 2007 par exemple, augmentation de la fréquentation de l'Arc de Triomphe de 14%,  du Panthéon de 12%, des remparts d’Aigues Mortes de 9%). Il doit cependant être noté que la labellisation n’est pas le seul témoin de l’accessibilité des lieux culturels. Actuellement, aucun des EP sous tutelle de la DMDTS n'a demandé ce label. Mais cinq établissements sur quatorze sont de fait accessibles aux personnes handicapées motrices (moyennant dans certains cas une aide humaine ou des parcours spécifiques dans les lieux) et six offrent des régies spécialisées pour les personnes handicapées sensorielles. Pour veiller à ce que les établissements puissent atteindre l’objectif de mise en conformité avec la loi, la DMDTS s’assurera que les établissements sous sa tutelle réalisent un état des lieux de leur accessibilité,  prévoient le calendrier des aménagements nécessaires et leur financement et demandent le label Tourisme/Handicap. De même, pour les sites du CMN, la labellisation n'est significative que d'une partie des activités visant à rendre accessibles les monuments. Cet indicateur ne tient pas compte des efforts fournis en matière d'adaptation de la visite, de création d'outils spécifiques. 43 monuments du CMN proposent une offre adaptée aux publics handicapés : 25 monuments adaptés aux personnes mal ou non voyantes ; 16 monuments adaptés aux personnes en fauteuil ;  43 monuments adaptés aux personnes sourdes ; 34 monuments adaptés aux personnes déficientes intellectuelles. Deux nouveaux types de publics sont dorénavant pris en compte par certains des monuments : personnes malentendantes = à Saint-Denis : mise en place de bandes magnétiques et en 2008 une dizaine de monuments se lanceront dans la lecture labiale ; personnes à grande fatigabilité = 8 monuments : remplacement du parcours de visite par des outils multimédia. Le ministère de la Culture et de la Communication oriente résolument son action en direction des territoires prioritaires, notamment via ses actions d’éducation artistique et culturelle. En effet, l’éducation artistique et culturelle est reconnue en tant que facteur de cohésion sociale et d’affirmation de la diversité culturelle. A ce titre, il est essentiel que des efforts soient poursuivis dans un esprit d’égalité des chances comme de dialogue entre les cultures. En ce qui concerne les efforts vers les zones prioritaires en matière d’éducation artistique et culturelle, les chiffres remontés par les DRAC soulignent les efforts faits dans ce domaine. Il apparaît en effet, que les actions sont proportionnellement plus importantes en direction des zones prioritaires que vers les territoires dans leur ensemble et dépassent donc légèrement la prévision faite au PLF 2008. Ce constat doit être nuancé par le fait qu’à ce stade, la totalité des DRAC n’a pas été en mesure de renseigner l’indicateur, 5 d’entre elles ont encore à collecter des informations. Le renseignement par les DRAC restantes pourrait donc faire varier le résultat. Cependant, au vu des chiffres obtenus, la cible reste d’actualité, car il ne s’agit pas non plus de défavoriser les zones non prioritaires. Le ministère poursuit son effort et reste vigilant, dans l’ensemble des régions à ce que des actions spécifiques soient menées en directions des territoires qui en ont le plus besoin. OBJECTIF n° 4 : Promouvoir les échanges au sein de l’espace culturel européen dans un contexte de diversité culturelle
 
-<!-- tableau id=p177-t615 pages=177 -->
-| INDICATEUR 4.1 : Part d’étudiants européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Part d’étudiants européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère.
 
 <!-- tableau id=p177-t657 pages=177 -->
 (du point de vue du citoyen)

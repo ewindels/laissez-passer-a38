@@ -809,10 +809,7 @@ En l’absence de vaccin ou de méthode chimique efficace et disponible, l’uti
 
 Précisions méthodologiques : *La proposition de cible 2009 repose sur la comparaison des performances des campagnes VIH/INPES avec la moyenne des scores de performance des campagnes conduites sous l’égide du Service d’information du Gouvernement (SIG). Les données sont recueillies lors des enquêtes téléphoniques pour tester les campagnes de prévention de l’INPES qui permettent d’étalonner l’indicateur sur la base des taux de reconnaissance des campagnes, norme habituellement retenue en matière de communication. Source des données : INPES
 
-<!-- tableau id=p036-t624 pages=36 -->
-| INDICATEUR 4.2 : Nombre de contaminations récentes parmi les nouveaux diagnostics d’infection par le VIH (< 6 mois) |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 4.2 : Nombre de contaminations récentes parmi les nouveaux diagnostics d’infection par le VIH (< 6 mois)
 
 <!-- tableau id=p036-t667 pages=36 -->
 (du point de vue du citoyen)

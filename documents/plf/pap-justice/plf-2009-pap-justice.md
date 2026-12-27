@@ -767,10 +767,7 @@ Précisions méthodologiques : Le nombre de requêtes en rectification d’erreu
 
 Précisions méthodologiques : Les données sont traitées par le greffe de la Cour de Cassation et traitées statistiquement par le service informatique de la Cour de cassation. Nouveau mode de calcul : Il s’agit du nombre d’affaires faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et non plus rapporté aux seuls pourvois portés devant la Cour de cassation. A cet égard, cette modification de la méthode de calcul a pour conséquence un élargissement de l’assiette du calcul. Par ailleurs, ce même mode de calcul entraîne également une restriction dans la mesure où ne sont pas comptabilisées, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Le nouveau mode de calcul a été appliqué rétroactivement aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur.
 
-<!-- tableau id=p033-t528 pages=33 -->
-| INDICATEUR 1.7 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.7 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p033-t570 pages=33 -->
 (du point de vue du contribuable)
@@ -834,10 +831,7 @@ Précisions méthodologiques : Il s’agit, pour les crimes, du délai moyen com
 
 Précisions méthodologiques : Ce taux trimestriel est calculé par la Sous-direction de la statistique et des études (Service support et moyens du ministère) en divisant le nombre de décisions pénales rejetées par l’ensemble des décisions pénales traitées au CJN (enregistrées + rejetées) durant la période. Source des données : Casier judiciaire national. Exploitation des données statistiques par la Sous-direction de la statistique et des études.
 
-<!-- tableau id=p035-t288 pages=35 -->
-| INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
 
 <!-- tableau id=p035-t331 pages=35 -->
 (du point de vue de l’usager)
@@ -6389,17 +6383,15 @@ Cette action regroupe les crédits en faveur de l’action sociale ministériell
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p219-t127 pages=219 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société |
-| L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal. INDICATEUR 1.1 : Taux de publication des décrets d’application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif de performance s’applique pour les textes d’initiative Chancellerie relatifs aux droits public, civil, social, commercial et pénal.
+
+##### INDICATEUR 1.1 : Taux de publication des décrets d’application des lois
 
 <!-- tableau id=p219-t312 pages=219 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur brut : au civil, dans le délai de six mois | % | 45 | 22 | 65 |  | 70 | 100 |

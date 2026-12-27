@@ -488,17 +488,15 @@ Cette action retrace l’activité des services administratifs placés auprès d
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire les délais de jugement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire les délais de jugement |
-| La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock. INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+La maîtrise des délais de jugement constitue la préoccupation majeure de la juridiction administrative. La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock.
+
+### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 <!-- tableau id=p023-t313 pages=23 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Au Conseil d’Etat. | année | 1 an et 5 jours | 9 mois et 19 jours | 1 an | 11 mois | 1 an | 1 an |
@@ -2200,10 +2198,7 @@ Contribuer à la performance de la gestion publique se traduit par le contrôle 
 
 S’agissant du contrôle de la qualité de la gestion, il recouvre des contrôles de régularité, mais inclut aussi principalement une appréciation de la performance, en termes d’efficience et d’efficacité. Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publique passe aussi par des travaux communs des juridictions financières à la mesure des résultats de grandes politiques publiques qui sont de plus en plus interministérielles et partenariales (Etat-Collectivités territoriales).
 
-<!-- tableau id=p078-t199 pages=78 -->
-| INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières
 
 <!-- tableau id=p078-t241 pages=78 -->
 (du point de vue du citoyen)

@@ -598,10 +598,10 @@ Le programme « Ambition bio 2022 » mis en œuvre depuis 2018 donne un nouvel
 
 Cet enjeu est évalué par l'indicateur « Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée ».
 
-#### INDICATEUR mission
+#### INDICATEUR mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles
 
 <!-- tableau id=p023-t573 pages=23 -->
-Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +661,10 @@ Quant à la cible 2020, elle est maintenue à son niveau le plus élevé de la p
 | EBE | Milliards d'euros | 28 | 30,2 | 28,74 | 31,20 | 33,56 | 31,20 |
 <!-- /tableau -->
 
-#### INDICATEUR mission
+#### INDICATEUR mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.)
 
 <!-- tableau id=p024-t764 pages=24-25 -->
-Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +709,10 @@ De manière générale, la dynamique d’évolution des surfaces cultivées en a
 <!-- p. 26 -->
 <!-- entete-page: 26 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-#### INDICATEUR
+#### INDICATEUR Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole
 
 <!-- tableau id=p026-t175 pages=26 -->
-Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +743,10 @@ Au niveau financier, le MAA a affecté en 2018 près de 11 M€ aux actions inte
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 27 -->
 
-#### INDICATEUR
+#### INDICATEUR Récolte de bois rapportée à la production naturelle
 
 <!-- tableau id=p027-t163 pages=27 -->
-Récolte de bois rapportée à la production naturelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,10 +811,10 @@ Les cinq indicateurs suivants permettent d'évaluer cet objectif :
 
 - le "taux de bois façonnés en forêt domaniale".
 
-#### INDICATEUR
+#### INDICATEUR Poids de l'installation aidée
 
 <!-- tableau id=p028-t543 pages=28 -->
-Poids de l'installation aidée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,10 +881,10 @@ La généralisation de ces réformes dans toutes les régions en 2018 ainsi que 
 
 Les deux sous-indicateurs relatifs au « taux de maintien des exploitations aidées à 5 ans » sont désormais remplacés par un nouvel indicateur intitulé « écart entre le « taux de maintien des installations aidées » et le « taux de maintien des exploitations non aidées » afin de mesurer l'impact des politiques publiques sur la survie à 5 ans des installations aidées par rapport aux installations non aidées.
 
-#### INDICATEUR
+#### INDICATEUR Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p029-t689 pages=29 -->
-Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,10 +916,10 @@ La cible 2020 est réévaluée à 34% contre 31,5% précédemment, du fait des r
 
 De manière générale, les résultats prévisionnels de l'indicateur sont établis dans l’hypothèse d’une érosion plus faible du nombre de bénéficiaires ICHN par rapport au nombre de bénéficiaires PAC, en cohérence avec les orientations des politiques publiques.
 
-#### INDICATEUR
+#### INDICATEUR Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p030-t631 pages=30 -->
-Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,10 +949,10 @@ Depuis 2018, le PCAE est pleinement intégré dans le grand plan d'investissemen
 
 L'atteinte de la cible repose sur des leviers d'action multiples, relatifs aux modalités de mise en œuvre des aides à l'investissement à différents niveaux (national/régional) : orientations nationales (MAA), modalités de mise en œuvre régionales (Régions/DRAAF/autres financeurs), communication sur les dispositifs (tous niveaux), convergence des dispositifs d'aide dans le cadre des PDRR (tous niveaux), enveloppes financières (État, Régions, autres financeurs) et clés de répartition utilisées.
 
-#### INDICATEUR
+#### INDICATEUR Part des surfaces forestières gérées de façon durable
 
 <!-- tableau id=p031-t427 pages=31 -->
-Part des surfaces forestières gérées de façon durable (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -995,10 +995,10 @@ Cet indicateur s'établit à 3,37 Mha en 2018 contre 3,31 Mha en 2017 soit plus 
 
 Les leviers d'action contribuant à la réussite des objectifs visés portent notamment sur les outils de communication, d’information et de formation à l’attention des propriétaires forestiers sur l’intérêt des DGD (plaquettes nationales, vidéos en ligne, formations dédiées), et le déroulement du plan d’actions national et des plans d’actions régionaux relevant du COP, notamment : la mise en place de la télédéclaration avec effet levier attendu à l’horizon 2020 et  la mise en place d’une procédure nationale de réalisation des visites.
 
-#### INDICATEUR
+#### INDICATEUR Taux de bois façonnés en forêt domaniale
 
 <!-- tableau id=p032-t487 pages=32 -->
-Taux de bois façonnés en forêt domaniale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +1044,10 @@ L’atteinte de cet objectif repose notamment sur la réingénierie et la simpli
 
 Cet objectif est évalué par l’indicateur coût de gestion des aides PAC, ainsi qu'un nouvel indicateur issu du PTM à partir de 2020 : « Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus »
 
-#### INDICATEUR
+#### INDICATEUR Coût de gestion des aides PAC
 
 <!-- tableau id=p033-t504 pages=33 -->
-Coût de gestion des aides PAC (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1072,10 @@ Cet objectif est évalué par l'indicateur « coût de gestion des aides PAC �
 
 En raison des difficultés rencontrées dans le calcul de cet indicateur liées en particulier à la suppression de la comptabilité d’analyse des coûts, un groupe de travail a été mis en place dans l’objectif de revoir les modalités de calcul. Des données fiabilisées devraient pouvoir être présentées dans le RAP 2019.
 
-#### INDICATEUR
+#### INDICATEUR Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- tableau id=p034-t334 pages=34 -->
-Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,10 +1115,10 @@ Dans le cadre de ce calendrier de paiement normal, une fraction limitée des dos
 
 Le contrôle des pêches maritimes par les États membres est un enjeu majeur de la Politique Commune des Pêches (PCP). Son pilotage consiste d’une part à cibler les contrôles et d’autre part à mobiliser des moyens logistiques portés par d’autres programmes (moyens humains et nautiques de la Direction des Affaires Maritimes, des douanes, de la Marine) de façon à répondre aux objectifs définis au niveau européen.
 
-#### INDICATEUR
+#### INDICATEUR Ratio du nombre d'inspections en mer pilotées par le Centre National de Surveillance des Pêches (CNSP) au regard des inspections déclarées dans la base SATI
 
 <!-- tableau id=p035-t390 pages=35 -->
-Ratio du nombre d'inspections en mer pilotées par le Centre National de Surveillance des Pêches (CNSP) au regard des inspections déclarées dans la base SATI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1139,10 @@ Ce nouvel indicateur est dépendant de la bonne alimentation de la base SATI par
 
 Le principal levier d’action est la tenue régulière de réunion du comité national de pilotage du contrôle des pêches (CNPCP).
 
-#### INDICATEUR
+#### INDICATEUR Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p035-t711 pages=35 -->
-Contrôles menés dans le cadre de la politique commune des pêches (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1167,10 +1167,10 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 
 Maintenir une réalisation à 100% est un enjeu majeur dans le cadre de la PCP, et nécessite la mobilisation de l'ensemble des acteurs interministériels (Direction Affaires Maritimes, Marine nationale, gendarmerie maritime) dans un contexte de tension croissante de la ressource budgétaire.
 
-#### INDICATEUR
+#### INDICATEUR Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- tableau id=p036-t491 pages=36 -->
-Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3406,10 +3406,10 @@ Les États généraux de l’alimentation (EGA), qui se sont tenus au second sem
 
 Cet objectif est repris dans le nouveau Programme national pour l'alimentation (PNA) défini pour la période 2019-2023 (PNA 3). Les actions de soutien technique et financier au développement de PAT, ainsi que les actions de promotion des PAT, seront renforcées.
 
-#### INDICATEUR mission
+#### INDICATEUR mission Maîtrise de l'utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p099-t558 pages=99 -->
-Maîtrise de l'utilisation des pesticides et des antibiotiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3488,10 +3488,10 @@ Les actions mises en place, pour beaucoup d'entre elles préconisées par l'ANSE
 
 L'objectif de réduction de 50% d'ici 2021 fixé dans le plan Ecoantio est conservé (cible de 5,3) en 2021. C'est pourquoi la prévision pour 2019 est actualisée à 5,4 et celle pour 2020 à 5,3.
 
-#### INDICATEUR
+#### INDICATEUR Promotion de l'ancrage territorial de l'alimentation
 
 <!-- tableau id=p101-t609 pages=101 -->
-Promotion de l'ancrage territorial de l'alimentation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,10 +3542,10 @@ Enfin, les deux crises sanitaires de grande ampleur d'influenza aviaire hautemen
 <!-- p. 103 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 103 -->
 
-#### INDICATEUR
+#### INDICATEUR Suivi de l'activité de l'ANSES
 
 <!-- tableau id=p103-t177 pages=103 -->
-Suivi de l'activité de l'ANSES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3594,10 +3594,10 @@ Le traitement des saisines urgentes dans les délais est une priorité de l'ANSE
 
 Compte tenu de ces éléments, les cibles de 95 % en 2019 et 2020 sont maintenues.
 
-#### INDICATEUR
+#### INDICATEUR Suivi des non-conformités constatées lors des inspections
 
 <!-- tableau id=p104-t231 pages=104 -->
-Suivi des non-conformités constatées lors des inspections (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3658,10 +3658,10 @@ Le deuxième indicateur mesure le délai moyen entre la date de réalisation de
 
 Enfin, un troisième indicateur porte sur le « taux de prélèvements disposant des données nécessaires à leur exploitation en cas de résultat non conforme ». Il vise à rendre compte de l'évolution de la qualité des données associées aux prélèvements réalisés par les services placés sous l'autorité de la DGAL dans le cadre de ses plans de contrôle et de surveillance. Il mesure plus précisément la complétude et la cohérence des données collectées, notamment celles qui permettent d'identifier l'échantillon, de retrouver son origine ou sa provenance (traçabilité ascendante) et d'exploiter le résultat. Il porte sur les données à renseigner à la fois lors du prélèvement et lors de l'analyse.
 
-#### INDICATEUR
+#### INDICATEUR Préparation à la gestion de risques sanitaires
 
 <!-- tableau id=p105-t747 pages=105 -->
-Préparation à la gestion de risques sanitaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3697,10 +3697,10 @@ La dynamique de travail avec les directions départementales en charge de la pro
 
 Ces travaux devraient favoriser la participation des services déconcentrés aux exercices préfectoraux. Ainsi, la prévision 2020 est maintenue à 65 % de départements devant réaliser un exercice interministériel épizootie pour atteindre les 100 % en 2021.
 
-#### INDICATEUR
+#### INDICATEUR Efficacité des services de contrôle sanitaire
 
 <!-- tableau id=p106-t542 pages=106 -->
-Efficacité des services de contrôle sanitaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5357,10 +5357,10 @@ Le ministère poursuit activement sa démarche de dématérialisation des procé
 
 L’effort de dématérialisation concerne également les données statistiques. L’objectif de dématérialisation complète des enquêtes à destination des entreprises agroalimentaires a été atteint. Il est désormais étendu aux exploitations agricoles et forestières et reprend également les enquêtes statistiques régulières du secteur aquacole. Cet effort sera notamment concentré sur la préparation du recensement agricole 2020 dont l’objectif est de dématérialiser et de pré-saisir le « cœur » du questionnaire qui concernera 85 % des exploitations.
 
-#### INDICATEUR
+#### INDICATEUR Taux d'utilisation des téléprocédures
 
 <!-- tableau id=p148-t556 pages=148 -->
-Taux d'utilisation des téléprocédures (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5418,10 +5418,10 @@ Pour rappel, les aides de la politique agricole commune s'inscrivent dans une pr
 <!-- p. 150 -->
 <!-- entete-page: 150 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-#### INDICATEUR
+#### INDICATEUR Taux de dématérialisation des enquêtes statistiques régulières
 
 <!-- tableau id=p150-t158 pages=150 -->
-Taux de dématérialisation des enquêtes statistiques régulières (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5458,10 +5458,10 @@ Par ailleurs, s’agissant des personnels gérants, les efforts importants sont 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 151 -->
 
-#### INDICATEUR
+#### INDICATEUR Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p151-t172 pages=151 -->
-Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5483,10 +5483,10 @@ Le ministère poursuit, en administration centrale, ses efforts de sécurisation
 
 Le ministère veillera également à maintenir une gestion de proximité adaptée à un accompagnement de qualité des agents.
 
-#### INDICATEUR
+#### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p151-t587 pages=151 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5522,10 +5522,10 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 
 - suivre les orientations de la Direction de l’immobilier de l'Etat (DIE), du service des achats de l’État (SAE) et de la direction interministérielle du numérique et des systèmes d’information et de communication (DISIC).
 
-#### INDICATEUR
+#### INDICATEUR Efficience de la fonction immobilière
 
 <!-- tableau id=p152-t431 pages=152 -->
-Efficience de la fonction immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5587,10 +5587,10 @@ Les travaux du bâtiment D ont démarré au premier trimestre 2019 pour une dur�
 
 L'opération de rénovation du bâtiment E est en phase étude. Il a été décidé la création de 995 m² supplémentaires par la réalisation de deux surélévations (R+5 et R+1). L'enveloppe des travaux a, de ce fait, été augmentée de 1,5  M€ et atteint ainsi 17 M€. Cette évolution explique l'augmentation sensible du taux d’écart budgétaire agrégé en 2019 et 2020.
 
-#### INDICATEUR
+#### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p153-t544 pages=153 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5637,10 +5637,10 @@ On observe que le taux de performance a fortement évolué à la baisse entre 20
 
 Le ministère ne calculant pas les économies achats pour l’ensemble de ses marchés, il avait été choisi en 2018 de ne prendre en compte que « les dépenses prévues pour l’ensemble des marchés ayant fait l’objet d’un calcul d’économies d’achat ». Il paraît toutefois plus juste de prendre en compte « l’ensemble des dépenses prévisionnelles envisagées sur année » pour calculer le taux de performance. L’assiette achat étant plus large mais les gains similaires, le taux de performance se trouve donc automatiquement réduit. Ainsi, la cible 2020 a été revue à la baisse.
 
-#### INDICATEUR
+#### INDICATEUR Efficience de la fonction informatique
 
 <!-- tableau id=p154-t482 pages=154 -->
-Efficience de la fonction informatique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

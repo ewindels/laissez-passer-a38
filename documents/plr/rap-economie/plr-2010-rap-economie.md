@@ -1489,9 +1489,9 @@ Stratification des entreprises aidées selon trois critères : âge, effectif et
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p050-t636 pages=50 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p050-t636 pages=50 -->
 indicateur de la mission
 
 | Unité points | 2008 Réalisation › 7,8 (génération 2003) nouvelle méthodologie | 2009 Réalisation › 9,0 (génération 2004) | 2010 Prévision PAP 2010 › >20* | 2010 Prévision mi 2010 › >10 (génération 2005) nouvelle méthodologie | 2010 Réalisation › 14,0 (génération 2005) |
@@ -6180,9 +6180,9 @@ L’indicateur cherche à rendre compte des objectifs de qualité et de rapidit�
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p170-t224 pages=170 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p170-t224 pages=170 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

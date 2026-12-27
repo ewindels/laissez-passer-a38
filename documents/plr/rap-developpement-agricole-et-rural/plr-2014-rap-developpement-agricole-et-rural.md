@@ -254,17 +254,13 @@ A cet objectif est associé l’indicateur unique intitulé « Part d’ETP cons
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p018-t127 pages=18 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Orienter les structures chargées du conseil aux agriculteurs vers le développement durable
 
-|  |
-| --- |
-| OBJECTIF N° 1 Orienter les structures chargées du conseil aux agriculteurs vers le développement durable |
-| INDICATEUR 1.1 Part d'ETP consacrée aux actions prioritaires du PNDAR contribuant directement à l'agro-écologie, par les organismes bénéficiaires du programme 775 |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part d'ETP consacrée aux actions prioritaires du PNDAR contribuant directement à l'agro-écologie, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p018-t320 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part d'ETP consacrée aux actions prioritaires du PNDAR contribuant directement à l'agro-écologie, par les organismes bénéficiaires du programme 775 | % | NC | NC | NC | 66.4 | NC | >50 |
@@ -740,17 +736,13 @@ En 2014, cinq appels à projets ont été financés par le programme 776 : « in
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p034-t127 pages=34 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l’évolution qualitative des appels à projets et des programmes pluriannuels
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l’évolution qualitative des appels à projets et des programmes pluriannuels |
-| INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- tableau id=p034-t308 pages=34 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programmes pluriannuels : part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l'agriculture | % | 76,1 | 78,2 | 75,5 | 80,0 | 89,9 | 75,5 |

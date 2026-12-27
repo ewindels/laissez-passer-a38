@@ -579,10 +579,10 @@ Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans
 
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que «  chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par la Secrétaire générale du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'application des lois
 
 <!-- tableau id=p021-t334 pages=21 -->
-1.1 – Taux d'application des lois (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,10 +659,10 @@ Les mesures présentant un caractère « éventuel » (notamment lorsque le text
 
 Une cible ne peut être fixée pour le taux d’application des lois de plus de six mois promulguées depuis le début de la législature car, comme indiqué dans la présentation du taux d’application des lois, le secrétariat général du Gouvernement ne peut fournir qu’un indicateur a posteriori. Chaque ministère reste seul compétent pour évaluer la charge de la conception et de l’organisation interservices pour l’élaboration d’un texte.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Taux de déficit de transposition des directives européennes
 
 <!-- tableau id=p022-t589 pages=22 -->
-1.2 – Taux de déficit de transposition des directives européennes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +774,10 @@ Cet objectif exige une coordination interministérielle confiée à la mission i
 
 Le sondage grand public réalisé sur la période du précédent plan gouvernemental 2013-2017 a évolué afin d’être mis en cohérence avec les priorités du nouveau plan national de mobilisation contre les addictions 2018-2022, en particulier la première d’entre elles : « Eclairer pour responsabiliser ». En effet, les différentes études menées auprès de la population française mettent en évidence une méconnaissance partielle de la réalité des risques liés à la consommation des produits psychoactifs. C’est pourquoi le plan vise particulièrement l’adoption d’un discours public, clair et partagé, sur les risques et les dommages liés aux consommations, notamment d’alcool et de cannabis. Ce discours, fondé sur les dernières données scientifiques nationales et internationales, doit être largement relayé pour que les connaissances des Français évoluent et que les niveaux de consommation diminuent.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p024-t613 pages=24 -->
-2.1 – Niveau d'information sur l'action du gouvernement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,10 +843,10 @@ Pour ces raisons, la prévision 2022 est réévaluée à 300 millions de visites
 <!-- p. 26 -->
 <!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p026-t158 pages=26 -->
-2.2 – Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,10 +890,10 @@ Le plan national de mobilisation contre les addictions 2018-2022 prévoit une d�
 
 L'indicateur retenu au titre de cet objectif stratégique permet de mesurer la performance du pilotage de la MILDECA au niveau territorial et la capacité de mobilisation des partenaires locaux.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p027-t248 pages=27 -->
-3.1 – Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -935,10 +935,10 @@ France Stratégie est un organisme de réflexion, d’expertise et de concertati
 
 France Stratégie apporte également son appui (gestion des ressources humaines, affaires financières, certaines activités de communication) à un réseau de sept organismes : le Conseil d’analyse   économique (CAE), le Conseil d’orientation des retraites (COR), le Centre d’études prospectives et d’informations internationales (CEPII), et  trois Hauts  conseils  qui  lui  ont  été  rattachés en 2014 : le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS), et le Haut Conseil de la famille, de l'enfance, et de l'âge (HCFEA). Le conseil d’orientation pour l’emploi (COE) est intégré à France Stratégie et sa présidence est assurée par le Commissaire général. France Stratégie héberge également le Haut Conseil pour le climat (HCC), créé par décret le 15 mai 2019 et chargé d’apporter un éclairage indépendant sur la politique du Gouvernement en matière de climat.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p028-t301 pages=28 -->
-4.1 – Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,10 +1018,10 @@ L’indicateur a été conçu pour correspondre au ressenti des utilisateurs du 
 
 Le ressenti réel des utilisateurs est par ailleurs souvent lié au débit disponible en plus de la qualité technique de service offerte, mais ce débit disponible reste, pour l’essentiel, à la main des ministères bénéficiaires et non de la DINUM. L’indicateur exposé reste de fait limité aux leviers sur lesquels la DINUM peut effectivement agir.
 
-### INDICATEUR mission
+### INDICATEUR mission 5.1 – Niveau de sécurité des systèmes d'information de l'État
 
 <!-- tableau id=p030-t545 pages=30 -->
-5.1 – Niveau de sécurité des systèmes d'information de l'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1094,10 @@ En 2021, l’OSIIC a dû faire face d'une part au contexte particulier de la cri
 
 Ce taux tient compte du déploiement planifié ou non de nouveaux équipements (ISIS, OSIRIS, OSIRIS Visio et HORUS) sans prendre en compte le remplacement des équipements existants.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h
 
 <!-- tableau id=p032-t583 pages=32 -->
-5.2 – Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,10 +1145,10 @@ Elle peut réaliser ou faire réaliser, de sa propre initiative ou à la demande
 
 Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr » vise à mesurer le niveau d’échange de données inter-administrations. Le sous-indicateur « Indice de satisfaction des usagers telle qu’issue de l’Observatoire de la dématérialisation de qualité » vise à évaluer les taux de satisfaction des principales démarches en ligne de l’Observatoire, ayant ajouté le bouton « Je donne mon avis ».
 
-### INDICATEUR
+### INDICATEUR 6.1 – Ouverture et diffusion des données publiques
 
 <!-- tableau id=p033-t724 pages=33 -->
-6.1 – Ouverture et diffusion des données publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1537,10 +1537,10 @@ Le CIVEN est une autorité administrative indépendante chargée d'indemniser le
 <!-- p. 42 -->
 <!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- tableau id=p042-t189 pages=42 -->
-8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3905,10 +3905,10 @@ Lorsqu’un responsable de traitement de données à caractère personnel ne res
 
 Le sous-indicateur CNIL 1.6 précise le niveau de suivi, par les responsables de traitements de données à caractère personnel, des mises en demeure qui leur sont adressées, sous le contrôle du service des sanctions de la Commission.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p102-t427 pages=102 -->
-1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4028,10 +4028,10 @@ Les actions organisationnelles et techniques conduites par le SRP pour l’accom
 <!-- p. 105 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 105 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de déclarations de responsables publics contrôlées par la HATVP
 
 <!-- tableau id=p105-t158 pages=105 -->
-1.2 – Nombre de déclarations de responsables publics contrôlées par la HATVP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4054,10 +4054,10 @@ En 2022, la Haute Autorité contrôlera le reliquat des déclarations d’élus 
 
 Aucune élection n’est à ce jour prévue en 2023. La Haute Autorité s’attachera à examiner le reliquat de déclarations déposées mais non encore contrôlées (221 déclarations de début de mandat de députés élus en 2022 et 600 déclarations de conseillers ministériels et du président de la République) et les déclarations de populations qu’elle considérera comme prioritaires dans le plan de contrôle qui sera présenté à son collège en 2022. La cible (3 200) correspond à la fourchette haute de l’objectif de contrôle des déclarations des responsables publics que la Haute autorité s’est fixée en 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai moyen d'instruction des dossiers
 
 <!-- tableau id=p105-t677 pages=105-106 -->
-1.3 – Délai moyen d'instruction des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4210,10 +4210,10 @@ Pour les années 2022 et 2023 il poursuivra ses efforts de réduction des délai
 
 L’effet des mesures mises en place dès 2019 ainsi que l’effort sur l’instruction des « ordonnances » ont permis de ramener le délai de traitement à 47 jours en 2021. Ce délai pourra pourrait être ramené à 45 jours en 2022, compte tenu toutefois du volume important des saisines. La prévision du délai des ordonnances tient compte d’un renforcement des moyens alloués à la rédaction de celles-ci (1 seul ETP aujourd’hui), alors même qu'elles représentent près de 40 % des saisines.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Nombre de contrôles réalisés
 
 <!-- tableau id=p109-t322 pages=109 -->
-1.4 – Nombre de contrôles réalisés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4273,10 +4273,10 @@ Compte tenu de la situation sanitaire, qui a eu un impact sur la réalisation de
 
 En tablant sur un « retour à la normale » sur le plan sanitaire, prévision 2022 et cible 2023 sont confirmées à 4 000 vérifications annuelles.
 
-### INDICATEUR
+### INDICATEUR 1.5 – Délai moyen de publication des rapports du CGLPL
 
 <!-- tableau id=p110-t641 pages=110 -->
-1.5 – Délai moyen de publication des rapports du CGLPL (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4320,10 +4320,10 @@ Cet indicateur, déjà suivi en interne, présente une évolution positive, comm
 | 2015 | 25 |
 <!-- /tableau -->
 
-### INDICATEUR
+### INDICATEUR 1.6 – Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- tableau id=p111-t454 pages=111 -->
-1.6 – Taux d'effectivité du suivi des prises de position des AAI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4409,10 +4409,10 @@ Il a également pour missions de veiller à l’accessibilité des programmes de
 <!-- p. 114 -->
 <!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p114-t189 pages=114 -->
-2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6104,17 +6104,13 @@ La présidence tournante offre à l’État-membre la possibilité de laisser so
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p158-t128 pages=158 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Exercer une présidence durable de l’Union européenne
 
-|  |
-| --- |
-| OBJECTIF 1 – Exercer une présidence durable de l’Union européenne |
-| INDICATEUR 1.1 – Emissions de gaz à effet de serre |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Emissions de gaz à effet de serre
 
 <!-- tableau id=p158-t302 pages=158 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emissions de gaz à effet de serre | kg équivalent carbone | Sans objet | Sans objet | Sans objet | Sans objet | 72 000 | < 75 000 |
@@ -6145,10 +6141,10 @@ Les émissions totales liées aux réunions en France métropolitaine sont donc 
 
 ### 2 – Réussir l’organisation de la présidence française de l’Union européenne
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de satisfaction des  participants
 
 <!-- tableau id=p159-t223 pages=159 -->
-2.1 – Taux de satisfaction des  participants (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6167,10 +6163,10 @@ Modalités de calcul  : Sur la base d’un échantillon représentatif constitu�
 
 La cible est d’atteindre un taux de satisfaction de 4,5/5. Ce taux est légèrement supérieur à celui obtenu lors de la PFUE 2008, qui s’élevait à 4,3 / 5.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Coût par participant
 
 <!-- tableau id=p159-t522 pages=159 -->
-2.2 – Coût par participant (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

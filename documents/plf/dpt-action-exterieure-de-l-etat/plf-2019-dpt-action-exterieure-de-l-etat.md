@@ -311,16 +311,13 @@ Maintenir l'influence de la France et du français Promouvoir l'enseignement et 
 
 ### Soutenir les initiatives françaises avec nos partenaires de l'Union européenne
 
-<!-- tableau id=p015-t302 pages=15 -->
-Soutenir les initiatives françaises avec nos partenaires de l'Union européenne
+Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
-|  |
-| --- |
-| Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires INDICATEUR 1.1 Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne  [Programme 172] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne  [Programme 172]
 
 <!-- tableau id=p015-t423 pages=15 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne | % | 2,3 | 2,2 | SO | 2,0 | 1,8 | 2,2 |
@@ -367,16 +364,13 @@ Sous-indicateur « Taux de sélection des projets des équipes françaises » Le
 
 ### Oeuvrer à la consolidation de la sécurité internationale
 
-<!-- tableau id=p017-t312 pages=17 -->
-Oeuvrer à la consolidation de la sécurité internationale
+Programme 152 : Gendarmerie nationale
 
-|  |
-| --- |
-| Programme 152 : Gendarmerie nationale INDICATEUR 2.1 Nombre de jours OPEX  [Programme 152] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de jours OPEX  [Programme 152]
 
 <!-- tableau id=p017-t421 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours OPEX | jours-gendarme | 36 897 | 14 729 | suivi | suivi | suivi | suivi |
@@ -409,16 +403,13 @@ Au regard de l’évolution géostratégique, il demeure difficile de fixer une 
 
 ### Traiter les questions relatives à la circulation des personnes
 
-<!-- tableau id=p018-t139 pages=18 -->
-Traiter les questions relatives à la circulation des personnes
+Programme 105 : Action de la France en Europe et dans le monde Programme 151 : Français à l'étranger et affaires consulaires
 
-|  |
-| --- |
-| Programme 105 : Action de la France en Europe et dans le monde Programme 151 : Français à l'étranger et affaires consulaires INDICATEUR 3.1 Veiller à la sécurité des Français à l'étranger  [Programme 105] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Veiller à la sécurité des Français à l'étranger  [Programme 105]
 
 <!-- tableau id=p018-t263 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Pourcentage de relecture des fiches "conseils aux voyageurs" par bimestre | % | 100 | 99,9 | 95 | 95 | 95 | 95 |
@@ -495,16 +486,13 @@ Le déploiement de France-Visas (back office) à partir de 2020 aura un effet po
 
 ### Appuyer les entreprises françaises à l'étranger
 
-<!-- tableau id=p020-t312 pages=20 -->
-Appuyer les entreprises françaises à l'étranger
+Programme 193 : Recherche spatiale
 
-|  |
-| --- |
-| Programme 193 : Recherche spatiale INDICATEUR 4.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace  [Programme 193] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace  [Programme 193]
 
 <!-- tableau id=p020-t421 pages=20 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part du marché « ouvert » des lancements de satellites prise par Arianespace. | % | 65 | 47 | * | * | * | >= 50 |
@@ -533,16 +521,13 @@ Depuis 2006 Arianespace a pu avoir une cadence réellement opérationnelle avec 
 
 ### Maintenir l'influence de la France et du français
 
-<!-- tableau id=p021-t312 pages=21 -->
-Maintenir l'influence de la France et du français
+Programme 185 : Diplomatie culturelle et d'influence Programme 219 : Sport Programme 847 : TV5 Monde
 
-|  |
-| --- |
-| Programme 185 : Diplomatie culturelle et d'influence Programme 219 : Sport Programme 847 : TV5 Monde INDICATEUR 5.1 Diffusion de la langue française  [Programme 185] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Diffusion de la langue française  [Programme 185]
 
 <!-- tableau id=p021-t451 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance du nombre d'élèves étrangers inscrits dans les établissements du réseau AEFE | % | N/A | N/A | SO | \+3 | \+3 | \+5 |
@@ -838,16 +823,13 @@ La France ambitionne le maintien de son 5e rang mondial en 2019 et 2020.
 
 ### Promouvoir l'enseignement et la recherche française
 
-<!-- tableau id=p029-t152 pages=29 -->
-Promouvoir l'enseignement et la recherche française
+Programme 150 : Formations supérieures et recherche universitaire Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
-|  |
-| --- |
-| Programme 150 : Formations supérieures et recherche universitaire Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires INDICATEUR 6.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations  [Programme 150] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 6.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations  [Programme 150]
 
 <!-- tableau id=p029-t288 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inscrits en master | % | 14,4 | 14,5 | 14,2 | 14 | 13,7 | 15,3 |

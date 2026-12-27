@@ -825,14 +825,11 @@ Il s’agit des activités centrées sur les équipements et les infrastructures
 
 La baisse de l’insécurité est la première mission de la police nationale. Les six indicateurs rattachés à cet objectif permettent d’évaluer l’impact pour le citoyen, et la qualité du service de la police nationale en matière de lutte contre l’insécurité. Les indicateurs d’évolution du nombre de crimes et délits en matière d’atteintes aux biens, en matière d’atteintes volontaires à l’intégrité physique des personnes et en matière d’escroqueries et d’infractions économiques et financières constatés en zone police rendent compte de la mobilisation des policiers et de leur adaptation constante aux évolutions des formes de la délinquance. L’indicateur d’évolution du nombre d’infractions révélées par l’action des services rend compte de l’efficacité de l’action engagée et de l’efficacité de l’ensemble de la chaine policière et pénale. L’indicateur d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens met en relation l’évolution de la part d’activité que les policiers consacrent aux missions de surveillance générale sur l’ensemble de leurs missions et l’évolution du nombre de faits délictueux constatés en matière d’atteintes aux biens. Il permet de mesurer l’impact de la présence policière sur la voie publique en matière de délinquance et d’évaluer l’efficacité des opérations de prévention et de répression. L’efficacité recherchée implique une présence policière aux heures et dans les lieux où les faits de délinquance sont les plus nombreux. L'amélioration de la sécurité de nos concitoyens suppose une présence plus importante des policiers sur le terrain et doit également se traduire par des temps d'intervention raccourcis et comparables d'un espace à l'autre. Le taux d’engagement des effectifs sur le terrain rapporte l'ensemble des activités réalisées hors des locaux à l'activité totale. Les activités réalisées à l'extérieur des locaux sont susceptibles d'augmenter l'effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l'amélioration des délais d'intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l'extérieur des locaux de service, s'accompagne d'une augmentation du travail procédural réalisé à l'intérieur des locaux.
 
-<!-- tableau id=p032-t567 pages=32 -->
-| INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
 <!-- tableau id=p032-t612 pages=32 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -853,14 +850,11 @@ Les valeurs cibles (actualisation 2011, prévision 2012 et cible 2013) ont été
 
 Sources des données : Les données sont collectées auprès des circonscriptions et directions départementales de la sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (PAF, DCCRS et PP). Les données sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie). La justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les données concernent la métropole (hors outre-mer). Pour le sous-indicateur "taux de délinquance en matière d’atteintes aux biens pour 1 000 habitants" : les données sur la population proviennent des enquêtes officielles de recensement de la population menées par l'INSEE au 1er janvier 2010 sur la base de la population de 31 296 939 habitants en zone police (Paris compris).Ne sont pas pris en compte les recensements partiels effectués par l’INSEE qui ne sont pas authentifiés par un décret.
 
-<!-- tableau id=p033-t262 pages=33 -->
-| INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
 <!-- tableau id=p033-t307 pages=33 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -875,10 +869,7 @@ Les atteintes volontaires à l’intégrité physique des personnes, regroupent 
 
 Les valeurs cibles (actualisation 2011, prévision 2012 et cible 2013) ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats obtenus en 2010 par le programme et des réalités opérationnelles. Source des données : Les données sont collectées auprès des circonscriptions et directions départementales de sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (DCPAF, DCCRS et PP). Les données sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie). La justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les données concernent la métropole (hors outre-mer).
 
-<!-- tableau id=p033-t577 pages=33 -->
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police
 
 <!-- tableau id=p033-t614 pages=33 -->
 (du point de vue du citoyen)
@@ -999,9 +990,9 @@ La conduite sous l’empire d’un état alcoolique est à l’origine de 10 % d
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p037-t478 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t478 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1079,9 +1070,9 @@ renseigne sur un résultat opérationnel ayant un réel impact sur l’élucidat
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p039-t607 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t607 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1100,10 +1091,7 @@ Les prévisions des taux d’élucidation des principaux indicateurs de la déli
 
 Source des données : la collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par la direction centrale de la police judiciaire (DCPJ) et fait l’objet d’une restitution mensuelle consolidée semestriellement et annuellement. Les données concernent la métropole (hors outre-mer).
 
-<!-- tableau id=p040-t163 pages=40 -->
-| INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p040-t199 pages=40 -->
 (du point de vue du citoyen)
@@ -3010,9 +2998,9 @@ L’indicateur 1.7 traduit la pertinence des dispositifs mis en place pour faire
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
+<!-- tableau id=p097-t657 pages=97 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p097-t657 pages=97 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3031,9 +3019,9 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p098-t447 pages=98 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p098-t447 pages=98 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3051,10 +3039,7 @@ Ces données incluent également les faits enregistrés par la gendarmerie marit
 <!-- p. 99 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 152 Gendarmerie nationale 99 -->
 
-<!-- tableau id=p099-t124 pages=99 -->
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
 
 <!-- tableau id=p099-t160 pages=99 -->
 (du point de vue du citoyen)
@@ -3233,9 +3218,9 @@ L’indicateur 3.4 « Indice d’efficacité des opérations de contrôle de vit
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p104-t548 pages=104 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p104-t548 pages=104 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3271,10 +3256,7 @@ Précisions méthodologiques
 
 Cet indicateur met en relation l’évolution du nombre d’infractions relevées en matière d’alcoolémie et l’évolution du nombre d’accidents dus à l’alcool. Il permet de mesurer l’efficacité de l’engagement des unités et celle de leur réactivité opérationnelle au travers de l’impact dissuasif de la répression des conduites sous l’empire d’un état alcoolique sur les accidents corporels. Lorsque le résultat de l’indice est supérieur à 1, les dépistages de l'alcoolémie opérés par les unités de gendarmerie sont alors effectués de manière pertinente au regard de l’accidentologie observée. A l'inverse, lorsque le résultat est proche de zéro, cette pertinence est moins avérée. En outre, un indice qui tendrait vers l’infini traduirait une réponse non efficiente par rapport aux enjeux de sécurité routière eu égard aux tendances d’accidentologie observées. S’agissant d’un indice, les valeurs-cibles (actualisation 2011, 2012 et 2013) sont maintenues à l’identique de celles du PAP 2011, en cohérence avec la cible 2013 fixée dans le cadre du triennal. Mode de calcul : indice = rapport entre le nombre d’infractions d’alcoolémie relevées en année A et celui en année A-1 / rapport entre le nombre d’accidents corporels dus à l’alcool de l’année A et celui de l’année A –1. Sources des données : les données alimentées par les unités élémentaires (brigades et pelotons), via les bulletins d’analyse des accidents de la circulation (BAAC) et les registres PV pour les infractions relevées. Ces données sont collationnées au niveau central dans la Base Nationale des Statistiques Routières (BNSR) et la Base Nationale des Statistiques des Infractions (BNSI). Chaque base est renseignée en début de mois par l'intégration des données des bases départementales (BDSR et BDSI) après validation par la direction générale avant d’être diffusées et disponibles dans l’Infocentre gendarmerie. Les données sont nationales (métropole et outre-mer).
 
-<!-- tableau id=p105-t490 pages=105 -->
-| INDICATEUR 3.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents mortels impliquant l’usage de stupéfiants |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents mortels impliquant l’usage de stupéfiants
 
 <!-- tableau id=p105-t527 pages=105 -->
 (du point de vue du citoyen)
@@ -3339,9 +3321,9 @@ L’indicateur 4.3 « taux de signalisation des individus mis en cause » rensei
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p107-t674 pages=107 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p107-t674 pages=107 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3493,10 +3475,7 @@ L’activité consacrée comprend les missions de protection et de sécurité r�
 
 Après analyse des besoins et des missions à réaliser, correspondant à un volume horaire consacré, le taux d’engagement des unités dans les missions militaires de protection et de contrôle gouvernemental (hors gendarmeries spécialisées) doit demeurer au dessus du seuil de 1,5 % de l’activité totale opérationnelle de la gendarmerie.
 
-<!-- tableau id=p111-t444 pages=111 -->
-| INDICATEUR 6.1 : Taux d’engagement des unités dans les missions militaires de protection et de contrôle gouvernemental |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 6.1 : Taux d’engagement des unités dans les missions militaires de protection et de contrôle gouvernemental
 
 <!-- tableau id=p111-t481 pages=111 -->
 (du point de vue du citoyen)

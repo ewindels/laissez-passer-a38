@@ -12581,9 +12581,9 @@ En 2026, un plan de transformation écologique ministériel actualisé a été d
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p403-t203 pages=403 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p403-t203 pages=403 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

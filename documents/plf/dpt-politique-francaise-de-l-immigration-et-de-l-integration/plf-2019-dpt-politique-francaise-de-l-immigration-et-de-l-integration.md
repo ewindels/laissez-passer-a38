@@ -258,16 +258,13 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 10
 
 #### Adapter l'immigration régulière au contexte économique et social actuel
 
-<!-- tableau id=p014-t198 pages=14 -->
-Adapter l'immigration régulière au contexte économique et social actuel
+Programme 151 : Français à l'étranger et affaires consulaires Programme 150 : Formations supérieures et recherche universitaire
 
-|  |
-| --- |
-| Programme 151 : Français à l'étranger et affaires consulaires Programme 150 : Formations supérieures et recherche universitaire INDICATEUR 1.1 Délais de délivrance des visas de court séjour  [Programme 151] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Délais de délivrance des visas de court séjour  [Programme 151]
 
 <!-- tableau id=p014-t322 pages=14 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délais de délivrance des visas de court séjour | Jour | 4,2 | 4,3 | 2,9 | 4 | 3,5 | 2,5 |
@@ -670,16 +667,13 @@ Pour remplir ces objectifs sont à mis à contribution les programmes suivants :
 
 #### Améliorer les conditions d'accueil des immigrants en situation régulière
 
-<!-- tableau id=p024-t198 pages=24 -->
-Améliorer les conditions d'accueil des immigrants en situation régulière
+Programme 104 : Intégration et accès à la nationalité française
 
-|  |
-| --- |
-| Programme 104 : Intégration et accès à la nationalité française INDICATEUR 3.1 Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)  [Programme 104] |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 3.1 Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)  [Programme 104]
 
 <!-- tableau id=p024-t319 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'atteinte du niveau A1 | % | ND | 60 | 65 | 65 | 70 | 75 |
@@ -713,16 +707,13 @@ Le coût moyen horaire de gestion de la formation linguistique a vocation à se 
 
 #### Offrir les conditions propices à une intégration réussie
 
-<!-- tableau id=p025-t152 pages=25 -->
-Offrir les conditions propices à une intégration réussie
+Programme 104 : Intégration et accès à la nationalité française
 
-|  |
-| --- |
-| Programme 104 : Intégration et accès à la nationalité française INDICATEUR 4.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation  [Programme 104] |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 4.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation  [Programme 104]
 
 <!-- tableau id=p025-t261 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen d'instruction des décisions positives | Jours | 365 | 296 | 355 | 325 | 325 | 320 |
@@ -750,16 +741,13 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 
 #### Renforcer l'efficience de la prise en charge des demandeurs d'asile dans les CADA
 
-<!-- tableau id=p026-t152 pages=26 -->
-Renforcer l'efficience de la prise en charge des demandeurs d'asile dans les CADA
+Programme 303 : Immigration et asile Programme 216 : Conduite et pilotage des politiques de l'intérieur
 
-|  |
-| --- |
-| Programme 303 : Immigration et asile Programme 216 : Conduite et pilotage des politiques de l'intérieur INDICATEUR 5.1 Part des demandeurs d'asile hébergés  [Programme 303] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 5.1 Part des demandeurs d'asile hébergés  [Programme 303]
 
 <!-- tableau id=p026-t276 pages=26 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des demandeurs d'asile hébergés | % | ND | 47 | 64 | 50 | 72 | 86 |
@@ -912,16 +900,13 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 10
 
 #### Réduire les délais de traitement des demandes d'asile
 
-<!-- tableau id=p031-t198 pages=31 -->
-Réduire les délais de traitement des demandes d'asile
+Programme 303 : Immigration et asile Programme 165 : Conseil d'État et autres juridictions administratives
 
-|  |
-| --- |
-| Programme 303 : Immigration et asile Programme 165 : Conseil d'État et autres juridictions administratives INDICATEUR 6.1 Délai de l'examen d'une demande d'asile par l'OFPRA  [Programme 303] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+#### INDICATEUR 6.1 Délai de l'examen d'une demande d'asile par l'OFPRA  [Programme 303]
 
 <!-- tableau id=p031-t322 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de décisions rendues dans l'année par équivalent temps plein d'agent instructeur | Dossier | 407 | 409 | 404-412 | 404-412 | 404-412 | 404-412 |

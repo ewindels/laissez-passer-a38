@@ -482,17 +482,13 @@ Outre le taux super réduit de TVA, d’autres mécanismes d’aides indirectes 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t127 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer au développement et à l'efficacité de la gestion de l’Agence France-Presse
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer au développement et à l'efficacité de la gestion de l’Agence France-Presse |
-| INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t308 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA provenant des marchés à fort potentiel de croissance | M€ | 39,4 | 40,3 | 42,1 | 42,4 | 41,5 | N/A |
@@ -518,16 +514,11 @@ Au total, les résultats commerciaux de l’AFP en 2014 sont très positifs, ave
 
 ### OBJECTIF N° 2 Contribuer au développement de la diffusion de la presse
 
-<!-- tableau id=p023-t138 pages=23 -->
-OBJECTIF N° 2 Contribuer au développement de la diffusion de la presse
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Diffusion de la presse |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Diffusion de la presse
 
 <!-- tableau id=p023-t220 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion de l'ensemble de la presse "Editeurs" | base 100 en 2005 | 86,6 | 84,5 (p) | 91,5 | 81,8 | 81,8 (p) | 90,4 |
@@ -599,16 +590,11 @@ Le troisième indicateur, l’évolution de l'audience des services de presse en
 
 ### OBJECTIF N° 3 Veiller au maintien du pluralisme de la presse
 
-<!-- tableau id=p025-t278 pages=25 -->
-OBJECTIF N° 3 Veiller au maintien du pluralisme de la presse
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de titres d'information politique et générale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de titres d'information politique et générale
 
 <!-- tableau id=p025-t358 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de titres d'information politique et générale | Nombre | 400 | 390 | 400 | 392 | 390 | 401 |
@@ -645,16 +631,11 @@ Cette augmentation (de 15 % de 2013 à 2014) devrait se poursuivre. En effet, la
 
 ### OBJECTIF N° 4 Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-<!-- tableau id=p026-t418 pages=26 -->
-OBJECTIF N° 4 Améliorer le ciblage et l'efficacité des dispositifs d'aide
-
-|  |
-| --- |
-| INDICATEUR 4.1 Effet de levier des aides directes d'investissement à la presse |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p026-t500 pages=26 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier de l'aide aux opérations de mutation et de modernisation industrielles de la presse quotidienne imprimée | % | 5,1 | 3,6 | 4,2 |  | 4,9 | 4,2 |
@@ -1677,17 +1658,13 @@ Enfin, une première personnalité occupant les fonctions de médiateur du livre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p057-t127 pages=57 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l'accès du public aux bibliothèques et le développement de la lecture |
-| INDICATEUR 1.1 Fréquentation des bibliothèques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fréquentation des bibliothèques
 
 <!-- tableau id=p057-t308 pages=57 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF (salles de lecture) | Nombre | 925 394 | 839 906 | 895 000 | 895 000 | 810 367 | 950 000 |
@@ -1768,16 +1745,11 @@ S’agissant du nombre de titres sous droit numérisés avec l'aide du CNL, on n
 
 ### OBJECTIF N° 2 Soutenir la création et la diffusion du livre
 
-<!-- tableau id=p060-t492 pages=60 -->
-OBJECTIF N° 2 Soutenir la création et la diffusion du livre
-
-|  |
-| --- |
-| INDICATEUR 2.1 Renouvellement de la création éditoriale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p060-t574 pages=60 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des auteurs et des traducteurs bénéficiant pour la 1ère fois des aides à la création (CNL) | % | 58 | 46 | 50 | 50 | 51 | 50 |
@@ -1826,16 +1798,11 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 
 ### OBJECTIF N° 3 Soutenir la création dans le domaine des industries culturelles
 
-<!-- tableau id=p062-t138 pages=62 -->
-OBJECTIF N° 3 Soutenir la création dans le domaine des industries culturelles
-
-|  |
-| --- |
-| INDICATEUR 3.1 Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- tableau id=p062-t232 pages=62 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées | % | 18 | 12 | 12 | NA | 12 | 12 |
@@ -3230,17 +3197,13 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p097-t127 pages=97 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir les efforts des radios associatives dans leurs missions sociales de proximité |
-| INDICATEUR 1.1 Contribution des subventions sélectives à l'expression radiophonique locale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution des subventions sélectives à l'expression radiophonique locale
 
 <!-- tableau id=p097-t308 pages=97 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d'une subvention sélective | % | 94 | 92,6 | 90 | 90 | 90,6 | 90 |
@@ -3287,16 +3250,11 @@ L’un des objectifs poursuivi par la nouvelle réforme du FSER est d’augmente
 
 ### OBJECTIF N° 2 Diversifier les ressources des radios locales associatives
 
-<!-- tableau id=p099-t138 pages=99 -->
-OBJECTIF N° 2 Diversifier les ressources des radios locales associatives
-
-|  |
-| --- |
-| INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires
 
 <!-- tableau id=p099-t232 pages=99 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires | % | 60 | 59,2 | 60 | 60 | 59,4 | 60 |
@@ -3909,17 +3867,13 @@ En 2014, TV5 Monde a mis en œuvre les grands axes du plan stratégique portant 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p118-t127 pages=118 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF N° 1 Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p118-t320 pages=118 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | % | nd | nd | nd | nd | nd | nd |
@@ -3957,16 +3911,11 @@ Les chiffres fournis sont à apprécier en tenant compte du fait que 46 % des pr
 
 ### OBJECTIF N° 2 Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-<!-- tableau id=p119-t428 pages=119 -->
-OBJECTIF N° 2 Développer la présence française et francophone dans le paysage audiovisuel mondial
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Audience réelle |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Audience réelle
 
 <!-- tableau id=p119-t508 pages=119-120 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Audience réelle | % audience | - | - | - | - | - | - |
@@ -4276,16 +4225,11 @@ TV5 Monde continue d’enrichir son offre de contenus vidéos sur ses supports n
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
-<!-- tableau id=p127-t138 pages=127 -->
-OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
-
-|  |
-| --- |
-| INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p127-t220 pages=127 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | % | nd | nd | nd | nd | nd | nd |

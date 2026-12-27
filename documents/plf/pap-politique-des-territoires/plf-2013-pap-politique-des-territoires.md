@@ -329,10 +329,7 @@ La poursuite de cette politique s’inscrira dans l’acte 3 de la décentralisa
 
 Cet objectif correspond à la politique mise en œuvre par la DATAR pour accroître l’attractivité des territoires mais aussi pour corriger les déséquilibres de développement au sein du territoire national, en favorisant la localisation et l’émergence de projets créateurs d’emplois durables, tant dans les zones les plus fragiles que dans les pôles de compétitivité. Cette politique s’appuie notamment sur le dispositif de la prime d’aménagement du territoire (PAT). Le premier indicateur a vocation à mesurer le degré de réalisation des engagements des entreprises primées en matière de création et de maintien d’emplois. Le deuxième indicateur, présenté pour la première fois dans le PAP 2013, vise à mesurer d’une part l’effet de levier de la PAT sur la réalisation des investissements réalisés par les entreprises primées et, d’autre part, les réalisations en termes d’investissements des entreprises à la fin du programme. Le troisième indicateur vise à mesurer la valeur ajoutée de l’AFII dans les projets d’investissement internationaux traités au Comité d’orientation et de suivi des projets (COSPE).
 
-<!-- tableau id=p018-t394 pages=18 -->
-| INDICATEUR 1.1 : Taux de réalisation des objectifs de création d’emplois effectivement créés par les bénéficiaires de la PAT |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de réalisation des objectifs de création d’emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p018-t430 pages=18 -->
 (du point de vue du citoyen)
@@ -346,10 +343,7 @@ Précisions méthodologiques
 
 Source des données : Application « PAT » Constatation et certification par les services instructeurs (préfectures de région et de département) de la création ou du maintien des emplois primés à l’échéance de la réalisation du programme. Explications sur la construction : La méthode de calcul de cet indicateur a été modifiée dans le PAP 2011 : les valeurs passées ont été corrigées en conséquence. Rapport entre les emplois effectivement créés ou maintenus à la fin de la réalisation du programme (numérateur) et les créations ou les maintiens d’emplois prévus (dénominateur) dans les conventions d’attribution de la PAT (5 ans au plus après le début du programme). Lecture et pertinence : La PAT est un outil d’intervention géographiquement ciblé sur les zones les plus fragiles et dont l’attribution est conditionnée au maintien et à la création d’emplois et à la réalisation d’investissements. L’indicateur proposé permet de suivre l’effet induit de la PAT en faveur de l’emploi et de vérifier la pertinence des choix de la commission interministérielle d’aide à la localisation des activités (CIALA) au vu des résultats des décisions d’aide en termes d’emploi. Les prévisions 2012 et 2013 sont en hausse par rapport aux dernières exécutions du fait de l’impact de la complète réalisation de quelques programmations portant sur un nombre d’emplois supérieur à 500.
 
-<!-- tableau id=p018-t700 pages=18 -->
-| INDICATEUR 1.2 : Montants et taux de réalisation des investissements des entreprises bénéficiaires de la PAT |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Montants et taux de réalisation des investissements des entreprises bénéficiaires de la PAT
 
 <!-- tableau id=p018-t736 pages=18-19 -->
 (du point de vue de l’usager)
@@ -402,10 +396,7 @@ Le premier indicateur vise à mesurer l’efficacité des contrats de redynamisa
 
 Le deuxième indicateur vise à mettre en évidence la pertinence des zones prioritaires pour y favoriser la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le troisième indicateur restitue la montée en puissance, certes ralentie par le contexte économique difficile, de la 2e vague du dispositif des pôles d’excellence rurale (PER).
 
-<!-- tableau id=p020-t285 pages=20 -->
-| INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p020-t322 pages=20 -->
 (du point de vue du citoyen)

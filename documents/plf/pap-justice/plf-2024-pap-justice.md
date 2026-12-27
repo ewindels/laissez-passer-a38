@@ -8791,9 +8791,9 @@ Les cibles 2024, 2025 et 2026 évoluent uniquement du fait du changement du pér
 
 #### 1.3 – Efficience de la fonction achat
 
+<!-- tableau id=p237-t414 pages=237 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p237-t414 pages=237 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -8826,9 +8826,9 @@ Une nouvelle communication est mise en place pour dynamiser la complétude des g
 
 #### 1.4 – Respect des coûts et des délais des grands projets informatiques
 
+<!-- tableau id=p238-t190 pages=238 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p238-t190 pages=238 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -8885,9 +8885,9 @@ Le taux d’écart calendaire est également positif et traduit le recalibrage d
 
 #### 1.5 – Performance des SIC
 
+<!-- tableau id=p239-t325 pages=239 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p239-t325 pages=239 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

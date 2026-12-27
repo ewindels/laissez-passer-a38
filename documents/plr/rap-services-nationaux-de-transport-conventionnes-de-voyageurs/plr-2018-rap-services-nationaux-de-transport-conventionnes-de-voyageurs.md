@@ -293,17 +293,13 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p016-t127 pages=16 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’efficacité et l’attractivité des services nationaux de transport conventionnés |
-| INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution à l’exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p016-t308 pages=16 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l’exploitation ramenée aux véhicules-kilomètres | €/véhicules-km | 8,83 | 8.8 | 9,2 | 10,1 | 10,2 (provisoire) | 15,4 |
@@ -405,16 +401,11 @@ La valeur de cet indicateur reste à confirmer sur la base des éléments qui se
 
 ### Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-<!-- tableau id=p018-t343 pages=18 -->
-Améliorer la qualité et la régularité des services nationaux de transport conventionnés
-
-|  |
-| --- |
-| INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- tableau id=p018-t424 pages=18 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ponctualité terminus à 10 minutes des trains de jour | % | 87,9 | 87.1 | 89 | 84 | 83,4 | 90 |
@@ -817,17 +808,13 @@ Sur le périmètre conventionné, la procédure d’appel d’offres spécifique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer l’utilisation du matériel roulant |
-| INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- tableau id=p031-t308 pages=31 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au matériel roulant rapportée aux véhicules-kilomètres | € / véhicules-km | 3,69 | 3.41 | 3 | 3,6 | 3,9 (provisoire) | 4,1 |

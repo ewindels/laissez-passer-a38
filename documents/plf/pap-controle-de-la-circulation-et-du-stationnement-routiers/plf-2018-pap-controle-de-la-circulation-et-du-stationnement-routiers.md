@@ -409,17 +409,13 @@ Le programme 751 se décline ainsi en quatre actions :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t127 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer l'efficacité du système de contrôle automatisé, en termes de respect des règles du code de la route et en termes de gestion |
-| INDICATEUR 1.1 Évolution des vitesses moyennes |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 Évolution des vitesses moyennes
 
 <!-- tableau id=p019-t302 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des vitesses moyennes | km/h | 80,1 | 79,9 | 77 | en baisse | en baisse | en baisse |
@@ -539,16 +535,11 @@ Pour 2018, la cible de disponibilité des radars est fixée à 93 %.
 
 #### Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points
 
-<!-- tableau id=p022-t160 pages=22 -->
-Assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de points
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p022-t242 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de lettres de restitution de points (lettre 46) | nombre | 8 445 823 | 8 411 031 | 8 000 000 | 8 600 000 | 10 750 000 | 12 500 000 |

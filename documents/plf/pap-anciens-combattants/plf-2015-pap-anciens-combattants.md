@@ -294,9 +294,9 @@ L'objectif qui consiste à sensibiliser chaque classe d'âge par une journée «
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JDC
 
+<!-- tableau id=p016-t414 pages=16 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p016-t414 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1014,9 +1014,9 @@ L’objectif est de réduire le délai d'instruction des dossiers de pension mil
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p036-t463 pages=36 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p036-t463 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

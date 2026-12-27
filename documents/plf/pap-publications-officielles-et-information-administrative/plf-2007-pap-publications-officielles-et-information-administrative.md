@@ -666,14 +666,11 @@ Cette action regroupe les crédits affectés aux activités transversales et con
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n°1 : Recueillir, traiter et conserver à moindre coût et sans altération les données (du point de vue de l’usager et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n°1 : Recueillir, traiter et conserver à moindre coût et sans altération les données (du point de vue de l’usager et du contribuable) |
-| Cet objectif vise à mesurer la performance de la DJO en phase de production amont. Les leviers d'action reposent sur les mesures destinées à promouvoir la saisie à la source, parmi lesquelles la politique tarifaire (tarif dégressif selon support de transmission) et le développement de partenariats (concentrateurs, préfectures, SOLON...). INDICATEUR 1.1 : Taux moyen de saisie à la source |
-<!-- /tableau -->
+Cet objectif vise à mesurer la performance de la DJO en phase de production amont. Les leviers d'action reposent sur les mesures destinées à promouvoir la saisie à la source, parmi lesquelles la politique tarifaire (tarif dégressif selon support de transmission) et le développement de partenariats (concentrateurs, préfectures, SOLON...).
+
+## INDICATEUR 1.1 : Taux moyen de saisie à la source
 
 <!-- tableau id=p029-t337 pages=29 -->
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |

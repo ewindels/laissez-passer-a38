@@ -540,17 +540,13 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+##### OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux |
-| INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p024-t286 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Afrique subsaharienne | % | 49,3 | 53,6 | 50 | 50 | 48,7 | 50 |
@@ -2090,12 +2086,7 @@ ACTION n° 06 : Aide aux populations touchées par les crises
 
 ##### OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
 
-<!-- tableau id=p069-t244 pages=69 -->
-OBJECTIF n° 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
-
-| INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
 <!-- tableau id=p069-t286 pages=69 -->
 (du point de vue du citoyen)
@@ -2278,10 +2269,7 @@ Concernant les cours de langue dans les établissements culturels, une remarquab
 
 Le nombre d‘étudiants indiens en France en 2007/08 est de 1700, dont 601 dans les universités françaises et établissements dépendants de l’Education nationale. 65% sont au niveau master et doctorat, dans les disciplines sciences fondamentales pour 30%,  sciences de la vie pour 8% et pour la filière de la santé 6%. Le poste mène une politique volontariste pour renforcer l’attractivité des universités françaises auprès des étudiants indiens notamment en privilégiant, en matière de  bourses, l’excellence et les filières des sciences et de la gestion (23% des bourses sont accordées à des étudiants de haut niveau préparant  un 3ème cycle ou à des post doctorants). En 2007, une « semaine de l’enseignement supérieur du français » a été organisée avec le concours d’EduFrance. Cette campagne a contribué à accroître encore l’attractivité vers la France des meilleurs étudiants indiens. Enfin, un accord franco-indien pour la reconnaissance mutuelle des masters et doctorats devrait être mis en place en 2008. Ce projet permettrait de fluidifier encore davantage les échanges en facilitant les équivalences. Au Mexique, le nombre d’étudiants partant étudier en France est passé de 1883 en 2005 à 2007 en 2006 et à 2178 en 2007 (pour une population totale de 107 millions d’habitants dont 2,4 millions d’étudiants). La refonte de la carte des espaces CampusFrance au Mexique (un bureau national et 5 espaces régionaux à partir de mars 2008), la mise au point d’un annuaire des filières co-diplômantes ainsi que leur augmentation récente (deux créées depuis le 1er janvier 2008 grâce aux efforts menés en 2007), la création en cours d’un réseau doctoral et  les nouveaux partenariats publics-privés en matière de doctorants devraient permettre une augmentation substantielle de ces chiffres en 2008. Qualité des projets éligibles aux programmes scientifiques bilatéraux : Les résultats atteints en 2007 font apparaître une progression de 6,3 % par rapport à la prévision 2007. Ces chiffres confirment ainsi l’attractivité constante et croissante de ce programme pour les pays de la zone 209. La croissance de l’indicateur traduit l'augmentation continue de la qualité des équipes de recherche des pays de la zone concernée. Pays à fort potentiel scientifique, la Croatie se donne les moyens de progresser dans ce domaine et recherche activement les opportunités de faire valoir ses laboratoires et ses chercheurs sur la scène internationale. Le Programme Hubert Curien "Cogito" se révèle être un outil apprécié. Les appels à projets sont émis tous les deux ans et une progression est perceptible entre les appels 2004 et 2006. Si le nombre de projets soumis ne varie pas (31 déposés en 2004 et 30 en 2006, pour 13 et 14 retenus), la qualité progresse considérablement : en 2004, 7 étaient classés A1 (note maximale) et le classement descendait jusqu'à D, tandis qu'en 2006, 14 étaient classés A1, avec un classement qui ne descend que jusqu'à B. La progression qualitative des projets soumis est donc réelle, augmentant la crédibilité internationale et bilatérale du programme. En Afrique du Sud, le niveau élevé des établissements de recherche, l'implication du Ministère des Sciences et Technologie sud-africain et la forte présence scientifique française dans le pays permettent la mise en place de nombreux projets de recherche conjoints, qui favorisent la mobilité des chercheurs. 11 projets soutenus au titre du programme Hubert Curien ont vu le jour entre 2005-2007 (142 depuis 1997) et 2 programmes d'excellence dans les domaines des sciences et technologie (S&T) de l'eau et S&T de l'Information et la Communication ont été lancés en 2007. OBJECTIF n° 4 : Faire valoir les thèses françaises en matière de développement durable et de biens publics mondiaux au sein des organisations et des conférences internationales
 
-<!-- tableau id=p077-t669 pages=77 -->
-| INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 4.1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
 
 <!-- tableau id=p077-t712 pages=77-78 -->
 (du point de vue du citoyen)

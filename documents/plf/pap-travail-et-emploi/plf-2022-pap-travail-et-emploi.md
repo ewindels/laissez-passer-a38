@@ -657,17 +657,13 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t128 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi
 
-|  |
-| --- |
-| OBJECTIF 1 – Favoriser l'accès et le retour à l'emploi |
-| L’objectif poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 – Nombre de retours à l'emploi |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’objectif poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR 1.1 – Nombre de retours à l'emploi
 
 <!-- tableau id=p025-t332 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de retours à l'emploi | Nb | 4 320 090 | 4 106 838 | Non déterminé | 4 170 000 | Non déterminé | Non déterminé |
@@ -725,10 +721,10 @@ La performance de Pôle emploi au regard de cet indicateur est appréciée «  
 
 Les orientations et actions stratégiques de Pôle emploi telles que prévues dans la convention 2019-2022, ainsi que les objectifs et cibles associés, doivent être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique. À ce stade, les cibles pour 2022 et 2023 n'ont pas été définies par le Comité de pilotage national de la convention tripartite.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p026-t269 pages=26 -->
-1.2 – Taux de retour à l'emploi de tous les publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +790,10 @@ Les orientations et actions stratégiques de Pôle emploi telles que prévues da
 
 L’objectif visé par ces indicateurs est de renforcer la personnalisation des services apportés aux demandeurs d’emploi et aux entreprises. Pour les demandeurs d’emploi, cette finalité repose en particulier sur un meilleur diagnostic de leur situation, un démarrage plus précoce et un déploiement continu de l’accompagnement. Pour les entreprises, les conseillers dédiés de Pôle emploi permettent une meilleure prise en compte des besoins des employeurs tout au long du processus de recrutement.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par Pôle emploi
 
 <!-- tableau id=p027-t538 pages=27 -->
-2.1 – Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par Pôle emploi (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +847,10 @@ Inversement, l’indicateur compte des retours à l’emploi qui n’ont en réa
 
 Les orientations et actions stratégiques de Pôle emploi telles que prévues dans la convention 2019-2022, ainsi que les objectifs et cibles associés, doivent être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique. A ce stade, les cibles pour 2022 et 2023 n'ont pas été définies par le Comité de pilotage national de la convention tripartite.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux de satisfaction des services rendus par Pôle Emploi aux usagers
 
 <!-- tableau id=p028-t640 pages=28 -->
-2.2 – Taux de satisfaction des services rendus par Pôle Emploi aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,10 +952,10 @@ Les orientations et actions stratégiques de Pôle emploi telles que prévues da
 
 Dans le but d’améliorer l’accès et le retour à l’emploi durable, une diversité d’outils a été mise en place pour répondre spécifiquement aux besoins des personnes sans emploi et éloignées du marché du travail. La politique de l’emploi est réorientée depuis plusieurs années vers les dispositifs et les modalités d’accompagnement les plus efficaces en matière d’insertion professionnelle durable.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p030-t301 pages=30 -->
-3.1 – Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,10 +1009,10 @@ Les exigences qualitatives attachées aux PEC s’appliquent aux CIE : systémat
 
 Le cadre qualitatif attaché aux parcours emploi compétences et appliqué aux PEC (CUI-CAE) et aux CUI-CIE fait de ces contrats de véritables outils d’insertion durable dans l’emploi.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p031-t485 pages=31 -->
-3.2 – Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1047,10 @@ Au regard du rythme d’évolution constaté lors des années précédentes, et 
 
 Le développement de l’insertion par l’activité économique bénéficie également aux jeunes de moins de 30 ans rencontrant des difficultés qui représentent 31,9 % du public accompagné en SIAE.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Taux de retour à l'emploi des travailleurs handicapés
 
 <!-- tableau id=p032-t436 pages=32 -->
-3.3 – Taux de retour à l'emploi des travailleurs handicapés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1088,10 @@ De manière générale, les demandeurs d'emploi handicapés présentent une plus
 
 Au vu de la crise sanitaire et de ses impacts économiques, les travailleurs handicapés sont davantage encore exposés au risque de perte d'emploi et donc de chômage, face à un marché de l'emploi plus tendu.
 
-### INDICATEUR
+### INDICATEUR 3.4 – Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement
 
 <!-- tableau id=p033-t393 pages=33 -->
-3.4 – Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1136,10 @@ Les deux indicateurs présentés dans le cadre du projet annuel de performance f
 
 S’agissant de la définition des prévisions et de cibles, à la suite à la crise sanitaire et dans un contexte de possible rebond économique au 2nd semestre 2021 et en 2022, afin de prendre en compte ces effets peu anticipables en matière d’opportunité d’emploi pour les jeunes, les cibles prévisionnelles de sorties vers l'emploi et l’alternance des jeunes ayant bénéficié de la Garantie jeunes et du PACEA sont maintenues respectivement à 39,5% et 43%, pour 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 3.5 – Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- tableau id=p034-t400 pages=34 -->
-3.5 – Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2848,10 +2844,10 @@ Par ailleurs, l’État exerce des contrôles administratifs et financiers en ma
 
 L’objectif 1 est un objectif transversal visant à s’assurer d’une part du respect de l’application du droit régissant les activités conduites en matière de formation professionnelle, et d’autre part de la bonne utilisation des fonds dédiés à la formation des salariés et des demandeurs d’emploi en s’assurant de la réalisation des actions et du bien-fondé des dépenses afférentes. Les contrôles sont réalisés auprès des prestataires d’actions entrant dans le champ de la formation professionnelle et des organismes collecteurs et gestionnaires de fonds de la formation professionnelle par les services régionaux de contrôle des Direccte/Dieccte devenues les Dreets/Drieets/Deets, coordonnés par la Délégation générale à l’emploi et à la formation professionnelle. L’effectivité de cette mission se mesure à partir du nombre de contrôles engagés chaque année.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des contrôles engagés parmi les organismes actifs en formation professionnelle
 
 <!-- tableau id=p080-t460 pages=80 -->
-1.1 – Part des contrôles engagés parmi les organismes actifs en formation professionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2939,10 +2935,10 @@ A la sortie du premier confinement, la logique a été de moduler les taux de pr
 
 Au vu de la levée des mesures de restriction sanitaire, a été procédé, dans le cadre des décrets n°2020-674 et n°2020-671 du 28 mai 2021, au resserrement progressif des taux d’allocation et d’indemnité d’activité partielle, tout en maintenant un niveau de prise en charge majoré pour les entreprises affectées par les mesures administratives de restriction d’activité.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'accords d'engagements pour le développement de l'emploi et des compétences (EDEC) en cours
 
 <!-- tableau id=p083-t439 pages=83 -->
-2.1 – Nombre d'accords d'engagements pour le développement de l'emploi et des compétences (EDEC) en cours (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2964,10 +2960,10 @@ Le nombre d’EDEC signés avec les organisations professionnelles au niveau nat
 <!-- p. 84 -->
 <!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
 <!-- tableau id=p084-t170 pages=84 -->
-2.2 – Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2994,10 +2990,10 @@ La mise en place d'un portail totalement dématérialisé en octobre 2014 a perm
 
 En 2020, le dispositif d’activité partielle a été profondément transformé pour soutenir l’emploi pendant la crise épidémique afin de couvrir l’ensemble des secteurs d’activité impactés. L’activité partielle a ainsi été massivement mobilisée, notamment au profit des TPE/PME. Les mesures prises ont permis de sécuriser les employeurs et de prévenir les licenciements économiques sur la période en améliorant la prise en charge publique, dans un contexte de forte incertitude.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre de parcours/salariés engagés en FNE-formation
 
 <!-- tableau id=p084-t640 pages=84 -->
-2.3 – Nombre de parcours/salariés engagés en FNE-formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3046,10 +3042,10 @@ Afin de garantir la pleine efficience de ces fonds de revitalisation, l’État 
 <!-- p. 86 -->
 <!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'appropriation de la revitalisation par les entreprises
 
 <!-- tableau id=p086-t163 pages=86 -->
-3.1 – Taux d'appropriation de la revitalisation par les entreprises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3092,10 +3088,10 @@ La formation professionnelle par la voie de l’alternance facilite l’insertio
 <!-- p. 87 -->
 <!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 87 -->
 
-### INDICATEUR
+### INDICATEUR 4.1 – Contrats d'apprentissage conclus au 31 décembre de l'année considérée
 
 <!-- tableau id=p087-t177 pages=87 -->
-4.1 – Contrats d'apprentissage conclus au 31 décembre de l'année considérée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3132,10 +3128,10 @@ La revalorisation de l’aide unique par l’aide exceptionnelle aux employeurs 
 <!-- p. 88 -->
 <!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p088-t163 pages=88 -->
-4.2 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3169,10 +3165,10 @@ Toutefois, en raison de la crise sanitaire et des conséquences économiques qu�
 <!-- p. 89 -->
 <!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 89 -->
 
-### INDICATEUR
+### INDICATEUR 4.3 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- tableau id=p089-t175 pages=89 -->
-4.3 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,10 +3220,10 @@ Pour atteindre ces objectifs, trois leviers d’action sont mis en œuvre :
 
 - Des appels à projets d’innovations seront lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle
 
 <!-- tableau id=p090-t361 pages=90 -->
-5.1 – Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3257,11 +3253,11 @@ Numérateur : Nombre de formations au bénéfice de personnes en recherche d’
 
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi inscrites à Pôle Emploi.
 
-### INDICATEUR
-
-5.2 – Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle (du point de vue du citoyen)
+### INDICATEUR 5.2 – Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
 <!-- tableau id=p090-t728 pages=90-91 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Par rapport à l'ensemble des bénéficiaires de la formation professionnelle | % | 54 | 52 | Non déterminé | 53 | 53 | Non déterminé |
@@ -3305,10 +3301,10 @@ Dénominateur : Nombre de formations au bénéfice des personnes en recherche d
 
 Points de vigilance : Ce n’est pas le nombre de personnes qui est pris en compte mais le nombre de formations. Une personne peut en effet suivre plusieurs formations la même année.
 
-### INDICATEUR
+### INDICATEUR 5.3 – Taux de formation certifiantes
 
 <!-- tableau id=p091-t562 pages=91 -->
-5.3 – Taux de formation certifiantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3353,10 +3349,10 @@ Numérateur : Nombre de formations certifiantes pour les demandeurs d’emploi 
 
 Dénominateur : Nombre de formations au bénéfice des demandeurs d’emploi longue durée.
 
-### INDICATEUR
+### INDICATEUR 5.4 – Taux de sorties positives 6 mois après la fin de la formation
 
 <!-- tableau id=p092-t307 pages=92 -->
-5.4 – Taux de sorties positives 6 mois après la fin de la formation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3377,10 +3373,10 @@ Les emplois francs consistent en un dispositif d’aide à l’embauche des dema
 
 L’expérimentation des emplois francs a été lancée le 1er avril 2018 avant d’être généralisé au 1er janvier 2020 à l’ensemble du territoire national par le décret n° 2019-1471 du 26 décembre 2019 portant généralisation des emplois francs et création d’une expérimentation.
 
-### INDICATEUR
+### INDICATEUR 6.1 – Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- tableau id=p092-t720 pages=92 -->
-6.1 – Nombre d'emplois francs signés au 31 décembre de l'année considérée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5110,10 +5106,10 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer à l�
 
 Ainsi, sur la totalité des contrôles opérés par l’inspection du travail, 50% ont vocation à porter sur les priorités d’action qui ont été définies au niveau national en matière de prévention des risques professionnels et d’amélioration des conditions de travail des travailleurs, de lutte contre le travail illégal et la fraude au détachement, d’appui au dialogue social et de développement de la négociation collective et, enfin, d’égalité professionnelle entre les femmes et les hommes. Le reste de l’activité de contrôle prend en compte des priorités d’action identifiées au niveau régional ou des unités de contrôle, afin de répondre aux demandes émanant localement des salariés ou de leurs représentants, d'intervenir en cas d’accident du travail ou de conflits collectifs ou plus globalement sur tous les sujets sur lesquels la vie économique de l’entreprise va rendre nécessaire l’intervention des services de l’inspection du travail sans que cela soit prévisible.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part de l'activité des services de l'inspection du travail portant sur les priorités nationales de la politique du travail
 
 <!-- tableau id=p142-t551 pages=142 -->
-1.1 – Part de l'activité des services de l'inspection du travail portant sur les priorités nationales de la politique du travail (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5150,10 +5146,10 @@ L’année 2022 sera la deuxième année de mise en œuvre du quatrième plan sa
 
 L’indicateur relatif aux interventions liées à l’amiante a lui pour objet de mesurer le renforcement des interventions en la matière. En effet, chaque année, entre 3000 et 4000 maladies professionnelles liées à l’amiante sont reconnues, dont environ 1400 cancers. Ces maladies sont au premier rang des indemnisations versées au titre des maladies professionnelles. La création, dans le cadre de la réforme de l’inspection du travail, d’unités spécialisées sur le risque « amiante », les « réseaux risques particuliers amiante », s’inscrit dans le cadre de ce renforcement.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part du temps opérationnel de l'ANACT consacré au plan santé au travail
 
 <!-- tableau id=p143-t648 pages=143 -->
-2.1 – Part du temps opérationnel de l'ANACT consacré au plan santé au travail (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5175,10 +5171,10 @@ Les données sont extraites de l’outil de gestion analytique du temps Saraweb 
 
 Le quatrième plan santé au travail (PST 4) devrait être adopté en fin d'année 2021. Il devrait reprendre les grandes thématiques du PST 3 afin d’assurer une continuité de la politique publique menée en santé et sécurité au travail. Le nombre d’actions qui seront pilotées ou co-pilotées par l’Anact reste en cours de détermination. Il semble ainsi préférable de maintenir un niveau de l’indicateur équivalent à celui de 2021 (65 %).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions
 
 <!-- tableau id=p144-t272 pages=144 -->
-2.2 – Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5224,10 +5220,10 @@ L’indicateur 3.1 mesure la part des entreprises et des salariés concernés pa
 
 L’indicateur 3.2 mesure le délai d’extension par l’administration du travail des accords de branche. En effet, l’État, par la procédure d’extension qui permet de rendre applicable à l’ensemble d’un champ professionnel un accord collectif négocié par des organisations syndicales de salariés et d’employeurs représentatives dans ce champ, est garant de la légalité de la norme conventionnelle et assure ainsi les conditions nécessaires à son développement. La question du délai de la procédure d’extension apparaît ainsi essentielle afin de ne pas pénaliser la négociation collective.
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Part des entreprises et des salariés concernés par une négociation collective dans l'enquête annuelle "dialogue social"
 
 <!-- tableau id=p145-t582 pages=145 -->
-3.1 – Part des entreprises et des salariés concernés par une négociation collective dans l'enquête annuelle "dialogue social" (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5254,10 +5250,10 @@ Les données recueillies en année N sont celles de l'année N-1, compte tenu de
 
 En 2021, les acteurs de la négociation collective, tant au niveau de la branche que de l’entreprise, continuent de s’approprier progressivement les outils à leur disposition pour renforcer le dialogue social. Toutefois, dans le contexte d'incertitude lié à la crise sanitaire qui s’est poursuivie en 2021 et à ses conséquences sur la vie des entreprises, il est probable que l'évolution du nombre d'accords conclus marque le pas en 2021, comme il l’a fait en 2020, eu égard au contexte sanitaire qui a entravé les négociations de branche et d’entreprise. Cependant, force est de constater qu’elle s’est également révélée un puissant levier pour faire face à la crise. Ainsi, entre avril et juin 2020, près de 5 300 accords d’entreprise portant spécifiquement sur des mesures permettant de faire face aux conséquences économiques et sociales de l’épidémie de COVID-19 ont été conclus, dont 1 480 dans les entreprises de moins de 50 salariés. En 2022, sous réserve de l’évolution favorable du contexte sanitaire, on prévoit ainsi une reprise du dialogue social dans les entreprises de toutes tailles.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Délai d'extension par l'administration du travail des accords de branche
 
 <!-- tableau id=p146-t422 pages=146 -->
-3.2 – Délai d'extension par l'administration du travail des accords de branche (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5310,10 +5306,10 @@ En matière de lutte contre les fraudes au détachement, il convient de pouvoir 
 <!-- p. 148 -->
 <!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
 <!-- tableau id=p148-t189 pages=148 -->
-4.1 – Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5350,10 +5346,10 @@ Les prévisions pour 2021 et 2022 sont ajustées en conséquence et intègrent l
 <!-- p. 149 -->
 <!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 149 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- tableau id=p149-t189 pages=149 -->
-4.2 – Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6419,10 +6415,10 @@ Enfin, l’hypothèse d’une sortie de la crise sanitaire en 2022 permet d’en
 
 #### Historique des réalisations et prévisions avec les surcoûts de crise sanitaire :
 
-### INDICATEUR
+### INDICATEUR 2.2 – Efficience de la fonction achat
 
 <!-- tableau id=p178-t601 pages=178 -->
-2.2 – Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6448,10 +6444,10 @@ Le commissariat général au développement durable (CGDD) va déployer le nouve
 
 Les ministères sociaux valoriseront les résultats dans un suivi annuel de ces objectifs de performance des achats publics ainsi que les actions menées pour y parvenir.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Respect des coûts et délais des grands projets
 
 <!-- tableau id=p179-t395 pages=179 -->
-2.3 – Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6496,10 +6492,10 @@ La maquette de performance de cet objectif a évolué en 2021, afin de mieux mes
 
 - « Occasion de voir » : il s’agit d’un nouveau champ, permettant d’apprécier les contacts de la population avec les messages diffusés par la DARES.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Notoriété des travaux d'Études, statistiques, recherche et évaluation
 
 <!-- tableau id=p180-t405 pages=180 -->
-3.1 – Notoriété des travaux d'Études, statistiques, recherche et évaluation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

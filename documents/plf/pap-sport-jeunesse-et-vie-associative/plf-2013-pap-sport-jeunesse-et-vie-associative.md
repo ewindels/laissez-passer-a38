@@ -400,9 +400,9 @@ Par ailleurs, le ministère soutient activement les politiques menées en faveur
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p019-t569 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t569 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -634,9 +634,9 @@ Afin d’assurer la compétitivité sportive de la France, le ministère chargé
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p026-t157 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t157 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2016 Cible |
@@ -2623,9 +2623,9 @@ Une mission de service civique revêt un caractère de mission d'intérêt gén�
 
 ### INDICATEUR 1.2 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
+<!-- tableau id=p085-t646 pages=85 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p085-t646 pages=85 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

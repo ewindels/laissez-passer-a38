@@ -596,10 +596,7 @@ Les sites Internet du groupe proposent ainsi de l’information, des jeux ou des
 <!-- p. 28 -->
 <!-- entete-page: 28 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
-<!-- tableau id=p028-t124 pages=28 -->
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique
 
 <!-- tableau id=p028-t160 pages=28 -->
 (du point de vue du citoyen)

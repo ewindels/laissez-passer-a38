@@ -579,17 +579,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p027-t127 pages=27 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive |
-| INDICATEUR 1.1 mission Pratique sportive des publics prioritaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p027-t308 pages=27 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de licences des jeunes de 14 à 20 ans | % | 53,5 | 53,7 | 50,6 | 53,9 | 54,0 | 51,2 |
@@ -663,16 +659,11 @@ Les 46,04 M€ de crédits consacrés à la professionnalisation du mouvement sp
 
 ### Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
-<!-- tableau id=p030-t152 pages=30 -->
-Promouvoir la rigueur financière et l'efficacité des fédérations sportives
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p030-t232 pages=30 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de fédérations sportives présentant une situation financière fragile | nombre | 7 | 9 | 9 | 9 | 7 | 8 |
@@ -725,16 +716,11 @@ Enfin il convient de souligner la baisse régulière, depuis 2008, du nombre de 
 
 ### Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
-<!-- tableau id=p031-t522 pages=31 -->
-Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rang sportif de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p031-t602 pages=31 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2016 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été | rang | 6 | 6 | 5 | 5 | 6 | 5 |
@@ -828,16 +814,11 @@ En outre, la liste des activités éligibles à la validation des acquis de l’
 
 ### Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p035-t292 pages=35 -->
-Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
-
-|  |
-| --- |
-| INDICATEUR 4.1 Proportion de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Proportion de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p035-t386 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de sportifs de haut niveau ayant bénéficié d’un suivi médical complet | % | 80 | 82 | 90 | 85 | 77 | 95 |
@@ -894,16 +875,11 @@ L’indicateur 4.2 a vocation à illustrer la mise en œuvre des préconisations
 
 ### Adapter la formation aux évolutions des métiers
 
-<!-- tableau id=p037-t152 pages=37 -->
-Adapter la formation aux évolutions des métiers
-
-|  |
-| --- |
-| INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p037-t244 pages=37 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme du champ sport | % | 79,2 | 77,4 | 81 | 80 | 74,1 | 82 |
@@ -2947,17 +2923,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes |
-| INDICATEUR 1.1 mission Part des jeunes engagés dans le service civique et peu ou pas diplômés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
 <!-- tableau id=p087-t308 pages=87 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de jeunes de niveau VI ou V parmi les jeunes qui commencent une mission de service civique | % | 23,71 | 24,4 | 30 | 25 | 25 | 33 |
@@ -2984,11 +2956,11 @@ Source des données : données collectées annuellement par l’Agence du Servic
 <!-- p. 88 -->
 <!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
-### INDICATEUR 1.3
-
-Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence française du Programme européen "Jeunesse en action" (AFPEJA) ou ERASMUS + jeunesse (du point de vue du citoyen)
+### INDICATEUR 1.3 Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence française du Programme européen "Jeunesse en action" (AFPEJA) ou ERASMUS + jeunesse
 
 <!-- tableau id=p088-t207 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence française du Programme européen "Jeunesse en action" 'AFPEJA) ou ERASMUS + jeunesse | % | 20,4 | 22,5 | 22 | 23 | 24,5 | 23 |
@@ -3023,16 +2995,11 @@ Les obstacles rencontrés par les JAMO en matière de mobilité peuvent être tr
 
 ### Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
 
-<!-- tableau id=p089-t336 pages=89 -->
-Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p089-t430 pages=89 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) | % | 25 | 26 | 27 | 27 | 22 | 28 |
@@ -3074,16 +3041,11 @@ La contribution des bénévoles à la mise en œuvre du projet associatif suppos
 
 ### Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM) avec hébergement
 
-<!-- tableau id=p090-t520 pages=90 -->
-Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM) avec hébergement
-
-|  |
-| --- |
-| INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p090-t601 pages=90 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de contrôles effectués et le nombre d'accueils avec hébergement | % | 13.1 | 9,8 | 15 | 11 | 10,2 | 16 |

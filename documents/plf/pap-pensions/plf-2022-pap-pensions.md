@@ -918,10 +918,10 @@ dépenses complètes SRE au titre des PCMR + dépenses complètes CGR au titre d
 
 montant des PCMR (y compris soldes de réserves du régime de l’année correspondante) x 0,01
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p034-t581 pages=34 -->
-1.1 – Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +970,10 @@ La prévision actualisée 2021 et les cibles 2022 et 2023 sont en amélioration 
 
 La comparaison avec des coûts de gestion qui seraient construits de manière similaire pour d’autres régimes de retraite est favorable au régime État. Cette comparaison doit évidemment être très prudente, eu égard aux différences de processus et de réglementation des régimes, de périmètre exact des activités prises en compte dans le champ de l'indicateur, et de taux facial de cotisations de retraite acquittées au titre des agents gestionnaires du régime.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p035-t696 pages=35-36 -->
-1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +1030,10 @@ Ce contexte implique donc une prévision fine de l’évolution tant des dépens
 
 L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue entre la dépense constatée et la prévision de dépense de pensions au sens strict, c’est-à-dire hors dépenses de transferts inter-régimes et en particulier hors dépenses de compensations, inscrite au projet de loi de finances. Il est décliné en trois sous-indicateurs  : un sous-indicateur global, un sous-indicateur hors effet de la revalorisation des pensions, qui fait abstraction de l’erreur liée à ce paramètre et un sous-indicateur hors effet de la revalorisation des pensions et des changements de comportements de départs à la retraite par rapport à la prévision. On rappelle que les pensions sont revalorisées selon l’évolution de l’indice des prix à la consommation hors tabac, en application des dispositions des articles L. 341-6 et L. 161-23-1 du code de la sécurité sociale. A partir de 2019, cette revalorisation intervient le 1er janvier, hors les pensions d’invalidité, revalorisées au 1er avril.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p037-t471 pages=37 -->
-2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,10 +1502,10 @@ L’activité principale des régimes du FSPOEIE et du RATOCEM est le service de
 
 La gestion du régime des ouvriers d’État est confiée à la Caisse des dépôts et consignations, à l’exception du processus de liquidation qui est à la charge de l’employeur. La reconnaissance du droit, pour être effective, requiert son accord. Ainsi, lors du départ à la retraite de l’ouvrier d’État, la Caisse des dépôts et consignations contrôle et approuve les États de liquidation adressés par le ministère dont il relève.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p052-t420 pages=52 -->
-1.1 – Coût du processus de contrôle d'une liquidation (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1535,10 +1535,10 @@ Les prévisions 2021 et 2022 du coût unitaire d’un contrôle de liquidation �
 <!-- p. 53 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p053-t187 pages=53 -->
-1.2 – Dépenses de gestion pour 100€ de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1580,10 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 <!-- p. 54 -->
 <!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p054-t172 pages=54 -->
-2.1 – Taux de récupération des indus et trop-versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1610,10 +1610,10 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 
 À titre d’information, l’âge moyen à la date de radiation des contrôles, calculé à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances, s’est établi sur le flux 2019 à 60,5 ans. Suite aux réformes des retraites passées, il devrait continuer à progresser en raison de l’allongement de la durée de cotisation et du recul des âges d’ouverture des droits à la retraite et d’annulation de la décote (réforme 2010).
 
-### INDICATEUR
+### INDICATEUR 3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p054-t703 pages=54 -->
-3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

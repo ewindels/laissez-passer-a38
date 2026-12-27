@@ -337,16 +337,11 @@ Le programme reflète également les priorités sectorielles de la politique d�
 
 ### OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-<!-- tableau id=p018-t244 pages=18 -->
-OBJECTIF n° 1 : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
-
-| INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du contribuable)
+### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t289 pages=18 -->
+(du point de vue du contribuable)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1948,9 +1943,9 @@ Tonnes d’équivalent CO2 évitées (sous-indicateur 2.1.1) Les engagements fin
 
 ### INDICATEUR 3.1 : Concentration des subventions
 
+<!-- tableau id=p061-t646 pages=61 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p061-t646 pages=61 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

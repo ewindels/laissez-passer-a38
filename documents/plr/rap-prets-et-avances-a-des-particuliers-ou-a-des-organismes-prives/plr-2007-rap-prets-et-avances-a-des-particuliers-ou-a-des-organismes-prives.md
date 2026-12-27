@@ -451,17 +451,13 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser les conditions de prise de fonction et d’exercice des missions des agents de l’État à l’étranger |
-| INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- tableau id=p023-t286 pages=23 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de jours entre la date de réception de la demande et la date de validation par l’ordonnateur | Jours | 19 | 20 | 10 | 10 | 9 | 8 |
@@ -747,17 +743,13 @@ ACTION n° 01 : Prêts pour le développement économique et social
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p035-t127 pages=35 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Appuyer les dispositifs de sauvegarde des entreprises |
-| INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p035-t274 pages=35 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social | Ratio | 0,05 | 0,07 | 0,10 | 0,10 | 0,33 | 0,10 |

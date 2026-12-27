@@ -711,10 +711,7 @@ Le désir d’obtenir des résultats sportifs au plus haut niveau peut parfois c
 
 Le troisième évalue le ratio entre les contrôles effectués lors de compétitions et en dehors des compétitions. Les analyses réalisées à l’occasion des contrôles en compétition portent sur la recherche de substances interdites plus nombreuses que celles recherchées à l’occasion des contrôles hors compétition. L’amélioration de la qualité des contrôles en compétition devrait produire un effet dissuasif sur le recours aux produits dopants et donc conduire à une diminution progressive du nombre de cas positifs, traduisant ainsi une efficacité accrue de la politique de prévention et de répression. Pour les contrôles hors compétition (pratique beaucoup plus récente), l’objectif est d’améliorer le ciblage, ce qui pourrait rendre la diminution du nombre de cas positifs plus lente que pour les contrôles en compétition. Le quatrième indicateur mesure le nombre de sportifs de haut niveau déclarés positifs aux contrôles anti-dopage.
 
-<!-- tableau id=p034-t274 pages=34 -->
-| INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
 <!-- tableau id=p034-t316 pages=34 -->
 (du point de vue du citoyen)

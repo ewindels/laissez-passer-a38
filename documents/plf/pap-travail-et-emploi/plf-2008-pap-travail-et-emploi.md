@@ -629,10 +629,7 @@ Précisions méthodologiques : Le délai de satisfaction se définit comme la du
 
 Explications sur l’indicateur : Le taux de sortie durable, en cohérence avec les indicateurs du Service Public de l’Emploi, donne une meilleure représentation de la réinsertion durable que le taux de sortie brut (il gomme les effets de radiation suivis d’une réinscription immédiate). Les séries passées de cet indicateur permettront de comparer le PAP-ND et le suivi mensuel des demandeurs d’emploi quant à leur efficacité sur les sorties durables sans préjudice des effets de conjoncture. Alors que les données actuellement disponibles sont obtenues par rapport à la date d’entrée en PAP-ND, les données fournies en fin 2007 seront calculées par rapport à la date d’inscription sur la liste. Le nouveau mode de calcul s’appliquera aux données des années antérieures et permettra ainsi d’obtenir la vision d’une série complète. Dans l’attente des données de la nouvelle série, les prévisions et cibles sont fixées en variation annuelle de taux. Précisions méthodologiques : Ratio (nombre de demandeurs d’emploi sortis depuis plus de 6 mois du chômage, 18 mois après l’inscription sur la liste / nombre total de demandeurs d’emploi de la cohorte mensuelle). Le résultat annuel est égal au rapport entre la somme des numérateurs correspondant aux cohortes mensuelles de juillet n-2 à juin n-1 inclus et la somme du nombre de demandeurs d’emploi des cohortes de juillet n-2 à juin n-1 inclus. En complément des données fournies par l’indicateur, l’enquête emploi de l’INSEE pourrait permettre d’avoir une vision de la durabilité de l’emploi des anciens chômeurs. Source des données : ANPE
 
-<!-- tableau id=p029-t430 pages=29 -->
-| INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.4 : Taux d’accès à un parcours qualifiant des demandeurs d’emploi adressés par l’ANPE à l’AFPA
 
 <!-- tableau id=p029-t473 pages=29 -->
 (du point de vue du citoyen)
@@ -2836,10 +2833,7 @@ Précisions méthodologiques : Montant des sommes contrôlées sur le montant de
 
 La voie de l’apprentissage concourt au développement de la qualification initiale des jeunes, parallèlement à la formation sous statut scolaire. Le fonctionnement des centres de formation des apprentis (CFA) ainsi que le versement de primes à l’employeur relèvent désormais des conseils régionaux et (ou) des entreprises (taxe d’apprentissage). L’État intervient pour faciliter ce mode d’accès à une qualification professionnelle sanctionnée par un diplôme ou un titre par des exonérations de charges sociales, des avantages fiscaux, et par une affectation d’une fraction de la taxe d’apprentissage, aux conseils régionaux, au travers des deux sections du Fonds national de modernisation et de développement de l’apprentissage. La première section remplace le Fonds national de péréquation de la taxe d’apprentissage entre les régions et la seconde section permet principalement de contribuer au financement des contrats d’objectifs et de moyens conclus entre l’État et les conseils régionaux. Le contrat de professionnalisation, issu de la négociation interprofessionnelle des partenaires sociaux (accord du 20 septembre 2003) et de la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social, s’est substitué aux contrats d’orientation, d’adaptation et de qualification. L’État participe au développement de cette forme d’acquisition d’une qualification par l’exonération des cotisations patronales de sécurité sociale des contrats de professionnalisation en faveur des jeunes de moins de 26 ans ainsi que des contrats souscrits par les demandeurs d’emploi âgés de 45 ans et plus.
 
-<!-- tableau id=p097-t586 pages=97 -->
-| INDICATEUR 5.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage (CDI, CDD, contrats en alternance) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 5.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage (CDI, CDD, contrats en alternance)
 
 <!-- tableau id=p097-t628 pages=97 -->
 (du point de vue du citoyen)

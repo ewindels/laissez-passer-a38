@@ -992,17 +992,13 @@ Pour compenser un contexte socio-économique dégradé, les écoles en éducatio
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun
 
 <!-- tableau id=p033-t332 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) - total | % | nd | nd | 85 | 85 | 79,1 | 85 |
@@ -1149,16 +1145,11 @@ L’indicateur 1.4 « scolarisation des élèves du premier degré en situation 
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p037-t376 pages=37 -->
-Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p037-t456 pages=37 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 | Nb | 23 | 24 | 23 | 24 | 24 | 22 |
@@ -2288,17 +2279,13 @@ INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p069-t127 pages=69 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants |
-| INDICATEUR 1.1 mission Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun dans l'enseignement public |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun dans l'enseignement public
 
 <!-- tableau id=p069-t332 pages=69 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) - total | % | s.o. | s.o. | s.o. | s.o | s.o | s.o. |
@@ -2618,16 +2605,11 @@ Comme en 2016, l’indicateur « pourcentage de postes spécialisés en ULIS occ
 
 ### Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p079-t164 pages=79 -->
-Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p079-t244 pages=79 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 80 | 79,5 | 82 | 82 | n.d | 80 |
@@ -2765,16 +2747,11 @@ Par ailleurs, le niveau de formation et de diplôme demeure toujours déterminan
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-<!-- tableau id=p082-t484 pages=82 -->
-Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p082-t564 pages=82 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 | Nombre | 28 | 25 | 29 | 27 | 26 | 29 |
@@ -4406,17 +4383,13 @@ La communauté éducative doit se mobiliser dans la durée, pour que la confianc
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p126-t127 pages=126 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté
 
-|  |
-| --- |
-| OBJECTIF N° 1 Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté |
-| INDICATEUR 1.1 Taux d’absentéisme des élèves |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
 <!-- tableau id=p126-t320 pages=126 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) au collège | % | 3,2 | 3,5 | 2 | 3 | 3,6 | 2 |
@@ -4542,16 +4515,11 @@ Afin de renforcer l’influence des délégués pour la vie lycéenne dans l'ét
 
 ### Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
 
-<!-- tableau id=p130-t152 pages=130 -->
-Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année
 
 <!-- tableau id=p130-t232 pages=130 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) ensemble des élèves | % | 71,7 | n.d. | 80 | s.o. | s.o. | 90 |
@@ -6101,17 +6069,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p170-t127 pages=170 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire |
-| INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun
 
 <!-- tableau id=p170-t332 pages=170 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) | % | s.o | s.o | 92,5 | 92,5 | 87,2 (± 2,4) | 92,5 |
@@ -6252,16 +6216,11 @@ Les indicateurs 1.3 (taux de redoublement) et 1.4 (proportion d’élèves venan
 
 ### Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
 
-<!-- tableau id=p173-t164 pages=173 -->
-Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
-
-|  |
-| --- |
-| INDICATEUR 2.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun
 
 <!-- tableau id=p173-t256 pages=173 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit (domaine 1) | % | s.o | 87,6 (±2,4) | s.o | s.o | s.o | s.o |
@@ -6434,16 +6393,11 @@ Dans les établissements d’enseignement privés sous contrat, la fluidité des
 
 ### Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
-<!-- tableau id=p177-t164 pages=177 -->
-Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
-
-|  |
-| --- |
-| INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p177-t244 pages=177 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur. | % | 80 | 79,5 | 82 | 82 | n.d | 80 |
@@ -6559,16 +6513,11 @@ Par ailleurs, le niveau de formation et de diplôme demeure toujours déterminan
 
 ### Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
-<!-- tableau id=p180-t158 pages=180 -->
-Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
-
-|  |
-| --- |
-| INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p180-t238 pages=180 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. 1er degré - Taux de couverture des notifications d’affectation en ULIS écoles | % | 86,1 | 85,3 | 92 | 92 | n.d | 96,5 |
@@ -7986,17 +7935,13 @@ Les principales mesures conduites en 2017 sont les suivantes :
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p215-t127 pages=215 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réussir la programmation et la gestion des grands rendez-vous de l'année scolaire |
-| INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p215-t320 pages=215 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Postes enseignants du premier degré | nombre | 1 204 | 1 008 | < 750 | < 750 | 1 074 | < 500 |
@@ -8243,16 +8188,11 @@ Pour le second degré, l’efficacité de l’utilisation du potentiel de rempla
 
 ### Optimiser les moyens des fonctions support
 
-<!-- tableau id=p222-t218 pages=222 -->
-Optimiser les moyens des fonctions support
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense de fonctionnement par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p222-t298 pages=222 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement courant : moyenne nationale | euro | 1 186 | 1 254 | < 1 100 | < 1 250 | 1 191 | < 1 000 |
@@ -12277,17 +12217,13 @@ Enfin, la volonté d'adaptation, d'innovation et d'expérimentation de l'apparei
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p315-t127 pages=315 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle |
-| INDICATEUR 1.1 Taux de réussite aux examens |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de réussite aux examens
 
 <!-- tableau id=p315-t320 pages=315 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BTSA | % | 79,3 | 77,2 | - | 76 | 75.9 | - |
@@ -12348,16 +12284,11 @@ Ces résultats positifs, tant en matière de réussite aux examen que, plus impo
 
 ### Optimiser la gestion de la formation initiale scolaire
 
-<!-- tableau id=p317-t152 pages=317 -->
-Optimiser la gestion de la formation initiale scolaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût unitaire de formation par élève pour l'État (enseignement agricole public) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p317-t232 pages=317 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire de formation par élève pour l'État dans les lycées publics | € | 9 493 | ND | 9 590 | 9 590 | 9 719 | 9 490 |

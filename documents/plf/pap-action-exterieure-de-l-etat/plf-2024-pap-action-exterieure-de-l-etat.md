@@ -984,9 +984,9 @@ Les spécificités du ministère, notamment sa forte présence à l’étranger,
 
 #### 3.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p031-t209 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t209 pages=31 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -1045,9 +1045,9 @@ Globalement, le ratio entretien lourd/SUB continuera d’augmenter au cours du t
 
 #### 3.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p032-t502 pages=32 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p032-t502 pages=32 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -1100,9 +1100,9 @@ Les deux projets supérieurs à 5 M€ sont :
 
 #### 3.3 – Efficience de la fonction achat
 
+<!-- tableau id=p033-t528 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t528 pages=33 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

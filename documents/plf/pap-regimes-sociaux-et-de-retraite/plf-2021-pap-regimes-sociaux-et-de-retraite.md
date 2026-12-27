@@ -391,10 +391,10 @@ Si les négociations n’ont pas encore été engagées à ce jour, elles devrai
 <!-- p. 17 -->
 <!-- entete-page: PLF 2021 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p017-t172 pages=17 -->
-1.1 – Niveau des embauches de conducteurs en contrepartie des départs en CFA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +438,10 @@ La caisse de prévoyance et de retraite du personnel de la SNCF (CPRPSNCF) est u
 
 La troisième COG, qui a été approuvée par le Conseil d’administration de l’organisme le 28 juin 2018, couvre la période 2018-2021. Son ambition est de consolider les avancées des deux premières COG tout en poursuivant la modernisation de la caisse et l’amélioration de la qualité du service rendu pour les affiliés dans une optique de recherche accrue d’efficience. En cohérence avec les objectifs du programme gouvernemental « Action publique 2022 », les moyens contractualisés doivent permettre à la caisse, tout en réalisant des économies importantes sur son fonctionnement, d’approfondir sa politique de digitalisation et de poursuivre la rénovation de ses systèmes d’information (refonte de son SI vieillesse). S’agissant des dépenses de fonctionnement, l’effort d’économies demandé à la caisse représente une diminution de 15 % sur la période 2018-2021. S’agissant des dépenses de personnel, la caisse sera soumise à un effort de réduction de ses effectifs de 2 % par an. La caisse poursuivra également la modernisation de son siège marseillais ce qui devrait conduire à terme à une baisse des coûts de fonctionnement du bâtiment et continuera à optimiser son patrimoine immobilier en lien avec la réduction de ses effectifs et l’évolution des modalités de stockage de ses archives. Dans un souci de cohérence, les indicateurs du programme destinés à suivre la qualité de la gestion de la caisse reprennent les indicateurs définis par le catalogue des indicateurs cibles communs de l’ensemble des organismes de sécurité sociale.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p018-t486 pages=18 -->
-2.1 – Dépenses de gestion pour 1 € de prestations servies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,10 +467,10 @@ Les années 2022 et 2023 n’étant pas prises en compte dans la COG actuelle de
 <!-- p. 19 -->
 <!-- entete-page: PLF 2021 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 19 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p019-t158 pages=19 -->
-2.2 – Coût unitaire d'une primo liquidation de pension de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -491,10 +491,10 @@ Pour les années 2020-2021, couvertes par la COG actuelle, la masse salariale s�
 
 Pour les années 2022-2023, non couvertes par la COG actuelle, la variation des prévisions est liée à celle du nombre de pensions de droit direct mises en paiement dont la baisse s’explique notamment par la pyramide des âges des cotisants du régime spécial et la montée en charge des réformes passées.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p019-t548 pages=19 -->
-2.3 – Taux de récupération des "indus" (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,10 +525,10 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’es
 
 La caisse de retraites du personnel de la RATP (CRP RATP) est un organisme de sécurité sociale de droit privé, doté de la personnalité morale et placé sous la tutelle de l’État. Elle est chargée d’une mission de service public au profit des agents et anciens agents du cadre permanent de la RATP ainsi que de leurs ayants droit. Le décret constitutif de la caisse de retraite de la RATP a prévu l'élaboration et la signature avec l’État d’une « convention d’objectifs et de gestion » (COG). Dans un souci de cohérence, les indicateurs du programme destinés à suivre la qualité de la gestion de la caisse reprennent les indicateurs cibles communs des organismes de sécurité sociale. La troisième COG (2017-2020) a été approuvée par le Conseil d’administration de la CRP RATP du 11 octobre 2017 et signée le 19 octobre 2017. Son ambition est de permettre un accès à une offre de service complète aux affiliés et promouvoir une caisse efficiente et socialement responsable.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p020-t448 pages=20 -->
-3.1 – Dépenses de gestion pour 1 € de prestations servies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +554,10 @@ Pour calculer les prévision 2021 – 2023, la caisse a reconduit le coût de ge
 <!-- p. 21 -->
 <!-- entete-page: PLF 2021 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 21 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p021-t182 pages=21 -->
-3.2 – Coût unitaire d'une primo liquidation de pension de retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,10 +582,10 @@ En revanche le recrutement de personnel sous convention Ucanss à la place de pe
 
 Ainsi pour 2021 - 2023, même si le régime de la RATP connaît aussi un creux démographique avec une diminution du nombre de primo liquidation, le coût unitaire d'une primo liquidation augmente peu, de 59 euros pour 2020 on passe à 60 euros en 2023.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p021-t644 pages=21 -->
-3.3 – Taux de récupération des "indus" (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,10 +1310,10 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 
 3) Taux de recouvrement : Dans le domaine des recettes, l’établissement a pour mission d’émettre et de recouvrer les titres de cotisations des marins (y compris pensionnés et chômeurs) et contributions des armateurs, dont le produit représente désormais un peu moins de 10 % des recettes. C’est un objectif de performance sur une action déterminante – la contribution des bénéficiaires du régime – pour la légitimité d’appel à la solidarité nationale et inter-régimes. L’efficacité du recouvrement (hors départements d’outre-mer) est mesurée par le calcul du taux de recouvrement global, qui met en évidence la différence entre les recettes potentielles et les recettes réelles de l’établissement, tout en indiquant l’efficacité globale des services chargés de collecter les recettes.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p040-t745 pages=40 -->
-1.1 – Coût unitaire d'une primo liquidation de pension retraite (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,10 +1335,10 @@ L'actualisation de la prévision 2020 tient compte d'un niveau d'exécution des 
 
 La prévision 2021 (807 €) tient compte d'une diminution du nombre de primo liquidation et qui impacte défavorablement le coût unitaire.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p041-t360 pages=41 -->
-1.2 – Dépenses de gestion pour 1 € de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,10 +1366,10 @@ La prévision 2021 est établie en hypothèse haute, sur la base d’une recondu
 <!-- p. 42 -->
 <!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de recouvrement « global »
 
 <!-- tableau id=p042-t158 pages=42 -->
-1.3 – Taux de recouvrement « global » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1869,10 +1869,10 @@ La nature « fermée » de ces deux régimes conduit à une diminution mécaniqu
 
 ### 1 – Optimiser la gestion des régimes
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p059-t457 pages=59 -->
-1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,10 +1899,10 @@ Le régime ne disposant plus d'actif cotisant, il n'y aura plus de primo-liquida
 <!-- p. 60 -->
 <!-- entete-page: 60 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 1€ de prestations servies (caisse des mines)
 
 <!-- tableau id=p060-t158 pages=60 -->
-1.2 – Dépenses de gestion pour 1€ de prestations servies (caisse des mines) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1921,10 +1921,10 @@ Mode de calcul : cet indicateur rapporte le montant de la rémunération de la C
 
 Les prévisions de cet indicateur sont le reflet des prévisions démographiques du régime dont le nombre d'affiliés diminue progressivement. les coûts de gestion sont, pour le régime d'assurance vieillesse des mines, encadrés par une convention d'objectifs et de gestion conclue pour la période 2020-2023.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA)
 
 <!-- tableau id=p060-t461 pages=60 -->
-1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1964,10 +1964,10 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 
 Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou ne disposant que de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi fort que pour d’autres régimes. En revanche, dès lors que ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de récupération des indus et trop versés
 
 <!-- tableau id=p061-t396 pages=61 -->
-2.1 – Taux de récupération des indus et trop versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

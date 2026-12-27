@@ -432,9 +432,9 @@ Les deux sous-indicateurs 2.1.1 et 2.1.2, qui jusqu’en 2013 retraçaient la di
 
 ### INDICATEUR 2.1 : Diffusion de la presse
 
+<!-- tableau id=p021-t334 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t334 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1303,9 +1303,9 @@ L’accès du public aux bibliothèques et le développement de la lecture const
 
 ### INDICATEUR 1.1 : Fréquentation des bibliothèques
 
+<!-- tableau id=p050-t709 pages=50 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p050-t709 pages=50 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

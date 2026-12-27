@@ -647,14 +647,9 @@ ACTION n° 11 : Stratégie et prospective
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer l’information du citoyen sur les actions du Gouvernement (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information du citoyen sur les actions du Gouvernement (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales
 
 <!-- tableau id=p026-t274 pages=26 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -2362,14 +2357,9 @@ ACTION n° 02 : Action sociale interministérielle
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p079-t127 pages=79 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Connaître l’emploi public et promouvoir une gestion prévisionnelle des effectifs (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Connaître l’emploi public et promouvoir une gestion prévisionnelle des effectifs (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
 <!-- tableau id=p079-t274 pages=79 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |

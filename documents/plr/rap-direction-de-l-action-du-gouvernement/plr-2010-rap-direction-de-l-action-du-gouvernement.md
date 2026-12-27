@@ -875,9 +875,9 @@ ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxi
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p032-t265 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t265 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4056,9 +4056,9 @@ Dans le même esprit, la mesure de la fréquentation du site du CCNE pourrait à
 
 ### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
+<!-- tableau id=p118-t250 pages=118 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p118-t250 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

@@ -392,17 +392,13 @@ En 2020, ce programme fait état une sous-exécution substantielle (particulièr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t128 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Amélioration de la qualité des réseaux de distribution
 
-|  |
-| --- |
-| OBJECTIF 1 – Amélioration de la qualité des réseaux de distribution |
-| INDICATEUR 1.1 – Résorption des départs mal alimentés (DMA) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p019-t278 pages=19 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des départs mal alimentés résorbés en N-2 avec l’aide du CAS FACE | % | 29 | 35 | 27 | 18 | 17,19 | 28 |
@@ -415,10 +411,10 @@ Données issues des inventaires biennaux réalisés par les AODE, renseignées e
 
 Les données portant sur le stock de DMA et le nombre de DMA résorbés avec et sans l’aide du FACE en N-2 sont renseignées dans l’inventaire de l’année N.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p019-t492 pages=19 -->
-1.2 – Sécurisation des réseaux basse tension en fils nus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

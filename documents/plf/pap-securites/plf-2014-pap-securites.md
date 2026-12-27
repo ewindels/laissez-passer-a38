@@ -573,9 +573,9 @@ Enfin, cinq objectifs et dix-neuf indicateurs (comprenant quarante sous-indicate
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) des personnes constatés en zone police
 
+<!-- tableau id=p022-t373 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t373 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -603,9 +603,9 @@ Les valeurs cibles (actualisation 2013, prévision 2014 et cible 2015) ont été
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone police
 
+<!-- tableau id=p023-t169 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t169 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -647,9 +647,9 @@ consacré par les services territoriaux à une alimentation exhaustive des empre
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
+<!-- tableau id=p024-t612 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t612 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -906,9 +906,9 @@ La conduite sous l’empire d’un état alcoolique est à l’origine de 10 % d
 
 ### INDICATEUR 4.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p030-t452 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t452 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2618,9 +2618,9 @@ L’indicateur 1.2 mesure l’évolution du niveau de délinquance en matière d
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie
 
+<!-- tableau id=p079-t602 pages=79 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p079-t602 pages=79 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2648,14 +2648,11 @@ Afin d’orienter à la baisse les faits constatés en matière de violences phy
 
 \12. - l’amélioration de l’information et de l’accueil du public, favorisés s’agissant des personnes les plus vulnérables, par l’action des brigades de protection des familles ; 13. - la facilitation des dispositifs d’aide aux victimes comme le déploiement des intervenants sociaux en gendarmerie ; 14. - la poursuite des actions partenariales notamment à travers les instances locales de coproduction de sécurité et de prévention (conseils locaux ou intercommunaux de sécurité et de prévention de la délinquance - CLSPD ou CISPD) ; 15. - la fiabilité accrue de la remontée des statistiques de la délinquance. Les prévisions et cibles en PAP 2013 ne concernent pas les mêmes données pour les années 2013-2015 ci-dessus. La volonté du programme de réduire globalement le nombre des atteintes volontaires à l’intégrité physique des personnes est maintenue.
 
-<!-- tableau id=p080-t574 pages=80 -->
-| INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie |
-| --- |
-<!-- /tableau -->
-
-(du point de vue du citoyen)
+### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie
 
 <!-- tableau id=p080-t619 pages=80 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2694,9 +2691,9 @@ Cet objectif consiste à renforcer la qualité de l’action opérationnelle et 
 
 ### INDICATEUR 2.1 : Taux d’élucidation ciblés
 
+<!-- tableau id=p082-t438 pages=82 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p082-t438 pages=82 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2940,10 +2937,7 @@ La gendarmerie nationale agit pour réduire les missions périphériques de la g
 <!-- p. 88 -->
 <!-- entete-page: 88 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
-<!-- tableau id=p088-t124 pages=88 -->
-| INDICATEUR 3.2 : Taux de capacité opérationnelle des escadrons de gendarmerie mobile (EGM) en ordre public |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.2 : Taux de capacité opérationnelle des escadrons de gendarmerie mobile (EGM) en ordre public
 
 <!-- tableau id=p088-t160 pages=88 -->
 (du point de vue du citoyen)
@@ -2998,9 +2992,9 @@ L’indicateur 4.4 « indice d’efficacité des opérations de contrôle de vit
 
 ### INDICATEUR 4.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p089-t463 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t463 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5851,9 +5845,9 @@ Cet objectif répond à l’action 1 « Préparation et gestion des crises ». L
 
 ### INDICATEUR 1.1 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p161-t402 pages=161 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p161-t402 pages=161 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5941,10 +5935,7 @@ Les nouvelles cibles à la hausse (par rapport à celles figurant au PAP 2013, i
 
 L’objectif n°3 reflète le dispositif de performance attaché à l’action 2 « préparation et interventions spécialisées des moyens nationaux », et plus particulièrement à la sous-action 22 portant sur les moyens spécialisés terrestres des UIISC. Ces unités sont chargées de mettre en œuvre le contrat opérationnel de la DGSCGC et de répondre ainsi en urgence aux différentes crises. Dans ce cadre, les UIISC assurent une astreinte opérationnelle permanente et un entraînement spécifique continu afin de maximiser le potentiel d’engagement. L’indicateur 3.1 permet de mesurer l’adéquation entre les moyens (effectifs, matériels) et les missions effectuées. Il met ainsi en avant la capacité opérationnelle des unités à réagir avec leurs moyens et techniques spécifiques. Leur taux d’engagement mesuré dans les indicateurs, recouvre les missions suivantes : feux de forêts, catastrophes naturelles et technologiques, crise sanitaire, assistance aux populations et participation à la gestion de crise.
 
-<!-- tableau id=p163-t313 pages=163 -->
-| INDICATEUR 3.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Taux d’activités opérationnelles des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
 <!-- tableau id=p163-t350 pages=163 -->
 (du point de vue du contribuable)
@@ -5973,9 +5964,9 @@ L’objectif n° 4 reflète le dispositif de performance attaché à l’action 
 
 ### INDICATEUR 4.1 : Durée moyenne de la visite programmée pour hélicoptères de type 600 h (ou 24 mois) et 800 h (ou 24 mois)
 
+<!-- tableau id=p164-t206 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t206 pages=164 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5995,10 +5986,7 @@ Mode de calcul : La valeur de l’indicateur est égale à la division de la dur
 
 La hausse envisagée de la cible s’explique par le vieillissement des appareils et le passage d’un pas de maintenance de 600 h de vol à un pas de 800 h de vol réalisé au cours des années 2012 et 2013. En effet le vieillissement des hélicoptères engendre nécessairement un accroissement des délais de visite. La nouvelle cible de 95 jours (contre 76 jours portés au PAP 2013, programme 161, indicateur 3.1), impose une moyenne légèrement en deçà de la prévision actualisée pour 2013. Elle correspond à l’augmentation par rapport aux réalisations des années antérieures, matérialisant le passage de la révision de 600 à 800 heures.
 
-<!-- tableau id=p164-t502 pages=164 -->
-| INDICATEUR 4.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
 <!-- tableau id=p164-t538 pages=164 -->
 (du point de vue de l’usager)
@@ -6029,9 +6017,9 @@ L’objectif n°5 reflète le dispositif de performance attaché à l’action 2
 
 ### INDICATEUR 5.1 : Taux d’évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
+<!-- tableau id=p165-t333 pages=165 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p165-t333 pages=165 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6155,9 +6143,9 @@ L’objectif n° 8 reflète le dispositif de performance attaché à l’action 
 
 ### INDICATEUR 8.1 : Capacité opérationnelle des moyens nationaux
 
+<!-- tableau id=p168-t157 pages=168 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p168-t157 pages=168 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

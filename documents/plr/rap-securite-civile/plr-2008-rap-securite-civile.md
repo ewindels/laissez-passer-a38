@@ -562,17 +562,13 @@ ACTION n° 04 : Neutralisation des engins explosifs
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p024-t127 pages=24 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer un appui aérien à la lutte contre les feux de forêts |
-| INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux" |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p024-t274 pages=24 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flottille bombardiers d’eau amphibies | % | 89,9 | 94.8 | 95 |  | 95.4 | 95 |
@@ -645,12 +641,7 @@ L’augmentation du coût global de l’heure de vol s’explique principalement
 
 ### OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
 
-<!-- tableau id=p026-t178 pages=26 -->
-OBJECTIF n° 3 : Optimiser la capacité des moyens terrestres nationaux de lutte contre les feux de forêts
-
-| INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux" |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p026-t221 pages=26 -->
 (du point de vue du contribuable)
@@ -685,17 +676,15 @@ Numérateur : effectifs en opération ou en alerte. Dénominateur : effectif tot
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p027-t126 pages=27 -->
-ANALYSE DES RÉSULTATS
+Le résultat s’inscrit dans la continuité des années antérieures. Il permet à nouveau de constater que la totalité du temps d’activité des effectifs est consacré au service opérationnel.
 
-|  |
-| --- |
-| Le résultat s’inscrit dans la continuité des années antérieures. Il permet à nouveau de constater que la totalité du temps d’activité des effectifs est consacré au service opérationnel. OBJECTIF n° 5 : Optimiser le coût d’exploitation de la flotte du Groupement d’Hélicoptères de la Sécurité Civile (GHSC) |
-| INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### OBJECTIF n° 5 : Optimiser le coût d’exploitation de la flotte du Groupement d’Hélicoptères de la Sécurité Civile (GHSC)
+
+### INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
 <!-- tableau id=p027-t276 pages=27 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de disponibilité totale de la flotte | % | 79,1 | 78.3 | 80 |  | 77 | 82 |
@@ -1992,17 +1981,13 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p064-t127 pages=64 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser les mesures de prévention et de lutte contre les feux de forêt |
-| INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p064-t262 pages=64 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colonnes prévisionnelles | ratio | 0.04 | 0.03 | 0.12 |  | 0 | 0.12 |

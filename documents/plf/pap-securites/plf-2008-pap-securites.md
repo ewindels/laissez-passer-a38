@@ -2327,10 +2327,7 @@ Précisions méthodologiques : Sources des données : les bulletins d’analyse 
 
 Objectif rattaché à l'action 01 : Ordre et sécurité publics Cet objectif vise à améliorer l’organisation du service des unités afin que la présence des gendarmes sur la voie publique réponde aux besoins de la population et coïncide, après analyse, avec les lieux et les périodes de manifestation des délinquants. Les mesures d’organisation mises en œuvre, notamment la création des communautés de brigades, permettent de réduire les tâches non productives de sécurité. L’indicateur 5.1 mesure l’impact de la présence de la gendarmerie sur la voie publique sur l’évolution de la délinquance. Une présence accrue et mieux ciblée des gendarmes sur le terrain permet de prévenir la commission des faits délictueux. Pour que l'action de la surveillance générale ait un impact positif sur la délinquance de voie publique, le résultat de l'indicateur doit être supérieur à un. L’indicateur 5.2 rend compte de la présence de la gendarmerie sur la voie publique, y compris dans les quartiers urbains ou périurbains sensibles. Il traduit également la performance de l'arme en ce qui concerne la réduction des charges administratives, en ce sens que le temps dégagé peut être réinvesti en présence préventive sur la voie publique. La cible de résultat doit évoluer à la hausse. L’indicateur 5.3 traduit la pertinence des dispositifs mis en place pour faire face aux nécessités d’intervention sur le terrain. Il permet de mesurer la qualité de la réponse transmise au citoyen en termes de délais d’interventions nocturnes faisant suite à son appel téléphonique. La cible de résultat doit évoluer à la baisse.
 
-<!-- tableau id=p084-t520 pages=84 -->
-| INDICATEUR 5.1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP) |
-| --- |
-<!-- /tableau -->
+## INDICATEUR 5.1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
 
 <!-- tableau id=p084-t562 pages=84 -->
 (du point de vue du citoyen)

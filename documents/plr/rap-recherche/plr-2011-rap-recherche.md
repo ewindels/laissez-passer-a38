@@ -1393,9 +1393,9 @@ ACTION n° 15 : Pilotage et support du programme
 
 ##### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p043-t265 pages=43 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p043-t265 pages=43 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1438,9 +1438,9 @@ Historique des valeurs en %
 
 ##### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés (L/M/D) trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p044-t169 pages=44 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p044-t169 pages=44 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2010 Cible PAP 2011 |
@@ -2644,9 +2644,9 @@ Une amélioration de l’occupation des locaux est attendue dans les prochaines 
 
 ##### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p065-t339 pages=65 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p065-t339 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2969,9 +2969,9 @@ Le montant des contrats de recherche poursuit sa progression en valeur absolue (
 
 ##### INDICATEUR 9.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p072-t329 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t329 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -11402,10 +11402,7 @@ Champ : ensemble des ménages ordinaires de France métropolitaine.
 
 Ces taux résultent de données pondérées. Ces pondérations sont provisoires pendant 4 ans puisqu’elles sont calées sur le recensement de la population qui nécessite une enquête annuelle lourde dont les résultats arrivent bien plus tard que les remontées de l'enquête emploi. Ainsi la pondération d’une année n n'est définitive qu'à partir de juin n+4. C'est pourquoi les taux calculés pour les années 2009 et 2010 ont été revus et sont légèrement différents des taux indiqués au PAP et RAP antérieurs.
 
-<!-- tableau id=p225-t489 pages=225 -->
-| INDICATEUR 1.2 : Évolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 1.2 : Évolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p225-t526 pages=225 -->
 (du point de vue du citoyen)
@@ -11480,12 +11477,9 @@ Cet indicateur permet d’apprécier la progression du taux de couverture des be
 
 Mode de calcul : Nombre de places * 100 / nombre de boursiers
 
-<!-- tableau id=p227-t561 pages=227 -->
 Source des données : CNOUS/CROUS - Sous-direction des systèmes d’information et des études statistiques DGESIP/DGRI.
 
-| INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p227-t597 pages=227 -->
 (du point de vue de l’usager)
@@ -13136,9 +13130,9 @@ ACTION n° 14 : Moyens généraux et d’appui à la recherche
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p275-t265 pages=275 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p275-t265 pages=275 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -13323,9 +13317,9 @@ Au cours de l’année 2011, le montant des ressources apportées aux opérateur
 
 ##### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p283-t224 pages=283 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p283-t224 pages=283 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -17387,9 +17381,9 @@ ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p382-t265 pages=382 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p382-t265 pages=382 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -17442,10 +17436,7 @@ Commentaires techniques
 
 Mode de calcul : le pourcentage du sous-indicateur 2.1.2 « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est obtenu en divisant le produit de ces redevances par le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le calcul est ensuite pondéré sous forme de moyenne triennale glissante : la réalisation 2011 est la moyenne des années 2009 à 2011. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes. Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
-<!-- tableau id=p384-t446 pages=384 -->
-| INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p384-t482 pages=384 -->
 (du point de vue du contribuable)
@@ -17520,9 +17511,9 @@ La part des co-publications des opérateurs réalisées avec des partenaires des
 
 ##### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p386-t683 pages=386 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p386-t683 pages=386 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -19783,9 +19774,9 @@ ACTION n° 07 : Développement des satellites de météorologie
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p442-t277 pages=442 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p442-t277 pages=442 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -21575,9 +21566,9 @@ ACTION n° 15 : Charges nucléaires de long terme des installations du CEA
 
 ##### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p492-t277 pages=492 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p492-t277 pages=492 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -24203,10 +24194,7 @@ Mode de calcul : Publications scientifiques de rang « A » annuelles, rapporté
 
 Indicateur 2.1 : Les retours financiers sur les titres de propriété intellectuelle détenus représentent une ressource marginale des Écoles des mines, de l’Institut Télécom et de Supélec. L’essentiel de la valorisation de la recherche, hors enseignement, est, en effet, effectué dans le cadre de contrats prévoyant que la propriété intellectuelle résultant des travaux revient au partenaire industriel. Les redevances afférentes sont donc, pour ces établissements, des revenus fortement irréguliers puisqu’elles sont liées à la situation économique des entreprises qui mettent en œuvre les brevets. Le taux élevé constaté en 2009 s’explique par des redevances reçues par l’Institut Télécom sur le brevet des turbocodes (dont la propriété est partagée avec France Télécom) ainsi que par la cession d'un brevet sur le captage de CO2 par Mines ParisTech. Les redevances perçues par les établissements sont revenues à leur niveau courant en 2010 et ont légèrement baissé en 2011. Indicateur 2.2 : Sur tous les périmètres considérés, les résultats dépassent les prévisions et attestent d’un bon niveau d’autofinancement de la recherche, dont une part très significative correspond à des financements privés. Indicateur 2.3 : Le nombre de publications de rang A est stable sur la période, et conforme aux objectifs, ce qui montre que la production scientifique des Écoles des mines, de l’Institut Télécom et du GENES est visible dans les publications scientifiques internationales. OBJECTIF n° 3 : Contribuer au développement des entreprises technologiquement innovantes
 
-<!-- tableau id=p564-t644 pages=564 -->
-| INDICATEUR 3.1 : Ecart du taux de croissance sur trois ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires |
-| --- |
-<!-- /tableau -->
+##### INDICATEUR 3.1 : Ecart du taux de croissance sur trois ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires
 
 <!-- tableau id=p564-t681 pages=564 -->
 (du point de vue du citoyen)
@@ -24303,9 +24291,9 @@ L’indicateur est estimé au moment de la rédaction du RAP, de fait les donné
 
 ##### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p567-t186 pages=567 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p567-t186 pages=567 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -28357,9 +28345,9 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 ##### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p678-t277 pages=678 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p678-t277 pages=678 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

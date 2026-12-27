@@ -500,9 +500,9 @@ Le déploiement d'une stratégie numérique complète constituait un axe central
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p023-t534 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t534 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1659,9 +1659,9 @@ L’indicateur de fréquentation des concerts des formations musicales, soit le 
 
 ### INDICATEUR 2.1 : Audience des antennes de Radio France
 
+<!-- tableau id=p061-t157 pages=61 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p061-t157 pages=61 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

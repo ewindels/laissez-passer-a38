@@ -712,9 +712,9 @@ La cible 2013 et les prévisions 2012 laissent présager la poursuite du dévelo
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p033-t157 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t157 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -731,9 +731,9 @@ Sources des données : Tableaux de suivi des éditeurs - validation par l’OJD 
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p033-t386 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t386 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1732,10 +1732,7 @@ On remarque que l'effet crise s'est nettement accéléré en 2010 puisque le nom
 
 L'indicateur retenu en matière de soutien à la création est l'évolution du rapport entre le nombre de productions aidées et le nombre total de productions nouvelles commercialisées. La valeur cible pour 2013 maintenue à un taux constant par rapport à 2010 témoigne à la fois de l'augmentation du nombre de productions aidées, en réponse au besoin d'un soutien au renouvellement des talents, mais aussi de la hausse du nombre total de productions nouvelles grâce à l'efficacité des mesures.
 
-<!-- tableau id=p068-t198 pages=68 -->
-| INDICATEUR 3.1 : Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- tableau id=p068-t234 pages=68 -->
 (du point de vue du citoyen)
@@ -3847,9 +3844,9 @@ Ce nouvel indicateur mesure le nombre de vidéos vues sur les sites de France 24
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p134-t431 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t431 pages=134 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

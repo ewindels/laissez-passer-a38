@@ -700,17 +700,13 @@ ACTION n° 04 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser le succès du cinéma français en France et à l’étranger |
-| INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
 <!-- tableau id=p028-t262 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | % | 44,5 | 36,2 | 38-40 | 40-44 | 45,7 | 40 |
@@ -1715,17 +1711,13 @@ ACTION n° 04 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p059-t127 pages=59 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Consolider l’industrie des programmes audiovisuels |
-| INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés
 
 <!-- tableau id=p059-t262 pages=59 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage du COSIP notifié aux dix premières sociétés | % | 19,7 | 18,06 | 20-22 | - | 18,43 | 22-23 |
@@ -1760,12 +1752,7 @@ Le chiffre d’affaires à l’exportation des industries françaises de program
 
 ### OBJECTIF n° 2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle
 
-<!-- tableau id=p060-t210 pages=60 -->
-OBJECTIF n° 2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle
-
-| INDICATEUR 2.1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
 
 <!-- tableau id=p060-t253 pages=60 -->
 (du point de vue du contribuable)
@@ -2298,17 +2285,13 @@ ACTION n° 02 : Fonction support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p078-t127 pages=78 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité |
-| INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective
 
 <!-- tableau id=p078-t262 pages=78 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des radios bénéficiant d’une subvention sélective | % | 78 | 92 | 80 | 90 | 92 | 80 |

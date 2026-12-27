@@ -547,17 +547,13 @@ ACTION n° 01 : France Télévisions
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p026-t127 pages=26 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne |
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique
 
 <!-- tableau id=p026-t286 pages=26 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression des investissements dans la création rapportée à la progression de la ressource publique | % | 101 | 142 | 100 | 100 | 118 | ≥ 100 |
@@ -1215,17 +1211,13 @@ ACTION n° 01 : ARTE France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p049-t127 pages=49 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation axée sur la création française et européenne |
-| INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique
 
 <!-- tableau id=p049-t286 pages=49 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression des investissements dans la création rapportée à la progression de la ressource publique | % | 371 | 120 | 0 | 31 | 73 | 83 |
@@ -1828,17 +1820,13 @@ ACTION n° 01 : Radio France
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p072-t127 pages=72 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’adresser au public le plus large, en proposant une programmation de qualité |
-| INDICATEUR 1.1 : Audience des antennes de Radio France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Audience des antennes de Radio France
 
 <!-- tableau id=p072-t262 pages=72 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radio France | % | 26,0 | 25,7 | ≥ 25,3 | 25,5 | 25,8 | ≥ 25,3 |
@@ -3024,17 +3012,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme  n° 845
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p111-t127 pages=111 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel |
-| INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p111-t262 pages=111 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2015 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des fonds menacés de dégradation sauvegardée en numérique | % | 45 | 54 | 52 | 56 | 62 | 100 |
@@ -3648,17 +3632,13 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme  n° 846
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p131-t127 pages=131 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Garantir le passage à la télévision tout numérique selon le calendrier fixé par les pouvoirs publics
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir le passage à la télévision tout numérique selon le calendrier fixé par les pouvoirs publics |
-| INDICATEUR 1.1 : Respect du calendrier fixé par les pouvoirs publics |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Respect du calendrier fixé par les pouvoirs publics
 
 <!-- tableau id=p131-t274 pages=131 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Respect du calendrier fixé par les pouvoirs publics | Oui / Non |  |  | Oui | Oui | Oui | Oui |

@@ -676,10 +676,10 @@ L’indicateur 1.1 « évolution du nombre de crimes et délits de victimes en 
 
 L’indicateur 1.2 « évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police » mesure les faits constituant des AAB tels que les vols avec ou sans violence, les destructions et les dégradations.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p023-t587 pages=23 -->
-1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,10 +727,10 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 
 - le déploiement de dispositifs d’accompagnement des victimes avec, notamment, la mise en place de la plateforme de signalement des violences sexuelles et sexistes. Tous les faits de violences intrafamiliales font l'objet d'un traitement spécifique.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police
 
 <!-- tableau id=p024-t645 pages=24 -->
-1.2 – Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,10 +797,10 @@ Pour la police nationale, six indicateurs rattachés à cette mission permettent
 
 - L’indicateur 2.6 « taux d’engagement des effectifs sur le terrain » est remplacé par le "nombre d'heures de patrouille sur la voie publique".
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'élucidation ciblés
 
 <!-- tableau id=p026-t315 pages=26 -->
-2.1 – Taux d'élucidation ciblés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -827,10 +827,10 @@ Afin de poursuivre les efforts concernant les taux d'élucidation des vols avec 
 
 - accélère la diffusion et le recoupement des renseignements, en multipliant, dans le cadre de la police de sécurité du quotidien et des actions partenariales avec les acteurs locaux.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p026-t739 pages=26-27 -->
-2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,10 +883,10 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 <!-- p. 28 -->
 <!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Généralisation de la police technique et scientifique
 
 <!-- tableau id=p028-t163 pages=28 -->
-2.3 – Généralisation de la police technique et scientifique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -921,10 +921,10 @@ Afin de maintenir l'orientation à la hausse du taux de couverture des cambriola
 
 - de poursuivre la modernisation des outils de prélèvement et d'analyse. De nouveaux dispositifs organisationnels ou techniques, actuellement ou prochainement déployés, sont susceptibles d’influer sur le niveau de ces taux en 2022. D'ici la fin de l'année 2021, le SNPS déploiera de nouveaux terminaux de signalisation. En outre, dans un avenir proche, les empreintes des individus enregistrées dans le FAED feront l'objet d'une consultation systématique et automatisée de la base de données biométriques du système d'information Schengen (SIS). Cette consultation permettra aux enquêteurs d'obtenir un retour rapide sur des éventuels signalements enregistrés sur cette application européenne.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Recentrage des forces sur leur coeur de métier
 
 <!-- tableau id=p028-t745 pages=28 -->
-2.4 – Recentrage des forces sur leur coeur de métier (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,10 +948,10 @@ Mode de calcul :
 
 La notion de mission périphérique s'entend comme un regroupement de mission hors cœur de métier ou pour lesquelles un prescripteur extérieur recourt légalement aux moyens des forces de sécurité. A titre d’illustration, les missions de soutien au ministère de la justice, de gardes de bâtiments publics, d’escortes, de services d'ordre, de procurations, de contrôles techniques des véhicules légers, de participations aux commissions administratives de sécurité et d'accessibilité ainsi que certaines missions d’assistance sont considérées comme des missions périphériques. En 2019, la progression du taux de missions périphériques s’explique en grande partie par la forte hausse des heures consacrées aux activités relatives aux élections européennes.
 
-### INDICATEUR
+### INDICATEUR 2.5 – Délai moyen d'intervention
 
 <!-- tableau id=p029-t447 pages=29 -->
-2.5 – Délai moyen d'intervention (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,10 +977,10 @@ Afin de s’orienter vers un délai moyen d’intervention nocturne inférieur �
 <!-- p. 30 -->
 <!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.6 – Nombre d’heures de patrouille de voie publique effectuées par la police nationale
 
 <!-- tableau id=p030-t158 pages=30 -->
-2.6 – Nombre d’heures de patrouille de voie publique effectuées par la police nationale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,10 +1011,10 @@ L’indicateur 3.1.1 « part d’engagement des forces mobiles en prévention
 
 L’indicateur 3.1.2 « part d’engagement des forces mobiles en maintien d’ordre public », permet de mesurer la capacité opérationnelle des forces mobiles à se recentrer vers son cœur d’activité, à savoir le maintien de l’ordre.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Engagement des forces mobiles
 
 <!-- tableau id=p030-t714 pages=30 -->
-3.1 – Engagement des forces mobiles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1064,10 @@ Ces deux indicateurs ont vocation à montrer les effets de l’action dissuasive
 <!-- p. 32 -->
 <!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de tués en zone police
 
 <!-- tableau id=p032-t177 pages=32 -->
-4.1 – Nombre de tués en zone police (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1100,10 @@ Afin de réorienter à la baisse le nombre de tués sur les routes dans le respe
 
 La dissuasion, c’est-à-dire la présence ostensible sur le bord des routes et la répression ciblée des infractions graves, contribue également à cette politique de lutte contre la violence routière.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
 <!-- tableau id=p032-t574 pages=32 -->
-4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,10 +1131,10 @@ Il est à noter que la modification du L.234-3 du code la route permet dorénava
 
 La pandémie a eu des conséquences en matière de dépistage de l’alcoolémie, les règles sanitaires empêchant l’utilisation des éthylotests électroniques.
 
-### INDICATEUR
+### INDICATEUR 4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
 <!-- tableau id=p033-t331 pages=33 -->
-4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1168,10 @@ L’objectif est de renforcer la communication de la police nationale sur la qua
 
 - l’indicateur 5.1.2 « taux d’obtention d’un rendez-vous dans les 10 jours après une préplainte en ligne » mesure la capacité des services de police à finaliser l’enregistrement des plaintes dans des délais réduits.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Délai de prise en charge de l'usager après l'arrivée au commissariat
 
 <!-- tableau id=p034-t306 pages=34 -->
-5.1 – Délai de prise en charge de l'usager après l'arrivée au commissariat (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,10 +1200,10 @@ Afin de maintenir un délai de prise en charge de l'usager inférieur à 20 minu
 
 - la généralisation du dispositif de pré-plainte qui permet de réduire les délais d'obtention d'un rendez-vous.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Taux d'obtention d'un rendez-vous dans les 10 jours après une pré-plainte en ligne
 
 <!-- tableau id=p034-t642 pages=34 -->
-5.2 – Taux d'obtention d'un rendez-vous dans les 10 jours après une pré-plainte en ligne (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,10 +1231,10 @@ Le taux d’obtention d’un rendez-vous dans les 10 jours suite à une pré-pla
 
 Le décret 61-1066 du 26 septembre 1961 institue l’indemnité journalière d’absence temporaire (IJAT) en faveur des personnels des compagnies républicaines de sécurité se déplaçant en unité ou fraction d’unité dans les départements métropolitains et les départements d’outre-mer. Elle est exonérée d’impôt sur le revenu, en application du 23° ter de l’article 81 du code général des impôts, introduit par la loi de finances pour 2017.
 
-### INDICATEUR
+### INDICATEUR 6.1 – Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- tableau id=p035-t386 pages=35 -->
-6.1 – Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3221,10 +3221,10 @@ Un nouvel indicateur genré "nombre de femmes victimes de violences physiques no
 
 L’indicateur 1.2 « Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie » mesure le niveau de délinquance en matière d’AAB enregistrées par la gendarmerie. Cet agrégat concerne tous les faits de vols avec ou sans violences (tels les cambriolages, les vols simples, les vols liés à l’automobile), ainsi que les destructions et dégradations. Il permet de mesurer l'action de la gendarmerie dans la lutte contre la délinquance d'appropriation. L’indicateur 1.2 détaille notamment le niveau des cambriolages de résidences (principales et secondaires) et en présente le taux pour 1 000 logements en zone gendarmerie.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p088-t724 pages=88-89 -->
-1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3293,10 +3293,10 @@ GGD/COMGEND) ainsi que par le réseau des 2 300 correspondants territoriaux pré
 
 - la démarche de réponse systématique pour chaque violence intra-familiale (VIF) déclarée.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie
 
 <!-- tableau id=p090-t341 pages=90 -->
-1.2 – Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3401,10 +3401,10 @@ L’indicateur 2.5 « Nombre d’heures de patrouille de voie publique » rem
 
 L’indicateur 2.6 « Délai moyen d’intervention » mesure le délai moyen d’intervention des patrouilles de gendarmerie après un engagement par le centre opérationnel et de renseignement de la gendarmerie (CORG) ou le planton de l'unité élémentaire. Il témoigne de la qualité du service rendu aux usagers et révèle l’efficacité de la permanence opérationnelle de la gendarmerie, ainsi que la pertinence de son maillage territorial sur une zone très étendue.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'élucidation ciblés
 
 <!-- tableau id=p092-t525 pages=92 -->
-2.1 – Taux d'élucidation ciblés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3450,10 +3450,10 @@ Afin d’orienter à la hausse les taux d’élucidation, la gendarmerie nationa
 
 - créé les structures d’enquête ad hoc nécessaires aux traitements des phénomènes identifiés.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p093-t370 pages=93 -->
-2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3523,10 +3523,10 @@ Afin de renforcer la lutte contre l’immigration irrégulière, la gendarmerie 
 
 - s’appuie sur une chaîne fonctionnelle « immigration irrégulière », renouvelée par un nouveau schéma de formation spécifique et intégré, favorisant la formation des personnels (enquêteurs « immigration irrégulière ») par une mise en œuvre décentralisée (formateur relais « immigration irrégulière »). Ces enquêteurs spécialisés bénéficient d’un appui juridique et technique permanent de la part de la DGGN. Au 15 juin 2021, ce sont 24 militaires de la gendarmerie nationale, représentant 20 formations administratives, qui ont été qualifiés formateur relais « immigration irrégulière ».
 
-### INDICATEUR
+### INDICATEUR 2.3 – Généralisation de la police technique et scientifique
 
 <!-- tableau id=p094-t609 pages=94 -->
-2.3 – Généralisation de la police technique et scientifique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3582,10 +3582,10 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 
 - étudie la possibilité de simplifier la technique du prélèvement buccal actuellement employée en vue d’une signalisation génétique par tout agent préleveur, tout en optimisant tant la qualité de l’échantillon que le résultat de son analyse au laboratoire.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Recentrage des forces sur le coeur de métier
 
 <!-- tableau id=p095-t603 pages=95 -->
-2.4 – Recentrage des forces sur le coeur de métier (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3623,10 +3623,10 @@ Il s’agit à la fois de mesures internes à l’institution mais aussi de mesu
 
 L’année 2022 permettra d’approfondir la démarche, notamment au niveau de l’administration centrale, et de poursuivre la mise en œuvre de mesures déjà décidées. La « hotline » reste disponible afin de permettre à tous les personnels de l’institution de proposer des pistes d’amélioration ou d’allègement des processus.
 
-### INDICATEUR
+### INDICATEUR 2.5 – Nombre d'heures de patrouille de voie publique
 
 <!-- tableau id=p096-t394 pages=96 -->
-2.5 – Nombre d'heures de patrouille de voie publique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3665,10 +3665,10 @@ Afin d’atteindre l’objectif fixé et d’améliorer l’empreinte au sol, la
 
 - développe la politique de sécurité du quotidien axée sur la proximité avec la population et le contact avec les usagers.
 
-### INDICATEUR
+### INDICATEUR 2.6 – Délai moyen d'intervention
 
 <!-- tableau id=p097-t213 pages=97 -->
-2.6 – Délai moyen d'intervention (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3734,10 +3734,10 @@ Cet indicateur mesure la part de l’engagement des forces mobiles en préventio
 
 Cet indicateur traduit la capacité de la GM à renforcer la visibilité de la gendarmerie sur le territoire et sa proximité avec la population. Les EGM constituent une ressource complémentaire à la manœuvre des unités territoriales. Ils constituent un levier précieux pour agir plus efficacement sur des phénomènes de délinquance et des situations ciblées lorsqu’ils sont dégagés de leur rôle dans le cadre du maintien de l’ordre public.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Engagement des forces mobiles
 
 <!-- tableau id=p098-t505 pages=98 -->
-3.1 – Engagement des forces mobiles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3802,10 +3802,10 @@ L’indicateur 4.2 « Indice d’efficacité du dépistage d’alcoolémie sur 
 
 L’indicateur 4.3 « Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiant ». Il mesure l’efficacité de l’action opérationnelle des unités face aux risques d’accidents impliquant la consommation de produits stupéfiants comme cause ou facteur aggravant.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de tués en zone Gendarmerie
 
 <!-- tableau id=p099-t718 pages=99 -->
-4.1 – Nombre de tués en zone Gendarmerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3843,10 +3843,10 @@ Afin d’orienter à la baisse les accidents de la circulation routière, la gen
 
 - une communication externe choisie, afin d’étendre l’impact des contrôles et d’en faciliter la compréhension par les usagers.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
 <!-- tableau id=p100-t557 pages=100 -->
-4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3880,10 +3880,10 @@ Afin de maintenir un taux d'efficacité satisfaisant, la gendarmerie nationale 
 
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière sont ainsi menées dans les zones accidentogènes, en fonction des pics de fréquentation, autour des établissements de nuit, des zones touristiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité.
 
-### INDICATEUR
+### INDICATEUR 4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
 <!-- tableau id=p101-t364 pages=101 -->
-4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3929,10 +3929,10 @@ L’indicateur 5.1 « Taux de satisfaction des usagers » mesure de manière g
 
 L’indicateur 5.2 « Efficacité de la brigade numérique » mesure la qualité de service de la brigade numérique que ce soit sur le plan de la satisfaction des usagers que sur la réactivité des opérateurs de cette unité.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de satisfaction des usagers
 
 <!-- tableau id=p102-t419 pages=102 -->
-5.1 – Taux de satisfaction des usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3969,10 +3969,10 @@ Les campagnes d’évaluation de la qualité de l’accueil se poursuivent. La c
 <!-- p. 103 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 103 -->
 
-### INDICATEUR
+### INDICATEUR 5.2 – Efficacité de la brigade numérique
 
 <!-- tableau id=p103-t174 pages=103 -->
-5.2 – Efficacité de la brigade numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5595,10 +5595,10 @@ L’indicateur retenu est le nombre annuel de personnes décédées dans les 30 
 
 Cet indicateur de l’accidentalité en métropole et outre-mer constitue l’indicateur de suivi de l’efficacité de la politique de sécurité routière. Il est conforme à celui de l’Union européenne.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p141-t473 pages=141 -->
-1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5678,10 +5678,10 @@ Les indicateurs retenus sont :
 
 - le coût unitaire d’obtention d’un permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- tableau id=p143-t521 pages=143 -->
-2.1 – Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6556,10 +6556,10 @@ La surface de terrain brûlé est fonction de l’intensité de l’aléa climat
 
 - Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne « saison feux » : plus le chiffre obtenu est bas, plus le dispositif est réputé efficace.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p170-t627 pages=170 -->
-1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux" (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6608,10 +6608,10 @@ Pour les hélicoptères, le cycle de programmation des visites de chaque apparei
 
 Pour les avions, le suivi de cet indicateur dépend étroitement de l’adéquation entre le risque et le niveau d’alerte, et de la capacité du titulaire (Sabena technics) du marché de MCO (maintenance en condition opérationnelle) à tenir ses engagements en termes de performance dans la réalisation des interventions sur les appareils pour assurer leur disponibilité.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
 <!-- tableau id=p171-t558 pages=171 -->
-2.1 – Efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6637,10 +6637,10 @@ La réduction de la flotte d'hélicoptères à 34 appareils sur une cible de 38,
 <!-- p. 172 -->
 <!-- entete-page: 172 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux de disponibilité opérationnelle des avions de la sécurité civile
 
 <!-- tableau id=p172-t213 pages=172 -->
-2.2 – Taux de disponibilité opérationnelle des avions de la sécurité civile (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6678,10 +6678,10 @@ L’intensité de la menace terroriste et le niveau d’expertise acquis par le 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 173 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p173-t189 pages=173 -->
-3.1 – Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6710,10 +6710,10 @@ Mais la destruction est surtout fonction de la disponibilité des sites de destr
 
 La faible disponibilité des terrains militaires sur lesquels peut s'effectuer la destruction des munitions anciennes et les capacités limitées de destruction de munitions chimiques ont un effet direct sur les résultats et les prévisions. Malgré la forte augmentation des opérations de collecte (+15% sur le premier semestre 2021 par rapport à 2020), le volume de munitions stockées demeure globalement stable (+0,5% sur 12 mois, d'août 2020 à juillet 2021).
 
-### INDICATEUR
+### INDICATEUR 3.2 – Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p173-t602 pages=173 -->
-3.2 – Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6779,10 +6779,10 @@ Par ailleurs, une version de secours et de soutien opérationnel a été fournie
 
 Concernant le système NexSIS 18-112 proprement dit, il est composé maintenant d’un système de gestion des alertes (appels et communications d’urgence) terminé en 2021, d’un système d’information géographique très avancé au regard des systèmes existants, et d’un système de gestion des opérations (envoi des moyens de secours, suivi des opérations et suivi en caserne) qui permet l’envoi de premiers échelons. L’année 2021 est mise à profit pour compléter la première version de NexSIS 18-112 et finaliser l’architecture de production. En particulier, la fiabilisation des infrastructures Cloud est indispensable pour un système critique, en s’appuyant sur la stratégie Cloud de l’État. De plus, l’année 2021 voit le lancement du réseau national de collecte des appels d’urgence, qui permettra de fiabiliser et moderniser la collecte de ces appels par les SIS (celle-ci est actuellement assurée par des abonnements contractés individuellement par chaque SIS sur le réseau commuté, technologie obsolète siège de nombreuses pannes). Enfin, un centre de services permettra de créer une chaîne de support, en s’appuyant sur des services opérationnels de l’État déjà existants.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- tableau id=p175-t360 pages=175 -->
-4.1 – Taux de déploiement du système NEXSIS 18-112 au sein des SIS (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

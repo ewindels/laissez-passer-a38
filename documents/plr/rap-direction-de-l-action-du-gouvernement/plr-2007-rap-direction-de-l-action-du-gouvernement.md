@@ -699,17 +699,13 @@ ACTION n° 11 : Stratégie et prospective
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p025-t127 pages=25 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information du citoyen sur les actions du Gouvernement |
-| INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales/crédits propres du SIG utilisés sur l’année pour les campagnes de communication |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Visibilité des campagnes de communication gouvernementales/crédits propres du SIG utilisés sur l’année pour les campagnes de communication
 
 <!-- tableau id=p025-t274 pages=25 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes interrogées dans le cadre du baromètre SIG de la communication et déclarant "avoir l’impression de voir, lire ou entendre régulièrement ou de temps en temps des campagnes d’information coordonnées par le Service d’information du Gouvernement" | % | 60 |  | 61 |  | 62 | 70 |
@@ -2625,17 +2621,13 @@ ACTION n° 02 : Action sociale interministérielle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p082-t127 pages=82 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat |
-| INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
 <!-- tableau id=p082-t274 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Connaissance de leurs effectifs par les départements ministériels | Indice | Non disponible | 12 | 12 | 18 | Non disponible | 18 |

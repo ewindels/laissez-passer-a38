@@ -779,17 +779,13 @@ ACTION n° 06 : Diplomatie de défense
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer une démarche prospective européenne en matière de sécurité et de défense en promouvant une démarche prospective commune |
-| INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective
 
 <!-- tableau id=p028-t274 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coopération européenne en matière de prospective | % | 8.29 | 9.54 | 9.5 | (12) | 10.5 (13.3) | 16 |
@@ -4491,12 +4487,7 @@ ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 #### OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés
 
-<!-- tableau id=p118-t232 pages=118 -->
-OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et interalliés
-
-| INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
 <!-- tableau id=p118-t274 pages=118 -->
 (du point de vue du citoyen)
@@ -4510,10 +4501,7 @@ OBJECTIF n° 1 : Renforcer nos capacités de commandement interarmées et intera
 
 Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008 (Ind 4.1) portant la même dénomination. Indicateur fiable et précis. L’Operation Headquarters (OHQ) est un état-major multinational destiné à conduire, au niveau « stratégique », une opération de l’Union européenne. Non permanent, il est activé sur décision du conseil de l’Union européenne. Il s’adosse, pour sa partie nationale, au Centre de Planification et de Conduite des Opérations (CPCO) dont il prélève une partie des membres en cas d’activation. Les taux d’identification des membres et la proportion de personnel formé selon les règles de l’Union européenne, décrits dans les deux premiers sous-indicateurs « personnel », permettent d’évaluer la capacité à assurer le commandement au niveau requis. Les critères de certification, retenus par l’Union européenne, s’appuient sur ceux de l’OTAN, pour éviter les duplications de formation et d’entraînement ainsi que la multiplication des spécifications des matériels. Le troisième sous-indicateur traduit le pourcentage des critères satisfaits par la France. Sources des données : L'état-major des armées/centre de planification et de conduite des opérations (CPCO) est responsable de la production de l’indicateur depuis l'été 2005. Explications sur la construction de l'indicateur : Le premier sous-indicateur correspond au taux d’avancement du plan de montée en puissance sur le taux initialement prévu (il n’est plus suivi à partir du PAP 2008). Le deuxième sous-indicateur présente le taux de personnel qu’il faut former pour assurer un fonctionnement cohérent de l’état-major une fois que celui-ci est constitué. Le troisième sous-indicateur traduit le résultat entre les critères recherchés et la mise à niveau de ses équipements.
 
-<!-- tableau id=p118-t583 pages=118 -->
-| INDICATEUR 1.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
 
 <!-- tableau id=p118-t626 pages=118 -->
 (du point de vue du citoyen)
@@ -4538,10 +4526,7 @@ Explications sur la construction de l'indicateur : l’indicateur compare le nom
 
 - pour l’armée de l’air : un taux par poste de commandement projetable.
 
-<!-- tableau id=p119-t192 pages=119 -->
-| INDICATEUR 1.3 : Taux de satisfaction des besoins exprimés en matière de renseignement d’intérêt militaire |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 1.3 : Taux de satisfaction des besoins exprimés en matière de renseignement d’intérêt militaire
 
 <!-- tableau id=p119-t234 pages=119 -->
 (du point de vue du citoyen)
@@ -4588,10 +4573,7 @@ Commentaires techniques : Indicateur PLF 2007 conservé au PLF 2008 (ind 3.1) po
 
 Explications sur la construction de l'indicateur : l’indicateur est le ratio des forces effectivement engagées (renfort des forces de présence, capacité de réaction immédiate, capacité de réaction « à temps ») par rapport à celles prévues dans les contrats opérationnels. Ces forces sont exprimées en nombre d’hommes pour permettre une lecture facile. La moyenne présentée intègre les cycles de préparation et d’engagement opérationnels.
 
-<!-- tableau id=p121-t162 pages=121 -->
-| INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
 <!-- tableau id=p121-t204 pages=121 -->
 (du point de vue du citoyen)
@@ -10374,17 +10356,13 @@ ACTION n° 06 : Action sociale
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p265-t127 pages=265 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Respecter les échéances juridiques ou légales
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Respecter les échéances juridiques ou légales |
-| INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois. |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
 <!-- tableau id=p265-t274 pages=265 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réalisation dans les six mois | % | 38 | 0 | 100 | 100 | sans objet | 100 |
@@ -14992,17 +14970,13 @@ ACTION n° 05 : Préparation et  conduite des opérations d’armement
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p388-t127 pages=388 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Mettre à disposition les équipements des armées en maîtrisant les coûts et les délais
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre à disposition les équipements des armées en maîtrisant les coûts et les délais |
-| INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de réalisation des équipements principaux de la composante interarmées
 
 <!-- tableau id=p388-t262 pages=388 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d’armement de la composante interarmées | % | 80,8 | 97,2 | 87,5 |  | 72,8 | 90 |

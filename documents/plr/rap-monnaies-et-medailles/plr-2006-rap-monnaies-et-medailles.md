@@ -641,14 +641,9 @@ ACTION n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Améliorer la qualité de la production (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Améliorer la qualité de la production (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de respect des délais de fabrication |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de respect des délais de fabrication
 
 <!-- tableau id=p029-t262 pages=29 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -658,12 +653,11 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : 1. Calcul : nombre de commandes d’euros où le jour de la délivrance par la production correspond à la date attendue, rapporté au nombre total des commandes d’euros. 2. Unité : % 3. Source : Monnaie de Paris, outil G.P.A.O. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p029-t440 pages=29 -->
-|  |
-| --- |
-| Les programmes annuels des pièces Euros ont été délivrés avant la fin des années considérées pour les trois dernières années ; les délais de réalisation ont été parfaitement respectés grâce notamment à l’anticipation des besoins en euros. OBJECTIF n° 2 : Améliorer la gestion de la production (du point de vue du contribuable) |
-| INDICATEUR 2.1 : Stocks de produits finis par rapport au carnet de commande |
-<!-- /tableau -->
+Les programmes annuels des pièces Euros ont été délivrés avant la fin des années considérées pour les trois dernières années ; les délais de réalisation ont été parfaitement respectés grâce notamment à l’anticipation des besoins en euros.
+
+## OBJECTIF n° 2 : Améliorer la gestion de la production (du point de vue du contribuable)
+
+## INDICATEUR 2.1 : Stocks de produits finis par rapport au carnet de commande
 
 <!-- tableau id=p029-t590 pages=29 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -679,14 +673,11 @@ Commentaires techniques : 1 Calcul : nombre de coupures d’euros produites non 
 
 ## ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p030-t126 pages=30 -->
-ANALYSE DES RÉSULTATS
+Fin 2005 et fin 2006, les quantités de pièces non délivrées correspondaient à des anticipations de productions des années suivantes. Ces avances ont été délivrées au début des années 2006 et 2007. La dégradation du ratio ne correspond donc pas à un excédent de stocks de pièces qui seraient restées  invendues.
 
-|  |
-| --- |
-| Fin 2005 et fin 2006, les quantités de pièces non délivrées correspondaient à des anticipations de productions des années suivantes. Ces avances ont été délivrées au début des années 2006 et 2007. La dégradation du ratio ne correspond donc pas à un excédent de stocks de pièces qui seraient restées  invendues. OBJECTIF n° 3 : Lutter contre la contrefaçon (du point de vue du citoyen) |
-| INDICATEUR 3.1 : Nombre total de pièces soumises au contrôle de la direction des Monnaies et médailles |
-<!-- /tableau -->
+## OBJECTIF n° 3 : Lutter contre la contrefaçon (du point de vue du citoyen)
+
+## INDICATEUR 3.1 : Nombre total de pièces soumises au contrôle de la direction des Monnaies et médailles
 
 <!-- tableau id=p030-t279 pages=30 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -696,12 +687,11 @@ ANALYSE DES RÉSULTATS
 
 Commentaires techniques : Calcul : décompte effectué par le Centre National d’Analyse des Pièces (C.N.A.P.). Unité : nombre de pièces Source : Monnaie de Paris, Centre National d’Analyse des Pièces (C.N.A.P.). ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p030-t439 pages=30 -->
-|  |
-| --- |
-| En 2006, le CNAP français a analysé et enregistré dans la base de données européenne environ 23 400 pièces en euro contrefaites (50 centimes, 1 euro et 2 euros), trouvées en circulation en France principalement lors des opérations de tri automatique effectuées par les centres travaillant avec la Banque de France. Ce chiffre représente plus du double de celui correspondant à l’année 2005 (9 700). OBJECTIF n° 4 : Accroître la productivité (du point de vue du contribuable) |
-| INDICATEUR 4.1 : Chiffre d’affaires/effectifs |
-<!-- /tableau -->
+En 2006, le CNAP français a analysé et enregistré dans la base de données européenne environ 23 400 pièces en euro contrefaites (50 centimes, 1 euro et 2 euros), trouvées en circulation en France principalement lors des opérations de tri automatique effectuées par les centres travaillant avec la Banque de France. Ce chiffre représente plus du double de celui correspondant à l’année 2005 (9 700).
+
+## OBJECTIF n° 4 : Accroître la productivité (du point de vue du contribuable)
+
+## INDICATEUR 4.1 : Chiffre d’affaires/effectifs
 
 <!-- tableau id=p030-t607 pages=30 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1420,14 +1410,9 @@ ACTION n° 05 : Fabrication d’instruments de marque et de garantie
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p055-t127 pages=55 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Améliorer la qualité de la production (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Améliorer la qualité de la production (du point de vue de l’usager) |
-| INDICATEUR 1.1 : Taux de respect des délais de fabrication |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Taux de respect des délais de fabrication
 
 <!-- tableau id=p055-t262 pages=55 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1440,12 +1425,11 @@ Commentaires techniques : 1. Calcul du premier sous-indicateur : nombre de comma
 
 Calcul du second sous-indicateur : moyenne de l’écart, en nombre de jours, entre la date de délivrance réelle par la production et la date attendue par la logistique pour l’ensemble des commandes de monnaies de collection françaises et étrangères. 2. Unité : % 3. Source : Monnaie de Paris, outil G.P.A.O. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p055-t493 pages=55 -->
-|  |
-| --- |
-| Le retard dans le délai de production des monnaies métalliques livrées pour le compte d’états étrangers est  infime et n’excède jamais quelques jours même si ce marché est en forte progression depuis 2005. Le transfert sur Pessac d’une partie de l’activité a contribué à l’amélioration de ce ratio. OBJECTIF n° 2 : Améliorer la gestion de la production (du point de vue du contribuable) |
-| INDICATEUR 2.1 : Stocks de produits finis par rapport au carnet de commande |
-<!-- /tableau -->
+Le retard dans le délai de production des monnaies métalliques livrées pour le compte d’états étrangers est  infime et n’excède jamais quelques jours même si ce marché est en forte progression depuis 2005. Le transfert sur Pessac d’une partie de l’activité a contribué à l’amélioration de ce ratio.
+
+## OBJECTIF n° 2 : Améliorer la gestion de la production (du point de vue du contribuable)
+
+## INDICATEUR 2.1 : Stocks de produits finis par rapport au carnet de commande
 
 <!-- tableau id=p055-t670 pages=55 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

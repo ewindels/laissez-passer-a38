@@ -1230,10 +1230,7 @@ Nombre d’heures de programmes fournis par ARTE France disponibles en mode dél
 <!-- p. 47 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 47 -->
 
-<!-- tableau id=p047-t124 pages=47 -->
-| INDICATEUR 1.4 : Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Part des programmes adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
 <!-- tableau id=p047-t160 pages=47 -->
 (du point de vue de l’usager)

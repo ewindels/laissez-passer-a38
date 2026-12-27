@@ -547,9 +547,9 @@ Source des données : Agence France Trésor
 
 #### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p025-t422 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t422 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
@@ -666,10 +666,7 @@ En application de l’article 123 du Traité sur le fonctionnement de l’Union 
 <!-- p. 29 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 29 -->
 
-<!-- tableau id=p029-t325 pages=29 -->
-| INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT)
 
 <!-- tableau id=p029-t362 pages=29 -->
 (du point de vue du contribuable)
@@ -3046,9 +3043,9 @@ ACTION n° 02 : Instruments de financement du logement
 
 #### INDICATEUR 1.1 : Pourcentage des ressources du fonds d’épargne employé au financement du logement social
 
+<!-- tableau id=p101-t277 pages=101 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p101-t277 pages=101 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

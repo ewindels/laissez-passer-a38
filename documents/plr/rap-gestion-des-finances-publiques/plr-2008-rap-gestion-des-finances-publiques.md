@@ -961,17 +961,13 @@ ACTION n° 09 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal) |
-| INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
 
 <!-- tableau id=p033-t262 pages=33 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des impôts acquittés spontanément à la DGI | % | ND* | 98,03 | 98-98,5 | 98-98,5 | 97,92 | 98-98,5 |
@@ -3209,17 +3205,13 @@ ACTION n° 06 : Systèmes d’information et production de la paye
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p093-t127 pages=93 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat |
-| INDICATEUR 1.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions
 
 <!-- tableau id=p093-t286 pages=93 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions. | % | 82,07 | 85 | 80 | 83 | 85 | 80 |
@@ -4825,17 +4817,13 @@ ACTION n° 05 : Prestations d’appui et support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p140-t127 pages=140 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration |
-| INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions ministériels auprès du grand public |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions ministériels auprès du grand public
 
 <!-- tableau id=p140-t262 pages=140 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de notoriété moyen des projets ou actions ministériels auprès du grand public. | % | 53,34 | 53,77 | 53,5 | 54 | 56,16 | 54,5 |
@@ -6962,17 +6950,13 @@ ACTION n° 06 : Soutien des services opérationnels
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p192-t127 pages=192 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer l’efficacité de la lutte contre les fraudes douanières, la contrebande et les contrefaçons
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’efficacité de la lutte contre les fraudes douanières, la contrebande et les contrefaçons |
-| INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande et de marchandises de contrefaçon |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande et de marchandises de contrefaçon
 
 <!-- tableau id=p192-t286 pages=192 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 5 300 | 5 644 | 5500 | 5 500 | 6 927 | 5500 |
@@ -8731,17 +8715,13 @@ ACTION n° 02 : Action sociale interministérielle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p239-t127 pages=239 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat |
-| INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPEEC |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPEEC
 
 <!-- tableau id=p239-t286 pages=239 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPEEC | % | 64 | 64 | 75 |  | 78 | 100 |

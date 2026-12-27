@@ -394,9 +394,9 @@ Les dossiers de demande d’asile doivent faire l’objet d’un traitement plus
 
 ### INDICATEUR 2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p019-t407 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t407 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1506,9 +1506,9 @@ La très grande majorité des migrants primo-arrivants signataires du contrat d'
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent un titre attestant de leur niveau en langue française
 
+<!-- tableau id=p057-t169 pages=57 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p057-t169 pages=57 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

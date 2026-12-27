@@ -1166,17 +1166,13 @@ ACTION n° 09 : Soutien
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p041-t127 pages=41 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Réussir la fusion
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réussir la fusion |
-| INDICATEUR 1.1 : Déploiement du guichet fiscal unifié |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
 <!-- tableau id=p041-t262 pages=41 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Déploiement du guichet fiscal unifié | % | - | - | 30 | 30 | 37 | 90 |
@@ -1377,10 +1373,7 @@ L’indicateur, exprimé en taux, comprend au dénominateur le nombre d’opéra
 
 - et dont le montant de ces pénalités représente plus de 30 % des droits rappelés. Commun à toutes les catégories d’usagers, cet indicateur est décliné dans chaque direction des services fiscaux ou DDFiP ou DRFiP de la DGFiP et fait l’objet d’une mesure chaque trimestre. Son évolution traduit la mobilisation de la DGFiP dans le cadre de la lutte contre la fraude.
 
-<!-- tableau id=p047-t213 pages=47 -->
-| INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2 |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.2 : Taux brut de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2
 
 <!-- tableau id=p047-t256 pages=47 -->
 (du point de vue du contribuable)
@@ -1625,10 +1618,7 @@ Commentaires techniques
 
 - sous-indicateur 9.1.1 : il prend en compte les dossiers en instance un mois avant la date d'effet de la pension, augmentés des dossiers reçus au Service des retraites de l’Etat dans le mois précédant l'entrée en vigueur de la pension, et mesure le taux de ces dossiers traités par le Service des retraites de l’Etat dans un délai de deux semaines. Source des données : DGFiP (Service des retraites de l’Etat) - sous-indicateur 9.1.2 : il porte sur les dossiers qui doivent être traités dans un délai ne dépassant pas deux mois. Il mesure le délai global s’écoulant de la réception du dossier en provenance du ministère employeur à la mise en paiement par le centre régional des pensions.
 
-<!-- tableau id=p055-t440 pages=55 -->
-| INDICATEUR 9.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 9.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
 
 <!-- tableau id=p055-t483 pages=55 -->
 (du point de vue de l’usager)
@@ -4554,17 +4544,13 @@ ACTION n° 08 : Régulation des jeux en ligne
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p133-t127 pages=133 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat |
-| INDICATEUR 1.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions
 
 <!-- tableau id=p133-t286 pages=133 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions. | % | 85,39 | 85 | 83 | 85 | 81,32 | >= 83 |
@@ -6350,17 +6336,13 @@ ACTION n° 05 : Prestations d’appui et support
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p182-t127 pages=182 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration |
-| INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions ministériels auprès du grand public |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions ministériels auprès du grand public
 
 <!-- tableau id=p182-t262 pages=182 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de notoriété moyen des projets ou actions ministériels auprès du grand public. | % | 53,77 | 56,16 | 54,5 | 54,5 | 62,7 | 55 |
@@ -6530,10 +6512,7 @@ La gestion personnalisée des ressources humaines vise à donner à chaque agent
 
 En ce qui concerne l’indicateur 3. 2, le taux de réalisation enregistre une diminution de 1 point par rapport à 2008 et se situe à 1,6 point de la prévision. Cette diminution est liée au contexte de réorganisation des services notamment à la DGFiP et à la DGCCRF qui a rendu plus difficile le départ en formation des agents. Ces réorganisations nécessitent cependant un accompagnement par le biais de formations qui se mettent en place en 2010. OBJECTIF n° 4 : Améliorer les conditions d’emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d’action sociale adaptées.
 
-<!-- tableau id=p186-t265 pages=186 -->
-| INDICATEUR 4.1 : Part des agents bénéficiant de prestations d’action sociale adaptées dans les secteurs de la restauration, de l’aide au logement et des séjours vacances pour enfants et adolescents |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 4.1 : Part des agents bénéficiant de prestations d’action sociale adaptées dans les secteurs de la restauration, de l’aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p186-t308 pages=186 -->
 (du point de vue de l’usager)
@@ -8630,17 +8609,13 @@ ACTION n° 06 : Soutien des services opérationnels
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p236-t127 pages=236 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Améliorer l’efficacité de la lutte contre les fraudes douanières, la contrebande et les contrefaçons
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer l’efficacité de la lutte contre les fraudes douanières, la contrebande et les contrefaçons |
-| INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande et de marchandises de contrefaçon |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande et de marchandises de contrefaçon
 
 <!-- tableau id=p236-t286 pages=236 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 5 644 | 6 927 | 5 650 | 5 650 | 7 600 | 5 850 |
@@ -10743,17 +10718,13 @@ ACTION n° 02 : Action sociale interministérielle
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p288-t127 pages=288 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Promouvoir une nouvelle gestion des ressources humaines dans la fonction publique d’Etat |
-| INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPRH |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPRH
 
 <!-- tableau id=p288-t286 pages=288 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Degré de mise en oeuvre par l’ensemble des DRH ministérielles d’une stratégie de GPRH | % | 64 | 78 | 85 | 85 | 88 | 100 |
@@ -10877,12 +10848,9 @@ Commentaires techniques
 
 En 2008, la mesure a porté sur une expérimentation, laquelle a été généralisée et élargie à l’ensemble des restaurants inter-administratifs du territoire à compter de 2009. Ceci explique le résultat élevé de l’année 2008.
 
-<!-- tableau id=p291-t381 pages=291 -->
 Source des données : bureau des politiques sociales de la DGAFP
 
-| INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
 <!-- tableau id=p291-t424 pages=291 -->
 (du point de vue du contribuable)
@@ -10921,10 +10889,7 @@ CESU 0-3 ans et CESU 3-6 ans : évaluation basée sur les dossiers de demandes 2
 <!-- p. 292 -->
 <!-- entete-page: 292 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
-<!-- tableau id=p292-t124 pages=292 -->
-| INDICATEUR 3.3 : Taux de pénétration des prestations CESU- garde d’enfant 0/3 ans- garde d’enfant 3/6 ans |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.3 : Taux de pénétration des prestations CESU- garde d’enfant 0/3 ans- garde d’enfant 3/6 ans
 
 <!-- tableau id=p292-t166 pages=292 -->
 (du point de vue de l’usager)
@@ -11931,17 +11896,13 @@ ACTION n° 01 : Entretien immobilier
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p323-t127 pages=323 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+#### OBJECTIF n° 1 : Optimiser le coût de l’entretien relevant du propriétaire par la mise en place d’une maintenance préventive
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le coût de l’entretien relevant du propriétaire par la mise en place d’une maintenance préventive |
-| INDICATEUR 1.1 : Pourcentage des dépenses affectées à des opérations préventives |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+#### INDICATEUR 1.1 : Pourcentage des dépenses affectées à des opérations préventives
 
 <!-- tableau id=p323-t274 pages=323 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des dépenses affectées à des opérations préventives | % | SO | SO | 20 | 7 | 22 | 50 |

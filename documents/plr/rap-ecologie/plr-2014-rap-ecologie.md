@@ -804,17 +804,13 @@ Concernant les systèmes de transport intelligents, un ensemble d’actions a é
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p028-t127 pages=28 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports |
-| INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ecart entre les réalisations et les prévisions de coûts pour les opérations mises en service
 
 <!-- tableau id=p028-t320 pages=28 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des coûts de construction des opérations ferroviaires, fluviales et portuaires par rapport aux prévisions | % | -0,4 | 0,2 | -2,5 | 2,0 | 5,0 | <0,0 |
@@ -983,16 +979,11 @@ Entre juillet 2012 et juin 2014, douze sections de voies nouvelles à 2 × 2 voi
 
 ### OBJECTIF N° 2 Améliorer l'entretien et la qualité des infrastructures de transports
 
-<!-- tableau id=p032-t404 pages=32 -->
-OBJECTIF N° 2 Améliorer l'entretien et la qualité des infrastructures de transports
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût des opérations de régénération et d'entretien du réseau ferré
 
 <!-- tableau id=p032-t484 pages=32 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût kilométrique moyen des opérations de régénération | k€ courants par km | 1112 | 1075 | 1150 | 1179 | 1161 | <1250 |
@@ -1080,16 +1071,11 @@ Indicateur 2.3 3 – Taux de disponibilité du réseau fluvial Le taux de dispon
 
 ### OBJECTIF N° 3 Améliorer le niveau de sécurité des transports routiers et assurer les conditions d'une concurrence loyale
 
-<!-- tableau id=p036-t254 pages=36 -->
-OBJECTIF N° 3 Améliorer le niveau de sécurité des transports routiers et assurer les conditions d'une concurrence loyale
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de contrôle des transports routiers de matières dangereuses |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de contrôle des transports routiers de matières dangereuses
 
 <!-- tableau id=p036-t334 pages=36 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contrôle des transports routiers de matières dangereuses | % | 7,0 | 7,3 | 6,5 | SO | 7,7 | >6,5 |
@@ -1134,16 +1120,11 @@ Le nombre de journées de travail contrôlées est en augmentation continue depu
 
 ### OBJECTIF N° 4 Développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport des marchandises
 
-<!-- tableau id=p037-t358 pages=37 -->
-OBJECTIF N° 4 Développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport des marchandises
-
-|  |
-| --- |
-| INDICATEUR 4.1 mission Part modale des transports non routiers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 mission Part modale des transports non routiers
 
 <!-- tableau id=p037-t439 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part modale des transports collectifs terrestres dans l'ensemble des transports intérieurs de voyageurs | % | 16,2 | 15,9 | 16,7 | 16,3 | 15,9 (provisoire) | >17,2 |
@@ -3846,17 +3827,13 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p102-t127 pages=102 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer la sécurité maritime et la protection de l'environnement |
-| INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p102-t320 pages=102 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sauvées après une opération de sauvetage coordonnée par les CROSS | % | 97,95 | 98,16 | >98 | >98 | 98,67 | >98 |
@@ -3923,16 +3900,11 @@ Enfin, le taux de contrôle des navires étrangers faisant escale dans les ports
 
 ### OBJECTIF N° 2 Promouvoir la flotte de commerce et l'emploi maritime
 
-<!-- tableau id=p104-t436 pages=104 -->
-OBJECTIF N° 2 Promouvoir la flotte de commerce et l'emploi maritime
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux des actifs maritimes parmi les anciens élèves des établissements d'enseignement maritime après 5 ans d’activité. |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux des actifs maritimes parmi les anciens élèves des établissements d'enseignement maritime après 5 ans d’activité.
 
 <!-- tableau id=p104-t530 pages=104 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'actifs maritimes | % | 77,1 | 76,3 | >85 | >80 | 78 | >85 |
@@ -3998,16 +3970,11 @@ Dans le domaine de l’enseignement maritime, le taux d’actifs maritimes parmi
 
 ### OBJECTIF N° 3 Mieux contrôler les activités maritimes et en particulier la pêche
 
-<!-- tableau id=p106-t434 pages=106 -->
-OBJECTIF N° 3 Mieux contrôler les activités maritimes et en particulier la pêche
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux d’infractions constatées à la pêche |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- tableau id=p106-t514 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'infractions constatées dans le contrôle des pêches | % | 8,31 | 7,52 | 8 | 8 | 7,1 | 8 |
@@ -5774,17 +5741,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p152-t127 pages=152 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Disposer d'un système performant de prévision météorologique et de prévention des risques météorologiques
 
-|  |
-| --- |
-| OBJECTIF N° 1 Disposer d'un système performant de prévision météorologique et de prévention des risques météorologiques |
-| INDICATEUR 1.1 Performances du modèle numérique Arpège de Météo-France à l'échéance de 48 heures comparées à celles des autres modèles de prévision numérique du temps |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Performances du modèle numérique Arpège de Météo-France à l'échéance de 48 heures comparées à celles des autres modèles de prévision numérique du temps
 
 <!-- tableau id=p152-t332 pages=152 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat du modèle de prévision numérique Arpège | m | 14,5 | 14,6 | <14,8 | <14,8 | 14,1 | Nouvel indicateur |
@@ -5853,16 +5816,11 @@ Le suivi de la pertinence des mises en vigilance orange ou rouge (indicateurs 1.
 
 ### OBJECTIF N° 2 Valoriser les informations météorologiques et les résultats de la recherche au profit de l'économie et du développement durable
 
-<!-- tableau id=p154-t150 pages=154 -->
-OBJECTIF N° 2 Valoriser les informations météorologiques et les résultats de la recherche au profit de l'économie et du développement durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution des recettes de l'établissement sur le marché des professionnels |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution des recettes de l'établissement sur le marché des professionnels
 
 <!-- tableau id=p154-t232 pages=154 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des recettes sur le marché des professionnels | M€ | 20,8 | 20,2 | 21,6 | SO | 19,2 | 22 |
@@ -6584,17 +6542,13 @@ OBJECTIF 4 Assurer le maintien ou le rétablissement, dans un état de conservat
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p179-t127 pages=179 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer la gestion intégrée de la ressource en eau |
-| INDICATEUR 1.1 Objectif grenelle - qualité des eaux |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Objectif grenelle - qualité des eaux
 
 <!-- tableau id=p179-t308 pages=179 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Masses d'eau en bon état | % | 43,5 | 43,5 | 51 | 43,5 | 43,5 | 60 |
@@ -6735,16 +6689,11 @@ La carte ci-après donne un état des lieux de l’avancement des SAGE à la dat
 
 ### OBJECTIF N° 2 Agir pour le maintien et la restauration de la biodiversité
 
-<!-- tableau id=p183-t526 pages=183 -->
-OBJECTIF N° 2 Agir pour le maintien et la restauration de la biodiversité
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evolution de l'abondance des oiseaux communs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evolution de l'abondance des oiseaux communs
 
 <!-- tableau id=p183-t607 pages=183 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution de l'abondance des oiseaux communs, catégorie des oiseaux inféodés à certains milieux | % | 75,3 | 74,5 | 76 | 76 | 76 | 77 |
@@ -6813,16 +6762,11 @@ S’agissant de l’indicateur relatif aux schémas régionaux de cohérence ter
 
 ### OBJECTIF N° 3 Améliorer l'efficience du réseau des espaces protégés au titre de la nature
 
-<!-- tableau id=p185-t594 pages=185 -->
-OBJECTIF N° 3 Améliorer l'efficience du réseau des espaces protégés au titre de la nature
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût annuel pour le ministère chargé de l'écologie de l’hectare d’espace protégé |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût annuel pour le ministère chargé de l'écologie de l’hectare d’espace protégé
 
 <!-- tableau id=p185-t676 pages=185 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût annuel pour le ministère chargé de l'écologie de l'hectare de parc national | €/ha | 24,75 | 24 | 25 | SO | 22 | 24,4 |
@@ -6845,16 +6789,11 @@ Le coût annuel est inférieur à la prévision 2014 et à la cible fixée pour 
 
 ### OBJECTIF N° 4 Assurer le maintien ou le rétablissement, dans un état de conservation favorable, des habitats naturels et des espèces de faune et de flore sauvages d'intérêt communautaire
 
-<!-- tableau id=p186-t334 pages=186 -->
-OBJECTIF N° 4 Assurer le maintien ou le rétablissement, dans un état de conservation favorable, des habitats naturels et des espèces de faune et de flore sauvages d'intérêt communautaire
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût annuel pour le ministère chargé de l'écologie des mesures de gestion des sites Natura 2000 |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût annuel pour le ministère chargé de l'écologie des mesures de gestion des sites Natura 2000
 
 <!-- tableau id=p186-t414 pages=186 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût annuel moyen à l'hectare d'élaboration et d'animation des DOCOB des sites Natura 2000 | € | 2,71 | 2,65 | 3,22 | SO | 2,80 | < 5 |
@@ -9814,17 +9753,13 @@ Enfin, 2014 a été marquée par la livraison du bâtiment B à Saint-Mandé. Il
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p266-t127 pages=266 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité des données géographiques et cartographiques et des processus de production
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité des données géographiques et cartographiques et des processus de production |
-| INDICATEUR 1.1 Age des données cartographiques |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Age des données cartographiques
 
 <!-- tableau id=p266-t308 pages=266 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Age maximum de l’orthophotographie | ans | 3,6 | 4,4 | 3,4 | 3,4 | 4,9 | 2,9 |
@@ -9905,16 +9840,11 @@ L’échantillonnage et le mode opératoire appliqués pour les mesures sur le t
 
 ### OBJECTIF N° 2 Diffuser l'information géographique et cartographique
 
-<!-- tableau id=p268-t304 pages=268 -->
-OBJECTIF N° 2 Diffuser l'information géographique et cartographique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Développement de la diffusion du référentiel à grande échelle RGE |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Développement de la diffusion du référentiel à grande échelle RGE
 
 <!-- tableau id=p268-t384 pages=268 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chiffre d’affaires de la vente des licences RGE dans le secteur privé | M€ | 4,8 | 6,1 | 3,9 | 3,9 | 4,3 | 4,5 |
@@ -9991,16 +9921,11 @@ Les ventes de webservices liées aux applications mobiles progressent nettement,
 
 ### OBJECTIF N° 3 Adapter le dispositif de la recherche et de la formation aux besoins du secteur
 
-<!-- tableau id=p270-t238 pages=270 -->
-OBJECTIF N° 3 Adapter le dispositif de la recherche et de la formation aux besoins du secteur
-
-|  |
-| --- |
-| INDICATEUR 3.1 Coût de formation par élève |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Coût de formation par élève
 
 <!-- tableau id=p270-t320 pages=270 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de formation par élève | k€/élève/an | 23,7 | 27,2 | 26 | 26 | 24 | 25 |
@@ -10843,17 +10768,13 @@ INDICATEUR 1.3 Nombre d’accidents ayant entraîné des dommages corporels, et 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p298-t127 pages=298 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement
 
-|  |
-| --- |
-| OBJECTIF N° 1 Limiter l'exposition aux risques technologiques et réduire l'impact des pollutions industrielles et agricoles sur les personnes, les biens et l'environnement |
-| INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT) |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p298-t320 pages=298 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total pondéré de contrôles des installations classées (IC) sur effectif de l'inspection (en ETPT) | ratio | 23,1 | 22,9 | 24 | 23,5 | 20,3 | 25 |
@@ -10939,16 +10860,11 @@ Le nombre d’accidents ayant entraîné des dommages corporels et relatifs à l
 
 ### OBJECTIF N° 2 Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
 
-<!-- tableau id=p300-t596 pages=300 -->
-OBJECTIF N° 2 Réduire l'impact des déchets et des produits sur les personnes, les biens et l'environnement
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Collecte sélective et recyclage des déchets ménagers |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Collecte sélective et recyclage des déchets ménagers
 
 <!-- tableau id=p300-t676 pages=300 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de recyclage des déchets d'emballages ménagers | % | 67 | 67 | 73 | SO | 68 | 75 |
@@ -11051,16 +10967,11 @@ S’agissant des sous-indicateurs relatifs à la mise en œuvre de la réglement
 
 ### OBJECTIF N° 3 Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
 
-<!-- tableau id=p303-t524 pages=303 -->
-OBJECTIF N° 3 Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de communes couvertes par un PPR |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de communes couvertes par un PPR
 
 <!-- tableau id=p303-t606 pages=303 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux cumulé d'approbation des PPRN par rapport aux PPRN prévus. | % | 75,4 | 78,2 | 83 | 83 | 83,2 | 85 |
@@ -11138,16 +11049,11 @@ S'agissant de la sécurité des barrages, le résultat de l’année 2014 est en
 
 ### OBJECTIF N° 4 Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
 
-<!-- tableau id=p306-t150 pages=306 -->
-OBJECTIF N° 4 Assurer un contrôle performant de la sûreté nucléaire et de la radioprotection et renforcer l'information du public
-
-|  |
-| --- |
-| INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- tableau id=p306-t232 pages=306 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Décisions de l'ASN de l'année N prises dans les délais prévus | % | 95 | 94,9 | 90 | 90 | 95 | 90 |
@@ -11204,16 +11110,11 @@ Le public a été largement associé aux processus de prise de décision : six p
 
 ### OBJECTIF N° 5 Mettre en sécurité l’ensemble du territoire minier
 
-<!-- tableau id=p308-t264 pages=308 -->
-OBJECTIF N° 5 Mettre en sécurité l’ensemble du territoire minier
-
-|  |
-| --- |
-| INDICATEUR 5.1 Cartographie du risque présenté par les anciennes concessions minières et défaillance des installations hydrauliques de sécurité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Cartographie du risque présenté par les anciennes concessions minières et défaillance des installations hydrauliques de sécurité
 
 <!-- tableau id=p308-t358 pages=308 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des études d'aléas approfondies réalisées suite à l'inventaire des risques miniers | % | 96 | 100 | 100 | SO | 100 | 100 |
@@ -14337,17 +14238,13 @@ OBJECTIF 4 Améliorer l'efficience du crédit d'impôt en faveur des économies 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p382-t127 pages=382 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
-|  |
-| --- |
-| OBJECTIF N° 1 Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables |
-| INDICATEUR 1.1 Volume des certificats d’économies d’énergie délivrés par an |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Volume des certificats d’économies d’énergie délivrés par an
 
 <!-- tableau id=p382-t320 pages=382 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume des certificats d’économies d’énergie délivrés par an | TWh | 105,3 | 121,4 | 115 | SO | 149,9 | nd |
@@ -14435,16 +14332,11 @@ Le Fonds Chaleur, géré par l’ADEME, a permis au cours de la période 2009-20
 
 ### OBJECTIF N° 2 Améliorer l'efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus
 
-<!-- tableau id=p385-t204 pages=385 -->
-OBJECTIF N° 2 Améliorer l'efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus
-
-|  |
-| --- |
-| INDICATEUR 2.1 Maîtrise des coûts de gestion |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Maîtrise des coûts de gestion
 
 <!-- tableau id=p385-t284 pages=385 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion | M€ | 15,3 | 14,4 | 16,1 | SO | 14,6 | 16,2 |
@@ -14493,16 +14385,11 @@ Ces indicateurs appellent les précisions suivantes :
 
 ### OBJECTIF N° 3 Améliorer la qualité de l'air
 
-<!-- tableau id=p386-t514 pages=386 -->
-OBJECTIF N° 3 Améliorer la qualité de l'air
-
-|  |
-| --- |
-| INDICATEUR 3.1 Qualité de l'air |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Qualité de l'air
 
 <!-- tableau id=p386-t594 pages=386 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dépassements des valeurs limites de la qualité de l'air | nombre | 72 | 72 | 75 | 90 | 46 | 60 |
@@ -14555,16 +14442,11 @@ Malgré les réductions de ces émissions, l’évolution des dépassements en N
 
 ### OBJECTIF N° 4 Améliorer l'efficience du crédit d'impôt en faveur des économies d'énergie et du développement durable en le concentrant sur les équipements et les filières les plus performantes
 
-<!-- tableau id=p388-t150 pages=388 -->
-OBJECTIF N° 4 Améliorer l'efficience du crédit d'impôt en faveur des économies d'énergie et du développement durable en le concentrant sur les équipements et les filières les plus performantes
-
-|  |
-| --- |
-| INDICATEUR 4.1 Coût de la tonne de CO2 évitée par équipement éligible |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Coût de la tonne de CO2 évitée par équipement éligible
 
 <!-- tableau id=p388-t232 pages=388 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chaudières à condensation | € / t CO2 | 33 | nd | 33 | SO | nd | nd |
@@ -16268,17 +16150,13 @@ Hormis l'introduction de l’indicateur relatif à l’efficience de la fonction
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p436-t127 pages=436 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique et du développement durable
 
-|  |
-| --- |
-| OBJECTIF N° 1 Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique et du développement durable |
-| INDICATEUR 1.1 mission Mettre en oeuvre la stratégie nationale 2014-2020 en faveur de la transition écologique et du développement durable |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Mettre en oeuvre la stratégie nationale 2014-2020 en faveur de la transition écologique et du développement durable
 
 <!-- tableau id=p436-t332 pages=436 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des Agendas 21 | % | 85 | 84 | 86 | SO | ND | 87 |
@@ -16548,16 +16426,11 @@ Le résultat 2014, arrêté au 31 janvier 2015,est de 19,9 M€, soit 9,9 M€ d
 
 ### OBJECTIF N° 3 Appliquer une politique des ressources humaines responsable
 
-<!-- tableau id=p442-t138 pages=442 -->
-OBJECTIF N° 3 Appliquer une politique des ressources humaines responsable
-
-|  |
-| --- |
-| INDICATEUR 3.1 Effort en matière de formation |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Effort en matière de formation
 
 <!-- tableau id=p442-t220 pages=442 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio relatif à l'accompagnement des agents en reconversion | % | 100 | 100 (prévision) | 100 | SO | 100 | 100 |
@@ -19974,17 +19847,13 @@ OBJECTIF 2 Favoriser le développement des filières des transports routier, fer
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p532-t127 pages=532 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accompagner des projets innovants et ambitieux en matière de transition écologique
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accompagner des projets innovants et ambitieux en matière de transition écologique |
-| INDICATEUR 1.1 Taux de projets débouchant sur un produit/procédé/service commercialisé à échelle nationale ou internationale |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de projets débouchant sur un produit/procédé/service commercialisé à échelle nationale ou internationale
 
 <!-- tableau id=p532-t320 pages=532 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2020 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de projets débouchant sur un produit/procédé/service commercialisé à échelle nationale ou internationale | % |  |  | nd | 0 | 0 | 50 |
@@ -20008,16 +19877,11 @@ Les indicateurs ne peuvent pas être mesurés, les projets n'ayant pas été sé
 
 ### Favoriser le développement des filières des transports routier, ferroviaire, fluvial et maritime génératrices de projets économiquement viables au service de la transition énergétique et d’une mobilité des voyageurs et des marchandises plus durable
 
-<!-- tableau id=p532-t659 pages=532 -->
-Favoriser le développement des filières des transports routier, ferroviaire, fluvial et maritime génératrices de projets économiquement viables au service de la transition énergétique et d’une mobilité des voyageurs et des marchandises plus durable
-
-|  |
-| --- |
-| INDICATEUR 2.1 Effet d’entraînement sur la participation des industriels |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Effet d’entraînement sur la participation des industriels
 
 <!-- tableau id=p532-t740 pages=532 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2020 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet d’entraînement sur la participation des industriels | ratio |  |  | nd | 0 | 0 | 1.8 |
@@ -20394,17 +20258,13 @@ D’autre part, le mode d’action retenu est celui de soutenir spécifiquement 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p545-t127 pages=545 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-|  |
-| --- |
-| OBJECTIF N° 1 Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale |
-| INDICATEUR 1.1 Nombre de projets d’investissement bénéficiant du soutien de l’État |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Nombre de projets d’investissement bénéficiant du soutien de l’État
 
 <!-- tableau id=p545-t320 pages=545 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets d’investissement bénéficiant du soutien de l’État | Nb |  |  | (*) | 0 | 0 | 250 |
@@ -20441,16 +20301,11 @@ Les indicateurs ne peuvent pas être mesurés, les projets n'ayant pas été sé
 
 ### OBJECTIF N° 2 Soutenir les projets industriels d’avenir les plus structurants pour les filières qui contribuent directement à la transition énergétique
 
-<!-- tableau id=p546-t150 pages=546 -->
-OBJECTIF N° 2 Soutenir les projets industriels d’avenir les plus structurants pour les filières qui contribuent directement à la transition énergétique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de projets industriels soutenus |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de projets industriels soutenus
 
 <!-- tableau id=p546-t232 pages=546 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets industriels soutenus | Nb |  |  | (*) | 0 | 0 | 14 |
@@ -20788,17 +20643,13 @@ INDICATEUR 2.2 Part des énergies renouvelables présentes dans le bouquet éner
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p556-t127 pages=556 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Accélérer les stratégies de transition énergétique des territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Accélérer les stratégies de transition énergétique des territoires |
-| INDICATEUR 1.1 Evolution de la production d'énergie renouvelable et de récupération |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Evolution de la production d'énergie renouvelable et de récupération
 
 <!-- tableau id=p556-t308 pages=556 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2020 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Production d’énergie renouvelable et de récupération par habitant rapportée à la valeur 2011 | % | nd |  | 130% | SO | ND | 300 % |
@@ -20843,16 +20694,11 @@ Cet indicateur permet de mesurer l’évolution de l’impact des projets sur le
 
 ### Mettre en oeuvre des projets d’ensemble innovants dans les quartiers prioritaires de la politique de la ville en finançant des actions particulièrement ambitieuses en matière de transition écologique et énergétique
 
-<!-- tableau id=p557-t462 pages=557 -->
-Mettre en oeuvre des projets d’ensemble innovants dans les quartiers prioritaires de la politique de la ville en finançant des actions particulièrement ambitieuses en matière de transition écologique et énergétique
-
-|  |
-| --- |
-| INDICATEUR 2.1 Consommation énergétique des unités financées en rénovation ou construction neuve |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Consommation énergétique des unités financées en rénovation ou construction neuve
 
 <!-- tableau id=p557-t544 pages=557 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2020 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation énergétique moyenne pour la construction neuve | kWh/m²/an | 50 |  | 40 | SO | ND | 20 |

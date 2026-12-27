@@ -1387,10 +1387,10 @@ Le travail de répartition des dotations est l’une des missions fondamentales 
 
 - les dates de communication des dotations sur Internet.
 
-### INDICATEUR 1.1
+### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p049-t414 pages=49 -->
-Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1409,10 +1409,10 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 La prévision pour 2018 reste stable et correspond à la cible fixée pour 2017 ; des écarts de résultats peuvent néanmoins être enregistrés d’une année sur l’autre.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p049-t702 pages=49 -->
-Dates de communication des dotations (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,11 +1443,11 @@ Cette péréquation peut être verticale (de l’échelon national vers l’éch
 
 - les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
 
-### INDICATEUR 2.1
-
-Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p050-t552 pages=50 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
@@ -1477,11 +1477,11 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 La prévision 2018 est stable par rapport aux résultats 2017.
 
-### INDICATEUR 2.2
-
-Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+### INDICATEUR 2.2 Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p051-t333 pages=51 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
@@ -1518,10 +1518,10 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 
 - le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p052-t492 pages=52 -->
-Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1543,10 +1543,10 @@ La progression de cet indicateur pour les communautés de communes indique la mo
 <!-- p. 53 -->
 <!-- entete-page: PLF 2018 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 53 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p053-t195 pages=53 -->
-Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

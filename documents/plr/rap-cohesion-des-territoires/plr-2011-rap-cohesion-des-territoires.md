@@ -2246,10 +2246,7 @@ Les approches sont donc très différentes. Ce nouvel indicateur permet d’orie
 
 La réalisation 2011 de l’indicateur est inférieure aux prévisions. Toutefois, il convient de préciser que le chiffre des attributions de logements pris en compte dans le calcul de l'indicateur est sous-évalué du fait de la mise en place courant 2011 de l’application « numéro unique » utilisée pour renseigner cet indicateur. Les attributions concernant les demandes antérieures à la mise en place de l’application n’ont en effet pas été intégrées à la base de données. D’autre part, de nombreux bailleurs n’ont pas été en mesure de saisir les attributions effectuées. OBJECTIF n° 3 : Veiller à une bonne information du public dans le domaine du logement
 
-<!-- tableau id=p078-t678 pages=78 -->
-| INDICATEUR 3.1 : Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL) |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 <!-- tableau id=p078-t714 pages=78 -->
 (du point de vue de l’usager)

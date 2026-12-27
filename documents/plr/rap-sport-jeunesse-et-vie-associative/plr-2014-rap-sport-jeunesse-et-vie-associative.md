@@ -474,17 +474,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p019-t127 pages=19 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduire les inégalités d'accès à la pratique sportive |
-| INDICATEUR 1.1 mission Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
 <!-- tableau id=p019-t308 pages=19 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de licences | Million | 17,5 | 18,0 | 17,9 | N.R. | 18,1 | 18,1 |
@@ -575,16 +571,11 @@ S’agissant des territoires socialement défavorisés (ZUS et ZRR), il est cons
 
 ### OBJECTIF N° 2 Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
-<!-- tableau id=p022-t352 pages=22 -->
-OBJECTIF N° 2 Promouvoir la rigueur financière et l'efficacité des fédérations sportives
-
-|  |
-| --- |
-| INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p022-t434 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de fédérations sportives présentant une situation financière fragile | nombre | 9 | 8 | 9 | 9 | 7 | 9 |
@@ -647,16 +638,11 @@ Enfin il convient de souligner que la baisse régulière depuis 2008 du nombre d
 
 ### OBJECTIF N° 3 Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
-<!-- tableau id=p024-t150 pages=24 -->
-OBJECTIF N° 3 Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
-
-|  |
-| --- |
-| INDICATEUR 3.1 mission Rang sportif de la France |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p024-t232 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Apprécié à partir des résultats des finalistes aux Jeux olympiques : hiver + été | rang | 6 | 6 | 5 | 6 | 6 | 5 |
@@ -782,16 +768,11 @@ En effet, la part du nombre de sportifs en situation de formation est en constan
 
 ### OBJECTIF N° 4 Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
-<!-- tableau id=p028-t138 pages=28 -->
-OBJECTIF N° 4 Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
-
-|  |
-| --- |
-| INDICATEUR 4.1 Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 4.1 Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
 <!-- tableau id=p028-t232 pages=28 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de sportifs de haut niveau ayant bénéficié d’un suivi médical complet / nombre de sportifs de haut niveau sur la liste du ministère | % | 77 | 78 | 88 | 85 | 80 | 90 |
@@ -898,16 +879,11 @@ S’agissant de l’indicateur 4.3, plus de 43 % des contrôles antidopage ont �
 
 ### OBJECTIF N° 5 Adapter la formation aux évolutions des métiers et favoriser l'insertion professionnelle
 
-<!-- tableau id=p031-t196 pages=31 -->
-OBJECTIF N° 5 Adapter la formation aux évolutions des métiers et favoriser l'insertion professionnelle
-
-|  |
-| --- |
-| INDICATEUR 5.1 Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 5.1 Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p031-t289 pages=31 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme du champ sport | % | 69,3 | 71,2 | 72 | 72 | 79,2 | 74 |
@@ -3030,17 +3006,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p085-t127 pages=85 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser l’engagement et la mobilité des jeunes |
-| INDICATEUR 1.1 mission Part des jeunes engagés dans le service civique et peu ou pas diplômés |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
 <!-- tableau id=p085-t308 pages=85 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de jeunes de niveau VI ou V parmi les jeunes qui commencent une mission de service civique | % | 25 | 25,3 | 29 | 27 | 23,71 | 30 |
@@ -3112,16 +3084,11 @@ La désignation des membres des instances dirigeantes étant prévue par les sta
 
 ### OBJECTIF N° 2 Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
 
-<!-- tableau id=p087-t288 pages=87 -->
-OBJECTIF N° 2 Soutenir le développement de la vie associative notamment dans le champ de l'éducation populaire
-
-|  |
-| --- |
-| INDICATEUR 2.1 Pourcentage de subventions versées par l'intermédiaire du FONJEP à des associations faiblement dotées en personnel salarié |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Pourcentage de subventions versées par l'intermédiaire du FONJEP à des associations faiblement dotées en personnel salarié
 
 <!-- tableau id=p087-t382 pages=87 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de subventions versées par l'intermédiaire du FONJEP à des associations faiblement dotées en personnel salarié | % | ND | 25,8 | 14,7 | 26 | 25 | 16 |
@@ -3172,16 +3139,11 @@ Le taux de réalisation 2014 est conforme à la prévision du PAP 2014.
 
 ### OBJECTIF N° 3 Améliorer la qualité éducative dans les accueils collectifs de mineurs (ACM) et assurer la protection des mineurs
 
-<!-- tableau id=p088-t497 pages=88 -->
-OBJECTIF N° 3 Améliorer la qualité éducative dans les accueils collectifs de mineurs (ACM) et assurer la protection des mineurs
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre de contrôles / nombre d'accueils déclarés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre de contrôles / nombre d'accueils déclarés
 
 <!-- tableau id=p088-t578 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lors des accueils avec hébergement | % | 14 | 14,4 | 15 | SO | 13,1 | 15 |
@@ -4405,17 +4367,13 @@ Une convention prévoyant les modalités précises de ces actions a été signé
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p124-t127 pages=124 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser des politiques de jeunesse intégrées dans les territoires
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser des politiques de jeunesse intégrées dans les territoires |
-| INDICATEUR 1.1 Part des territoires ayant mis en place des plans d’action jeunesse globaux et intégrés |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des territoires ayant mis en place des plans d’action jeunesse globaux et intégrés
 
 <!-- tableau id=p124-t308 pages=124 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2017 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des territoires ayant défini un plan d’action global en faveur des jeunes | % | SO | SO | ND | SO | SO | 12 % |

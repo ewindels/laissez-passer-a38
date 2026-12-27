@@ -1055,16 +1055,13 @@ Le dispositif de performance du programme est reconduit à l’identique en PAP 
 
 ### OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
-<!-- tableau id=p038-t261 pages=38 -->
-OBJECTIF N° 1 Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
+L’objectif est de mesurer la réduction du délai d’instruction des dossiers de pension militaire d’invalidité (PMI), afin de quantifier l’amélioration de la qualité du service rendu. Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience.
 
-|  |
-| --- |
-| L’objectif est de mesurer la réduction du délai d’instruction des dossiers de pension militaire d’invalidité (PMI), afin de quantifier l’amélioration de la qualité du service rendu. Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une démarche qualité, qui a conduit à examiner puis valider chacune des étapes des processus de traitement des PMI, pour en garantir l’efficience. INDICATEUR 1.1 Délai moyen de traitement d'un dossier de pension militaire d'invalidité |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai moyen de traitement d'un dossier de pension militaire d'invalidité
 
 <!-- tableau id=p038-t392 pages=38 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement d'un dossier de pension militaire d'invalidité (tous types d’instances confondues) | jours | 343 | 358 | 280 | 300 | 300 | 260 |
@@ -1097,16 +1094,13 @@ Le traitement prioritaire des dossiers des blessés graves en OPEX en moins de 1
 
 ### OBJECTIF N° 2 Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-<!-- tableau id=p039-t392 pages=39 -->
-OBJECTIF N° 2 Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
+Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS).
 
-|  |
-| --- |
-| Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la Caisse nationale militaire de sécurité sociale (CNMSS). INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p039-t508 pages=39 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre moyen de dossiers de soins médicaux gratuits traités par agent | Nombre | 17 435 | 17 584 | 18 000 | 18 000 | 18 500 | 18 200 |

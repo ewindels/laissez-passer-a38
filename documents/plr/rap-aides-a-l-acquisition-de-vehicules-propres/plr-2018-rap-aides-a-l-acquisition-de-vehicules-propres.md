@@ -261,17 +261,13 @@ Le mécanisme incitatif du « bonus – malus » consiste à gratifier, par le v
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p017-t127 pages=17 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs
 
-|  |
-| --- |
-| OBJECTIF N° 1 Réduction des émissions moyennes de CO2 des véhicules neufs |
-| INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p017-t308 pages=17 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Émissions moyennes de CO2 des véhicules neufs | gCO2/km | 110,4 | 110,9 | 105 | 112 | 111,7 | 95 |

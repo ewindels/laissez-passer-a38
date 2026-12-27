@@ -882,17 +882,13 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p029-t127 pages=29 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance générale
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Police
 
 <!-- tableau id=p029-t262 pages=29 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de crimes et délits constatés en zone Police | % | -1,35 | -4,21 | -2 à -3 | -2 à -3 | -2,47 | -5% de 2007 à 2009 |
@@ -924,10 +920,7 @@ La baisse de la délinquance, sous toutes ses formes, est le premier objectif st
 
 Le second indicateur reflète l’accent mis sur le travail judiciaire, l’identification des auteurs de crimes et délits notamment grâce au développement de la police technique et scientifique, pour laquelle d’importants investissements humains et matériels ont été réalisés au cours de ces dernières années. Le taux  d’élucidation par la police nationale a progressé de 1,69 point entre 2007 et 2008. Le résultat constaté est  d’ailleurs supérieur à l’objectif fixé dans le projet annuel de performance 2008. Cette augmentation est pour partie la conséquence de la montée en puissance de la police technique et scientifique qui intervient en appui du travail d’investigation des services de police, améliorant ainsi l’efficacité de résolution des affaires, notamment grâce au renseignement des grands fichiers criminalistiques (FAED-fichier automatisé des empreintes digitales  et FNAEG – fichier national automatisé des empreintes génétiques). OBJECTIF n° 2 : Réduire la délinquance de voie publique
 
-<!-- tableau id=p030-t314 pages=30 -->
-| INDICATEUR 2.1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
 
 <!-- tableau id=p030-t357 pages=30 -->
 (du point de vue du citoyen)
@@ -2991,17 +2984,13 @@ ACTION n° 05 : Exercice des missions militaires
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p090-t127 pages=90 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Réduire la délinquance générale (objectif stratégique)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Réduire la délinquance générale (objectif stratégique) |
-| INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre de crimes et délits constatés en zone Gendarmerie
 
 <!-- tableau id=p090-t262 pages=90 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Évolution du nombre de crimes et délits constatés en zone Gendarmerie | % | - 1,27 | - 2,2 | entre -2 et -3 | - 3 | \+ 3,27 | en baisse |

@@ -3014,17 +3014,15 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la fonction juridique du ministère
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la fonction juridique du ministère |
-| L’indicateur 1.1 « Taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et judiciaires » vise à mesurer l’efficacité du plan d’action élaboré par la direction des libertés publiques et des affaires juridiques » (DLPAJ) du ministère de l’intérieur, pour améliorer la gestion du contentieux et ainsi répondre à l’objectif n° 1 « Optimiser la fonction juridique du ministère ». INDICATEUR 1.1 mission Taux de réussite de l’Etat (SGAMI et préfectures) devant les juridictions administratives et judiciaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+L’indicateur 1.1 « Taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et judiciaires » vise à mesurer l’efficacité du plan d’action élaboré par la direction des libertés publiques et des affaires juridiques » (DLPAJ) du ministère de l’intérieur, pour améliorer la gestion du contentieux et ainsi répondre à l’objectif n° 1 « Optimiser la fonction juridique du ministère ».
+
+### INDICATEUR 1.1 mission Taux de réussite de l’Etat (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p087-t343 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réussite pour le contentieux des étrangers devant les juridictions administratives et judiciaires | % | 79 | 81 | 81 | 81 | 81 | 81 |
@@ -3072,16 +3070,11 @@ Dans le cadre de la mise en œuvre du plan « préfectures nouvelle génération
 
 ### Rendre la gestion efficiente
 
-<!-- tableau id=p088-t426 pages=88 -->
-Rendre la gestion efficiente
-
-|  |
-| --- |
-| Les indicateurs rattachés à l’objectif n° 2 « Rendre la gestion efficiente » traduisent la volonté du ministère d’améliorer l’efficience de la gestion des moyens dont il dispose et la maîtrise du coût des fonctions supports. INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Les indicateurs rattachés à l’objectif n° 2 « Rendre la gestion efficiente » traduisent la volonté du ministère d’améliorer l’efficience de la gestion des moyens dont il dispose et la maîtrise du coût des fonctions supports. INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p088-t545 pages=88 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de couverture des besoins de formation à la prise de poste | % | 77,50 | 77,8 | 85 | 85 | 85 | 85 |

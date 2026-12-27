@@ -6701,16 +6701,13 @@ Les évolutions de la maquette de performance portent sur les indicateurs suivan
 
 ### Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
 
-<!-- tableau id=p174-t321 pages=174 -->
-Développer et promouvoir l'adaptation des règles actuelles aux exigences d'une gestion modernisée des ressources humaines de la fonction publique
+Deux indicateurs rattachés à des actions essentielles du programme « Fonction publique », visent à rendre compte de sa performance dans le domaine de la rénovation de la rémunération et les fusions et suppressions de corps.
 
-|  |
-| --- |
-| Deux indicateurs rattachés à des actions essentielles du programme « Fonction publique », visent à rendre compte de sa performance dans le domaine de la rénovation de la rémunération et les fusions et suppressions de corps. INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Part des agents ayant basculé dans le dispositif RIFSEEP
 
 <!-- tableau id=p174-t427 pages=174 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant basculé dans le dispositif RIFSEEP | % | 100 | 100 | SO | 100 | 100 | 100 |

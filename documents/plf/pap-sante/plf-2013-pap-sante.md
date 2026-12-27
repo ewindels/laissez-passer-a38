@@ -446,9 +446,9 @@ Toutefois, la poursuite et l’amélioration de la participation de la « popula
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p021-t175 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t175 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -472,9 +472,9 @@ Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA 
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p022-t169 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t169 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -491,9 +491,9 @@ Taux de participation au dépistage organisé du cancer du sein pour les femmes 
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p022-t640 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t640 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

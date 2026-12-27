@@ -1155,9 +1155,9 @@ L’assiette change aussi avec environ 3 ou 4 entrées/sorties de démarches du 
 
 #### 7.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p035-t255 pages=35 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p035-t255 pages=35 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -1216,9 +1216,9 @@ Dans le cadre du plan de sobriété énergétique et du décret tertiaire, il es
 
 #### 7.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p036-t310 pages=36 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p036-t310 pages=36 -->
 * "Respect des coûts et délais des grands projets"
 
 | Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) › Taux d'écart calendaire agrégé (projets informatiques) › Taux d'écart budgétaire agrégé (projets informatiques) | Unité › % | 2020 › Sans objet | 2021 › Sans objet | 2022 (Cible PAP 2022) › Non déterminé | 2023 (Cible) › Non déterminé | 2024 (Cible) › Non déterminé | 2025 (Cible) › Non déterminé |
@@ -1281,9 +1281,9 @@ Depuis maintenant deux éditions, la DITP puis la DB sont invitées à participe
 
 #### 7.3 – Efficience de la fonction achat
 
+<!-- tableau id=p037-t520 pages=37 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p037-t520 pages=37 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4556,9 +4556,9 @@ L’Arcom a mis en place des outils de pilotage et de contrôle de gestion (tabl
 
 #### 3.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p125-t402 pages=125 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p125-t402 pages=125 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

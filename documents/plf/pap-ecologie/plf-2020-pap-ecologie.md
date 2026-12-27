@@ -1008,10 +1008,10 @@ Deux sous-indicateurs permettent de mesurer l’intérêt socio-économique des 
 
 1.1.2. Intérêt socio-économique des opérations routières : ce sous-indicateur mesure l’intérêt socio-économique des projets de développement du réseau routier national.
 
-### INDICATEUR
+### INDICATEUR Intérêt socio-économique des opérations
 
 <!-- tableau id=p035-t616 pages=35 -->
-Intérêt socio-économique des opérations (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1148,10 @@ Cet indicateur comprend quatre sous-indicateurs concernant l’état des structu
 
 Ce sous-indicateur demeure toutefois sensible aux événements météorologiques (crues, gel, étiages) qui peuvent affecter l’utilisation du réseau fluvial.
 
-### INDICATEUR
+### INDICATEUR Coût des opérations de régénération et d'entretien du réseau ferré
 
 <!-- tableau id=p040-t307 pages=40 -->
-Coût des opérations de régénération et d'entretien du réseau ferré (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,10 +1206,10 @@ Une mise à jour de la valeur de réalisation 2018 est nécessaire compte tenu d
 
 La prévision 2020 fait apparaître une augmentation compte tenu notamment de la prise en compte des estimations provisoires des surcoûts liés à l’abandon du glyphosate. En effet, SNCF Réseau a aujourd’hui recours à l’utilisation de glyphosate pour la maîtrise de la végétation sur une partie des emprises ferroviaires. La perspective à court terme de son interdiction totale, y compris pour un usage ferroviaire, nécessitera la mise en place d’autres méthodes ou l’utilisation d’autres produits pour le traitement de la végétation.
 
-### INDICATEUR
+### INDICATEUR État des réseaux routier, ferroviaire et fluvial
 
 <!-- tableau id=p041-t630 pages=41 -->
-État des réseaux routier, ferroviaire et fluvial (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1361,10 @@ Deux sous-indicateurs permettent de mesurer l’action de contrôle des transpor
 <!-- p. 45 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 45 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Part modale des transports non routiers
 
 <!-- tableau id=p045-t172 pages=45 -->
-Part modale des transports non routiers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,10 +1428,10 @@ Le plan Vélo a pour objectif de tripler d’ici 2024 la part modale du vélo da
 
 La transcription de cette volonté au périmètre des trajets domicile-travail permet d'envisager une cible de 6,3% à horizon 2024. Ceci en triplant la dernière valeur connue (2,1% en 2018). Dans le respect de cette évolution, la cible 2020 et la prévision sont fixées à 3,5 %.
 
-### INDICATEUR
+### INDICATEUR Part de marché des grands ports maritimes
 
 <!-- tableau id=p046-t713 pages=46 -->
-Part de marché des grands ports maritimes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1474,10 @@ Ainsi, les prévisions relatives aux parts de marché 2019 et 2020 des trafics d
 
 Les cibles 2020 fixées à 13,8 % et 6,8 % restent inchangées pour le trafic total et celui du conteneurisé, mais elles semblent aujourd’hui de moins en moins atteignables en raison notamment du Brexit .
 
-### INDICATEUR
+### INDICATEUR Contrôle des transports routiers
 
 <!-- tableau id=p047-t712 pages=47 -->
-Contrôle des transports routiers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3912,10 +3912,10 @@ Aux actions préventives des accidents maritimes s’ajoutent les actions de sau
 
 En matière de surveillance des pollutions marines, les CROSS centralisent les informations, assurent le contrôle opérationnel des moyens de surveillance et agissent avec les autorités décisionnaires (procureurs de la République et préfets maritimes) pour que les contrevenants identifiés soient poursuivis. Ce dispositif permet à la fois d’assurer la sécurité des personnes et de protéger l’environnement des atteintes causées par les rejets des navires.
 
-### INDICATEUR
+### INDICATEUR Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p111-t701 pages=111 -->
-Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3945,10 +3945,10 @@ L’indicateur mesure le ratio entre le nombre de personnes saines et sauves et 
 
 La cible est maintenue à un niveau égal ou supérieur à 98 % mais n’a pas vocation à être augmentée. Il n’apparaît en effet pas réaliste d’augmenter ce taux car, outre les cas exceptionnels marqués par un grand nombre de victimes, certaines alertes parviennent aux CROSS alors même que les personnes sont déjà probablement décédées (alertes pour des personnes disparues).
 
-### INDICATEUR
+### INDICATEUR Taux d'identification des sources à l'origine de rejets illicites et polluants en mer
 
 <!-- tableau id=p112-t407 pages=112 -->
-Taux d'identification des sources à l'origine de rejets illicites et polluants en mer (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3982,10 +3982,10 @@ L’amélioration des techniques d’identification des navires pollueurs a eu u
 <!-- p. 113 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 113 -->
 
-### INDICATEUR
+### INDICATEUR Contrôle des navires
 
 <!-- tableau id=p113-t203 pages=113 -->
-Contrôle des navires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4064,11 +4064,11 @@ Enfin, pour soutenir, adapter et moderniser l’ensemble du secteur, plusieurs a
 
 - simplifier et moderniser les procédures liées à la vie des gens de mer.
 
-### INDICATEUR
-
-Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale (du point de vue de l'usager)
+### INDICATEUR Taux des actifs maritimes (employés dans les domaines maritime et para-maritime) parmi les anciens élèves des établissements d'enseignement maritime 3 ans après l'obtention de leur diplôme de formation initiale
 
 <!-- tableau id=p114-t755 pages=114-115 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'actifs maritimes parmi les élèves sortis de l'ENSM | % | 77,1 | 82 | 85 | 85 | 85 | 90 |
@@ -4111,10 +4111,10 @@ La situation du marché de l’emploi incite à actualiser le taux des actifs ma
 <!-- p. 116 -->
 <!-- entete-page: 116 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Evolution de l'emploi et de la flotte de commerce maritime
 
 <!-- tableau id=p116-t163 pages=116 -->
-Evolution de l'emploi et de la flotte de commerce maritime (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4169,10 +4169,10 @@ Ce dispositif se compose des unités littorales des affaires maritimes (ULAM, 21
 
 La prise en compte de la protection de l’environnement marin s’est accrue depuis l’instruction du Gouvernement du 13 mars 2015. Cette instruction prévoit de mieux coordonner, grâce à l’élaboration d’un plan de contrôle dans chaque façade maritime, les actions de police administrative et judiciaire en mer. Elle préfigure un dispositif cohérent de contrôle de l’environnement marin, notamment dans la perspective de mise en place des programmes de mesures des plans d’action pour le milieu marin de la directive cadre « Stratégie pour le milieu marin » (DCSMM). Elle donne également mission au directeur du centre opérationnel de surveillance et de sauvetage (CROSS) d’Étel d’initier un centre d’appui au contrôle de l’environnement marin (CACEM) de manière expérimentale. Cette expérimentation repose sur le modèle du centre national de surveillance des pêches, en particulier en ce qui concerne la collecte et la mise à disposition des informations nécessaires à la réalisation des contrôles.
 
-### INDICATEUR
+### INDICATEUR Taux d'infractions constatées à la pêche
 
 <!-- tableau id=p117-t611 pages=117 -->
-Taux d'infractions constatées à la pêche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4199,10 +4199,10 @@ Par « infraction », il faut entendre un procès verbal d’infraction, un m�
 
 La recherche constante d’un meilleur ciblage des contrôles est de nature à maintenir un ratio assez élevé, mais parallèlement, ces efforts engagés depuis plusieurs années ont un effet dissuasif important. Ainsi, la prévision pour le ratio du nombre d’infractions relevées sur le nombre de contrôles est maintenue à 7,5 % sur la période 2017-2020.
 
-### INDICATEUR
+### INDICATEUR Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p118-t304 pages=118 -->
-Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5487,10 +5487,10 @@ Pour maintenir ou restaurer le bon état des eaux, atteindre les objectifs des d
 
 Au-delà des actions d’information, de sensibilisation et d’incitation, l’activité de contrôle permet l’application du droit de l’environnement par les particuliers, les collectivités territoriales et les acteurs socio-économiques. Les contrôles réalisés par les services de l’État et les établissements publics sont organisés grâce à un plan de contrôle inter-services validé annuellement par le Préfet et présenté au procureur de la République. Ce plan de contrôle vise notamment à adapter les contrôles aux enjeux de chaque territoire.
 
-### INDICATEUR
+### INDICATEUR Masses d'eau en bon état
 
 <!-- tableau id=p159-t443 pages=159 -->
-Masses d'eau en bon état (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5575,10 +5575,10 @@ Ainsi depuis 2017, les sujets liés à la biodiversité connaissent une importan
 
 La police de l’eau et de la nature, quant à elle, dans le cadre de cette stratégie nationale, permet sur l’ensemble du territoire, au-delà du réseau d’espaces naturels, de prévenir et agir sur toute pression anthropique.
 
-### INDICATEUR
+### INDICATEUR Retour à la conformité en police de l’eau et de la nature
 
 <!-- tableau id=p161-t700 pages=161 -->
-Retour à la conformité en police de l’eau et de la nature (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5624,10 +5624,10 @@ Il est à préciser que, pour une même thématique de contrôle, le délai de r
 
 Cet indicateur ne concerne que les activités des services déconcentrés de l’État ( services de DDT(M) et services de DREAL/DEAL/DRIEE).
 
-### INDICATEUR
+### INDICATEUR Préservation de la biodiversité ordinaire
 
 <!-- tableau id=p162-t659 pages=162 -->
-Préservation de la biodiversité ordinaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5673,10 +5673,10 @@ S’agissant du sous-indicateur relatif aux sites Natura 2000 en phase d’anima
 <!-- p. 164 -->
 <!-- entete-page: 164 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Effort de protection des espaces naturels terrestres et maritimes
 
 <!-- tableau id=p164-t163 pages=164 -->
-Effort de protection des espaces naturels terrestres et maritimes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8135,10 +8135,10 @@ L’indicateur 1.2 traduit les efforts menés par Météo-France pour répondre 
 <!-- p. 237 -->
 <!-- entete-page: PLF 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 237 -->
 
-### INDICATEUR
+### INDICATEUR Production et diffusion des connaissances scientifiques et techniques
 
 <!-- tableau id=p237-t177 pages=237 -->
-Production et diffusion des connaissances scientifiques et techniques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8228,10 +8228,10 @@ Outre ses activités de publications dans des revues scientifiques au meilleur n
 
 Au-delà des aspects quantitatifs du nombre de publications par chercheur, on peut rappeler que la qualité de la recherche réalisée fait également l’objet d’une évaluation régulière par le haut conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES).
 
-### INDICATEUR
+### INDICATEUR Financement de l'établissement par des ressources propres
 
 <!-- tableau id=p238-t760 pages=238-239 -->
-Financement de l'établissement par des ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8318,10 +8318,10 @@ Les exigences des clients amènent l’établissement à améliorer en permanenc
 
 Un des axes majeurs fixés dans le projet stratégique du Cérema, approuvé en 2015 par le conseil d’administration de l’établissement, était le développement de partenariats avec les collectivités territoriales, notamment en mobilisant une part croissante de la SCSP (objectif de 10 % en 2020) pour déployer de nouvelles offres à destination de celles-ci.
 
-### INDICATEUR
+### INDICATEUR Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales
 
 <!-- tableau id=p240-t612 pages=240 -->
-Renforcer les relations de partenariat et d'innovation avec les collectivités territoriales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8367,10 +8367,10 @@ En intégrant ces nouvelles informations dans l’infrastructure nationale de do
 
 L’indicateur 3.1 mesure donc la qualité des données de l’IGN au travers de l’usage qui en est fait via le Géoportail.
 
-### INDICATEUR
+### INDICATEUR Appétence pour les données de l'IGN
 
 <!-- tableau id=p241-t704 pages=241 -->
-Appétence pour les données de l'IGN (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8445,10 +8445,10 @@ Deux sous-indicateurs traduisent directement la performance atteinte en distingu
 
 - la qualité intrinsèque de la prévision numérique (sous-indicateur 4.1.2), déterminante pour l’ensemble des prestations de prévision, quels que soient les utilisateurs visés.
 
-### INDICATEUR
+### INDICATEUR Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique
 
 <!-- tableau id=p243-t255 pages=243 -->
-Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8514,10 +8514,10 @@ Les données produites et diffusées permettent, ainsi, de mesurer et suivre le 
 <!-- p. 245 -->
 <!-- entete-page: PLF 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 245 -->
 
-### INDICATEUR
+### INDICATEUR Nombre d'emplois dans les éco-activités
 
 <!-- tableau id=p245-t177 pages=245 -->
-Nombre d'emplois dans les éco-activités (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9893,10 +9893,10 @@ La notion de « sécurité industrielle » est directement corrélée aux risq
 <!-- p. 286 -->
 <!-- entete-page: 286 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Nombre total de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
 <!-- tableau id=p286-t172 pages=286 -->
-Nombre total de contrôles des installations classées sur effectif de l'inspection (en ETPT) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9948,10 +9948,10 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 - la mise en place de filières de « responsabilité élargie des producteurs » (REP), dispositifs réglementaires par lesquels les personnes qui mettent sur le marché des produits sont rendues responsables de financer ou d'organiser la gestion de la fin de vie des déchets issus de ces produits.
 
-### INDICATEUR
+### INDICATEUR Efficacité du fonds déchets
 
 <!-- tableau id=p287-t291 pages=287 -->
-Efficacité du fonds déchets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10011,10 +10011,10 @@ Pour le risque inondation, l’État assure la surveillance d’un réseau de 22
 
 Une instruction du gouvernement du 6 février 2019 relative aux thèmes prioritaires d’actions en matière de prévention des risques naturels et hydrauliques pour 2019 à 2021 a été adressée aux préfets pour renforcer l’efficacité et la cohérence des actions de l’État dans la mise en œuvre de la politique de prévention des risques naturels et hydrauliques.
 
-### INDICATEUR
+### INDICATEUR Nombre de communes couvertes par un PPR
 
 <!-- tableau id=p288-t589 pages=288 -->
-Nombre de communes couvertes par un PPR (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10036,10 +10036,10 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 
 Aussi, dans un contexte de révision des PPRN approuvés (qui ne sont pas pris en compte dans l’indicateur), de forts contentieux entraînant des annulations des PPRN approuvés ainsi qu’un allongement des délais de concertation avec les collectivités territoriales, une évolution annuelle de l’ordre d’un point de l’indicateur est retenue jusqu’en 2020.
 
-### INDICATEUR
+### INDICATEUR Prévention des inondations
 
 <!-- tableau id=p289-t303 pages=289 -->
-Prévention des inondations (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10103,10 +10103,10 @@ Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contri
 
 La plupart des demandes d’autorisations déposées par les exploitants nécessite un examen technique préalable à la décision de l’ASN. Cet examen, fondé pour partie sur des critères objectifs, pour partie sur des jugements d’experts, peut durer de quelques heures à plusieurs années selon la complexité des sujets, les incertitudes et les débats qu’il soulève. L’ASN s’attache à rendre ses décisions dans des délais prédictibles pour les exploitants.
 
-### INDICATEUR
+### INDICATEUR Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- tableau id=p290-t634 pages=290 -->
-Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12661,10 +12661,10 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 La France s’est fixée pour objectif de réduire ses émissions de gaz à effet de serre de 40  % entre 1990 et 2030. La poursuite de cet objectif passe entre autres par l’amélioration des performances environnementales et énergétiques des automobiles. La politique d'aide à l'acquisition de véhicules propres (« bonus automobile », « malus écologique » et prime à la conversion) vise à orienter les choix des consommateurs vers les véhicules à faibles émissions de CO 2 et, corrélativement, à inciter les constructeurs automobiles à cibler leur offre sur les voitures propres et économes.
 
-### INDICATEUR
+### INDICATEUR Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p357-t363 pages=357 -->
-Émissions moyennes de CO2 des véhicules neufs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12698,10 +12698,10 @@ La LTECV fixe un objectif de multiplication par 5 du volume de chaleur d’origi
 
 Les principaux leviers d’action du programme en ce domaine sont le crédit d’impôt pour la transition énergétique, les certificats d’économies d’énergie et les programmes incitatifs de l’ADEME sur lesquels porte l’indicateur de performance de l’objectif.
 
-### INDICATEUR
+### INDICATEUR Efficience du fonds chaleur renouvelable de l'ADEME
 
 <!-- tableau id=p358-t326 pages=358 -->
-Efficience du fonds chaleur renouvelable de l'ADEME (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12761,10 +12761,10 @@ Objectifs de court terme : la France contribue à l’objectif de réduction de
 
 Ces engagements sont exprimés en émissions, mais la considération des émissions par habitant facilite les comparaisons internationales.
 
-### INDICATEUR mission
+### INDICATEUR mission Emissions de gaz à effet de serre par habitant
 
 <!-- tableau id=p360-t243 pages=360 -->
-Emissions de gaz à effet de serre par habitant (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12832,10 +12832,10 @@ L’envoi du chèque énergie est automatique pour les bénéficiaires ayant rem
 
 Au cours des deux années d’expérimentation dans quatre départements (Ardèche, Aveyron, Côtes-d’Armor, Pas-de-Calais), les taux d’usage du chèque ont sensiblement dépassé ceux des tarifs sociaux de l’énergie, avec une progression entre la première et la deuxième année.
 
-### INDICATEUR
+### INDICATEUR Taux d'usage du chèque énergie
 
 <!-- tableau id=p361-t734 pages=361 -->
-Taux d'usage du chèque énergie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14833,10 +14833,10 @@ En termes de fonctionnement des services, les actions suivantes sont prévues :
 <!-- p. 422 -->
 <!-- entete-page: 422 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p422-t177 pages=422 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14900,10 +14900,10 @@ Cette prévision tient compte de la maîtrise des dépenses bureautiques et de t
 
 Toujours dans une optique de maîtrise des coûts, la prévision 2020 est estimée à 1 069 €/poste, conforme à la cible 2020.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p423-t217 pages=423 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14945,10 +14945,10 @@ La prévision 2020 est quant à elle réévaluée à 36,97€/m2 SUB, en deça d
 
 La prévision 2019 et la cible 2020, révisées en PLF 2019 (valeur initiale de 11,9 m 2/poste) sont maintenues et restent stables au regard du résultat 2018 (11,7 m2SUN/poste).
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p423-t743 pages=423 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14990,10 +14990,10 @@ Afin d’atteindre au mieux leurs objectifs spécifiques, les responsables de pr
 
 L’objectif assigné est, par voie de conséquence, de répondre à la demande en termes de compétences, de délai d’affectation et de qualité de recrutement.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p424-t710 pages=424 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15033,10 +15033,10 @@ La prévision 2020 est révisée à 2,90% (à périmètre constant 2019).
 
 La prévision 2020 est révisée à 2,9% (à périmètre constant 2019). Cette révision tient compte de la révision de la prévision 2019 à 3%. Même si le ministère continue à appliquer un taux d'effort supérieur sur les effectifs support que sur les effectifs globaux pour la mise en œuvre des schémas d'emplois annuels, la manœuvre RH (non remplacements de départs en retraite) et les gains de productivité attendus ont une temporalité plus longue.
 
-### INDICATEUR
+### INDICATEUR Taux d'emploi des travailleurs handicapés au sein des deux ministères
 
 <!-- tableau id=p425-t576 pages=425 -->
-Taux d'emploi des travailleurs handicapés au sein des deux ministères (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

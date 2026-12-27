@@ -463,16 +463,13 @@ Ces changements peuvent consister en une modification de la réglementation loca
 
 ### Améliorer la qualité des services favorisant le développement à l'international des entreprises
 
-<!-- tableau id=p019-t374 pages=19 -->
-Améliorer la qualité des services favorisant le développement à l'international des entreprises
+Programme 305 : Stratégie économique et fiscale Programme 302 : Facilitation et sécurisation des échanges Programme 144 : Environnement et prospective de la politique de défense
 
-|  |
-| --- |
-| Programme 305 : Stratégie économique et fiscale Programme 302 : Facilitation et sécurisation des échanges Programme 144 : Environnement et prospective de la politique de défense INDICATEUR 2.1 Taux de satisfaction des opérateurs du commerce international  [Programme 302] |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux de satisfaction des opérateurs du commerce international  [Programme 302]
 
 <!-- tableau id=p019-t513 pages=19 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de satisfaction des opérateurs du commerce international | % | 83,8 | 89,7 | > à 90 | > à 90 | > à 90 | > à 90 |

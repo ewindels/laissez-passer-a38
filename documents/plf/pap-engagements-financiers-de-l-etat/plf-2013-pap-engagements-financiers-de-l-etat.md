@@ -334,9 +334,9 @@ Source des données : Agence France Trésor
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p015-t748 pages=15 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p015-t748 pages=15 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2592,9 +2592,9 @@ La baisse du sous-indicateur 1.1.1 entre 2011 et 2012 s’explique par une colle
 
 ### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
+<!-- tableau id=p077-t169 pages=77 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p077-t169 pages=77 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

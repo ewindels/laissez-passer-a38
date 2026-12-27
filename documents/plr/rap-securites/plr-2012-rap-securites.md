@@ -456,9 +456,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
+<!-- tableau id=p020-t277 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t277 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -497,9 +497,9 @@ Mode de calcul :
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p021-t169 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t169 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -526,12 +526,9 @@ Les données concernent la métropole (hors outre-mer).
 
 Mode de calcul :
 
-<!-- tableau id=p021-t501 pages=21 -->
 Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone Police (données de l’année N / données de l’année N-1)
 
-| INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police
 
 <!-- tableau id=p021-t538 pages=21 -->
 (du point de vue du citoyen)
@@ -800,9 +797,9 @@ En 2012, les forces de la police nationale ont contribué à la lutte contre l�
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p027-t633 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t633 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3155,9 +3152,9 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p092-t169 pages=92 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p092-t169 pages=92 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3353,9 +3350,9 @@ En 2012, le taux de capacité opérationnelle des EGM en ordre public s’élèv
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p099-t212 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t212 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3405,10 +3402,7 @@ Commentaires techniques
 
 Cet indicateur met en relation l’évolution du nombre d’infractions relevées en matière de conduite sous influence de produits stupéfiants et l’évolution du nombre d’accidents mortels impliquant l’usage de stupéfiants. Il permet de mesurer l’efficacité de l’engagement des unités et celle de leur réactivité opérationnelle au travers de l’impact dissuasif de la répression des conduites sous influence de produits stupéfiants sur les accidents mortels. Lorsque le résultat de l’indice est supérieur à 1, les dépistages de la consommation de stupéfiants opérés par les unités de gendarmerie sont alors effectués de manière pertinente au regard de l’accidentologie observée. A l'inverse, lorsque le résultat est proche de zéro, cette pertinence est moins avérée. En outre, un indice qui tendrait vers l’infini traduirait une réponse non efficiente par rapport aux enjeux de sécurité routière eu égard aux tendances d’accidentologie observées. Mode de calcul : Indice = rapport entre le nombre d’infractions de conduite sous influence de produits stupéfiants relevées en année A et celui en année A-1 / rapport entre le nombre d’accidents mortels impliquant l'usage de stupéfiants de l’année A et celui de l’année A-1. Sources des données : Les données sont alimentées par les unités élémentaires (brigades et pelotons), via les bulletins d’analyse des accidents de la circulation (BAAC) et deux applications métiers pour les infractions relevées (Puls@r et Pve). Ces données sont collationnées au niveau central dans la Base Nationale des Statistiques Routières (BNSR) et la Base Nationale des Statistiques des Infractions (BNSI). Chaque base est renseignée en début de mois par l'intégration des données des bases départementales (BDSR et BDSI) après validation par la direction générale avant d’être diffusées et disponibles dans l’Infocentre gendarmerie. Les données sont nationales (métropole, outre-mer, gendarmeries spécialisées).
 
-<!-- tableau id=p100-t508 pages=100 -->
-| INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse relevées dans les zones accidentogènes
 
 <!-- tableau id=p100-t544 pages=100 -->
 (du point de vue du citoyen)
@@ -3464,9 +3458,9 @@ L’indice d’efficacité des opérations de contrôle de vitesse enregistre de
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p103-t212 pages=103 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p103-t212 pages=103 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

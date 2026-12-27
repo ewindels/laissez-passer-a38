@@ -627,17 +627,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t127 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'efficacité de la justice
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'efficacité de la justice |
-| INDICATEUR 1.1 mission Délai moyen de traitement des procédures civiles, hors procédures courtes |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p023-t308 pages=23 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 16,4 | 15,9 | 15,5 | 16 | 15,5 | 15,5 |
@@ -1207,16 +1203,11 @@ Malgré cela, le nombre de cassation civile, qui reste élevé, a diminué de 6 
 
 ### Rendre plus efficaces la réponse pénale, l'exécution et l'aménagement des peines
 
-<!-- tableau id=p037-t307 pages=37 -->
-Rendre plus efficaces la réponse pénale, l'exécution et l'aménagement des peines
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)
 
 <!-- tableau id=p037-t388 pages=37 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Avec les mesures de rappel à la loi | % | 42 | 41 | 43,5 | 42 | 40.6 | 45 |
@@ -1366,16 +1357,11 @@ Pour prendre en compte ces différents éléments, notamment la forte imbricatio
 
 ### Moderniser la gestion de la justice
 
-<!-- tableau id=p041-t307 pages=41 -->
-Moderniser la gestion de la justice
-
-|  |
-| --- |
-| INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale
 
 <!-- tableau id=p041-t388 pages=41 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale | € | 366 | 360 | 310 | 330 | 368 | 300 |
@@ -3507,17 +3493,13 @@ Enfin, les travaux relatifs aux réformes statutaires concernant les corps propr
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Favoriser la réinsertion
 
-|  |
-| --- |
-| OBJECTIF N° 1 Favoriser la réinsertion |
-| INDICATEUR 1.1 mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte
 
 <!-- tableau id=p098-t320 pages=98 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte(Placements sous surveillance électronique/Placements extérieurs/Semi-liberté) | % | 20,7 | 21 | 24 | 22 | 21,5 | 26 |
@@ -3694,16 +3676,11 @@ Enfin, si la cible n’a pas totalement été atteinte cette année, les victime
 
 ### Améliorer les conditions de détention des personnes sous main de justice et les conditions de travail des personnels pénitentiaires
 
-<!-- tableau id=p103-t164 pages=103 -->
-Améliorer les conditions de détention des personnes sous main de justice et les conditions de travail des personnels pénitentiaires
-
-|  |
-| --- |
-| INDICATEUR 2.1 mission Taux d'occupation des établissements pénitentiaires |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 mission Taux d'occupation des établissements pénitentiaires
 
 <!-- tableau id=p103-t245 pages=103 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'occupation des places en maison d'arrêt | % | 136 | 137,7 | 138 |  | 138,2 | 135 |
@@ -3825,16 +3802,11 @@ Enfin, il convient de noter la hausse du taux d’accessibilité des PF, qui pas
 
 ### Renforcer la sécurité des établissements pénitentiaires
 
-<!-- tableau id=p106-t228 pages=106 -->
-Renforcer la sécurité des établissements pénitentiaires
-
-|  |
-| --- |
-| INDICATEUR 3.1 Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement)
 
 <!-- tableau id=p106-t309 pages=106 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'évasions sous garde pénitentiaire directe ou en sorties sous escorte et hors mission d'extractions judiciaires | Ratio | 6,7 | 6,8 | <5,2 | <5 | 5,12 | <4,5 |
@@ -5568,17 +5540,13 @@ Ces orientations sont portées par une gouvernance réaffirmée.
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives
 
-|  |
-| --- |
-| OBJECTIF N° 1 Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives |
-| INDICATEUR 1.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p149-t308 pages=149 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures de milieu ouvert et MJIE | jours | 13 | 14,8 | 10 | 13,8 | 16,2 | <9 |
@@ -5673,16 +5641,11 @@ Par ailleurs, les informations disponibles dans Cassiopée ne permettent pas de 
 
 ### Optimiser l’emploi des moyens humains, financiers et matériels
 
-<!-- tableau id=p151-t430 pages=151 -->
-Optimiser l’emploi des moyens humains, financiers et matériels
-
-|  |
-| --- |
-| INDICATEUR 2.1 Taux d’occupation et de prescription des établissements |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Taux d’occupation et de prescription des établissements
 
 <!-- tableau id=p151-t511 pages=151 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’occupation des Etablissements de placement éducatif EPE-UEHC secteurs public et associatif | % | 68 | 69 | 68 | 69 | 68 | 80 |
@@ -7017,15 +6980,11 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p187-t127 pages=187 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice
 
-|  |
-| --- |
-| OBJECTIF N° 1 Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice |
-| INDICATEUR 1.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d'aide juridictionnelle est supérieur à 60 jours
+
+(du point de vue de l'usager)
 
 Unité 2016 Réalisation
 
@@ -7060,16 +7019,11 @@ Les bureaux d’aide juridictionnelle (BAJ) sont chargés de traiter les demande
 
 ### Améliorer l'allocation des ressources consacrées à l'aide juridictionnelle
 
-<!-- tableau id=p188-t152 pages=188 -->
-Améliorer l'allocation des ressources consacrées à l'aide juridictionnelle
-
-|  |
-| --- |
-| INDICATEUR 2.1 Coût de traitement d'une décision d'aide juridictionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Coût de traitement d'une décision d'aide juridictionnelle
 
 <!-- tableau id=p188-t233 pages=188 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût de traitement d'une décision d'aide juridictionnelle | € | 14,06 | 13,45 | <14,5 | <14 | 12,21 | <14 |
@@ -7130,16 +7084,11 @@ L'ensemble des bonnes pratiques doivent continuer d’être mises en œuvre, com
 
 ### Améliorer l'accompagnement des victimes d'infraction(s)
 
-<!-- tableau id=p189-t365 pages=189 -->
-Améliorer l'accompagnement des victimes d'infraction(s)
-
-|  |
-| --- |
-| INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- tableau id=p189-t446 pages=189 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes reçues par les BAV rapporté au nombre total de victimes dans les affaires jugées par les TGI dans leurs formations pénales | % | 42,8 | 47,6 | >44 | >48 | ND | >47 |
@@ -8241,17 +8190,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p218-t127 pages=218 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien
 
-|  |
-| --- |
-| OBJECTIF N° 1 Optimiser la qualité et l'efficience des fonctions de soutien |
-| INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p218-t308 pages=218 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart budgétaire agrégé (immobilier judiciaire) | % | 2,55 | 3,47 | 4,04 | 3,87 | 3,87 | 2,25 |
@@ -11026,17 +10971,13 @@ Le plafond d’emplois autorisés en loi de finances qui s’élevait à 22 équ
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p284-t127 pages=284 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire
 
-|  |
-| --- |
-| OBJECTIF N° 1 Contribuer à la continuité du fonctionnement de l'institution judiciaire |
-| INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p284-t308 pages=284 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Propositions CSM siège | jour | 44 | 35 | 60 | 50 | 23 | 55 |

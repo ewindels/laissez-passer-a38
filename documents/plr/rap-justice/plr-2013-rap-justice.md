@@ -560,9 +560,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p021-t265 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t265 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -669,10 +669,7 @@ Mode de calcul : Il s’agit du nombre d’affaires faisant l’objet d’une ca
 
 Ne sont pas comptabilisées dans ce mode de calcul, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Le nouveau mode de calcul a été appliqué rétroactivement aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur.
 
-<!-- tableau id=p023-t378 pages=23 -->
-| INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p023-t414 pages=23 -->
 (du point de vue du contribuable)
@@ -1071,9 +1068,9 @@ Le nombre d’ETPT (dénominateur du ratio) est en baisse, il y a eu -12,0 ETPT 
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p033-t474 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t474 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4115,9 +4112,9 @@ Le taux d’occupation des UHSI reste stable en 2013 (66 %) par rapport à 2012 
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p115-t312 pages=115 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p115-t312 pages=115 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5867,9 +5864,9 @@ Mode de calcul : Ratio entre le nombre de mineurs pris en charge par les service
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p167-t696 pages=167 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p167-t696 pages=167 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5894,12 +5891,9 @@ DPJJ (secteurs public et associatif), qui s’est terminée dans le courant de l
 
 - Dénominateur : effectif total de la population de référence.
 
-<!-- tableau id=p168-t272 pages=168 -->
 Ainsi, le résultat 2013 porte sur les jeunes dont la prise en charge a cessé en 2011. Ce résultat consiste en une première estimation qui sera actualisée à l’été 2014.
 
-| INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.4 : Niveau d’accompagnement éducatif des mineurs détenus (en quartier mineurs et en EPM)
 
 <!-- tableau id=p168-t308 pages=168 -->
 (du point de vue de l’usager)
@@ -9009,9 +9003,9 @@ Les principales dépenses prises en compte pour le calcul de l’indicateur conc
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p255-t157 pages=255 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p255-t157 pages=255 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9057,9 +9051,9 @@ Source des données : secrétariat général, sous-direction de l’informatique
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p256-t157 pages=256 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p256-t157 pages=256 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9131,9 +9125,9 @@ Les travaux d'amélioration de la qualité des services d'infrastructure permett
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p259-t212 pages=259 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p259-t212 pages=259 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9151,9 +9145,9 @@ Il s’agit d’un ratio entre les effectifs gérants en ETPT (c’est-à-dire l
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p259-t413 pages=259 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p259-t413 pages=259 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

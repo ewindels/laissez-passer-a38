@@ -878,10 +878,7 @@ Premier sous-indicateur : moyenne mensuelle sur l’année du nombre de demandeu
 
 Source des données : Pôle emploi.
 
-<!-- tableau id=p031-t678 pages=31 -->
-| INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs
 
 <!-- tableau id=p031-t715 pages=31 -->
 (du point de vue du contribuable)
@@ -1074,9 +1071,9 @@ Afin de renforcer la présence de Pôle emploi dans les territoires et auprès d
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p038-t469 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t469 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4079,9 +4076,9 @@ Numérateur : nombre de créations d’emplois (CDD – CDI – intérim – cr�
 
 ### INDICATEUR 3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p122-t275 pages=122 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p122-t275 pages=122 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4101,9 +4098,9 @@ Mode de calcul :
 
 ### INDICATEUR 3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p122-t477 pages=122 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p122-t477 pages=122 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -6225,9 +6222,9 @@ L’indicateur connaît un nouveau retrait sensible, tant par rapport aux prévi
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p194-t212 pages=194 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p194-t212 pages=194 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

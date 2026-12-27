@@ -578,17 +578,13 @@ Ses actions de pilotage et de coordination de l’action internationale se tradu
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t128 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD)
 
-|  |
-| --- |
-| OBJECTIF 1 Améliorer le niveau de sécurité des forces et du patrimoine industriel et économique lié à la défense (DRSD) |
-| INDICATEUR 1.1 Taux d'avis émis dans les délais prescrits |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p021-t289 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'avis émis dans les délais prescrits | % | 97,05 | 92,7 | 93 | 93 | 93,3 | 93 |
@@ -614,10 +610,10 @@ Numérateur : nombre d’avis de sécurité émis dans les délais prescrits da
 
 Dénominateur : nombre total d’avis émis dans cette même période.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p021-t604 pages=21 -->
-Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +657,10 @@ La DRSD a présenté un taux de 86 % de sites inspectés dans les délais presc
 
 ### Développer les capacités scientifiques technologiques et industrielles nécessaires à la défense
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p022-t518 pages=22 -->
-Taux de progression des technologies spécifiques nécessaires à la défense (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,10 +725,10 @@ A titre d’exemple, peuvent être cités :
 
 ### Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p024-t208 pages=24 -->
-Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3417,17 +3413,13 @@ Enfin, sur le plan « Conditions de vie et exercice du métier de militaire », 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p088-t128 pages=88 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Assurer la fonction stratégique connaissance-anticipation
 
-|  |
-| --- |
-| OBJECTIF 1 Assurer la fonction stratégique connaissance-anticipation |
-| INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p088-t272 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capacité d’anticipation opérationnelle | % | 85 | 85 | 85 | 85 | 85 | 85 |
@@ -3481,10 +3473,10 @@ La DRM maintient, pour 2020, une cible à 90 % en ajustant son indicateur de sui
 
 ### Assurer la fonction stratégique de prévention
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p089-t565 pages=89 -->
-Efficacité du pré-positionnement des forces (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3527,10 +3519,10 @@ La stratégie d’aide à la consolidation professionnelle en Afrique vise déso
 
 ### Assurer la fonction stratégique de protection (sauvegarde)
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p090-t571 pages=90 -->
-Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3686,10 +3678,10 @@ Exclusions du périmètre de calcul :
 
 Les maintenances programmées (hors SOCRATE) car toujours reportées en cas de gêne potentielle ou faisant l'objet d'un impact opérationnel minimisé en raison des redondances.
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Capacité à réaliser les contrats opérationnels permettant de gérer les crises
 
 <!-- tableau id=p093-t309 pages=93 -->
-Capacité à réaliser les contrats opérationnels permettant de gérer les crises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3804,10 +3796,10 @@ Le résultat demeure affecté par les indisponibilités INTRACED dues à l’obs
 
 ### Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues
 
-### INDICATEUR 5.1
+### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p095-t394 pages=95 -->
-Niveau de réalisation des activités et de l'entraînement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3851,10 +3843,10 @@ Source des données :
 
 Les données chiffrées proviennent des états-majors d'armée. La division emploi des forces de l’EMA effectue les analyses capacitaires interarmées.
 
-### INDICATEUR 5.2
+### INDICATEUR 5.2 Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
 <!-- tableau id=p096-t382 pages=96 -->
-Disponibilité des matériels par rapport aux exigences des contrats opérationnels (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,10 +3997,10 @@ Armée de l’air
 
 ### Renforcer l'efficience du soutien
 
-### INDICATEUR 6.1
+### INDICATEUR 6.1 Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p100-t212 pages=100 -->
-Coût de la fonction « restauration-hébergement » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4033,10 +4025,10 @@ Source des données  :
 
 Les données proviennent du service du commissariat des armées (coût de la fonction restauration-hébergement-loisirs) et de l’état-major des armées (effectifs soutenus par les bases de défense).
 
-### INDICATEUR 6.2
+### INDICATEUR 6.2 Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p100-t521 pages=100 -->
-Coût de la fonction maintien en condition opérationnelle par milieu (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4082,10 +4074,10 @@ Source des données  :
 
 Les données proviennent de l’état-major des armées.
 
-### INDICATEUR 6.3
+### INDICATEUR 6.3 Améliorer le soutien du combattant
 
 <!-- tableau id=p101-t398 pages=101 -->
-Améliorer le soutien du combattant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7620,17 +7612,13 @@ L’année 2019 a en particulier vu l’achèvement de la rénovation de la pré
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p193-t128 pages=193 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM
 
-|  |
-| --- |
-| OBJECTIF 1 Réussir la transformation du ministère et garantir les grands équilibres portés par la LPM |
-| INDICATEUR 1.1 Taux de reclassement du personnel militaire |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p193-t272 pages=193 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des militaires ayant recours à l'ARD | % | 67 | 66 | 71 | 70 | 64 | 72 |
@@ -7658,10 +7646,10 @@ Mode de calcul :
 <!-- p. 194 -->
 <!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Performance des leviers de départs aidés rapportée aux volumes de départs
 
 <!-- tableau id=p194-t163 pages=194 -->
-Performance des leviers de départs aidés rapportée aux volumes de départs (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7730,10 +7718,10 @@ Pour le personnel civil, 133 indemnités de départs volontaire (IDV) avaient é
 
 ### Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p195-t505 pages=195 -->
-Respect des délais et des coûts des grands projets d'infrastructure (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7784,10 +7772,10 @@ Il est à noter que, conformément à la méthodologie interministérielle de ce
 
 ### Rationaliser le développement des projets informatiques
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Respect des délais et des coûts des projets informatiques
 
 <!-- tableau id=p196-t440 pages=196 -->
-Respect des délais et des coûts des projets informatiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7826,10 +7814,10 @@ L’écart budgétaire reste quant à lui identique à la prévision actualisée
 
 ### Renforcer l'efficience du soutien sur des fonctions cibles
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p197-t313 pages=197 -->
-Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7846,10 +7834,10 @@ Mode de calcul  : le ratio présenté, communément appelé « ratio gérants/
 
 - les effectifs des gérants comprennent les gestionnaires de la famille professionnelle GRH, identifiés selon la filière professionnelle à laquelle ils appartiennent, cette approche métier étant croisée avec le périmètre organique (les armées, directions et services). Il s’agit ainsi des effectifs gérants au titre des activités suivantes : recruter, administrer, former, politique RH, pilotage RH, statuts-réglementation et système d’information RH. En revanche, ne sont pas inclus dans le périmètre les gestionnaires de ressources humaines exerçant leur métier dans les domaines suivants : écoles, orientation/information, reconversion, liquidation de la paie et pension. En effet, la longueur et la spécificité des formations dispensées par les écoles de la défense, le caractère particulier du dispositif de reconversion ainsi que de la filière paye des militaires conduisent à exclure ces fonctions du périmètre de l’indicateur. L’unité retenue est l’ETPE.
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Efficience immobilière
 
 <!-- tableau id=p197-t604 pages=197 -->
-Efficience immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7873,10 +7861,10 @@ Mode de calcul : «
 <!-- p. 198 -->
 <!-- entete-page: 198 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 4.3
+### INDICATEUR 4.3 Efficience de la fonction achat
 
 <!-- tableau id=p198-t169 pages=198 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7901,10 +7889,10 @@ L’écart de prix ou de coût est multiplié par le volume prévisionnel annuel
 
 Le mode de calcul est adapté et justifié pour les rares cas où il n’y a pas de référence historique.
 
-### INDICATEUR 4.4
+### INDICATEUR 4.4 Efficience bureautique
 
 <!-- tableau id=p198-t488 pages=198 -->
-Efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7929,10 +7917,10 @@ Par convention, le nombre de postes physiques est la moyenne des postes physique
 <!-- p. 199 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 199 -->
 
-### INDICATEUR 4.5
+### INDICATEUR 4.5 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p199-t163 pages=199 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13942,17 +13930,13 @@ Le système de forces « Dissuasion », garantie fondamentale de la sécurité n
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p354-t128 pages=354 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-|  |
-| --- |
-| OBJECTIF 1 Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées |
-| INDICATEUR 1.1     mission Taux de réalisation des équipements |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1     mission Taux de réalisation des équipements
 
 <!-- tableau id=p354-t289 pages=354 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Progression dans la réalisation des opérations d'armement principales | % | 65,8 | 62 | 85 | 85 | 61,6 | 85 |
@@ -13975,10 +13959,10 @@ L’indicateur taux de réalisation des livraisons valorisées donne le rapport 
 
 L’assiette de calcul prenant en compte des jalons spécifiques à chaque année, une moindre performance en N-1 de préjuge pas de la performance des années suivantes.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
 <!-- tableau id=p354-t734 pages=354 -->
-Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13994,10 +13978,10 @@ Source des données  : l’indicateur est constitué à partir des informations
 
 Mode de calcul  : sur la gestion considérée, l’indicateur donne les évolutions cumulées depuis le 1 er janvier des délais enregistrés pour les opérations d’armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d’opérations d’armement sélectionnées.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Taux de progression du lancement des nouveaux programmes en coopération
 
 <!-- tableau id=p355-t236 pages=355 -->
-Taux de progression du lancement des nouveaux programmes en coopération (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14146,10 +14130,10 @@ Le taux de progression atteint 10 % à fin 2019 ; il prend en compte le lancem
 
 ### Assurer une efficience maximale de la dépense d'équipement des forces
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p357-t558 pages=357 -->
-Efficience du processus de paiement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14174,10 +14158,10 @@ Mode de calcul : montant cumulé des intérêts moratoires versés, sur l’ann
 <!-- p. 358 -->
 <!-- entete-page: 358 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- tableau id=p358-t158 pages=358 -->
-Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

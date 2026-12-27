@@ -568,10 +568,10 @@ Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans
 
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que «  chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par le Secrétaire général du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'application des lois
 
 <!-- tableau id=p021-t667 pages=21 -->
-1.1 – Taux d'application des lois (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,10 +649,10 @@ Le secrétariat général du Gouvernement ne peut fournir que des données a pos
 <!-- p. 23 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Taux de déficit de transposition des directives européennes
 
 <!-- tableau id=p023-t174 pages=23 -->
-1.2 – Taux de déficit de transposition des directives européennes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,10 +740,10 @@ Le sondage grand public réalisé sur la période du précédent plan gouverneme
 <!-- p. 25 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p025-t177 pages=25 -->
-2.1 – Niveau d'information sur l'action du gouvernement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,10 +804,10 @@ Dans la continuité de 2020, les éléments suivants sont à considérer pour es
 
 C'est pourquoi, à ce stade, la prévision 2020 est réévaluée à 100 millions de visiteurs uniques. Les prévisions 2021, 2022 et 2023 sont estimées à 80 millions de visiteurs uniques.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p026-t335 pages=26 -->
-2.2 – Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +851,10 @@ Le plan national de mobilisation contre les addictions 2018-2022 prévoit une d�
 
 L'indicateur retenu au titre de cet objectif stratégique permet de mesurer la performance du pilotage de la MILDECA au niveau territorial et la capacité de mobilisation des partenaires locaux.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p027-t401 pages=27 -->
-3.1 – Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -900,10 +900,10 @@ France Stratégie est un organisme de réflexion, d’expertise et de concertati
 
 France Stratégie est également chargé de coordonner un réseau de huit organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Centre d’études prospectives et d’informations internationales (CEPII), et  trois  Hauts  conseils  qui  lui  ont  été  rattachés en 2014 : le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS), et le Haut Conseil de la famille, de l'enfance, et de l'âge (HCFEA). France Stratégie héberge également le Haut Conseil pour le climat (HCC), créé par décret le 15 mai 2019 et chargé d’apporter un éclairage indépendant sur la politique du Gouvernement en matière de climat.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p028-t470 pages=28 -->
-4.1 – Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,10 +973,10 @@ L’indicateur vise à suivre la qualité du service offert aux utilisateurs du 
 
 L’indicateur a été conçu pour correspondre au ressenti des utilisateurs du RIE travaillant au sein d’un site sensible. Il n’est pas représentatif du ressenti de l’ensemble des utilisateurs du RIE (le taux de sites sensibles est de l’ordre de 10 % de l’ensemble des sites de collecte RIE – 1 057 sites sensibles sur plus de 13 000 sites RIE). Le ressenti réel des utilisateurs est par ailleurs souvent lié au débit disponible en plus de la qualité technique de service offerte, mais ce débit disponible reste, pour l’essentiel, à la main des ministères bénéficiaires et non de la DINUM. L’indicateur exposé reste de fait limité aux leviers sur lesquels la DINUM peut effectivement agir.
 
-### INDICATEUR mission
+### INDICATEUR mission 5.1 – Niveau de sécurité des systèmes d'information de l'État
 
 <!-- tableau id=p030-t441 pages=30 -->
-5.1 – Niveau de sécurité des systèmes d'information de l'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1092,10 @@ L’indicateur I(m) est calculé pour chaque département ministériel ‘m’ :
 
 \10. Contribution programme ATE
 
-### INDICATEUR mission
+### INDICATEUR mission 5.3 – Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h
 
 <!-- tableau id=p032-t242 pages=32 -->
-5.3 – Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1139,10 @@ Elle peut réaliser ou faire réaliser, de sa propre initiative ou à la demande
 
 Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr », qui vise à mesurer le niveau d’échange de données inter-administrations et « L’indice de satisfaction des usagers telle qu’issue de l’Observatoire de la dématérialisation de qualité » vise à évaluer les taux de satisfaction des démarches en ligne de l’Observatoire, ayant ajouté le bouton «  Je donne mon avis ».
 
-### INDICATEUR
+### INDICATEUR 6.1 – Ouverture et diffusion des données publiques
 
 <!-- tableau id=p033-t341 pages=33 -->
-6.1 – Ouverture et diffusion des données publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1567,10 @@ La cible 2022 de 6 % correspond à l’obligation légale d’emploi.
 
 Le CIVEN est une autorité administrative indépendante chargée d'indemniser les personnes dont elle reconnaît que la maladie, figurant sur une liste de maladies pouvant être radio-induites, a pu être causée par les rayonnements dus aux essais nucléaires français, au Sahara et en Polynésie française (loi n° 2010-2 du 5 janvier 2010).
 
-### INDICATEUR
+### INDICATEUR 8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- tableau id=p041-t592 pages=41 -->
-8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4148,10 +4148,10 @@ Lorsqu’un responsable de traitement de données à caractère personnel ne res
 
 Le sous-indicateur CNIL 1.4 précise le niveau de suivi, par les responsables de traitements de données à caractère personnel, des mises en demeure qui leur sont adressées, sous le contrôle du service des sanctions de la Commission.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p108-t387 pages=108 -->
-1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4255,10 +4255,10 @@ Les agents du service ont également reçu, en 2019, près de 146 000 appels té
 
 Ce contexte de sollicitation massive du service des relations avec les publics, à effectif constant ces dernières années et sur des thématiques de plus en plus complexes, explique la stabilité constatée de la valeur de l’indicateur (1 731 en 2018, 1 730 en 2019). Cette situation, à laquelle s’ajoute le contexte de crise sanitaire auquel le SRP a su s’adapter, conduit à une révision de la prévision 2020 à 1 750 sollicitations électroniques traitées/an/ETP et à une définition en cohérence des cibles 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Délai moyen d'instruction des dossiers
 
 <!-- tableau id=p110-t591 pages=110 -->
-1.2 – Délai moyen d'instruction des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4409,10 +4409,10 @@ L’aggravation du délai de traitement de la CADA est dû à une stabilisation 
 
 Plusieurs mesures d’organisation internes ont été prises en 2019 pour juguler la progression du délai. Un effort important a été fourni sur le nombre de dossiers sortis (5 701 contre 5 059 en 2018). Ces réorganisations et la sortie de dossiers traités par ordonnances devraient commencer à produire en 2020 leurs effets sur le délai moyen.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de contrôles réalisés
 
 <!-- tableau id=p114-t315 pages=114 -->
-1.3 – Nombre de contrôles réalisés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4495,10 +4495,10 @@ Les personnes doivent désormais effectuer directement une demande auprès de l�
 
 Dans ce contexte, la prévision 2020 avait été fixée à 4 000 vérifications annuelles (PAP 2020). La période de confinement ayant fortement impacté la réalisation de vérifications au 2 e trimestre 2020 (impossibilité de conduire des missions sur place et disponibilité limitée des responsables de traitement concernés), l’objectif 2020 est revu à la baisse (3 000 vérifications). En tablant sur un « retour à la normale » sur le plan sanitaire, prévision et cibles sont fixées à 4 000 vérifications pour les années 2021 à 2023.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- tableau id=p116-t418 pages=116 -->
-1.4 – Taux d'effectivité du suivi des prises de position des AAI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4590,10 +4590,10 @@ Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (
 <!-- p. 119 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p119-t189 pages=119 -->
-2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

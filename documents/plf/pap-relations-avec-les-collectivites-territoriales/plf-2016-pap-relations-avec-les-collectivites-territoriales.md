@@ -1468,9 +1468,9 @@ Cette péréquation peut être verticale (de l’échelon national vers l’éch
 
 ### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p052-t554 pages=52 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p052-t554 pages=52 -->
 indicateur de la mission
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
@@ -1503,9 +1503,9 @@ La progression des valeurs-cibles de la prévision 2016 et de la cible 2017 trad
 
 ### INDICATEUR 2.2 Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p053-t346 pages=53 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p053-t346 pages=53 -->
 indicateur de la mission
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |

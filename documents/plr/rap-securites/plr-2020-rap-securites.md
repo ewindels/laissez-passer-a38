@@ -637,17 +637,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p023-t128 pages=23 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité |
-| INDICATEUR 1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p023-t286 pages=23 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes de violences physiques crapuleuses | Nb | 81 737 | 80 117 | en baisse | en baisse | 66 991 | en baisse |
@@ -668,10 +664,10 @@ Mode de calcul :
 
 Nombre de victimes : Les données correspondent au nombre de victimes de faits commis en zone police nationale. Les données (nature d'infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d'une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Les taux sont calculés sur l’ensemble des personnes habitant en zone police nationale (France métropolitaine). Le ministère de la justice ne participe pas à l'alimentation du STIC-FCE mais communique des décisions quant à la destination d'un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d'enregistrement des infractions. Les données concernent la France entière, DOM COM compris.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police
 
 <!-- tableau id=p023-t693 pages=23 -->
-1.2 – Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,10 +736,10 @@ Mode de calcul :
 
 La collecte des données, réalisée au niveau de chaque direction active de la police nationale, est centralisée par le service statistique ministériel de la sécurité intérieure (SSMSI) et fait l’objet d’une restitution mensuelle consolidée semestriellement et annuellement. A partir de 2019, le taux d'élucidation des homicides intègre l'index 6 de l'état 4001 "coups et blessures volontaires suivis de mort". Les données concernent l'ensemble du territoire national.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p025-t330 pages=25 -->
-2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,10 +773,10 @@ Mode de calcul :
 <!-- p. 26 -->
 <!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Généralisation de la police technique et scientifique
 
 <!-- tableau id=p026-t158 pages=26 -->
-2.3 – Généralisation de la police technique et scientifique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,10 +801,10 @@ Mode de calcul :
 
 - indicateur 2.3.3. « Taux de signalisation papillaire » : Nombre de prélèvements papillaires "individus" effectués par les policiers / Nombre de personnes mises en cause (MEC).
 
-### INDICATEUR
+### INDICATEUR 2.4 – Recentrage des forces sur leur coeur de métier
 
 <!-- tableau id=p026-t501 pages=26 -->
-2.4 – Recentrage des forces sur leur coeur de métier (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,10 +819,10 @@ Source des données : SSMSI
 
 Mode de calcul : (Nombre d'heures fonctionnaires consacrées à des missions périphériques / nombre d'heures fonctionnaires consacrées aux missions opérationnelles) * 100.
 
-### INDICATEUR
+### INDICATEUR 2.5 – Taux d'engagement des effectifs sur le terrain
 
 <!-- tableau id=p026-t753 pages=26 -->
-2.5 – Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -850,10 +846,10 @@ Mode de calcul :
 
 Nombre d’heures consacrées aux activités hors des locaux de police / Nombre d’heures totales d’activité * 100
 
-### INDICATEUR
+### INDICATEUR 2.6 – Délai moyen d'intervention
 
 <!-- tableau id=p027-t367 pages=27 -->
-2.6 – Délai moyen d'intervention (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,10 +924,10 @@ En 2020, le délai moyen d'intervention demeure au-dessus de la cible (fixée à
 
 ### 3 – Optimiser l'emploi des forces mobiles
 
-### INDICATEUR
+### INDICATEUR 3.1 – Engagement des forces mobiles
 
 <!-- tableau id=p029-t588 pages=29 -->
-3.1 – Engagement des forces mobiles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,10 +962,10 @@ La part d’engagement des forces mobiles en maintien de l’ordre public est de
 
 ### 4 – Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de tués en zone police
 
 <!-- tableau id=p030-t397 pages=30 -->
-4.1 – Nombre de tués en zone police (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,10 +982,10 @@ Source des données  : ONISR
 
 Mode de calcul : Nombre de tués consolidé à 30 jours sur l’année N.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
 <!-- tableau id=p030-t638 pages=30 -->
-4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +1005,10 @@ Sources des données : DCSP, DCCRS et Préfecture de Police.
 
 Mode de calcul  : Evolution du nombre d’infractions d’alcoolémie entre l’année A et l’année A-1 / évolution du nombre d’accidents corporels dus à l’alcool entre l’année A et l’année A-1.
 
-### INDICATEUR
+### INDICATEUR 4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
 <!-- tableau id=p031-t214 pages=31 -->
-4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,10 +1056,10 @@ En 2020, l’indice d’efficacité du dépistage des stupéfiants sur les accid
 
 ### 5 – Renforcer la transparence du service public de sécurité intérieure
 
-### INDICATEUR
+### INDICATEUR 5.1 – Délai de prise en charge de l'usager après l'arrivée au commissariat
 
 <!-- tableau id=p032-t298 pages=32 -->
-5.1 – Délai de prise en charge de l'usager après l'arrivée au commissariat (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,10 +1076,10 @@ Extraction de rapports statistiques de la nouvelle main courante informatisée (
 
 Mode de calcul : Délai d’attente des usagers se présentant à l’accueil / nombre d’usagers se présentant à l’accueil.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Taux d'obtention d'un rendez-vous dans les 10 jours après une pré-plainte en ligne
 
 <!-- tableau id=p032-t538 pages=32 -->
-5.2 – Taux d'obtention d'un rendez-vous dans les 10 jours après une pré-plainte en ligne (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4344,17 +4340,13 @@ Enfin, pour soutenir son plan stratégique 2019-2023 d’anticipation et de maî
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p110-t128 pages=110 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité
 
-|  |
-| --- |
-| OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité |
-| INDICATEUR 1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p110-t290 pages=110 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de victimes de violences physiques crapuleuses | Nb | 13 481 | 12 524 | en baisse | en baisse | 10 698 | en baisse |
@@ -4383,10 +4375,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST)
 
-### INDICATEUR
+### INDICATEUR 1.2 – Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie
 
 <!-- tableau id=p110-t695 pages=110 -->
-1.2 – Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4451,10 +4443,10 @@ Les cambriolages connaissent globalement une baisse significative en 2020 (-20,6
 
 ### 2 – Renforcer l'activité des services pour mieux combattre la délinquance
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'élucidation ciblés
 
 <!-- tableau id=p112-t214 pages=112 -->
-2.1 – Taux d'élucidation ciblés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4481,10 +4473,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST)
 
-### INDICATEUR
+### INDICATEUR 2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites
 
 <!-- tableau id=p112-t534 pages=112 -->
-2.2 – Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4516,10 +4508,10 @@ Plate-forme d’identification des avoirs criminels (PIAC).
 <!-- p. 113 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 113 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Généralisation de la police technique et scientifique
 
 <!-- tableau id=p113-t174 pages=113 -->
-2.3 – Généralisation de la police technique et scientifique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4546,10 +4538,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 2.4 – Recentrage des forces sur le coeur de métier
 
 <!-- tableau id=p113-t492 pages=113 -->
-2.4 – Recentrage des forces sur le coeur de métier (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4570,10 +4562,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 2.5 – Taux d'engagement des effectifs sur le terrain
 
 <!-- tableau id=p113-t750 pages=113 -->
-2.5 – Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4597,10 +4589,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 2.6 – Délai moyen d'intervention
 
 <!-- tableau id=p114-t272 pages=114 -->
-2.6 – Délai moyen d'intervention (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4714,10 +4706,10 @@ A partir de 2020, le périmètre de cet indicateur, qui était limité aux inter
 
 ### 3 – Optimiser l'emploi des forces mobiles
 
-### INDICATEUR
+### INDICATEUR 3.1 – Engagement des forces mobiles
 
 <!-- tableau id=p117-t632 pages=117 -->
-3.1 – Engagement des forces mobiles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4781,10 +4773,10 @@ Les engagements les plus marquants en 2020 sont les suivants:
 
 ### 4 – Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de tués en zone Gendarmerie
 
 <!-- tableau id=p119-t214 pages=119 -->
-4.1 – Nombre de tués en zone Gendarmerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4805,10 +4797,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
 <!-- tableau id=p119-t444 pages=119 -->
-4.2 – Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4829,10 +4821,10 @@ Sources des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
 <!-- tableau id=p119-t714 pages=119 -->
-4.3 – Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4887,10 +4879,10 @@ Si le contexte sanitaire le permet, en 2021 la gendarmerie mettra en œuvre un p
 
 ### 5 – Renforcer la transparence du service public de sécurité intérieure
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de satisfaction des usagers
 
 <!-- tableau id=p121-t209 pages=121 -->
-5.1 – Taux de satisfaction des usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4914,10 +4906,10 @@ Source des données
 
 Direction générale de la gendarmerie nationale (DGGN), service de la transformation (ST).
 
-### INDICATEUR
+### INDICATEUR 5.2 – Efficacité de la brigade numérique
 
 <!-- tableau id=p121-t509 pages=121 -->
-5.2 – Efficacité de la brigade numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6930,17 +6922,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p168-t128 pages=168 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes
 
-|  |
-| --- |
-| OBJECTIF 1 – Mobiliser l'ensemble de la société sur la sécurité routière pour réduire le nombre d'accidents et de tués sur les routes |
-| INDICATEUR 1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Nombre annuel des tués (France métropolitaine et départements d'outre-mer)
 
 <!-- tableau id=p168-t286 pages=168 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre annuel des tués (France métropolitaine) | Nb | 3 248 | 3 244 | en baisse | en baisse | 2550 | en baisse |
@@ -7005,10 +6993,10 @@ La mortalité piétonne est la plus basse de ces 10 dernières années (29 tués
 
 ### 2 – Améliorer le service du permis de conduire dans le cadre du développement de l'éducation routière tout au long de la vie
 
-### INDICATEUR
+### INDICATEUR 2.1 – Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- tableau id=p170-t221 pages=170 -->
-2.1 – Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8222,17 +8210,13 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p204-t128 pages=204 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt
 
-|  |
-| --- |
-| OBJECTIF 1 – Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt |
-| INDICATEUR    mission 1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux" |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p204-t278 pages=204 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des incendies ne dépassant pas 5 hectares | % | 95,8 | 91,46 | 96 | 96 | 93,39 | 96 |
@@ -8286,10 +8270,10 @@ Le ratio s’établit à 7,6 alors que la valeur prévisionnelle calculée sur l
 
 ### 2 – Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
 <!-- tableau id=p205-t346 pages=205 -->
-2.1 – Efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8320,10 +8304,10 @@ Numérateur  : nombre de missions médicalisées réalisées pendant une année
 
 Dénominateur  : nombre total de missions de secours réalisées pendant la même année
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux de disponibilité opérationnelle des avions de la sécurité civile
 
 <!-- tableau id=p205-t643 pages=205 -->
-2.2 – Taux de disponibilité opérationnelle des avions de la sécurité civile (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8363,10 +8347,10 @@ Pour la flotte des B200, la tenue des alertes est également en dessous de l'obj
 
 ### 3 – Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p206-t602 pages=206 -->
-3.1 – Taux d'évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8394,10 +8378,10 @@ Mode de calcul :
 
 L’objectif de l’indicateur montre la volonté du service à remplir sa mission de collecte tout en réduisant les stocks afin de garantir la sécurité des populations et du personnel du service de déminage. Mais la destruction est surtout fonction de la disponibilité des sites de destruction du ministère des armées et des aléas météorologiques.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p207-t228 pages=207 -->
-3.2 – Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8448,10 +8432,10 @@ Le respect de la cible montre le maintien de la performance atteinte jusque-là.
 
 ### 4 – Harmoniser les moyens des services départementaux d'incendie et de secours
 
-### INDICATEUR
+### INDICATEUR 4.1 – Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- tableau id=p208-t209 pages=208 -->
-4.1 – Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

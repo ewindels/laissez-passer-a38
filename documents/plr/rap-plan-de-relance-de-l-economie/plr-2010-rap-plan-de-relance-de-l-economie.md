@@ -857,12 +857,9 @@ Commentaires techniques
 
 Source des données : Réseau ferré de France (RFF).
 
-<!-- tableau id=p034-t306 pages=34 -->
 Cet indicateur représente le linéaire de voies ferrées ayant fait l’objet de travaux de régénération dans le cadre des crédits mis en place au titre du plan de relance.
 
-| INDICATEUR 3.3 : Nombre d’établissements universitaires mis aux normes de sécurité / d’accessibilité grâce à la mise en oeuvre du plan de relance (volet universitaire) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.3 : Nombre d’établissements universitaires mis aux normes de sécurité / d’accessibilité grâce à la mise en oeuvre du plan de relance (volet universitaire)
 
 <!-- tableau id=p034-t342 pages=34 -->
 (du point de vue du citoyen)

@@ -473,10 +473,10 @@ La ressource affectée à France Télévisions doit être prioritairement dédi�
 
 L’objectif n°1 du projet annuel de performance intègre un double indicateur de suivi de la perception de la qualité de deux types de programmes emblématiques du service public : l’information et la fiction. En effet, l’information est au cœur de la mission de service public de France Télévisions, qui est le premier groupe audiovisuel en volume d’heures d’information diffusé sur ses antennes. La société, qui porte plus de la moitié des apports des chaînes de télévision à la fiction française, en est ainsi le premier financeur.
 
-### INDICATEUR
+### INDICATEUR Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p018-t558 pages=18 -->
-Part des dépenses de programmes dans les dépenses totales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +510,10 @@ Aux termes du projet de loi de finances pour 2020, le niveau de dotation publiqu
 
 Dans ces conditions, il n’est pas possible à ce stade de fixer une cible pour l’indicateur n°1.1 pour l’année 2020  ; il est du reste probable que l’indicateur ne poursuive pas en 2020 son évolution à la hausse, quand bien même la priorité continuerait d’être accordée aux dépenses de contenus. Cependant, France Télévisions maintiendra en toute hypothèse une part prépondérante de dépenses de programmes au sein de ses dépenses totales.
 
-### INDICATEUR
+### INDICATEUR Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p019-t466 pages=19 -->
-Qualité des programmes de fiction et d'information (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +638,10 @@ Par ailleurs, afin de mesurer la puissance de son offre et comme l’ont déjà 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Audiences de France Télévisions
 
 <!-- tableau id=p023-t177 pages=23 -->
-Audiences de France Télévisions (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,10 +719,10 @@ Le maintien des ressources propres de France Télévisions permet à la sociét�
 
 L’équilibre du compte de résultat de France Télévisions traduit la bonne gestion attendue de la société. Il constitue un élément impératif de la trajectoire économique de France Télévisions sur le COM 2016-2020.
 
-### INDICATEUR
+### INDICATEUR Maîtrise des charges
 
 <!-- tableau id=p024-t474 pages=24 -->
-Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,10 +758,10 @@ Les efforts seront poursuivis sur l’année 2020, parallèlement à la mise en 
 
 Un accord-cadre a été conclu le 9 mai 2019 avec trois organisations syndicales représentatives sur le déploiement du projet d’entreprise à l’horizon 2022. Il prévoit notamment un volet d’accompagnement des départs pour ceux des collaborateurs qui le souhaiteraient et un volet recrutements, qui doivent converger vers une cible de 8 570 ETP au 1er janvier 2023. Au terme de ce plan, les effectifs de France Télévisions auront diminué de près de 20% entre 2012 et janvier 2023.
 
-### INDICATEUR
+### INDICATEUR Ressources propres
 
 <!-- tableau id=p025-t447 pages=25 -->
-Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +801,10 @@ La prévision actualisée 2019 affiche des recettes commerciales à 17,7 M€, e
 
 En 2020, les ressources propres devront continuer à jouer pleinement leur rôle dans la préservation de l’équilibre des comptes de la société.
 
-### INDICATEUR
+### INDICATEUR Résultat net
 
 <!-- tableau id=p026-t451 pages=26 -->
-Résultat net (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,10 +1108,10 @@ Elle coproduit et diffuse très majoritairement des œuvres de création europé
 
 [1]Traite interétatique établissant les fondements de la Chaîne Culturelle Européenne ARTE signé par la France et l’Allemagne le 2 octobre 1990
 
-### INDICATEUR
+### INDICATEUR Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p037-t432 pages=37 -->
-Part des investissements dans les programmes dans les dépenses totales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1149,10 +1149,10 @@ Le cadre budgétaire d’ARTE France, plus contraint que celui initialement pré
 
 - de programmer 85% d’œuvres européennes sur le total d’œuvres diffusées.
 
-### INDICATEUR
+### INDICATEUR Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p038-t217 pages=38 -->
-Volume horaire de programmes inédits engagés par ARTE France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,10 +1175,10 @@ La stratégie d’investissement éditorial d’ARTE retenue dans le contrat d�
 
 ARTE s’efforce d’exposer ses programmes au plus large public en France, en Allemagne et dans toute l’Europe, sur toutes les offres de distribution et écrans existants. Ces programmes sont distribués à l’échelle européenne et sur tous les supports grâce aux offres d’ARTE (site arte.tv, applis ARTE sur mobiles et tablettes, offre ARTE sur les TV connectées, ARTE Europe en 6 langues, ARTE Concert, Educ’ARTE, Médiathèque numérique, ARTE VoD…), et aux offres de distributeurs tiers (opérateurs télécoms fixe et mobile, câblo-opérateurs, bouquets satellite, réseaux sociaux…).
 
-### INDICATEUR
+### INDICATEUR Audiences linéaire et non linéaire
 
 <!-- tableau id=p038-t687 pages=38 -->
-Audiences linéaire et non linéaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1214,10 @@ ARTE entend préserver cette dynamique positive, dans un contexte de plus en plu
 
 ARTE France s’efforcera de poursuivre une gestion rigoureuse au service de sa stratégie d’investissements dans les programmes et du développement numérique et européen de la chaîne.
 
-### INDICATEUR
+### INDICATEUR Maîtrise des charges
 
 <!-- tableau id=p039-t578 pages=39 -->
-Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,10 +1547,10 @@ En 2020, Radio France poursuivra sa politique de soutien à la création musical
 
 Radio France souhaite s’affirmer comme un lieu unique de création et d’accès à la culture et faire ainsi de la Maison de la Radio un lieu ouvert à tous. Dans cette perspective, des objectifs ambitieux sont fixés en matière d’offres proposées par la Maison de la Radio, notamment en direction des publics jeunes et scolaires.
 
-### INDICATEUR
+### INDICATEUR Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p052-t688 pages=52 -->
-Proposer une offre radiophonique et culturelle de service public (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1572,10 +1572,10 @@ Source des données : Yacast
 
 Les prévisions 2019 correspondent aux cibles-planchers fixées dans le COM 2015-2019, signé en avril 2016. Pour 2020, la société prévoit en toute hypothèse de poursuivre son engagement fort en faveur de la création musicale et de la diversité de la programmation musicale de ses chaînes, qui ménage une large part aux musiques francophones ainsi qu’aux nouveaux talents, en maintenant des taux au moins similaires à ceux observés lors du COM 2015-2019.
 
-### INDICATEUR
+### INDICATEUR Nombre d'évènements produits à la Maison de la radio
 
 <!-- tableau id=p053-t314 pages=53 -->
-Nombre d'évènements produits à la Maison de la radio (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1617,10 +1617,10 @@ De manière à diversifier ses audiences et à tenir compte des nouveaux usages,
 
 L’indicateur de fréquentation des concerts produits à la Maison de la Radio, soit le taux de places occupées par rapport aux places proposées pour l’ensemble des concerts donnés par les formations musicales du groupe au sein de la Maison de la Radio, mesure la performance de Radio France en matière d’action musicale, culturelle et pédagogique. Il permet d’apprécier la mise en œuvre de la stratégie de la direction de la musique.
 
-### INDICATEUR mission
+### INDICATEUR mission Audience des antennes de Radio France
 
 <!-- tableau id=p054-t442 pages=54 -->
-Audience des antennes de Radio France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1650,10 +1650,10 @@ La poursuite du travail éditorial d’ores et déjà engagé ainsi que la mise 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 55 -->
 
-### INDICATEUR
+### INDICATEUR Audience des offres numériques
 
 <!-- tableau id=p055-t177 pages=55 -->
-Audience des offres numériques (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,10 +1675,10 @@ La progression des audiences numériques observée depuis 2017 a vocation à se 
 
 Radio France a lancé ces dernières années des offres numériques comprenant à la fois la mise en ligne des contenus diffusés en radio et de formats conçus pour le numérique (webradio, podcasts natifs) ; et renforcé sa présence sur les plateformes tierces et les réseaux sociaux. L’objectif de la société est de poursuivre cette stratégie éditoriale innovante en développant les podcasts, notamment natifs, et les nouvelles écritures, et de concentrer ses moyens sur sa nouvelle plateforme d’écoute audio, qui permettra de donner un accès libre et gratuit au catalogue le plus riche et le plus diversifié possible et favorisera la poursuite de la hausse des performances d’audience des offres numériques du groupe.
 
-### INDICATEUR
+### INDICATEUR Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p055-t627 pages=55 -->
-Fréquentation des évènements produits à la Maison de la radio (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1718,10 +1718,10 @@ Radio France a également pour objectif d’accroître le niveau de ses ressourc
 
 L’évolution du résultat net permet de suivre la trajectoire le maintien à l’équilibre des comptes de l’entreprise atteint en 2018, tel que prévu dans le COM 2015-2019.
 
-### INDICATEUR
+### INDICATEUR Charges de personnel
 
 <!-- tableau id=p056-t573 pages=56 -->
-Charges de personnel (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1757,10 +1757,10 @@ Le budget de Radio France repose sur une hypothèse centrale de maîtrise de sa 
 
 La prévision 2019 est conforme au budget 2019. Les chiffres de prévision actualisée 2019 et du budget 2020 ne sont pas encore disponibles. La cible 2020 sera déterminée dans le cadre du prochain COM de Radio France.
 
-### INDICATEUR
+### INDICATEUR Ressources propres
 
 <!-- tableau id=p057-t302 pages=57 -->
-Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,10 +1785,10 @@ Les ressources propres doivent participer au retour à l’équilibre des compte
 
 La prévision 2019 est conforme au budget 2019 et en baisse de 0,6 M€ par rapport au réalisé 2018, ce qui s’explique par le caractère exceptionnel de l’année 2018, qui a connu des succès d’édition permettant un niveau de ressources particulièrement haut. Les chiffres de prévision actualisée 2019 et du budget 2020 ne sont pas encore disponibles. La cible 2020 sera déterminée dans le cadre dans le cadre du prochain COM de Radio France.
 
-### INDICATEUR
+### INDICATEUR Evolution du résultat net
 
 <!-- tableau id=p057-t660 pages=57 -->
-Evolution du résultat net (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2036,17 +2036,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p067-t138 pages=67 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p067-t348 pages=67 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des dépenses de programmes dans les charges d'exploitation | % | 68,3 | 68,7 | ND | 69,0 | 69,7 | ND |
@@ -2062,10 +2058,10 @@ Au cours de la période 2016-2020, France Médias Monde a renforcé son offre de
 
 Parallèlement, les efforts d’économies mis en œuvre depuis 2018, notamment en matière de coûts de distribution et de diffusion ainsi que les gains de productivité (départs non remplacés), ont limité la progression des charges d’exploitation de l’entreprise. Ce double effet explique l’augmentation de la part des dépenses de programmes dans les charges d’exploitation de la société depuis 2017. En 2020, la société anticipe une progression de ce ratio de 0,7 point.
 
-### INDICATEUR
+### INDICATEUR Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p067-t642 pages=67 -->
-Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2159,10 +2155,10 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 
 Cet indicateur de contexte rend compte de la notoriété de France 24 et RFI dans certaines de leurs zones de diffusion. Les chiffres concernant l’Afrique francophone et le Maghreb sont issus des études Kantar-TNS Africascope et Maghreboscope.
 
-### INDICATEUR
+### INDICATEUR Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p069-t688 pages=69 -->
-Volume de contacts pour France Médias Monde (audience linéaire et numérique) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2204,10 +2200,10 @@ Ces résultats positifs confirment la pertinence de la stratégie de France Méd
 
 La société prévoit  une progression de cet indicateur en 2019 notamment grâce à la dynamique positive des audiences des contenus en langues étrangères sur les environnements numériques, et aux mesures mises en place pour s’adapter aux changements d’algorithmes de Facebook. Le volume de contacts devrait ensuite être stable en 2020 par rapport à 2019.
 
-### INDICATEUR
+### INDICATEUR Audience réelle
 
 <!-- tableau id=p070-t644 pages=70 -->
-Audience réelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,10 +2405,10 @@ France Médias Monde a pour objectif d’accroître le niveau de ses ressources 
 
 Sur la trajectoire du COM, France Médias Monde a un objectif d’équilibre de ses résultats. La capacité de la société a présenter un résultat net à l’équilibre en 2020 sera précisée lors de la définition du budget 2020 de la société, soumis à l’approbation de son conseil d’administration en décembre 2019.
 
-### INDICATEUR
+### INDICATEUR Maîtrise des charges
 
 <!-- tableau id=p075-t550 pages=75 -->
-Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2483,10 +2479,10 @@ En 2018, la légère hausse des effectifs traduit l’évolution de l’activit�
 
 En 2019, les effectifs de France Médias Monde devraient sensiblement baisser du fait de l’effet en année pleine dès 2019 des départs non remplacés mis en œuvre en 2018.
 
-### INDICATEUR
+### INDICATEUR Ressources propres
 
 <!-- tableau id=p077-t278 pages=77 -->
-Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2526,10 +2522,10 @@ La progression des recettes commerciales de France Médias Monde est structurell
 <!-- p. 78 -->
 <!-- entete-page: 78 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Résultat net
 
 <!-- tableau id=p078-t158 pages=78 -->
-Résultat net (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2841,10 +2837,10 @@ L’indicateur retenu pour apprécier la performance de la valorisation des arch
 <!-- p. 89 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 89 -->
 
-### INDICATEUR
+### INDICATEUR Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p089-t177 pages=89 -->
-Part des fonds menacés de dégradation sauvegardée en numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2873,10 +2869,10 @@ Le volume total des heures sauvegardées dans le cadre du PSN révisé fin 2018 
 
 Si de nouvelles difficultés ont été mises en évidence, notamment pour la numérisation de fonds anciens sur films « Nitrate » et le reliquat des fonds « Radio » fragiles (sur bandes 6,25, nécessitant certaines précautions et des traitements, non industrialisables, en chaînes unitaires) et pourraient affecter la réalisation de l’objectif, celles-ci ne nécessitent pas pour l’instant de différer l’atteinte de la cible 2020.
 
-### INDICATEUR
+### INDICATEUR Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p089-t655 pages=89 -->
-Nombre de vidéos vues en ligne par le grand public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,10 +2923,10 @@ Ce taux d’insertion professionnelle des diplômés d'Ina SUP permet d’appré
 <!-- p. 91 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 91 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p091-t177 pages=91 -->
-Taux d'insertion professionnelle des diplômés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2992,10 +2988,10 @@ Cet indicateur doit permettre de vérifier que l’intensification et la diversi
 
 Cet indicateur est complété par le suivi du chiffre d’affaires des activités de formation et de cessions de droits, qui sont les deux activités les plus génératrices de revenus pour l’Institut (indicateur de suivi 3.2.1).
 
-### INDICATEUR
+### INDICATEUR Maîtrise des charges
 
 <!-- tableau id=p092-t400 pages=92 -->
-Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3047,10 +3043,10 @@ Depuis 2016, l’objectif de l’INA est de stabiliser le niveau de ses frais g�
 
 Cette stratégie a permis à l’Institut de réaliser des économies, notamment rendues possibles par la renégociation à la baisse de ses contrats de reprographie et de téléphonie, l’allègement de ses charges locatives et la diminution de sa consommation énergétique, de transports et d’abonnements.
 
-### INDICATEUR
+### INDICATEUR Ressources propres
 
 <!-- tableau id=p093-t451 pages=93 -->
-Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3326,17 +3322,13 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p105-t138 pages=105 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
-|  |
-| --- |
-| OBJECTIF Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global |
-| Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation totales |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes. INDICATEUR Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p105-t336 pages=105 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TV5 Monde | % | 68,8 | 67,6 | 67,3 | 67,8 | 66,9 | ND |
@@ -3398,10 +3390,10 @@ Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV
 <!-- p. 107 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 107 -->
 
-### INDICATEUR
+### INDICATEUR Audience réelle
 
 <!-- tableau id=p107-t177 pages=107 -->
-Audience réelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3473,10 +3465,10 @@ Le dynamisme du marché de la distribution en Inde continuera de bénéficier à
 <!-- p. 109 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 109 -->
 
-### INDICATEUR
+### INDICATEUR Audience des offres numériques
 
 <!-- tableau id=p109-t158 pages=109 -->
-Audience des offres numériques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3556,10 +3548,10 @@ Cet indicateur permet de suivre l’évolution des effectifs.
 
 L’objectif est de maîtriser l’évolution des frais généraux, afin de permettre une allocation maximale du budget à des dépenses concernant le cœur de métier de TV5 Monde (programmes, diffusion, développements).
 
-### INDICATEUR
+### INDICATEUR Evolution des ressources propres
 
 <!-- tableau id=p111-t226 pages=111 -->
-Evolution des ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3603,10 +3595,10 @@ Pour l'indicateur de suivi 3-1-1 : part des ressources propres élargies, qui in
 
 Pour 2019 cet indicateur devrait demeurer stable, en dépit d’une légère baisse des ressources propres, les contributions des partenaires étant globalement stables, et la baisse de la subvention française de 1,2 M€ étant partiellement compensée par une reprise plus importante de subvention d’investissements qu’en 2018. Les perspectives 2020, sous réserve de stabilité des contributions publiques, iraient vers une légère baisse de l’indicateur compte tenu de la baisse des recettes de distribution suite aux économies réalisées dans ce domaine. Les contributions des partenaires francophones pour 2020 ne seront toutefois connues qu’en décembre 2019, lors de la Conférence multilatérale des Etats bailleurs de fonds de TV5.
 
-### INDICATEUR
+### INDICATEUR Maîtrise des charges
 
 <!-- tableau id=p112-t431 pages=112 -->
-Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

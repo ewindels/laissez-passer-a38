@@ -431,9 +431,9 @@ Le centre d’analyse stratégique (CAS), dont l’objectif est d’éclairer la
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p018-t265 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t265 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -555,9 +555,9 @@ Le nombre global de campagnes réalisées par le Gouvernement et les pouvoirs pu
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p022-t212 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t212 pages=22 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -576,9 +576,9 @@ Sources des données : Les données sont fournies par la division des systèmes 
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p022-t441 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t441 pages=22 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -617,9 +617,9 @@ Le ratio « entretien lourd / SUB » :
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p023-t285 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t285 pages=23 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -672,9 +672,9 @@ Les chiffres tiennent compte des opérations réceptionnées pendant l'année co
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p024-t189 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t189 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -841,9 +841,9 @@ Le résultat de l’indicateur est légèrement supérieur à la prévision pour
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p030-t320 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t320 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4353,9 +4353,9 @@ La publication mensuelle d’une fiche synthétique dans le Courrier des maires 
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p116-t644 pages=116 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p116-t644 pages=116 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4388,9 +4388,9 @@ Mode de calcul Les résultats sont obtenus à partir du quotient suivant :
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p117-t557 pages=117 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p117-t557 pages=117 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4415,9 +4415,9 @@ Défenseur des droits Sources des données Les données sont fournies par la dir
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p118-t387 pages=118 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p118-t387 pages=118 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4444,9 +4444,9 @@ Sources des données Les données sont fournies par la direction des ressources 
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p119-t259 pages=119 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p119-t259 pages=119 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

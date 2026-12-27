@@ -280,11 +280,11 @@ Cet objectif qui doit concilier les intérêts des entreprises et des particulie
 
 La réalisation de cet objectif s’appuie sur la bonne orientation des demandes, dès réception, grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes et sur la généralisation des restitutions par virement.
 
-### INDICATEUR
-
-1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours (du point de vue de l'usager)
+### INDICATEUR 1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p014-t488 pages=14 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS | % | 88,34 | 88,12 | 80 | 80 | 80 | 80 |
@@ -323,11 +323,11 @@ En tout état de cause, un objectif de 100% de l'indicateur 1.1. ne traduirait p
 
 Dans ce contexte, la cible de l’indicateur 1.1. des exercices 2020 à 2021 demeure raisonnablement fixée à 80%.
 
-### INDICATEUR
-
-1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours (du point de vue du contribuable)
+### INDICATEUR 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t488 pages=15 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté des demandes de remboursement de crédit de TVA | jours | 61,3 | 63,9 | 60 | 60 | 60 | 60 |
@@ -352,11 +352,11 @@ In fine, l’action concertée des services de contrôle et de gestion a permis 
 
 Dans ce contexte, la cible de l’indicateur 1.2. des exercices 2020 à 2021 demeure raisonnablement fixée à 60 jours.
 
-### INDICATEUR
-
-1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux (du point de vue de l'usager)
+### INDICATEUR 1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p016-t277 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux | % | 96,3 | 95,6 | 94,6 | 94,6 | 94,6 | 94.6 |
@@ -1235,10 +1235,10 @@ Cet objectif s’inscrit de manière corrélative à l’ensemble des travaux d�
 
 La réalisation de cet objectif s’appuie sur le traitement efficace des déclarations, demandes ou réclamations et sur un développement des modalités de restitution par virement.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p043-t408 pages=43 -->
-1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

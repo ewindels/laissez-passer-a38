@@ -869,9 +869,9 @@ ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxi
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p032-t265 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t265 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1351,9 +1351,9 @@ Le taux de déploiement des divers systèmes d'information sécurisés dans les 
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p044-t743 pages=44 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p044-t743 pages=44 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4611,9 +4611,9 @@ Ces indicateurs seront très certainement en importante progression en 2012 et 2
 
 ### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire français
 
+<!-- tableau id=p132-t292 pages=132 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p132-t292 pages=132 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

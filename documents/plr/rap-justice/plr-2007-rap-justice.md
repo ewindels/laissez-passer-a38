@@ -843,17 +843,13 @@ ACTION n° 08 : Support à l’accès au droit et à la justice
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p031-t127 pages=31 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile |
-| INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction.
 
 <!-- tableau id=p031-t262 pages=31 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 20,48 | 18,71 | 17 | 17 | 16,16 | 16 |
@@ -868,10 +864,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Commentaires techniques : 1/ Cour de Cassation : La cible de 16 mois était particulièrement ambitieuse à atteindre dans un délai aussi court. En 2007, la cible fixée a été pratiquement atteinte essentiellement par la volonté affichée de réduire pour certains types de contentieux des délais d’instruction dont disposent les avocats au Conseil d’Etat et à la Cour de Cassation mais également par l’utilisation soutenue de la procédure de non-admission des pourvois pour l’ensemble des dossiers. L’objectif de 16 mois demeure une cible à atteindre, mais il serait peu réaliste d’afficher une poursuite à la baisse sans modifications réglementaires d’un certain nombre de délais. 2/ Cours d’appel : Si le résultat 2007 demeure légèrement en deçà de la cible inscrite au PAP 2007 (12 mois), il est néanmoins en nette diminution par rapport à l’année 2006 (-4,4 %). Ce délai est en amélioration constante depuis 2000. 3/ Tribunaux de Grande Instance et Tribunaux d’Instance : pas de commentaire particulier 4/ Conseils de prud’hommes : La durée des affaires terminées affichées est calculée hors référés. L’intégration des référés porterait cette durée à 10 mois en 2006. La durée hors référés pour l’année 2007 sera disponible à partir du mois de mai. 5/ Tribunaux de commerce : les données d’activité seront disponibles au mois de septembre pour les années 2006 et 2007 (changement des logiciels).
 
-<!-- tableau id=p031-t546 pages=31 -->
-| INDICATEUR 1.2 : Délai théorique d’écoulement du stock des affaires civiles terminées, par type de juridiction |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.2 : Délai théorique d’écoulement du stock des affaires civiles terminées, par type de juridiction
 
 <!-- tableau id=p031-t588 pages=31 -->
 (du point de vue du contribuable)
@@ -957,10 +950,7 @@ Commentaires techniques : 1/ Cour de Cassation : La prévision fixée pour l’a
 
 Commentaires techniques : Pour la Cour de Cassation la diminution du nombre moyen d’affaires s’explique notamment par l’introduction de la représentation obligatoire dans certains contentieux, source de délais et donc de diminution d’affaires traitées. Les cours d’appel, compte tenu de la baisse des affaires nouvelles, se sont attaquées au stock constitué globalement d’affaires plus complexes. S’agissant des Tribunaux de Grande Instance, le ralentissement de l’activité au 4éme trimestre 2007 explique, à lui seul, la baisse de l’indicateur.
 
-<!-- tableau id=p033-t325 pages=33 -->
-| INDICATEUR 1.8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalents temps plein travaillé). |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalents temps plein travaillé).
 
 <!-- tableau id=p033-t368 pages=33 -->
 (du point de vue du contribuable)
@@ -1004,10 +994,7 @@ La réalisation 2007 sera disponible au mois de juin 2007.
 
 Commentaires techniques : Le taux de rejet par le casier judiciaire poursuit sa tendance à la baisse et se situe  nettement au-delà  de la cible  du PAP 2007. Cette réalisation illustre la nette amélioration de la qualité des jugements rendus ainsi que de celle des fiches transmises par les juridictions au Casier judiciaire national.
 
-<!-- tableau id=p034-t284 pages=34 -->
-| INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
 
 <!-- tableau id=p034-t326 pages=34 -->
 (du point de vue de l’usager)
@@ -2762,17 +2749,13 @@ ACTION n° 04 : Soutien et formation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p087-t127 pages=87 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires |
-| INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire directe/hors de l’établissement). |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire directe/hors de l’établissement).
 
 <!-- tableau id=p087-t262 pages=87 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’évasions sous garde pénitentiaire directe | Ratio | 3,1 | 1,88 | 3,6 |  | 1,98 | 3,4 |
@@ -4074,17 +4057,13 @@ ACTION n° 04 : Formation (Centre national de formation et d’études)
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p131-t127 pages=131 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le parcours du jeune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le parcours du jeune |
-| INDICATEUR 1.1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
 
 <!-- tableau id=p131-t274 pages=131 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapport entre le nombre de places en quartiers mineurs faisant l’objet d’une prise en charge éducative continue et le nombre total de places occupées en quartiers mineurs | % | 90 | 100 | 100 |  | 100 | 100 |
@@ -4208,17 +4187,19 @@ L’optimisation du parcours des jeunes est un enjeu majeur pour la PJJ qui supp
 | Nombre de réponses de magistrats satisfaits sur nombre total de réponses de magistrats | % | 71 | 73 |  | 76 |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p133-t415 pages=133 -->
-Commentaires techniques : La donnée en réalisation 2007 ne sera connue qu’en juillet 2008. ANALYSE DES RÉSULTATS
+Commentaires techniques : La donnée en réalisation 2007 ne sera connue qu’en juillet 2008.
 
-|  |
-| --- |
-| Les résultats pour l’année 2007 ne sont pas encore disponibles. Par ailleurs, la méthodologie actuelle de l’enquête rend encore difficile l’analyse des écarts quand ceux-ci sont peu importants, comme c’était le cas entre 2005 et 2006. On peut seulement constater un taux de satisfaction relativement élevé qui est le signe de la qualité des mesures d’investigation, tant du secteur public que du secteur associatif, qui répondent globalement aux attentes des magistrats. OBJECTIF n° 3 : Optimiser l’emploi des moyens humains, financiers et matériels |
-| INDICATEUR 3.1 : Taux d’occupation des établissements |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Les résultats pour l’année 2007 ne sont pas encore disponibles. Par ailleurs, la méthodologie actuelle de l’enquête rend encore difficile l’analyse des écarts quand ceux-ci sont peu importants, comme c’était le cas entre 2005 et 2006. On peut seulement constater un taux de satisfaction relativement élevé qui est le signe de la qualité des mesures d’investigation, tant du secteur public que du secteur associatif, qui répondent globalement aux attentes des magistrats.
+
+### OBJECTIF n° 3 : Optimiser l’emploi des moyens humains, financiers et matériels
+
+### INDICATEUR 3.1 : Taux d’occupation des établissements
 
 <!-- tableau id=p133-t589 pages=133 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | placement collectif classique (civil, pénal) secteur public | % | 57 | 60 | 64.13 | 65 | 61 | 75 |
@@ -5918,17 +5899,13 @@ ACTION n° 04 : Médiation familiale et lieux neutres de rencontre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p180-t127 pages=180 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle |
-| INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’aide juridictionnelle. |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’aide juridictionnelle.
 
 <!-- tableau id=p180-t262 pages=180 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen national de traitement des demandes d’aide juridictionnelle. | Jour | 60 | 63 | 60 |  | 55 | 60 |
@@ -6981,10 +6958,7 @@ ACTION n° 08 : Ordre de la Libération
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p220-t188 pages=220 -->
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société
 
 ### INDICATEUR 1.1 : Taux de publication des décrets d’application des lois.
 
@@ -7009,10 +6983,7 @@ Commentaires techniques :
 
 - Au pénal : le décret 2007-1169 du 1er aout 2007 relatif au placement sous surveillance électronique mobile pris en application de la loi 2005-1549 du 12 décembre 2005 relative au traitement de la récidive des infractions pénales a été considéré comme pris dans un délai inférieur à 6 mois puisque le décret du 30 mars 2006 prévoyait la mise en place à titre expérimental du PSEM et précisait que les articles 723-30 et 731-1 du code de procédure pénale sont applicables à la date fixée dans le décret pris en application de l’article 763-14.
 
-<!-- tableau id=p220-t561 pages=220 -->
-| OBJECTIF n° 2 : Assurer une réduction maximale du délai moyen d’affectation sur les postes de l’administration centrale ouverts au recrutement dans les programmes |
-| --- |
-<!-- /tableau -->
+### OBJECTIF n° 2 : Assurer une réduction maximale du délai moyen d’affectation sur les postes de l’administration centrale ouverts au recrutement dans les programmes
 
 ### INDICATEUR 2.1 : Délai moyen d’affectation d’un agent par type de recrutement.
 
@@ -7065,10 +7036,7 @@ Commentaires techniques : Le dépassement de la durée des opérations livrées 
 
 - 6 opérations pénitentiaires pour un dépassement de 20,4 mois soit 3,4 mois par opération. En ce qui concerne les opérations judiciaires, le déroulement de certaines d’entre elles a été perturbé par des appels d’offre infructueux et opérations ou mise en place des financements retardées. En ce qui concerne le dépassement des opérations pénitentiaires, c’est surtout l’opération d’extension du centre pénitentiaire de Ducos qui accuse un dépassement important par rapport au délai de livraison initial.
 
-<!-- tableau id=p221-t631 pages=221 -->
-| INDICATEUR 4.2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€ |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
 
 <!-- tableau id=p221-t673 pages=221 -->
 (du point de vue du contribuable)
@@ -7086,10 +7054,7 @@ Commentaires techniques : Le coût au m2 construit judicaire correspond à la co
 <!-- p. 222 -->
 <!-- entete-page: 222 Conduite et pilotage de la politique de la justice et organismes rattachés Programme n° 213 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
-<!-- tableau id=p222-t152 pages=222 -->
-| INDICATEUR 4.3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage. |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 4.3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
 
 <!-- tableau id=p222-t194 pages=222 -->
 (du point de vue du contribuable)

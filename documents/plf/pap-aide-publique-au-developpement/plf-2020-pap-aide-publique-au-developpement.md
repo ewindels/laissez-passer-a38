@@ -359,10 +359,10 @@ L’objectif 2 « Assurer une gestion efficace et rigoureuse des crédits octro
 
 S'assurer que les crédits affectés aux banques et aux fonds multilatéraux, ainsi qu’à l’Agence française de développement (AFD) sont utilisés en cohérence avec les priorités géographiques et stratégiques françaises est un objectif central pour la mise en œuvre du programme et de l’aide au développement française. Cette priorisation géographique a été confirmée et renforcée par le Comité interministériel de la coopération internationale et du développement (CICID) du 8 février 2018. Les indicateurs retenus permettent d’apprécier la sélectivité géographique et sectorielle de l'aide multilatérale et bilatérale sur les périmètres qui ont une importance particulière pour la France : Afrique subsaharienne (ASS), pays les moins avancés (PMA) et Moyen-Orient et financements de l'adaptation et de l'atténuation du changement climatique.
 
-### INDICATEUR
+### INDICATEUR Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p018-t719 pages=18 -->
-Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,10 +440,10 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 
 Le contrat d’objectifs et de moyens (COM) 2017-2019 de l’AFD stipule que 85% du coût pour l’Etat des financements de l’AFD devront être à destination de l’Afrique et du Moyen Orient. Cet indicateur et la cible de 75% qui lui est associée déclinent cet objectif pour l’activité de prêts qui est par nature moins concentrée sur les pays pauvres prioritaires, donc sur l'Afrique, que l’activité de dons.
 
-### INDICATEUR
+### INDICATEUR Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t377 pages=20 -->
-Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -481,10 +481,10 @@ Pour 2017 et 2018, la part des interventions dédiées au climat de chaque insti
 
 Sous l’impulsion de la France notamment en amont de la COP 21, la lutte contre le changement climatique et ses effets est devenu une priorité pour les institutions financières internationales et les banques multilatérales de développement. Les fonds étudiés ici font partie de groupes ayant des objectifs clairs et ambitieux en matière de climat (groupe Banque mondiale, groupe Banque asiatique et groupe Banque africaine). La prévision pour cet indicateur est de 32 % pour 2019 et 2020.
 
-### INDICATEUR
+### INDICATEUR Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p021-t262 pages=21 -->
-Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -520,10 +520,10 @@ Trois indicateurs ont été retenus pour cet objectif :
 <!-- p. 22 -->
 <!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Effet de levier de l’activité de prêts de l’AFD
 
 <!-- tableau id=p022-t172 pages=22 -->
-Effet de levier de l’activité de prêts de l’AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,11 +546,11 @@ Par ailleurs, l’indicateur rapporte le montant d’APD générée pendant l’
 
 La cible 2020 de l’indicateur prend donc en compte la forte trajectoire de croissance de l’Agence et une possible remontée des taux.
 
-### INDICATEUR
-
-Capacité des banques multilatérales et de développement et des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement (du point de vue du contribuable)
+### INDICATEUR Capacité des banques multilatérales et de développement et des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p022-t585 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des projets des banques multilatérales et de développement et des fonds multilatéraux qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement | % | 73,2 | 70,7 | 73 | 73 | 73 | 73 |
@@ -589,10 +589,10 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doit être inte
 
 L’objectif est de 73 %. Cet objectif est à la fois réaliste et ambitieux alors que la France manifeste son souhait de voir les fonds multilatéraux de développement améliorer l’efficacité de leurs processus et de leurs projets.
 
-### INDICATEUR
+### INDICATEUR Frais de gestion
 
 <!-- tableau id=p023-t400 pages=23 -->
-Frais de gestion (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1655,10 +1655,10 @@ L’objectif 3 « Faire valoir les priorités stratégiques françaises dans l'
 
 Le CICID fixe comme objectif de la politique française d'aide publique au développement de mieux concentrer notre action autour de la mise en oeuvre des Objectifs du Développement Durable et de l'Accord de Paris, avec une attention particulière sur la relation avec l'Afrique. A cette fin, la France développera son action dans quelques secteurs où elle a une forte valeur ajoutée – la stabilité internationale et la réponse aux fragilités, l'éducation, le climat, l'égalité femmes/hommes ainsi que la santé. Les indicateurs suivants visent à donner une image de la manière dont ces priorités sont mises en oeuvre.
 
-### INDICATEUR
+### INDICATEUR Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p060-t610 pages=60 -->
-Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,10 +1747,10 @@ L'action de la France en matière de santé se fait principalement par le canal 
 
 La hausse des crédits santé alloués au canal multilatéral diminue mécaniquement la part bilatérale dans ce domaine. Cette dernière se stabilisera à 5% des crédits bilatéraux du MEAE.
 
-### INDICATEUR
+### INDICATEUR Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p062-t713 pages=62 -->
-Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1799,10 +1799,10 @@ La diminution constatée du sous-indicateur 3 est relative : elle résulte de l
 <!-- p. 64 -->
 <!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p064-t158 pages=64 -->
-Part des crédits du programme et des taxes destinés à des pays prioritaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,10 +1841,10 @@ Le CICID de 2018 a acté une augmentation de la composante bilatérale de l'aide
 
 Le CICID appelle à créer des effets de levier pour la politique française d'aide publique au développement en s'appuyant sur une expertise technique consolidée et des partenariats forts. Les indicateurs relevant de cet objectif visent à donner une image des résultats de cette politique partenariale et de l'effet de levier engendré.
 
-### INDICATEUR
+### INDICATEUR Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p064-t744 pages=64 -->
-Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1868,10 @@ Le montant de l’APD bilatérale française net a diminué en 2018 passant de 5
 
 La réalisation de 2018 va donc dépasser la prévision établie dans le PLF 2019, ce qui amène à modifier la prévision actualisée 2019 afin de refléter cette trajectoire ascendante, traduite aussi dans la prévision 2020.
 
-### INDICATEUR
+### INDICATEUR Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p065-t447 pages=65 -->
-Evolution de l'APD support transitant par les collectivités territoriales françaises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,10 +1917,10 @@ L’utilisation de ce budget fera l’objet d’une amélioration de 3 ordres :
 
 - l’organisation du « Sommet Afrique-France sur la ville durable » prévu en juin 2020 a d’ores et déjà créé une dynamique (AAP « ville durable en Afrique » à hauteur de 1,1M€ sur 2020) et devrait générer un intérêt renforcé de la part de nos partenaires dans les territoires et une activité accrue de la DAECT (nécessité de mise en réseau, organisation de séminaires techniques).
 
-### INDICATEUR
+### INDICATEUR Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p066-t575 pages=66 -->
-Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1950,10 +1950,10 @@ Pour 2020, les prévisions sont en baisse par rapport à l’année 2019 et devr
 
 Le Fonds européen de développement représente environ la moitié des crédits de paiement du programme 209. Cet objectif vise à refléter la capacité d’entraînement de la France sur la politique européenne de développement.
 
-### INDICATEUR
+### INDICATEUR Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p067-t514 pages=67 -->
-Part des versements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,10 +2066,10 @@ Le CICID de février 2018 appelle à un meilleur contrôle des coûts de l'aide,
 <!-- p. 70 -->
 <!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Coût moyen de l'instruction d'un projet de l'AFD
 
 <!-- tableau id=p070-t172 pages=70 -->
-Coût moyen de l'instruction d'un projet de l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2090,10 +2090,10 @@ Pour le réalisé 2018, la prévision 2019 et la cible 2020, les données sont c
 
 Cet indicateur fait l'objet d'une révision afin d'être intégralement repris dans le prochain Contrat d’Objectifs et de Moyens (COM) entre l’État et l'AFD. Il n'est donc pas renseigné pour la prévision actualisée de 2019 et la prévision de 2020.
 
-### INDICATEUR
+### INDICATEUR Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p070-t510 pages=70 -->
-Part de la rémunération sur les projets gérés par l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,10 +2121,10 @@ Pour le réalisé 2018, la prévision 2019 et la cible 2020, les données sont c
 
 Du fait de l'augmentation du volume de crédits notifiés à l'AFD conformément à la hausse de la part bilatérale de notre aide publique au développement, une révision des modalités de rémunération de l’AFD a été décidée au 1er semestre 2019. Ces nouvelles modalités de rémunération seront intégrées dans la nouvelle convention-cadre Etat/AFD et dans le prochain Contrat d'Objectifs et de Moyens (COM) entre l’État et l'AFD. L'indicateur afférent n'est donc pas renseigné pour la prévision actualisée de 2019 et la prévision de 2020.
 
-### INDICATEUR
+### INDICATEUR Frais de gestion
 
 <!-- tableau id=p071-t239 pages=71 -->
-Frais de gestion (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

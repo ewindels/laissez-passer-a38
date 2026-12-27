@@ -1685,10 +1685,7 @@ Précisions méthodologiques : Le premier ratio mesure la part des opérations c
 
 Cet objectif est rattaché à l’action « Continuité territoriale ». Il traduit la priorité identifiée par le ministère en charge de l’outre-mer de contribuer au développement d’une véritable politique de continuité territoriale. Il importe de s’efforcer de couvrir au mieux les besoins prioritaires des publics cibles en matière sociale et éducative au travers du passeport mobilité, ainsi que ceux des bénéficiaires de l’aide à la continuité territoriale.
 
-<!-- tableau id=p065-t540 pages=65 -->
-| INDICATEUR 3.1 : Coût moyen des dispositifs de continuité territoriale corrigé de l’évolution du prix du pétrole |
-| --- |
-<!-- /tableau -->
+#### INDICATEUR 3.1 : Coût moyen des dispositifs de continuité territoriale corrigé de l’évolution du prix du pétrole
 
 <!-- tableau id=p065-t583 pages=65-66 -->
 (du point de vue du contribuable)

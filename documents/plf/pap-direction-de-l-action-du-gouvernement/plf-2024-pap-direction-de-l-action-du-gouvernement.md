@@ -1510,9 +1510,9 @@ L’objectif gouvernemental est de 100 % de démarches atteignant une note sup�
 
 #### 8.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p040-t569 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t569 pages=40 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -1560,9 +1560,9 @@ Dans le cadre du plan de sobriété énergétique, de nouveaux projets sont envi
 
 #### 8.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p041-t417 pages=41 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p041-t417 pages=41 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -1597,9 +1597,9 @@ Un taux global de glissement, calendaire ou budgétaire, de 20 %, est la norme 
 
 #### 8.3 – Efficience de la fonction achat
 
+<!-- tableau id=p042-t190 pages=42 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p042-t190 pages=42 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

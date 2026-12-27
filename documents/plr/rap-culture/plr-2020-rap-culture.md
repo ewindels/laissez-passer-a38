@@ -562,17 +562,13 @@ Dans ce cadre, la restitution au Bénin de 26 œuvres du trésor royal d’Abome
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p022-t128 pages=22 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer la connaissance et la conservation des patrimoines
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer la connaissance et la conservation des patrimoines |
-| INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p022-t290 pages=22 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques | % | 18.71 | 17,88 | >=15 | >=15 | 18,53 | >=15 |
@@ -592,11 +588,11 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 
 Pour l’année 2020, les données ont été retraitées pour neutraliser les dépenses liées à l'opération de Villers-Cotterêts.
 
-### INDICATEUR
-
-1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives (du point de vue du citoyen)
+### INDICATEUR 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p022-t600 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic | % | 9,54 | 8,48 | entre 6 et 8 | entre 6 et 8 | 8,86 | entre 6 et 8 |
@@ -624,10 +620,10 @@ N3 = nombre d’arrêtés de prescription de fouilles préventives pris par le p
 
 N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n +le stock restant à instruire en fin d’année n-1.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p023-t238 pages=23 -->
-1.3 – Qualité de la maîtrise d'ouvrage État (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,10 +661,10 @@ Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.3), l’i
 
 ### 2 – Accroître l'accès du public au patrimoine national
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p024-t225 pages=24 -->
-2.1 – Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -704,10 +700,10 @@ I2 = somme des visites (payantes et gratuites) dans l’année des collections p
 <!-- p. 25 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 25 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Accessibilité des collections au public
 
 <!-- tableau id=p025-t163 pages=25 -->
-2.2 – Accessibilité des collections au public (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -749,10 +745,10 @@ N4 = nombre théorique d’heures d’ouverture au public.
 
 Pour l’année 2020, les taux d'ouverture des salles ont été calculés en neutralisant la fermeture des musées causée par la crise sanitaire.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p025-t584 pages=25 -->
-2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,10 +793,10 @@ La part des visiteurs très satisfaits de leur visite atteint 79 % en 2020 dép
 
 ### 3 – Elargir les sources d'enrichissement des patrimoines publics
 
-### INDICATEUR
+### INDICATEUR 3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p027-t226 pages=27 -->
-3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -821,10 +817,10 @@ N1 = montant total des crédits mobilisés (en AE) par les partenaires publics o
 
 N2 = montant total des participations financières apportées par le ministère chargé de la culture (hors dépenses fiscales) (en AE) sur les monuments historiques n’appartenant pas à l’État.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p027-t477 pages=27 -->
-3.2 – Taux de ressources propres des institutions patrimoniales et architecturales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6813,17 +6809,13 @@ Enfin, le ministère a continué d’être mobilisé en 2020 afin de renforcer l
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p169-t128 pages=169 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création
 
-|  |
-| --- |
-| OBJECTIF 1 – Inciter à l'innovation et à la diversité de la création |
-| INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p169-t274 pages=169 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la programmation de créations dans les fauteuils mis en vente | % | 44 | 45 | >42 | >42 | 43 | >42 |
@@ -6860,10 +6852,10 @@ Le taux de création des trois dernières saisons des institutions dites de rép
 
 ### 2 – Donner des bases économiques et professionnelles solides à la création
 
-### INDICATEUR
+### INDICATEUR 2.1 – Équilibre financier des opérateurs
 
 <!-- tableau id=p170-t214 pages=170 -->
-2.1 – Équilibre financier des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6895,10 +6887,10 @@ N3 = Somme des produits non encaissables issus du tableau de situation patrimoni
 
 Il faut noter que les recettes propres intègrent notamment les dons, legs et mécénat.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p170-t580 pages=170 -->
-2.2 – Promotion de l'emploi artistique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6956,10 +6948,10 @@ A noter que les chiffres de réalisation 2017 et 2018 ont été retraités afin 
 
 ### 3 – Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
-### INDICATEUR
+### INDICATEUR 3.1 – Fréquentation des lieux subventionnés
 
 <!-- tableau id=p172-t260 pages=172 -->
-3.1 – Fréquentation des lieux subventionnés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7034,10 +7026,10 @@ Quant à la part du public jeune dans le spectacle vivant, elle augmente d’un 
 
 ### 4 – Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
 
-### INDICATEUR
+### INDICATEUR 4.1 – Effort de diffusion territoriale
 
 <!-- tableau id=p174-t214 pages=174 -->
-4.1 – Effort de diffusion territoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7067,10 +7059,10 @@ N1 = Nombre d’expositions réalisées par les FRAC hors les murs en France et 
 
 N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les murs) en France et à l’étranger.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p174-t581 pages=174 -->
-4.2 – Intensité de représentation et de diffusion des spectacles (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11072,17 +11064,13 @@ Enfin, le ministère de la Culture mène par ailleurs des actions concrètes en 
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p274-t128 pages=274 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF 1 – Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur
 
-|  |
-| --- |
-| OBJECTIF 1 – Améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur |
-| INDICATEUR    mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR    mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p274-t274 pages=274 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Architecture et patrimoine | % | 87 | 90 | 91 | 91 | 88 | 91 |
@@ -11136,10 +11124,10 @@ Cependant, ces taux d’insertion cachent des disparités de situations d’empl
 
 ### 2 – Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p275-t520 pages=275 -->
-2.1 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11165,10 +11153,10 @@ Le mode de calcul de cet indicateur s'appuie sur l'enquête nationale quantitati
 <!-- p. 276 -->
 <!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p276-t158 pages=276 -->
-2.2 – Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11222,10 +11210,10 @@ Dans le contexte de la crise sanitaire, la mesure de cet indicateur pour l’ann
 
 ### 3 – Optimiser l'utilisation des crédits dédiés aux fonctions soutien
 
-### INDICATEUR
+### INDICATEUR 3.1 – Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p277-t209 pages=277 -->
-3.1 – Coût des fonctions soutien par ETP (hors charges immobilières) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11240,10 +11228,10 @@ Ont été comptabilisés au titre des effectifs gérés en ETPT : tous les agen
 
 NB : avant 2016, les données relatives aux effectifs gérés étaient précisées en ETP. Désormais elles le sont en ETPT, cette donnée permettant de mieux apprécier le coût des fonctions de soutien.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p277-t448 pages=277 -->
-3.2 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11276,10 +11264,10 @@ Sources des données : service des ressources humaines
 <!-- p. 278 -->
 <!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 3.3 – Ratio d'efficience bureautique
 
 <!-- tableau id=p278-t182 pages=278 -->
-3.3 – Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11307,10 +11295,10 @@ Dans la somme des coûts bureautiques sont comptabilisés :
 
 Conformément au mode de calcul interministériel, ne sont pas pris en compte les dépenses de consommables (cartouches, clés USB, etc.), le coût Internet d'accès et d'hébergement, les dépenses de messagerie (notamment les serveurs), les applications de collaboration et les coûts réseaux (téléphonie et données), ainsi que les dépenses de reprographie.
 
-### INDICATEUR
+### INDICATEUR 3.4 – Efficience de la gestion immobilière
 
 <!-- tableau id=p278-t489 pages=278 -->
-3.4 – Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11336,10 +11324,10 @@ En 2018 et 2019, le ratio est calculé sur la base des dépenses d’entretien �
 <!-- p. 279 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 279 -->
 
-### INDICATEUR
+### INDICATEUR 3.5 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p279-t163 pages=279 -->
-3.5 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11354,10 +11342,10 @@ Mode de calcul : le taux d'emploi correspond au calcul suivant : (bénéficiaire
 
 Source des données : service des ressources humaines. NB : le résultat de cet indicateur est affiné en fin du 1er trimestre de chaque année pour transmission définitive fin avril au FIPHFP.
 
-### INDICATEUR
+### INDICATEUR 3.6 – Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p279-t401 pages=279 -->
-3.6 – Indicateur transversal d'efficience de la fonction achats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

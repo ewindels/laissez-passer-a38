@@ -1522,9 +1522,9 @@ En 2022, c’est le département des affaires financières qui a rejoint le site
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p052-t739 pages=52 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p052-t739 pages=52 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

@@ -7338,9 +7338,9 @@ Les coûts et délais révisés des opérations pénitentiaires sont respectivem
 
 #### 1.3 – Efficience de la fonction achat
 
+<!-- tableau id=p202-t300 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t300 pages=202 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -7371,9 +7371,9 @@ Pour 2026, la cible reste identique à celle des années précédentes car la ma
 
 #### 1.4 – Respect des coûts et des délais des grands projets informatiques
 
+<!-- tableau id=p203-t179 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t179 pages=203 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -7417,9 +7417,9 @@ Le taux d’écart calendaire agrégé augmente également, du fait de modificat
 
 #### 1.5 – Performance des SIC
 
+<!-- tableau id=p204-t179 pages=204 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p204-t179 pages=204 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

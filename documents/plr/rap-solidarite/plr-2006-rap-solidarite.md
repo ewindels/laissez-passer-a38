@@ -835,14 +835,11 @@ ACTION n° 05 : Actions en faveur de l’innovation, de l’expérimentation soc
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p032-t127 pages=32 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Renforcer l’accès des personnes défavorisées aux droits et prestations sociales (du point de vue du citoyen et de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer l’accès des personnes défavorisées aux droits et prestations sociales (du point de vue du citoyen et de l’usager) |
-| Objectif rattaché à l’action n° 01 : Prévention de l’exclusion. INDICATEUR 1.1 : Nombre de PARADS comportant au moins trois partenaires et s’appuyant sur l’expérience des usagers |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Prévention de l’exclusion.
+
+## INDICATEUR 1.1 : Nombre de PARADS comportant au moins trois partenaires et s’appuyant sur l’expérience des usagers
 
 <!-- tableau id=p032-t296 pages=32 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -864,12 +861,13 @@ INDICATEUR 1.2 : Taux de satisfaction des usagers sur le caractère de guichet u
 
 Commentaires techniques : indicateur non renseigné en raison de la non disponibilité des données en 2006. Pour le RAP 2007, il est prévu d’utiliser les données de l’enquête auprès des PARADS élaborée en 2006 dans le cadre d’un appel d’offre portant sur la mise en œuvre du dispositif créé en 2005 en application du Plan de cohésion sociale. Le système de remontée d’information avec les DDASS reste à élaborer courant 2007. C’est pourquoi le chiffre relatif à l’atteinte de cet indicateur ne peut être déterminé pour le RAP 2006. Pour renseigner l’indicateur dès le RAP 2007, un item sur le niveau de satisfaction des usagers a été intégré au questionnaire de l’enquête globale qui sera menée en 2007 auprès des PARADS. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p032-t579 pages=32 -->
-|  |
-| --- |
-| Compte-tenu de l’abandon du premier indicateur et de la non disponibilité des données du second en 2007, il n’est pas possible d’analyser les résultats de l’objectif. OBJECTIF n° 2 : Accroître l’insertion des personnes les plus vulnérables bénéficiant d’un accompagnement social adapté : insertion sociale, insertion professionnelle, logement. (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Actions en faveur des plus vulnérables. INDICATEUR 2.1 : Taux de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) accédant à une insertion professionnelle (emploi et formation). |
-<!-- /tableau -->
+Compte-tenu de l’abandon du premier indicateur et de la non disponibilité des données du second en 2007, il n’est pas possible d’analyser les résultats de l’objectif.
+
+## OBJECTIF n° 2 : Accroître l’insertion des personnes les plus vulnérables bénéficiant d’un accompagnement social adapté : insertion sociale, insertion professionnelle, logement. (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 02 : Actions en faveur des plus vulnérables.
+
+## INDICATEUR 2.1 : Taux de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) accédant à une insertion professionnelle (emploi et formation).
 
 <!-- tableau id=p032-t751 pages=32 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -1020,12 +1018,13 @@ INDICATEUR 5.3 : Nombre de chartes territoriales de cohésion sociale adoptées 
 
 Commentaires techniques : Cet indicateur a été abandonné en 2007. Le développement des chartes territoriales reste un objectif important de mise en cohérence de l'action de l'Etat et des différents niveaux de collectivités territoriales; leur mise en œuvre requiert des diagnostics et partenariats longs pour lesquels une prévision chiffrée et des valeurs cible apparaissent artificielles.  Au 31 décembre 2006,  22 chartes ont été conclues : 9 chartes portent sur l'emploi, le logement, et l'égalité des chances et 13  portent sur le seul volet emploi. S'y ajoutent 24 chartes en cours de conclusion. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p038-t203 pages=38 -->
-|  |
-| --- |
-| Compte-tenu de l’abandon ou de la forte modification des indicateurs en 2007, il n’est pas possible d’analyser les résultats de l’objectif. OBJECTIF n° 6 : Favoriser le lien social par la promotion de la vie associative et l’engagement citoyen (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 03 : Conduite et animation de la politique de lutte contre l’exclusion. INDICATEUR 6.1 : Nombre de conventions partenariales signées avec des associations locales intervenant auprès des publics en difficulté, incluant des indicateurs de qualité (nombre de bénévoles ayant bénéficié d’une formation dans l’année (dont ceux s’engageant dans une VAE), prise en compte de l’expression des personnes en difficulté / nombre total de conventions partenariales signées avec des associations locales intervenant auprès des publics en difficulté |
-<!-- /tableau -->
+Compte-tenu de l’abandon ou de la forte modification des indicateurs en 2007, il n’est pas possible d’analyser les résultats de l’objectif.
+
+## OBJECTIF n° 6 : Favoriser le lien social par la promotion de la vie associative et l’engagement citoyen (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 03 : Conduite et animation de la politique de lutte contre l’exclusion.
+
+## INDICATEUR 6.1 : Nombre de conventions partenariales signées avec des associations locales intervenant auprès des publics en difficulté, incluant des indicateurs de qualité (nombre de bénévoles ayant bénéficié d’une formation dans l’année (dont ceux s’engageant dans une VAE), prise en compte de l’expression des personnes en difficulté / nombre total de conventions partenariales signées avec des associations locales intervenant auprès des publics en difficulté
 
 <!-- tableau id=p038-t424 pages=38 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1056,12 +1055,13 @@ INDICATEUR 7.1 : Taux d’insertion professionnelle des diplômés de travail so
 
 Commentaires techniques : Les données de la DREES (Etudes et résultats n°519 -septembre 2006 sur la base de l'enquête CEREQ "génération 2001") sur les sortants de formation sociale de l’ensemble de l’année 2001 interrogés en avril 2004), démontrent que l'insertion professionnelle des nouveaux diplômés des formations sociales est plus rapide et plus stable que celle des autres diplômés de niveau équivalent. En effet, le taux d'insertion 3 mois après la sortie de formation est de 80 % : 90% de sortants de formations sociales de niveau III et 80% de sortants de niveau IV exercent un emploi correspondant à leur diplôme. Le temps moyen d'accès à l'emploi est de 1,2 mois pour le niveau III et 1,8 mois pour le niveau IV. La prochaine enquête CEREQ portera sur l'exercice 2004. Cet indicateur aléatoire  a donc été abandonné pour l'année 2007 et remplacé par l’indicateur portant sur la "Part de la certification en travail social délivrée à l’issue d’une VAE (validation des acquis de l’expérience) ". En effet, la VAE dans le domaine social représente un enjeu capital pour le développement de la qualification de professionnels dans un secteur porteur d’emplois. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p039-t404 pages=39 -->
-|  |
-| --- |
-| Compte-tenu de l’abandon de l’indicateur en 2007, il n’est pas possible d’analyser les résultats de l’objectif pour 2006. OBJECTIF n° 8 : Assurer le désendettement des rapatriés réinstallés dans une profession non salariée (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 04 : Rapatriés. INDICATEUR 8.1 : Taux cumulé de traitement des plans d’apurement par la Commission nationale d’aide au désendettement des rapatriés réinstallés dans une profession non-salariée (CNAIR) |
-<!-- /tableau -->
+Compte-tenu de l’abandon de l’indicateur en 2007, il n’est pas possible d’analyser les résultats de l’objectif pour 2006.
+
+## OBJECTIF n° 8 : Assurer le désendettement des rapatriés réinstallés dans une profession non salariée (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 04 : Rapatriés.
+
+## INDICATEUR 8.1 : Taux cumulé de traitement des plans d’apurement par la Commission nationale d’aide au désendettement des rapatriés réinstallés dans une profession non-salariée (CNAIR)
 
 <!-- tableau id=p039-t576 pages=39 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -1090,14 +1090,17 @@ INDICATEUR 9.1 : Suivi de la mise en oeuvre des mesures de reconnaissance (artic
 | % |  | 18,7 | 50 | 59 | 60,2 | 100 |
 <!-- /tableau -->
 
-<!-- tableau id=p040-t350 pages=40 -->
-Commentaires techniques : Il s’agit du rapport entre les personnes ayant bénéficié d’une mesure de reconnaissance et les personnes qui y sont éligibles (nées entre 1930 et 1938). ANALYSE DES RÉSULTATS
+Commentaires techniques : Il s’agit du rapport entre les personnes ayant bénéficié d’une mesure de reconnaissance et les personnes qui y sont éligibles (nées entre 1930 et 1938).
 
-|  |
-| --- |
-| Le nombre d’allocations de reconnaissance versées en 2006 dépendait de l’âge des bénéficiaires (nés entre 1930 et 1938). Ceux-ci ont été plus nombreux que ce qui avait été estimé en 2004 lors de la répartition de la loi du 23 février 2005. OBJECTIF n° 10 : Renforcer l’accompagnement vers l’emploi des enfants de harkis (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 04 : Rapatriés. INDICATEUR 10.1 : Pourcentage de personnes inscrites dans le dispositif qui bénéficient d’un retour vers l’emploi |
-<!-- /tableau -->
+ANALYSE DES RÉSULTATS
+
+Le nombre d’allocations de reconnaissance versées en 2006 dépendait de l’âge des bénéficiaires (nés entre 1930 et 1938). Ceux-ci ont été plus nombreux que ce qui avait été estimé en 2004 lors de la répartition de la loi du 23 février 2005.
+
+## OBJECTIF n° 10 : Renforcer l’accompagnement vers l’emploi des enfants de harkis (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 04 : Rapatriés.
+
+## INDICATEUR 10.1 : Pourcentage de personnes inscrites dans le dispositif qui bénéficient d’un retour vers l’emploi
 
 <!-- tableau id=p040-t546 pages=40 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2122,14 +2125,9 @@ ACTION n° 05 : Haute autorité de lutte contre les discriminations et pour l’
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p077-t127 pages=77 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Améliorer les délais de réponse aux recours hiérarchiques visant des décisions de refus d’autorisation de travail de travailleurs étrangers ou de regroupement familial (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer les délais de réponse aux recours hiérarchiques visant des décisions de refus d’autorisation de travail de travailleurs étrangers ou de regroupement familial (du point de vue du contribuable) |
-| INDICATEUR 1.1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année. |
-<!-- /tableau -->
+## INDICATEUR 1.1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année.
 
 <!-- tableau id=p077-t286 pages=77 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -3456,14 +3454,11 @@ ACTION n° 03 : Protection des enfants et des familles
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p119-t127 pages=119 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Contribuer à l’éducation sexuelle et affective des enfants (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Contribuer à l’éducation sexuelle et affective des enfants (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 01 : Accompagnement des familles dans leur rôle de parents. INDICATEUR 1.1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Accompagnement des familles dans leur rôle de parents.
+
+## INDICATEUR 1.1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans.
 
 <!-- tableau id=p119-t284 pages=119 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -4626,14 +4621,11 @@ ACTION n° 06 : Pilotage du programme
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p156-t127 pages=156 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 :  Améliorer l’effectivité des décisions des commissions (du point de vue de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 :  Améliorer l’effectivité des décisions des commissions (du point de vue de l’usager) |
-| Objectif rattaché à l’action n° 01 : Évaluation et orientation personnalisée des personnes handicapées. INDICATEUR 1.1 : Délai moyen de traitement des dossiers |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Évaluation et orientation personnalisée des personnes handicapées.
+
+## INDICATEUR 1.1 : Délai moyen de traitement des dossiers
 
 <!-- tableau id=p156-t272 pages=156 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -4817,13 +4809,17 @@ Cet objectif recherchait en principe une double action en terme d’équipement:
 <!-- p. 160 -->
 <!-- entete-page: 160 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-<!-- tableau id=p160-t231 pages=160 -->
-|  |
-| --- |
-| Objectif rattaché à l’action n° 05 : Personnes âgées. ANALYSE DES RÉSULTATS |
-| Le commentaire fait à propos de l’objectif 4 vaut également pour cet objectif-ci au double titre de l’effet levier des crédits d’Etat dans le cadre de CPER et du développement d’un système d’information en cours d’adaptation, PRESAGE. OBJECTIF n° 6 :  Permettre à toute personne âgée victime de maltraitance ou à toute  personne témoin de tels actes d’accéder à un service d’accueil téléphonique et de traitement des situations de maltraitance (du point de vue de l’usager) |
-| Objectif rattaché à l’action n° 05 : Personnes âgées. INDICATEUR 6.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées. |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 05 : Personnes âgées.
+
+ANALYSE DES RÉSULTATS
+
+Le commentaire fait à propos de l’objectif 4 vaut également pour cet objectif-ci au double titre de l’effet levier des crédits d’Etat dans le cadre de CPER et du développement d’un système d’information en cours d’adaptation, PRESAGE.
+
+## OBJECTIF n° 6 :  Permettre à toute personne âgée victime de maltraitance ou à toute  personne témoin de tels actes d’accéder à un service d’accueil téléphonique et de traitement des situations de maltraitance (du point de vue de l’usager)
+
+Objectif rattaché à l’action n° 05 : Personnes âgées.
+
+## INDICATEUR 6.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées.
 
 <!-- tableau id=p160-t475 pages=160 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
@@ -5840,14 +5836,11 @@ ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p195-t127 pages=195 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources (du point de vue du citoyen et de l’usager)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Garantir l’accès aux soins des personnes disposant de faibles ressources (du point de vue du citoyen et de l’usager) |
-| Objectif rattaché à l’action n° 01 : Accès à la protection maladie complémentaire. INDICATEUR 1.1 : Indice de satisfaction des bénéficiaires de la CMUc |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : Accès à la protection maladie complémentaire.
+
+## INDICATEUR 1.1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 <!-- tableau id=p195-t284 pages=195 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -5923,12 +5916,13 @@ INDICATEUR 3.1 : Délai moyen d’instruction des dossiers
 
 Commentaires techniques : L’indicateur est issu de l’enquête de la CNAMTS sur les années 2005 et 2006 (provisoire) : il chiffre en nombre de jours la moyenne nationale des réponses apportées par les CPAM. Ont déclaré une instruction en moins de 30 jours 109 caisses (96,5 %) sur 113 réponses pour 2005 et 116 caisses (96,7 %) sur 120 réponses pour le 1er trimestre 2006. Compte tenu de la répartition géographique des bénéficiaires de l’AME et de la forte disparité entre les départements, deux sous-indicateurs complémentaires, focalisés sur la situation dans les deux CPAM les plus importantes, celles de Paris (34 % des bénéficiaires) et de la Seine-Saint-Denis (17 %), ont été prévus dans le cadre du budget opérationnel de programme (BOP) du programme 183. Ces indicateurs complémentaires sont conçus de façon à consolider les délais d’instruction observés à Paris sur la base de 24 jours (réalisation 2006, celle de 2005 n’étant pas disponible), et à réduire sensiblement les délais observés en Seine-Saint-Denis (52 jours en 2005, 32 jours en 2006) afin de converger vers les 30 jours retenus pour l’indicateur national. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p197-t554 pages=197 -->
-|  |
-| --- |
-| Le premier indicateur est encore partiel. Les CPAM et CGSS sont 132. Le taux de réponses est passé de 85 % en 2005 à 90 % en 2006. Le taux de 100 % est recherché par la CNAMTS dès 2007. La réponse de la Guyane (8 % des bénéficiaires) manque encore. Le délai d’instruction moyen national marque une baisse de 0,5 jour en 2006 (provisoire). OBJECTIF n° 4 : Renforcer le contrôle du dispositif de l’aide médicale de l’Etat (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Aide médicale de l’Etat. INDICATEUR 4.1 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés |
-<!-- /tableau -->
+Le premier indicateur est encore partiel. Les CPAM et CGSS sont 132. Le taux de réponses est passé de 85 % en 2005 à 90 % en 2006. Le taux de 100 % est recherché par la CNAMTS dès 2007. La réponse de la Guyane (8 % des bénéficiaires) manque encore. Le délai d’instruction moyen national marque une baisse de 0,5 jour en 2006 (provisoire).
+
+## OBJECTIF n° 4 : Renforcer le contrôle du dispositif de l’aide médicale de l’Etat (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 02 : Aide médicale de l’Etat.
+
+## INDICATEUR 4.1 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
 Unité 2004 Réalisation
 
@@ -6777,14 +6771,11 @@ ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p228-t127 pages=228 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : contribuer au développement de l’égalité et de la mixité professionnelles dans les entreprises et les branches (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Égalité professionnelle. INDICATEUR 1.1 : Nombre d’accords de branche incluant une clause visant à la réduction des inégalités  / nombre total d’accords de branche |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 02 : Égalité professionnelle.
+
+## INDICATEUR 1.1 : Nombre d’accords de branche incluant une clause visant à la réduction des inégalités  / nombre total d’accords de branche
 
 <!-- tableau id=p228-t296 pages=228 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
@@ -6854,14 +6845,13 @@ Commentaires techniques : Indicateur abandonné en 2007. Un nouvel indicateur a 
 
 ## ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p230-t146 pages=230 -->
-ANALYSE DES RÉSULTATS
+Sur les nouvelles bases de l’indicateur 2.1, il faut donc lire qu’en 2005, 37,5% des élèves inscrits en terminale dans les filières scientifique et techniques S et STI sont des filles.  Le pourcentage passe à 38,3% en 2006.
 
-|  |
-| --- |
-| Sur les nouvelles bases de l’indicateur 2.1, il faut donc lire qu’en 2005, 37,5% des élèves inscrits en terminale dans les filières scientifique et techniques S et STI sont des filles.  Le pourcentage passe à 38,3% en 2006. OBJECTIF n° 3 : Contribuer à augmenter la part des femmes parmi les créateurs ou repreneurs d’entreprise (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 02 : Égalité professionnelle. INDICATEUR 3.1 : Part des femmes dans les créations et reprises d’entreprises |
-<!-- /tableau -->
+## OBJECTIF n° 3 : Contribuer à augmenter la part des femmes parmi les créateurs ou repreneurs d’entreprise (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 02 : Égalité professionnelle.
+
+## INDICATEUR 3.1 : Part des femmes dans les créations et reprises d’entreprises
 
 <!-- tableau id=p230-t323 pages=230 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -7989,14 +7979,11 @@ ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p265-t127 pages=265 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat (du point de vue du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Assurer le contrôle de premier degré des structures du champ sanitaire, social et médico-social et la mise en oeuvre des priorités de contrôle de l’Etat (du point de vue du contribuable) |
-| Objectif rattaché à l’action n° 01 : État-major de l’administration sanitaire et sociale. INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO). |
-<!-- /tableau -->
+Objectif rattaché à l’action n° 01 : État-major de l’administration sanitaire et sociale.
+
+## INDICATEUR 1.1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
 
 <!-- tableau id=p265-t296 pages=265 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |

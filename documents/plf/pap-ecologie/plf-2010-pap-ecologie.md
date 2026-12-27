@@ -3147,32 +3147,12 @@ Ces indicateurs de l’accidentologie donnent un éclairage particulier sur la s
 <!-- tableau id=p113-t543 pages=113 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 4 620 | 4 275 |  | < 3 915 | < 3 580 |
-| Nombre | 218 | 168 |  | < 165 | < 160 |
-| Nombre | 4 838 | 4 443 | < 4 080 | < 4 080 | < 3 740 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre annuel des tués à trente jours (France métropolitaine) | Nombre | 4 620 | 4 275 |  | < 3 915 | < 3 580 | < 3 000 |
+| Nombre annuel des tués à trente jours (Départements d’outre-mer) | Nombre | 218 | 168 |  | < 165 | < 160 | < 150 |
+| Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer) | Nombre | 4 838 | 4 443 | < 4 080 | < 4 080 | < 3 740 | < 3 150 |
 <!-- /tableau -->
-
-2012 Cible
-
-Nombre annuel des tués à trente jours
-
-< 3 000
-
-(France métropolitaine)
-
-Nombre annuel des tués à trente jours
-
-< 150
-
-(Départements d’outre-mer)
-
-Nombre annuel des tués à trente jours
-
-< 3 150
-
-(France métropolitaine et départements d’outre-mer)
 
 Précisions méthodologiques
 
@@ -6551,10 +6531,7 @@ Cet indicateur rend compte de l’action de l’État pour veiller à ce que l�
 
 - et sur la base des données de l’enquête annuelle auprès des DDEA relative à l’état d’avancement des plans locaux d’urbanisme (PLU), des plans d’occupation des sols (POS) et des cartes communales.
 
-<!-- tableau id=p227-t463 pages=227 -->
-| INDICATEUR 1.2 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.2 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p227-t499 pages=227 -->
 (du point de vue du citoyen)
@@ -6863,10 +6840,7 @@ L’objectif consiste à inciter de nombreux acteurs (opérateurs publics, propr
 
 - prendre en compte les milieux naturels marins et ultra marins.
 
-<!-- tableau id=p237-t406 pages=237 -->
-| INDICATEUR 6.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000 |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 6.1 : Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000
 
 <!-- tableau id=p237-t443 pages=237 -->
 (du point de vue du contribuable)
@@ -9909,9 +9883,9 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 ###### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p334-t500 pages=334 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p334-t500 pages=334 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -9962,10 +9936,7 @@ Précisions méthodologiques
 
 Les Plans de Prévention des Risques Technologiques (PPRT) sont prescrits puis approuvés par arrêté préfectoral. L’objectif final est d’approuver 420 PPRT nécessaires autour des établissements classés Seveso avec servitudes. L’indicateur est donc obtenu en divisant le nombre cumulé de PPRT approuvés depuis la publication du décret du 7 septembre 2005 par 420.
 
-<!-- tableau id=p335-t539 pages=335 -->
-| INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée. |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 1.3 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 <!-- tableau id=p335-t575 pages=335 -->
 (du point de vue du citoyen)
@@ -10000,9 +9971,9 @@ Le MEEDDM évalue en amont la dangerosité et l’impact des substances et produ
 
 ###### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p336-t483 pages=336 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p336-t483 pages=336 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -10221,10 +10192,7 @@ La prévention amène aussi parfois l’État à exproprier les biens lorsque ce
 
 Dans les faits, les propositions financières de l’administration sont quasi systématiquement acceptées par les expropriés. En effet, 100% en 2005 (sur 19) et 96% en 2006 (sur 86) des expropriations ont été réglées à l’amiable. Pour autant, satisfaire l’usager à n’importe quel coût ne traduit pas une performance, d’où la nécessité de veiller à rester dans une fourchette de coûts jugés acceptables au vu de l’évaluation menée par France Domaines.
 
-<!-- tableau id=p343-t187 pages=343 -->
-| INDICATEUR 5.1 : Cartographie du risque présenté par les anciennes concessions minières et défaillance des installations hydrauliques de sécurité |
-| --- |
-<!-- /tableau -->
+###### INDICATEUR 5.1 : Cartographie du risque présenté par les anciennes concessions minières et défaillance des installations hydrauliques de sécurité
 
 <!-- tableau id=p343-t223 pages=343 -->
 (du point de vue de l’usager)
@@ -14494,9 +14462,9 @@ La mobilisation des pouvoirs publics et de la société civile est un axe majeur
 
 ###### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p471-t339 pages=471 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p471-t339 pages=471 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |

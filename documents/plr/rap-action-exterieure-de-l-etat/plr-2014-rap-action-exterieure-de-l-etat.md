@@ -544,17 +544,13 @@ Enfin, la France a poursuivi ses efforts afin de refonder l’action des Nations
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p021-t127 pages=21 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Construire l’Europe
 
-|  |
-| --- |
-| OBJECTIF N° 1 Construire l’Europe |
-| INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Présence des Français et usage du français dans l'Union européenne
 
 <!-- tableau id=p021-t308 pages=21 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Encadrement UE | % | 11 | 11 | 11 | 11 | 11 | 11 |
@@ -709,16 +705,11 @@ Les négociations régionales et bilatérales avec les grands partenaires commer
 
 ### OBJECTIF N° 2 Renforcer la sécurité internationale et la sécurité des Français
 
-<!-- tableau id=p027-t138 pages=27 -->
-OBJECTIF N° 2 Renforcer la sécurité internationale et la sécurité des Français
-
-|  |
-| --- |
-| INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Evaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p027-t220 pages=27 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de hauts responsables étrangers en activité, formés par la France (sous l'égide de la DCSD) | % | 43,9 | 44,5* | 43,5 | 43,5 | 42.5 | 44,3 |
@@ -1008,16 +999,11 @@ La France a lancé une initiative au sein de la Convention sur certaines armes c
 
 ### OBJECTIF N° 3 Promouvoir le multilatéralisme
 
-<!-- tableau id=p038-t332 pages=38 -->
-OBJECTIF N° 3 Promouvoir le multilatéralisme
-
-|  |
-| --- |
-| INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 3.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p038-t412 pages=38 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des mandats des opérations de maintien de la paix (OMP) | % | 14 | 20 | 29 | 29 | 31 | 35 |
@@ -3736,17 +3722,13 @@ Enfin, l’action de ce ministère en 2014 a permis à la France de continuer à
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p109-t127 pages=109 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Renforcer l'influence de la France en Europe et dans le monde
 
-|  |
-| --- |
-| OBJECTIF N° 1 Renforcer l'influence de la France en Europe et dans le monde |
-| INDICATEUR 1.1 Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques
 
 <!-- tableau id=p109-t320 pages=109 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Nombre de visiteurs du site dédié à la base de connaissances produite par les services scientifiques | Nombre | 10 339 956 | 10 831 779 | 10 800 000 | S.O | 11 601 819 | 11 000 000* |
@@ -3994,16 +3976,11 @@ L’octroi de bourses d’études et de stages, ciblés sur les niveaux master e
 
 ### OBJECTIF N° 2 Améliorer le pilotage et l'efficience dans la gestion des crédits
 
-<!-- tableau id=p117-t214 pages=117 -->
-OBJECTIF N° 2 Améliorer le pilotage et l'efficience dans la gestion des crédits
-
-|  |
-| --- |
-| INDICATEUR 2.1 Dynamisation des ressources externes |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+### INDICATEUR 2.1 Dynamisation des ressources externes
 
 <!-- tableau id=p117-t295 pages=117 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Montant des cofinancements levés | M€ | 186,8 | 205,7 | 165 | 180 | 194 | 170* |
@@ -6419,17 +6396,13 @@ Cette politique est mise en œuvre dans un contexte marqué par l’accroissemen
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p174-t127 pages=174 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF N° 1 Assurer un service consulaire de qualité
 
-|  |
-| --- |
-| OBJECTIF N° 1 Assurer un service consulaire de qualité |
-| INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres |
-| (du point de vue de l'usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 mission Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p174-t308 pages=174 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Passeports (réseau) | Jour | 12 | 11,8 | <11 | 11-12 | 11,5 | 10 |

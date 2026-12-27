@@ -823,17 +823,13 @@ ACTION n° 08 : Support à l’accès au droit et à la justice
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p033-t127 pages=33 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Rendre des décisions de qualité dans des délais raisonnables en matière civile |
-| INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
 <!-- tableau id=p033-t262 pages=33 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cour de Cassation | Mois | 18,71 | 16,2 | 17 | 17 | 15,1 | 17 |
@@ -906,10 +902,7 @@ Commentaires techniques
 <!-- p. 35 -->
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 35 -->
 
-<!-- tableau id=p035-t124 pages=35 -->
-| INDICATEUR 1.5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer
 
 <!-- tableau id=p035-t166 pages=35 -->
 (du point de vue de l’usager)
@@ -938,10 +931,7 @@ Commentaires techniques
 
 La réalisation 2008 (22 %) demeure inférieure à la réalisation 2007 et se rapproche de la cible fixée au PAP 2008 de 21 %. Il convient de noter que cette diminution est à rapprocher de la très forte progression constatée du nombre d’affaires civiles terminées par les cours d’appel (+ 5,5 %).
 
-<!-- tableau id=p035-t458 pages=35 -->
-| INDICATEUR 1.7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé) |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 1.7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
 <!-- tableau id=p035-t501 pages=35 -->
 (du point de vue du contribuable)
@@ -1010,12 +1000,9 @@ Le dépassement de la cible témoigne des efforts soutenus par les magistrats et
 
 Commentaires techniques
 
-<!-- tableau id=p036-t658 pages=36 -->
 Le taux de rejet se dégrade en 2008 par rapport au résultat atteint en 2007. L’attention des magistrats sera appelée en 2009 sur la nécessité d’une diminution de ce taux.
 
-| INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 2.3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
 
 <!-- tableau id=p036-t700 pages=36 -->
 (du point de vue de l’usager)
@@ -3159,17 +3146,13 @@ ACTION n° 04 : Soutien et formation
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p099-t127 pages=99 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Renforcer la sécurité des établissements pénitentiaires |
-| INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire directe/hors de l’établissement) |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire directe/hors de l’établissement)
 
 <!-- tableau id=p099-t262 pages=99 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2012 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’évasions sous garde pénitentiaire directe | Ratio | 1,9 | 2 | 3,6 | <3,6 | 0,8 | 3,4 |
@@ -3285,10 +3268,7 @@ Le coût de la place des constructions nouvelles : le numérateur comporte le co
 
 Trois événements ont impacté les prévisions initiales de coûts et de délais. Tout d’abord, une nouvelle réflexion a été engagée afin de préciser certains aspects du programme fonctionnel provisoire et d’élaborer le programme technique détaillé venant à l’appui du cahier des charges à remettre aux candidats retenus pour concourir dans la phase finale de l’appel d’offre pour l’attribution des marchés de conception - réalisation du programme. Ce travail complémentaire a consisté en une revue systématique et minutieuse du document du 31 mars 2003 à la suite  notamment de réunions effectuées sur site dans différents établissements et de visites dans des établissements étrangers destinés aux mineurs (Grande-Bretagne, Belgique). Il a conclu à la nécessité de revoir le programme provisoire. Ensuite, les coûts réels d’aménagement des 7 sites finalement retenus ont été supérieurs à ceux retenus comme hypothèse pour l’évaluation de la dépense. Enfin, une augmentation du poste travaux a été nécessaire pour prendre en compte les prestations complémentaires réalisées dans le cadre de marchés de conception-réalisation et dédiées à des modifications de programme intervenues en cours de chantier notamment dans le domaine de la sûreté (augmentation du nombre d’API, vitrage pare-balle), pour l’amélioration du fonctionnement et de la prise en main de l’établissement (mesures conservatoires pour ateliers, …) ou dans des points de viabilisation (mur de soutènement pour le bassin de rétention de l’établissement d’Orvault, réalisation d’une tranchée commune pour l’établissement de Chauconin). Au total, le coût à la place (fin 2008) a été de 263 000 euros pour une estimation datant de l’année 2003 de 204 000 euros. A partir de 2009, les libellés de cet indicateur ont été remplacés respectivement par le taux de fiabilité de la prévision financière et par le taux de fiabilité du délai de livraison. OBJECTIF n° 3 : Développer les aménagements de peine
 
-<!-- tableau id=p102-t388 pages=102 -->
-| INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine |
-| --- |
-<!-- /tableau -->
+### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
 <!-- tableau id=p102-t431 pages=102 -->
 (du point de vue du citoyen)
@@ -4808,17 +4788,13 @@ ACTION n° 04 : Formation (Centre national de formation et d’études)
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p149-t127 pages=149 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Optimiser le parcours du jeune
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Optimiser le parcours du jeune |
-| INDICATEUR 1.1 : Délais de prise en charge (secteur public) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délais de prise en charge (secteur public)
 
 <!-- tableau id=p149-t262 pages=149 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures d’investigation au civil (délais imputables aux services PJJ) | jours | 17 | 17 | 13 | 14 | 14 | 12 |
@@ -4882,15 +4858,15 @@ L’échantillon couvrait seulement 6 Cours d’appel (Paris, Pau, Amiens, Limog
 
 Ce changement de méthode a entraîné, de façon conjoncturelle, des retards dans la collecte et le traitement des données. Les résultats de l’enquête au titre de 2007 et 2008 ne seront connus qu’au cours du second semestre 2009. Les résultats au titre de 2009 seront connus au cours du premier semestre 2010. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p151-t174 pages=151 -->
-|  |
-| --- |
-| Le changement de méthode en 2007 et 2008 rend les résultats 2007 et 2008 indisponibles au moment de la rédaction des rapports annuels de performance. OBJECTIF n° 3 : Optimiser l’emploi des moyens humains, financiers et matériels |
-| INDICATEUR 3.1 : Taux d’occupation des établissements |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+Le changement de méthode en 2007 et 2008 rend les résultats 2007 et 2008 indisponibles au moment de la rédaction des rapports annuels de performance.
+
+### OBJECTIF n° 3 : Optimiser l’emploi des moyens humains, financiers et matériels
+
+### INDICATEUR 3.1 : Taux d’occupation des établissements
 
 <!-- tableau id=p151-t325 pages=151 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Placement collectif classique (civil, pénal) secteur public | % | 60 | 61 | 70 | 65 | 63 | 75 |
@@ -6612,17 +6588,13 @@ ACTION n° 04 : Médiation familiale et espaces de rencontre
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p197-t127 pages=197 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Améliorer le délai de traitement des demandes d’aide juridictionnelle |
-| INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’aide juridictionnelle |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Délai moyen national de traitement des demandes d’aide juridictionnelle
 
 <!-- tableau id=p197-t262 pages=197 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen national de traitement des demandes d’aide juridictionnelle. | Jour | 63 | 55 | 60 |  | 54 | 60 |
@@ -6663,15 +6635,15 @@ Commentaires techniques
 
 Les charges de personnel sont les seules composantes qui alimentent jusqu’à présent l’indicateur de coût. Ces données proviennent du fichier paie tenu par la direction des services judiciaires et sont rapprochées des équivalents temps plein travaillés issus des bilans annuels d’activité des bureaux d’aide juridictionnelle. Le rapprochement de ces deux sources d’information, réalisé agent par agent, a été effectué sur un échantillon de 11 cours d’appel en 2006 et 2007. Pour l’exercice 2008, l’avancement du calendrier de production du rapport annuel de performance rend impossible la mesure même partielle de cet indicateur en raison de l’indisponibilité à cette date des données relatives aux bilans d’activité des BAJ et notamment celles sur leurs effectifs. Les dépenses de fonctionnement, hors personnels, devraient pouvoir être intégrées dans la mesure du coût pour l’exercice 2009 grâce aux restitutions personnalisées issues du système d’information décisionnel India Lolf. ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p198-t420 pages=198 -->
-|  |
-| --- |
-| L’indicateur ne pouvant être renseigné en raison de l’indisponibilité des données complètes et fiabilisées sur les effectifs de personnel, à la date retenue pour produire le rapport annuel de performance, l’analyse ne peut être effectuée. OBJECTIF n° 3 : Améliorer le taux de recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle |
-| (du point de vue du contribuable) |
-<!-- /tableau -->
+L’indicateur ne pouvant être renseigné en raison de l’indisponibilité des données complètes et fiabilisées sur les effectifs de personnel, à la date retenue pour produire le rapport annuel de performance, l’analyse ne peut être effectuée.
+
+### OBJECTIF n° 3 : Améliorer le taux de recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
+
+### INDICATEUR 3.1 : Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 <!-- tableau id=p198-t607 pages=198 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle | % |  |  | 8 |  | 9 |  |
@@ -7685,17 +7657,13 @@ ACTION n° 06 : Haut Conseil au commissariat aux comptes
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p234-t127 pages=234 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Prendre rapidement les textes d’application nécessaires pour l’adaptation du droit à l’évolution de la société |
-| INDICATEUR 1.1 : Taux de publication des décrets d’application des lois |
-| (du point de vue du citoyen) |
-<!-- /tableau -->
+### INDICATEUR 1.1 : Taux de publication des décrets d’application des lois
 
 <!-- tableau id=p234-t274 pages=234 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur brut : au civil, dans le délai de six mois | % | 45 | 22 | 65 |  | 50 | 70 |
@@ -7727,17 +7695,15 @@ Les décrets d’application des lois sont tous publiés dans l’année en mati
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p235-t126 pages=235 -->
-ANALYSE DES RÉSULTATS
+Le coût réalisé 2008 prend en compte, contrairement au coût prévisionnel, l’augmentation de 5 % du taux de cotisation pension civile. Afin d’éviter les variations dues à l’augmentation conséquente du taux de pension civile, la série de données relatives à cet indicateur a été recalculée dans le PAP 2009.
 
-|  |
-| --- |
-| Le coût réalisé 2008 prend en compte, contrairement au coût prévisionnel, l’augmentation de 5 % du taux de cotisation pension civile. Afin d’éviter les variations dues à l’augmentation conséquente du taux de pension civile, la série de données relatives à cet indicateur a été recalculée dans le PAP 2009. OBJECTIF n° 3 : Optimiser la gestion des projets immobiliers |
-| INDICATEUR 3.1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€) |
-| (du point de vue de l’usager) |
-<!-- /tableau -->
+### OBJECTIF n° 3 : Optimiser la gestion des projets immobiliers
+
+### INDICATEUR 3.1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
 
 <!-- tableau id=p235-t301 pages=235 -->
+(du point de vue de l’usager)
+
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépassement de la durée en valeur absolue | Mois | 62 | 55 | 80 | 154 | 157 | 10 |
