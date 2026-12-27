@@ -272,9 +272,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 3 112 973 | -1 636 597 170 | 10 742 476 | 8 124 000 |
 | 05 Grand Paris (ancien) | Prévision LFI y.c. FDC et ADP | 1 500 000 |  | 1 500 000 |  |
 | + | Consommation | 8 682 678 |  | 8 682 678 |  |
-| 337 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville |  | 811 893 580 | 816 131 016 | 811 893 580 | 816 131 016 |
-| 01 Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat |  | 702 645 010 | 701 605 071 | 702 645 010 | 701 605 071 |
-| 02 Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville |  | 109 248 570 | 114 525 945 | 109 248 570 | 114 525 945 |
+| 337 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 811 893 580 | 816 131 016 | 811 893 580 | 816 131 016 |
+| 01 Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | Prévision LFI y.c. FDC et ADP | 702 645 010 | 701 605 071 | 702 645 010 | 701 605 071 |
+| 02 Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 109 248 570 | 114 525 945 | 109 248 570 | 114 525 945 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -315,7 +315,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 37 074 306 | 38 334 660 | 36 566 615 | 38 503 568 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 491 105 445 | 463 901 941 | 503 645 445 | 463 984 239 |
 | + | Consommation | 466 863 886 | -1 212 309 039 | 475 684 195 | 432 059 752 |
-| 337 / Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville |  | 811 893 580 | 816 131 016 | 811 893 580 | 816 131 016 |
+| 337 / Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 811 893 580 | 816 131 016 | 811 893 580 | 816 131 016 |
 | Total des crédits prévus |  | 8 597 253 180 | 8 084 933 111 | 8 613 848 790 | 8 019 906 409 |
 | Total des crédits consommés |  | 8 031 038 735 | 5 949 285 532 | 7 937 591 668 | 7 617 971 632 |
 | Dont : |  |  |  |  |  |

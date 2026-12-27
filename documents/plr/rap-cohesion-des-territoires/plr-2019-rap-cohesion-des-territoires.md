@@ -7452,7 +7452,7 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 | + | Consommation 2019 | 1 270 207 | -62 | 5 759 297 | 7 029 443 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2019 |  |  | 27 322 897 | 27 322 897 | 47 322 897 |
 | + | Consommation 2019 | 171 900 |  | 25 227 466 | 25 399 366 |  |
-| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes |  | 757 468 |  | -757 468 |  |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Consommation 2019 | 757 468 |  | -757 468 |  |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2019 | 997 074 |  | 990 046 | 1 987 120 | 1 987 120 |
 | + | Consommation 2019 | 1 128 751 | 15 376 | 1 091 394 | 2 235 521 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2019 |  |  | 3 974 240 | 3 974 240 | 3 974 240 |
@@ -7475,8 +7475,8 @@ Il est cependant à noter que davantage de non-conformités sont constatées sur
 | + | Consommation 2019 | 1 088 310 | -62 | 6 367 026 | 7 455 275 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2019 |  |  | 17 833 407 | 17 833 407 | 37 833 407 |
 | + | Consommation 2019 | 39 910 |  | 33 807 470 | 33 847 380 |  |
-| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou |  |  |  | 1 594 345 | 1 594 345 | 1 594 345 |
-| Charentes |  | 1 468 602 |  | 77 913 | 1 546 515 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2019 |  |  | 1 594 345 | 1 594 345 | 1 594 345 |
+| + | Consommation 2019 | 1 468 602 |  | 77 913 | 1 546 515 |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2019 | 996 097 |  | 985 393 | 1 981 490 | 1 981 490 |
 | + | Consommation 2019 | 1 330 842 | 15 376 | 957 293 | 2 303 511 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2019 |  |  | 2 476 863 | 2 476 863 | 2 476 863 |
@@ -7668,10 +7668,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 7 029 443 | 7 029 443 |  | 7 455 275 | 7 455 275 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 27 322 897 | 47 322 897 |  | 17 833 407 | 37 833 407 |
 | + | Consommation |  | 25 399 366 | 25 399 366 |  | 33 847 380 | 33 847 380 |
-| 06 – Plan gouvernemental sur le Marais |  |  |  |  |  | 1 594 345 | 1 594 345 |
-| Poitevin - Poitou Charentes |  |  |  |  |  | 1 546 515 | 1 546 515 |
-| 08 – Plan chlordécone en Martinique et en |  |  | 1 987 120 | 1 987 120 |  | 1 981 490 | 1 981 490 |
-| Guadeloupe |  |  | 2 235 521 | 2 235 521 |  | 2 303 511 | 2 303 511 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  |  |  |  | 1 594 345 | 1 594 345 |
+| + | Consommation |  |  |  |  | 1 546 515 | 1 546 515 |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 1 987 120 | 1 987 120 |  | 1 981 490 | 1 981 490 |
+| + | Consommation |  | 2 235 521 | 2 235 521 |  | 2 303 511 | 2 303 511 |
 | 09 – Plan littoral 21 | Prévision LFI |  | 3 974 240 | 3 974 240 |  | 2 476 863 | 2 476 863 |
 | + | Consommation |  | 3 855 013 | 3 855 013 |  | 2 264 535 | 2 264 535 |
 | Total des crédits prévus en LFI * |  |  | 35 569 445 | 35 569 445 |  | 25 669 445 | 25 669 445 |
@@ -8678,8 +8678,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 1 394 593 |  | 413 871 487 |  | 415 266 080 | 415 616 080 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 768 033 |  | 318 074 669 |  | 318 842 703 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2019 |  | 1 394 593 |  | 413 871 487 |  | 415 266 080 | 415 616 080 |
+| + | Consommation 2019 |  | 768 033 |  | 318 074 669 |  | 318 842 703 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2019 |  | 26 268 998 |  | 15 400 000 | 2 581 002 | 44 250 000 | 44 250 000 |
 | + | Consommation 2019 |  | 26 213 657 |  | 54 440 000 |  | 80 653 657 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2019 | 19 419 002 | 5 000 000 |  |  |  | 24 419 002 | 24 419 002 |
@@ -8700,8 +8700,8 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 1 394 593 |  | 413 871 487 |  | 415 266 080 | 415 616 080 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 768 502 |  | 318 062 923 |  | 318 831 426 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2019 |  | 1 394 593 |  | 413 871 487 |  | 415 266 080 | 415 616 080 |
+| + | Consommation 2019 |  | 768 502 |  | 318 062 923 |  | 318 831 426 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2019 |  | 26 268 998 |  | 15 400 000 | 2 581 002 | 44 250 000 | 44 250 000 |
 | + | Consommation 2019 |  | 26 213 657 |  | 54 440 000 |  | 80 653 657 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2019 | 19 419 002 | 5 000 000 |  |  |  | 24 419 002 | 24 419 002 |

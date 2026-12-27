@@ -328,9 +328,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 07 – Urbanisme et aménagement | Prévision LFI y.c. FDC et ADP | 64 951 630 | 117 549 000 | 104 951 630 | 71 949 000 |
 | + | Consommation | 85 633 511 | 31 889 164 | 93 236 449 | 61 109 228 |
 | › 08 – Grand Paris |  |  |  |  |  |
-| 337 – Conduite et pilotage des politiques du logement et de l'habitat durable (libellé modifié) |  | 765 547 578 | 780 741 065 | 765 547 578 | 780 741 065 |
-| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat |  | 650 080 483 | 656 816 804 | 650 080 483 | 656 816 804 |
-| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l'habitat durable" |  | 115 467 095 | 123 924 261 | 115 467 095 | 123 924 261 |
+| 337 – Conduite et pilotage des politiques du logement et de l'habitat durable (libellé modifié) | Prévision LFI y.c. FDC et ADP | 765 547 578 | 780 741 065 | 765 547 578 | 780 741 065 |
+| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | Prévision LFI y.c. FDC et ADP | 650 080 483 | 656 816 804 | 650 080 483 | 656 816 804 |
+| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l'habitat durable" | Prévision LFI y.c. FDC et ADP | 115 467 095 | 123 924 261 | 115 467 095 | 123 924 261 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -360,7 +360,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 564 259 741 | 322 171 173 | 354 259 741 | 276 571 173 |
 | + | Consommation | 766 982 654 | 472 570 133 | 745 789 657 | 542 649 662 |
 | Titre 7. Dépenses d’opérations financières |  | -1 000 | 0 | 43 045 | 149 990 |
-| 337 – Conduite et pilotage des politiques du logement et de l'habitat durable (libellé modifié) |  | 765 547 578 | 780 741 065 | 765 547 578 | 780 741 065 |
+| 337 – Conduite et pilotage des politiques du logement et de l'habitat durable (libellé modifié) | Prévision LFI y.c. FDC et ADP | 765 547 578 | 780 741 065 | 765 547 578 | 780 741 065 |
 | Total des crédits prévus |  | 18 371 263 387 | 18 856 750 803 | 18 431 263 387 | 18 811 150 803 |
 | Total des crédits consommés dont : |  | 17 957 425 925 | 18 127 133 960 | 17 936 416 169 | 18 089 330 845 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 85 886 893 | 538 842 440 | 355 886 893 | 538 842 440 |

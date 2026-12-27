@@ -8925,8 +8925,8 @@ Les « micro-folies » ne sont pas financées le dans le cadre du CCT 2024 – 2
 | + | Consommation 2025 | 1 417 710 | 74 950 | 4 533 218 | 6 025 878 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2025 | 500 000 |  | 7 733 063 | 8 233 063 | 8 233 063 |
 | + | Consommation 2025 | 6 600 |  | 7 283 229 | 7 289 829 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 71 229 |  | 10 323 772 | 10 395 001 | 12 540 001 |
-| Guyane |  | 2 140 678 | 12 162 682 | 10 479 895 | 24 783 256 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2025 | 71 229 |  | 10 323 772 | 10 395 001 | 12 540 001 |
+| + | Consommation 2025 | 2 140 678 | 12 162 682 | 10 479 895 | 24 783 256 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2025 |  |  | 2 054 183 | 2 054 183 | 2 054 183 |
 | + | Consommation 2025 |  |  | 1 938 203 | 1 938 203 |  |
 | 13 – Plan Sargasses II | Prévision LFI 2025 |  |  | 4 200 000 | 4 200 000 | 4 200 000 |
@@ -8953,8 +8953,8 @@ Les « micro-folies » ne sont pas financées le dans le cadre du CCT 2024 – 2
 | + | Consommation 2025 | 1 536 472 |  | 5 058 965 | 6 595 437 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2025 | 205 000 |  | 5 311 942 | 5 516 942 | 5 516 942 |
 | + | Consommation 2025 | 6 600 |  | 7 529 020 | 7 535 620 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 80 000 |  | 10 320 248 | 10 400 248 | 80 481 632 |
-| Guyane |  | 753 935 | 30 895 090 | 13 775 498 | 45 424 523 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2025 | 80 000 |  | 10 320 248 | 10 400 248 | 80 481 632 |
+| + | Consommation 2025 | 753 935 | 30 895 090 | 13 775 498 | 45 424 523 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2025 |  |  | 2 049 674 | 2 049 674 | 2 049 674 |
 | + | Consommation 2025 |  |  | 1 936 941 | 1 936 941 |  |
 | 13 – Plan Sargasses II | Prévision LFI 2025 |  |  | 4 200 000 | 4 200 000 | 4 200 000 |
@@ -9172,8 +9172,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 7 289 829 | 7 289 829 |  | 7 535 620 | 7 535 620 |
 | 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI |  | 10 395 001 | 12 540 001 |  | 10 400 248 | 80 481 632 |
 | + | Consommation |  | 24 783 256 | 24 783 256 |  | 45 424 523 | 45 424 523 |
-| 12 – Service d'incendie et de secours à |  |  | 2 054 183 | 2 054 183 |  | 2 049 674 | 2 049 674 |
-| Wallis-et-Futuna |  |  | 1 938 203 | 1 938 203 |  | 1 936 941 | 1 936 941 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI |  | 2 054 183 | 2 054 183 |  | 2 049 674 | 2 049 674 |
+| + | Consommation |  | 1 938 203 | 1 938 203 |  | 1 936 941 | 1 936 941 |
 | 13 – Plan Sargasses II | Prévision LFI |  | 4 200 000 | 4 200 000 |  | 4 200 000 | 4 200 000 |
 | + | Consommation |  | 5 758 729 | 5 758 729 |  | 5 896 405 | 5 896 405 |
 | Total des crédits prévus en LFI * |  | 0 | 77 325 290 | 77 325 290 | 0 | 77 597 672 | 77 597 672 |

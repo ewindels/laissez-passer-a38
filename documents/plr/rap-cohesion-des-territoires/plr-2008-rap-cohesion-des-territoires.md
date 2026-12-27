@@ -300,7 +300,7 @@ Sur le plan qualitatif, l’ANRU a souhaité renforcer son implication dans le d
 | --- | --- | --- | --- | --- |
 | 03 | Programme national de rénovation urbaine | Prévision LFI 2008 | 382 299 349 | 382 299 349 |
 | + |  | Consommation 2008 | 362 058 279 |  |
-| 04 | Grands projets de ville - opérations de renouvellement urbain |  | 4 000 |  |
+| 04 | Grands projets de ville - opérations de renouvellement urbain | Consommation 2008 | 4 000 |  |
 | Total des AE prévues en LFI |  |  | 382 299 349 | 382 299 349 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -20 233 070 |  |

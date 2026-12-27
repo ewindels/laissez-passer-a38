@@ -1289,7 +1289,8 @@ Par ailleurs, les services sont incités à mener des campagnes de contrôles co
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement |  | 39 483 402 | 526 052 424 | 38 658 399 | 604 194 225 | 586 750 000 |
+| 01 – Routes - Développement | Prévision LFI 2019 |  |  |  |  | 586 750 000 |
+| + | Consommation 2019 | 39 483 402 | 526 052 424 | 38 658 399 | 604 194 225 |  |
 | 04 – Routes - Entretien | Prévision LFI 2019 | 213 348 489 | 119 400 000 | 3 200 000 | 335 948 489 | 851 996 489 |
 | + | Consommation 2019 | 358 652 464 | 504 870 381 | 5 743 386 | 869 266 230 |  |
 | 41 – Ferroviaire | Prévision LFI 2019 |  |  | 2 420 235 588 | 2 420 235 588 | 3 004 235 588 |
@@ -1306,7 +1307,8 @@ Par ailleurs, les services sont incités à mener des campagnes de contrôles co
 | + | Consommation 2019 | 14 834 783 | 801 522 | 5 725 254 | 21 361 559 |  |
 | 50 – Transport routier | Prévision LFI 2019 | 1 300 000 | 2 375 722 | 1 966 109 | 5 641 831 | 5 641 831 |
 | + | Consommation 2019 | 2 923 309 | 1 032 082 | 1 856 589 | 5 811 979 |  |
-| 51 – Sécurité ferroviaire |  | 254 884 | 12 282 980 | 27 919 344 | 40 457 208 | 32 000 000 |
+| 51 – Sécurité ferroviaire | Prévision LFI 2019 |  |  |  |  | 32 000 000 |
+| + | Consommation 2019 | 254 884 | 12 282 980 | 27 919 344 | 40 457 208 |  |
 | 52 – Transport aérien | Prévision LFI 2019 | 3 700 000 | 8 600 000 | 42 390 000 | 54 690 000 | 54 690 000 |
 | + | Consommation 2019 | 7 919 678 | 2 847 309 | 39 034 447 | 49 801 434 |  |
 | Total des AE prévues en LFI |  | 488 511 763 | 130 375 722 | 2 746 713 174 | 3 365 600 659 | 5 417 998 659 |
@@ -1326,7 +1328,8 @@ Par ailleurs, les services sont incités à mener des campagnes de contrôles co
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement |  | 54 476 965 | 463 204 186 | 41 953 272 | 559 634 424 | 589 033 865 |
+| 01 – Routes - Développement | Prévision LFI 2019 |  |  |  |  | 589 033 865 |
+| + | Consommation 2019 | 54 476 965 | 463 204 186 | 41 953 272 | 559 634 424 |  |
 | 04 – Routes - Entretien | Prévision LFI 2019 | 189 809 700 | 124 800 000 | 3 200 000 | 317 809 700 | 833 857 700 |
 | + | Consommation 2019 | 316 898 444 | 515 635 171 | 6 117 733 | 838 651 348 |  |
 | 41 – Ferroviaire | Prévision LFI 2019 |  |  | 2 421 195 588 | 2 421 195 588 | 3 034 616 394 |
@@ -1343,7 +1346,8 @@ Par ailleurs, les services sont incités à mener des campagnes de contrôles co
 | + | Consommation 2019 | 13 946 617 | 856 239 | 5 520 193 | 20 323 050 |  |
 | 50 – Transport routier | Prévision LFI 2019 | 1 300 000 | 2 375 722 | 1 966 109 | 5 641 831 | 5 641 831 |
 | + | Consommation 2019 | 2 217 702 | 1 010 036 | 1 903 607 | 5 131 345 |  |
-| 51 – Sécurité ferroviaire |  | 284 960 | 9 643 658 | 22 161 024 | 32 089 641 | 32 000 000 |
+| 51 – Sécurité ferroviaire | Prévision LFI 2019 |  |  |  |  | 32 000 000 |
+| + | Consommation 2019 | 284 960 | 9 643 658 | 22 161 024 | 32 089 641 |  |
 | 52 – Transport aérien | Prévision LFI 2019 | 4 700 000 | 6 100 000 | 24 107 000 | 34 907 000 | 34 907 000 |
 | + | Consommation 2019 | 6 063 131 | 2 281 879 | 18 019 025 | 26 364 035 |  |
 | Total des CP prévus en LFI |  | 465 972 974 | 133 275 722 | 2 594 390 174 | 3 193 638 870 | 5 265 483 242 |
@@ -4624,7 +4628,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2018 | 6 207 344 | 2 242 244 | 200 000 |  | 8 649 588 |
 | 05 – Soutien au programme | Prévision LFI 2018 | 7 400 000 |  |  | 7 400 000 | 7 600 000 |
 | + | Consommation 2018 | 8 586 193 | 291 068 | 96 700 |  | 8 973 961 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 823 |  | 80 000 |  | 80 823 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2018 | 823 |  | 80 000 |  | 80 823 |
 | Total des AE prévues en LFI |  | 52 127 455 | 10 295 000 | 95 695 000 | 158 117 455 | 161 817 455 |
 | Total des AE consommées |  | 53 429 621 | 8 694 915 | 98 295 790 |  | 160 420 326 |
 <!-- /tableau -->
@@ -4646,7 +4650,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2018 | 6 574 756 | 4 271 797 | 196 000 |  | 11 042 553 |
 | 05 – Soutien au programme | Prévision LFI 2018 | 7 400 000 |  |  | 7 400 000 | 7 600 000 |
 | + | Consommation 2018 | 8 534 307 | 311 051 | 119 100 |  | 8 964 458 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 824 |  | 80 000 |  | 80 824 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2018 | 824 |  | 80 000 |  | 80 824 |
 | Total des CP prévus en LFI |  | 52 107 455 | 9 915 000 | 96 095 000 | 158 117 455 | 161 817 455 |
 | Total des CP consommés |  | 54 435 811 | 9 850 092 | 98 504 068 |  | 162 789 971 |
 <!-- /tableau -->
@@ -17729,7 +17733,7 @@ Le taux d’usage final correspondant à la campagne 2019 se trouvera relativeme
 | + | Consommation 2019 |  | 62 613 832 | 62 613 832 |  |
 | 06 – Médiateur de l'énergie | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
 | + | Consommation 2019 |  | 4 850 000 | 4 850 000 |  |
-| 07 – Fermeture de la centrale de Fessenheim |  | 407 000 000 |  | 407 000 000 |  |
+| 07 – Fermeture de la centrale de Fessenheim | Consommation 2019 | 407 000 000 |  | 407 000 000 |  |
 | Total des AE prévues en LFI |  | 14 381 597 | 3 283 122 072 | 3 297 503 669 | 3 297 503 669 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+518 381 880 |  | \+518 381 880 |  |
@@ -17754,7 +17758,7 @@ Le taux d’usage final correspondant à la campagne 2019 se trouvera relativeme
 | + | Consommation 2019 |  | 62 613 832 | 62 613 832 |  |
 | 06 – Médiateur de l'énergie | Prévision LFI 2019 |  | 5 000 000 | 5 000 000 | 5 000 000 |
 | + | Consommation 2019 |  | 4 850 000 | 4 850 000 |  |
-| 07 – Fermeture de la centrale de Fessenheim |  | 91 000 000 |  | 91 000 000 | 91 000 000 |
+| 07 – Fermeture de la centrale de Fessenheim | Prévision LFI 2019 | 91 000 000 |  | 91 000 000 | 91 000 000 |
 | Total des CP prévus en LFI |  | 105 381 597 | 3 213 978 941 | 3 319 360 538 | 3 319 360 538 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -67 674 989 |  | -67 674 989 |  |
@@ -17904,7 +17908,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 62 613 832 | 62 613 832 |  | 62 613 832 | 62 613 832 |
 | 06 – Médiateur de l'énergie | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
 | + | Consommation |  | 4 850 000 | 4 850 000 |  | 4 850 000 | 4 850 000 |
-| 07 – Fermeture de la centrale de Fessenheim |  |  | 407 000 000 | 407 000 000 |  | 91 000 000 | 91 000 000 |
+| 07 – Fermeture de la centrale de Fessenheim | Prévision LFI |  |  |  |  | 91 000 000 | 91 000 000 |
+| + | Consommation |  | 407 000 000 | 407 000 000 |  |  |  |
 | Total des crédits prévus en LFI * |  |  | 3 297 503 669 | 3 297 503 669 |  | 3 319 360 538 | 3 319 360 538 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+518 381 880 | \+518 381 880 |  | -67 674 989 | -67 674 989 |
 | Total des crédits ouverts |  |  | 3 815 885 549 | 3 815 885 549 |  | 3 251 685 549 | 3 251 685 549 |
@@ -18605,7 +18610,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2019 | 565 845 496 | 140 |  |  | 565 845 636 |  |
 | 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2019 | 586 936 518 |  |  |  | 586 936 518 | 587 126 518 |
 | + | Consommation 2019 | 594 170 461 |  |  |  | 594 170 461 |  |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" |  | 505 |  |  |  | 505 |  |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Consommation 2019 | 505 |  |  |  | 505 |  |
 | 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | Prévision LFI 2019 | 179 637 558 |  |  |  | 179 637 558 | 179 637 558 |
 | + | Consommation 2019 | 182 191 551 |  |  |  | 182 191 551 |  |
 | 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI 2019 | 265 326 250 |  |  |  | 265 326 250 | 265 326 250 |
@@ -18614,7 +18619,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2019 | 608 721 661 |  |  |  | 608 721 661 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2019 | 239 861 029 |  |  |  | 239 861 029 | 239 861 029 |
 | + | Consommation 2019 | 235 992 774 |  |  |  | 235 992 774 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 194 531 |  |  |  | 7 194 531 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2019 | 7 194 531 |  |  |  | 7 194 531 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2019 | 6 434 656 |  |  |  | 6 434 656 | 18 884 656 |
 | + | Consommation 2019 | 13 737 034 |  |  |  | 13 737 034 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2019 | 57 523 022 |  |  |  | 57 523 022 | 57 523 022 |
@@ -18660,7 +18665,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2019 | 565 845 496 | 140 |  |  | 565 845 636 |  |
 | 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2019 | 586 936 518 |  |  |  | 586 936 518 | 587 126 518 |
 | + | Consommation 2019 | 594 170 461 |  |  |  | 594 170 461 |  |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" |  | 505 |  |  |  | 505 |  |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Consommation 2019 | 505 |  |  |  | 505 |  |
 | 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | Prévision LFI 2019 | 179 637 558 |  |  |  | 179 637 558 | 179 637 558 |
 | + | Consommation 2019 | 182 191 551 |  |  |  | 182 191 551 |  |
 | 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI 2019 | 265 326 250 |  |  |  | 265 326 250 | 265 326 250 |
@@ -18669,7 +18674,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2019 | 608 721 661 |  |  |  | 608 721 661 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2019 | 239 861 029 |  |  |  | 239 861 029 | 239 861 029 |
 | + | Consommation 2019 | 235 992 774 |  |  |  | 235 992 774 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 194 531 |  |  |  | 7 194 531 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2019 | 7 194 531 |  |  |  | 7 194 531 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2019 | 6 434 656 |  |  |  | 6 434 656 | 18 884 656 |
 | + | Consommation 2019 | 13 737 034 |  |  |  | 13 737 034 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2019 | 57 523 022 |  |  |  | 57 523 022 | 57 523 022 |
@@ -18727,7 +18732,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2018 | 599 431 001 |  |  |  |  |  | 599 431 001 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2018 | 238 807 498 |  |  |  |  | 238 807 498 | 238 807 498 |
 | + | Consommation 2018 | 236 544 855 |  |  |  |  |  | 236 544 855 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 944 759 |  |  |  |  |  | 7 944 759 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2018 | 7 944 759 |  |  |  |  |  | 7 944 759 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2018 | 6 465 327 |  |  |  |  | 6 465 327 | 20 285 327 |
 | + | Consommation 2018 | 17 229 557 | 50 |  |  |  |  | 17 229 607 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2018 | 56 343 497 |  |  |  |  | 56 343 497 | 56 343 497 |
@@ -18780,7 +18785,7 @@ Il convient de noter que le résultat définitif ne sera connu qu’après conso
 | + | Consommation 2018 | 599 431 001 |  |  |  |  |  | 599 431 001 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2018 | 238 807 498 |  |  |  |  | 238 807 498 | 238 807 498 |
 | + | Consommation 2018 | 236 544 855 |  |  |  |  |  | 236 544 855 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 944 759 |  |  |  |  |  | 7 944 759 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2018 | 7 944 759 |  |  |  |  |  | 7 944 759 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2018 | 6 465 327 |  |  |  |  | 6 465 327 | 20 285 327 |
 | + | Consommation 2018 | 17 229 557 | 50 |  |  |  |  | 17 229 607 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2018 | 56 343 497 |  |  |  |  | 56 343 497 | 56 343 497 |
@@ -19063,7 +19068,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 565 845 496 | 140 | 565 845 636 | 565 845 496 | 140 | 565 845 636 |
 | 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI | 586 936 518 |  | 587 126 518 | 586 936 518 |  | 587 126 518 |
 | + | Consommation | 594 170 461 |  | 594 170 461 | 594 170 461 |  | 594 170 461 |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" |  | 505 |  | 505 | 505 |  | 505 |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Consommation | 505 |  | 505 | 505 |  | 505 |
 | 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | Prévision LFI | 179 637 558 |  | 179 637 558 | 179 637 558 |  | 179 637 558 |
 | + | Consommation | 182 191 551 |  | 182 191 551 | 182 191 551 |  | 182 191 551 |
 | 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI | 265 326 250 |  | 265 326 250 | 265 326 250 |  | 265 326 250 |
@@ -19072,7 +19077,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 608 721 661 |  | 608 721 661 | 608 721 661 |  | 608 721 661 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 239 861 029 |  | 239 861 029 | 239 861 029 |  | 239 861 029 |
 | + | Consommation | 235 992 774 |  | 235 992 774 | 235 992 774 |  | 235 992 774 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 194 531 |  | 7 194 531 | 7 194 531 |  | 7 194 531 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation | 7 194 531 |  | 7 194 531 | 7 194 531 |  | 7 194 531 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI | 6 434 656 |  | 18 884 656 | 6 434 656 |  | 18 884 656 |
 | + | Consommation | 13 737 034 |  | 13 737 034 | 13 737 034 |  | 13 737 034 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 57 523 022 |  | 57 523 022 | 57 523 022 |  | 57 523 022 |

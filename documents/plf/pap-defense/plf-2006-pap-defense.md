@@ -250,12 +250,10 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5.784.102 |  |  | 5.784.102 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 26.043.465 |  | 4.585.500 | 47.560.216 | 105.600 |
-| 03 | Recherche et exploitation du renseignement intéressant la sécurité |  |  |  |  |  |  |
-|  | de la France | 374.663.206 | 52.290.536 | 115.478.144 |  | 542.431.886 | 30.000 |
+| 03 | Recherche et exploitation du renseignement intéressant la sécurité de la France | 374.663.206 | 52.290.536 | 115.478.144 |  | 542.431.886 | 30.000 |
 | 03-31 Renseignement extérieur |  | 296.670.345 | 42.546.698 | 111.079.144 |  | 450.296.187 | 30.000 |
 | 03-32 Renseignement de sécurité de défense |  | 77.992.861 | 9.743.838 | 4.399.000 |  | 92.135.699 |  |
-| 04 | Maintien des capacités technologiques |  |  |  |  |  |  |
-|  | et industrielles | 74.904.362 | 991.253.003 |  |  | 1.066.157.365 |  |
+| 04 | Maintien des capacités technologiques et industrielles | 74.904.362 | 991.253.003 |  |  | 1.066.157.365 |  |
 | 04-41 Etudes amont espace |  |  | 93.086.000 |  |  | 93.086.000 |  |
 | 04-42 Etudes amont nucléaire |  |  | 46.538.000 |  |  | 46.538.000 |  |
 | 04-43 Etudes amont autres |  |  | 598.708.000 |  |  | 598.708.000 |  |
@@ -274,12 +272,10 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4.570.379 |  |  | 4.570.379 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 19.301.886 |  | 4.582.500 | 40.815.637 | 105.600 |
-| 03 | Recherche et exploitation du renseignement intéressant la sécurité |  |  |  |  |  |  |
-|  | de la France | 374.663.206 | 41.318.009 | 122.965.000 |  | 538.946.215 | 30.000 |
+| 03 | Recherche et exploitation du renseignement intéressant la sécurité de la France | 374.663.206 | 41.318.009 | 122.965.000 |  | 538.946.215 | 30.000 |
 | 03-31 Renseignement extérieur |  | 296.670.345 | 33.618.796 | 118.751.000 |  | 449.040.141 | 30.000 |
 | 03-32 Renseignement de sécurité de défense |  | 77.992.861 | 7.699.213 | 4.214.000 |  | 89.906.074 |  |
-| 04 | Maintien des capacités technologiques |  |  |  |  |  |  |
-|  | et industrielles | 74.904.362 | 854.129.003 |  |  | 929.033.365 |  |
+| 04 | Maintien des capacités technologiques et industrielles | 74.904.362 | 854.129.003 |  |  | 929.033.365 |  |
 | 04-41 Etudes amont espace |  |  | 61.437.000 |  |  | 61.437.000 |  |
 | 04-42 Etudes amont nucléaire |  |  | 40.957.000 |  |  | 40.957.000 |  |
 | 04-43 Etudes amont autres |  |  | 498.842.000 |  |  | 498.842.000 |  |
@@ -1949,8 +1945,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Planification des moyens et conduite |  |  |  |  |  |  |
-|  | des opérations | 628.476.114 | 66.739.868 | 55.694.000 | 114.641.595 | 865.551.577 |  |
+| 01 | Planification des moyens et conduite des opérations | 628.476.114 | 66.739.868 | 55.694.000 | 114.641.595 | 865.551.577 |  |
 | 01-10 Définition du cadre d’emploi |  | 65.438.450 | 15.198.222 |  |  | 80.636.672 |  |
 | 01-11 Renseignement d’intérêt militaire |  | 104.193.578 | 6.557.676 | 18.521.000 |  | 129.272.254 |  |
 | 01-12 Posture de dissuasion nucléaire |  | 6.184.963 |  | 9.062.000 |  | 15.246.963 |  |
@@ -2090,14 +2085,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Planification des moyens et conduite |  |  |  |  |  |  |
-|  | des opérations | 375.851.943 | 17.123.010 | 37.648.111 |  | 430.623.064 |  |
+| 01 | Planification des moyens et conduite des opérations | 375.851.943 | 17.123.010 | 37.648.111 |  | 430.623.064 |  |
 | 02 | Préparation des forces terrestres | 7.839.008.824 | 1.702.984.129 | 121.286.605 | 448.100 | 9.663.727.658 |  |
 | 03 | Préparation des forces navales | 2.878.693.533 | 1.898.681.245 | 178.939.254 | 2.483.000 | 4.958.797.032 |  |
 | 04 | Préparation des forces aériennes | 3.383.819.636 | 1.527.983.749 | 88.990.244 |  | 5.000.793.629 |  |
 | 05 | Logistique interarmées | 1.229.575.192 | 339.815.333 | 51.333.611 |  | 1.620.724.136 |  |
-| 06 | Surcoûts liés aux opérations |  |  |  |  |  |  |
-|  | extérieures | 100.000.000 |  |  |  | 100.000.000 |  |
+| 06 | Surcoûts liés aux opérations extérieures | 100.000.000 |  |  |  | 100.000.000 |  |
 | 07 | Surcoûts liés aux opérations intérieures |  |  |  |  |  |  |
 | Totaux |  | 15.806.949.128 | 5.486.587.466 | 478.197.825 | 2.931.100 | 21.774.665.519 |  |
 <!-- /tableau -->
@@ -2109,14 +2102,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Planification des moyens et conduite |  |  |  |  |  |  |
-|  | des opérations | 375.851.943 | 19.263.010 | 36.148.111 |  | 431.263.064 |  |
+| 01 | Planification des moyens et conduite des opérations | 375.851.943 | 19.263.010 | 36.148.111 |  | 431.263.064 |  |
 | 02 | Préparation des forces terrestres | 7.839.008.824 | 1.543.055.129 | 200.502.605 | 448.100 | 9.583.014.658 |  |
 | 03 | Préparation des forces navales | 2.878.693.533 | 1.444.262.245 | 174.816.254 | 2.482.000 | 4.500.254.032 |  |
 | 04 | Préparation des forces aériennes | 3.383.819.636 | 1.504.204.749 | 80.075.244 |  | 4.968.099.629 |  |
 | 05 | Logistique interarmées | 1.229.575.192 | 302.155.333 | 52.773.611 |  | 1.584.504.136 |  |
-| 06 | Surcoûts liés aux opérations |  |  |  |  |  |  |
-|  | extérieures | 100.000.000 |  |  |  | 100.000.000 |  |
+| 06 | Surcoûts liés aux opérations extérieures | 100.000.000 |  |  |  | 100.000.000 |  |
 | 07 | Surcoûts liés aux opérations intérieures |  |  |  |  |  |  |
 | Totaux |  | 15.806.949.128 | 4.812.940.466 | 544.315.825 | 2.930.100 | 21.167.135.519 |  |
 <!-- /tableau -->
@@ -6345,8 +6336,7 @@ Autorisations d’engagement
 | 04 | Politique immobilière | 287.591.226 | 581.384.972 | 1.158.718.976 | 21.407.000 | 2.049.102.174 | 41.365.000 |
 | › 04-01 Logement familial |  | 3.918.632 | 18.776.086 | 87.058.000 |  | 109.752.718 |  |
 | › 04-02 Infrastructure |  | 283.672.594 | 562.608.886 | 1.071.660.976 | 21.407.000 | 1.939.349.456 | 41.365.000 |
-| 05 | Systèmes d’information, |  |  |  |  |  |  |
-|  | d’administration et de gestion | 0 |  | 92.911.680 |  | 92.911.680 | 0 |
+| 05 | Systèmes d’information, d’administration et de gestion | 0 |  | 92.911.680 |  | 92.911.680 | 0 |
 | 06 | Action sociale | 77.641.494 | 23.607.801 |  | 64.124.891 | 165.374.186 | 601.800 |
 | Totaux |  | 894.984.951 | 799.037.295 | 1.254.825.656 | 95.464.191 | 3.044.312.093 | 63.716.800 |
 <!-- /tableau -->
@@ -6366,8 +6356,7 @@ Crédits de paiement
 | 04 | Politique immobilière | 287.591.226 | 544.727.557 | 1.066.097.976 | 13.754.000 | 1.912.170.759 | 41.365.000 |
 | › 04-01 Logement familial |  | 3.918.632 | 14.286.764 | 84.605.000 |  | 102.810.396 |  |
 | › 04-02 Infrastructure |  | 283.672.594 | 530.440.793 | 981.492.976 | 13.754.000 | 1.809.360.363 | 41.365.000 |
-| 05 | Systèmes d’information, |  |  |  |  |  |  |
-|  | d’administration et de gestion | 0 |  | 106.273.800 |  | 106.273.800 | 0 |
+| 05 | Systèmes d’information, d’administration et de gestion | 0 |  | 106.273.800 |  | 106.273.800 | 0 |
 | 06 | Action sociale | 77.641.494 | 22.253.706 |  | 64.124.891 | 164.020.091 | 601.800 |
 | Totaux |  | 894.984.951 | 749.637.295 | 1.175.566.776 | 87.844.541 | 2.908.033.563 | 63.716.800 |
 <!-- /tableau -->
@@ -8575,8 +8564,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Équipement de la composante |  |  |  |  |  |
-|  | interarmées | 0 | 392.007.606 | 1.866.404.629 | 2.258.412.235 | 1.000.000 |
+| 01 | Équipement de la composante interarmées | 0 | 392.007.606 | 1.866.404.629 | 2.258.412.235 | 1.000.000 |
 | 01-11 Dissuasion - ASMP/A |  |  | 627.000 | 290.228.000 | 290.855.000 |  |
 | 01-12 Dissuasion - M 51 |  |  |  | 901.373.000 | 901.373.000 |  |
 | 01-13 Dissuasion |  |  | 182.712.000 | 69.026.000 | 251.738.000 |  |
@@ -8655,8 +8643,7 @@ Autorisations d’engagement
 | › 04-83 Renseignement des forces aériennes |  |  |  | 27.354.000 | 27.354.000 | 1.200.000 |
 | › 04-84 Autres opérations d’armement des forces aériennes |  |  |  | 244.047.000 | 244.047.000 | 1.500.000 |
 | › 04-85 Soutien des forces aériennes |  | 58.831.243 | 1.590.314 |  | 60.421.557 |  |
-| 05 | Préparation et conduite des |  |  |  |  |  |
-|  | opérations d’armement | 886.457.721 | 154.672.273 | 1.042.087.000 | 2.083.216.994 | 68.159.994 |
+| 05 | Préparation et conduite des opérations d’armement | 886.457.721 | 154.672.273 | 1.042.087.000 | 2.083.216.994 | 68.159.994 |
 | 05-86 Conduite des opérations d’armement |  | 0 |  | 36.143.000 | 36.143.000 | 1.750.000 |
 | 05-87 Investissements techniques et essais |  | 0 | 8.000.000 | 122.102.000 | 130.102.000 | 4.976.400 |
 | 05-89 Soutien direction générale de l’armement |  | 885.063.059 | 146.672.273 |  | 1.031.735.332 | 61.433.594 |

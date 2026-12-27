@@ -2124,23 +2124,17 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.889.085.785 | 1.870.815 | 4.911.078 | 9.895.867.678 |  |
-| 02 | Enseignement général et |  |  |  |  |  |
-|  | technologique en lycée | 5.969.218.223 | 1.192.389 | 1.457.113 | 5.971.867.725 |  |
-| 03 | Enseignement professionnel sous |  |  |  |  |  |
-|  | statut scolaire | 3.714.795.622 | 1.944.425 | 1.269.814 | 3.718.009.861 | 320.000 |
+| 02 | Enseignement général et technologique en lycée | 5.969.218.223 | 1.192.389 | 1.457.113 | 5.971.867.725 |  |
+| 03 | Enseignement professionnel sous statut scolaire | 3.714.795.622 | 1.944.425 | 1.269.814 | 3.718.009.861 | 320.000 |
 | 04 | Apprentissage | 25.266.283 |  | 2.398.176 | 27.664.459 |  |
-| 05 | Enseignement post-baccalauréat en |  |  |  |  |  |
-|  | lycée | 1.797.745.881 |  | 151.783 | 1.797.897.664 |  |
+| 05 | Enseignement post-baccalauréat en lycée | 1.797.745.881 |  | 151.783 | 1.797.897.664 |  |
 | 06 | Besoins éducatifs particuliers | 1.025.758.463 |  | 7.580.808 | 1.033.339.271 |  |
 | 07 | Aide à l’insertion professionnelle | 42.605.039 | 5.322.329 | 1.372.041 | 49.299.409 | 23.000.000 |
 | 08 | Information et orientation | 252.077.103 | 1.923.829 |  | 254.000.932 |  |
-| 09 | Formation continue des adultes et |  |  |  |  |  |
-|  | validation des acquis de l’expérience | 184.182.260 | 3.867.394 | 900.000 | 188.949.654 | 7.000.000 |
-| 10 | Formation des personnels enseignants |  |  |  |  |  |
-|  | et d’orientation | 642.160.022 | 29.672.104 |  | 671.832.126 |  |
+| 09 | Formation continue des adultes et validation des acquis de l’expérience | 184.182.260 | 3.867.394 | 900.000 | 188.949.654 | 7.000.000 |
+| 10 | Formation des personnels enseignants et d’orientation | 642.160.022 | 29.672.104 |  | 671.832.126 |  |
 | 11 | Remplacement | 1.027.996.660 |  |  | 1.027.996.660 |  |
-| 12 | Pilotage, administration et |  |  |  |  |  |
-|  | encadrement pédagogique | 2.800.127.422 | 6.092.475 | 373.527 | 2.806.593.424 |  |
+| 12 | Pilotage, administration et encadrement pédagogique | 2.800.127.422 | 6.092.475 | 373.527 | 2.806.593.424 |  |
 | 13 | Personnels en situations diverses | 208.445.405 |  |  | 208.445.405 |  |
 | 14 | Subventions globalisées aux EPLE |  |  | 138.612.078 | 138.612.078 |  |
 | Totaux |  | 27.579.464.168 | 51.885.760 | 159.026.418 | 27.790.376.346 | 30.320.000 |
@@ -2188,23 +2182,17 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
-| 02 | Enseignement général et |  |  |  |  |  |
-|  | technologique en lycée | 5.506.699.362 | 1.192.389 | 1.457.113 | 5.509.348.864 |  |
-| 03 | Enseignement professionnel sous |  |  |  |  |  |
-|  | statut scolaire | 3.547.407.929 | 1.944.425 | 1.269.814 | 3.550.622.168 |  |
+| 02 | Enseignement général et technologique en lycée | 5.506.699.362 | 1.192.389 | 1.457.113 | 5.509.348.864 |  |
+| 03 | Enseignement professionnel sous statut scolaire | 3.547.407.929 | 1.944.425 | 1.269.814 | 3.550.622.168 |  |
 | 04 | Apprentissage | 2.732.197 | 2.398.176 |  | 5.130.373 |  |
-| 05 | Enseignement post-baccalauréat en |  |  |  |  |  |
-|  | lycée | 1.455.623.726 |  | 151.783 | 1.455.775.509 |  |
+| 05 | Enseignement post-baccalauréat en lycée | 1.455.623.726 |  | 151.783 | 1.455.775.509 |  |
 | 06 | Besoins éducatifs particuliers | 1.038.501.632 |  | 7.586.609 | 1.046.088.241 |  |
 | 07 | Aide à l’insertion professionnelle | 29.282.518 | 5.322.329 | 1.372.041 | 35.976.888 |  |
 | 08 | Information et orientation | 264.346.957 | 1.923.829 |  | 266.270.786 |  |
-| 09 | Formation continue des adultes et |  |  |  |  |  |
-|  | validation des acquis de l’expérience | 65.044.574 | 3.867.394 | 900.000 | 69.811.968 |  |
-| 10 | Formation des personnels enseignants |  |  |  |  |  |
-|  | et d’orientation | 647.458.414 | 34.672.104 |  | 682.130.518 |  |
+| 09 | Formation continue des adultes et validation des acquis de l’expérience | 65.044.574 | 3.867.394 | 900.000 | 69.811.968 |  |
+| 10 | Formation des personnels enseignants et d’orientation | 647.458.414 | 34.672.104 |  | 682.130.518 |  |
 | 11 | Remplacement | 905.230.368 |  |  | 905.230.368 |  |
-| 12 | Pilotage, administration et |  |  |  |  |  |
-|  | encadrement pédagogique | 1.634.816.466 | 6.092.475 | 365.059 | 1.641.274.000 |  |
+| 12 | Pilotage, administration et encadrement pédagogique | 1.634.816.466 | 6.092.475 | 365.059 | 1.641.274.000 |  |
 | 13 | Personnels en situations diverses | 162.064.710 |  |  | 162.064.710 |  |
 | 14 | Subventions globalisées aux EPLE |  |  | 148.939.666 | 148.939.666 |  |
 | Totaux |  | 24.594.127.714 | 59.283.936 | 166.953.163 | 24.820.364.813 |  |
@@ -2218,23 +2206,17 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 9.334.918.861 | 1.870.815 | 4.911.078 | 9.341.700.754 |  |
-| 02 | Enseignement général et |  |  |  |  |  |
-|  | technologique en lycée | 5.506.699.362 | 1.192.389 | 1.457.113 | 5.509.348.864 |  |
-| 03 | Enseignement professionnel sous |  |  |  |  |  |
-|  | statut scolaire | 3.547.407.929 | 1.944.425 | 1.269.814 | 3.550.622.168 |  |
+| 02 | Enseignement général et technologique en lycée | 5.506.699.362 | 1.192.389 | 1.457.113 | 5.509.348.864 |  |
+| 03 | Enseignement professionnel sous statut scolaire | 3.547.407.929 | 1.944.425 | 1.269.814 | 3.550.622.168 |  |
 | 04 | Apprentissage | 2.732.197 | 2.398.176 |  | 5.130.373 |  |
-| 05 | Enseignement post-baccalauréat en |  |  |  |  |  |
-|  | lycée | 1.455.623.726 |  | 151.783 | 1.455.775.509 |  |
+| 05 | Enseignement post-baccalauréat en lycée | 1.455.623.726 |  | 151.783 | 1.455.775.509 |  |
 | 06 | Besoins éducatifs particuliers | 1.038.501.632 |  | 7.586.609 | 1.046.088.241 |  |
 | 07 | Aide à l’insertion professionnelle | 29.282.518 | 5.322.329 | 1.372.041 | 35.976.888 |  |
 | 08 | Information et orientation | 264.346.957 | 1.923.829 |  | 266.270.786 |  |
-| 09 | Formation continue des adultes et |  |  |  |  |  |
-|  | validation des acquis de l’expérience | 65.044.574 | 3.867.394 | 900.000 | 69.811.968 |  |
-| 10 | Formation des personnels enseignants |  |  |  |  |  |
-|  | et d’orientation | 647.458.414 | 34.672.104 |  | 682.130.518 |  |
+| 09 | Formation continue des adultes et validation des acquis de l’expérience | 65.044.574 | 3.867.394 | 900.000 | 69.811.968 |  |
+| 10 | Formation des personnels enseignants et d’orientation | 647.458.414 | 34.672.104 |  | 682.130.518 |  |
 | 11 | Remplacement | 905.230.368 |  |  | 905.230.368 |  |
-| 12 | Pilotage, administration et |  |  |  |  |  |
-|  | encadrement pédagogique | 1.634.816.466 | 6.092.475 | 365.059 | 1.641.274.000 |  |
+| 12 | Pilotage, administration et encadrement pédagogique | 1.634.816.466 | 6.092.475 | 365.059 | 1.641.274.000 |  |
 | 13 | Personnels en situations diverses | 162.064.710 |  |  | 162.064.710 |  |
 | 14 | Subventions globalisées aux EPLE |  |  | 148.939.666 | 148.939.666 |  |
 | Totaux |  | 24.594.127.714 | 59.283.936 | 166.953.163 | 24.820.364.813 |  |
@@ -5597,11 +5579,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Vie scolaire et éducation à la |  |  |  |  |  |
-|  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
+| 01 | Vie scolaire et éducation à la responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
 | 02 | Santé scolaire | 327.369.625 | 3.806.422 | 1.173.146 | 332.349.193 |  |
-| 03 | Accompagnement des élèves |  |  |  |  |  |
-|  | handicapés | 128.773.579 | 23.251.136 | 32.009.905 | 184.034.620 |  |
+| 03 | Accompagnement des élèves handicapés | 128.773.579 | 23.251.136 | 32.009.905 | 184.034.620 |  |
 | 04 | Action sociale | 70.901.992 | 1.525.000 | 541.708.091 | 614.135.083 |  |
 | 05 | Accueil et service aux élèves | 2.785.925.062 |  | 5.988.682 | 2.791.913.744 |  |
 | Totaux |  | 4.230.650.840 | 50.409.604 | 1.624.762.415 | 5.905.822.859 |  |
@@ -5614,11 +5594,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Vie scolaire et éducation à la |  |  |  |  |  |
-|  | responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
+| 01 | Vie scolaire et éducation à la responsabilité | 917.680.582 | 21.827.046 | 1.043.882.591 | 1.983.390.219 |  |
 | 02 | Santé scolaire | 327.369.625 | 3.806.422 | 1.173.146 | 332.349.193 |  |
-| 03 | Accompagnement des élèves |  |  |  |  |  |
-|  | handicapés | 128.773.579 | 23.251.136 | 32.009.905 | 184.034.620 |  |
+| 03 | Accompagnement des élèves handicapés | 128.773.579 | 23.251.136 | 32.009.905 | 184.034.620 |  |
 | 04 | Action sociale | 70.901.992 | 1.525.000 | 541.708.091 | 614.135.083 |  |
 | 05 | Accueil et service aux élèves | 2.785.925.062 |  | 5.988.682 | 2.791.913.744 |  |
 | Totaux |  | 4.230.650.840 | 50.409.604 | 1.624.762.415 | 5.905.822.859 |  |
@@ -7164,17 +7142,13 @@ Autorisations d’engagement
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
 | 03 | Enseignement en collège | 1.771.726.305 |  |  | 1.771.726.305 |  |
-| 04 | Enseignement général et |  |  |  |  |  |
-|  | technologique en lycée | 1.094.189.214 |  |  | 1.094.189.214 |  |
-| 05 | Enseignement professionnel sous |  |  |  |  |  |
-|  | statut scolaire | 728.521.771 |  |  | 728.521.771 |  |
-| 06 | Enseignement post-baccalauréat en |  |  |  |  |  |
-|  | lycée | 247.448.484 |  |  | 247.448.484 |  |
+| 04 | Enseignement général et technologique en lycée | 1.094.189.214 |  |  | 1.094.189.214 |  |
+| 05 | Enseignement professionnel sous statut scolaire | 728.521.771 |  |  | 728.521.771 |  |
+| 06 | Enseignement post-baccalauréat en lycée | 247.448.484 |  |  | 247.448.484 |  |
 | 07 | Dispositifs spécifiques de scolarisation | 142.859.593 |  |  | 142.859.593 |  |
 | 08 | Actions sociales en faveur des élèves |  |  | 68.052.200 | 68.052.200 |  |
 | 09 | Fonctionnement des établissements |  |  | 848.362.179 | 848.362.179 |  |
-| 10 | Formation initiale et continue des |  |  |  |  |  |
-|  | enseignants | 109.957.459 |  | 50.945.186 | 160.902.645 |  |
+| 10 | Formation initiale et continue des enseignants | 109.957.459 |  | 50.945.186 | 160.902.645 |  |
 | 11 | Remplacement | 149.374.349 |  |  | 149.374.349 |  |
 | 12 | Soutien | 266.531.809 | 2.170.331 |  | 268.702.140 |  |
 | Totaux |  | 6.076.165.810 | 2.170.331 | 967.359.565 | 7.045.695.706 |  |
@@ -7190,17 +7164,13 @@ Crédits de paiement
 | 01 | Enseignement pré-élémentaire | 562.365.331 |  |  | 562.365.331 |  |
 | 02 | Enseignement élémentaire | 1.003.191.495 |  |  | 1.003.191.495 |  |
 | 03 | Enseignement en collège | 1.771.726.305 |  |  | 1.771.726.305 |  |
-| 04 | Enseignement général et |  |  |  |  |  |
-|  | technologique en lycée | 1.094.189.214 |  |  | 1.094.189.214 |  |
-| 05 | Enseignement professionnel sous |  |  |  |  |  |
-|  | statut scolaire | 728.521.771 |  |  | 728.521.771 |  |
-| 06 | Enseignement post-baccalauréat en |  |  |  |  |  |
-|  | lycée | 247.448.484 |  |  | 247.448.484 |  |
+| 04 | Enseignement général et technologique en lycée | 1.094.189.214 |  |  | 1.094.189.214 |  |
+| 05 | Enseignement professionnel sous statut scolaire | 728.521.771 |  |  | 728.521.771 |  |
+| 06 | Enseignement post-baccalauréat en lycée | 247.448.484 |  |  | 247.448.484 |  |
 | 07 | Dispositifs spécifiques de scolarisation | 142.859.593 |  |  | 142.859.593 |  |
 | 08 | Actions sociales en faveur des élèves |  |  | 68.052.200 | 68.052.200 |  |
 | 09 | Fonctionnement des établissements |  |  | 848.362.179 | 848.362.179 |  |
-| 10 | Formation initiale et continue des |  |  |  |  |  |
-|  | enseignants | 109.957.459 |  | 50.945.186 | 160.902.645 |  |
+| 10 | Formation initiale et continue des enseignants | 109.957.459 |  | 50.945.186 | 160.902.645 |  |
 | 11 | Remplacement | 149.374.349 |  |  | 149.374.349 |  |
 | 12 | Soutien | 266.531.809 | 2.170.331 |  | 268.702.140 |  |
 | Totaux |  | 6.076.165.810 | 2.170.331 | 967.359.565 | 7.045.695.706 |  |
@@ -9410,17 +9380,14 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
-|  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
+| 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
 | 02 | Évaluation et contrôle | 47.189.244 | 4.463.413 |  |  | 51.652.657 | 260.000 |
 | 03 | Communication | 9.222.462 | 9.333.382 |  |  | 18.555.844 |  |
 | 04 | Expertise juridique | 7.139.326 | 8.155.327 |  |  | 15.294.653 |  |
 | 05 | Action internationale | 5.456.741 | 9.262.286 |  | 2.345.221 | 17.064.248 |  |
 | 06 | Politique des ressources humaines | 443.208.967 | 122.186.552 | 2.000.000 |  | 567.395.519 | 16.000 |
-| 07 | Établissements d’appui de la politique |  |  |  |  |  |  |
-|  | éducative |  | 158.558.155 |  |  | 158.558.155 |  |
-| 08 | Logistique, système d’information, |  |  |  |  |  |  |
-|  | immobilier | 330.901.857 | 222.193.949 | 52.813.300 | 20.594.000 | 626.503.106 | 342.910 |
+| 07 | Établissements d’appui de la politique éducative |  | 158.558.155 |  |  | 158.558.155 |  |
+| 08 | Logistique, système d’information, immobilier | 330.901.857 | 222.193.949 | 52.813.300 | 20.594.000 | 626.503.106 | 342.910 |
 | 09 | Certification | 105.415.956 | 36.923.477 |  |  | 142.339.433 |  |
 | 10 | Transports scolaires |  |  |  | 10.446.373 | 10.446.373 |  |
 | Totaux |  | 1.277.771.444 | 571.076.541 | 54.813.300 | 68.329.906 | 1.971.991.191 | 618.910 |
@@ -9433,17 +9400,14 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et mise en oeuvre des |  |  |  |  |  |  |
-|  | politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
+| 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 329.236.891 |  |  | 34.944.312 | 364.181.203 |  |
 | 02 | Évaluation et contrôle | 47.189.244 | 4.463.413 |  |  | 51.652.657 | 260.000 |
 | 03 | Communication | 9.222.462 | 9.333.382 |  |  | 18.555.844 |  |
 | 04 | Expertise juridique | 7.139.326 | 8.155.327 |  |  | 15.294.653 |  |
 | 05 | Action internationale | 5.456.741 | 9.262.286 |  | 2.345.221 | 17.064.248 |  |
 | 06 | Politique des ressources humaines | 443.208.967 | 122.543.552 | 1.700.000 |  | 567.452.519 | 16.000 |
-| 07 | Établissements d’appui de la politique |  |  |  |  |  |  |
-|  | éducative |  | 158.516.155 |  |  | 158.516.155 |  |
-| 08 | Logistique, système d’information, |  |  |  |  |  |  |
-|  | immobilier | 330.901.857 | 222.193.949 | 42.895.650 | 26.447.000 | 622.438.456 | 342.910 |
+| 07 | Établissements d’appui de la politique éducative |  | 158.516.155 |  |  | 158.516.155 |  |
+| 08 | Logistique, système d’information, immobilier | 330.901.857 | 222.193.949 | 42.895.650 | 26.447.000 | 622.438.456 | 342.910 |
 | 09 | Certification | 105.415.956 | 36.923.477 |  |  | 142.339.433 |  |
 | 10 | Transports scolaires |  |  |  | 10.446.373 | 10.446.373 |  |
 | Totaux |  | 1.277.771.444 | 571.391.541 | 44.595.650 | 74.182.906 | 1.967.941.541 | 618.910 |
@@ -12081,16 +12045,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
-|  | dans les établissements publics | 659.204.136 | 5.921.283 | 170.000 | 21.965.954 | 687.261.373 |  |
-| › 02 | Mise en oeuvre des enseignements |  |  |  |  |  |  |
-|  | dans les établissements privés | 208.741.139 |  |  | 274.513.923 | 483.255.062 |  |
-| › 03 | Aide sociale aux élèves (enseignement |  |  |  |  |  |  |
-|  | public et privé) | 0 |  |  | 77.590.224 | 77.590.224 |  |
-| › 04 | Évolution des compétences et |  |  |  |  |  |  |
-|  | dynamique territoriale | 0 |  |  | 6.665.671 | 6.665.671 | 2.800.000 |
-| › 05 | Moyens communs à l’enseignement |  |  |  |  |  |  |
-|  | technique agricole, public et privé | 0 | 4.432.144 |  |  | 4.432.144 |  |
+| 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 659.204.136 | 5.921.283 | 170.000 | 21.965.954 | 687.261.373 |  |
+| › 02 | Mise en oeuvre des enseignements dans les établissements privés | 208.741.139 |  |  | 274.513.923 | 483.255.062 |  |
+| › 03 | Aide sociale aux élèves (enseignement public et privé) | 0 |  |  | 77.590.224 | 77.590.224 |  |
+| › 04 | Évolution des compétences et dynamique territoriale | 0 |  |  | 6.665.671 | 6.665.671 | 2.800.000 |
+| › 05 | Moyens communs à l’enseignement technique agricole, public et privé | 0 | 4.432.144 |  |  | 4.432.144 |  |
 | Totaux |  | 867.945.275 | 10.353.427 | 170.000 | 380.735.772 | 1.259.204.474 | 2.800.000 |
 <!-- /tableau -->
 
@@ -12101,16 +12060,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre de l’enseignement |  |  |  |  |  |  |
-|  | dans les établissements publics | 659.204.136 | 5.921.283 | 436.500 | 21.965.954 | 687.527.873 |  |
-| › 02 | Mise en oeuvre des enseignements |  |  |  |  |  |  |
-|  | dans les établissements privés | 208.741.139 |  |  | 274.513.923 | 483.255.062 |  |
-| › 03 | Aide sociale aux élèves (enseignement |  |  |  |  |  |  |
-|  | public et privé) | 0 |  |  | 77.590.224 | 77.590.224 |  |
-| › 04 | Évolution des compétences et |  |  |  |  |  |  |
-|  | dynamique territoriale | 0 |  |  | 6.665.671 | 6.665.671 | 2.800.000 |
-| › 05 | Moyens communs à l’enseignement |  |  |  |  |  |  |
-|  | technique agricole, public et privé | 0 | 4.432.144 |  |  | 4.432.144 |  |
+| 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 659.204.136 | 5.921.283 | 436.500 | 21.965.954 | 687.527.873 |  |
+| › 02 | Mise en oeuvre des enseignements dans les établissements privés | 208.741.139 |  |  | 274.513.923 | 483.255.062 |  |
+| › 03 | Aide sociale aux élèves (enseignement public et privé) | 0 |  |  | 77.590.224 | 77.590.224 |  |
+| › 04 | Évolution des compétences et dynamique territoriale | 0 |  |  | 6.665.671 | 6.665.671 | 2.800.000 |
+| › 05 | Moyens communs à l’enseignement technique agricole, public et privé | 0 | 4.432.144 |  |  | 4.432.144 |  |
 | Totaux |  | 867.945.275 | 10.353.427 | 436.500 | 380.735.772 | 1.259.470.974 | 2.800.000 |
 <!-- /tableau -->
 

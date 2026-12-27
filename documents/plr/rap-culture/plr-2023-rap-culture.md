@@ -12938,8 +12938,8 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 | + | Consommation 2023 | 151 539 666 | -5 997 987 | 101 887 477 | 40 106 711 | 287 535 867 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2023 | 4 000 000 |  | 383 074 454 |  | 387 074 454 | 387 074 454 |
 | + | Consommation 2023 | 9 261 736 | 49 755 | 415 288 906 |  | 424 600 397 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 438 745 |  | 4 002 832 |  | 4 441 577 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2023 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2023 | 438 745 |  | 4 002 832 |  | 4 441 577 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2023 | 107 874 950 | 4 099 330 | 4 717 426 |  | 116 691 706 | 117 621 706 |
 | + | Consommation 2023 | 68 526 868 | 376 856 | 36 844 207 | 5 448 358 | 111 196 289 |  |
 | Total des AE prévues en LFI 258 327 547 35 325 299 508 426 154 0 |  |  |  |  |  | 802 079 000 | 804 809 000 |
@@ -12960,8 +12960,8 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 | + | Consommation 2023 | 151 462 414 | 7 275 700 | 96 280 295 | 35 756 711 | 290 775 120 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2023 | 4 000 000 |  | 381 247 753 |  | 385 247 753 | 385 247 753 |
 | + | Consommation 2023 | 9 176 846 | 70 898 | 417 457 314 |  | 426 705 059 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 468 712 |  | 4 002 832 |  | 4 471 544 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2023 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2023 | 468 712 |  | 4 002 832 |  | 4 471 544 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2023 | 107 312 972 | 4 099 330 | 4 717 426 |  | 116 129 728 | 117 059 728 |
 | + | Consommation 2023 | 68 661 100 | 525 114 | 36 857 902 | 5 448 358 | 111 492 474 |  |
 | Total des CP prévus en LFI 257 765 569 39 809 156 502 006 993 0 |  |  |  |  |  | 799 581 718 | 802 311 718 |
@@ -13174,8 +13174,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 287 535 867 | 287 535 867 |  | 290 775 120 | 290 775 120 |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 387 074 454 | 387 074 454 |  | 385 247 753 | 385 247 753 |
 | + | Consommation |  | 424 600 397 | 424 600 397 |  | 426 705 059 | 426 705 059 |
-| 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  |  | 4 441 577 | 4 441 577 |  | 4 471 544 | 4 471 544 |
+| 03 – Langue française et langues de France | Prévision LFI |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation |  | 4 441 577 | 4 441 577 |  | 4 471 544 | 4 471 544 |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 116 691 706 | 117 621 706 |  | 116 129 728 | 117 059 728 |
 | + | Consommation |  | 111 196 289 | 111 196 289 |  | 111 492 474 | 111 492 474 |
 | Total des crédits prévus en LFI * |  | 0 | 802 079 000 | 802 079 000 | 0 | 799 581 718 | 799 581 718 |

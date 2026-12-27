@@ -224,10 +224,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Logements participant à la rénovation |  |  |
-|  | urbaine | 213.500.000 |  |
-| › 02 | Aménagement des quartiers |  |  |
-|  | participant à la rénovation urbaine | 91.500.000 |  |
+| 01 | Logements participant à la rénovation urbaine | 213.500.000 |  |
+| › 02 | Aménagement des quartiers participant à la rénovation urbaine | 91.500.000 |  |
 | Totaux |  | 305.000.000 |  |
 <!-- /tableau -->
 
@@ -238,10 +236,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Logements participant à la rénovation |  |  |
-|  | urbaine | 133.000.000 |  |
-| › 02 | Aménagement des quartiers |  |  |
-|  | participant à la rénovation urbaine | 100.000.000 |  |
+| 01 | Logements participant à la rénovation urbaine | 133.000.000 |  |
+| › 02 | Aménagement des quartiers participant à la rénovation urbaine | 100.000.000 |  |
 | Totaux |  | 233.000.000 |  |
 <!-- /tableau -->
 
@@ -2394,8 +2390,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
-| 02 | Accompagnement des publics en |  |  |
-|  | difficulté | 7.650.000 |  |
+| 02 | Accompagnement des publics en difficulté | 7.650.000 |  |
 | Totaux |  | 5.114.650.000 |  |
 <!-- /tableau -->
 
@@ -2407,8 +2402,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
-| 02 | Accompagnement des publics en |  |  |
-|  | difficulté | 7.650.000 |  |
+| 02 | Accompagnement des publics en difficulté | 7.650.000 |  |
 | Totaux |  | 5.114.650.000 |  |
 <!-- /tableau -->
 
@@ -3114,12 +3108,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Construction locative et amélioration |  |  |  |  |  |
-|  | du parc |  | 5.700.000 | 990.500.000 | 996.200.000 |  |
+| 01 | Construction locative et amélioration du parc |  | 5.700.000 | 990.500.000 | 996.200.000 |  |
 | 02 | Soutien à l’accession à la propriété |  |  | 37.000.000 | 37.000.000 |  |
 | 03 | Lutte contre l’habitat indigne |  |  | 20.000.000 | 20.000.000 |  |
-| 04 | Réglementation de l’habitat, politique |  |  |  |  |  |
-|  | technique et qualité de la construction |  | 100.000 | 6.500.000 | 6.600.000 |  |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction |  | 100.000 | 6.500.000 | 6.600.000 |  |
 | 05 | Soutien | 148.164.200 | 8.740.000 |  | 156.904.200 | 226.000 |
 | Totaux |  | 148.164.200 | 14.540.000 | 1.054.000.000 | 1.216.704.200 | 226.000 |
 <!-- /tableau -->
@@ -3131,12 +3123,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Construction locative et amélioration |  |  |  |  |  |
-|  | du parc |  | 5.700.000 | 938.500.000 | 944.200.000 |  |
+| 01 | Construction locative et amélioration du parc |  | 5.700.000 | 938.500.000 | 944.200.000 |  |
 | 02 | Soutien à l’accession à la propriété |  |  | 107.000.000 | 107.000.000 |  |
 | 03 | Lutte contre l’habitat indigne |  |  | 18.000.000 | 18.000.000 |  |
-| 04 | Réglementation de l’habitat, politique |  |  |  |  |  |
-|  | technique et qualité de la construction |  | 100.000 | 5.800.000 | 5.900.000 |  |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction |  | 100.000 | 5.800.000 | 5.900.000 |  |
 | 05 | Soutien | 148.164.200 | 8.325.000 |  | 156.489.200 | 302.000 |
 | Totaux |  | 148.164.200 | 14.125.000 | 1.069.300.000 | 1.231.589.200 | 302.000 |
 <!-- /tableau -->

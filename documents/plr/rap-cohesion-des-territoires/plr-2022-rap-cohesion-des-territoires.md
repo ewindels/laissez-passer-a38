@@ -9101,8 +9101,8 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 | + | Consommation 2022 | 1 786 525 | 31 200 | 2 099 536 | 3 917 261 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2022 | 350 000 |  | 5 567 993 | 5 917 993 | 5 917 993 |
 | + | Consommation 2022 |  |  | 5 681 028 | 5 681 028 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 448 393 | 3 764 466 | 7 702 471 | 11 915 330 | 54 715 330 |
-| Guyane |  | 234 859 | 152 397 752 | 19 403 614 | 172 036 224 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2022 | 448 393 | 3 764 466 | 7 702 471 | 11 915 330 | 54 715 330 |
+| + | Consommation 2022 | 234 859 | 152 397 752 | 19 403 614 | 172 036 224 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2022 |  |  | 59 491 | 59 491 | 59 491 |
 | + | Consommation 2022 |  |  | 1 057 111 | 1 057 111 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2022 |  |  | 1 270 091 | 1 270 091 | 1 270 091 |
@@ -9129,8 +9129,8 @@ Commentaire sur le deuxième indicateur : La Guyane compte 4 micro-folies dont 
 | + | Consommation 2022 | 1 835 548 | 31 200 | 1 816 339 | 3 683 087 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2022 | 200 000 |  | 4 226 794 | 4 426 794 | 4 426 794 |
 | + | Consommation 2022 |  |  | 5 363 710 | 5 363 710 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 127 297 | 879 372 | 10 940 349 | 11 947 018 | 75 870 562 |
-| Guyane |  | 551 189 | 46 027 545 | 2 690 579 | 49 269 313 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2022 | 127 297 | 879 372 | 10 940 349 | 11 947 018 | 75 870 562 |
+| + | Consommation 2022 | 551 189 | 46 027 545 | 2 690 579 | 49 269 313 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2022 |  |  | 693 403 | 693 403 | 693 403 |
 | + | Consommation 2022 |  |  | 1 015 667 | 1 015 667 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2022 |  |  | 1 270 025 | 1 270 025 | 1 270 025 |
@@ -9374,8 +9374,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 172 036 224 | 172 036 224 |  | 49 269 313 | 49 269 313 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI |  | 59 491 | 59 491 |  | 693 403 | 693 403 |
 | + | Consommation |  | 1 057 111 | 1 057 111 |  | 1 015 667 | 1 015 667 |
-| 12 – Service d'incendie et de secours à |  |  | 1 270 091 | 1 270 091 |  | 1 270 025 | 1 270 025 |
-| Wallis-et-Futuna |  |  | 1 659 161 | 1 659 161 |  | 1 659 224 | 1 659 224 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI |  | 1 270 091 | 1 270 091 |  | 1 270 025 | 1 270 025 |
+| + | Consommation |  | 1 659 161 | 1 659 161 |  | 1 659 224 | 1 659 224 |
 | Total des crédits prévus en LFI * |  | 0 | 98 420 635 | 98 420 635 | 0 | 92 284 223 | 92 284 223 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+243 650 243 | \+243 650 243 |  | \+85 603 204 | \+85 603 204 |
 | Total des crédits ouverts |  | 0 | 342 070 878 | 342 070 878 | 0 | 177 887 427 | 177 887 427 |

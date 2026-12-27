@@ -262,7 +262,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 5 552 700 000 | 5 535 417 729 | 5 552 700 000 | 5 535 417 729 |
 | › 02 Information relative au logement et accompagnement des publics en difficulté | Prévision LFI y.c. FDC et ADP | 8 785 300 | 8 382 585 | 8 785 300 | 8 382 585 |
 | + | Consommation | 8 832 780 | 7 979 705 | 8 277 826 | 8 534 659 |
-| › 03 Garantie des risques locatifs (nouveau) |  |  | 16 000 000 |  | 16 000 000 |
+| › 03 Garantie des risques locatifs (nouveau) | Prévision LFI y.c. FDC et ADP |  | 16 000 000 |  | 16 000 000 |
 | 135 Développement et amélioration de l’offre de logement | Prévision LFI y.c. FDC et ADP | 510 946 253 | 555 102 254 | 629 765 020 | 595 095 982 |
 | + | Consommation | -378 148 197 | 440 313 598 | 656 108 857 | 567 912 137 |
 | › 01 Construction locative et amélioration du parc | Prévision LFI y.c. FDC et ADP | 485 506 253 | 508 572 254 | 604 325 020 | 548 565 982 |
@@ -1937,7 +1937,7 @@ Enfin, dans le champ de l’information du public pour l’accès au logement, l
 | + |  | Consommation 2011 |  | 5 535 417 729 | 5 535 417 729 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 7 979 705 | 7 979 705 |  |
-| 03 | Garantie des risques locatifs (nouveau) |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
+| 03 | Garantie des risques locatifs (nouveau) | Prévision LFI 2011 |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des AE prévues en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+242 010 849 |  | \+242 010 849 |  |
@@ -1956,7 +1956,7 @@ Enfin, dans le champ de l’information du public pour l’accès au logement, l
 | + |  | Consommation 2011 |  | 5 535 417 729 | 5 535 417 729 |  |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 8 534 659 | 8 534 659 |  |
-| 03 | Garantie des risques locatifs (nouveau) |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
+| 03 | Garantie des risques locatifs (nouveau) | Prévision LFI 2011 |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des CP prévus en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+242 565 803 |  | \+242 565 803 |  |
@@ -2287,7 +2287,7 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | + |  | Consommation |  | 5 535 417 729 | 5 535 417 729 |  | 5 535 417 729 | 5 535 417 729 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 8 382 585 | 8 382 585 |  | 8 382 585 | 8 382 585 |
 | + |  | Consommation |  | 7 979 705 | 7 979 705 |  | 8 534 659 | 8 534 659 |
-| 03 | Garantie des risques locatifs (nouveau) |  |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| 03 | Garantie des risques locatifs (nouveau) | Prévision LFI |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 5 301 389 585 | 5 301 389 585 |  | 5 301 389 585 | 5 301 389 585 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+242 010 849 | \+242 010 849 | 0 | \+242 565 803 | \+242 565 803 |
 | Total des crédits ouverts |  |  | 0 | 5 543 400 434 | 5 543 400 434 | 0 | 5 543 955 388 | 5 543 955 388 |
@@ -2696,7 +2696,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2011 | -20 048 332 |  | 483 779 608 |  | 463 731 276 |  |
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2011 | 4 700 000 |  |  |  | 4 700 000 | 4 700 000 |
 | + |  | Consommation 2011 | -34 909 972 | 240 385 | -21 147 054 |  | -55 816 641 |  |
-| 03 | Lutte contre l’habitat indigne |  | 276 186 | 13 145 | -3 347 757 | 1 430 | -3 056 996 | 10 000 000 |
+| 03 | Lutte contre l’habitat indigne | Prévision LFI 2011 |  |  |  |  |  | 10 000 000 |
+| + |  | Consommation 2011 | 276 186 | 13 145 | -3 347 757 | 1 430 | -3 056 996 |  |
 | 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
 | + |  | Consommation 2011 | 15 151 013 |  | 1 709 532 |  | 16 860 545 |  |
 | 05 | Soutien | Prévision LFI 2011 | 11 879 016 |  |  |  | 11 879 016 | 15 009 016 |
@@ -2719,7 +2720,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2011 | 5 742 334 |  | 504 957 887 |  | 510 700 221 |  |
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2011 | 4 700 000 |  |  |  | 4 700 000 | 4 700 000 |
 | + |  | Consommation 2011 | 4 428 524 | 240 385 | 9 345 665 |  | 14 014 574 |  |
-| 03 | Lutte contre l’habitat indigne |  | 1 244 528 | 13 145 | 3 818 846 | 1 430 | 5 077 957 | 10 000 000 |
+| 03 | Lutte contre l’habitat indigne | Prévision LFI 2011 |  |  |  |  |  | 10 000 000 |
+| + |  | Consommation 2011 | 1 244 528 | 13 145 | 3 818 846 | 1 430 | 5 077 957 |  |
 | 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
 | + |  | Consommation 2011 | 14 095 149 |  | 2 347 852 |  | 16 443 001 |  |
 | 05 | Soutien | Prévision LFI 2011 | 11 879 016 |  |  |  | 11 879 016 | 15 009 016 |

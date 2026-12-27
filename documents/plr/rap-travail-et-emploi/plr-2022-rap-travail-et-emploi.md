@@ -1226,7 +1226,7 @@ En 2022, le nombre de retours à l’emploi de demandeurs d’emploi bénéficia
 | + | Consommation 2022 | 58 024 560 | 860 057 781 | 13 440 000 | 931 522 341 |  |
 | › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2022 | 135 540 923 | 3 014 133 192 |  | 3 149 674 115 | 3 149 674 115 |
 | + | Consommation 2022 | 88 995 450 | 2 977 482 780 |  | 3 066 478 230 |  |
-| 03 – Plan d'investissement des compétences |  |  | 679 069 261 |  | 679 069 261 | 679 069 261 |
+| 03 – Plan d'investissement des compétences | Prévision LFI 2022 |  | 679 069 261 |  | 679 069 261 | 679 069 261 |
 | 215 703 540 |  |  |  |  | 215 703 540 |  |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2022 |  |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  |  | 0 |  |

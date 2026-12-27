@@ -201,15 +201,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Ordre public et protection de la |  |  |  |  |  |  |
-|  | souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
+| 01 | Ordre public et protection de la souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
 | 02 | Sécurité et paix publiques | 2.521.140.262 | 128.159.214 |  |  | 2.649.299.476 |  |
 | 03 | Sécurité routière | 519.076.210 | 31.694.404 |  |  | 550.770.614 |  |
-| 04 | Police des étrangers et sûreté des |  |  |  |  |  |  |
-|  | transports internationaux | 427.774.738 | 106.889.083 |  |  | 534.663.821 |  |
+| 04 | Police des étrangers et sûreté des transports internationaux | 427.774.738 | 106.889.083 |  |  | 534.663.821 |  |
 | 05 | Police judiciaire et concours à la justice | 1.864.999.597 | 133.763.880 |  |  | 1.998.763.477 |  |
-| 06 | Commandement, ressources |  |  |  |  |  |  |
-|  | humaines et logistique | 731.246.949 | 419.170.568 | 778.978.936 | 26.995.059 | 1.956.391.512 | 6.003.650 |
+| 06 | Commandement, ressources humaines et logistique | 731.246.949 | 419.170.568 | 778.978.936 | 26.995.059 | 1.956.391.512 | 6.003.650 |
 | Totaux |  | 6.889.010.478 | 900.713.124 | 795.211.886 | 26.995.059 | 8.611.930.547 | 15.403.650 |
 <!-- /tableau -->
 
@@ -220,15 +217,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Ordre public et protection de la |  |  |  |  |  |  |
-|  | souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
+| 01 | Ordre public et protection de la souveraineté | 824.772.722 | 81.035.975 | 16.232.950 |  | 922.041.647 | 9.400.000 |
 | 02 | Sécurité et paix publiques | 2.521.140.262 | 128.159.214 |  |  | 2.649.299.476 |  |
 | 03 | Sécurité routière | 519.076.210 | 31.694.404 |  |  | 550.770.614 |  |
-| 04 | Police des étrangers et sûreté des |  |  |  |  |  |  |
-|  | transports internationaux | 427.774.738 | 106.889.083 |  |  | 534.663.821 |  |
+| 04 | Police des étrangers et sûreté des transports internationaux | 427.774.738 | 106.889.083 |  |  | 534.663.821 |  |
 | 05 | Police judiciaire et concours à la justice | 1.864.999.597 | 133.763.880 |  |  | 1.998.763.477 |  |
-| 06 | Commandement, ressources |  |  |  |  |  |  |
-|  | humaines et logistique | 731.246.949 | 330.934.235 | 247.318.000 | 34.415.059 | 1.343.914.243 | 6.003.650 |
+| 06 | Commandement, ressources humaines et logistique | 731.246.949 | 330.934.235 | 247.318.000 | 34.415.059 | 1.343.914.243 | 6.003.650 |
 | Totaux |  | 6.889.010.478 | 812.476.791 | 263.550.950 | 34.415.059 | 7.999.453.278 | 15.403.650 |
 <!-- /tableau -->
 
@@ -2620,8 +2614,7 @@ Autorisations d’engagement
 | 01 | Ordre et sécurité publics | 2.734.890.300 |  |  | 2.734.890.300 | 483.000 |
 | 02 | Sécurité routière | 689.167.214 |  |  | 689.167.214 | 0 |
 | 03 | Police judiciaire et concours à la justice | 1.384.371.325 |  |  | 1.384.371.325 | 0 |
-| 04 | Commandement, ressources |  |  |  |  |  |
-|  | humaines et logistique | 917.544.346 | 553.394.106 | 359.806.000 | 1.830.744.452 | 3.600.581 |
+| 04 | Commandement, ressources humaines et logistique | 917.544.346 | 553.394.106 | 359.806.000 | 1.830.744.452 | 3.600.581 |
 | 05 | Exercice des missions militaires | 121.394.876 |  |  | 121.394.876 | 0 |
 | Totaux |  | 5.847.368.061 | 553.394.106 | 359.806.000 | 6.760.568.167 | 4.083.581 |
 <!-- /tableau -->
@@ -2636,8 +2629,7 @@ Crédits de paiement
 | 01 | Ordre et sécurité publics | 2.734.890.300 |  |  | 2.734.890.300 | 483.000 |
 | 02 | Sécurité routière | 689.167.214 |  |  | 689.167.214 | 0 |
 | 03 | Police judiciaire et concours à la justice | 1.384.371.325 |  |  | 1.384.371.325 | 0 |
-| 04 | Commandement, ressources |  |  |  |  |  |
-|  | humaines et logistique | 917.544.346 | 550.611.106 | 271.030.000 | 1.739.185.452 | 3.600.581 |
+| 04 | Commandement, ressources humaines et logistique | 917.544.346 | 550.611.106 | 271.030.000 | 1.739.185.452 | 3.600.581 |
 | 05 | Exercice des missions militaires | 121.394.876 |  |  | 121.394.876 | 0 |
 | Totaux |  | 5.847.368.061 | 550.611.106 | 271.030.000 | 6.669.009.167 | 4.083.581 |
 <!-- /tableau -->

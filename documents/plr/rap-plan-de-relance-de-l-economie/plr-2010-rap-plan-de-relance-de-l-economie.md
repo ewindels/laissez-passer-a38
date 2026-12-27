@@ -163,12 +163,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 909 000 000 | 0 | 496 000 000 | 413 000 000 |
 | › 02 Enseignement supérieur et recherche | Prévision LFI y.c. FDC et ADP |  |  |  | 126 000 000 |
 | + | Consommation | 212 340 000 | 15 988 000 | 173 264 000 | 55 064 000 |
-| › 03 Equipements de défense et de sécurité |  |  |  |  | 700 000 000 |
+| › 03 Equipements de défense et de sécurité | Prévision LFI y.c. FDC et ADP |  |  |  | 700 000 000 |
 | › 04 Patrimoine | Prévision LFI y.c. FDC et ADP |  |  |  | 144 000 000 |
 | + | Consommation | 26 450 000 | 0 | 25 160 000 | 1 290 000 |
 | 316 Soutien exceptionnel à l’activité économique et à l’emploi | Prévision LFI y.c. FDC et ADP |  | 2 050 000 000 |  | 2 050 000 000 |
 | + | Consommation | 5 668 002 431 | 1 359 173 698 | 5 432 158 802 | 1 595 017 329 |
-| 01 Financement des petites et moyennes entreprises |  | 850 000 000 | 10 000 000 | 850 000 000 | 10 000 000 |
+| 01 Financement des petites et moyennes entreprises | Consommation | 850 000 000 | 10 000 000 | 850 000 000 | 10 000 000 |
 | 02 Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
 | 03 Aide au remplacement des véhicules anciens | Prévision LFI y.c. FDC et ADP |  | 240 000 000 |  | 240 000 000 |
 | + | Consommation | 532 000 000 | 668 961 114 | 531 895 850 | 669 065 265 |
@@ -176,18 +176,18 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 535 000 000 | 79 628 547 | 368 105 644 | 246 522 903 |
 | 05 Politiques actives de l’emploi | Prévision LFI y.c. FDC et ADP |  | 1 400 000 000 |  | 1 400 000 000 |
 | + | Consommation | 511 002 431 | 661 584 037 | 466 157 308 | 706 429 161 |
-| 06 Fonds stratégique d’investissement |  | 2 940 000 000 |  | 2 940 000 000 |  |
-| 07 Distribution de chèques emploi-services universels préfinancés par l’Etat |  | 300 000 000 | -61 000 000 | 276 000 000 | -37 000 000 |
+| 06 Fonds stratégique d’investissement | Consommation | 2 940 000 000 |  | 2 940 000 000 |  |
+| 07 Distribution de chèques emploi-services universels préfinancés par l’Etat | Consommation | 300 000 000 | -61 000 000 | 276 000 000 | -37 000 000 |
 | 317 Effort exceptionnel en faveur du logement et de la solidarité | Prévision LFI y.c. FDC et ADP |  | 290 000 000 |  | 598 000 000 |
 | + | Consommation | 2 159 743 300 | 129 715 996 | 1 915 030 485 | 374 428 811 |
-| 01 Soutien à la construction et à l’accession sociale |  |  | 10 000 000 |  | 101 000 000 |
+| 01 Soutien à la construction et à l’accession sociale | Prévision LFI y.c. FDC et ADP |  | 10 000 000 |  | 101 000 000 |
 | 02 Accélération de la rénovation urbaine | Prévision LFI y.c. FDC et ADP |  |  |  | 150 000 000 |
 | + | Consommation | 350 000 000 | 0 | 200 000 000 | 150 000 000 |
 | 03 Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI y.c. FDC et ADP |  |  |  | 67 000 000 |
 | + | Consommation | 200 000 000 | 0 | 133 000 000 | 67 000 000 |
-| 04 Hébergement et structures d’accueil |  | 57 000 000 | 8 000 000 | 32 000 000 | 33 000 000 |
-| 05 Prime de solidarité active |  | 885 000 000 | -303 781 | 882 766 185 | 1 930 034 |
-| 06 Prime aux familles modestes ayant des enfants scolarisés |  | 463 743 300 | 19 777 | 463 264 300 | 498 777 |
+| 04 Hébergement et structures d’accueil | Consommation | 57 000 000 | 8 000 000 | 32 000 000 | 33 000 000 |
+| 05 Prime de solidarité active | Consommation | 885 000 000 | -303 781 | 882 766 185 | 1 930 034 |
+| 06 Prime aux familles modestes ayant des enfants scolarisés | Consommation | 463 743 300 | 19 777 | 463 264 300 | 498 777 |
 | 07 Revenu supplémentaire temporaire d’activité | Prévision LFI y.c. FDC et ADP |  | 280 000 000 |  | 280 000 000 |
 | + | Consommation | 204 000 000 | 122 000 000 | 204 000 000 | 122 000 000 |
 <!-- /tableau -->
@@ -375,36 +375,36 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 | + |  | Consommation 2010 | 31 000 000 |  |  | 31 000 000 |  |
 | › 01-06 | Voies navigables - opérations prêtes non financées | Prévision LFI 2010 |  |  | 50 000 000 | 50 000 000 | 50 000 000 |
 | + |  | Consommation 2010 |  |  | 50 000 000 | 50 000 000 |  |
-| › 01-07 | Entretien portuaire |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| › 01-08 | Outre-mer |  |  |  | 90 000 000 | 90 000 000 | 90 000 000 |
+| › 01-07 | Entretien portuaire | Prévision LFI 2010 |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| › 01-08 | Outre-mer | Prévision LFI 2010 |  |  | 90 000 000 | 90 000 000 | 90 000 000 |
 | › 01-09 | Investissements territoriaux | Prévision LFI 2010 |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
 | + |  | Consommation 2010 |  |  | 7 000 000 | 7 000 000 |  |
-| › 01-10 | Agriculture durable - efficacité énergétique |  |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
-| › 01-11 | Santé - Hôpitaux psychiatriques |  |  |  | 25 000 000 | 25 000 000 |  |
+| › 01-10 | Agriculture durable - efficacité énergétique | Prévision LFI 2010 |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
+| › 01-11 | Santé - Hôpitaux psychiatriques | Consommation 2010 |  |  | 25 000 000 | 25 000 000 |  |
 | › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |  |
 | › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |  |
 | › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |  |
 | 02 | Enseignement supérieur et recherche | Prévision LFI 2010 | 35 676 000 | 90 324 000 |  | 126 000 000 | 126 000 000 |
 | + |  | Consommation 2010 | 36 676 000 |  | 18 388 000 | 55 064 000 |  |
-| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  |  |  | 18 388 000 | 18 388 000 |  |
-| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité |  | 19 000 000 |  |  | 19 000 000 | 19 000 000 |
+| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé | Consommation 2010 |  |  | 18 388 000 | 18 388 000 |  |
+| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité | Prévision LFI 2010 | 19 000 000 |  |  | 19 000 000 | 19 000 000 |
 | › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |  |
-| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  |  | 20 324 000 |  | 20 324 000 | 20 324 000 |
+| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 | Prévision LFI 2010 |  | 20 324 000 |  | 20 324 000 | 20 324 000 |
 | › 02-05 | Logement étudiant | Prévision LFI 2010 | 16 676 000 |  |  | 16 676 000 | 16 676 000 |
 | + |  | Consommation 2010 | 16 676 000 |  |  | 16 676 000 |  |
 | › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |  |
-| › 02-07 | Nanotechnologies |  | 20 000 000 |  |  | 20 000 000 |  |
-| › 02-08 | Technologies de défense |  |  | 70 000 000 |  | 70 000 000 | 70 000 000 |
-| 03 | Equipements de défense et de sécurité |  |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
-| › 03-01 | Equipements de défense |  |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| › 02-07 | Nanotechnologies | Consommation 2010 | 20 000 000 |  |  | 20 000 000 |  |
+| › 02-08 | Technologies de défense | Prévision LFI 2010 |  | 70 000 000 |  | 70 000 000 | 70 000 000 |
+| 03 | Equipements de défense et de sécurité | Prévision LFI 2010 |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| › 03-01 | Equipements de défense | Prévision LFI 2010 |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
 | › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |  |
 | 04 | Patrimoine | Prévision LFI 2010 |  | 142 708 000 | 1 292 000 | 144 000 000 | 144 000 000 |
 | + |  | Consommation 2010 |  |  | 1 290 000 | 1 290 000 |  |
-| › 04-01 | Patrimoine du ministère de la justice |  |  | 24 000 000 |  | 24 000 000 | 24 000 000 |
+| › 04-01 | Patrimoine du ministère de la justice | Prévision LFI 2010 |  | 24 000 000 |  | 24 000 000 | 24 000 000 |
 | › 04-02 | Patrimoine du ministère de la culture | Prévision LFI 2010 |  | 18 708 000 | 1 292 000 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2010 |  |  | 1 290 000 | 1 290 000 |  |
 | › 04-03 | Immobilier de la Défense |  |  |  |  |  |  |
-| › 04-04 | Etat exemplaire |  |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| › 04-04 | Etat exemplaire | Prévision LFI 2010 |  | 100 000 000 |  | 100 000 000 | 100 000 000 |
 | Total des CP prévus en LFI |  |  | 316 676 000 | 963 032 000 | 174 292 000 | 1 454 000 000 | 1 454 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -959 345 000 |  |  | -959 345 000 |  |
@@ -959,36 +959,36 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 | + |  | Consommation |  | 0 | 0 |  | 31 000 000 | 31 000 000 |
 | › 01-06 | Voies navigables - opérations prêtes non financées | Prévision LFI |  |  |  |  | 50 000 000 | 50 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 50 000 000 | 50 000 000 |
-| › 01-07 | Entretien portuaire |  |  |  |  |  | 10 000 000 | 10 000 000 |
-| › 01-08 | Outre-mer |  |  |  |  |  | 90 000 000 | 90 000 000 |
+| › 01-07 | Entretien portuaire | Prévision LFI |  |  |  |  | 10 000 000 | 10 000 000 |
+| › 01-08 | Outre-mer | Prévision LFI |  |  |  |  | 90 000 000 | 90 000 000 |
 | › 01-09 | Investissements territoriaux | Prévision LFI |  |  |  |  | 15 000 000 | 15 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 7 000 000 | 7 000 000 |
-| › 01-10 | Agriculture durable - efficacité énergétique |  |  |  |  |  | 8 000 000 | 8 000 000 |
-| › 01-11 | Santé - Hôpitaux psychiatriques |  |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
+| › 01-10 | Agriculture durable - efficacité énergétique | Prévision LFI |  |  |  |  | 8 000 000 | 8 000 000 |
+| › 01-11 | Santé - Hôpitaux psychiatriques | Consommation |  | 0 | 0 |  | 25 000 000 | 25 000 000 |
 | › 01-12 | Agence de financement des infrastructures de transport de France |  |  |  |  |  |  |  |
 | › 01-13 | Equipement numérique d’écoles primaires |  |  |  |  |  |  |  |
 | › 01-14 | Recherches archéologiques préventives |  |  |  |  |  |  |  |
 | 02 | Enseignement supérieur et recherche | Prévision LFI |  |  |  |  | 126 000 000 | 126 000 000 |
 | + |  | Consommation |  | 15 988 000 | 15 988 000 |  | 55 064 000 | 55 064 000 |
-| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé |  |  | 15 988 000 | 15 988 000 |  | 18 388 000 | 18 388 000 |
-| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité |  |  |  |  |  | 19 000 000 | 19 000 000 |
+| › 02-01 | Etudes Opération Campus et contrats de partenariat public-privé | Consommation |  | 15 988 000 | 15 988 000 |  | 18 388 000 | 18 388 000 |
+| › 02-02 | Mises en sécurité, travaux lourds de rénovation et accessibilité | Prévision LFI |  |  |  |  | 19 000 000 | 19 000 000 |
 | › 02-03 | Désamiantage et mise en sécurité de Jussieu |  |  |  |  |  |  |  |
-| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 |  |  |  |  |  | 20 324 000 | 20 324 000 |
+| › 02-04 | Contrats de plan Etat-régions 2000-2006 et contrats de projets 2007-2013 | Prévision LFI |  |  |  |  | 20 324 000 | 20 324 000 |
 | › 02-05 | Logement étudiant | Prévision LFI |  |  |  |  | 16 676 000 | 16 676 000 |
 | + |  | Consommation |  | 0 | 0 |  | 16 676 000 | 16 676 000 |
 | › 02-06 | Très grandes infrastructures de recherche, flotte océanographique et Fonds démonstrateurs |  |  |  |  |  |  |  |
-| › 02-07 | Nanotechnologies |  |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
-| › 02-08 | Technologies de défense |  |  |  |  |  | 70 000 000 | 70 000 000 |
-| 03 | Equipements de défense et de sécurité |  |  |  |  |  | 700 000 000 | 700 000 000 |
-| › 03-01 | Equipements de défense |  |  |  |  |  | 700 000 000 | 700 000 000 |
+| › 02-07 | Nanotechnologies | Consommation |  | 0 | 0 |  | 20 000 000 | 20 000 000 |
+| › 02-08 | Technologies de défense | Prévision LFI |  |  |  |  | 70 000 000 | 70 000 000 |
+| 03 | Equipements de défense et de sécurité | Prévision LFI |  |  |  |  | 700 000 000 | 700 000 000 |
+| › 03-01 | Equipements de défense | Prévision LFI |  |  |  |  | 700 000 000 | 700 000 000 |
 | › 03-02 | Equipements en véhicules de la police et de la gendarmerie |  |  |  |  |  |  |  |
 | 04 | Patrimoine | Prévision LFI |  |  |  |  | 144 000 000 | 144 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
-| › 04-01 | Patrimoine du ministère de la justice |  |  |  |  |  | 24 000 000 | 24 000 000 |
+| › 04-01 | Patrimoine du ministère de la justice | Prévision LFI |  |  |  |  | 24 000 000 | 24 000 000 |
 | › 04-02 | Patrimoine du ministère de la culture | Prévision LFI |  |  |  |  | 20 000 000 | 20 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 1 290 000 | 1 290 000 |
 | › 04-03 | Immobilier de la Défense |  |  |  |  |  |  |  |
-| › 04-04 | Etat exemplaire |  |  |  |  |  | 100 000 000 | 100 000 000 |
+| › 04-04 | Etat exemplaire | Prévision LFI |  |  |  |  | 100 000 000 | 100 000 000 |
 | Total des crédits prévus en LFI |  |  |  |  |  |  | 1 454 000 000 | 1 454 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+18 088 999 | \+18 088 999 | 0 | -959 345 000 | -959 345 000 |
 | Total des crédits ouverts |  |  | 0 | 18 088 999 | 18 088 999 | 0 | 494 655 000 | 494 655 000 |
@@ -2465,7 +2465,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  |
+| 01 | Financement des petites et moyennes entreprises | Consommation 2010 |  | 10 000 000 | 10 000 000 |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
 | 03 | Aide au remplacement des véhicules anciens | Prévision LFI 2010 |  | 240 000 000 | 240 000 000 | 240 000 000 |
 | + |  | Consommation 2010 |  | 668 961 114 | 668 961 114 |  |
@@ -2474,7 +2474,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | 05 | Politiques actives de l’emploi | Prévision LFI 2010 | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
 | + |  | Consommation 2010 | 43 475 307 | 618 108 730 | 661 584 037 |  |
 | 06 | Fonds stratégique d’investissement |  |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -61 000 000 | -61 000 000 |  |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat | Consommation 2010 |  | -61 000 000 | -61 000 000 |  |
 | Total des AE prévues en LFI |  |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -657 144 969 |  | -657 144 969 |  |
@@ -2492,7 +2492,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  |
+| 01 | Financement des petites et moyennes entreprises | Consommation 2010 |  | 10 000 000 | 10 000 000 |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
 | 03 | Aide au remplacement des véhicules anciens | Prévision LFI 2010 |  | 240 000 000 | 240 000 000 | 240 000 000 |
 | + |  | Consommation 2010 |  | 669 065 265 | 669 065 265 |  |
@@ -2501,7 +2501,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | 05 | Politiques actives de l’emploi | Prévision LFI 2010 | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
 | + |  | Consommation 2010 | 43 735 422 | 662 693 739 | 706 429 161 |  |
 | 06 | Fonds stratégique d’investissement |  |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -37 000 000 | -37 000 000 |  |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat | Consommation 2010 |  | -37 000 000 | -37 000 000 |  |
 | Total des CP prévus en LFI |  |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -435 972 811 |  | -435 972 811 |  |
@@ -3048,7 +3048,7 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 01 | Financement des petites et moyennes entreprises | Consommation |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |  |  |
 | 03 | Aide au remplacement des véhicules anciens | Prévision LFI |  | 240 000 000 | 240 000 000 |  | 240 000 000 | 240 000 000 |
 | + |  | Consommation |  | 668 961 114 | 668 961 114 |  | 669 065 265 | 669 065 265 |
@@ -3057,7 +3057,7 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 | 05 | Politiques actives de l’emploi | Prévision LFI |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
 | + |  | Consommation |  | 661 584 037 | 661 584 037 |  | 706 429 161 | 706 429 161 |
 | 06 | Fonds stratégique d’investissement |  |  |  |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -61 000 000 | -61 000 000 |  | -37 000 000 | -37 000 000 |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat | Consommation |  | -61 000 000 | -61 000 000 |  | -37 000 000 | -37 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 2 050 000 000 | 2 050 000 000 |  | 2 050 000 000 | 2 050 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -657 144 969 | -657 144 969 | 0 | -435 972 811 | -435 972 811 |
 | Total des crédits ouverts |  |  | 0 | 1 392 855 031 | 1 392 855 031 | 0 | 1 614 027 189 | 1 614 027 189 |
@@ -3958,12 +3958,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 01 | Soutien à la construction et à l’accession sociale | Prévision LFI 2010 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | 02 | Accélération de la rénovation urbaine |  |  | 0 |  | 0 |  |
 | 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé |  |  | 0 |  | 0 |  |
-| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 0 | 8 000 000 |  |
-| 05 | Prime de solidarité active |  |  | -303 781 |  | -303 781 |  |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 19 777 |  | 19 777 |  |
+| 04 | Hébergement et structures d’accueil | Consommation 2010 |  | 8 000 000 | 0 | 8 000 000 |  |
+| 05 | Prime de solidarité active | Consommation 2010 |  | -303 781 |  | -303 781 |  |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés | Consommation 2010 |  | 19 777 |  | 19 777 |  |
 | 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
 | + |  | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
 | Total des AE prévues en LFI |  |  |  | 290 000 000 |  | 290 000 000 | 290 000 000 |
@@ -3983,14 +3983,14 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  |  | 101 000 000 |  | 101 000 000 | 101 000 000 |
+| 01 | Soutien à la construction et à l’accession sociale | Prévision LFI 2010 |  | 101 000 000 |  | 101 000 000 | 101 000 000 |
 | 02 | Accélération de la rénovation urbaine | Prévision LFI 2010 |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
 | + |  | Consommation 2010 |  | 150 000 000 |  | 150 000 000 |  |
 | 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI 2010 |  | 67 000 000 |  | 67 000 000 | 67 000 000 |
 | + |  | Consommation 2010 |  | 67 000 000 |  | 67 000 000 |  |
-| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 25 000 000 | 33 000 000 |  |
-| 05 | Prime de solidarité active |  |  | 1 930 034 |  | 1 930 034 |  |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 498 777 |  | 498 777 |  |
+| 04 | Hébergement et structures d’accueil | Consommation 2010 |  | 8 000 000 | 25 000 000 | 33 000 000 |  |
+| 05 | Prime de solidarité active | Consommation 2010 |  | 1 930 034 |  | 1 930 034 |  |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés | Consommation 2010 |  | 498 777 |  | 498 777 |  |
 | 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
 | + |  | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
 | Total des CP prévus en LFI |  |  |  | 598 000 000 |  | 598 000 000 | 598 000 000 |
@@ -4476,14 +4476,14 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
+| 01 | Soutien à la construction et à l’accession sociale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
 | 02 | Accélération de la rénovation urbaine | Prévision LFI |  |  |  |  | 150 000 000 | 150 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
 | 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI |  |  |  |  | 67 000 000 | 67 000 000 |
 | + |  | Consommation |  | 0 | 0 |  | 67 000 000 | 67 000 000 |
-| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 8 000 000 |  | 33 000 000 | 33 000 000 |
-| 05 | Prime de solidarité active |  |  | -303 781 | -303 781 |  | 1 930 034 | 1 930 034 |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 19 777 | 19 777 |  | 498 777 | 498 777 |
+| 04 | Hébergement et structures d’accueil | Consommation |  | 8 000 000 | 8 000 000 |  | 33 000 000 | 33 000 000 |
+| 05 | Prime de solidarité active | Consommation |  | -303 781 | -303 781 |  | 1 930 034 | 1 930 034 |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés | Consommation |  | 19 777 | 19 777 |  | 498 777 | 498 777 |
 | 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI |  | 280 000 000 | 280 000 000 |  | 280 000 000 | 280 000 000 |
 | + |  | Consommation |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 290 000 000 | 290 000 000 |  | 598 000 000 | 598 000 000 |

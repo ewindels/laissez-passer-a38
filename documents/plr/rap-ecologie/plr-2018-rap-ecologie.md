@@ -427,7 +427,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 10 026 245 | 8 649 588 | 7 361 095 | 11 042 553 |
 | 05 – Soutien au programme | Prévision LFI y.c. FDC et ADP | 7 069 376 | 7 600 000 | 7 069 376 | 7 600 000 |
 | + | Consommation | 8 762 236 | 8 973 961 | 8 662 538 | 8 964 458 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 31 495 057 | 80 823 | 29 115 482 | 80 824 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation | 31 495 057 | 80 823 | 29 115 482 | 80 824 |
 | 113 – Paysages, eau et biodiversité | Prévision LFI y.c. FDC et ADP | 291 478 888 | 170 579 562 | 291 478 888 | 170 579 562 |
 | + | Consommation | 256 411 902 | 150 114 689 | 266 042 058 | 150 834 333 |
 | 01 – Sites, paysages, publicité | Prévision LFI y.c. FDC et ADP | 6 968 325 | 6 744 231 | 6 968 325 | 6 744 980 |
@@ -511,7 +511,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 589 827 126 | 599 431 001 | 589 827 126 | 599 431 001 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 240 882 165 | 238 807 498 | 240 882 165 | 238 807 498 |
 | + | Consommation | 236 542 986 | 236 544 855 | 236 542 986 | 236 544 855 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 | 7 944 759 | 3 606 584 | 7 944 759 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation | 3 606 584 | 7 944 759 | 3 606 584 | 7 944 759 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 49 835 507 | 20 285 327 | 49 835 507 | 20 285 327 |
 | + | Consommation | 18 851 203 | 17 229 607 | 18 851 203 | 17 229 607 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI y.c. FDC et ADP | 56 336 446 | 56 343 497 | 56 336 446 | 56 343 497 |
@@ -4466,7 +4466,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2018 | 6 207 344 | 2 242 244 | 200 000 | 8 649 588 |  |
 | 05 – Soutien au programme | Prévision LFI 2018 | 7 400 000 |  |  | 7 400 000 | 7 600 000 |
 | + | Consommation 2018 | 8 586 193 | 291 068 | 96 700 | 8 973 961 |  |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 823 |  | 80 000 | 80 823 |  |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2018 | 823 |  | 80 000 | 80 823 |  |
 | Total des AE prévues en LFI |  | 52 127 455 | 10 295 000 | 95 695 000 | 158 117 455 | 161 817 455 |
 | Ouvertures par voie de FDC et ADP |  | \+5 516 855 |  |  | \+5 516 855 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -86 932 |  |  | -86 932 |  |
@@ -4491,7 +4491,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2018 | 6 574 756 | 4 271 797 | 196 000 | 11 042 553 |  |
 | 05 – Soutien au programme | Prévision LFI 2018 | 7 400 000 |  |  | 7 400 000 | 7 600 000 |
 | + | Consommation 2018 | 8 534 307 | 311 051 | 119 100 | 8 964 458 |  |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 824 |  | 80 000 | 80 824 |  |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2018 | 824 |  | 80 000 | 80 824 |  |
 | Total des CP prévus en LFI |  | 52 107 455 | 9 915 000 | 96 095 000 | 158 117 455 | 161 817 455 |
 | Ouvertures par voie de FDC et ADP |  | \+5 516 855 |  |  | \+5 516 855 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -40 327 |  |  | -40 327 |  |
@@ -4521,7 +4521,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2017 | 5 685 846 | 4 015 398 | 325 001 |  | 10 026 245 |
 | 05 – Soutien au programme | Prévision LFI 2017 | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
 | + | Consommation 2017 | 8 535 934 | 175 138 | 51 164 |  | 8 762 236 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 11 525 417 |  | 19 969 640 |  | 31 495 057 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2017 | 11 525 417 |  | 19 969 640 |  | 31 495 057 |
 | Total des AE prévues en LFI |  | 50 690 376 | 10 221 000 | 95 513 190 | 156 424 566 | 160 574 566 |
 | Total des AE consommées |  | 62 906 597 | 6 344 182 | 102 763 224 |  | 172 014 003 |
 <!-- /tableau -->
@@ -4543,7 +4543,7 @@ En matière de contrôle des pêches professionnelles, près de la moitié du to
 | + | Consommation 2017 | 5 497 758 | 1 538 337 | 325 000 |  | 7 361 095 |
 | 05 – Soutien au programme | Prévision LFI 2017 | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
 | + | Consommation 2017 | 8 426 833 | 206 941 | 28 764 |  | 8 662 538 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 11 363 170 |  | 17 752 312 |  | 29 115 482 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation 2017 | 11 363 170 |  | 17 752 312 |  | 29 115 482 |
 | Total des CP prévus en LFI |  | 50 620 376 | 6 911 000 | 95 513 190 | 153 044 566 | 157 194 566 |
 | Total des CP consommés |  | 62 311 197 | 4 843 860 | 101 150 579 |  | 168 305 636 |
 <!-- /tableau -->
@@ -4729,7 +4729,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation |  | 8 649 588 | 8 649 588 |  | 11 042 553 | 11 042 553 |
 | 05 – Soutien au programme | Prévision LFI |  | 7 400 000 | 7 600 000 |  | 7 400 000 | 7 600 000 |
 | + | Consommation |  | 8 973 961 | 8 973 961 |  | 8 964 458 | 8 964 458 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  |  | 80 823 | 80 823 |  | 80 824 | 80 824 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Consommation |  | 80 823 | 80 823 |  | 80 824 | 80 824 |
 | Total des crédits prévus en LFI |  |  | 158 117 455 | 161 817 455 |  | 158 117 455 | 161 817 455 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+5 429 923 | \+5 429 923 | 0 | \+5 476 528 | \+5 476 528 |
 | Total des crédits ouverts |  | 0 | 163 547 378 | 163 547 378 | 0 | 163 593 983 | 163 593 983 |
@@ -16519,7 +16519,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 87 220 196 | 87 220 196 |  | 87 220 196 | 87 220 196 |
 | 06 – Médiateur de l'énergie | Prévision LFI |  | 4 796 000 | 4 796 000 |  | 4 796 000 | 4 796 000 |
 | + | Consommation |  | 4 796 000 | 4 796 000 |  | 4 796 000 | 4 796 000 |
-| 07 – Fermeture de la centrale de Fessenheim(nouveau) |  |  | 0 | 0 |  | 0 | 0 |
+| 07 – Fermeture de la centrale de Fessenheim(nouveau) | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 3 043 920 452 | 3 043 920 452 |  | 3 043 920 452 | 3 043 920 452 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+519 986 107 | \+519 986 107 | 0 | -48 917 077 | -48 917 077 |
 | Total des crédits ouverts |  | 0 | 3 563 906 559 | 3 563 906 559 | 0 | 2 995 003 375 | 2 995 003 375 |
@@ -17131,7 +17131,7 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 | + | Consommation 2018 | 599 431 001 |  |  |  |  | 599 431 001 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2018 | 238 807 498 |  |  |  |  | 238 807 498 | 238 807 498 |
 | + | Consommation 2018 | 236 544 855 |  |  |  |  | 236 544 855 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 944 759 |  |  |  |  | 7 944 759 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2018 | 7 944 759 |  |  |  |  | 7 944 759 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2018 | 6 465 327 |  |  |  |  | 6 465 327 | 20 285 327 |
 | + | Consommation 2018 | 17 229 557 | 50 |  |  |  | 17 229 607 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2018 | 56 343 497 |  |  |  |  | 56 343 497 | 56 343 497 |
@@ -17190,7 +17190,7 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 | + | Consommation 2018 | 599 431 001 |  |  |  |  | 599 431 001 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2018 | 238 807 498 |  |  |  |  | 238 807 498 | 238 807 498 |
 | + | Consommation 2018 | 236 544 855 |  |  |  |  | 236 544 855 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 944 759 |  |  |  |  | 7 944 759 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2018 | 7 944 759 |  |  |  |  | 7 944 759 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2018 | 6 465 327 |  |  |  |  | 6 465 327 | 20 285 327 |
 | + | Consommation 2018 | 17 229 557 | 50 |  |  |  | 17 229 607 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2018 | 56 343 497 |  |  |  |  | 56 343 497 | 56 343 497 |
@@ -17253,7 +17253,7 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 | + | Consommation 2017 | 589 827 126 |  |  |  |  |  | 589 827 126 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2017 | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
 | + | Consommation 2017 | 236 542 986 |  |  |  |  |  | 236 542 986 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 |  |  |  |  |  | 3 606 584 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2017 | 3 606 584 |  |  |  |  |  | 3 606 584 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2017 | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
 | + | Consommation 2017 | 18 851 203 |  |  |  |  |  | 18 851 203 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2017 | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
@@ -17309,7 +17309,7 @@ Le résultat prévisionnel pour 2018 est de 8,70 %, ce qui est supérieur à la 
 | + | Consommation 2017 | 589 827 126 |  |  |  |  |  | 589 827 126 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2017 | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
 | + | Consommation 2017 | 236 542 986 |  |  |  |  |  | 236 542 986 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 |  |  |  |  |  | 3 606 584 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2017 | 3 606 584 |  |  |  |  |  | 3 606 584 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2017 | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
 | + | Consommation 2017 | 18 851 203 |  |  |  |  |  | 18 851 203 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2017 | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
@@ -17561,7 +17561,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 599 431 001 | 0 | 599 431 001 | 599 431 001 | 0 | 599 431 001 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 238 807 498 | 0 | 238 807 498 | 238 807 498 | 0 | 238 807 498 |
 | + | Consommation | 236 544 855 | 0 | 236 544 855 | 236 544 855 | 0 | 236 544 855 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 7 944 759 | 0 | 7 944 759 | 7 944 759 | 0 | 7 944 759 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation | 7 944 759 | 0 | 7 944 759 | 7 944 759 | 0 | 7 944 759 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI | 6 465 327 | 0 | 20 285 327 | 6 465 327 | 0 | 20 285 327 |
 | + | Consommation | 17 229 557 | 50 | 17 229 607 | 17 229 557 | 50 | 17 229 607 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 56 343 497 | 0 | 56 343 497 | 56 343 497 | 0 | 56 343 497 |

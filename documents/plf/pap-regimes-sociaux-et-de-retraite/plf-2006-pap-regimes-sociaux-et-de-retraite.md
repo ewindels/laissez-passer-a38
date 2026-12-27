@@ -206,10 +206,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports |  |  |
-|  | terrestres | 93.880.285 |  |
-| › 02 | Régimes de retraite des transports |  |  |
-|  | terrestres | 2.907.159.715 |  |
+| 01 | Régimes sociaux des transports terrestres | 93.880.285 |  |
+| › 02 | Régimes de retraite des transports terrestres | 2.907.159.715 |  |
 | Totaux |  | 3.001.040.000 |  |
 <!-- /tableau -->
 
@@ -220,10 +218,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Régimes sociaux des transports |  |  |
-|  | terrestres | 93.880.285 |  |
-| › 02 | Régimes de retraite des transports |  |  |
-|  | terrestres | 2.907.159.715 |  |
+| 01 | Régimes sociaux des transports terrestres | 93.880.285 |  |
+| › 02 | Régimes de retraite des transports terrestres | 2.907.159.715 |  |
 | Totaux |  | 3.001.040.000 |  |
 <!-- /tableau -->
 
@@ -1590,15 +1586,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
-|  | mines | 680.000.000 |  |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 680.000.000 |  |
 | › 02 | Régime de retraite de la SEITA | 120.000.000 |  |
-| › 03 | Caisse des retraites de l’Imprimerie |  |  |
-|  | nationale | 130.000 |  |
-| › 04 | Caisse des retraites des régies |  |  |
-|  | ferroviaires d’outre-mer | 5.310.000 |  |
-| › 07 | Versements liés à la liquidation de |  |  |
-|  | l’ORTF | 800.000 |  |
+| › 03 | Caisse des retraites de l’Imprimerie nationale | 130.000 |  |
+| › 04 | Caisse des retraites des régies ferroviaires d’outre-mer | 5.310.000 |  |
+| › 07 | Versements liés à la liquidation de l’ORTF | 800.000 |  |
 | Totaux |  | 806.240.000 |  |
 <!-- /tableau -->
 
@@ -1635,15 +1627,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
-|  | mines | 576.000.000 |  |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 576.000.000 |  |
 | › 02 | Régime de retraite de la SEITA | 117.000.000 |  |
-| › 03 | Caisse des retraites de l’Imprimerie |  |  |
-|  | nationale | 180.000 |  |
-| › 04 | Caisse des retraites des régies |  |  |
-|  | ferroviaires d’outre-mer | 5.310.000 |  |
-| › 07 | Versements liés à la liquidation de |  |  |
-|  | l’ORTF | 841.551 |  |
+| › 03 | Caisse des retraites de l’Imprimerie nationale | 180.000 |  |
+| › 04 | Caisse des retraites des régies ferroviaires d’outre-mer | 5.310.000 |  |
+| › 07 | Versements liés à la liquidation de l’ORTF | 841.551 |  |
 | Totaux |  | 699.331.551 |  |
 <!-- /tableau -->
 

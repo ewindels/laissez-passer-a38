@@ -214,10 +214,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et |  |  |  |  |  |  |
-|  | dialogue social |  |  |  | 693.867.021 | 693.867.021 |  |
-| › 02 | Mesures d’insertion et aides directes à |  |  |  |  |  |  |
-|  | l’emploi | 97.976.032 | 27.863.789 | 19.000.000 | 471.826.211 | 616.666.032 | 9.300.000 |
+| 01 | Abaissement du coût du travail et dialogue social |  |  |  | 693.867.021 | 693.867.021 |  |
+| › 02 | Mesures d’insertion et aides directes à l’emploi | 97.976.032 | 27.863.789 | 19.000.000 | 471.826.211 | 616.666.032 | 9.300.000 |
 | Totaux |  | 97.976.032 | 27.863.789 | 19.000.000 | 1.165.693.232 | 1.310.533.053 | 9.300.000 |
 <!-- /tableau -->
 
@@ -228,10 +226,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail et |  |  |  |  |  |  |
-|  | dialogue social |  |  |  | 687.590.821 | 687.590.821 |  |
-| › 02 | Mesures d’insertion et aides directes à |  |  |  |  |  |  |
-|  | l’emploi | 97.976.032 | 27.863.789 | 8.900.000 | 286.915.390 | 421.655.211 | 9.300.000 |
+| 01 | Abaissement du coût du travail et dialogue social |  |  |  | 687.590.821 | 687.590.821 |  |
+| › 02 | Mesures d’insertion et aides directes à l’emploi | 97.976.032 | 27.863.789 | 8.900.000 | 286.915.390 | 421.655.211 | 9.300.000 |
 | Totaux |  | 97.976.032 | 27.863.789 | 8.900.000 | 974.506.211 | 1.109.246.032 | 9.300.000 |
 <!-- /tableau -->
 

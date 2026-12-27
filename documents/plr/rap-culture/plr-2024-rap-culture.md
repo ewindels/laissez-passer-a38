@@ -13223,8 +13223,8 @@ Le taux de recettes propres constaté en 2024 s’élève à 20,2  % et excèd
 | + | Consommation 2024 | 157 644 599 | 32 854 055 | 97 592 372 | 495 418 | 288 586 444 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2024 | 320 000 |  | 387 074 454 |  | 387 394 454 | 387 394 454 |
 | + | Consommation 2024 | 10 838 528 | 57 420 | 401 100 374 |  | 411 996 322 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 983 161 |  | 4 240 399 |  | 5 223 560 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2024 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2024 | 983 161 |  | 4 240 399 |  | 5 223 560 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2024 | 108 671 712 | 6 099 330 | 4 717 426 |  | 119 488 468 | 119 488 468 |
 | + | Consommation 2024 | 91 476 921 | 5 669 055 | 4 041 567 |  | 101 187 543 |  |
 | Total des AE prévues en LFI 262 997 965 49 868 677 516 716 154 0 |  |  |  |  |  | 829 582 796 | 829 582 796 |
@@ -13245,8 +13245,8 @@ Le taux de recettes propres constaté en 2024 s’élève à 20,2  % et excèd
 | + | Consommation 2024 | 157 480 435 | 32 854 055 | 98 284 823 | -48 932 | 288 570 381 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2024 | 320 000 |  | 385 247 753 |  | 385 567 753 | 385 567 753 |
 | + | Consommation 2024 | 10 746 284 | 54 971 | 401 120 470 |  | 411 921 724 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 982 578 |  | 4 240 399 |  | 5 222 978 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2024 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2024 | 982 578 |  | 4 240 399 |  | 5 222 978 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2024 | 108 109 734 | 6 099 330 | 4 717 426 |  | 118 926 490 | 118 926 490 |
 | + | Consommation 2024 | 91 507 456 | 5 730 881 | 4 041 567 |  | 101 279 903 |  |
 | Total des CP prévus en LFI 262 435 987 52 912 534 509 051 993 0 |  |  |  |  |  | 824 400 514 | 824 400 514 |
@@ -13462,8 +13462,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 288 586 444 | 288 586 444 |  | 288 570 381 | 288 570 381 |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 387 394 454 | 387 394 454 |  | 385 567 753 | 385 567 753 |
 | + | Consommation |  | 411 996 322 | 411 996 322 |  | 411 921 724 | 411 921 724 |
-| 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  |  | 5 223 560 | 5 223 560 |  | 5 222 978 | 5 222 978 |
+| 03 – Langue française et langues de France | Prévision LFI |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation |  | 5 223 560 | 5 223 560 |  | 5 222 978 | 5 222 978 |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 119 488 468 | 119 488 468 |  | 118 926 490 | 118 926 490 |
 | + | Consommation |  | 101 187 543 | 101 187 543 |  | 101 279 903 | 101 279 903 |
 | Total des crédits prévus en LFI * |  | 0 | 829 582 796 | 829 582 796 | 0 | 824 400 514 | 824 400 514 |

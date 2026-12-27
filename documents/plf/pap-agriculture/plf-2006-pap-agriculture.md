@@ -246,19 +246,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux territoires et aux acteurs |  |  |  |  |  |  |
-|  | ruraux |  | 1.067.129 | 297.000 | 32.488.199 | 33.852.328 |  |
+| 01 | Soutien aux territoires et aux acteurs ruraux |  | 1.067.129 | 297.000 | 32.488.199 | 33.852.328 |  |
 | › 02 | Politique du cheval |  | 33.010.390 |  | 15.553.956 | 48.564.346 | 4.000 |
-| › 03 | Appui au renouvellement des |  |  |  |  |  |  |
-|  | exploitations agricoles |  | 4.530.920 |  | 566.120.398 | 570.651.318 |  |
-| › 04 | Modernisation des exploitations et |  |  |  |  |  |  |
-|  | maîtrise des pollutions | 0 |  |  | 497.439.391 | 497.439.391 |  |
-| › 05 | Mesures agro-environnementales et |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 722.703.057 | 722.703.057 |  |
-| › 06 | Gestion durable des pêches maritimes |  |  |  |  |  |  |
-|  | et de l’aquaculture | 30.000 | 7.380.000 |  | 24.600.000 | 32.010.000 | 2.510.000 |
-| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et |  |  |  |  |  |  |
-|  | orientation des marchés et de la forêt | 383.031.004 | 67.265.923 | 4.000.000 | 22.486.000 | 476.782.927 | 1.050.000 |
+| › 03 | Appui au renouvellement des exploitations agricoles |  | 4.530.920 |  | 566.120.398 | 570.651.318 |  |
+| › 04 | Modernisation des exploitations et maîtrise des pollutions | 0 |  |  | 497.439.391 | 497.439.391 |  |
+| › 05 | Mesures agro-environnementales et territoriales |  |  |  | 722.703.057 | 722.703.057 |  |
+| › 06 | Gestion durable des pêches maritimes et de l’aquaculture | 30.000 | 7.380.000 |  | 24.600.000 | 32.010.000 | 2.510.000 |
+| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | 383.031.004 | 67.265.923 | 4.000.000 | 22.486.000 | 476.782.927 | 1.050.000 |
 | Totaux |  | 383.061.004 | 113.254.362 | 4.297.000 | 1.881.391.001 | 2.382.003.367 | 3.564.000 |
 <!-- /tableau -->
 
@@ -269,19 +263,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux territoires et aux acteurs |  |  |  |  |  |  |
-|  | ruraux |  | 1.367.129 | 296.000 | 40.635.999 | 42.299.128 |  |
+| 01 | Soutien aux territoires et aux acteurs ruraux |  | 1.367.129 | 296.000 | 40.635.999 | 42.299.128 |  |
 | › 02 | Politique du cheval |  | 33.010.390 |  | 15.553.956 | 48.564.346 | 4.000 |
-| › 03 | Appui au renouvellement des |  |  |  |  |  |  |
-|  | exploitations agricoles |  | 4.530.920 |  | 231.672.593 | 236.203.513 |  |
-| › 04 | Modernisation des exploitations et |  |  |  |  |  |  |
-|  | maîtrise des pollutions | 0 |  |  | 139.218.698 | 139.218.698 |  |
-| › 05 | Mesures agro-environnementales et |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 499.573.165 | 499.573.165 |  |
-| › 06 | Gestion durable des pêches maritimes |  |  |  |  |  |  |
-|  | et de l’aquaculture | 30.000 | 7.380.000 |  | 24.600.000 | 32.010.000 | 2.510.000 |
-| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et |  |  |  |  |  |  |
-|  | orientation des marchés et de la forêt | 383.031.004 | 67.265.923 | 4.000.000 | 22.486.000 | 476.782.927 | 1.050.000 |
+| › 03 | Appui au renouvellement des exploitations agricoles |  | 4.530.920 |  | 231.672.593 | 236.203.513 |  |
+| › 04 | Modernisation des exploitations et maîtrise des pollutions | 0 |  |  | 139.218.698 | 139.218.698 |  |
+| › 05 | Mesures agro-environnementales et territoriales |  |  |  | 499.573.165 | 499.573.165 |  |
+| › 06 | Gestion durable des pêches maritimes et de l’aquaculture | 30.000 | 7.380.000 |  | 24.600.000 | 32.010.000 | 2.510.000 |
+| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | 383.031.004 | 67.265.923 | 4.000.000 | 22.486.000 | 476.782.927 | 1.050.000 |
 | Totaux |  | 383.061.004 | 113.554.362 | 4.296.000 | 973.740.411 | 1.474.651.777 | 3.564.000 |
 <!-- /tableau -->
 
@@ -298,19 +286,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux territoires et aux acteurs |  |  |  |  |  |  |
-|  | ruraux |  | 1.604.988 | 297.000 | 41.718.611 | 43.620.599 |  |
+| 01 | Soutien aux territoires et aux acteurs ruraux |  | 1.604.988 | 297.000 | 41.718.611 | 43.620.599 |  |
 | › 02 | Politique du cheval |  | 28.049.920 |  | 22.597.657 | 50.647.577 |  |
-| › 03 | Appui au renouvellement des |  |  |  |  |  |  |
-|  | exploitations agricoles |  | 4.530.920 |  | 289.373.165 | 293.904.085 |  |
-| › 04 | Modernisation des exploitations et |  |  |  |  |  |  |
-|  | maîtrise des pollutions |  |  |  | 189.540.207 | 189.540.207 |  |
-| › 05 | Mesures agro-environnementales et |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 763.237.582 | 763.237.582 |  |
-| › 06 | Gestion durable des pêches maritimes |  |  |  |  |  |  |
-|  | et de l’aquaculture | 30.000 | 5.824.183 |  | 26.629.817 | 32.484.000 |  |
-| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et |  |  |  |  |  |  |
-|  | orientation des marchés et de la forêt | 374.237.274 | 68.675.567 | 4.000.000 | 24.486.000 | 471.398.841 |  |
+| › 03 | Appui au renouvellement des exploitations agricoles |  | 4.530.920 |  | 289.373.165 | 293.904.085 |  |
+| › 04 | Modernisation des exploitations et maîtrise des pollutions |  |  |  | 189.540.207 | 189.540.207 |  |
+| › 05 | Mesures agro-environnementales et territoriales |  |  |  | 763.237.582 | 763.237.582 |  |
+| › 06 | Gestion durable des pêches maritimes et de l’aquaculture | 30.000 | 5.824.183 |  | 26.629.817 | 32.484.000 |  |
+| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | 374.237.274 | 68.675.567 | 4.000.000 | 24.486.000 | 471.398.841 |  |
 | Totaux |  | 374.267.274 | 108.685.578 | 4.297.000 | 1.357.583.039 | 1.844.832.891 |  |
 <!-- /tableau -->
 
@@ -321,19 +303,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux territoires et aux acteurs |  |  |  |  |  |  |
-|  | ruraux |  | 1.677.988 | 296.000 | 42.432.611 | 44.406.599 |  |
+| 01 | Soutien aux territoires et aux acteurs ruraux |  | 1.677.988 | 296.000 | 42.432.611 | 44.406.599 |  |
 | › 02 | Politique du cheval |  | 28.049.920 |  | 22.063.657 | 50.113.577 |  |
-| › 03 | Appui au renouvellement des |  |  |  |  |  |  |
-|  | exploitations agricoles |  | 4.530.920 |  | 227.899.708 | 232.430.628 |  |
-| › 04 | Modernisation des exploitations et |  |  |  |  |  |  |
-|  | maîtrise des pollutions |  |  |  | 71.177.207 | 71.177.207 |  |
-| › 05 | Mesures agro-environnementales et |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 587.458.039 | 587.458.039 |  |
-| › 06 | Gestion durable des pêches maritimes |  |  |  |  |  |  |
-|  | et de l’aquaculture | 30.000 | 5.824.183 |  | 26.518.817 | 32.373.000 |  |
-| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et |  |  |  |  |  |  |
-|  | orientation des marchés et de la forêt | 374.237.274 | 68.675.567 | 4.000.000 | 24.486.000 | 471.398.841 |  |
+| › 03 | Appui au renouvellement des exploitations agricoles |  | 4.530.920 |  | 227.899.708 | 232.430.628 |  |
+| › 04 | Modernisation des exploitations et maîtrise des pollutions |  |  |  | 71.177.207 | 71.177.207 |  |
+| › 05 | Mesures agro-environnementales et territoriales |  |  |  | 587.458.039 | 587.458.039 |  |
+| › 06 | Gestion durable des pêches maritimes et de l’aquaculture | 30.000 | 5.824.183 |  | 26.518.817 | 32.373.000 |  |
+| › 07 | Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt | 374.237.274 | 68.675.567 | 4.000.000 | 24.486.000 | 471.398.841 |  |
 | Totaux |  | 374.267.274 | 108.758.578 | 4.296.000 | 1.002.036.039 | 1.489.357.891 |  |
 <!-- /tableau -->
 
@@ -2813,13 +2789,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Adaptation des filières à l’évolution des |  |  |  |  |
-|  | marchés | 15.673.210 | 789.612.302 | 805.285.512 |  |
+| 01 | Adaptation des filières à l’évolution des marchés | 15.673.210 | 789.612.302 | 805.285.512 |  |
 | › 02 | Gestion des aléas de production |  | 169.875.018 | 169.875.018 |  |
-| › 03 | Promotion à l’international des produits |  |  |  |  |
-|  | et du modèle agroalimentaire français | 317.066 | 51.243.267 | 51.560.333 |  |
-| › 04 | Gestion des aides nationales et |  |  |  |  |
-|  | communautaires | 164.552.305 |  | 164.552.305 |  |
+| › 03 | Promotion à l’international des produits et du modèle agroalimentaire français | 317.066 | 51.243.267 | 51.560.333 |  |
+| › 04 | Gestion des aides nationales et communautaires | 164.552.305 |  | 164.552.305 |  |
 | Totaux |  | 180.542.581 | 1.010.730.587 | 1.191.273.168 |  |
 <!-- /tableau -->
 
@@ -2830,13 +2803,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Adaptation des filières à l’évolution des |  |  |  |  |
-|  | marchés | 15.673.210 | 471.476.282 | 487.149.492 |  |
+| 01 | Adaptation des filières à l’évolution des marchés | 15.673.210 | 471.476.282 | 487.149.492 |  |
 | › 02 | Gestion des aléas de production |  | 55.110.361 | 55.110.361 |  |
-| › 03 | Promotion à l’international des produits |  |  |  |  |
-|  | et du modèle agroalimentaire français | 317.066 | 34.284.684 | 34.601.750 |  |
-| › 04 | Gestion des aides nationales et |  |  |  |  |
-|  | communautaires | 164.552.305 |  | 164.552.305 |  |
+| › 03 | Promotion à l’international des produits et du modèle agroalimentaire français | 317.066 | 34.284.684 | 34.601.750 |  |
+| › 04 | Gestion des aides nationales et communautaires | 164.552.305 |  | 164.552.305 |  |
 | Totaux |  | 180.542.581 | 560.871.327 | 741.413.908 |  |
 <!-- /tableau -->
 
@@ -4340,13 +4310,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la |  |  |  |  |  |
-|  | filière forêt – bois | 7.187.830 |  | 18.756.137 | 25.943.967 |  |
+| 01 | Développement économique de la filière forêt – bois | 7.187.830 |  | 18.756.137 | 25.943.967 |  |
 | › 02 | Mise en oeuvre du régime forestier | 144.710.000 |  | 11.487.674 | 156.197.674 | 350.000 |
-| › 03 | Amélioration de la gestion et de |  |  |  |  |  |
-|  | l’organisation de la forêt | 18.342.750 |  | 42.148.157 | 60.490.907 |  |
-| › 04 | Prévention des risques et protection de |  |  |  |  |  |
-|  | la forêt | 26.817.222 | 4.820.000 | 20.291.160 | 51.928.382 | 2.500.000 |
+| › 03 | Amélioration de la gestion et de l’organisation de la forêt | 18.342.750 |  | 42.148.157 | 60.490.907 |  |
+| › 04 | Prévention des risques et protection de la forêt | 26.817.222 | 4.820.000 | 20.291.160 | 51.928.382 | 2.500.000 |
 | Totaux |  | 197.057.802 | 4.820.000 | 92.683.128 | 294.560.930 | 2.850.000 |
 <!-- /tableau -->
 
@@ -4357,13 +4324,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement économique de la |  |  |  |  |  |
-|  | filière forêt – bois | 7.187.830 |  | 20.168.410 | 27.356.240 |  |
+| 01 | Développement économique de la filière forêt – bois | 7.187.830 |  | 20.168.410 | 27.356.240 |  |
 | › 02 | Mise en oeuvre du régime forestier | 144.710.000 |  | 9.804.434 | 154.514.434 | 350.000 |
-| › 03 | Amélioration de la gestion et de |  |  |  |  |  |
-|  | l’organisation de la forêt | 18.342.750 |  | 52.477.957 | 70.820.707 |  |
-| › 04 | Prévention des risques et protection de |  |  |  |  |  |
-|  | la forêt | 26.623.645 | 4.815.687 | 19.268.193 | 50.707.525 | 2.500.000 |
+| › 03 | Amélioration de la gestion et de l’organisation de la forêt | 18.342.750 |  | 52.477.957 | 70.820.707 |  |
+| › 04 | Prévention des risques et protection de la forêt | 26.623.645 | 4.815.687 | 19.268.193 | 50.707.525 | 2.500.000 |
 | Totaux |  | 196.864.225 | 4.815.687 | 101.718.994 | 303.398.906 | 2.850.000 |
 <!-- /tableau -->
 
@@ -5657,10 +5621,8 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 160.298.747 | 28.135.712 | 1.035.431 |  | 189.469.890 | 210.000 |
-| 02 | Évaluation de l’impact des politiques |  |  |  |  |  |  |
-|  | publiques et information économique |  | 4.847.616 | 1.165.775 |  | 6.013.391 | 2.133.000 |
-| 03 | Moyens des directions régionales de |  |  |  |  |  |  |
-|  | l’agriculture et de la forêt | 109.566.417 | 11.188.001 |  |  | 120.754.418 | 212.000 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique |  | 4.847.616 | 1.165.775 |  | 6.013.391 | 2.133.000 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt | 109.566.417 | 11.188.001 |  |  | 120.754.418 | 212.000 |
 | 04 | Moyens communs | 66.341.257 | 43.926.530 | 33.898.282 | 1.385.653 | 145.551.722 | 8.000 |
 | Totaux |  | 336.206.421 | 88.097.859 | 36.099.488 | 1.385.653 | 461.789.421 | 2.563.000 |
 <!-- /tableau -->
@@ -5673,10 +5635,8 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 160.298.747 | 28.135.712 | 1.035.431 |  | 189.469.890 | 210.000 |
-| 02 | Évaluation de l’impact des politiques |  |  |  |  |  |  |
-|  | publiques et information économique |  | 4.847.616 | 1.022.438 |  | 5.870.054 | 2.133.000 |
-| 03 | Moyens des directions régionales de |  |  |  |  |  |  |
-|  | l’agriculture et de la forêt | 109.566.417 | 11.188.001 |  |  | 120.754.418 | 212.000 |
+| 02 | Évaluation de l’impact des politiques publiques et information économique |  | 4.847.616 | 1.022.438 |  | 5.870.054 | 2.133.000 |
+| 03 | Moyens des directions régionales de l’agriculture et de la forêt | 109.566.417 | 11.188.001 |  |  | 120.754.418 | 212.000 |
 | 04 | Moyens communs | 66.341.257 | 30.369.750 | 17.801.188 | 1.385.653 | 115.897.848 | 8.000 |
 | Totaux |  | 336.206.421 | 74.541.079 | 19.859.057 | 1.385.653 | 431.992.210 | 2.563.000 |
 <!-- /tableau -->

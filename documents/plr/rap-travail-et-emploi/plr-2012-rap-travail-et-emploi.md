@@ -295,7 +295,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 8 547 183 | 7 736 052 | 9 090 713 | 8 512 048 |
 | › 03 Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 90 600 000 | 21 710 449 | 37 600 000 | 43 120 449 |
 | + | Consommation | 79 373 999 | 22 154 627 | 29 218 361 | 45 793 932 |
-| › 04 Lutte contre le travail illégal |  |  | 916 |  | 916 |
+| › 04 Lutte contre le travail illégal | Consommation |  | 916 |  | 916 |
 | › 05 Fonds national de soutien relatif à la pénibilité | Prévision LFI y.c. FDC et ADP | 10 000 000 |  | 10 000 000 |  |
 | + | Consommation | 2 020 | 10 000 000 | 2 020 | 5 000 000 |
 | 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 864 347 992 | 745 308 088 | 755 524 614 | 749 058 088 |
@@ -5934,8 +5934,8 @@ Cette stagnation relève de deux phénomènes distincts :
 | + |  | Consommation 2012 | 73 054 |  | 7 662 998 | 7 736 052 |  |
 | 03 | Dialogue social et démocratie sociale | Prévision LFI 2012 | 18 910 449 |  | 2 800 000 | 21 710 449 | 21 710 449 |
 | + |  | Consommation 2012 | 17 205 833 | 448 299 | 4 500 495 | 22 154 627 |  |
-| 04 | Lutte contre le travail illégal |  | 916 |  |  | 916 |  |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  |  | 10 000 000 | 10 000 000 |  |
+| 04 | Lutte contre le travail illégal | Consommation 2012 | 916 |  |  | 916 |  |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation 2012 |  |  | 10 000 000 | 10 000 000 |  |
 | Total des AE prévues en LFI |  |  | 43 410 449 |  | 19 894 500 | 63 304 949 | 63 304 949 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+16 469 423 |  |  | \+16 469 423 |  |
@@ -5956,8 +5956,8 @@ Cette stagnation relève de deux phénomènes distincts :
 | + |  | Consommation 2012 | 164 374 |  | 8 347 674 | 8 512 048 |  |
 | 03 | Dialogue social et démocratie sociale | Prévision LFI 2012 | 16 020 449 |  | 27 100 000 | 43 120 449 | 43 120 449 |
 | + |  | Consommation 2012 | 17 796 013 | 453 319 | 27 544 600 | 45 793 932 |  |
-| 04 | Lutte contre le travail illégal |  | 916 |  |  | 916 |  |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  |  | 5 000 000 | 5 000 000 |  |
+| 04 | Lutte contre le travail illégal | Consommation 2012 | 916 |  |  | 916 |  |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation 2012 |  |  | 5 000 000 | 5 000 000 |  |
 | Total des CP prévus en LFI |  |  | 37 520 449 |  | 43 064 500 | 80 584 949 | 80 584 949 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+15 819 687 |  |  | \+15 819 687 |  |
@@ -6175,8 +6175,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 | + |  | Consommation |  | 7 736 052 | 7 736 052 |  | 8 512 048 | 8 512 048 |
 | 03 | Dialogue social et démocratie sociale | Prévision LFI |  | 21 710 449 | 21 710 449 |  | 43 120 449 | 43 120 449 |
 | + |  | Consommation |  | 22 154 627 | 22 154 627 |  | 45 793 932 | 45 793 932 |
-| 04 | Lutte contre le travail illégal |  |  | 916 | 916 |  | 916 | 916 |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  | 10 000 000 | 10 000 000 |  | 5 000 000 | 5 000 000 |
+| 04 | Lutte contre le travail illégal | Consommation |  | 916 | 916 |  | 916 | 916 |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation |  | 10 000 000 | 10 000 000 |  | 5 000 000 | 5 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 63 304 949 | 63 304 949 |  | 80 584 949 | 80 584 949 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+16 469 423 | \+16 469 423 | 0 | \+15 819 687 | \+15 819 687 |
 | Total des crédits ouverts |  |  | 0 | 79 774 372 | 79 774 372 | 0 | 96 404 636 | 96 404 636 |

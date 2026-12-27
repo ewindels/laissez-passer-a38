@@ -9135,8 +9135,8 @@ Les « micro-folies » ne font plus parties du PITE dans le CCT 2024 – 2027. D
 | + | Consommation 2024 | 1 493 585 |  | 4 954 704 | 6 448 290 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2024 | 500 000 |  | 7 500 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2024 |  |  | 7 246 867 | 7 246 867 |  |
-| 10 – Fonds interministériel pour la transformation de la |  |  | 2 178 491 | 9 429 693 | 11 608 184 | 11 608 184 |
-| Guyane |  | 1 050 242 | 13 286 130 | 14 963 426 | 29 299 797 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2024 |  | 2 178 491 | 9 429 693 | 11 608 184 | 11 608 184 |
+| + | Consommation 2024 | 1 050 242 | 13 286 130 | 14 963 426 | 29 299 797 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2024 |  |  | 57 002 | 57 002 | 57 002 |
 | + | Consommation 2024 |  |  | 53 867 | 53 867 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2024 |  |  | 2 067 544 | 2 067 544 | 2 067 544 |
@@ -9165,8 +9165,8 @@ Les « micro-folies » ne font plus parties du PITE dans le CCT 2024 – 2027. D
 | + | Consommation 2024 | 1 379 571 |  | 4 649 149 | 6 028 720 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2024 | 205 454 |  | 4 000 000 | 4 205 454 | 4 205 454 |
 | + | Consommation 2024 |  |  | 3 345 744 | 3 345 744 |  |
-| 10 – Fonds interministériel pour la transformation de la |  |  | 2 139 239 | 9 400 429 | 11 539 668 | 11 539 668 |
-| Guyane |  | 1 491 994 | 30 783 091 | 16 915 275 | 49 190 360 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2024 |  | 2 139 239 | 9 400 429 | 11 539 668 | 11 539 668 |
+| + | Consommation 2024 | 1 491 994 | 30 783 091 | 16 915 275 | 49 190 360 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2024 |  |  | 658 732 | 658 732 | 658 732 |
 | + | Consommation 2024 |  |  | 622 502 | 622 502 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2024 |  |  | 2 049 874 | 2 049 874 | 2 049 874 |
@@ -9419,8 +9419,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 29 299 797 | 29 299 797 |  | 49 190 360 | 49 190 360 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI |  | 57 002 | 57 002 |  | 658 732 | 658 732 |
 | + | Consommation |  | 53 867 | 53 867 |  | 622 502 | 622 502 |
-| 12 – Service d'incendie et de secours à |  |  | 2 067 544 | 2 067 544 |  | 2 049 874 | 2 049 874 |
-| Wallis-et-Futuna |  |  | 1 931 385 | 1 931 385 |  | 1 882 998 | 1 882 998 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI |  | 2 067 544 | 2 067 544 |  | 2 049 874 | 2 049 874 |
+| + | Consommation |  | 1 931 385 | 1 931 385 |  | 1 882 998 | 1 882 998 |
 | 13 – Plan Sargasses II | Prévision LFI |  | 4 857 770 | 4 857 770 |  | 4 816 500 | 4 816 500 |
 | + | Consommation |  | 4 490 476 | 4 490 476 |  | 4 493 690 | 4 493 690 |
 | Total des crédits prévus en LFI * |  | 0 | 80 646 350 | 80 646 350 | 0 | 33 151 556 | 33 151 556 |

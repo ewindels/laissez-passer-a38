@@ -333,11 +333,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement des infrastructures |  |  |  |  |  |  |
-|  | routières |  | 197.150.000 | 20.000.000 | 29.000.000 | 246.150.000 | 1.900.000.000 |
+| 01 | Développement des infrastructures routières |  | 197.150.000 | 20.000.000 | 29.000.000 | 246.150.000 | 1.900.000.000 |
 | › 02 | Entretien et exploitation |  | 172.485.000 | 447.481.000 | 262.000 | 620.228.000 | 43.200.000 |
-| › 03 | Politique technique, action |  |  |  |  |  |  |
-|  | internationale et soutien au programme | 14.097.000 | 14.619.000 |  |  | 28.716.000 | 4.700.000 |
+| › 03 | Politique technique, action internationale et soutien au programme | 14.097.000 | 14.619.000 |  |  | 28.716.000 | 4.700.000 |
 | Totaux |  | 14.097.000 | 384.254.000 | 467.481.000 | 29.262.000 | 895.094.000 | 1.947.900.000 |
 <!-- /tableau -->
 
@@ -348,11 +346,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement des infrastructures |  |  |  |  |  |  |
-|  | routières |  | 197.150.000 | 80.000.000 | 17.000.000 | 294.150.000 | 1.900.000.000 |
+| 01 | Développement des infrastructures routières |  | 197.150.000 | 80.000.000 | 17.000.000 | 294.150.000 | 1.900.000.000 |
 | › 02 | Entretien et exploitation |  | 172.485.000 | 418.981.000 | 262.000 | 591.728.000 | 38.200.000 |
-| › 03 | Politique technique, action |  |  |  |  |  |  |
-|  | internationale et soutien au programme | 14.097.000 | 14.619.000 |  |  | 28.716.000 | 4.700.000 |
+| › 03 | Politique technique, action internationale et soutien au programme | 14.097.000 | 14.619.000 |  |  | 28.716.000 | 4.700.000 |
 | Totaux |  | 14.097.000 | 384.254.000 | 498.981.000 | 17.262.000 | 914.594.000 | 1.942.900.000 |
 <!-- /tableau -->
 
@@ -1590,13 +1586,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Observation, prospective, réglementation et soutien au |  |  |  |  |  |  |
-|  | programme | 13.124.000 | 2.450.000 | 7.000.000 | 2.250.000 | 24.824.000 |  |
-| › 02 | Démarches interministérielles et |  |  |  |  |  |  |
-|  | communication |  | 22.480.000 |  | 12.020.000 | 34.500.000 |  |
+| 01 | Observation, prospective, réglementation et soutien au programme | 13.124.000 | 2.450.000 | 7.000.000 | 2.250.000 | 24.824.000 |  |
+| › 02 | Démarches interministérielles et communication |  | 22.480.000 |  | 12.020.000 | 34.500.000 |  |
 | › 03 | Éducation routière |  | 10.800.000 | 8.500.000 |  | 19.300.000 |  |
-| › 04 | Gestion du trafic et information des |  |  |  |  |  |  |
-|  | usagers |  | 4.600.000 | 42.400.000 |  | 47.000.000 | 15.520.000 |
+| › 04 | Gestion du trafic et information des usagers |  | 4.600.000 | 42.400.000 |  | 47.000.000 | 15.520.000 |
 | › 05 | Contrôle automatisé |  |  |  |  |  |  |
 | Totaux |  | 13.124.000 | 40.330.000 | 57.900.000 | 14.270.000 | 125.624.000 | 15.520.000 |
 <!-- /tableau -->
@@ -1608,13 +1601,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Observation, prospective, réglementation et soutien au |  |  |  |  |  |  |
-|  | programme | 13.124.000 | 2.350.000 | 6.750.000 | 1.900.000 | 24.124.000 |  |
-| › 02 | Démarches interministérielles et |  |  |  |  |  |  |
-|  | communication |  | 22.480.000 |  | 12.020.000 | 34.500.000 |  |
+| 01 | Observation, prospective, réglementation et soutien au programme | 13.124.000 | 2.350.000 | 6.750.000 | 1.900.000 | 24.124.000 |  |
+| › 02 | Démarches interministérielles et communication |  | 22.480.000 |  | 12.020.000 | 34.500.000 |  |
 | › 03 | Éducation routière |  | 10.970.000 | 5.230.000 |  | 16.200.000 |  |
-| › 04 | Gestion du trafic et information des |  |  |  |  |  |  |
-|  | usagers |  | 4.600.000 | 42.600.000 |  | 47.200.000 | 15.520.000 |
+| › 04 | Gestion du trafic et information des usagers |  | 4.600.000 | 42.600.000 |  | 47.200.000 | 15.520.000 |
 | › 05 | Contrôle automatisé |  |  |  |  |  |  |
 | Totaux |  | 13.124.000 | 40.400.000 | 54.580.000 | 13.920.000 | 122.024.000 | 15.520.000 |
 <!-- /tableau -->
@@ -2941,14 +2931,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Infrastructures de transports collectifs |  |  |  |  |  |  |
-|  | et ferroviaires |  | 197.150.000 |  | 2.086.251.000 | 2.283.401.000 | 311.060.000 |
-| › 02 | Régulation, contrôle, sécurité et sûreté |  |  |  |  |  |  |
-|  | des services de transports terrestres |  | 3.867.000 | 3.108.000 | 138.090.000 | 145.065.000 | 4.740.000 |
-| › 03 | Infrastructures fluviales et portuaires et |  |  |  |  |  |  |
-|  | aménagement du littoral |  | 66.411.208 | 6.000.000 | 56.544.792 | 128.956.000 | 77.940.000 |
-| › 04 | Régulation et contrôle dans les domaines des transports fluviaux et |  |  |  |  |  |  |
-|  | maritimes |  | 1.885.000 | 600.000 | 8.270.000 | 10.755.000 | 1.000.000 |
+| 01 | Infrastructures de transports collectifs et ferroviaires |  | 197.150.000 |  | 2.086.251.000 | 2.283.401.000 | 311.060.000 |
+| › 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 3.867.000 | 3.108.000 | 138.090.000 | 145.065.000 | 4.740.000 |
+| › 03 | Infrastructures fluviales et portuaires et aménagement du littoral |  | 66.411.208 | 6.000.000 | 56.544.792 | 128.956.000 | 77.940.000 |
+| › 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes |  | 1.885.000 | 600.000 | 8.270.000 | 10.755.000 | 1.000.000 |
 | › 05 | Inspection du travail des transports |  | 45.000 |  |  | 45.000 |  |
 | › 06 | Soutien au programme | 25.454.000 | 9.110.000 |  |  | 34.564.000 | 600.000 |
 | Totaux |  | 25.454.000 | 278.468.208 | 9.708.000 | 2.289.155.792 | 2.602.786.000 | 395.340.000 |
@@ -2961,14 +2947,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Infrastructures de transports collectifs |  |  |  |  |  |  |
-|  | et ferroviaires |  | 197.150.000 |  | 2.159.601.000 | 2.356.751.000 | 239.700.000 |
-| › 02 | Régulation, contrôle, sécurité et sûreté |  |  |  |  |  |  |
-|  | des services de transports terrestres |  | 3.347.000 | 2.953.000 | 135.985.000 | 142.285.000 | 4.740.000 |
-| › 03 | Infrastructures fluviales et portuaires et |  |  |  |  |  |  |
-|  | aménagement du littoral |  | 66.411.208 | 5.530.000 | 56.544.792 | 128.486.000 | 135.839.000 |
-| › 04 | Régulation et contrôle dans les domaines des transports fluviaux et |  |  |  |  |  |  |
-|  | maritimes |  | 1.660.000 | 430.000 | 7.270.000 | 9.360.000 | 1.000.000 |
+| 01 | Infrastructures de transports collectifs et ferroviaires |  | 197.150.000 |  | 2.159.601.000 | 2.356.751.000 | 239.700.000 |
+| › 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres |  | 3.347.000 | 2.953.000 | 135.985.000 | 142.285.000 | 4.740.000 |
+| › 03 | Infrastructures fluviales et portuaires et aménagement du littoral |  | 66.411.208 | 5.530.000 | 56.544.792 | 128.486.000 | 135.839.000 |
+| › 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes |  | 1.660.000 | 430.000 | 7.270.000 | 9.360.000 | 1.000.000 |
 | › 05 | Inspection du travail des transports |  | 45.000 |  |  | 45.000 |  |
 | › 06 | Soutien au programme | 25.454.000 | 9.110.000 |  |  | 34.564.000 | 600.000 |
 | Totaux |  | 25.454.000 | 277.723.208 | 8.913.000 | 2.359.400.792 | 2.671.491.000 | 381.879.000 |
@@ -5318,8 +5300,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6.424.400 | 13.561.000 | 2.173.000 | 22.158.400 | 3.621.756 |
-| 02 | Gens de mer et enseignement |  |  |  |  |  |  |
-|  | maritime |  | 3.686.000 | 914.000 | 5.903.000 | 10.503.000 | 543.168 |
+| 02 | Gens de mer et enseignement maritime |  | 3.686.000 | 914.000 | 5.903.000 | 10.503.000 | 543.168 |
 | 03 | Flotte de commerce |  |  |  | 73.100.000 | 73.100.000 |  |
 | 04 | Action interministérielle de la mer |  | 5.237.000 | 5.320.000 |  | 10.557.000 | 285.775 |
 | 05 | Soutien au programme | 15.414.000 | 9.415.000 | 800.000 |  | 25.629.000 | 60.000 |
@@ -5334,8 +5315,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes |  | 6.424.400 | 15.345.000 | 2.173.000 | 23.942.400 | 3.621.701 |
-| 02 | Gens de mer et enseignement |  |  |  |  |  |  |
-|  | maritime |  | 3.686.000 | 910.000 | 5.903.000 | 10.499.000 | 228.674 |
+| 02 | Gens de mer et enseignement maritime |  | 3.686.000 | 910.000 | 5.903.000 | 10.499.000 | 228.674 |
 | 03 | Flotte de commerce |  |  |  | 73.100.000 | 73.100.000 |  |
 | 04 | Action interministérielle de la mer |  | 5.237.000 | 4.620.000 |  | 9.857.000 | 561.500 |
 | 05 | Soutien au programme | 15.414.000 | 9.415.000 | 620.000 |  | 25.449.000 | 60.000 |
@@ -6754,13 +6734,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Affaires techniques, prospective et |  |  |  |  |  |  |
-|  | soutien au programme | 25.608.269 | 17.680.000 | 8.340.000 | 1.640.000 | 53.268.269 |  |
+| 01 | Affaires techniques, prospective et soutien au programme | 25.608.269 | 17.680.000 | 8.340.000 | 1.640.000 | 53.268.269 |  |
 | 02 | Régulation du transport aérien | 5.281.090 | 1.880.000 | 520.000 | 10.000 | 7.691.090 |  |
 | 03 | Régulation des aéroports | 14.411.846 | 5.970.000 | 13.440.000 | 36.950.000 | 70.771.846 | 1.500.000 |
 | 04 | Enquêtes de sécurité aérienne | 8.383.358 | 3.640.000 | 1.200.000 |  | 13.223.358 |  |
-| 05 | Autorité de contrôle des nuisances |  |  |  |  |  |  |
-|  | sonores aéroportuaires (ACNUSA) | 720.000 | 330.000 |  |  | 1.050.000 |  |
+| 05 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 720.000 | 330.000 |  |  | 1.050.000 |  |
 | Totaux |  | 54.404.563 | 29.500.000 | 23.500.000 | 38.600.000 | 146.004.563 | 1.500.000 |
 <!-- /tableau -->
 
@@ -6771,13 +6749,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Affaires techniques, prospective et |  |  |  |  |  |  |
-|  | soutien au programme | 25.608.269 | 17.680.000 | 9.240.000 | 1.640.000 | 54.168.269 |  |
+| 01 | Affaires techniques, prospective et soutien au programme | 25.608.269 | 17.680.000 | 9.240.000 | 1.640.000 | 54.168.269 |  |
 | 02 | Régulation du transport aérien | 5.281.090 | 1.880.000 | 1.170.000 | 19.610.000 | 27.941.090 |  |
 | 03 | Régulation des aéroports | 14.411.846 | 5.870.000 | 13.180.000 | 36.950.000 | 70.411.846 | 1.500.000 |
 | 04 | Enquêtes de sécurité aérienne | 8.383.358 | 2.600.000 | 1.200.000 |  | 12.183.358 |  |
-| 05 | Autorité de contrôle des nuisances |  |  |  |  |  |  |
-|  | sonores aéroportuaires (ACNUSA) | 720.000 | 330.000 |  |  | 1.050.000 |  |
+| 05 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 720.000 | 330.000 |  |  | 1.050.000 |  |
 | Totaux |  | 54.404.563 | 28.360.000 | 24.790.000 | 58.200.000 | 165.754.563 | 1.500.000 |
 <!-- /tableau -->
 
@@ -8127,10 +8103,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Observation et prévision |  |  |
-|  | météorologiques | 137.610.947 |  |
-| › 02 | Recherche dans le domaine |  |  |
-|  | météorologique | 17.772.580 |  |
+| 01 | Observation et prévision météorologiques | 137.610.947 |  |
+| › 02 | Recherche dans le domaine météorologique | 17.772.580 |  |
 | Totaux |  | 155.383.527 |  |
 <!-- /tableau -->
 
@@ -8141,10 +8115,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Observation et prévision |  |  |
-|  | météorologiques | 137.610.947 |  |
-| › 02 | Recherche dans le domaine |  |  |
-|  | météorologique | 17.772.580 |  |
+| 01 | Observation et prévision météorologiques | 137.610.947 |  |
+| › 02 | Recherche dans le domaine météorologique | 17.772.580 |  |
 | Totaux |  | 155.383.527 |  |
 <!-- /tableau -->
 
@@ -9008,28 +8980,18 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Programmation économique et |  |  |  |  |  |  |
-|  | financière |  | 3.100.000 |  |  | 3.100.000 |  |
+| 01 | Programmation économique et financière |  | 3.100.000 |  |  | 3.100.000 |  |
 | › 02 | Fonction juridique |  | 2.600.000 |  |  | 2.600.000 |  |
-| › 03 | Politique et gestion des moyens |  |  |  |  |  |  |
-|  | généraux et de l’immobilier |  | 244.850.731 | 29.660.000 |  | 274.510.731 | 133.050.000 |
-| › 04 | Politique et gestion des systèmes |  |  |  |  |  |  |
-|  | d’information et des réseaux |  | 10.300.000 |  |  | 10.300.000 |  |
-| › 05 | Gestion opérationnelle des ressources |  |  |  |  |  |  |
-|  | humaines | 77.062.000 | 39.704.000 | 0 | 1.000.000 | 117.766.000 | 400.000 |
+| › 03 | Politique et gestion des moyens généraux et de l’immobilier |  | 244.850.731 | 29.660.000 |  | 274.510.731 | 133.050.000 |
+| › 04 | Politique et gestion des systèmes d’information et des réseaux |  | 10.300.000 |  |  | 10.300.000 |  |
+| › 05 | Gestion opérationnelle des ressources humaines | 77.062.000 | 39.704.000 | 0 | 1.000.000 | 117.766.000 | 400.000 |
 | › 06 | Documentation et archives |  | 1.210.000 |  |  | 1.210.000 |  |
-| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et |  |  |  |  |  |  |
-|  | pilotage des politiques d’équipement" | 529.802.170 |  |  |  | 529.802.170 | 3.560.000 |
-| › 08 | Personnels oeuvrant pour les politiques du programme "réseau |  |  |  |  |  |  |
-|  | routier national" | 1.391.379.000 |  |  |  | 1.391.379.000 | 26.210.000 |
-| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité |  |  |  |  |  |  |
-|  | routière" | 132.240.000 |  |  |  | 132.240.000 |  |
-| › 10 | Personnels oeuvrant pour les politiques du programme "transports |  |  |  |  |  |  |
-|  | terrestres et maritimes" | 340.110.000 |  |  |  | 340.110.000 | 270.000 |
-| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et |  |  |  |  |  |  |
-|  | affaires maritimes" | 166.386.071 |  |  |  | 166.386.071 |  |
-| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en |  |  |  |  |  |  |
-|  | matière d’équipement" | 45.626.920 |  |  |  | 45.626.920 |  |
+| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et pilotage des politiques d’équipement" | 529.802.170 |  |  |  | 529.802.170 | 3.560.000 |
+| › 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | 1.391.379.000 |  |  |  | 1.391.379.000 | 26.210.000 |
+| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | 132.240.000 |  |  |  | 132.240.000 |  |
+| › 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | 340.110.000 |  |  |  | 340.110.000 | 270.000 |
+| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | 166.386.071 |  |  |  | 166.386.071 |  |
+| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | 45.626.920 |  |  |  | 45.626.920 |  |
 | › 13 | Personnels oeuvrant pour les politiques du programme |  |  |  |  |  |  |
 | › | "aménagement urbanisme et |  |  |  |  |  |  |
 |  | , ingéniérie publique" | 826.062.000 |  |  |  | 826.062.000 |  |
@@ -9070,28 +9032,18 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Programmation économique et |  |  |  |  |  |  |
-|  | financière |  | 3.100.000 |  |  | 3.100.000 |  |
+| 01 | Programmation économique et financière |  | 3.100.000 |  |  | 3.100.000 |  |
 | › 02 | Fonction juridique |  | 2.600.000 |  |  | 2.600.000 |  |
-| › 03 | Politique et gestion des moyens |  |  |  |  |  |  |
-|  | généraux et de l’immobilier |  | 244.850.731 | 28.160.000 |  | 273.010.731 | 133.050.000 |
-| › 04 | Politique et gestion des systèmes |  |  |  |  |  |  |
-|  | d’information et des réseaux |  | 10.300.000 |  |  | 10.300.000 |  |
-| › 05 | Gestion opérationnelle des ressources |  |  |  |  |  |  |
-|  | humaines | 77.062.000 | 35.444.000 |  | 500.000 | 113.006.000 | 400.000 |
+| › 03 | Politique et gestion des moyens généraux et de l’immobilier |  | 244.850.731 | 28.160.000 |  | 273.010.731 | 133.050.000 |
+| › 04 | Politique et gestion des systèmes d’information et des réseaux |  | 10.300.000 |  |  | 10.300.000 |  |
+| › 05 | Gestion opérationnelle des ressources humaines | 77.062.000 | 35.444.000 |  | 500.000 | 113.006.000 | 400.000 |
 | › 06 | Documentation et archives |  | 1.210.000 |  |  | 1.210.000 |  |
-| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et |  |  |  |  |  |  |
-|  | pilotage des politiques d’équipement" | 529.802.170 |  |  |  | 529.802.170 | 3.560.000 |
-| › 08 | Personnels oeuvrant pour les politiques du programme "réseau |  |  |  |  |  |  |
-|  | routier national" | 1.391.379.000 |  |  |  | 1.391.379.000 | 26.210.000 |
-| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité |  |  |  |  |  |  |
-|  | routière" | 132.240.000 |  |  |  | 132.240.000 |  |
-| › 10 | Personnels oeuvrant pour les politiques du programme "transports |  |  |  |  |  |  |
-|  | terrestres et maritimes" | 340.110.000 |  |  |  | 340.110.000 | 270.000 |
-| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et |  |  |  |  |  |  |
-|  | affaires maritimes" | 166.386.071 |  |  |  | 166.386.071 |  |
-| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en |  |  |  |  |  |  |
-|  | matière d’équipement" | 45.626.920 |  |  |  | 45.626.920 |  |
+| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et pilotage des politiques d’équipement" | 529.802.170 |  |  |  | 529.802.170 | 3.560.000 |
+| › 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | 1.391.379.000 |  |  |  | 1.391.379.000 | 26.210.000 |
+| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | 132.240.000 |  |  |  | 132.240.000 |  |
+| › 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | 340.110.000 |  |  |  | 340.110.000 | 270.000 |
+| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | 166.386.071 |  |  |  | 166.386.071 |  |
+| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | 45.626.920 |  |  |  | 45.626.920 |  |
 | › 13 | Personnels oeuvrant pour les politiques du programme |  |  |  |  |  |  |
 | › | "aménagement urbanisme et |  |  |  |  |  |  |
 |  | , ingéniérie publique" | 826.062.000 |  |  |  | 826.062.000 |  |
@@ -9130,28 +9082,18 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Programmation économique et |  |  |  |  |  |  |
-|  | financière |  | 270.114 |  |  | 270.114 |  |
+| 01 | Programmation économique et financière |  | 270.114 |  |  | 270.114 |  |
 | › 02 | Fonction juridique |  | 8.103.816 |  |  | 8.103.816 |  |
-| › 03 | Politique et gestion des moyens |  |  |  |  |  |  |
-|  | généraux et de l’immobilier |  | 237.807.194 | 13.470.000 | 1.000.000 | 252.277.194 |  |
-| › 04 | Politique et gestion des systèmes |  |  |  |  |  |  |
-|  | d’information et des réseaux |  | 20.493.019 | 1.220.505 |  | 21.713.524 |  |
-| › 05 | Gestion opérationnelle des ressources |  |  |  |  |  |  |
-|  | humaines | 91.936.480 | 9.598.872 |  |  | 101.535.352 |  |
+| › 03 | Politique et gestion des moyens généraux et de l’immobilier |  | 237.807.194 | 13.470.000 | 1.000.000 | 252.277.194 |  |
+| › 04 | Politique et gestion des systèmes d’information et des réseaux |  | 20.493.019 | 1.220.505 |  | 21.713.524 |  |
+| › 05 | Gestion opérationnelle des ressources humaines | 91.936.480 | 9.598.872 |  |  | 101.535.352 |  |
 | › 06 | Documentation et archives |  | 494.203 |  |  | 494.203 |  |
-| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et |  |  |  |  |  |  |
-|  | pilotage des politiques d’équipement" | 516.999.521 | 10.013.594 |  |  | 527.013.115 |  |
-| › 08 | Personnels oeuvrant pour les politiques du programme "réseau |  |  |  |  |  |  |
-|  | routier national" | 1.355.588.999 | 1.754.297 |  |  | 1.357.343.296 |  |
-| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité |  |  |  |  |  |  |
-|  | routière" | 129.206.000 | 272.782 |  |  | 129.478.782 |  |
-| › 10 | Personnels oeuvrant pour les politiques du programme "transports |  |  |  |  |  |  |
-|  | terrestres et maritimes" | 330.158.246 | 306.789 | 1.145 |  | 330.466.180 |  |
-| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et |  |  |  |  |  |  |
-|  | affaires maritimes" | 163.223.572 | 227.477 |  |  | 163.451.049 |  |
-| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en |  |  |  |  |  |  |
-|  | matière d’équipement" | 44.255.000 | 151.252 |  |  | 44.406.252 |  |
+| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et pilotage des politiques d’équipement" | 516.999.521 | 10.013.594 |  |  | 527.013.115 |  |
+| › 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | 1.355.588.999 | 1.754.297 |  |  | 1.357.343.296 |  |
+| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | 129.206.000 | 272.782 |  |  | 129.478.782 |  |
+| › 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | 330.158.246 | 306.789 | 1.145 |  | 330.466.180 |  |
+| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | 163.223.572 | 227.477 |  |  | 163.451.049 |  |
+| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | 44.255.000 | 151.252 |  |  | 44.406.252 |  |
 | › 13 | Personnels oeuvrant pour les politiques du programme |  |  |  |  |  |  |
 | › | "aménagement urbanisme et |  |  |  |  |  |  |
 |  | , ingéniérie publique" | 803.375.000 | 3.009.565 |  |  | 806.384.565 |  |
@@ -9192,28 +9134,18 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Programmation économique et |  |  |  |  |  |  |
-|  | financière |  | 270.114 |  |  | 270.114 |  |
+| 01 | Programmation économique et financière |  | 270.114 |  |  | 270.114 |  |
 | › 02 | Fonction juridique |  | 8.103.816 |  |  | 8.103.816 |  |
-| › 03 | Politique et gestion des moyens |  |  |  |  |  |  |
-|  | généraux et de l’immobilier |  | 236.773.397 | 8.323.000 | 0 | 245.096.397 |  |
-| › 04 | Politique et gestion des systèmes |  |  |  |  |  |  |
-|  | d’information et des réseaux |  | 20.493.019 | 1.220.505 |  | 21.713.524 |  |
-| › 05 | Gestion opérationnelle des ressources |  |  |  |  |  |  |
-|  | humaines | 91.936.480 | 9.598.872 |  |  | 101.535.352 |  |
+| › 03 | Politique et gestion des moyens généraux et de l’immobilier |  | 236.773.397 | 8.323.000 | 0 | 245.096.397 |  |
+| › 04 | Politique et gestion des systèmes d’information et des réseaux |  | 20.493.019 | 1.220.505 |  | 21.713.524 |  |
+| › 05 | Gestion opérationnelle des ressources humaines | 91.936.480 | 9.598.872 |  |  | 101.535.352 |  |
 | › 06 | Documentation et archives |  | 494.203 |  |  | 494.203 |  |
-| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et |  |  |  |  |  |  |
-|  | pilotage des politiques d’équipement" | 516.999.521 | 10.013.594 |  |  | 527.013.115 |  |
-| › 08 | Personnels oeuvrant pour les politiques du programme "réseau |  |  |  |  |  |  |
-|  | routier national" | 1.355.588.999 | 1.754.297 |  |  | 1.357.343.296 |  |
-| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité |  |  |  |  |  |  |
-|  | routière" | 129.206.000 | 272.782 |  |  | 129.478.782 |  |
-| › 10 | Personnels oeuvrant pour les politiques du programme "transports |  |  |  |  |  |  |
-|  | terrestres et maritimes" | 330.158.246 | 306.789 | 1.145 |  | 330.466.180 |  |
-| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et |  |  |  |  |  |  |
-|  | affaires maritimes" | 163.223.572 | 227.477 |  |  | 163.451.049 |  |
-| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en |  |  |  |  |  |  |
-|  | matière d’équipement" | 44.255.000 | 151.252 |  |  | 44.406.252 |  |
+| › 07 | Personnels oeuvrant pour les politiques du programme "conduite et pilotage des politiques d’équipement" | 516.999.521 | 10.013.594 |  |  | 527.013.115 |  |
+| › 08 | Personnels oeuvrant pour les politiques du programme "réseau routier national" | 1.355.588.999 | 1.754.297 |  |  | 1.357.343.296 |  |
+| › 09 | Personnels oeuvrant pour les politiques du programme "sécurité routière" | 129.206.000 | 272.782 |  |  | 129.478.782 |  |
+| › 10 | Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes" | 330.158.246 | 306.789 | 1.145 |  | 330.466.180 |  |
+| › 11 | Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes" | 163.223.572 | 227.477 |  |  | 163.451.049 |  |
+| › 12 | Personnels oeuvrant pour les politiques du programme "stratégie en matière d’équipement" | 44.255.000 | 151.252 |  |  | 44.406.252 |  |
 | › 13 | Personnels oeuvrant pour les politiques du programme |  |  |  |  |  |  |
 | › | "aménagement urbanisme et |  |  |  |  |  |  |
 |  | , ingéniérie publique" | 803.375.000 | 3.009.565 |  |  | 806.384.565 |  |

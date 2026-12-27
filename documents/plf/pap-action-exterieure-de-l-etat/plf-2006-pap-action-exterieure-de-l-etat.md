@@ -2061,8 +2061,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16.274.041 | 2.672.000 |  | 1.000.000 | 19.946.041 |  |
-| 02 | Langue et culture française, diversité |  |  |  |  |  |  |
-|  | linguistique et culturelle | 52.023.936 | 26.709.000 | 1.909.000 | 29.514.000 | 110.155.936 | 110.400 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | 52.023.936 | 26.709.000 | 1.909.000 | 29.514.000 | 110.155.936 | 110.400 |
 | 03 | Audiovisuel extérieur | 974.519 |  |  | 141.000.000 | 141.974.519 |  |
 | 04 | Renforcement des échanges scientifiques techniques et |  |  |  |  |  |  |
 |  | , universitaires | 19.790.232 | 1.976.000 |  | 41.250.000 | 63.016.232 | 2.040.000 |
@@ -2077,8 +2076,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | 16.274.041 | 2.672.000 |  | 1.000.000 | 19.946.041 |  |
-| 02 | Langue et culture française, diversité |  |  |  |  |  |  |
-|  | linguistique et culturelle | 52.023.936 | 26.709.000 | 879.000 | 29.514.000 | 109.125.936 | 110.400 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | 52.023.936 | 26.709.000 | 879.000 | 29.514.000 | 109.125.936 | 110.400 |
 | 03 | Audiovisuel extérieur | 974.519 |  |  | 141.000.000 | 141.974.519 |  |
 | 04 | Renforcement des échanges scientifiques techniques et |  |  |  |  |  |  |
 |  | , universitaires | 19.790.232 | 1.976.000 |  | 41.250.000 | 63.016.232 | 2.040.000 |
@@ -3588,10 +3586,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de qualité aux |  |  |  |  |  |
-|  | français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
-| 02 | Service public d’enseignement à |  |  |  |  |  |
-|  | l’étranger |  | 323.000.000 |  | 323.000.000 |  |
+| 01 | Offre d’un service public de qualité aux français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
+| 02 | Service public d’enseignement à l’étranger |  | 323.000.000 |  | 323.000.000 |  |
 | 03 | Instruction des demandes de visa | 47.624.179 |  |  | 47.624.179 |  |
 | 04 | Garantie de l’exercice du droit d’asile | 4.027.009 | 49.000.000 | 321.000 | 53.348.009 |  |
 | Totaux |  | 196.599.658 | 384.269.374 | 22.751.626 | 603.620.658 | 165.000 |
@@ -3604,10 +3600,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de qualité aux |  |  |  |  |  |
-|  | français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
-| 02 | Service public d’enseignement à |  |  |  |  |  |
-|  | l’étranger |  | 323.000.000 |  | 323.000.000 |  |
+| 01 | Offre d’un service public de qualité aux français à l’étranger | 144.948.470 | 12.269.374 | 22.430.626 | 179.648.470 | 165.000 |
+| 02 | Service public d’enseignement à l’étranger |  | 323.000.000 |  | 323.000.000 |  |
 | 03 | Instruction des demandes de visa | 47.624.179 |  |  | 47.624.179 |  |
 | 04 | Garantie de l’exercice du droit d’asile | 4.027.009 | 49.000.000 | 321.000 | 53.348.009 |  |
 | Totaux |  | 196.599.658 | 384.269.374 | 22.751.626 | 603.620.658 | 165.000 |

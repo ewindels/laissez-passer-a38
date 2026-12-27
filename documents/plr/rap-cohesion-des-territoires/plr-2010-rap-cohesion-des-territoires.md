@@ -251,7 +251,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 04 Rénovation urbaine et amélioration du cadre de vie | Prévision LFI y.c. FDC et ADP | 14 033 500 | 32 847 518 | 14 033 500 | 15 556 016 |
 | + | Consommation | 13 487 305 | 32 876 208 | 17 081 959 | 16 695 092 |
 | 331 Rénovation thermique des logements (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
-| › 01 Rénovation thermique des logements privés (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
+| › 01 Rénovation thermique des logements privés (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->

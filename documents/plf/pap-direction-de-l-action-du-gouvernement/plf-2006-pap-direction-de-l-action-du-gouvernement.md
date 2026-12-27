@@ -203,12 +203,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination du travail |  |  |  |  |  |  |
-|  | gouvernemental | 32.873.617 | 10.048.507 | 17.500.000 | 9.850.375 | 70.272.499 | 200.000 |
-| 02 | Coordination de la sécurité et de la |  |  |  |  |  |  |
-|  | défense | 27.845.719 | 64.662.385 | 26.066.433 | 2.512.486 | 121.087.023 |  |
-| 03 | Coordination de la politique |  |  |  |  |  |  |
-|  | européenne | 8.205.910 | 72.000 |  |  | 8.277.910 |  |
+| 01 | Coordination du travail gouvernemental | 32.873.617 | 10.048.507 | 17.500.000 | 9.850.375 | 70.272.499 | 200.000 |
+| 02 | Coordination de la sécurité et de la défense | 27.845.719 | 64.662.385 | 26.066.433 | 2.512.486 | 121.087.023 |  |
+| 03 | Coordination de la politique européenne | 8.205.910 | 72.000 |  |  | 8.277.910 |  |
 | 04 | Coordination sectorielle | 18.869.274 |  |  |  | 18.869.274 |  |
 | 05 | Information administrative | 16.696.055 | 12.720.408 | 1.244.000 |  | 30.660.463 |  |
 | 06 | Instances indépendantes | 3.564.472 | 525.353 |  |  | 4.089.825 |  |
@@ -227,12 +224,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination du travail |  |  |  |  |  |  |
-|  | gouvernemental | 32.873.617 | 10.048.507 | 21.376.000 | 9.850.375 | 74.148.499 | 200.000 |
-| 02 | Coordination de la sécurité et de la |  |  |  |  |  |  |
-|  | défense | 27.845.719 | 64.533.314 | 25.165.504 | 2.432.486 | 119.977.023 |  |
-| 03 | Coordination de la politique |  |  |  |  |  |  |
-|  | européenne | 8.205.910 | 72.000 |  |  | 8.277.910 |  |
+| 01 | Coordination du travail gouvernemental | 32.873.617 | 10.048.507 | 21.376.000 | 9.850.375 | 74.148.499 | 200.000 |
+| 02 | Coordination de la sécurité et de la défense | 27.845.719 | 64.533.314 | 25.165.504 | 2.432.486 | 119.977.023 |  |
+| 03 | Coordination de la politique européenne | 8.205.910 | 72.000 |  |  | 8.277.910 |  |
 | 04 | Coordination sectorielle | 18.869.274 |  |  |  | 18.869.274 |  |
 | 05 | Information administrative | 16.696.055 | 12.720.408 | 1.062.000 |  | 30.478.463 |  |
 | 06 | Instances indépendantes | 3.564.472 | 525.353 |  |  | 4.089.825 |  |

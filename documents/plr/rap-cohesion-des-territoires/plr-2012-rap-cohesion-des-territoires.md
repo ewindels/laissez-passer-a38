@@ -2165,7 +2165,7 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | + |  | Consommation 2011 |  | 5 535 417 729 |  | 5 535 417 729 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 7 979 705 |  | 7 979 705 |
-| 03 | Garantie des risques locatifs |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
+| 03 | Garantie des risques locatifs | Prévision LFI 2011 |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des AE prévues en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Total des AE consommées |  |  |  | 5 543 397 434 |  | 5 543 397 434 |
 <!-- /tableau -->
@@ -2181,7 +2181,7 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | + |  | Consommation 2011 |  | 5 535 417 729 |  | 5 535 417 729 |
 | 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 8 534 659 |  | 8 534 659 |
-| 03 | Garantie des risques locatifs |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
+| 03 | Garantie des risques locatifs | Prévision LFI 2011 |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des CP prévus en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Total des CP consommés |  |  |  | 5 543 952 388 |  | 5 543 952 388 |
 <!-- /tableau -->
@@ -3042,7 +3042,7 @@ Cependant, cette tendance baissière devrait continuer à être observée dans l
 | + |  | Consommation 2012 | 6 804 457 | 33 880 | 419 107 480 |  | 425 945 817 |  |
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation 2012 | 4 230 000 |  | -330 726 |  | 3 899 274 |  |
-| 03 | Lutte contre l’habitat indigne |  | 1 705 500 |  | 3 946 644 | 1 003 | 5 653 171 |  |
+| 03 | Lutte contre l’habitat indigne | Consommation 2012 | 1 705 500 |  | 3 946 644 | 1 003 | 5 653 171 |  |
 | 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation 2012 | 27 602 764 | 35 880 | 1 085 427 |  | 28 724 071 |  |
 | 05 | Soutien | Prévision LFI 2012 | 10 801 868 |  | 19 720 |  | 10 821 588 | 13 951 588 |
@@ -3067,7 +3067,7 @@ Consommations sur le titre 1 : 24
 | + |  | Consommation 2012 | 6 690 069 | 33 880 | 324 183 815 |  | 330 907 764 |  |
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation 2012 | 4 230 000 |  | 1 205 701 |  | 5 435 701 |  |
-| 03 | Lutte contre l’habitat indigne |  | 1 620 702 |  | 3 477 029 | 1 003 | 5 098 734 |  |
+| 03 | Lutte contre l’habitat indigne | Consommation 2012 | 1 620 702 |  | 3 477 029 | 1 003 | 5 098 734 |  |
 | 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation 2012 | 17 882 272 | 35 880 | 2 205 975 |  | 20 124 127 |  |
 | 05 | Soutien | Prévision LFI 2012 | 10 801 868 |  | 19 720 |  | 10 821 588 | 13 951 588 |
@@ -3545,7 +3545,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 | + |  | Consommation |  | 425 945 817 | 425 945 817 |  | 330 907 764 | 330 907 764 |
 | 02 | Soutien à l’accession à la propriété | Prévision LFI |  | 4 501 500 | 4 501 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation |  | 3 899 274 | 3 899 274 |  | 5 435 701 | 5 435 701 |
-| 03 | Lutte contre l’habitat indigne |  |  | 5 653 171 | 5 653 171 |  | 5 098 734 | 5 098 734 |
+| 03 | Lutte contre l’habitat indigne | Consommation |  | 5 653 171 | 5 653 171 |  | 5 098 734 | 5 098 734 |
 | 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI |  | 21 910 298 | 21 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation |  | 28 724 071 | 28 724 071 |  | 20 124 127 | 20 124 127 |
 | 05 | Soutien | Prévision LFI |  | 10 821 588 | 13 951 588 |  | 10 821 588 | 13 951 588 |

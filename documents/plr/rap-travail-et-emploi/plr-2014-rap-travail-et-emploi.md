@@ -352,7 +352,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 6 946 757 | 77 065 102 | 32 427 553 | 29 240 321 |
 | + | Consommation | 3 276 914 | 27 565 578 | 30 020 408 | 27 748 792 |
 | › 04 – Lutte contre le travail illégal |  |  |  |  |  |
-| › 05 – Fonds national de soutien relatif à la pénibilité |  | 0 |  | 1 500 000 |  |
+| › 05 – Fonds national de soutien relatif à la pénibilité | Consommation | 0 |  | 1 500 000 |  |
 | 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | Prévision LFI y.c. FDC et ADP | 825 958 593 | 788 072 487 | 788 668 593 | 798 142 890 |
 | + | Consommation | 767 910 412 | 736 518 822 | 778 447 038 | 741 382 801 |
 | › 02 – Gestion des effectifs du programme « accès et retour à l’emploi » | Prévision LFI y.c. FDC et ADP | 102 457 198 | 98 477 077 | 102 457 198 | 98 477 077 |
@@ -5684,7 +5684,7 @@ La mobilisation au sein d’opérations engagées conjointement avec d’autres 
 | + | Consommation 2013 | 548 149 |  | 7 769 313 |  | 8 317 462 |
 | 03 – Dialogue social et démocratie sociale | Prévision LFI 2013 | 5 897 553 |  | 26 530 000 | 32 427 553 | 32 427 553 |
 | + | Consommation 2013 | 4 039 023 | 420 304 | 25 561 081 |  | 30 020 408 |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  |  | 1 500 000 |  | 1 500 000 |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation 2013 |  |  | 1 500 000 |  | 1 500 000 |
 | Total des CP prévus en LFI |  | 36 607 553 |  | 42 212 165 | 78 819 718 | 78 819 718 |
 | Total des CP consommés |  | 24 845 381 | 420 304 | 40 833 840 |  | 66 099 525 |
 <!-- /tableau -->
@@ -7035,8 +7035,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 130 692 521 | 84 110 810 | 214 803 331 | 130 692 521 | 87 578 784 | 218 271 305 |
 | 06 – Études, statistiques, évaluation et recherche | Prévision LFI | 21 923 613 | 12 444 688 | 34 368 301 | 21 923 613 | 12 352 188 | 34 275 801 |
 | + | Consommation | 21 259 432 | 10 508 726 | 31 768 158 | 21 259 432 | 10 846 573 | 32 106 005 |
-| 07 – Fonds social européen - |  |  |  | 12 000 000 |  |  | 12 000 000 |
-| Assistance technique |  | 811 | 11 547 463 | 11 548 274 | 811 | 12 605 621 | 12 606 432 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI |  |  | 12 000 000 |  |  | 12 000 000 |
+| + | Consommation | 811 | 11 547 463 | 11 548 274 | 811 | 12 605 621 | 12 606 432 |
 | Total des crédits prévus en LFI |  | 639 545 704 | 136 526 783 | 788 072 487 | 639 545 704 | 146 597 186 | 798 142 890 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -7 240 239 | -5 431 434 | -12 671 673 | -7 240 239 | -4 001 703 | -11 241 942 |
 | Total des crédits ouverts |  | 632 305 465 | 131 095 349 | 763 400 814 | 632 305 465 | 142 595 483 | 774 900 948 |

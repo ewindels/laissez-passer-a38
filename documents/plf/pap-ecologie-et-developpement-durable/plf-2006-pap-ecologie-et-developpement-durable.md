@@ -228,14 +228,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques |  |  |  |  |  |
-|  | et des pollutions | 58.388.216 | 7.175.747 | 5.697.229 | 71.261.192 |  |
+| 01 | Prévention des risques technologiques et des pollutions | 58.388.216 | 7.175.747 | 5.697.229 | 71.261.192 |  |
 | 02 | Prévention des risques naturels | 1.902.642 | 5.665.000 | 4.784.950 | 12.352.592 |  |
 | 03 | Gestion des crues | 9.155.700 | 13.500.000 | 29.490.000 | 52.145.700 | 4.290.000 |
-| 04 | Gestion des déchets et évaluation des |  |  |  |  |  |
-|  | produits | 20.958.091 |  |  | 20.958.091 |  |
-| 05 | Lutte contre les pollutions de l’eau et |  |  |  |  |  |
-|  | des milieux aquatiques | 4.100.000 | 700.000 | 6.148.800 | 10.948.800 |  |
+| 04 | Gestion des déchets et évaluation des produits | 20.958.091 |  |  | 20.958.091 |  |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 4.100.000 | 700.000 | 6.148.800 | 10.948.800 |  |
 | 06 | Lutte contre le changement climatique | 10.329.382 | 107.740 |  | 10.437.122 |  |
 | Totaux |  | 104.834.031 | 27.148.487 | 46.120.979 | 178.103.497 | 4.290.000 |
 <!-- /tableau -->
@@ -247,14 +244,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques |  |  |  |  |  |
-|  | et des pollutions | 62.842.085 | 2.634.672 | 2.553.270 | 68.030.027 |  |
+| 01 | Prévention des risques technologiques et des pollutions | 62.842.085 | 2.634.672 | 2.553.270 | 68.030.027 |  |
 | 02 | Prévention des risques naturels | 1.752.191 | 2.526.691 | 2.134.617 | 6.413.499 |  |
 | 03 | Gestion des crues | 9.155.700 | 8.050.000 | 18.761.439 | 35.967.139 | 8.290.000 |
-| 04 | Gestion des déchets et évaluation des |  |  |  |  |  |
-|  | produits | 41.514.013 |  |  | 41.514.013 |  |
-| 05 | Lutte contre les pollutions de l’eau et |  |  |  |  |  |
-|  | des milieux aquatiques | 4.100.000 | 900.000 | 6.693.800 | 11.693.800 |  |
+| 04 | Gestion des déchets et évaluation des produits | 41.514.013 |  |  | 41.514.013 |  |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 4.100.000 | 900.000 | 6.693.800 | 11.693.800 |  |
 | 06 | Lutte contre le changement climatique | 10.329.382 | 48.137 |  | 10.377.519 |  |
 | Totaux |  | 129.693.371 | 14.159.500 | 30.143.126 | 173.995.997 | 8.290.000 |
 <!-- /tableau -->
@@ -2805,13 +2799,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état écologique de |  |  |  |  |  |
-|  | l’eau et des milieux aquatiques | 30.098.040 | 1.957.000 | 1.351.000 | 33.406.040 | 1.560.000 |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | 30.098.040 | 1.957.000 | 1.351.000 | 33.406.040 | 1.560.000 |
 | › 02 | Gouvernance dans le domaine de l’eau | 5.469.000 |  | 1.547.000 | 7.016.000 |  |
-| › 03 | Développement du réseau des espaces réglementés au titre de la |  |  |  |  |  |
-|  | nature et des paysages | 32.363.253 | 500.000 | 12.850.000 | 45.713.253 |  |
-| › 04 | Incitation à la gestion durable du |  |  |  |  |  |
-|  | patrimoine naturel | 37.031.169 |  | 44.187.081 | 81.218.250 |  |
+| › 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | 32.363.253 | 500.000 | 12.850.000 | 45.713.253 |  |
+| › 04 | Incitation à la gestion durable du patrimoine naturel | 37.031.169 |  | 44.187.081 | 81.218.250 |  |
 | Totaux |  | 104.961.462 | 2.457.000 | 59.935.081 | 167.353.543 | 1.560.000 |
 <!-- /tableau -->
 
@@ -2822,13 +2813,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état écologique de |  |  |  |  |  |
-|  | l’eau et des milieux aquatiques | 29.502.040 | 3.257.000 | 3.905.383 | 36.664.423 | 1.560.000 |
+| 01 | Préservation du bon état écologique de l’eau et des milieux aquatiques | 29.502.040 | 3.257.000 | 3.905.383 | 36.664.423 | 1.560.000 |
 | › 02 | Gouvernance dans le domaine de l’eau | 5.469.000 |  | 1.547.000 | 7.016.000 |  |
-| › 03 | Développement du réseau des espaces réglementés au titre de la |  |  |  |  |  |
-|  | nature et des paysages | 31.150.000 | 500.000 | 12.479.430 | 44.129.430 |  |
-| › 04 | Incitation à la gestion durable du |  |  |  |  |  |
-|  | patrimoine naturel | 34.901.169 |  | 31.431.000 | 66.332.169 |  |
+| › 03 | Développement du réseau des espaces réglementés au titre de la nature et des paysages | 31.150.000 | 500.000 | 12.479.430 | 44.129.430 |  |
+| › 04 | Incitation à la gestion durable du patrimoine naturel | 34.901.169 |  | 31.431.000 | 66.332.169 |  |
 | Totaux |  | 101.022.209 | 3.757.000 | 49.362.813 | 154.142.022 | 1.560.000 |
 <!-- /tableau -->
 
@@ -4961,8 +4949,7 @@ Autorisations d’engagement
 | 01 | Développement durable |  | 1.646.759 |  | 8.161.080 | 9.807.839 |  |
 | 02 | Connaissance environnementale |  | 2.446.000 | 400.000 |  | 2.846.000 |  |
 | 03 | Action internationale |  | 730.000 |  | 1.737.042 | 2.467.042 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de |  |  |  |  |  |  |
-|  | l’environnement |  | 1.057.249 |  |  | 1.057.249 |  |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement |  | 1.057.249 |  |  | 1.057.249 |  |
 | 05 | Management et soutien | 223.558.359 | 35.146.221 | 4.633.625 |  | 263.338.205 | 613.365 |
 | 06 | Information et communication |  | 2.068.707 |  |  | 2.068.707 | 44.000 |
 | 07 | Evaluation et expertise |  | 3.221.790 |  | 778.210 | 4.000.000 |  |
@@ -4980,8 +4967,7 @@ Crédits de paiement
 | 01 | Développement durable |  | 1.651.759 |  | 7.509.562 | 9.161.321 |  |
 | 02 | Connaissance environnementale |  | 2.446.000 | 400.000 |  | 2.846.000 |  |
 | 03 | Action internationale |  | 730.000 |  | 1.828.292 | 2.558.292 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de |  |  |  |  |  |  |
-|  | l’environnement |  | 1.057.249 |  |  | 1.057.249 |  |
+| 04 | Qualité de la réglementation et efficacité de la police de l’environnement |  | 1.057.249 |  |  | 1.057.249 |  |
 | 05 | Management et soutien | 223.558.359 | 35.146.221 | 5.500.500 |  | 264.205.080 | 613.365 |
 | 06 | Information et communication |  | 2.068.707 |  |  | 2.068.707 | 44.000 |
 | 07 | Evaluation et expertise |  | 2.850.000 |  | 778.210 | 3.628.210 |  |

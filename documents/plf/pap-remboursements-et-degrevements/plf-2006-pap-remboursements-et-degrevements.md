@@ -198,8 +198,7 @@ Autorisations d’engagement et crédits de paiement
 | › 04-02 Taxe sur la valeur ajoutée - Direction générale des impôts - Dégrèvements et restitutions de sommes indûment perçues |  | 275.000.000 |  |
 | › 04-03 Taxe sur la valeur ajoutée - Direction générale des douanes et droits indirects |  | 25.000.000 |  |
 | › 04-04 Taxe sur la valeur ajoutée - Versements en application des conventions bilatérales |  | 135.250.000 |  |
-| 05 | Autres produits directs indirects et |  |  |
-|  | divers | 6.510.750.000 |  |
+| 05 | Autres produits directs indirects et divers | 6.510.750.000 |  |
 | 05-01 Taxe sur les logements vacants - Dégrèvements et restitutions de sommes indûment perçues |  | 33.600.000 |  |
 | 05-02 Taxe sur les logements vacants - Admissions en non valeur |  | 1.400.000 |  |
 | 05-03 Retenues à la source et revenus de capitaux mobiliers |  | 750.000.000 |  |
@@ -245,8 +244,7 @@ Autorisations d’engagement et crédits de paiement
 | 02 | Impôt sur le revenu | 2.247.000.000 |  |
 | 03 | Impôt sur les sociétés | 7.655.000.000 |  |
 | 04 | Taxe sur la valeur ajoutée | 36.700.000.000 |  |
-| 05 | Autres produits directs indirects et |  |  |
-|  | divers | 9.057.760.000 |  |
+| 05 | Autres produits directs indirects et divers | 9.057.760.000 |  |
 | Totaux |  | 57.648.760.000 |  |
 <!-- /tableau -->
 
@@ -825,8 +823,7 @@ Autorisations d’engagement et crédits de paiement
 | 01 | Taxe professionnelle | 9.300.000.000 |  |
 | 02 | Taxes foncières | 540.000.000 |  |
 | 03 | Taxe d’habitation | 2.800.000.000 |  |
-| 04 | Admission en non valeur d’impôts |  |  |
-|  | locaux | 700.000.000 |  |
+| 04 | Admission en non valeur d’impôts locaux | 700.000.000 |  |
 | Totaux |  | 13.340.000.000 |  |
 <!-- /tableau -->
 

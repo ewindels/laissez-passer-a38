@@ -219,15 +219,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonction juridictionnelle : Conseil |  |  |  |  |  |  |
-|  | d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
-| › 02 | Fonction juridictionnelle : cours |  |  |  |  |  |  |
-|  | administratives d’appel | 35.881.060 | 4.605.000 | 1.470.000 |  | 41.956.060 |  |
-| › 03 | Fonction juridictionnelle : tribunaux |  |  |  |  |  |  |
-|  | administratifs | 92.624.440 | 9.679.000 | 6.250.000 | 1.000 | 108.554.440 | 400.000 |
+| 01 | Fonction juridictionnelle : Conseil d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
+| › 02 | Fonction juridictionnelle : cours administratives d’appel | 35.881.060 | 4.605.000 | 1.470.000 |  | 41.956.060 |  |
+| › 03 | Fonction juridictionnelle : tribunaux administratifs | 92.624.440 | 9.679.000 | 6.250.000 | 1.000 | 108.554.440 | 400.000 |
 | › 04 | Fonction consultative | 7.862.409 | 0 | 0 |  | 7.862.409 |  |
-| › 05 | Fonction études, expertise et services rendus aux administrations de l’État et |  |  |  |  |  |  |
-|  | des collectivités | 10.539.517 | 0 | 0 |  | 10.539.517 |  |
+| › 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | 10.539.517 | 0 | 0 |  | 10.539.517 |  |
 | › 06 | Soutien | 26.338.258 | 22.225.145 | 7.645.000 |  | 56.208.403 | 150.000 |
 | Totaux |  | 194.410.000 | 36.509.145 | 15.365.000 | 1.000 | 246.285.145 | 572.867 |
 <!-- /tableau -->
@@ -239,15 +235,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonction juridictionnelle : Conseil |  |  |  |  |  |  |
-|  | d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
-| › 02 | Fonction juridictionnelle : cours |  |  |  |  |  |  |
-|  | administratives d’appel | 35.881.060 | 3.900.000 | 2.115.000 |  | 41.896.060 |  |
-| › 03 | Fonction juridictionnelle : tribunaux |  |  |  |  |  |  |
-|  | administratifs | 92.624.440 | 8.039.000 | 6.289.162 | 1.000 | 106.953.602 | 400.000 |
+| 01 | Fonction juridictionnelle : Conseil d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
+| › 02 | Fonction juridictionnelle : cours administratives d’appel | 35.881.060 | 3.900.000 | 2.115.000 |  | 41.896.060 |  |
+| › 03 | Fonction juridictionnelle : tribunaux administratifs | 92.624.440 | 8.039.000 | 6.289.162 | 1.000 | 106.953.602 | 400.000 |
 | › 04 | Fonction consultative | 7.862.409 | 0 | 0 |  | 7.862.409 |  |
-| › 05 | Fonction études, expertise et services rendus aux administrations de l’État et |  |  |  |  |  |  |
-|  | des collectivités | 10.539.517 | 0 | 0 |  | 10.539.517 |  |
+| › 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | 10.539.517 | 0 | 0 |  | 10.539.517 |  |
 | › 06 | Soutien | 26.338.258 | 19.140.145 | 4.515.693 |  | 49.994.096 | 150.000 |
 | Totaux |  | 194.410.000 | 31.079.145 | 12.919.855 | 1.000 | 238.410.000 | 572.867 |
 <!-- /tableau -->
@@ -1905,13 +1897,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contrôle externe et indépendant des |  |  |  |  |  |
-|  | comptes publics | 39.075.997 |  |  | 39.075.997 |  |
-| › 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion |  |  |  |  |  |
-|  | publique | 76.543.814 |  |  | 76.543.814 |  |
+| 01 | Contrôle externe et indépendant des comptes publics | 39.075.997 |  |  | 39.075.997 |  |
+| › 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 76.543.814 |  |  | 76.543.814 |  |
 | › 03 | Conseil et expertise | 14.987.127 |  |  | 14.987.127 | 2.000.000 |
-| › 04 | Soutien aux activités des juridictions |  |  |  |  |  |
-|  | financières | 19.264.330 | 19.670.000 | 1.700.000 | 40.634.330 |  |
+| › 04 | Soutien aux activités des juridictions financières | 19.264.330 | 19.670.000 | 1.700.000 | 40.634.330 |  |
 | Totaux |  | 149.871.268 | 19.670.000 | 1.700.000 | 171.241.268 | 2.000.000 |
 <!-- /tableau -->
 
@@ -1922,13 +1911,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contrôle externe et indépendant des |  |  |  |  |  |
-|  | comptes publics | 39.075.997 |  |  | 39.075.997 |  |
-| › 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion |  |  |  |  |  |
-|  | publique | 76.543.814 |  |  | 76.543.814 |  |
+| 01 | Contrôle externe et indépendant des comptes publics | 39.075.997 |  |  | 39.075.997 |  |
+| › 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 76.543.814 |  |  | 76.543.814 |  |
 | › 03 | Conseil et expertise | 14.987.127 |  |  | 14.987.127 | 2.000.000 |
-| › 04 | Soutien aux activités des juridictions |  |  |  |  |  |
-|  | financières | 19.264.330 | 19.670.000 | 1.700.000 | 40.634.330 |  |
+| › 04 | Soutien aux activités des juridictions financières | 19.264.330 | 19.670.000 | 1.700.000 | 40.634.330 |  |
 | Totaux |  | 149.871.268 | 19.670.000 | 1.700.000 | 171.241.268 | 2.000.000 |
 <!-- /tableau -->
 

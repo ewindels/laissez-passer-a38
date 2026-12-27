@@ -11131,8 +11131,8 @@ Les résultats 2019 correspondent à la collecte des résultats de performance �
 | + | Consommation 2019 | 707 330 283 | 63 609 730 | 27 522 472 | 429 142 | 736 611 | 799 628 239 |  |
 | 08 – Soutien à l'emploi dans le secteur culturel | Prévision LFI 2019 |  |  |  | 43 000 000 |  | 43 000 000 | 43 000 000 |
 | + | Consommation 2019 |  | 200 000 |  | 31 790 097 |  | 31 990 097 |  |
-| 09 – Langue française et langues de |  |  |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| France |  |  | 80 603 |  | 3 335 874 |  | 3 416 477 |  |
+| 09 – Langue française et langues de France | Prévision LFI 2019 |  |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + | Consommation 2019 |  | 80 603 |  | 3 335 874 |  | 3 416 477 |  |
 | Total des AE prévues en LFI |  | 703 902 325 | 202 297 846 | 21 719 843 | 331 242 208 | 8 896 581 | 1 268 058 803 | 1 276 314 803 |
 | Ouvertures / annulations par FdC et AdP |  | \+283 194 | \+23 058 241 |  |  |  | \+23 341 435 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+3 282 561 | -14 401 848 |  |  |  | -11 119 287 |  |

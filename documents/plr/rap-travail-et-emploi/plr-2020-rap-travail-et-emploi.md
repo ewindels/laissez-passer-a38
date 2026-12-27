@@ -1320,7 +1320,7 @@ Enfin, la situation stabilisée pour l’année 2020 ne sera visible qu’à com
 | + | Consommation 2020 | 66 500 000 | 299 679 138 | 7 584 000 | 373 763 138 |  |
 | › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2020 | 55 992 632 | 1 706 763 143 |  | 1 762 755 775 | 1 762 755 775 |
 | + | Consommation 2020 | 56 401 299 | 1 735 059 472 |  | 1 791 460 771 |  |
-| 03 – Plan d'investissement des compétences |  |  | 589 466 695 |  | 589 466 695 | 632 254 039 |
+| 03 – Plan d'investissement des compétences | Prévision LFI 2020 |  | 589 466 695 |  | 589 466 695 | 632 254 039 |
 | 142 414 631 427 510 1 677 222 |  |  |  |  | 633 247 146 |  |
 | 04 – Aide exceptionnelle contrat pro | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  | 140 000 000 |  | 140 000 000 |  |

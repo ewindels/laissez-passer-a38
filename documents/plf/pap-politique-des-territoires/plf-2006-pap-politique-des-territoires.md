@@ -274,15 +274,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Stratégie, observation, évaluation, |  |  |  |  |  |  |
-|  | prospective et soutien au programme | 54.731.150 | 5.951.102 |  | 984.782 | 61.667.034 | 1.000.000 |
-| › 02 | Ecoles, pilotage des services et de |  |  |  |  |  |  |
-|  | l’encadrement |  | 31.144.173 | 387.000 |  | 31.531.173 | 160.000 |
+| 01 | Stratégie, observation, évaluation, prospective et soutien au programme | 54.731.150 | 5.951.102 |  | 984.782 | 61.667.034 | 1.000.000 |
+| › 02 | Ecoles, pilotage des services et de l’encadrement |  | 31.144.173 | 387.000 |  | 31.531.173 | 160.000 |
 | › 03 | Action européenne et internationale |  | 1.644.000 |  | 38.340 | 1.682.340 |  |
-| › 04 | Pilotage du réseau scientifique et |  |  |  |  |  |  |
-|  | technique | 1.698.850 | 304.242 |  |  | 2.003.092 |  |
-| › 05 | Inspection des services, conseil et |  |  |  |  |  |  |
-|  | expertise |  | 340.000 |  |  | 340.000 |  |
+| › 04 | Pilotage du réseau scientifique et technique | 1.698.850 | 304.242 |  |  | 2.003.092 |  |
+| › 05 | Inspection des services, conseil et expertise |  | 340.000 |  |  | 340.000 |  |
 | › 06 | Sûreté, sécurité et défense |  | 270.000 |  |  | 270.000 |  |
 | › 07 | Information et communication |  | 1.822.793 |  | 147.340 | 1.970.133 | 70.000 |
 | Totaux |  | 56.430.000 | 41.476.310 | 387.000 | 1.170.462 | 99.463.772 | 1.230.000 |
@@ -295,15 +291,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Stratégie, observation, évaluation, |  |  |  |  |  |  |
-|  | prospective et soutien au programme | 54.731.150 | 5.961.102 |  | 984.782 | 61.677.034 | 1.000.000 |
-| › 02 | Ecoles, pilotage des services et de |  |  |  |  |  |  |
-|  | l’encadrement |  | 31.144.173 | 387.000 |  | 31.531.173 | 160.000 |
+| 01 | Stratégie, observation, évaluation, prospective et soutien au programme | 54.731.150 | 5.961.102 |  | 984.782 | 61.677.034 | 1.000.000 |
+| › 02 | Ecoles, pilotage des services et de l’encadrement |  | 31.144.173 | 387.000 |  | 31.531.173 | 160.000 |
 | › 03 | Action européenne et internationale |  | 1.644.000 |  | 38.340 | 1.682.340 |  |
-| › 04 | Pilotage du réseau scientifique et |  |  |  |  |  |  |
-|  | technique | 1.698.850 | 304.242 |  |  | 2.003.092 |  |
-| › 05 | Inspection des services, conseil et |  |  |  |  |  |  |
-|  | expertise |  | 340.000 |  |  | 340.000 |  |
+| › 04 | Pilotage du réseau scientifique et technique | 1.698.850 | 304.242 |  |  | 2.003.092 |  |
+| › 05 | Inspection des services, conseil et expertise |  | 340.000 |  |  | 340.000 |  |
 | › 06 | Sûreté, sécurité et défense |  | 270.000 |  |  | 270.000 |  |
 | › 07 | Information et communication |  | 1.822.793 |  | 147.340 | 1.970.133 | 70.000 |
 | Totaux |  | 56.430.000 | 41.486.310 | 387.000 | 1.170.462 | 99.473.772 | 1.230.000 |
@@ -1829,8 +1821,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Urbanisme, planification et |  |  |  |  |  |  |
-|  | aménagement |  | 4.900.000 | 5.935.000 | 35.940.786 | 46.775.786 | 11.000.000 |
+| 01 | Urbanisme, planification et aménagement |  | 4.900.000 | 5.935.000 | 35.940.786 | 46.775.786 | 11.000.000 |
 | 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |
 | 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |
@@ -1847,8 +1838,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Urbanisme, planification et |  |  |  |  |  |  |
-|  | aménagement |  | 4.900.000 | 4.625.000 | 39.655.000 | 49.180.000 | 26.235.000 |
+| 01 | Urbanisme, planification et aménagement |  | 4.900.000 | 4.625.000 | 39.655.000 | 49.180.000 | 26.235.000 |
 | 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  |  |  |  |
 | 03 | Appui technique au ministère chargé de l’écologie |  |  |  |  |  |  |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |
@@ -3114,10 +3104,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Production de l’information |  |  |
-|  | géographique | 63.000.000 |  |
-| › 02 | Recherche dans le domaine de |  |  |
-|  | l’information géographique | 12.000.000 |  |
+| 01 | Production de l’information géographique | 63.000.000 |  |
+| › 02 | Recherche dans le domaine de l’information géographique | 12.000.000 |  |
 | Totaux |  | 75.000.000 |  |
 <!-- /tableau -->
 
@@ -3128,10 +3116,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Production de l’information |  |  |
-|  | géographique | 63.000.000 |  |
-| › 02 | Recherche dans le domaine de |  |  |
-|  | l’information géographique | 12.000.000 |  |
+| 01 | Production de l’information géographique | 63.000.000 |  |
+| › 02 | Recherche dans le domaine de l’information géographique | 12.000.000 |  |
 | Totaux |  | 75.000.000 |  |
 <!-- /tableau -->
 
@@ -5544,11 +5530,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité et développement |  |  |  |  |  |  |
-|  | économique |  | 7.500.000 |  | 79.800.000 | 87.300.000 |  |
+| 01 | Attractivité et développement économique |  | 7.500.000 |  | 79.800.000 | 87.300.000 |  |
 | 02 | Développement territorial et solidarité |  |  |  | 226.773.650 | 226.773.650 | 100.000 |
-| 03 | Identification des enjeux d’aménagement du territoire et grands |  |  |  |  |  |  |
-|  | projets interministériels |  | 3.600.000 |  | 51.500.000 | 55.100.000 | 230.000 |
+| 03 | Identification des enjeux d’aménagement du territoire et grands projets interministériels |  | 3.600.000 |  | 51.500.000 | 55.100.000 | 230.000 |
 | 04 | Soutien | 8.940.000 | 3.396.000 | 504.000 |  | 12.840.000 | 20.000 |
 | Totaux |  | 8.940.000 | 14.496.000 | 504.000 | 358.073.650 | 382.013.650 | 350.000 |
 <!-- /tableau -->
@@ -5560,11 +5544,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité et développement |  |  |  |  |  |  |
-|  | économique |  | 7.500.000 |  | 63.800.000 | 71.300.000 |  |
+| 01 | Attractivité et développement économique |  | 7.500.000 |  | 63.800.000 | 71.300.000 |  |
 | 02 | Développement territorial et solidarité |  |  |  | 153.767.650 | 153.767.650 | 100.000 |
-| 03 | Identification des enjeux d’aménagement du territoire et grands |  |  |  |  |  |  |
-|  | projets interministériels |  | 3.600.000 |  | 34.000.000 | 37.600.000 | 230.000 |
+| 03 | Identification des enjeux d’aménagement du territoire et grands projets interministériels |  | 3.600.000 |  | 34.000.000 | 37.600.000 | 230.000 |
 | 04 | Soutien | 8.940.000 | 3.396.000 | 504.000 |  | 12.840.000 | 20.000 |
 | Totaux |  | 8.940.000 | 14.496.000 | 504.000 | 251.567.650 | 275.507.650 | 350.000 |
 <!-- /tableau -->

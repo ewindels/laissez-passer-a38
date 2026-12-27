@@ -441,33 +441,24 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Formation initiale et continue du |  |  |  |  |  |  |
-|  | baccalauréat à la licence | 1.936.453.710 | 131.252.221 |  |  | 2.067.705.931 | 860.000 |
-| › 02 | Formation initiale et continue de niveau |  |  |  |  |  |  |
-|  | master | 1.619.984.411 | 166.873.005 |  |  | 1.786.857.416 | 540.000 |
-| › 03 | Formation initiale et continue de niveau |  |  |  |  |  |  |
-|  | doctorat | 468.030.934 | 17.280.267 |  |  | 485.311.201 |  |
+| 01 | Formation initiale et continue du baccalauréat à la licence | 1.936.453.710 | 131.252.221 |  |  | 2.067.705.931 | 860.000 |
+| › 02 | Formation initiale et continue de niveau master | 1.619.984.411 | 166.873.005 |  |  | 1.786.857.416 | 540.000 |
+| › 03 | Formation initiale et continue de niveau doctorat | 468.030.934 | 17.280.267 |  |  | 485.311.201 |  |
 | › 04 | Établissements d’enseignement privés |  |  |  | 46.703.852 | 46.703.852 |  |
 | › 05 | Bibliothèques et documentation | 263.701.542 | 108.408.293 |  |  | 372.109.835 |  |
-| › 06 | Recherche universitaire en sciences |  |  |  |  |  |  |
-|  | de la vie, biotechnologies et santé | 708.208.400 | 75.909.886 |  |  | 784.118.286 |  |
+| › 06 | Recherche universitaire en sciences de la vie, biotechnologies et santé | 708.208.400 | 75.909.886 |  |  | 784.118.286 |  |
 | › 07 | Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication micro et |  |  |  |  |  |  |
 |  | , nanotechnologies | 366.222.053 | 46.981.992 |  |  | 413.204.045 |  |
-| › 08 | Recherche universitaire en physique, |  |  |  |  |  |  |
-|  | chimie et sciences pour l’ingénieur | 355.842.107 | 73.943.912 |  |  | 429.786.019 |  |
-| › 09 | Recherche universitaire en physique |  |  |  |  |  |  |
-|  | nucléaire et des hautes énergies |  | 1.262.966 |  |  | 1.262.966 |  |
+| › 08 | Recherche universitaire en physique, chimie et sciences pour l’ingénieur | 355.842.107 | 73.943.912 |  |  | 429.786.019 |  |
+| › 09 | Recherche universitaire en physique nucléaire et des hautes énergies |  | 1.262.966 |  |  | 1.262.966 |  |
 | › 10 | Recherche universitaire en sciences de la terre de l’univers et de |  |  |  |  |  |  |
 |  | , l’environnement | 99.060.014 | 20.187.128 |  |  | 119.247.142 |  |
-| › 11 | Recherche universitaire en sciences |  |  |  |  |  |  |
-|  | de l’homme et de la société | 822.342.722 | 102.894.758 |  |  | 925.237.480 |  |
-| › 12 | Recherche universitaire |  |  |  |  |  |  |
-|  | interdisciplinaire et transversale | 39.202.508 | 137.109.458 |  |  | 176.311.966 |  |
+| › 11 | Recherche universitaire en sciences de l’homme et de la société | 822.342.722 | 102.894.758 |  |  | 925.237.480 |  |
+| › 12 | Recherche universitaire interdisciplinaire et transversale | 39.202.508 | 137.109.458 |  |  | 176.311.966 |  |
 | › 13 | Diffusion des savoirs et musées | 20.906.303 | 58.681.222 |  | 16.190 | 79.603.715 |  |
 | › 14 | Immobilier | 371.219.230 | 323.992.928 | 60.293.000 |  | 755.505.158 | 30.000.000 |
 | › 15 | Pilotage et support du programme | 588.977.557 | 126.733.362 |  | 29.490.182 | 745.201.101 | 1.500.000 |
-| › 16 | Dotations globalisées aux établissements publics d’enseignement |  |  |  |  |  |  |
-|  | supérieur |  | 747.900.016 |  |  | 747.900.016 |  |
+| › 16 | Dotations globalisées aux établissements publics d’enseignement supérieur |  | 747.900.016 |  |  | 747.900.016 |  |
 | Totaux |  | 7.660.151.491 | 2.139.411.414 | 60.293.000 | 76.210.224 | 9.936.066.129 | 32.900.000 |
 <!-- /tableau -->
 
@@ -514,33 +505,24 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Formation initiale et continue du |  |  |  |  |  |  |
-|  | baccalauréat à la licence | 1.790.363.668 | 55.241.697 |  |  | 1.845.605.365 |  |
-| › 02 | Formation initiale et continue de niveau |  |  |  |  |  |  |
-|  | master | 1.491.417.029 | 104.323.284 |  |  | 1.595.740.313 |  |
-| › 03 | Formation initiale et continue de niveau |  |  |  |  |  |  |
-|  | doctorat | 416.215.415 | 18.280.267 |  |  | 434.495.682 |  |
+| 01 | Formation initiale et continue du baccalauréat à la licence | 1.790.363.668 | 55.241.697 |  |  | 1.845.605.365 |  |
+| › 02 | Formation initiale et continue de niveau master | 1.491.417.029 | 104.323.284 |  |  | 1.595.740.313 |  |
+| › 03 | Formation initiale et continue de niveau doctorat | 416.215.415 | 18.280.267 |  |  | 434.495.682 |  |
 | › 04 | Établissements d’enseignement privés |  |  |  | 44.750.052 | 44.750.052 |  |
 | › 05 | Bibliothèques et documentation | 236.588.814 | 106.408.293 |  |  | 342.997.107 |  |
-| › 06 | Recherche universitaire en sciences |  |  |  |  |  |  |
-|  | de la vie, biotechnologies et santé | 637.244.824 | 60.705.215 |  |  | 697.950.039 |  |
+| › 06 | Recherche universitaire en sciences de la vie, biotechnologies et santé | 637.244.824 | 60.705.215 |  |  | 697.950.039 |  |
 | › 07 | Recherche universitaire en mathématiques, sciences et techniques de l’information et de la communication micro et |  |  |  |  |  |  |
 |  | , nanotechnologies | 333.488.340 | 34.865.112 |  |  | 368.353.452 |  |
-| › 08 | Recherche universitaire en physique, |  |  |  |  |  |  |
-|  | chimie et sciences pour l’ingénieur | 324.046.066 | 60.393.072 |  |  | 384.439.138 |  |
-| › 09 | Recherche universitaire en physique |  |  |  |  |  |  |
-|  | nucléaire et des hautes énergies |  | 1.262.966 |  |  | 1.262.966 |  |
+| › 08 | Recherche universitaire en physique, chimie et sciences pour l’ingénieur | 324.046.066 | 60.393.072 |  |  | 384.439.138 |  |
+| › 09 | Recherche universitaire en physique nucléaire et des hautes énergies |  | 1.262.966 |  |  | 1.262.966 |  |
 | › 10 | Recherche universitaire en sciences de la terre de l’univers et de |  |  |  |  |  |  |
 |  | , l’environnement | 88.738.985 | 17.665.546 |  |  | 106.404.531 |  |
-| › 11 | Recherche universitaire en sciences |  |  |  |  |  |  |
-|  | de l’homme et de la société | 747.354.186 | 78.584.452 |  |  | 825.938.638 |  |
-| › 12 | Recherche universitaire |  |  |  |  |  |  |
-|  | interdisciplinaire et transversale | 34.519.695 | 136.813.777 |  |  | 171.333.472 |  |
+| › 11 | Recherche universitaire en sciences de l’homme et de la société | 747.354.186 | 78.584.452 |  |  | 825.938.638 |  |
+| › 12 | Recherche universitaire interdisciplinaire et transversale | 34.519.695 | 136.813.777 |  |  | 171.333.472 |  |
 | › 13 | Diffusion des savoirs et musées | 18.606.716 | 45.791.222 |  | 16.190 | 64.414.128 |  |
 | › 14 | Immobilier | 332.223.376 | 494.442.928 | 77.154.000 |  | 903.820.304 |  |
 | › 15 | Pilotage et support du programme | 535.357.314 | 142.537.824 |  | 29.490.182 | 707.385.320 |  |
-| › 16 | Dotations globalisées aux établissements publics d’enseignement |  |  |  |  |  |  |
-|  | supérieur |  | 734.072.124 |  |  | 734.072.124 |  |
+| › 16 | Dotations globalisées aux établissements publics d’enseignement supérieur |  | 734.072.124 |  |  | 734.072.124 |  |
 | Totaux |  | 6.986.164.428 | 2.091.387.779 | 77.154.000 | 74.256.424 | 9.228.962.631 |  |
 <!-- /tableau -->
 
@@ -4355,8 +4337,7 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22.455.145 | 1.346.976.504 | 7.048.980 | 1.376.480.629 | 6.000.000 |
 | 02 | Aides indirectes |  | 226.065.820 | 1.147.419 |  | 227.213.239 |  |
-| 03 | Santé des étudiants et activités |  |  |  |  |  |  |
-|  | associatives, culturelles et sportives | 44.173.405 | 27.129.350 | 4.266.889 |  | 75.569.644 |  |
+| 03 | Santé des étudiants et activités associatives, culturelles et sportives | 44.173.405 | 27.129.350 | 4.266.889 |  | 75.569.644 |  |
 | 04 | Pilotage et animation du programme |  | 59.128.953 |  |  | 59.128.953 |  |
 | Totaux |  | 44.173.405 | 334.779.268 | 1.352.390.812 | 7.048.980 | 1.738.392.465 | 6.000.000 |
 <!-- /tableau -->
@@ -4370,8 +4351,7 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides directes |  | 22.455.145 | 1.346.976.504 | 7.048.980 | 1.376.480.629 | 6.000.000 |
 | 02 | Aides indirectes |  | 226.065.820 | 1.147.419 |  | 227.213.239 |  |
-| 03 | Santé des étudiants et activités |  |  |  |  |  |  |
-|  | associatives, culturelles et sportives | 44.173.405 | 27.129.350 | 4.266.889 |  | 75.569.644 |  |
+| 03 | Santé des étudiants et activités associatives, culturelles et sportives | 44.173.405 | 27.129.350 | 4.266.889 |  | 75.569.644 |  |
 | 04 | Pilotage et animation du programme |  | 59.128.953 |  |  | 59.128.953 |  |
 | Totaux |  | 44.173.405 | 334.779.268 | 1.352.390.812 | 7.048.980 | 1.738.392.465 | 6.000.000 |
 <!-- /tableau -->
@@ -5597,25 +5577,16 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques en sciences de la vie, |  |  |  |  |
-|  | biotechnologies et santé | 958.634.519 | 93.014.618 | 1.051.649.137 |  |
-| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et |  |  |  |  |
-|  | nanotechnologies | 455.336.100 | 521.000 | 455.857.100 |  |
-| › 03 | Recherches scientifiques et technologiques en physique, chimie et |  |  |  |  |
-|  | sciences pour l’ingénieur | 490.835.516 |  | 490.835.516 |  |
-| › 04 | Recherches scientifiques et technologiques en physique nucléaire |  |  |  |  |
-|  | et des hautes énergies | 192.184.113 | 104.217.529 | 296.401.642 |  |
-| › 05 | Recherches scientifiques et technologiques en sciences de la terre, |  |  |  |  |
-|  | de l’univers et de l’environnement | 238.701.011 | 26.073.893 | 264.774.904 |  |
-| › 06 | Recherches scientifiques en sciences |  |  |  |  |
-|  | de l’homme et de la société | 276.198.900 | 1.309.621 | 277.508.521 |  |
-| › 07 | Recherches interdisciplinaires et |  |  |  |  |
-|  | transversales | 52.803.739 |  | 52.803.739 |  |
+| 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 958.634.519 | 93.014.618 | 1.051.649.137 |  |
+| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 455.336.100 | 521.000 | 455.857.100 |  |
+| › 03 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 490.835.516 |  | 490.835.516 |  |
+| › 04 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 192.184.113 | 104.217.529 | 296.401.642 |  |
+| › 05 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 238.701.011 | 26.073.893 | 264.774.904 |  |
+| › 06 | Recherches scientifiques en sciences de l’homme et de la société | 276.198.900 | 1.309.621 | 277.508.521 |  |
+| › 07 | Recherches interdisciplinaires et transversales | 52.803.739 |  | 52.803.739 |  |
 | › 08 | Information scientifique et technique | 48.828.391 |  | 48.828.391 |  |
-| › 09 | Très grandes infrastructures de |  |  |  |  |
-|  | recherche | 200.107.000 |  | 200.107.000 |  |
-| › 10 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 462.883.324 |  | 462.883.324 |  |
+| › 09 | Très grandes infrastructures de recherche | 200.107.000 |  | 200.107.000 |  |
+| › 10 | Moyens généraux et d’appui à la recherche | 462.883.324 |  | 462.883.324 |  |
 | Totaux |  | 3.376.512.613 | 225.136.661 | 3.601.649.274 |  |
 <!-- /tableau -->
 
@@ -5630,25 +5601,16 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques en sciences de la vie, |  |  |  |  |
-|  | biotechnologies et santé | 958.634.519 | 93.014.618 | 1.051.649.137 |  |
-| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et |  |  |  |  |
-|  | nanotechnologies | 455.336.100 | 521.000 | 455.857.100 |  |
-| › 03 | Recherches scientifiques et technologiques en physique, chimie et |  |  |  |  |
-|  | sciences pour l’ingénieur | 490.835.516 |  | 490.835.516 |  |
-| › 04 | Recherches scientifiques et technologiques en physique nucléaire |  |  |  |  |
-|  | et des hautes énergies | 192.184.113 | 104.217.529 | 296.401.642 |  |
-| › 05 | Recherches scientifiques et technologiques en sciences de la terre, |  |  |  |  |
-|  | de l’univers et de l’environnement | 238.701.011 | 26.073.893 | 264.774.904 |  |
-| › 06 | Recherches scientifiques en sciences |  |  |  |  |
-|  | de l’homme et de la société | 276.198.900 | 1.309.621 | 277.508.521 |  |
-| › 07 | Recherches interdisciplinaires et |  |  |  |  |
-|  | transversales | 52.803.739 |  | 52.803.739 |  |
+| 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 958.634.519 | 93.014.618 | 1.051.649.137 |  |
+| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 455.336.100 | 521.000 | 455.857.100 |  |
+| › 03 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 490.835.516 |  | 490.835.516 |  |
+| › 04 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 192.184.113 | 104.217.529 | 296.401.642 |  |
+| › 05 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 238.701.011 | 26.073.893 | 264.774.904 |  |
+| › 06 | Recherches scientifiques en sciences de l’homme et de la société | 276.198.900 | 1.309.621 | 277.508.521 |  |
+| › 07 | Recherches interdisciplinaires et transversales | 52.803.739 |  | 52.803.739 |  |
 | › 08 | Information scientifique et technique | 48.828.391 |  | 48.828.391 |  |
-| › 09 | Très grandes infrastructures de |  |  |  |  |
-|  | recherche | 200.107.000 |  | 200.107.000 |  |
-| › 10 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 462.883.324 |  | 462.883.324 |  |
+| › 09 | Très grandes infrastructures de recherche | 200.107.000 |  | 200.107.000 |  |
+| › 10 | Moyens généraux et d’appui à la recherche | 462.883.324 |  | 462.883.324 |  |
 | Totaux |  | 3.376.512.613 | 225.136.661 | 3.601.649.274 |  |
 <!-- /tableau -->
 
@@ -5665,25 +5627,16 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques en sciences de la vie, |  |  |  |  |
-|  | biotechnologies et santé | 990.574.280 | 90.680.156 | 1.081.254.436 |  |
-| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et |  |  |  |  |
-|  | nanotechnologies | 460.589.378 | 521.000 | 461.110.378 |  |
-| › 03 | Recherches scientifiques et technologiques en physique, chimie et |  |  |  |  |
-|  | sciences pour l’ingénieur | 514.559.557 |  | 514.559.557 |  |
-| › 04 | Recherches scientifiques et technologiques en physique nucléaire |  |  |  |  |
-|  | et des hautes énergies | 202.803.386 | 106.472.350 | 309.275.736 |  |
-| › 05 | Recherches scientifiques et technologiques en sciences de la terre, |  |  |  |  |
-|  | de l’univers et de l’environnement | 247.790.439 | 25.778.494 | 273.568.933 |  |
-| › 06 | Recherches scientifiques en sciences |  |  |  |  |
-|  | de l’homme et de la société | 288.893.531 | 1.309.621 | 290.203.152 |  |
-| › 07 | Recherches interdisciplinaires et |  |  |  |  |
-|  | transversales | 55.858.418 |  | 55.858.418 |  |
+| 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 990.574.280 | 90.680.156 | 1.081.254.436 |  |
+| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 460.589.378 | 521.000 | 461.110.378 |  |
+| › 03 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 514.559.557 |  | 514.559.557 |  |
+| › 04 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 202.803.386 | 106.472.350 | 309.275.736 |  |
+| › 05 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 247.790.439 | 25.778.494 | 273.568.933 |  |
+| › 06 | Recherches scientifiques en sciences de l’homme et de la société | 288.893.531 | 1.309.621 | 290.203.152 |  |
+| › 07 | Recherches interdisciplinaires et transversales | 55.858.418 |  | 55.858.418 |  |
 | › 08 | Information scientifique et technique | 50.629.982 |  | 50.629.982 |  |
-| › 09 | Très grandes infrastructures de |  |  |  |  |
-|  | recherche | 175.506.130 |  | 175.506.130 |  |
-| › 10 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 479.264.671 |  | 479.264.671 |  |
+| › 09 | Très grandes infrastructures de recherche | 175.506.130 |  | 175.506.130 |  |
+| › 10 | Moyens généraux et d’appui à la recherche | 479.264.671 |  | 479.264.671 |  |
 | Totaux |  | 3.466.469.772 | 224.761.621 | 3.691.231.393 |  |
 <!-- /tableau -->
 
@@ -5698,25 +5651,16 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques en sciences de la vie, |  |  |  |  |
-|  | biotechnologies et santé | 981.973.489 | 90.680.156 | 1.072.653.645 |  |
-| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et |  |  |  |  |
-|  | nanotechnologies | 460.222.978 | 521.000 | 460.743.978 |  |
-| › 03 | Recherches scientifiques et technologiques en physique, chimie et |  |  |  |  |
-|  | sciences pour l’ingénieur | 514.559.557 |  | 514.559.557 |  |
-| › 04 | Recherches scientifiques et technologiques en physique nucléaire |  |  |  |  |
-|  | et des hautes énergies | 202.803.386 | 106.472.350 | 309.275.736 |  |
-| › 05 | Recherches scientifiques et technologiques en sciences de la terre, |  |  |  |  |
-|  | de l’univers et de l’environnement | 247.790.439 | 25.778.494 | 273.568.933 |  |
-| › 06 | Recherches scientifiques en sciences |  |  |  |  |
-|  | de l’homme et de la société | 288.893.531 | 1.309.621 | 290.203.152 |  |
-| › 07 | Recherches interdisciplinaires et |  |  |  |  |
-|  | transversales | 55.858.418 |  | 55.858.418 |  |
+| 01 | Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé | 981.973.489 | 90.680.156 | 1.072.653.645 |  |
+| › 02 | Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies | 460.222.978 | 521.000 | 460.743.978 |  |
+| › 03 | Recherches scientifiques et technologiques en physique, chimie et sciences pour l’ingénieur | 514.559.557 |  | 514.559.557 |  |
+| › 04 | Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies | 202.803.386 | 106.472.350 | 309.275.736 |  |
+| › 05 | Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement | 247.790.439 | 25.778.494 | 273.568.933 |  |
+| › 06 | Recherches scientifiques en sciences de l’homme et de la société | 288.893.531 | 1.309.621 | 290.203.152 |  |
+| › 07 | Recherches interdisciplinaires et transversales | 55.858.418 |  | 55.858.418 |  |
 | › 08 | Information scientifique et technique | 50.629.982 |  | 50.629.982 |  |
-| › 09 | Très grandes infrastructures de |  |  |  |  |
-|  | recherche | 175.501.000 |  | 175.501.000 |  |
-| › 10 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 481.536.990 |  | 481.536.990 |  |
+| › 09 | Très grandes infrastructures de recherche | 175.501.000 |  | 175.501.000 |  |
+| › 10 | Moyens généraux et d’appui à la recherche | 481.536.990 |  | 481.536.990 |  |
 | Totaux |  | 3.459.769.770 | 224.761.621 | 3.684.531.391 |  |
 <!-- /tableau -->
 
@@ -7551,20 +7495,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques sur les ressources, les |  |  |
-|  | milieux et leur biodiversité | 202.715.664 |  |
-| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation |  |  |
-|  | associés | 228.384.390 |  |
-| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- |  |  |
-|  | économiques associés | 98.213.645 |  |
-| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses |  |  |
-|  | produits et leurs effets sur le bien-être | 114.221.417 |  |
-| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques |  |  |
-|  | naturels | 140.418.377 |  |
-| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des |  |  |
-|  | technologies et des compétences | 65.110.854 |  |
-| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux |  |  |
-|  | politiques publiques | 63.654.738 |  |
+| 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 202.715.664 |  |
+| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 228.384.390 |  |
+| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- économiques associés | 98.213.645 |  |
+| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être | 114.221.417 |  |
+| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | 140.418.377 |  |
+| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences | 65.110.854 |  |
+| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques | 63.654.738 |  |
 | › 08 | Moyens généraux | 224.066.492 |  |
 | Totaux |  | 1.136.785.577 |  |
 <!-- /tableau -->
@@ -7580,20 +7517,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques sur les ressources, les |  |  |
-|  | milieux et leur biodiversité | 202.715.664 |  |
-| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation |  |  |
-|  | associés | 228.384.390 |  |
-| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- |  |  |
-|  | économiques associés | 98.213.645 |  |
-| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses |  |  |
-|  | produits et leurs effets sur le bien-être | 114.221.417 |  |
-| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques |  |  |
-|  | naturels | 140.418.377 |  |
-| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des |  |  |
-|  | technologies et des compétences | 65.110.854 |  |
-| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux |  |  |
-|  | politiques publiques | 63.654.738 |  |
+| 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 202.715.664 |  |
+| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 228.384.390 |  |
+| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- économiques associés | 98.213.645 |  |
+| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être | 114.221.417 |  |
+| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | 140.418.377 |  |
+| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences | 65.110.854 |  |
+| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques | 63.654.738 |  |
 | › 08 | Moyens généraux | 224.066.492 |  |
 | Totaux |  | 1.136.785.577 |  |
 <!-- /tableau -->
@@ -7611,20 +7541,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques sur les ressources, les |  |  |
-|  | milieux et leur biodiversité | 207.982.143 |  |
-| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation |  |  |
-|  | associés | 234.239.304 |  |
-| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- |  |  |
-|  | économiques associés | 98.238.896 |  |
-| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses |  |  |
-|  | produits et leurs effets sur le bien-être | 115.599.945 |  |
-| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques |  |  |
-|  | naturels | 138.597.832 |  |
-| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des |  |  |
-|  | technologies et des compétences | 70.137.205 |  |
-| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux |  |  |
-|  | politiques publiques | 52.819.038 |  |
+| 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 207.982.143 |  |
+| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 234.239.304 |  |
+| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- économiques associés | 98.238.896 |  |
+| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être | 115.599.945 |  |
+| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | 138.597.832 |  |
+| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences | 70.137.205 |  |
+| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques | 52.819.038 |  |
 | › 08 | Moyens généraux | 216.639.219 |  |
 | Totaux |  | 1.134.253.582 |  |
 <!-- /tableau -->
@@ -7640,20 +7563,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Recherches scientifiques et technologiques sur les ressources, les |  |  |
-|  | milieux et leur biodiversité | 205.165.958 |  |
-| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation |  |  |
-|  | associés | 232.898.004 |  |
-| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- |  |  |
-|  | économiques associés | 96.367.941 |  |
-| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses |  |  |
-|  | produits et leurs effets sur le bien-être | 115.599.945 |  |
-| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques |  |  |
-|  | naturels | 137.887.534 |  |
-| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des |  |  |
-|  | technologies et des compétences | 68.112.781 |  |
-| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux |  |  |
-|  | politiques publiques | 65.056.000 |  |
+| 01 | Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 205.165.958 |  |
+| › 02 | Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 232.898.004 |  |
+| › 03 | Recherches scientifiques et technologiques sur les systèmes socio- économiques associés | 96.367.941 |  |
+| › 04 | Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être | 115.599.945 |  |
+| › 05 | Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels | 137.887.534 |  |
+| › 06 | Diffusion, transfert et valorisation des connaissances scientifiques, des technologies et des compétences | 68.112.781 |  |
+| › 07 | Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques | 65.056.000 |  |
 | › 08 | Moyens généraux | 213.165.418 |  |
 | Totaux |  | 1.134.253.581 |  |
 <!-- /tableau -->
@@ -9656,19 +9572,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la technologie |  |  |  |  |
-|  | spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
-| › 02 | Développement de la technologie spatiale au service de l’observation de |  |  |  |  |
-|  | la terre | 8.199.500 | 94.610.000 | 102.809.500 |  |
-| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la |  |  |  |  |
-|  | communication | 25.772.500 | 68.498.000 | 94.270.500 |  |
+| 01 | Développement de la technologie spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
+| › 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8.199.500 | 94.610.000 | 102.809.500 |  |
+| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication | 25.772.500 | 68.498.000 | 94.270.500 |  |
 | › 04 | Maîtrise de l’accès à l’espace | 124.302.149 | 305.122.000 | 429.424.149 |  |
-| › 05 | Maîtrise des technologies orbitales et |  |  |  |  |
-|  | de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
-| › 06 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
-| › 07 | Développement des satellites de |  |  |  |  |
-|  | méteorologie |  | 36.588.000 | 36.588.000 |  |
+| › 05 | Maîtrise des technologies orbitales et de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
+| › 06 | Moyens généraux et d’appui à la recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
+| › 07 | Développement des satellites de méteorologie |  | 36.588.000 | 36.588.000 |  |
 | Totaux |  | 526.600.000 | 721.588.000 | 1.248.188.000 |  |
 <!-- /tableau -->
 
@@ -9679,19 +9589,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la technologie |  |  |  |  |
-|  | spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
-| › 02 | Développement de la technologie spatiale au service de l’observation de |  |  |  |  |
-|  | la terre | 8.199.500 | 94.610.000 | 102.809.500 |  |
-| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la |  |  |  |  |
-|  | communication | 25.772.500 | 68.498.000 | 94.270.500 |  |
+| 01 | Développement de la technologie spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
+| › 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8.199.500 | 94.610.000 | 102.809.500 |  |
+| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication | 25.772.500 | 68.498.000 | 94.270.500 |  |
 | › 04 | Maîtrise de l’accès à l’espace | 124.302.149 | 305.122.000 | 429.424.149 |  |
-| › 05 | Maîtrise des technologies orbitales et |  |  |  |  |
-|  | de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
-| › 06 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
-| › 07 | Développement des satellites de |  |  |  |  |
-|  | méteorologie |  | 36.588.000 | 36.588.000 |  |
+| › 05 | Maîtrise des technologies orbitales et de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
+| › 06 | Moyens généraux et d’appui à la recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
+| › 07 | Développement des satellites de méteorologie |  | 36.588.000 | 36.588.000 |  |
 | Totaux |  | 526.600.000 | 721.588.000 | 1.248.188.000 |  |
 <!-- /tableau -->
 
@@ -9708,19 +9612,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la technologie |  |  |  |  |
-|  | spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
-| › 02 | Développement de la technologie spatiale au service de l’observation de |  |  |  |  |
-|  | la terre | 8.199.500 | 89.610.000 | 97.809.500 |  |
-| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la |  |  |  |  |
-|  | communication | 25.772.500 | 63.498.000 | 89.270.500 |  |
+| 01 | Développement de la technologie spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
+| › 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8.199.500 | 89.610.000 | 97.809.500 |  |
+| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication | 25.772.500 | 63.498.000 | 89.270.500 |  |
 | › 04 | Maîtrise de l’accès à l’espace | 114.128.000 | 315.122.000 | 429.250.000 |  |
-| › 05 | Maîtrise des technologies orbitales et |  |  |  |  |
-|  | de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
-| › 06 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
-| › 07 | Développement des satellites de |  |  |  |  |
-|  | méteorologie |  | 36.588.000 | 36.588.000 |  |
+| › 05 | Maîtrise des technologies orbitales et de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
+| › 06 | Moyens généraux et d’appui à la recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
+| › 07 | Développement des satellites de méteorologie |  | 36.588.000 | 36.588.000 |  |
 | Totaux |  | 516.425.851 | 721.588.000 | 1.238.013.851 |  |
 <!-- /tableau -->
 
@@ -9731,19 +9629,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Développement de la technologie |  |  |  |  |
-|  | spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
-| › 02 | Développement de la technologie spatiale au service de l’observation de |  |  |  |  |
-|  | la terre | 8.199.500 | 89.610.000 | 97.809.500 |  |
-| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la |  |  |  |  |
-|  | communication | 25.772.500 | 63.498.000 | 89.270.500 |  |
+| 01 | Développement de la technologie spatiale au service de la science | 68.900.000 | 88.910.000 | 157.810.000 |  |
+| › 02 | Développement de la technologie spatiale au service de l’observation de la terre | 8.199.500 | 89.610.000 | 97.809.500 |  |
+| › 03 | Développement de la technologie spatiale au service de la recherche en sciences de l’information et de la communication | 25.772.500 | 63.498.000 | 89.270.500 |  |
 | › 04 | Maîtrise de l’accès à l’espace | 114.128.000 | 315.122.000 | 429.250.000 |  |
-| › 05 | Maîtrise des technologies orbitales et |  |  |  |  |
-|  | de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
-| › 06 | Moyens généraux et d’appui à la |  |  |  |  |
-|  | recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
-| › 07 | Développement des satellites de |  |  |  |  |
-|  | méteorologie |  | 36.588.000 | 36.588.000 |  |
+| › 05 | Maîtrise des technologies orbitales et de l’innovation technologique | 178.800.000 | 121.960.000 | 300.760.000 |  |
+| › 06 | Moyens généraux et d’appui à la recherche | 120.625.851 | 5.900.000 | 126.525.851 |  |
+| › 07 | Développement des satellites de méteorologie |  | 36.588.000 | 36.588.000 |  |
 | Totaux |  | 516.425.851 | 721.588.000 | 1.238.013.851 |  |
 <!-- /tableau -->
 
@@ -10740,15 +10632,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et animation du programme et |  |  |  |  |  |
-|  | de la mission | 383.000 | 1.994.000 | 12.349.000 | 14.726.000 |  |
-| › 02 | Actions incitatives et soutien à |  |  |  |  |  |
-|  | l’innovation |  | 6.400.000 | 10.178.000 | 16.578.000 |  |
+| 01 | Pilotage et animation du programme et de la mission | 383.000 | 1.994.000 | 12.349.000 | 14.726.000 |  |
+| › 02 | Actions incitatives et soutien à l’innovation |  | 6.400.000 | 10.178.000 | 16.578.000 |  |
 | › 03 | Formations à et par la recherche |  |  |  |  |  |
 | › | (allocataires CIFRE CORTECHS |  |  |  |  |  |
 |  | , , , postdoctorants) | 257.298.832 | 23.170.528 | 46.303.433 | 326.772.793 |  |
-| › 04 | Renforcement des liens entre science et société - diffusion de la culture |  |  |  |  |  |
-|  | scientifique et technique |  | 450.058 | 10.381.942 | 10.832.000 |  |
+| › 04 | Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  | 450.058 | 10.381.942 | 10.832.000 |  |
 | Totaux |  | 257.681.832 | 32.014.586 | 79.212.375 | 368.908.793 |  |
 <!-- /tableau -->
 
@@ -10759,15 +10648,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et animation du programme et |  |  |  |  |  |
-|  | de la mission | 383.000 | 1.994.000 | 12.349.000 | 14.726.000 |  |
-| › 02 | Actions incitatives et soutien à |  |  |  |  |  |
-|  | l’innovation |  | 6.400.000 | 10.360.500 | 16.760.500 |  |
+| 01 | Pilotage et animation du programme et de la mission | 383.000 | 1.994.000 | 12.349.000 | 14.726.000 |  |
+| › 02 | Actions incitatives et soutien à l’innovation |  | 6.400.000 | 10.360.500 | 16.760.500 |  |
 | › 03 | Formations à et par la recherche |  |  |  |  |  |
 | › | (allocataires CIFRE CORTECHS |  |  |  |  |  |
 |  | , , , postdoctorants) | 257.298.832 | 23.170.528 | 46.303.433 | 326.772.793 |  |
-| › 04 | Renforcement des liens entre science et société - diffusion de la culture |  |  |  |  |  |
-|  | scientifique et technique |  | 450.058 | 10.381.942 | 10.832.000 |  |
+| › 04 | Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  | 450.058 | 10.381.942 | 10.832.000 |  |
 | Totaux |  | 257.681.832 | 32.014.586 | 79.394.875 | 369.091.293 |  |
 <!-- /tableau -->
 
@@ -10784,15 +10670,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et animation du programme et |  |  |  |  |  |
-|  | de la mission | 17.136.969 | 9.792.000 | 14.065.000 | 40.993.969 |  |
-| › 02 | Actions incitatives et soutien à |  |  |  |  |  |
-|  | l’innovation |  |  | 10.543.000 | 10.543.000 |  |
+| 01 | Pilotage et animation du programme et de la mission | 17.136.969 | 9.792.000 | 14.065.000 | 40.993.969 |  |
+| › 02 | Actions incitatives et soutien à l’innovation |  |  | 10.543.000 | 10.543.000 |  |
 | › 03 | Formations à et par la recherche |  |  |  |  |  |
 | › | (allocataires, CIFRE, CORTECHS, |  |  |  |  |  |
 |  | postdoctorants) | 252.500.000 | 26.731.000 | 45.084.000 | 324.315.000 |  |
-| › 04 | Renforcement des liens entre science et société - diffusion de la culture |  |  |  |  |  |
-|  | scientifique et technique |  | 450.000 | 7.869.000 | 8.319.000 |  |
+| › 04 | Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  | 450.000 | 7.869.000 | 8.319.000 |  |
 | Totaux |  | 269.636.969 | 36.973.000 | 77.561.000 | 384.170.969 |  |
 <!-- /tableau -->
 
@@ -10803,15 +10686,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage et animation du programme et |  |  |  |  |  |
-|  | de la mission | 17.136.969 | 9.792.000 | 14.065.000 | 40.993.969 |  |
-| › 02 | Actions incitatives et soutien à |  |  |  |  |  |
-|  | l’innovation |  |  | 194.140.000 | 194.140.000 |  |
+| 01 | Pilotage et animation du programme et de la mission | 17.136.969 | 9.792.000 | 14.065.000 | 40.993.969 |  |
+| › 02 | Actions incitatives et soutien à l’innovation |  |  | 194.140.000 | 194.140.000 |  |
 | › 03 | Formations à et par la recherche |  |  |  |  |  |
 | › | (allocataires CIFRE CORTECHS |  |  |  |  |  |
 |  | , , , postdoctorants) | 252.500.000 | 26.731.000 | 45.084.000 | 324.315.000 |  |
-| › 04 | Renforcement des liens entre science et société - diffusion de la culture |  |  |  |  |  |
-|  | scientifique et technique |  | 450.000 | 7.869.000 | 8.319.000 |  |
+| › 04 | Renforcement des liens entre science et société - diffusion de la culture scientifique et technique |  | 450.000 | 7.869.000 | 8.319.000 |  |
 | Totaux |  | 269.636.969 | 36.973.000 | 261.158.000 | 567.767.969 |  |
 <!-- /tableau -->
 
@@ -12076,16 +11956,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche sur l’évaluation et la prévention des risques technologiques |  |  |  |  |
-|  | et des pollutions | 5.072.000 |  | 5.072.000 |  |
-| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires |  |  |  |  |
-|  | environnementaux | 1.524.000 |  | 1.524.000 |  |
-| › 03 | Evaluation et prévention des risques |  |  |  |  |
-|  | nucléaires | 236.779.400 |  | 236.779.400 |  |
-| › 04 | Recherche et développement dans le domaine de l’environnement et de la |  |  |  |  |
-|  | maîtrise de l’énergie | 29.023.000 |  | 29.023.000 |  |
-| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du |  |  |  |  |
-|  | développement durable | 299.969 | 7.537.000 | 7.836.969 | 15.000 |
+| 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 5.072.000 |  | 5.072.000 |  |
+| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1.524.000 |  | 1.524.000 |  |
+| › 03 | Evaluation et prévention des risques nucléaires | 236.779.400 |  | 236.779.400 |  |
+| › 04 | Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie | 29.023.000 |  | 29.023.000 |  |
+| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable | 299.969 | 7.537.000 | 7.836.969 | 15.000 |
 | Totaux |  | 272.698.369 | 7.537.000 | 280.235.369 | 15.000 |
 <!-- /tableau -->
 
@@ -12096,16 +11971,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche sur l’évaluation et la prévention des risques technologiques |  |  |  |  |
-|  | et des pollutions | 5.072.000 |  | 5.072.000 |  |
-| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires |  |  |  |  |
-|  | environnementaux | 1.524.000 |  | 1.524.000 |  |
-| › 03 | Evaluation et prévention des risques |  |  |  |  |
-|  | nucléaires | 236.779.400 |  | 236.779.400 |  |
-| › 04 | Recherche et développement dans le domaine de l’environnement et de la |  |  |  |  |
-|  | maîtrise de l’énergie | 29.023.000 |  | 29.023.000 |  |
-| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du |  |  |  |  |
-|  | développement durable | 299.969 | 7.537.000 | 7.836.969 | 15.000 |
+| 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 5.072.000 |  | 5.072.000 |  |
+| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1.524.000 |  | 1.524.000 |  |
+| › 03 | Evaluation et prévention des risques nucléaires | 236.779.400 |  | 236.779.400 |  |
+| › 04 | Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie | 29.023.000 |  | 29.023.000 |  |
+| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable | 299.969 | 7.537.000 | 7.836.969 | 15.000 |
 | Totaux |  | 272.698.369 | 7.537.000 | 280.235.369 | 15.000 |
 <!-- /tableau -->
 
@@ -12122,16 +11992,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche sur l’évaluation et la prévention des risques technologiques |  |  |  |  |
-|  | et des pollutions | 4.771.658 |  | 4.771.658 |  |
-| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires |  |  |  |  |
-|  | environnementaux | 1.524.000 |  | 1.524.000 |  |
-| › 03 | Evaluation et prévention des risques |  |  |  |  |
-|  | nucléaires | 236.779.400 |  | 236.779.400 |  |
-| › 04 | Recherche et développement dans le domaine de l’environnement et de la |  |  |  |  |
-|  | maîtrise de l’énergie | 28.422.884 |  | 28.422.884 |  |
-| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du |  |  |  |  |
-|  | développement durable | 115.623 | 6.931.804 | 7.047.427 |  |
+| 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4.771.658 |  | 4.771.658 |  |
+| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 1.524.000 |  | 1.524.000 |  |
+| › 03 | Evaluation et prévention des risques nucléaires | 236.779.400 |  | 236.779.400 |  |
+| › 04 | Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie | 28.422.884 |  | 28.422.884 |  |
+| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable | 115.623 | 6.931.804 | 7.047.427 |  |
 | Totaux |  | 271.613.565 | 6.931.804 | 278.545.369 |  |
 <!-- /tableau -->
 
@@ -12142,16 +12007,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche sur l’évaluation et la prévention des risques technologiques |  |  |  |  |
-|  | et des pollutions | 4.571.658 |  | 4.571.658 |  |
-| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires |  |  |  |  |
-|  | environnementaux | 824.000 |  | 824.000 |  |
-| › 03 | Evaluation et prévention des risques |  |  |  |  |
-|  | nucléaires | 236.779.400 |  | 236.779.400 |  |
-| › 04 | Recherche et développement dans le domaine de l’environnement et de la |  |  |  |  |
-|  | maîtrise de l’énergie | 28.422.884 |  | 28.422.884 |  |
-| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du |  |  |  |  |
-|  | développement durable | 115.623 | 7.521.804 | 7.637.427 |  |
+| 01 | Recherche sur l’évaluation et la prévention des risques technologiques et des pollutions | 4.571.658 |  | 4.571.658 |  |
+| › 02 | Recherche sur l’évaluation et la prévention des risques sanitaires environnementaux | 824.000 |  | 824.000 |  |
+| › 03 | Evaluation et prévention des risques nucléaires | 236.779.400 |  | 236.779.400 |  |
+| › 04 | Recherche et développement dans le domaine de l’environnement et de la maîtrise de l’énergie | 28.422.884 |  | 28.422.884 |  |
+| › 05 | Pilotage du programme et recherche partenariale en appui aux politiques publiques de l’écologie et du développement durable | 115.623 | 7.521.804 | 7.637.427 |  |
 | Totaux |  | 270.713.565 | 7.521.804 | 278.235.369 |  |
 <!-- /tableau -->
 
@@ -13363,11 +13223,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Compétitivité, sécurité et |  |  |  |  |
-|  | développement de l’énergie nucléaire | 417.020.030 |  | 417.020.030 |  |
+| 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 417.020.030 |  | 417.020.030 |  |
 | › 02 | Nouvelles technologies de l’énergie | 56.995.000 |  | 56.995.000 |  |
-| › 03 | Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des |  |  |  |  |
-|  | réserves | 175.000.000 | 8.300.000 | 183.300.000 |  |
+| › 03 | Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves | 175.000.000 | 8.300.000 | 183.300.000 |  |
 | Totaux |  | 649.015.030 | 8.300.000 | 657.315.030 |  |
 <!-- /tableau -->
 
@@ -13378,11 +13236,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Compétitivité, sécurité et |  |  |  |  |
-|  | développement de l’énergie nucléaire | 417.868.530 |  | 417.868.530 |  |
+| 01 | Compétitivité, sécurité et développement de l’énergie nucléaire | 417.868.530 |  | 417.868.530 |  |
 | › 02 | Nouvelles technologies de l’énergie | 56.995.000 |  | 56.995.000 |  |
-| › 03 | Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des |  |  |  |  |
-|  | réserves | 175.000.000 | 8.300.000 | 183.300.000 |  |
+| › 03 | Compétitivité et développement du secteur des hydrocarbures et de ses infrastructures, diversification des réserves | 175.000.000 | 8.300.000 | 183.300.000 |  |
 | Totaux |  | 649.863.530 | 8.300.000 | 658.163.530 |  |
 <!-- /tableau -->
 
@@ -14551,12 +14407,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche publique sur les |  |  |  |  |
-|  | technologies de base | 82.819.096 |  | 82.819.096 |  |
-| › 02 | Soutien et diffusion de l’innovation |  |  |  |  |
-|  | technologique | 46.650.000 | 183.400.000 | 230.050.000 |  |
-| › 03 | Soutien de la recherche industrielle |  |  |  |  |
-|  | stratégique |  | 265.000.000 | 265.000.000 |  |
+| 01 | Recherche publique sur les technologies de base | 82.819.096 |  | 82.819.096 |  |
+| › 02 | Soutien et diffusion de l’innovation technologique | 46.650.000 | 183.400.000 | 230.050.000 |  |
+| › 03 | Soutien de la recherche industrielle stratégique |  | 265.000.000 | 265.000.000 |  |
 | Totaux |  | 129.469.096 | 448.400.000 | 577.869.096 |  |
 <!-- /tableau -->
 
@@ -14567,12 +14420,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche publique sur les |  |  |  |  |
-|  | technologies de base | 82.819.096 |  | 82.819.096 |  |
-| › 02 | Soutien et diffusion de l’innovation |  |  |  |  |
-|  | technologique | 46.650.000 | 195.100.000 | 241.750.000 |  |
-| › 03 | Soutien de la recherche industrielle |  |  |  |  |
-|  | stratégique |  | 203.000.000 | 203.000.000 |  |
+| 01 | Recherche publique sur les technologies de base | 82.819.096 |  | 82.819.096 |  |
+| › 02 | Soutien et diffusion de l’innovation technologique | 46.650.000 | 195.100.000 | 241.750.000 |  |
+| › 03 | Soutien de la recherche industrielle stratégique |  | 203.000.000 | 203.000.000 |  |
 | Totaux |  | 129.469.096 | 398.100.000 | 527.569.096 |  |
 <!-- /tableau -->
 
@@ -15720,21 +15570,17 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de |  |  |  |  |  |
-|  | l’aménagement | 42.151.270 | 1.660.000 |  | 43.811.270 | 34.000 |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 42.151.270 | 1.660.000 |  | 43.811.270 | 34.000 |
 | 01-01 Réseau génie civil et urbain (RGCU) |  | 200.000 | 1.660.000 |  | 1.860.000 | 34.000 |
 | 01-02 Laboratoire central des ponts et chaussées (LCPC) |  | 41.951.270 |  |  | 41.951.270 |  |
-| 02 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine de l’aéronautique civile |  | 62.200.000 | 223.600.000 | 285.800.000 |  |
+| 02 | Recherche et développement dans le domaine de l’aéronautique civile |  | 62.200.000 | 223.600.000 | 285.800.000 |  |
 | 02-01 Recherche en amont et subventions à divers organismes |  |  | 62.200.000 |  | 62.200.000 |  |
 | 02-02 Grands programmes et équipements |  |  |  | 223.600.000 | 223.600.000 |  |
-| 03 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine des transports | 40.142.960 | 7.000.000 |  | 47.142.960 |  |
+| 03 | Recherche et développement dans le domaine des transports | 40.142.960 | 7.000.000 |  | 47.142.960 |  |
 | 03-01 Recherche en matière de transports (PREDIT) |  | 1.316.990 | 5.361.973 |  | 6.678.963 |  |
 | 03-02 Recherche en matière de transports (autres programmes) |  | 233.010 | 1.638.027 |  | 1.871.037 |  |
 | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) |  | 38.592.960 |  |  | 38.592.960 |  |
-| 04 | Recherche et développement dans le domaine de l’urbanisme et du |  |  |  |  |  |
-|  | logement | 23.380.000 | 2.980.000 |  | 26.360.000 | 5.000 |
+| 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | 23.380.000 | 2.980.000 |  | 26.360.000 | 5.000 |
 | 04-01 Plan urbanisme, construction et architecture (PUCA) |  | 610.000 | 2.980.000 |  | 3.590.000 | 5.000 |
 | 04-02 Centre scientifique et technique du bâtiment |  | 22.770.000 |  |  | 22.770.000 |  |
 | Totaux |  | 105.674.230 | 73.840.000 | 223.600.000 | 403.114.230 | 39.000 |
@@ -15780,14 +15626,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de |  |  |  |  |  |
-|  | l’aménagement | 41.977.165 |  | 2.110.000 | 44.087.165 |  |
-| › 02 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine de l’aéronautique civile |  | 1.200.000 | 258.600.000 | 259.800.000 |  |
-| › 03 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine des transports | 39.015.969 |  | 9.201.299 | 48.217.268 |  |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du |  |  |  |  |  |
-|  | logement | 23.375.491 |  | 4.614.000 | 27.989.491 |  |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 41.977.165 |  | 2.110.000 | 44.087.165 |  |
+| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  | 1.200.000 | 258.600.000 | 259.800.000 |  |
+| › 03 | Recherche et développement dans le domaine des transports | 39.015.969 |  | 9.201.299 | 48.217.268 |  |
+| › 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | 23.375.491 |  | 4.614.000 | 27.989.491 |  |
 | Totaux |  | 104.368.625 | 1.200.000 | 274.525.299 | 380.093.924 |  |
 <!-- /tableau -->
 
@@ -15798,14 +15640,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement dans le domaine du génie civil et de |  |  |  |  |  |
-|  | l’aménagement | 41.977.165 |  | 2.196.000 | 44.173.165 |  |
-| › 02 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine de l’aéronautique civile |  | 1.000.000 | 271.110.000 | 272.110.000 |  |
-| › 03 | Recherche et développement dans le |  |  |  |  |  |
-|  | domaine des transports | 39.015.969 |  | 9.430.299 | 48.446.268 |  |
-| › 04 | Recherche et développement dans le domaine de l’urbanisme et du |  |  |  |  |  |
-|  | logement | 23.424.491 |  | 3.999.000 | 27.423.491 |  |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement | 41.977.165 |  | 2.196.000 | 44.173.165 |  |
+| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  | 1.000.000 | 271.110.000 | 272.110.000 |  |
+| › 03 | Recherche et développement dans le domaine des transports | 39.015.969 |  | 9.430.299 | 48.446.268 |  |
+| › 04 | Recherche et développement dans le domaine de l’urbanisme et du logement | 23.424.491 |  | 3.999.000 | 27.423.491 |  |
 | Totaux |  | 104.417.625 | 1.000.000 | 286.735.299 | 392.152.924 |  |
 <!-- /tableau -->
 
@@ -16850,12 +16688,9 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Recherche duale en sciences du vivant | 20.000.000 |  |
-| › 02 | Recherche duale en sciences et techniques de l’information et de la |  |  |
-|  | communication | 5.000.000 |  |
-| › 03 | Recherche duale dans le domaine |  |  |
-|  | aérospatial | 165.000.000 |  |
-| › 04 | Autres recherches et développements |  |  |
-|  | technologiques duaux | 10.000.000 |  |
+| › 02 | Recherche duale en sciences et techniques de l’information et de la communication | 5.000.000 |  |
+| › 03 | Recherche duale dans le domaine aérospatial | 165.000.000 |  |
+| › 04 | Autres recherches et développements technologiques duaux | 10.000.000 |  |
 | Totaux |  | 200.000.000 |  |
 <!-- /tableau -->
 
@@ -17334,10 +17169,8 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 5.312.791 | 3.411.037 | 1.204.000 | 3.092.074 | 13.019.902 | 0 |
 | 02 | Recherche en faveur de la création | 255.842 | 1.246.000 |  | 992.000 | 2.493.842 |  |
-| 03 | Opérateurs de la culture scientifique et |  |  |  |  |  |  |
-|  | technique |  | 100.668.298 |  |  | 100.668.298 |  |
-| 04 | Recherches transversales et pilotage |  |  |  |  |  |  |
-|  | du programme | 28.860.775 | 825.886 |  | 2.162.000 | 31.848.661 |  |
+| 03 | Opérateurs de la culture scientifique et technique |  | 100.668.298 |  |  | 100.668.298 |  |
+| 04 | Recherches transversales et pilotage du programme | 28.860.775 | 825.886 |  | 2.162.000 | 31.848.661 |  |
 | Totaux |  | 34.429.408 | 106.151.221 | 1.204.000 | 6.246.074 | 148.030.703 | 0 |
 <!-- /tableau -->
 
@@ -17350,10 +17183,8 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche en faveur des patrimoines | 5.312.791 | 3.417.037 | 1.028.000 | 3.110.852 | 12.868.680 | 365.000 |
 | 02 | Recherche en faveur de la création | 255.842 | 1.207.000 |  | 992.000 | 2.454.842 |  |
-| 03 | Opérateurs de la culture scientifique et |  |  |  |  |  |  |
-|  | technique |  | 100.668.298 |  |  | 100.668.298 |  |
-| 04 | Recherches transversales et pilotage |  |  |  |  |  |  |
-|  | du programme | 28.860.775 | 701.886 |  | 2.224.222 | 31.786.883 |  |
+| 03 | Opérateurs de la culture scientifique et technique |  | 100.668.298 |  |  | 100.668.298 |  |
+| 04 | Recherches transversales et pilotage du programme | 28.860.775 | 701.886 |  | 2.224.222 | 31.786.883 |  |
 | Totaux |  | 34.429.408 | 105.994.221 | 1.028.000 | 6.327.074 | 147.778.703 | 365.000 |
 <!-- /tableau -->
 
@@ -18401,8 +18232,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 145.027.767 | 46.073.540 | 29.124.099 | 220.225.406 |  |
-| 02 | Recherche, développement et transfert |  |  |  |  |  |
-|  | de technologie | 15.679.174 | 9.620.649 | 14.975.000 | 40.274.823 |  |
+| 02 | Recherche, développement et transfert de technologie | 15.679.174 | 9.620.649 | 14.975.000 | 40.274.823 |  |
 | Totaux |  | 160.706.941 | 55.694.189 | 44.099.099 | 260.500.229 |  |
 <!-- /tableau -->
 
@@ -18414,8 +18244,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement supérieur | 145.027.767 | 46.857.540 | 29.124.099 | 221.009.406 |  |
-| 02 | Recherche, développement et transfert |  |  |  |  |  |
-|  | de technologie | 15.679.174 | 9.775.649 | 15.817.000 | 41.271.823 |  |
+| 02 | Recherche, développement et transfert de technologie | 15.679.174 | 9.775.649 | 15.817.000 | 41.271.823 |  |
 | Totaux |  | 160.706.941 | 56.633.189 | 44.941.099 | 262.281.229 |  |
 <!-- /tableau -->
 

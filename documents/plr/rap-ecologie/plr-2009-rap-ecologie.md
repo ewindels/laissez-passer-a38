@@ -311,13 +311,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 2 157 485 516 |  | 2 337 092 216 |  |
 | 01 Infrastructures de transports collectifs et ferroviaires (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 1 798 484 796 |  | 1 996 545 598 |  |
-| 02 Régulation, contrôle, sécurité et sûreté des services de transports terrestres (ancien) |  | 156 182 987 |  | 172 031 920 |  |
-| 03 Infrastructures fluviales et portuaires et aménagement du littoral (ancien) |  | 184 168 249 |  | 154 684 834 |  |
-| 04 Régulation et contrôle dans les domaines des transports fluviaux et maritimes (ancien) |  | 8 516 156 |  | 4 783 207 |  |
-| 06 Soutien au programme (ancien) |  | 10 133 328 |  | 9 046 657 |  |
+| 02 Régulation, contrôle, sécurité et sûreté des services de transports terrestres (ancien) | Consommation | 156 182 987 |  | 172 031 920 |  |
+| 03 Infrastructures fluviales et portuaires et aménagement du littoral (ancien) | Consommation | 184 168 249 |  | 154 684 834 |  |
+| 04 Régulation et contrôle dans les domaines des transports fluviaux et maritimes (ancien) | Consommation | 8 516 156 |  | 4 783 207 |  |
+| 06 Soutien au programme (ancien) | Consommation | 10 133 328 |  | 9 046 657 |  |
 | 173 Passifs financiers ferroviaires (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 686 200 000 |  | 686 200 000 |  |
-| 01 Désendettement de RFF (ancien) |  | 686 200 000 |  | 686 200 000 |  |
+| 01 Désendettement de RFF (ancien) | Consommation | 686 200 000 |  | 686 200 000 |  |
 | 205 Sécurité et affaires maritimes | Prévision LFI y.c. FDC et ADP | 134 709 113 | 133 101 830 | 138 872 106 | 135 601 830 |
 | + | Consommation | 172 702 495 | 111 102 740 | 170 419 704 | 112 942 831 |
 | › 01 Sécurité et sûreté maritimes | Prévision LFI y.c. FDC et ADP | 28 696 204 | 27 105 846 | 31 703 534 | 29 455 846 |
@@ -334,10 +334,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 65 486 706 |  | 72 369 725 |  |
 | 01 Affaires techniques, prospective et soutien au programme (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
 | + | Consommation | 18 639 096 |  | 24 675 423 |  |
-| 02 Régulation du transport aérien (ancien) |  | 15 457 176 |  | 16 751 763 |  |
-| 03 Régulation des aéroports (ancien) |  | 26 296 436 |  | 26 675 070 |  |
-| 04 Enquêtes de sécurité aérienne (ancien) |  | 3 854 906 |  | 3 137 141 |  |
-| 05 Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) (ancien) |  | 1 239 092 |  | 1 130 328 |  |
+| 02 Régulation du transport aérien (ancien) | Consommation | 15 457 176 |  | 16 751 763 |  |
+| 03 Régulation des aéroports (ancien) | Consommation | 26 296 436 |  | 26 675 070 |  |
+| 04 Enquêtes de sécurité aérienne (ancien) | Consommation | 3 854 906 |  | 3 137 141 |  |
+| 05 Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) (ancien) | Consommation | 1 239 092 |  | 1 130 328 |  |
 | 170 Météorologie | Prévision LFI y.c. FDC et ADP | 174 335 532 | 184 300 000 | 174 335 532 | 184 300 000 |
 | + | Consommation | 174 312 532 | 184 300 000 | 174 335 532 | 184 300 000 |
 | › 01 Observation et prévision météorologiques | Prévision LFI y.c. FDC et ADP | 155 190 296 | 164 060 000 | 155 190 296 | 164 060 000 |
@@ -408,11 +408,11 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 786 339 266 | 716 419 405 | 786 339 266 | 716 419 405 |
 | 14 Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique (libellé modifié) | Prévision LFI y.c. FDC et ADP | 132 785 976 | 136 355 435 | 132 785 976 | 136 355 435 |
 | + | Consommation | 107 089 545 | 122 841 088 | 107 089 545 | 122 841 088 |
-| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" (libellé modifié) |  | 136 686 865 | 205 665 728 | 136 686 865 | 205 665 728 |
+| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" (libellé modifié) | Consommation | 136 686 865 | 205 665 728 | 136 686 865 | 205 665 728 |
 | 16 Personnels oeuvrant pour les politiques du programme "Prévention des risques" (libellé modifié) | Prévision LFI y.c. FDC et ADP | 172 000 000 | 169 926 150 | 172 000 000 | 169 926 150 |
 | + | Consommation | 226 576 895 | 175 815 905 | 226 576 895 | 175 815 905 |
 | 17 Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" (ancien) |  |  |  |  |  |
-| 18 Personnels relevant de programmes d’autres ministères (libellé modifié) |  | 17 855 447 | 16 262 983 | 17 855 447 | 16 262 983 |
+| 18 Personnels relevant de programmes d’autres ministères (libellé modifié) | Consommation | 17 855 447 | 16 262 983 | 17 855 447 | 16 262 983 |
 | 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" (ancien) |  |  |  |  |  |
 | 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" (ancien) |  |  |  |  |  |
 | 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" (ancien) |  |  |  |  |  |
@@ -16969,10 +16969,10 @@ Le renouvellement du parc se poursuit, les véhicules sur le marché sont largem
 | + |  | Consommation | 716 419 405 | 0 | 716 419 405 | 716 419 405 | 0 | 716 419 405 |
 | 14 | Personnels oeuvrant dans le domaine de la recherche et de l’action scientifique et technique (libellé modifié) | Prévision LFI | 136 355 435 | 0 | 136 355 435 | 136 355 435 | 0 | 136 355 435 |
 | + |  | Consommation | 122 841 088 | 0 | 122 841 088 | 122 841 088 | 0 | 122 841 088 |
-| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" (libellé modifié) |  | 205 665 728 | 0 | 205 665 728 | 205 665 728 | 0 | 205 665 728 |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" (libellé modifié) | Consommation | 205 665 728 | 0 | 205 665 728 | 205 665 728 | 0 | 205 665 728 |
 | 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" (libellé modifié) | Prévision LFI | 169 926 150 | 0 | 169 926 150 | 169 926 150 | 0 | 169 926 150 |
 | + |  | Consommation | 175 815 905 | 0 | 175 815 905 | 175 815 905 | 0 | 175 815 905 |
-| 18 | Personnels relevant de programmes d’autres ministères (libellé modifié) |  | 16 262 983 | 0 | 16 262 983 | 16 262 983 | 0 | 16 262 983 |
+| 18 | Personnels relevant de programmes d’autres ministères (libellé modifié) | Consommation | 16 262 983 | 0 | 16 262 983 | 16 262 983 | 0 | 16 262 983 |
 | 22 | Personnels transférés aux collectivités territoriales | Prévision LFI | 109 782 305 | 0 | 116 782 305 | 109 782 305 | 0 | 116 782 305 |
 | + |  | Consommation | 113 288 161 | 0 | 113 288 161 | 113 288 161 | 0 | 113 288 161 |
 | 23 | Personnels oeuvrant pour les politiques des programmes "énergie et après-mines" et "recherches dans le domaine de l’énergie" (libellé modifié) | Prévision LFI | 42 157 568 | 0 | 42 157 568 | 42 157 568 | 0 | 42 157 568 |

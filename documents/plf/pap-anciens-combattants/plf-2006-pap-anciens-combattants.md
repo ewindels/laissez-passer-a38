@@ -218,11 +218,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée d’appel de préparation à la |  |  |  |  |  |  |
-|  | défense | 133.477.014 | 46.227.230 | 609.000 |  | 180.313.244 | 0 |
+| 01 | Journée d’appel de préparation à la défense | 133.477.014 | 46.227.230 | 609.000 |  | 180.313.244 | 0 |
 | 02 | Politique de mémoire | 2.579.031 | 2.361.949 | 1.177.000 | 2.094.114 | 8.212.094 | 50.000 |
-| 03 | Promotion et valorisation du patrimoine |  |  |  |  |  |  |
-|  | culturel | 27.814.948 | 34.583.266 |  | 160.000 | 62.558.214 | 256.000 |
+| 03 | Promotion et valorisation du patrimoine culturel | 27.814.948 | 34.583.266 |  | 160.000 | 62.558.214 | 256.000 |
 | 04 | Communication | 27.229.609 | 16.033.425 | 243.000 |  | 43.506.034 | 0 |
 | Totaux |  | 191.100.602 | 99.205.870 | 2.029.000 | 2.254.114 | 294.589.586 | 306.000 |
 <!-- /tableau -->
@@ -234,11 +232,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée d’appel de préparation à la |  |  |  |  |  |  |
-|  | défense | 133.477.014 | 32.316.502 | 305.000 |  | 166.098.516 | 0 |
+| 01 | Journée d’appel de préparation à la défense | 133.477.014 | 32.316.502 | 305.000 |  | 166.098.516 | 0 |
 | 02 | Politique de mémoire | 2.579.031 | 1.651.190 | 4.314.000 | 3.828.114 | 12.372.335 | 50.000 |
-| 03 | Promotion et valorisation du patrimoine |  |  |  |  |  |  |
-|  | culturel | 27.814.948 | 32.692.104 |  | 160.000 | 60.667.052 | 256.000 |
+| 03 | Promotion et valorisation du patrimoine culturel | 27.814.948 | 32.692.104 |  | 160.000 | 60.667.052 | 256.000 |
 | 04 | Communication | 27.229.609 | 11.983.074 | 670.000 |  | 39.882.683 | 0 |
 | Totaux |  | 191.100.602 | 78.642.870 | 5.289.000 | 3.988.114 | 279.020.586 | 306.000 |
 <!-- /tableau -->
@@ -1384,8 +1380,7 @@ Autorisations d’engagement
 | 01 | Administration de la dette viagère |  |  | 2.782.140.000 | 2.782.140.000 |  |
 | › 01-10 Pensions militaires d’invalidité de victimes de guerre et allocations rattachées |  |  |  | 2.143.030.000 | 2.143.030.000 |  |
 | › 01-11 Retraite du combattant |  |  |  | 639.110.000 | 639.110.000 |  |
-| 02 | Gestion des droits liés aux pensions |  |  |  |  |  |
-|  | militaires d’invalidité |  |  | 272.740.000 | 272.740.000 |  |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité |  |  | 272.740.000 | 272.740.000 |  |
 | 02-20 Soins médicaux gratuits et suivi sanitaire des anciens militaires |  |  |  | 79.500.000 | 79.500.000 |  |
 | 02-21 Appareillage des mutilés |  |  |  | 9.140.000 | 9.140.000 |  |
 | 02-22 Remboursement des réductions de transport accordées aux invalides |  |  |  | 4.600.000 | 4.600.000 |  |
@@ -1449,8 +1444,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 17.468.506 | 1.808.924 | 187.091 | 2.821.000.000 | 2.840.464.521 |  |
-| 02 | Gestion des droits liés aux pensions |  |  |  |  |  |  |
-|  | militaires d’invalidité | 21.310.017 | 2.074.094 | 207.751 | 280.277.776 | 303.869.638 |  |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | 21.310.017 | 2.074.094 | 207.751 | 280.277.776 | 303.869.638 |  |
 | 03 | Solidarité | 1.358.488 | 45.273.468 | 24.845 | 248.179.886 | 294.836.687 |  |
 | 04 | Entretien des lieux de mémoire | 16.040.035 | 1.907.553 | 191.070 |  | 18.138.658 |  |
 | 05 | Soutien |  |  |  |  |  |  |
@@ -1465,8 +1459,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 17.468.506 | 1.808.924 | 187.091 | 2.821.000.000 | 2.840.464.521 |  |
-| 02 | Gestion des droits liés aux pensions |  |  |  |  |  |  |
-|  | militaires d’invalidité | 21.310.017 | 2.074.094 | 207.751 | 280.277.776 | 303.869.638 |  |
+| 02 | Gestion des droits liés aux pensions militaires d’invalidité | 21.310.017 | 2.074.094 | 207.751 | 280.277.776 | 303.869.638 |  |
 | 03 | Solidarité | 1.358.488 | 45.685.468 | 24.845 | 248.179.886 | 295.248.687 |  |
 | 04 | Entretien des lieux de mémoire | 16.040.035 | 1.907.553 | 191.070 |  | 18.138.658 |  |
 | 05 | Soutien |  |  |  |  |  |  |
@@ -3010,10 +3003,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
-|  | l’Occupation | 80.730.000 |  |
-| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre |  |  |
-|  | mondiale | 126.270.000 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 80.730.000 |  |
+| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 126.270.000 |  |
 | Totaux |  | 207.000.000 |  |
 <!-- /tableau -->
 
@@ -3030,10 +3021,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
-|  | l’Occupation | 86.595.737 |  |
-| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre |  |  |
-|  | mondiale | 20.000.000 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 86.595.737 |  |
+| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 20.000.000 |  |
 | Totaux |  | 106.595.737 |  |
 <!-- /tableau -->
 
@@ -3044,10 +3033,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant |  |  |
-|  | l’Occupation | 86.595.737 |  |
-| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre |  |  |
-|  | mondiale | 20.000.000 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 86.595.737 |  |
+| › 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 20.000.000 |  |
 | Totaux |  | 106.595.737 |  |
 <!-- /tableau -->
 

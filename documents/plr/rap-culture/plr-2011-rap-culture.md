@@ -289,8 +289,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 655 042 465 | 800 183 674 | 660 960 850 | 702 667 507 |
 | › 02 Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI y.c. FDC et ADP | 60 406 188 | 71 439 597 | 57 415 352 | 73 227 905 |
 | + | Consommation | 95 305 591 | 76 944 331 | 94 579 670 | 74 053 376 |
-| › 03 Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture (ancien) |  | 30 045 797 |  | 30 119 300 |  |
-| › 04 Économie des professions et des industries culturelles (ancien) |  | 63 049 656 |  | 44 542 306 |  |
+| › 03 Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture (ancien) | Consommation | 30 045 797 |  | 30 119 300 |  |
+| › 04 Économie des professions et des industries culturelles (ancien) | Consommation | 63 049 656 |  | 44 542 306 |  |
 | 224 Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FDC et ADP | 1 118 866 833 | 1 127 646 881 | 1 101 602 170 | 1 082 636 788 |
 | + | Consommation | 862 134 561 | 1 122 909 251 | 855 567 614 | 1 075 320 443 |
 | › 01 Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI y.c. FDC et ADP | 240 465 990 | 259 196 522 | 222 406 347 | 230 572 029 |
