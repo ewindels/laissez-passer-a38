@@ -1944,24 +1944,35 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement |  | 318 641 575 |  | 676 160 000 318 641 575 | 605 879 635 |  | 910 190 293 605 879 635 |
-| 04 – Routes - Entretien |  | 283 066 400 1 035 233 696 |  | 1 013 499 780 1 035 233 696 | 293 716 400 969 045 647 |  | 1 025 515 400 969 045 647 |
-| 41 – Ferroviaire |  | 2 965 235 840 5 239 979 666 |  | 4 734 826 688 5 239 979 666 | 2 966 385 840 5 066 411 898 |  | 4 461 364 423 5 066 411 898 |
-| 42 – Voies navigables |  | 255 173 879 260 443 888 |  | 265 280 099 260 443 888 | 255 173 879 257 426 329 |  | 265 280 099 257 426 329 |
-| 43 – Ports |  | 92 494 963 282 563 078 |  | 224 357 078 282 563 078 | 92 494 963 162 388 148 |  | 170 878 310 162 388 148 |
-| 44 – Transports collectifs |  | 336 155 345 903 415 863 |  | 970 612 927 903 415 863 | 365 979 581 1 007 634 251 |  | 1 039 902 114 1 007 634 251 |
-| 45 – Transports combinés |  | 135 905 743 270 796 860 |  | 331 768 931 270 796 860 | 135 905 743 188 816 100 |  | 243 298 138 188 816 100 |
-| 47 – Fonctions support |  | 57 420 592 125 543 322 |  | 59 270 592 125 543 322 | 57 420 592 120 330 586 |  | 59 270 592 120 330 586 |
-| 50 – Transport routier |  | 167 252 783 167 510 861 |  | 167 252 783 167 510 861 | 167 252 783 167 295 652 |  | 167 252 783 167 295 652 |
-| 51 – Sécurité ferroviaire |  | 16 268 773 |  | 45 000 000 16 268 773 | 23 786 260 |  | 45 000 000 23 786 260 |
-| 52 – Transport aérien |  | 51 380 090 29 888 017 |  | 51 380 090 29 888 017 | 46 719 132 29 893 089 |  | 46 719 132 29 893 089 |
+| 01 – Routes - Développement | Prévision LFI |  |  | 676 160 000 |  |  | 910 190 293 |
+| + | Consommation |  | 318 641 575 | 318 641 575 |  | 605 879 635 | 605 879 635 |
+| 04 – Routes - Entretien | Prévision LFI |  | 283 066 400 | 1 013 499 780 |  | 293 716 400 | 1 025 515 400 |
+| + | Consommation |  | 1 035 233 696 | 1 035 233 696 |  | 969 045 647 | 969 045 647 |
+| 41 – Ferroviaire | Prévision LFI |  | 2 965 235 840 | 4 734 826 688 |  | 2 966 385 840 | 4 461 364 423 |
+| + | Consommation |  | 5 239 979 666 | 5 239 979 666 |  | 5 066 411 898 | 5 066 411 898 |
+| 42 – Voies navigables | Prévision LFI |  | 255 173 879 | 265 280 099 |  | 255 173 879 | 265 280 099 |
+| + | Consommation |  | 260 443 888 | 260 443 888 |  | 257 426 329 | 257 426 329 |
+| 43 – Ports | Prévision LFI |  | 92 494 963 | 224 357 078 |  | 92 494 963 | 170 878 310 |
+| + | Consommation |  | 282 563 078 | 282 563 078 |  | 162 388 148 | 162 388 148 |
+| 44 – Transports collectifs | Prévision LFI |  | 336 155 345 | 970 612 927 |  | 365 979 581 | 1 039 902 114 |
+| + | Consommation |  | 903 415 863 | 903 415 863 |  | 1 007 634 251 | 1 007 634 251 |
+| 45 – Transports combinés | Prévision LFI |  | 135 905 743 | 331 768 931 |  | 135 905 743 | 243 298 138 |
+| + | Consommation |  | 270 796 860 | 270 796 860 |  | 188 816 100 | 188 816 100 |
+| 47 – Fonctions support | Prévision LFI |  | 57 420 592 | 59 270 592 |  | 57 420 592 | 59 270 592 |
+| + | Consommation |  | 125 543 322 | 125 543 322 |  | 120 330 586 | 120 330 586 |
+| 50 – Transport routier | Prévision LFI |  | 167 252 783 | 167 252 783 |  | 167 252 783 | 167 252 783 |
+| + | Consommation |  | 167 510 861 | 167 510 861 |  | 167 295 652 | 167 295 652 |
+| 51 – Sécurité ferroviaire | Prévision LFI |  |  | 45 000 000 |  |  | 45 000 000 |
+| + | Consommation |  | 16 268 773 | 16 268 773 |  | 23 786 260 | 23 786 260 |
+| 52 – Transport aérien | Prévision LFI |  | 51 380 090 | 51 380 090 |  | 46 719 132 | 46 719 132 |
+| + | Consommation |  | 29 888 017 | 29 888 017 |  | 29 893 089 | 29 893 089 |
 | 53 – Dotation exceptionnelle à l'AFITF | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 4 344 085 635 |  | 4 344 085 635 | 0 4 381 048 913 |  | 4 381 048 913 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+6 806 494 531 |  | \+6 806 494 531 | \+4 849 717 803 |  | \+4 849 717 803 |
-| Total des crédits ouverts |  | 0 11 150 580 166 |  | 11 150 580 166 | 0 9 230 766 716 |  | 9 230 766 716 |
-| Total des crédits consommés |  | 0 8 650 285 599 |  | 8 650 285 599 | 0 8 598 907 596 |  | 8 598 907 596 |
-| Crédits ouverts - crédits consommés |  | \+2 500 294 568 |  | \+2 500 294 568 | \+631 859 120 |  | \+631 859 120 |
+| Total des crédits prévus en LFI * |  | 0 | 4 344 085 635 | 4 344 085 635 | 0 | 4 381 048 913 | 4 381 048 913 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+6 806 494 531 | \+6 806 494 531 |  | \+4 849 717 803 | \+4 849 717 803 |
+| Total des crédits ouverts |  | 0 | 11 150 580 166 | 11 150 580 166 | 0 | 9 230 766 716 | 9 230 766 716 |
+| Total des crédits consommés |  | 0 | 8 650 285 599 | 8 650 285 599 | 0 | 8 598 907 596 | 8 598 907 596 |
+| Crédits ouverts - crédits consommés |  |  | \+2 500 294 568 | \+2 500 294 568 |  | \+631 859 120 | \+631 859 120 |
 
 * hors FdC et AdP pour les montants de la LFI Le détail des ressources et de l’exécution 2024 du programme est résumé dans le tableau suivant (en M€).
 <!-- /tableau -->

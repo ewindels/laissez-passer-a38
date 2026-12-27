@@ -1461,14 +1461,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique |  | 81 799 787 52 887 594 138 334 685 75 123 436 |  | 134 837 381 213 458 121 | 81 799 787 52 887 594 138 334 685 85 762 899 |  | 134 837 381 224 097 584 |
-| 02 – Action européenne |  | 11 982 088 159 969 234 17 103 507 111 763 623 |  | 171 951 322 128 867 130 | 11 982 088 159 969 234 17 103 507 111 763 623 |  | 171 951 322 128 867 130 |
+| 01 – Coordination de l'action diplomatique | Prévision LFI | 81 799 787 | 52 887 594 | 134 837 381 | 81 799 787 | 52 887 594 | 134 837 381 |
+| + | Consommation | 138 334 685 | 75 123 436 | 213 458 121 | 138 334 685 | 85 762 899 | 224 097 584 |
+| 02 – Action européenne | Prévision LFI | 11 982 088 | 159 969 234 | 171 951 322 | 11 982 088 | 159 969 234 | 171 951 322 |
+| + | Consommation | 17 103 507 | 111 763 623 | 128 867 130 | 17 103 507 | 111 763 623 | 128 867 130 |
 | 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 90 302 258 |  | 90 302 258 | 90 302 258 |  | 90 302 258 |
 | + | Consommation | 94 654 512 |  | 94 654 512 | 94 654 512 |  | 94 654 512 |
-| 04 – Contributions internationales |  | 644 256 440 622 352 721 |  | 644 256 440 622 352 721 | 644 256 440 622 602 721 |  | 644 256 440 622 602 721 |
-| 05 – Coopération de sécurité et de défense |  | 82 482 213 35 629 195 69 403 866 32 708 911 |  | 118 111 408 102 112 777 | 82 482 213 35 629 195 69 403 866 34 613 833 |  | 118 111 408 104 017 699 |
-| 06 – Soutien |  | 151 995 298 132 765 910 197 833 054 139 397 967 |  | 284 871 208 337 231 021 | 151 995 298 141 111 850 197 833 054 147 364 767 |  | 293 217 148 345 197 820 |
-| 07 – Réseau diplomatique |  | 477 732 191 280 422 027 375 048 362 280 727 445 |  | 763 154 218 655 775 807 | 477 732 191 276 645 099 375 048 362 287 896 802 |  | 759 377 290 662 945 164 |
+| 04 – Contributions internationales | Prévision LFI |  | 644 256 440 | 644 256 440 |  | 644 256 440 | 644 256 440 |
+| + | Consommation |  | 622 352 721 | 622 352 721 |  | 622 602 721 | 622 602 721 |
+| 05 – Coopération de sécurité et de défense | Prévision LFI | 82 482 213 | 35 629 195 | 118 111 408 | 82 482 213 | 35 629 195 | 118 111 408 |
+| + | Consommation | 69 403 866 | 32 708 911 | 102 112 777 | 69 403 866 | 34 613 833 | 104 017 699 |
+| 06 – Soutien | Prévision LFI | 151 995 298 | 132 765 910 | 284 871 208 | 151 995 298 | 141 111 850 | 293 217 148 |
+| + | Consommation | 197 833 054 | 139 397 967 | 337 231 021 | 197 833 054 | 147 364 767 | 345 197 820 |
+| 07 – Réseau diplomatique | Prévision LFI | 477 732 191 | 280 422 027 | 763 154 218 | 477 732 191 | 276 645 099 | 759 377 290 |
+| + | Consommation | 375 048 362 | 280 727 445 | 655 775 807 | 375 048 362 | 287 896 802 | 662 945 164 |
 | 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 172 043 247 |  | 172 043 247 | 172 043 247 |  | 172 043 247 |
 | + | Consommation | 162 951 960 |  | 162 951 960 | 162 951 960 |  | 162 951 960 |
 | 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI | 206 693 388 |  | 206 693 388 | 206 693 388 |  | 206 693 388 |
@@ -1477,11 +1483,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 61 304 970 |  | 61 304 970 | 61 304 970 |  | 61 304 970 |
 | 11 – Conférence des Nations unies sur l'océan | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 1 339 439 190 1 305 930 400 |  | 2 645 369 590 | 1 339 439 190 1 310 499 412 |  | 2 649 938 602 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+2 581 949 +19 077 781 |  | \+21 659 730 | \+2 581 949 +8 199 160 |  | \+10 781 109 |
-| Total des crédits ouverts |  | 1 342 021 139 1 325 008 181 |  | 2 667 029 320 | 1 342 021 139 1 318 698 572 |  | 2 660 719 711 |
-| Total des crédits consommés |  | 1 323 874 519 1 262 074 102 |  | 2 585 948 622 | 1 323 874 519 1 290 004 643 |  | 2 613 879 163 |
-| Crédits ouverts - crédits consommés |  | \+18 146 619 +62 934 079 |  | \+81 080 698 | \+18 146 619 +28 693 929 |  | \+46 840 548 |
+| Total des crédits prévus en LFI * |  | 1 339 439 190 | 1 305 930 400 | 2 645 369 590 | 1 339 439 190 | 1 310 499 412 | 2 649 938 602 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+2 581 949 | \+19 077 781 | \+21 659 730 | \+2 581 949 | \+8 199 160 | \+10 781 109 |
+| Total des crédits ouverts |  | 1 342 021 139 | 1 325 008 181 | 2 667 029 320 | 1 342 021 139 | 1 318 698 572 | 2 660 719 711 |
+| Total des crédits consommés |  | 1 323 874 519 | 1 262 074 102 | 2 585 948 622 | 1 323 874 519 | 1 290 004 643 | 2 613 879 163 |
+| Crédits ouverts - crédits consommés |  | \+18 146 619 | \+62 934 079 | \+81 080 698 | \+18 146 619 | \+28 693 929 | \+46 840 548 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

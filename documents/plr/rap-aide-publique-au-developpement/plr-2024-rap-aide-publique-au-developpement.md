@@ -2722,20 +2722,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p092-t254 pages=92 -->
+<!-- tableau id=p092-t254 pages=92 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 02 – Coopération bilatérale | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 2 191 295 264 1 695 559 233 | Autorisations d'engagement › Autres titres * › 2 191 295 264 1 695 559 233 | Autorisations d'engagement › Total y.c. FdC et AdP › 2 191 295 264 1 695 559 233 | Crédits de paiement › Titre 2 * Dépenses de personnel › 2 184 362 511 1 602 074 134 | Crédits de paiement › Autres titres * › 2 184 362 511 1 602 074 134 | Crédits de paiement › Total y.c. FdC et AdP › 2 184 362 511 1 602 074 134 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale | 703 639 279 621 263 938 |  | 703 639 279 621 263 938 | 796 097 862 766 148 627 |  | 796 097 862 766 148 627 |
-| 07 – Coopération communautaire | 285 003 004 265 294 950 |  | 285 003 004 265 294 950 | 285 003 004 265 294 950 |  | 285 003 004 265 294 950 |
-| 08 – Dépenses de personnels concourant | 169 447 597 |  | 169 447 597 | 169 447 597 |  | 169 447 597 |
-| au programme "Solidarité à l'égard des pays en développement" | 163 395 195 |  | 163 395 195 | 163 395 195 |  | 163 395 195 |
-| Total des crédits prévus en LFI * | 169 447 597 3 179 937 547 |  | 3 349 385 144 | 169 447 597 3 265 463 377 |  | 3 434 910 974 |
-| Ouvertures / annulations y.c. FdC et AdP | -2 565 795 -544 093 629 |  | -546 659 424 | -2 565 795 -622 833 640 |  | -625 399 435 |
-| Total des crédits ouverts | 166 881 802 2 635 843 918 |  | 2 802 725 720 | 166 881 802 2 642 629 737 |  | 2 809 511 539 |
-| Total des crédits consommés | 163 395 195 2 582 118 121 |  | 2 745 513 316 | 163 395 195 2 633 517 711 |  | 2 796 912 906 |
-| Crédits ouverts - crédits consommés | \+3 486 607 +53 725 797 |  | \+57 212 404 | \+3 486 607 +9 112 027 |  | \+12 598 634 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI |  | 2 191 295 264 | 2 191 295 264 |  | 2 184 362 511 | 2 184 362 511 |
+| + | Consommation |  | 1 695 559 233 | 1 695 559 233 |  | 1 602 074 134 | 1 602 074 134 |
+| 05 – Coopération multilatérale | Prévision LFI |  | 703 639 279 | 703 639 279 |  | 796 097 862 | 796 097 862 |
+| + | Consommation |  | 621 263 938 | 621 263 938 |  | 766 148 627 | 766 148 627 |
+| 07 – Coopération communautaire | Prévision LFI |  | 285 003 004 | 285 003 004 |  | 285 003 004 | 285 003 004 |
+| + | Consommation |  | 265 294 950 | 265 294 950 |  | 265 294 950 | 265 294 950 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 169 447 597 |  | 169 447 597 | 169 447 597 |  | 169 447 597 |
+| + | Consommation | 163 395 195 |  | 163 395 195 | 163 395 195 |  | 163 395 195 |
+| Total des crédits prévus en LFI * |  | 169 447 597 | 3 179 937 547 | 3 349 385 144 | 169 447 597 | 3 265 463 377 | 3 434 910 974 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -2 565 795 | -544 093 629 | -546 659 424 | -2 565 795 | -622 833 640 | -625 399 435 |
+| Total des crédits ouverts |  | 166 881 802 | 2 635 843 918 | 2 802 725 720 | 166 881 802 | 2 642 629 737 | 2 809 511 539 |
+| Total des crédits consommés |  | 163 395 195 | 2 582 118 121 | 2 745 513 316 | 163 395 195 | 2 633 517 711 | 2 796 912 906 |
+| Crédits ouverts - crédits consommés |  | \+3 486 607 | \+53 725 797 | \+57 212 404 | \+3 486 607 | \+9 112 027 | \+12 598 634 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5264,14 +5268,15 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale |  | 6 100 806 |  | 6 100 806 0 | 6 100 806 |  | 6 100 806 0 |
+| 01 – BMA_Coopération bilatérale | Prévision LFI |  | 6 100 806 | 6 100 806 |  | 6 100 806 | 6 100 806 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 02 – BMA_Coopération multilatérale | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
+| Total des crédits prévus en LFI * |  | 0 | 6 100 806 | 6 100 806 | 0 | 6 100 806 | 6 100 806 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
-| Total des crédits consommés |  | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés |  | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
+| Total des crédits ouverts |  | 0 | 6 100 806 | 6 100 806 | 0 | 6 100 806 | 6 100 806 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés |  |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

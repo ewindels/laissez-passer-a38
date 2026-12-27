@@ -5107,23 +5107,29 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux |  | 660 244 987 62 674 739 630 769 523 63 771 173 |  | 723 939 726 694 540 696 | 660 244 987 61 714 220 630 769 523 69 298 598 |  | 722 979 207 700 068 122 |
-| 03 – Numérique |  | 543 011 103 504 621 994 |  | 566 767 054 504 621 994 | 489 787 766 494 861 934 |  | 513 543 717 494 861 934 |
-| 04 – Action sociale et formation |  | 80 625 432 79 176 83 217 178 |  | 82 840 974 83 296 355 | 81 401 960 79 176 80 360 724 |  | 83 617 502 80 439 900 |
-| 05 – Affaires immobilières |  | 263 082 798 188 028 679 |  | 263 082 798 188 028 679 | 230 514 843 186 332 250 |  | 230 514 843 186 332 250 |
-| 06 – Affaires juridiques et contentieuses |  | 90 532 299 133 053 537 |  | 90 532 299 133 053 537 | 90 571 302 132 728 897 |  | 90 571 302 132 728 897 |
-| 07 – Cultes et laïcité |  | 2 109 848 1 990 302 |  | 2 109 848 1 990 302 | 2 109 848 2 039 388 |  | 2 109 848 2 039 388 |
+| 01 – État-major et services centraux | Prévision LFI | 660 244 987 | 62 674 739 | 723 939 726 | 660 244 987 | 61 714 220 | 722 979 207 |
+| + | Consommation | 630 769 523 | 63 771 173 | 694 540 696 | 630 769 523 | 69 298 598 | 700 068 122 |
+| 03 – Numérique | Prévision LFI |  | 543 011 103 | 566 767 054 |  | 489 787 766 | 513 543 717 |
+| + | Consommation |  | 504 621 994 | 504 621 994 |  | 494 861 934 | 494 861 934 |
+| 04 – Action sociale et formation | Prévision LFI |  | 80 625 432 | 82 840 974 |  | 81 401 960 | 83 617 502 |
+| + | Consommation | 79 176 | 83 217 178 | 83 296 355 | 79 176 | 80 360 724 | 80 439 900 |
+| 05 – Affaires immobilières | Prévision LFI |  | 263 082 798 | 263 082 798 |  | 230 514 843 | 230 514 843 |
+| + | Consommation |  | 188 028 679 | 188 028 679 |  | 186 332 250 | 186 332 250 |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI |  | 90 532 299 | 90 532 299 |  | 90 571 302 | 90 571 302 |
+| + | Consommation |  | 133 053 537 | 133 053 537 |  | 132 728 897 | 132 728 897 |
+| 07 – Cultes et laïcité | Prévision LFI |  | 2 109 848 | 2 109 848 |  | 2 109 848 | 2 109 848 |
+| + | Consommation |  | 1 990 302 | 1 990 302 |  | 2 039 388 | 2 039 388 |
 | 08 – Immigration, asile et intégration | Prévision LFI | 41 938 210 |  | 41 938 210 | 41 938 210 |  | 41 938 210 |
 | + | Consommation | 39 519 641 |  | 39 519 641 | 39 519 641 |  | 39 519 641 |
 | 09 – Sécurité et éducation routières | Prévision LFI | 127 604 085 |  | 127 604 085 | 127 604 085 |  | 127 604 085 |
 | + | Consommation | 134 031 784 |  | 134 031 784 | 134 031 784 |  | 134 031 784 |
-| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI | 84 357 562 |  | 84 357 562 | 84 357 562 |  | 84 357 562 |
-| + | Consommation | 83 446 770 |  | 83 446 770 | 75 843 460 |  | 75 843 460 |
-| Total des crédits prévus en LFI * |  | 829 787 282 1 126 393 781 |  | 1 956 181 063 | 829 787 282 1 040 457 501 |  | 1 870 244 783 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -7 205 959 +133 734 541 |  | \+126 528 582 | -7 205 959 +163 333 225 |  | \+156 127 265 |
-| Total des crédits ouverts |  | 822 581 323 1 260 128 322 |  | 2 082 709 645 | 822 581 323 1 203 790 726 |  | 2 026 372 048 |
-| Total des crédits consommés |  | 804 400 125 1 058 129 634 |  | 1 862 529 759 | 804 400 125 1 041 465 252 |  | 1 845 865 377 |
-| Crédits ouverts - crédits consommés |  | \+18 181 198 +201 998 688 |  | \+220 179 886 | \+18 181 198 +162 325 474 |  | \+180 506 671 |
+| 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI |  | 84 357 562 | 84 357 562 |  | 84 357 562 | 84 357 562 |
+| + | Consommation |  | 83 446 770 | 83 446 770 |  | 75 843 460 | 75 843 460 |
+| Total des crédits prévus en LFI * |  | 829 787 282 | 1 126 393 781 | 1 956 181 063 | 829 787 282 | 1 040 457 501 | 1 870 244 783 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -7 205 959 | \+133 734 541 | \+126 528 582 | -7 205 959 | \+163 333 225 | \+156 127 265 |
+| Total des crédits ouverts |  | 822 581 323 | 1 260 128 322 | 2 082 709 645 | 822 581 323 | 1 203 790 726 | 2 026 372 048 |
+| Total des crédits consommés |  | 804 400 125 | 1 058 129 634 | 1 862 529 759 | 804 400 125 | 1 041 465 252 | 1 845 865 377 |
+| Crédits ouverts - crédits consommés |  | \+18 181 198 | \+201 998 688 | \+220 179 886 | \+18 181 198 | \+162 325 474 | \+180 506 671 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 737 866 €.
 <!-- /tableau -->

@@ -2009,6 +2009,71 @@ p219-t406	8	5	23980000		etape:lfi fonds-de-concours:inclus
 p219-t406	9	2	11585745		
 p219-t406	9	3	95212		
 p219-t406	9	5	11680957		
+p223-t254	*	*			budget:budget-general exercice:2024 mission:travail-et-emploi programme:p111 unite:euro
+p223-t254	*	2			grandeur:ae titre:t2
+p223-t254	*	3			grandeur:ae titre:hors-t2
+p223-t254	*	4			grandeur:ae
+p223-t254	*	5			grandeur:cp titre:t2
+p223-t254	*	6			grandeur:cp titre:hors-t2
+p223-t254	*	7			grandeur:cp
+p223-t254	0	*			action:p111-01 etape:lfi
+p223-t254	1	*			action:p111-01 etape:execution
+p223-t254	2	*			action:p111-02 etape:lfi
+p223-t254	3	*			action:p111-02 etape:execution
+p223-t254	4	*			action:p111-03 etape:lfi
+p223-t254	5	*			action:p111-03 etape:execution
+p223-t254	6	*			action:p111-04 etape:lfi fonds-de-concours:inclus
+p223-t254	7	*			action:p111-04 etape:execution
+p223-t254	8	*			action:p111-06 etape:lfi fonds-de-concours:inclus
+p223-t254	9	*			action:p111-06 etape:execution
+p223-t254	10	*			etape:lfi
+p223-t254	13	*			etape:execution
+p223-t254	0	3	27050000		
+p223-t254	0	4	27050000		fonds-de-concours:inclus
+p223-t254	0	6	26750000		
+p223-t254	0	7	26750000		fonds-de-concours:inclus
+p223-t254	1	3	24685904		
+p223-t254	1	4	24685904		
+p223-t254	1	6	24653141		
+p223-t254	1	7	24653141		
+p223-t254	2	3	16572243		
+p223-t254	2	4	16572243		fonds-de-concours:inclus
+p223-t254	2	6	16572243		
+p223-t254	2	7	16572243		fonds-de-concours:inclus
+p223-t254	3	3	11575356		
+p223-t254	3	4	11575356		
+p223-t254	3	6	9817923		
+p223-t254	3	7	9817923		
+p223-t254	4	3	140995597		
+p223-t254	4	4	140995597		fonds-de-concours:inclus
+p223-t254	4	6	66714050		
+p223-t254	4	7	66714050		fonds-de-concours:inclus
+p223-t254	5	3	136247574		
+p223-t254	5	4	136247574		
+p223-t254	5	6	63581395		
+p223-t254	5	7	63581395		
+p223-t254	6	4	0		
+p223-t254	6	7	0		
+p223-t254	7	4	0		
+p223-t254	7	7	0		
+p223-t254	8	4	0		
+p223-t254	8	7	0		
+p223-t254	9	3	48782		
+p223-t254	9	4	48782		
+p223-t254	9	6	462933		
+p223-t254	9	7	462933		
+p223-t254	10	2	0		
+p223-t254	10	3	184617840		
+p223-t254	10	4	184617840		
+p223-t254	10	5	0		
+p223-t254	10	6	110036293		
+p223-t254	10	7	110036293		
+p223-t254	13	2	0		
+p223-t254	13	3	172557617		
+p223-t254	13	4	172557617		
+p223-t254	13	5	0		
+p223-t254	13	6	98515391		
+p223-t254	13	7	98515391		
 p257-t244	*	*			budget:budget-general exercice:2024 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
 p257-t244	*	2			titre:t2
 p257-t244	*	3			titre:t3
@@ -2406,3 +2471,150 @@ p259-t582	22	7	65343089		etape:lfi fonds-de-concours:inclus
 p259-t582	23	2	70826962		
 p259-t582	23	3	1800		
 p259-t582	23	7	70828762		
+p264-t254	*	*			budget:budget-general exercice:2024 mission:travail-et-emploi programme:p155 unite:euro
+p264-t254	*	2			grandeur:ae titre:t2
+p264-t254	*	3			grandeur:ae titre:hors-t2
+p264-t254	*	4			grandeur:ae
+p264-t254	*	5			grandeur:cp titre:t2
+p264-t254	*	6			grandeur:cp titre:hors-t2
+p264-t254	*	7			grandeur:cp
+p264-t254	0	*			action:p155-01 etape:lfi
+p264-t254	1	*			action:p155-01 etape:execution
+p264-t254	2	*			action:p155-07 etape:lfi fonds-de-concours:inclus
+p264-t254	3	*			action:p155-07 etape:execution
+p264-t254	4	*			action:p155-08 etape:lfi
+p264-t254	5	*			action:p155-08 etape:execution
+p264-t254	6	*			action:p155-09 etape:lfi
+p264-t254	7	*			action:p155-09 etape:execution
+p264-t254	8	*			action:p155-11 etape:lfi
+p264-t254	9	*			action:p155-11 etape:execution
+p264-t254	10	*			action:p155-12 etape:lfi
+p264-t254	11	*			action:p155-12 etape:execution
+p264-t254	12	*			action:p155-13 etape:lfi
+p264-t254	13	*			action:p155-13 etape:execution
+p264-t254	14	*			action:p155-14 etape:lfi
+p264-t254	15	*			action:p155-14 etape:execution
+p264-t254	16	*			action:p155-15 etape:lfi
+p264-t254	17	*			action:p155-15 etape:execution
+p264-t254	18	*			action:p155-16 etape:lfi
+p264-t254	19	*			action:p155-16 etape:execution
+p264-t254	20	*			action:p155-17 etape:lfi
+p264-t254	21	*			action:p155-17 etape:execution
+p264-t254	22	*			action:p155-18 etape:lfi
+p264-t254	23	*			action:p155-18 etape:execution
+p264-t254	24	*			etape:lfi
+p264-t254	27	*			etape:execution
+p264-t254	0	2	2076335		
+p264-t254	0	3	10640000		
+p264-t254	0	4	12716335		fonds-de-concours:inclus
+p264-t254	0	5	2076335		
+p264-t254	0	6	10640000		
+p264-t254	0	7	12716335		fonds-de-concours:inclus
+p264-t254	1	2	1210967		
+p264-t254	1	3	9222925		
+p264-t254	1	4	10433892		
+p264-t254	1	5	1210967		
+p264-t254	1	6	8812513		
+p264-t254	1	7	10023479		
+p264-t254	2	4	11992000		
+p264-t254	2	7	11992000		
+p264-t254	3	2	3453050		
+p264-t254	3	3	10028487		
+p264-t254	3	4	13481538		
+p264-t254	3	5	3453050		
+p264-t254	3	6	9239788		
+p264-t254	3	7	12692838		
+p264-t254	4	3	2588993		
+p264-t254	4	4	2588993		fonds-de-concours:inclus
+p264-t254	4	6	2806472		
+p264-t254	4	7	2806472		fonds-de-concours:inclus
+p264-t254	5	3	3952573		
+p264-t254	5	4	3952573		
+p264-t254	5	6	3956455		
+p264-t254	5	7	3956455		
+p264-t254	6	3	41946730		
+p264-t254	6	4	41946730		fonds-de-concours:inclus
+p264-t254	6	6	41708243		
+p264-t254	6	7	41708243		fonds-de-concours:inclus
+p264-t254	7	3	43534427		
+p264-t254	7	4	43534427		
+p264-t254	7	6	44883481		
+p264-t254	7	7	44883481		
+p264-t254	8	3	10269906		
+p264-t254	8	4	10269906		fonds-de-concours:inclus
+p264-t254	8	6	10342413		
+p264-t254	8	7	10342413		fonds-de-concours:inclus
+p264-t254	9	3	5662372		
+p264-t254	9	4	5662372		
+p264-t254	9	6	6006363		
+p264-t254	9	7	6006363		
+p264-t254	10	3	8646925		
+p264-t254	10	4	8646925		fonds-de-concours:inclus
+p264-t254	10	6	8252003		
+p264-t254	10	7	8252003		fonds-de-concours:inclus
+p264-t254	11	3	6491140		
+p264-t254	11	4	6491140		
+p264-t254	11	6	5298567		
+p264-t254	11	7	5298567		
+p264-t254	12	3	28586697		
+p264-t254	12	4	28586697		fonds-de-concours:inclus
+p264-t254	12	6	27657455		
+p264-t254	12	7	27657455		fonds-de-concours:inclus
+p264-t254	13	3	28294955		
+p264-t254	13	4	28294955		
+p264-t254	13	6	29324489		
+p264-t254	13	7	29324489		
+p264-t254	14	2	68055815		
+p264-t254	14	4	68055815		fonds-de-concours:inclus
+p264-t254	14	5	68055815		
+p264-t254	14	7	68055815		fonds-de-concours:inclus
+p264-t254	15	2	71189771		
+p264-t254	15	4	71189771		
+p264-t254	15	5	71189771		
+p264-t254	15	7	71189771		
+p264-t254	16	2	102878915		
+p264-t254	16	4	102878915		fonds-de-concours:inclus
+p264-t254	16	5	102878915		
+p264-t254	16	7	102878915		fonds-de-concours:inclus
+p264-t254	17	2	103722393		
+p264-t254	17	4	103722393		
+p264-t254	17	5	103722393		
+p264-t254	17	7	103722393		
+p264-t254	18	2	333290038		
+p264-t254	18	4	333290038		fonds-de-concours:inclus
+p264-t254	18	5	333290038		
+p264-t254	18	7	333290038		fonds-de-concours:inclus
+p264-t254	19	2	337891872		
+p264-t254	19	4	337891872		
+p264-t254	19	5	337891872		
+p264-t254	19	7	337891872		
+p264-t254	20	2	20338706		
+p264-t254	20	4	20338706		fonds-de-concours:inclus
+p264-t254	20	5	20338706		
+p264-t254	20	7	20338706		fonds-de-concours:inclus
+p264-t254	21	2	22437925		
+p264-t254	21	4	22437925		
+p264-t254	21	5	22437925		
+p264-t254	21	7	22437925		
+p264-t254	22	2	70994181		
+p264-t254	22	4	70994181		fonds-de-concours:inclus
+p264-t254	22	5	70994181		
+p264-t254	22	7	70994181		fonds-de-concours:inclus
+p264-t254	23	2	67269021		
+p264-t254	23	3	600		
+p264-t254	23	4	67269621		
+p264-t254	23	5	67269021		
+p264-t254	23	6	520		
+p264-t254	23	7	67269541		
+p264-t254	24	2	597633990		
+p264-t254	24	3	102679251		
+p264-t254	24	4	700313241		
+p264-t254	24	5	597633990		
+p264-t254	24	6	101406586		
+p264-t254	24	7	699040576		
+p264-t254	27	2	607174999		
+p264-t254	27	3	107187480		
+p264-t254	27	4	714362479		
+p264-t254	27	5	607174999		
+p264-t254	27	6	107522176		
+p264-t254	27	7	714697175		

@@ -11,6 +11,125 @@ p027-t332	0	3	5.8		exercice:2022 statut:realisation
 p027-t332	0	4	7		exercice:2023 statut:objectif
 p027-t332	0	5	6.6		exercice:2023 statut:realisation
 p027-t332	0	7	6.8		exercice:2024 statut:objectif
+p039-t254	*	*			budget:budget-general exercice:2023 mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p039-t254	*	2			grandeur:ae titre:t2
+p039-t254	*	3			grandeur:ae titre:hors-t2
+p039-t254	*	4			grandeur:ae
+p039-t254	*	5			grandeur:cp titre:t2
+p039-t254	*	6			grandeur:cp titre:hors-t2
+p039-t254	*	7			grandeur:cp
+p039-t254	0	*			action:p304-11 etape:lfi
+p039-t254	1	*			action:p304-11 etape:execution
+p039-t254	2	*			action:p304-13 etape:lfi
+p039-t254	3	*			action:p304-13 etape:execution
+p039-t254	4	*			action:p304-14 etape:lfi
+p039-t254	5	*			action:p304-14 etape:execution
+p039-t254	6	*			action:p304-15 etape:lfi
+p039-t254	7	*			action:p304-15 etape:execution
+p039-t254	8	*			action:p304-16 etape:lfi
+p039-t254	9	*			action:p304-16 etape:execution
+p039-t254	10	*			action:p304-17 etape:lfi
+p039-t254	11	*			action:p304-17 etape:execution
+p039-t254	12	*			action:p304-18 etape:lfi
+p039-t254	13	*			action:p304-18 etape:execution
+p039-t254	14	*			action:p304-19 etape:lfi
+p039-t254	15	*			action:p304-19 etape:execution
+p039-t254	16	*			action:p304-21 etape:lfi
+p039-t254	17	*			action:p304-21 etape:execution
+p039-t254	18	*			action:p304-22 etape:lfi fonds-de-concours:inclus
+p039-t254	19	*			action:p304-22 etape:execution
+p039-t254	20	*			etape:lfi
+p039-t254	23	*			etape:execution
+p039-t254	0	3	12404164245		
+p039-t254	0	4	12404164245		fonds-de-concours:inclus
+p039-t254	0	6	12404164245		
+p039-t254	0	7	12404164245		fonds-de-concours:inclus
+p039-t254	1	3	12819113962		
+p039-t254	1	4	12819113962		
+p039-t254	1	6	12819113962		
+p039-t254	1	7	12819113962		
+p039-t254	2	3	8874026		
+p039-t254	2	4	8874026		fonds-de-concours:inclus
+p039-t254	2	6	8874026		
+p039-t254	2	7	8874026		fonds-de-concours:inclus
+p039-t254	3	3	9416508		
+p039-t254	3	4	9416508		
+p039-t254	3	6	9745566		
+p039-t254	3	7	9745566		
+p039-t254	4	3	118095855		
+p039-t254	4	4	118095855		fonds-de-concours:inclus
+p039-t254	4	6	118095855		
+p039-t254	4	7	118095855		fonds-de-concours:inclus
+p039-t254	5	3	160254423		
+p039-t254	5	4	160254423		
+p039-t254	5	6	159892320		
+p039-t254	5	7	159892320		
+p039-t254	6	2	1700000		
+p039-t254	6	3	3748347		
+p039-t254	6	4	5448347		fonds-de-concours:inclus
+p039-t254	6	5	1700000		
+p039-t254	6	6	3748347		
+p039-t254	6	7	5448347		fonds-de-concours:inclus
+p039-t254	7	3	2842142		
+p039-t254	7	4	2842142		
+p039-t254	7	6	2723447		
+p039-t254	7	7	2723447		
+p039-t254	8	3	825613914		
+p039-t254	8	4	825613914		fonds-de-concours:inclus
+p039-t254	8	6	825613914		
+p039-t254	8	7	825613914		fonds-de-concours:inclus
+p039-t254	9	3	828876556		
+p039-t254	9	4	828876556		
+p039-t254	9	6	829488885		
+p039-t254	9	7	829488885		
+p039-t254	10	3	331287954		
+p039-t254	10	4	331287954		fonds-de-concours:inclus
+p039-t254	10	6	331287954		
+p039-t254	10	7	331287954		fonds-de-concours:inclus
+p039-t254	11	3	306210856		
+p039-t254	11	4	306210856		
+p039-t254	11	6	322930023		
+p039-t254	11	7	322930023		
+p039-t254	12	3	948834		
+p039-t254	12	4	948834		fonds-de-concours:inclus
+p039-t254	12	6	948834		
+p039-t254	12	7	948834		fonds-de-concours:inclus
+p039-t254	13	3	178764		
+p039-t254	13	4	178764		
+p039-t254	13	6	178764		
+p039-t254	13	7	178764		
+p039-t254	14	3	256944060		
+p039-t254	14	4	256944060		fonds-de-concours:inclus
+p039-t254	14	6	256944060		
+p039-t254	14	7	256944060		fonds-de-concours:inclus
+p039-t254	15	3	241278212		
+p039-t254	15	4	241278212		
+p039-t254	15	6	235382584		
+p039-t254	15	7	235382584		
+p039-t254	16	3	36000000		
+p039-t254	16	4	36000000		fonds-de-concours:inclus
+p039-t254	16	6	36000000		
+p039-t254	16	7	36000000		fonds-de-concours:inclus
+p039-t254	17	3	36202680		
+p039-t254	17	4	36202680		
+p039-t254	17	6	36152789		
+p039-t254	17	7	36152789		
+p039-t254	18	4	0		
+p039-t254	18	7	0		
+p039-t254	19	4	0		
+p039-t254	19	7	0		
+p039-t254	20	2	1700000		
+p039-t254	20	3	13985677235		
+p039-t254	20	4	13987377235		
+p039-t254	20	5	1700000		
+p039-t254	20	6	13985677235		
+p039-t254	20	7	13987377235		
+p039-t254	23	2	0		
+p039-t254	23	3	14404374101		
+p039-t254	23	4	14404374101		
+p039-t254	23	5	0		
+p039-t254	23	6	14415608338		
+p039-t254	23	7	14415608338		
 p073-t353	*	*			edition:2023 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plr
 p073-t353	0	2	1.7		exercice:2021 statut:realisation
 p073-t353	0	3	2.1		exercice:2022 statut:realisation

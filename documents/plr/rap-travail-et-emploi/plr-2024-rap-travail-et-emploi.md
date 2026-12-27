@@ -7948,20 +7948,26 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p223-t254 pages=223 -->
+<!-- tableau id=p223-t254 pages=223 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Santé et sécurité au travail › 02 – Qualité et effectivité du droit | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 27 050 000 24 685 904 › 16 572 243 11 575 356 | Autorisations d'engagement › Autres titres * › 27 050 000 24 685 904 › 16 572 243 11 575 356 | Autorisations d'engagement › Total y.c. FdC et AdP › 27 050 000 24 685 904 › 16 572 243 11 575 356 | Crédits de paiement › Titre 2 * Dépenses de personnel › 26 750 000 24 653 141 › 16 572 243 9 817 923 | Crédits de paiement › Autres titres * › 26 750 000 24 653 141 › 16 572 243 9 817 923 | Crédits de paiement › Total y.c. FdC et AdP › 26 750 000 24 653 141 › 16 572 243 9 817 923 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Dialogue social et démocratie sociale | 140 995 597 136 247 574 |  | 140 995 597 136 247 574 | 66 714 050 63 581 395 |  | 66 714 050 63 581 395 |
-| 04 – Lutte contre le travail illégal |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
-| 06 – Renforcement de la prévention en santé au travail | 48 782 |  | 0 48 782 | 462 933 |  | 0 462 933 |
-| Total des crédits prévus en LFI * | 0 184 617 840 |  | 184 617 840 | 0 110 036 293 |  | 110 036 293 |
-| Ouvertures / annulations y.c. FdC et AdP | -9 381 258 |  | -9 381 258 | -4 979 852 |  | -4 979 852 |
-| Total des crédits ouverts | 0 175 236 582 |  | 175 236 582 | 0 105 056 441 |  | 105 056 441 |
-| Total des crédits consommés | 0 172 557 617 |  | 172 557 617 | 0 98 515 391 |  | 98 515 391 |
-| Crédits ouverts - crédits consommés | \+2 678 966 |  | \+2 678 966 | \+6 541 050 |  | \+6 541 050 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI |  | 27 050 000 | 27 050 000 |  | 26 750 000 | 26 750 000 |
+| + | Consommation |  | 24 685 904 | 24 685 904 |  | 24 653 141 | 24 653 141 |
+| 02 – Qualité et effectivité du droit | Prévision LFI |  | 16 572 243 | 16 572 243 |  | 16 572 243 | 16 572 243 |
+| + | Consommation |  | 11 575 356 | 11 575 356 |  | 9 817 923 | 9 817 923 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI |  | 140 995 597 | 140 995 597 |  | 66 714 050 | 66 714 050 |
+| + | Consommation |  | 136 247 574 | 136 247 574 |  | 63 581 395 | 63 581 395 |
+| 04 – Lutte contre le travail illégal | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 48 782 | 48 782 |  | 462 933 | 462 933 |
+| Total des crédits prévus en LFI * |  | 0 | 184 617 840 | 184 617 840 | 0 | 110 036 293 | 110 036 293 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -9 381 258 | -9 381 258 |  | -4 979 852 | -4 979 852 |
+| Total des crédits ouverts |  | 0 | 175 236 582 | 175 236 582 | 0 | 105 056 441 | 105 056 441 |
+| Total des crédits consommés |  | 0 | 172 557 617 | 172 557 617 | 0 | 98 515 391 | 98 515 391 |
+| Crédits ouverts - crédits consommés |  |  | \+2 678 966 | \+2 678 966 |  | \+6 541 050 | \+6 541 050 |
 
 * hors FdC et AdP pour les montants de la LFI La consommation renseignée pour les autorisations d’engagement (AE) à hauteur 172 557 617 € est majorée de 770 702 € correspondant aux montants des engagements juridiques sur exercices antérieurs clôturés en 2024. La consommation nette du programme 111 est donc de 173 328 319 € en AE. Ainsi, le montant des crédits non consommés en AE n’est plus de 2,7 M€ mais de 1,9 M€. Par ailleurs, le montant des crédits en AE non utilisés sur la TF prévue pour la refonte du SI MARS s’élève à 0,83 M€ qui sont automatiquement reportés sur l’exercice 2025.
 <!-- /tableau -->
@@ -9508,30 +9514,40 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p264-t254 pages=264 -->
+<!-- tableau id=p264-t254 pages=264 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Soutien au plan d'investissement dans les compétences › 07 – Fonds social européen - Assistance technique › 08 – Fonctionnement des services | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 2 076 335 10 640 000 1 210 967 9 222 925 › 3 453 050 10 028 487 › 2 588 993 3 952 573 | Autorisations d'engagement › Autres titres * › 2 076 335 10 640 000 1 210 967 9 222 925 › 3 453 050 10 028 487 › 2 588 993 3 952 573 | Autorisations d'engagement › Total y.c. FdC et AdP › 12 716 335 10 433 892 › 11 992 000 13 481 538 › 2 588 993 3 952 573 | Crédits de paiement › Titre 2 * Dépenses de personnel › 2 076 335 10 640 000 1 210 967 8 812 513 › 3 453 050 9 239 788 › 2 806 472 3 956 455 | Crédits de paiement › Autres titres * › 2 076 335 10 640 000 1 210 967 8 812 513 › 3 453 050 9 239 788 › 2 806 472 3 956 455 | Crédits de paiement › Total y.c. FdC et AdP › 12 716 335 10 023 479 › 11 992 000 12 692 838 › 2 806 472 3 956 455 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Systèmes d'information | 41 946 730 43 534 427 |  | 41 946 730 43 534 427 | 41 708 243 44 883 481 |  | 41 708 243 44 883 481 |
-| 11 – Communication | 10 269 906 5 662 372 |  | 10 269 906 5 662 372 | 10 342 413 6 006 363 |  | 10 342 413 6 006 363 |
-| 12 – Etudes, statistiques évaluation et recherche | 8 646 925 |  | 8 646 925 | 8 252 003 |  | 8 252 003 |
-| + | 6 491 140 |  | 6 491 140 | 5 298 567 |  | 5 298 567 |
-| 13 – Politique des ressources humaines | 28 586 697 28 294 955 |  | 28 586 697 28 294 955 | 27 657 455 29 324 489 |  | 27 657 455 29 324 489 |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 68 055 815 |  | 68 055 815 | 68 055 815 |  | 68 055 815 |
-| + | 71 189 771 |  | 71 189 771 | 71 189 771 |  | 71 189 771 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | 102 878 915 |  | 102 878 915 | 102 878 915 |  | 102 878 915 |
-| + | 103 722 393 |  | 103 722 393 | 103 722 393 |  | 103 722 393 |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | 333 290 038 |  | 333 290 038 | 333 290 038 |  | 333 290 038 |
-| + | 337 891 872 |  | 337 891 872 | 337 891 872 |  | 337 891 872 |
-| 17 – Personnels de statistiques, études et recherche | 20 338 706 |  | 20 338 706 | 20 338 706 |  | 20 338 706 |
-| + | 22 437 925 |  | 22 437 925 | 22 437 925 |  | 22 437 925 |
-| 18 – Personnels transversaux et de soutien | 70 994 181 67 269 021 600 |  | 70 994 181 67 269 621 | 70 994 181 67 269 021 520 |  | 70 994 181 67 269 541 |
-| Total des crédits prévus en LFI * | 597 633 990 102 679 251 |  | 700 313 241 | 597 633 990 101 406 586 |  | 699 040 576 |
-| Ouvertures / annulations y.c. FdC et AdP | \+11 380 224 +11 922 087 |  | \+23 302 311 | \+11 380 224 +18 510 345 |  | \+29 890 569 |
-| Total des crédits ouverts | 609 014 214 114 601 338 |  | 723 615 552 | 609 014 214 119 916 931 |  | 728 931 145 |
-| Total des crédits consommés | 607 174 999 107 187 480 |  | 714 362 479 | 607 174 999 107 522 176 |  | 714 697 175 |
-| Crédits ouverts - crédits consommés | \+1 839 215 +7 413 858 |  | \+9 253 073 | \+1 839 215 +12 394 754 |  | \+14 233 970 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien au plan d'investissement dans les compétences | Prévision LFI | 2 076 335 | 10 640 000 | 12 716 335 | 2 076 335 | 10 640 000 | 12 716 335 |
+| + | Consommation | 1 210 967 | 9 222 925 | 10 433 892 | 1 210 967 | 8 812 513 | 10 023 479 |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI |  |  | 11 992 000 |  |  | 11 992 000 |
+| + | Consommation | 3 453 050 | 10 028 487 | 13 481 538 | 3 453 050 | 9 239 788 | 12 692 838 |
+| 08 – Fonctionnement des services | Prévision LFI |  | 2 588 993 | 2 588 993 |  | 2 806 472 | 2 806 472 |
+| + | Consommation |  | 3 952 573 | 3 952 573 |  | 3 956 455 | 3 956 455 |
+| 09 – Systèmes d'information | Prévision LFI |  | 41 946 730 | 41 946 730 |  | 41 708 243 | 41 708 243 |
+| + | Consommation |  | 43 534 427 | 43 534 427 |  | 44 883 481 | 44 883 481 |
+| 11 – Communication | Prévision LFI |  | 10 269 906 | 10 269 906 |  | 10 342 413 | 10 342 413 |
+| + | Consommation |  | 5 662 372 | 5 662 372 |  | 6 006 363 | 6 006 363 |
+| 12 – Etudes, statistiques évaluation et recherche | Prévision LFI |  | 8 646 925 | 8 646 925 |  | 8 252 003 | 8 252 003 |
+| + | Consommation |  | 6 491 140 | 6 491 140 |  | 5 298 567 | 5 298 567 |
+| 13 – Politique des ressources humaines | Prévision LFI |  | 28 586 697 | 28 586 697 |  | 27 657 455 | 27 657 455 |
+| + | Consommation |  | 28 294 955 | 28 294 955 |  | 29 324 489 | 29 324 489 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI | 68 055 815 |  | 68 055 815 | 68 055 815 |  | 68 055 815 |
+| + | Consommation | 71 189 771 |  | 71 189 771 | 71 189 771 |  | 71 189 771 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI | 102 878 915 |  | 102 878 915 | 102 878 915 |  | 102 878 915 |
+| + | Consommation | 103 722 393 |  | 103 722 393 | 103 722 393 |  | 103 722 393 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI | 333 290 038 |  | 333 290 038 | 333 290 038 |  | 333 290 038 |
+| + | Consommation | 337 891 872 |  | 337 891 872 | 337 891 872 |  | 337 891 872 |
+| 17 – Personnels de statistiques, études et recherche | Prévision LFI | 20 338 706 |  | 20 338 706 | 20 338 706 |  | 20 338 706 |
+| + | Consommation | 22 437 925 |  | 22 437 925 | 22 437 925 |  | 22 437 925 |
+| 18 – Personnels transversaux et de soutien | Prévision LFI | 70 994 181 |  | 70 994 181 | 70 994 181 |  | 70 994 181 |
+| + | Consommation | 67 269 021 | 600 | 67 269 621 | 67 269 021 | 520 | 67 269 541 |
+| Total des crédits prévus en LFI * |  | 597 633 990 | 102 679 251 | 700 313 241 | 597 633 990 | 101 406 586 | 699 040 576 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+11 380 224 | \+11 922 087 | \+23 302 311 | \+11 380 224 | \+18 510 345 | \+29 890 569 |
+| Total des crédits ouverts |  | 609 014 214 | 114 601 338 | 723 615 552 | 609 014 214 | 119 916 931 | 728 931 145 |
+| Total des crédits consommés |  | 607 174 999 | 107 187 480 | 714 362 479 | 607 174 999 | 107 522 176 | 714 697 175 |
+| Crédits ouverts - crédits consommés |  | \+1 839 215 | \+7 413 858 | \+9 253 073 | \+1 839 215 | \+12 394 754 | \+14 233 970 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -4544,10 +4544,10 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 06 – TV5 Monde | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 0 |  | 0 | 0 0 |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 0 0 |  | 0 | 0 0 |  | 0 |
-| Total des crédits consommés |  | 0 0 |  | 0 | 0 0 |  | 0 |
+| Total des crédits ouverts |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI Ce programme n’a pas été doté de crédits en LFI 2025. En conséquence, il n’a enregistré aucune exécution.

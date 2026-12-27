@@ -8711,18 +8711,21 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle |  | 658 530 383 657 301 978 |  | 658 530 383 657 301 978 | 658 530 383 657 318 310 |  | 658 530 383 657 318 310 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI | 16 068 510 |  | 16 068 510 | 16 068 510 |  | 16 068 510 |
-| + | Consommation | 12 617 771 |  | 12 617 771 | 12 569 225 |  | 12 569 225 |
-| 03 – Aide aux victimes |  | 46 502 635 43 773 923 |  | 46 527 635 43 773 923 | 46 502 635 43 948 996 |  | 46 527 635 43 948 996 |
-| 04 – Médiation et espaces de rencontre |  | 15 132 769 13 134 025 |  | 15 132 769 13 134 025 | 15 132 769 13 134 023 |  | 15 132 769 13 134 023 |
+| 01 – Aide juridictionnelle | Prévision LFI |  | 658 530 383 | 658 530 383 |  | 658 530 383 | 658 530 383 |
+| + | Consommation |  | 657 301 978 | 657 301 978 |  | 657 318 310 | 657 318 310 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité | Prévision LFI |  | 16 068 510 | 16 068 510 |  | 16 068 510 | 16 068 510 |
+| + | Consommation |  | 12 617 771 | 12 617 771 |  | 12 569 225 | 12 569 225 |
+| 03 – Aide aux victimes | Prévision LFI |  | 46 502 635 | 46 527 635 |  | 46 502 635 | 46 527 635 |
+| + | Consommation |  | 43 773 923 | 43 773 923 |  | 43 948 996 | 43 948 996 |
+| 04 – Médiation et espaces de rencontre | Prévision LFI |  | 15 132 769 | 15 132 769 |  | 15 132 769 | 15 132 769 |
+| + | Consommation |  | 13 134 025 | 13 134 025 |  | 13 134 023 | 13 134 023 |
 | 05 – Indemnisation des avoués | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 736 234 297 |  | 736 234 297 | 0 736 234 297 |  | 736 234 297 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -8 893 489 |  | -8 893 489 | -9 220 129 |  | -9 220 129 |
-| Total des crédits ouverts |  | 0 727 340 808 |  | 727 340 808 | 0 727 014 168 |  | 727 014 168 |
-| Total des crédits consommés |  | 0 726 827 698 |  | 726 827 698 | 0 726 970 554 |  | 726 970 554 |
-| Crédits ouverts - crédits consommés |  | \+513 110 |  | \+513 110 | \+43 614 |  | \+43 614 |
+| Total des crédits prévus en LFI * |  | 0 | 736 234 297 | 736 234 297 | 0 | 736 234 297 | 736 234 297 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -8 893 489 | -8 893 489 |  | -9 220 129 | -9 220 129 |
+| Total des crédits ouverts |  | 0 | 727 340 808 | 727 340 808 | 0 | 727 014 168 | 727 014 168 |
+| Total des crédits consommés |  | 0 | 726 827 698 | 726 827 698 | 0 | 726 970 554 | 726 970 554 |
+| Crédits ouverts - crédits consommés |  |  | \+513 110 | \+513 110 |  | \+43 614 | \+43 614 |
 
 * hors FdC et AdP pour les montants de la LFI En hausse annuelle de 3 %, les 736 M€ de crédits ouverts par la LFI pour 2024 bénéficiaient à l’ensemble des politiques menées en matière d’accès au droit et à la justice et d’aide aux victimes. Hormis l’aide juridictionnelle, il n’a pas été utile de mobiliser la réserve interministérielle de précaution pour atteindre les principaux objectifs : création de nouvelles permanences juridiques (point-justice) dont celles dans les France services, augmentation du nombre de téléphones grave danger dans le cadre de la lutte contre les violences conjugales, renforcement des espaces de rencontre parent(s)/enfant(s), développement de la médiation familiale. En revanche, la progression du nombre de gardes à vue et d’auditions libres et le paiement du solde des dépenses liées aux procès tenus en 2022 à la suite des attentats de masse perpétrés en 2015 et 2016 ont nécessité de lever 92 % de la réserve appliquée à l’aide juridictionnelle. La quasi-totalité de crédits de paiement ouverts en fin de gestion ont été consommés. Les paiements de 2024 ont atteint finalement 727 M€, soit une progression annuelle de 22,9 M€.
 <!-- /tableau -->
@@ -10403,23 +10406,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p282-t254 pages=282 -->
+<!-- tableau id=p282-t254 pages=282 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – État major | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 10 237 253 960 000 9 738 656 1 025 875 | Autorisations d'engagement › Autres titres * › 10 237 253 960 000 9 738 656 1 025 875 | Autorisations d'engagement › Total y.c. FdC et AdP › 11 197 253 10 764 531 | Crédits de paiement › Titre 2 * Dépenses de personnel › 10 237 253 960 000 9 738 656 1 011 195 | Crédits de paiement › Autres titres * › 10 237 253 960 000 9 738 656 1 011 195 | Crédits de paiement › Total y.c. FdC et AdP › 11 197 253 10 749 851 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Activité normative | 31 882 851 |  | 31 882 851 | 31 882 851 |  | 31 882 851 |
-|  | 31 789 386 |  | 31 789 386 | 31 789 386 |  | 31 789 386 |
-| 03 – Évaluation, contrôle, études et recherche | 21 205 875 4 234 207 20 190 691 2 696 293 |  | 25 440 082 22 886 984 | 21 205 875 3 810 207 20 190 691 2 491 558 |  | 25 016 082 22 682 249 |
-| 04 – Gestion de l'administration centrale | 96 005 461 123 746 581 97 848 711 69 146 383 |  | 219 772 042 166 995 093 | 96 005 461 126 819 078 97 848 711 99 798 891 |  | 222 844 539 197 647 601 |
-| 05 – Developpement des techniques d’enquetes numeriques judiciaires | 6 276 989 32 700 000 4 655 061 44 100 818 |  | 38 976 989 48 755 879 | 6 276 989 50 031 222 4 655 061 41 355 114 |  | 56 308 211 46 010 175 |
-| 09 – Action informatique ministérielle | 58 465 221 313 430 548 49 309 761 264 024 347 |  | 371 895 769 313 334 108 | 58 465 221 272 254 831 49 309 761 259 717 069 |  | 330 720 052 309 026 831 |
-| 10 – Politiques RH transverses | 21 663 884 47 472 375 21 218 044 51 173 214 |  | 70 836 259 72 391 258 | 21 663 884 47 472 375 21 218 044 48 358 259 |  | 70 836 259 69 576 303 |
-| Total des crédits prévus en LFI * | 245 737 534 522 543 711 |  | 768 281 245 | 245 737 534 501 347 713 |  | 747 085 247 |
-| Ouvertures / annulations y.c. FdC et AdP | -8 970 946 -23 908 905 |  | -32 879 851 | -8 970 946 -45 584 034 |  | -54 554 980 |
-| Total des crédits ouverts | 236 766 588 498 634 806 |  | 735 401 394 | 236 766 588 455 763 679 |  | 692 530 267 |
-| Total des crédits consommés | 234 750 310 432 166 929 |  | 666 917 238 | 234 750 310 452 732 087 |  | 687 482 397 |
-| Crédits ouverts - crédits consommés | \+2 016 278 +66 467 877 |  | \+68 484 155 | \+2 016 278 +3 031 592 |  | \+5 047 870 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État major | Prévision LFI | 10 237 253 | 960 000 | 11 197 253 | 10 237 253 | 960 000 | 11 197 253 |
+| + | Consommation | 9 738 656 | 1 025 875 | 10 764 531 | 9 738 656 | 1 011 195 | 10 749 851 |
+| 02 – Activité normative | Prévision LFI | 31 882 851 |  | 31 882 851 | 31 882 851 |  | 31 882 851 |
+| + | Consommation | 31 789 386 |  | 31 789 386 | 31 789 386 |  | 31 789 386 |
+| 03 – Évaluation, contrôle, études et recherche | Prévision LFI | 21 205 875 | 4 234 207 | 25 440 082 | 21 205 875 | 3 810 207 | 25 016 082 |
+| + | Consommation | 20 190 691 | 2 696 293 | 22 886 984 | 20 190 691 | 2 491 558 | 22 682 249 |
+| 04 – Gestion de l'administration centrale | Prévision LFI | 96 005 461 | 123 746 581 | 219 772 042 | 96 005 461 | 126 819 078 | 222 844 539 |
+| + | Consommation | 97 848 711 | 69 146 383 | 166 995 093 | 97 848 711 | 99 798 891 | 197 647 601 |
+| 05 – Developpement des techniques d'enquetes numeriques judiciaires | Prévision LFI | 6 276 989 | 32 700 000 | 38 976 989 | 6 276 989 | 50 031 222 | 56 308 211 |
+| + | Consommation | 4 655 061 | 44 100 818 | 48 755 879 | 4 655 061 | 41 355 114 | 46 010 175 |
+| 09 – Action informatique ministérielle | Prévision LFI | 58 465 221 | 313 430 548 | 371 895 769 | 58 465 221 | 272 254 831 | 330 720 052 |
+| + | Consommation | 49 309 761 | 264 024 347 | 313 334 108 | 49 309 761 | 259 717 069 | 309 026 831 |
+| 10 – Politiques RH transverses | Prévision LFI | 21 663 884 | 47 472 375 | 70 836 259 | 21 663 884 | 47 472 375 | 70 836 259 |
+| + | Consommation | 21 218 044 | 51 173 214 | 72 391 258 | 21 218 044 | 48 358 259 | 69 576 303 |
+| Total des crédits prévus en LFI * |  | 245 737 534 | 522 543 711 | 768 281 245 | 245 737 534 | 501 347 713 | 747 085 247 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -8 970 946 | -23 908 905 | -32 879 851 | -8 970 946 | -45 584 034 | -54 554 980 |
+| Total des crédits ouverts |  | 236 766 588 | 498 634 806 | 735 401 394 | 236 766 588 | 455 763 679 | 692 530 267 |
+| Total des crédits consommés |  | 234 750 310 | 432 166 929 | 666 917 238 | 234 750 310 | 452 732 087 | 687 482 397 |
+| Crédits ouverts - crédits consommés |  | \+2 016 278 | \+66 467 877 | \+68 484 155 | \+2 016 278 | \+3 031 592 | \+5 047 870 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 140 000 €.
 <!-- /tableau -->

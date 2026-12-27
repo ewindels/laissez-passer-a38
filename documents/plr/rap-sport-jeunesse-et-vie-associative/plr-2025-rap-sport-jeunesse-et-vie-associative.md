@@ -5716,21 +5716,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p159-t254 pages=159 -->
+<!-- tableau id=p159-t254 pages=159 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 20 000 000 19 105 400 | Autorisations d'engagement › Autres titres * › 20 000 000 19 105 400 | Autorisations d'engagement › Total y.c. FdC et AdP › 20 000 000 19 105 400 | Crédits de paiement › Titre 2 * Dépenses de personnel › 9 200 000 8 899 400 | Crédits de paiement › Autres titres * › 9 200 000 8 899 400 | Crédits de paiement › Total y.c. FdC et AdP › 9 200 000 8 899 400 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 2030 |  |  |  |  |  |  |
-| › 03 – Autres dépenses liées aux Jeux olympiques et paralympiques 2030 |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 20 000 000 |  | 20 000 000 | 0 9 200 000 |  | 9 200 000 |
-| Ouvertures / annulations y.c. FdC et AdP | \+600 000 |  | \+600 000 | \+600 000 |  | \+600 000 |
-| Total des crédits ouverts | 0 20 600 000 |  | 20 600 000 | 0 9 800 000 |  | 9 800 000 |
-| Total des crédits consommés | 0 19 105 400 |  | 19 105 400 | 0 8 899 400 |  | 8 899 400 |
-| Crédits ouverts - crédits consommés | \+1 494 600 |  | \+1 494 600 | \+900 600 |  | \+900 600 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 9 200 000 | 9 200 000 |
+| + | Consommation |  | 19 105 400 | 19 105 400 |  | 8 899 400 | 8 899 400 |
+| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 03 – Autres dépenses liées aux Jeux olympiques et paralympiques 2030 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 20 000 000 | 20 000 000 | 0 | 9 200 000 | 9 200 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+600 000 | \+600 000 |  | \+600 000 | \+600 000 |
+| Total des crédits ouverts |  | 0 | 20 600 000 | 20 600 000 | 0 | 9 800 000 | 9 800 000 |
+| Total des crédits consommés |  | 0 | 19 105 400 | 19 105 400 | 0 | 8 899 400 | 8 899 400 |
+| Crédits ouverts - crédits consommés |  |  | \+1 494 600 | \+1 494 600 |  | \+900 600 | \+900 600 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

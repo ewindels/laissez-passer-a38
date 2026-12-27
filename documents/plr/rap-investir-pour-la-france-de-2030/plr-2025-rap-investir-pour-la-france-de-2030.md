@@ -2386,24 +2386,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à l'innovation collaborative |  | -123 000 000 |  | 0 -123 000 000 | 39 500 000 -73 717 025 |  | 39 500 000 -73 717 025 |
-| 02 – Accompagnement et transformation des filières |  | -22 500 000 |  | 0 -22 500 000 | 5 300 459 11 300 459 |  | 5 300 459 11 300 459 |
+| 01 – Soutien à l'innovation collaborative | Prévision LFI |  |  | 0 |  | 39 500 000 | 39 500 000 |
+| + | Consommation |  | -123 000 000 | -123 000 000 |  | -73 717 025 | -73 717 025 |
+| 02 – Accompagnement et transformation des filières | Prévision LFI |  |  | 0 |  | 5 300 459 | 5 300 459 |
+| + | Consommation |  | -22 500 000 | -22 500 000 |  | 11 300 459 | 11 300 459 |
 | 03 – Industrie du futur | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 04 – Adaptation et qualification de la main d'œuvre | Prévision LFI |  |  | 0 | 4 600 000 |  | 4 600 000 |
-| + | Consommation |  |  | 0 | 4 600 000 |  | 4 600 000 |
-| 05 – Concours d'innovation |  | -6 000 000 |  | 0 -6 000 000 | -6 000 000 |  | 0 -6 000 000 |
+| 04 – Adaptation et qualification de la main d'œuvre | Prévision LFI |  |  | 0 |  | 4 600 000 | 4 600 000 |
+| + | Consommation |  |  | 0 |  | 4 600 000 | 4 600 000 |
+| 05 – Concours d'innovation | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | -6 000 000 | -6 000 000 |  | -6 000 000 | -6 000 000 |
 | 06 – Fonds national d'amorçage n° 2 | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 07 – Fonds à l'internationalisation des |  |  |  | 0 |  |  | 0 |
-| › PME |  |  |  | 0 |  |  | 0 |
-| 08 – Fonds de fonds "Multicap |  |  |  | 0 |  |  | 0 |
-| › Croissance" n° 2 |  |  |  | 0 |  |  | 0 |
-| 09 – Grands défis |  |  |  | 0 0 | 100 000 000 100 000 000 |  | 100 000 000 100 000 000 |
-| Total des crédits prévus en LFI * |  | 0 0 |  | 0 | 0 149 400 459 |  | 149 400 459 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -151 500 000 |  | -151 500 000 | -113 217 025 |  | -113 217 025 |
-| Total des crédits ouverts |  | 0 -151 500 000 |  | -151 500 000 | 0 36 183 434 |  | 36 183 434 |
-| Total des crédits consommés |  | 0 -151 500 000 |  | -151 500 000 | 0 36 183 434 |  | 36 183 434 |
+| 07 – Fonds à l'internationalisation des PME | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 08 – Fonds de fonds "Multicap Croissance" n° 2 | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 09 – Grands défis | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 149 400 459 | 149 400 459 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -151 500 000 | -151 500 000 |  | -113 217 025 | -113 217 025 |
+| Total des crédits ouverts |  | 0 | -151 500 000 | -151 500 000 | 0 | 36 183 434 | 36 183 434 |
+| Total des crédits consommés |  | 0 | -151 500 000 | -151 500 000 | 0 | 36 183 434 | 36 183 434 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI

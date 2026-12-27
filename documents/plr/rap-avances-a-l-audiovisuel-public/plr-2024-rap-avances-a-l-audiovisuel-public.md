@@ -4939,23 +4939,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p154-t254 pages=154 -->
+<!-- tableau id=p154-t254 pages=154 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – France Télévisions | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 45 000 000 12 391 306 | Autorisations d'engagement › Autres titres * › 45 000 000 12 391 306 | Autorisations d'engagement › Total y.c. FdC et AdP › 45 000 000 12 391 306 | Crédits de paiement › Titre 2 * Dépenses de personnel › 45 000 000 12 391 306 | Crédits de paiement › Autres titres * › 45 000 000 12 391 306 | Crédits de paiement › Total y.c. FdC et AdP › 45 000 000 12 391 306 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – ARTE France |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| 03 – Radio France | 15 000 000 4 130 436 |  | 15 000 000 4 130 436 | 15 000 000 4 130 436 |  | 15 000 000 4 130 436 |
-| 04 – France Médias Monde | 5 000 000 1 376 814 |  | 5 000 000 1 376 814 | 5 000 000 1 376 814 |  | 5 000 000 1 376 814 |
-| 05 – Institut national de l'audiovisuel | 4 000 000 1 101 452 |  | 4 000 000 1 101 452 | 4 000 000 1 101 452 |  | 4 000 000 1 101 452 |
-| 06 – TV5 Monde |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 69 000 000 |  | 69 000 000 | 0 69 000 000 |  | 69 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP | -49 999 992 |  | -49 999 992 | -49 999 992 |  | -49 999 992 |
-| Total des crédits ouverts | 0 19 000 008 |  | 19 000 008 | 0 19 000 008 |  | 19 000 008 |
-| Total des crédits consommés | 0 19 000 008 |  | 19 000 008 | 0 19 000 008 |  | 19 000 008 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
+| + | Consommation |  | 12 391 306 | 12 391 306 |  | 12 391 306 | 12 391 306 |
+| 02 – ARTE France | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 03 – Radio France | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation |  | 4 130 436 | 4 130 436 |  | 4 130 436 | 4 130 436 |
+| 04 – France Médias Monde | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + | Consommation |  | 1 376 814 | 1 376 814 |  | 1 376 814 | 1 376 814 |
+| 05 – Institut national de l'audiovisuel | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
+| + | Consommation |  | 1 101 452 | 1 101 452 |  | 1 101 452 | 1 101 452 |
+| 06 – TV5 Monde | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 69 000 000 | 69 000 000 | 0 | 69 000 000 | 69 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -49 999 992 | -49 999 992 |  | -49 999 992 | -49 999 992 |
+| Total des crédits ouverts |  | 0 | 19 000 008 | 19 000 008 | 0 | 19 000 008 | 19 000 008 |
+| Total des crédits consommés |  | 0 | 19 000 008 | 19 000 008 | 0 | 19 000 008 | 19 000 008 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI En 2024, le montant de crédits de transformation votés en LFI s’élevait à 69 M€ dont 45 M€ pour France Télévisions, 15 M€ pour Radio France, 5 M€ pour France Médias Monde et 4 M€ pour l’INA. Compte tenu du contexte de maîtrise de la dépense publique, l’enveloppe globale du programme de transformation a in fine été diminuée en cours de gestion de -50 M€ par rapport à la LFI 2024, pour atteindre 19 M€ en loi de finances de fin de gestion 2024. Ces 19 M€ ont été répartis comme suit : 12,4 M€ pour France Télévisions ; 4,1 M€ pour Radio France ; 1,4 M€ pour France Médias Monde et 1,1 M€ pour l’INA.
 <!-- /tableau -->

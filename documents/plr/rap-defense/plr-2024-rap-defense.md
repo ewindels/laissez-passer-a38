@@ -11022,7 +11022,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 <!-- tableau id=p268-t254 pages=268-271 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 04 – Politique immobilière | Prévision LFI |  | 637 439 275 | 637 439 275 |  | 611 538 995 | 611 538 995 |
 | + | Consommation | 642 | 567 758 533 | 567 759 176 | 642 | 729 267 104 | 729 267 746 |
@@ -11092,7 +11092,7 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | Consommation | 2 898 070 852 |  | 2 898 070 852 | 2 898 070 852 |  | 2 898 070 852 |
 | › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | -2 196 763 |  | -2 196 763 | -2 196 763 |  | -2 196 763 |
-| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 896 156 878 |  | 2 896 156 878 | 2 896 156 878 |  | 2 896 156 878 |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | Prévision LFI | 2 896 156 878 |  | 2 896 156 878 | 2 896 156 878 |  | 2 896 156 878 |
 | + | Consommation | 2 755 014 206 |  | 2 755 014 206 | 2 755 014 206 |  | 2 755 014 206 |
 | › 57.01 – Ressources humaines des forces aériennes | Prévision LFI | 2 896 156 878 |  | 2 896 156 878 | 2 896 156 878 |  | 2 896 156 878 |
 | + | Consommation | 2 771 963 252 |  | 2 771 963 252 | 2 771 963 252 |  | 2 771 963 252 |
@@ -11176,11 +11176,11 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (3)
 | + | Consommation | 3 940 045 |  | 3 940 045 | 3 940 045 |  | 3 940 045 |
 | › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | Prévision LFI | 3 767 106 |  | 3 767 106 | 3 767 106 |  | 3 767 106 |
 | + | Consommation | 3 404 313 |  | 3 404 313 | 3 404 313 |  | 3 404 313 |
-| Total des crédits prévus en LFI * |  | 23 205 361 658 1 474 950 629 |  | 24 680 312 287 | 23 205 361 658 1 428 888 458 |  | 24 634 250 116 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -30 055 054 +18 050 583 |  | -12 004 471 | -30 055 054 +118 119 697 |  | \+88 064 643 |
-| Total des crédits ouverts |  | 23 175 306 604 1 493 001 212 |  | 24 668 307 816 | 23 175 306 604 1 547 008 155 |  | 24 722 314 759 |
-| Total des crédits consommés |  | 23 171 355 955 1 334 510 231 |  | 24 505 866 186 | 23 171 355 955 1 487 811 733 |  | 24 659 167 688 |
-| Crédits ouverts - crédits consommés |  | \+3 950 650 +158 490 981 |  | \+162 441 630 | \+3 950 650 +59 196 422 |  | \+63 147 072 |
+| Total des crédits prévus en LFI * |  | 23 205 361 658 | 1 474 950 629 | 24 680 312 287 | 23 205 361 658 | 1 428 888 458 | 24 634 250 116 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -30 055 054 | \+18 050 583 | -12 004 471 | -30 055 054 | \+118 119 697 | \+88 064 643 |
+| Total des crédits ouverts |  | 23 175 306 604 | 1 493 001 212 | 24 668 307 816 | 23 175 306 604 | 1 547 008 155 | 24 722 314 759 |
+| Total des crédits consommés |  | 23 171 355 955 | 1 334 510 231 | 24 505 866 186 | 23 171 355 955 | 1 487 811 733 | 24 659 167 688 |
+| Crédits ouverts - crédits consommés |  | \+3 950 650 | \+158 490 981 | \+162 441 630 | \+3 950 650 | \+59 196 422 | \+63 147 072 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 1 719 144 €.
 <!-- /tableau -->

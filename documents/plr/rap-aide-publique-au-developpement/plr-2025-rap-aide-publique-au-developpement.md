@@ -4204,14 +4204,15 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale |  | 32 000 000 |  | 32 000 000 0 |  |  | 0 0 |
+| 01 – BMA_Coopération bilatérale | Prévision LFI |  | 32 000 000 | 32 000 000 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | 02 – BMA_Coopération multilatérale | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * |  | 0 32 000 000 |  | 32 000 000 | 0 0 |  | 0 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
-| Total des crédits ouverts |  | 0 38 100 806 |  | 38 100 806 | 0 6 100 806 |  | 6 100 806 |
-| Total des crédits consommés |  | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés |  | \+38 100 806 |  | \+38 100 806 | \+6 100 806 |  | \+6 100 806 |
+| Total des crédits prévus en LFI * |  | 0 | 32 000 000 | 32 000 000 | 0 | 0 | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |
+| Total des crédits ouverts |  | 0 | 38 100 806 | 38 100 806 | 0 | 6 100 806 | 6 100 806 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés |  |  | \+38 100 806 | \+38 100 806 |  | \+6 100 806 | \+6 100 806 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

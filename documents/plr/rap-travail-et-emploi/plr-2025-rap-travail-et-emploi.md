@@ -7444,19 +7444,26 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p214-t254 pages=214 -->
+<!-- tableau id=p214-t254 pages=214 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Santé et sécurité au travail › 02 – Qualité et effectivité du droit › 03 – Dialogue social et démocratie sociale | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 26 723 275 25 483 666 › 13 106 428 9 608 040 › 6 143 428 4 674 344 | Autorisations d'engagement › Autres titres * › 26 723 275 25 483 666 › 13 106 428 9 608 040 › 6 143 428 4 674 344 | Autorisations d'engagement › Total y.c. FdC et AdP › 26 723 275 25 483 666 › 13 106 428 9 608 040 › 6 143 428 4 674 344 | Crédits de paiement › Titre 2 * Dépenses de personnel › 26 423 275 25 440 255 › 13 106 428 10 508 314 › 45 191 981 43 247 905 | Crédits de paiement › Autres titres * › 26 423 275 25 440 255 › 13 106 428 10 508 314 › 45 191 981 43 247 905 | Crédits de paiement › Total y.c. FdC et AdP › 26 423 275 25 440 255 › 13 106 428 10 508 314 › 45 191 981 43 247 905 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Lutte contre le travail illégal |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
-| 06 – Renforcement de la prévention en santé au travail | 21 436 |  | 0 21 436 | 183 446 |  | 0 183 446 |
-| Total des crédits prévus en LFI * | 0 45 973 131 |  | 45 973 131 | 0 84 721 684 |  | 84 721 684 |
-| Ouvertures / annulations y.c. FdC et AdP | -2 000 661 |  | -2 000 661 | -1 642 053 |  | -1 642 053 |
-| Total des crédits ouverts | 0 43 972 470 |  | 43 972 470 | 0 83 079 631 |  | 83 079 631 |
-| Total des crédits consommés | 0 39 787 485 |  | 39 787 485 | 0 79 379 920 |  | 79 379 920 |
-| Crédits ouverts - crédits consommés | \+4 184 984 |  | \+4 184 984 | \+3 699 711 |  | \+3 699 711 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI |  | 26 723 275 | 26 723 275 |  | 26 423 275 | 26 423 275 |
+| + | Consommation |  | 25 483 666 | 25 483 666 |  | 25 440 255 | 25 440 255 |
+| 02 – Qualité et effectivité du droit | Prévision LFI |  | 13 106 428 | 13 106 428 |  | 13 106 428 | 13 106 428 |
+| + | Consommation |  | 9 608 040 | 9 608 040 |  | 10 508 314 | 10 508 314 |
+| 03 – Dialogue social et démocratie sociale | Prévision LFI |  | 6 143 428 | 6 143 428 |  | 45 191 981 | 45 191 981 |
+| + | Consommation |  | 4 674 344 | 4 674 344 |  | 43 247 905 | 43 247 905 |
+| 04 – Lutte contre le travail illégal | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 06 – Renforcement de la prévention en santé au travail | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 21 436 | 21 436 |  | 183 446 | 183 446 |
+| Total des crédits prévus en LFI * |  | 0 | 45 973 131 | 45 973 131 | 0 | 84 721 684 | 84 721 684 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -2 000 661 | -2 000 661 |  | -1 642 053 | -1 642 053 |
+| Total des crédits ouverts |  | 0 | 43 972 470 | 43 972 470 | 0 | 83 079 631 | 83 079 631 |
+| Total des crédits consommés |  | 0 | 39 787 485 | 39 787 485 | 0 | 79 379 920 | 79 379 920 |
+| Crédits ouverts - crédits consommés |  |  | \+4 184 984 | \+4 184 984 |  | \+3 699 711 | \+3 699 711 |
 
 * hors FdC et AdP pour les montants de la LFI La consommation constatée pour les autorisations d’engagement (AE) à hauteur 39 787 485 € est majorée de 1 431 184 € correspondant aux montants des engagements juridiques sur exercices antérieurs clôturés en 2025. La consommation nette du programme 111 est donc de 41 218 671 € en AE.
 <!-- /tableau -->
