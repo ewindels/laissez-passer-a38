@@ -1523,15 +1523,15 @@ Tableau n° 26 : amendements apportés au PLF 2025
 | M€ | PLF 2025 Dépôt le 10 octobre 2024 › AE | PLF 2025 Dépôt le 10 octobre 2024 › CP | Amendement Gouvernemental › AE | Amendement Gouvernemental › CP | Amendements parlementaires adoptés sur le Pass Culture et sur l'AVP › AE | Amendements parlementaires adoptés sur le Pass Culture et sur l'AVP › CP | Amendement Gouvernemental "Patrimoines" › AE | Amendement Gouvernemental "Patrimoines" › CP | Autres amendements parlementaires (Architectes, boursiers Ecoles d'art territoriales, FIP) › AE | Autres amendements parlementaires (Architectes, boursiers Ecoles d'art territoriales, FIP) › CP | Total des amendements votés en séance du 17 janvier › AE | Total des amendements votés en séance du 17 janvier › CP | Modifications apportées par la CMP du 30 janvier au 3 février › AE | Modifications apportées par la CMP du 30 janvier au 3 février › CP | LFI 2025 votée le 6 février › AE | LFI 2025 votée le 6 février › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission Culture | 3 934 | 3 919 | - 1 31 | - 1 31 | - 2 0 | - 2 0 | 246 | 150 | - | - | 95 | - 1 | 0 | 0 | 4 029 | 3 918 |
-| › P131 Création | 1 066 | 1 041 | - 4 2 | - 4 1 |  |  | 48 | 44 |  |  | 6 | 3 | - | - | 1 073 | 1 044 |
+| › P131 Création | 1 066 | 1 041 | - 42 | - 41 |  |  | 48 | 44 |  |  | 6 | 3 | - | - | 1 073 | 1 044 |
 | › P175 Patrimoines | 1 138 | 1 201 | - 4 8 | - 5 0 |  |  | 190 | 100 | 2 | 2 | 143 | 52 | - 2 | - 2 | 1 280 | 1 251 |
 | › P361 Transmission des savoirs et démocratisation de la culture | 858 | 807 | - 3 3 | - 3 2 | - 2 0 | - 2 0 | 6 | 4 | - 8 | - 8 | - 5 5 | - 5 6 | 8 | 8 | 811 | 760 |
 | › P224 Soutien aux politiques du ministère de la culture | 871 | 869 | - 7 | - 7 |  |  | 2 | 1 | 6 | 6 | 1 | 0 | - 6 | - 6 | 866 | 863 |
 | dont P224 hors titre 2 | 115 | 113 | - 5 | - 5 |  |  | 2 | 1 | 6 | 6 | 3 | 3 | - 6 | - 6 | 112 | 109 |
 | dont P224 titre 2 (dépenses de personnel) | 757 | 757 | - 2 | - 2 |  |  | - | - | - | - | - 2 | - 2 | - | - | 754 | 754 |
-| Mission Médias, livre et industries culturelles (MLIC) | 728 | 724 | - 2 6 | - 2 6 |  |  | 26 | 22 | - | - | 0 | - 4 | - | - | 728 | 720 |
-| › P180 Presse et médias | 367 | 366 | - 1 5 | - 1 4 |  |  | 18 | 18 |  |  | 3 | 4 | - | - | 370 | 369 |
-| › P334 Livre et industries culturelles | 361 | 358 | - 1 1 | - 1 1 |  |  | 8 | 4 |  |  | - 3 | - 7 | - | - | 358 | 351 |
+| Mission Médias, livre et industries culturelles (MLIC) | 728 | 724 | - 26 | - 26 |  |  | 26 | 22 | - | - | 0 | - 4 | - | - | 728 | 720 |
+| › P180 Presse et médias | 367 | 366 | - 15 | - 14 |  |  | 18 | 18 |  |  | 3 | 4 | - | - | 370 | 369 |
+| › P334 Livre et industries culturelles | 361 | 358 | - 11 | - 11 |  |  | 8 | 4 |  |  | - 3 | - 7 | - | - | 358 | 351 |
 | Total Mission Culture + Mission Médias, livre et industries culturelles | 4 662 | 4 643 | - 1 56 | - 1 56 | - 2 0 | - 2 0 | 272 | 172 | - | - | 95 | - 5 | 0 | 0 | 4 757 | 4 638 |
 | Audiovisuel public | 4 029 | 4 029 | - 1 00 | - 1 00 | 20 | 20 |  |  |  |  | - 8 0 | - 8 0 | - | - | 3 949 | 3 949 |
 | TOTAL budget Ministère de la Culture | 8 691 | 8 672 | - 2 56 | - 2 56 | - 0 | - 0 | 272 | 172 | - | - | 15 | - 8 5 | 0 | 0 | 8 706 | 8 587 |

@@ -399,13 +399,55 @@ Tableau 6 ● Passif (en M€)
 | en M€ | 2021 | 2020 | variation 2021/2020 |
 | --- | --- | --- | --- |
 | SITUATION NETTE (FONDS PROPRES) | -93 464,9 | -86 677,7 | -6 787,2 |
-| Dotations Régime général Autres régimes CADES FRR Réserves Régime général Autres régimes FRR Report à nouveau Régime général Autres régimes FSV CADES Résultat de l'exercice Régime général Autres régimes FSV CADES FRR Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 21 521,7 3 803,7 8 366,0 181,2 9 170,7 23 535,7 3 804,7 7 086,5 12 644,5 - 136 292,4 - 4 095,3 - 5,8 994,0 - 133 185,4 - 4 885,6 - 22 849,5 125,1 - 1 538,3 17 813,4 1 563,8 2 655,7 | 18 995,4 195,4 7 348,0 181,2 11 270,7 22 930,3 3 807,0 7 201,3 11 922,0 - 108 115,5 5 077,2 - 181,6 - 3 737,1 - 109 274,0 - 22 914,1 - 36 223,7 - 1 041,7 - 2 460,0 16 088,7 722,5 2 426,1 | 2 526,3 3 608,3 1 018,0 - - 2 100,0 605,3 - 2,3 - 114,9 722,5 - 28 177,0 - 9 172,5 175,8 4 731,1 - 23 911,4 18 028,6 13 374,2 1 166,8 921,6 1 724,7 841,2 229,6 |
+| Dotations | 21 521,7 | 18 995,4 | 2 526,3 |
+| Régime général | 3 803,7 | 195,4 | 3 608,3 |
+| Autres régimes | 8 366,0 | 7 348,0 | 1 018,0 |
+| CADES | 181,2 | 181,2 | - |
+| FRR | 9 170,7 | 11 270,7 | - 2 100,0 |
+| Réserves | 23 535,7 | 22 930,3 | 605,3 |
+| Régime général | 3 804,7 | 3 807,0 | - 2,3 |
+| Autres régimes | 7 086,5 | 7 201,3 | - 114,9 |
+| FRR | 12 644,5 | 11 922,0 | 722,5 |
+| Report à nouveau | - 136 292,4 | - 108 115,5 | - 28 177,0 |
+| Régime général | - 4 095,3 | 5 077,2 | - 9 172,5 |
+| Autres régimes | - 5,8 | - 181,6 | 175,8 |
+| FSV | 994,0 | - 3 737,1 | 4 731,1 |
+| CADES | - 133 185,4 | - 109 274,0 | - 23 911,4 |
+| Résultat de l'exercice | - 4 885,6 | - 22 914,1 | 18 028,6 |
+| Régime général | - 22 849,5 | - 36 223,7 | 13 374,2 |
+| Autres régimes | 125,1 | - 1 041,7 | 1 166,8 |
+| FSV | - 1 538,3 | - 2 460,0 | 921,6 |
+| CADES | 17 813,4 | 16 088,7 | 1 724,7 |
+| FRR | 1 563,8 | 722,5 | 841,2 |
+| Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 2 655,7 | 2 426,1 | 229,6 |
 | › PROVISIONS | 21 436,5 | 20 852,6 | 583,9 |
-| Régime général Autres régimes FSV CADES Autres attributaires (AOT, CNSA…)* | 19 007,2 2 224,0 47,2 76,9 81,3 | 18 375,2 2 227,1 61,7 75,0 113,6 | 632,0 - 3,0 - 14,5 1,8 - 32,4 |
+| Régime général | 19 007,2 | 18 375,2 | 632,0 |
+| Autres régimes | 2 224,0 | 2 227,1 | - 3,0 |
+| FSV | 47,2 | 61,7 | - 14,5 |
+| CADES | 76,9 | 75,0 | 1,8 |
+| Autres attributaires (AOT, CNSA…)* | 81,3 | 113,6 | - 32,4 |
 | › PASSIF FINANCIER | 179 228,4 | 178 754,1 | 474,2 |
-| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 167 440,9 44 085,2 21 846,1 101 509,6 6 082,9 5 048,9 30,6 1 003,4 223,0 223,0 - - 5 481,5 17,4 4 129,1 1 335,0 | 165 540,1 62 505,2 30 900,7 72 134,2 7 337,3 5 963,6 370,3 1 003,4 408,0 408,0 44,2 44,2 5 424,4 7,4 5 280,3 136,7 | 1 900,8 - 18 420,0 - 9 054,6 29 375,4 - 1 254,4 - 914,7 - 339,7 - - 185,0 - 185,0 - 44,2 - 44,2 57,1 10,0 - 1 151,2 1 198,3 |
+| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) | 167 440,9 | 165 540,1 | 1 900,8 |
+| ACOSS (échéance < 1 an) | 44 085,2 | 62 505,2 | - 18 420,0 |
+| CADES (échéance < 1 an) | 21 846,1 | 30 900,7 | - 9 054,6 |
+| CADES (échéance > 1an) | 101 509,6 | 72 134,2 | 29 375,4 |
+| Dettes à l'égard d'établissements de crédit | 6 082,9 | 7 337,3 | - 1 254,4 |
+| Régime général (ordres de paiement en attente au 31/12) | 5 048,9 | 5 963,6 | - 914,7 |
+| Autres régimes | 30,6 | 370,3 | - 339,7 |
+| CADES | 1 003,4 | 1 003,4 | - |
+| Dépôts reçus | 223,0 | 408,0 | - 185,0 |
+| ACOSS | 223,0 | 408,0 | - 185,0 |
+| Dettes nettes au titre des instruments financiers | - | 44,2 | - 44,2 |
+| ACOSS | - | 44,2 | - 44,2 |
+| Autres | 5 481,5 | 5 424,4 | 57,1 |
+| Régime général | 17,4 | 7,4 | 10,0 |
+| Autres régimes | 4 129,1 | 5 280,3 | - 1 151,2 |
+| CADES | 1 335,0 | 136,7 | 1 198,3 |
 | › PASSIF CIRCULANT | 71 972,2 | 64 077,7 | 7 894,5 |
-| Dettes à l'égard des bénéficiaires de prestations (yc CAP) Dettes à l'égard des cotisants (yc CAP) Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 34 365,6 4 517,1 21 931,8 11 157,7 | 29 039,7 4 360,2 16 429,2 14 248,5 | 5 325,8 156,9 5 502,6 - 3 090,8 |
+| Dettes à l'égard des bénéficiaires de prestations (yc CAP) | 34 365,6 | 29 039,7 | 5 325,8 |
+| Dettes à l'égard des cotisants (yc CAP) | 4 517,1 | 4 360,2 | 156,9 |
+| Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) | 21 931,8 | 16 429,2 | 5 502,6 |
+| Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 11 157,7 | 14 248,5 | - 3 090,8 |
 | TOTAL DU PASSIF | 179 172,1 | 177 006,6 | 2 165,5 |
 <!-- /tableau -->
 

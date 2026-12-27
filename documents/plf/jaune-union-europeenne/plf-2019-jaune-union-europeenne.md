@@ -1143,7 +1143,12 @@ La contribution de la France au budget de l’UE de 2006 à 2018
 | › | nouveau périmètre (2010 - …) |  | 16 709 | 16 123 | 16 957 | 18 153 | 18 235 | 18 878 |
 | › Exécution |  |  |  |  |  |  |  |  |
 | › | ancien périmètre (… - 2009) Droits de douane Cotisation sucre et isoglucose | 17 633 1 672 47 | 17 175 1 803 - 27 | 18 700 1 772 306 | 19 994 1 625 41 | 19 434 1 796 41 | 20 293 2 013 49 | 21 030 1 925 53 |
-| › | nouveau périmètre (2010 - …) Ressource TVA dont correction britannique Ressource RNB Autre prélèvements Versement exceptionnel | 15 914 4 327 1 420 11 581 7 | 15 400 4 441 1 327 10 959 0 | 16 622 4 714 1 723 11 906 2 | 18 328 3 630 1 522 14 697 1 | 17 598 3 278 898 14 317 2 - | 18 231 3 883 966 14 341 7 - | 19 052 3 877 1 000 15 168 7 - |
+| › | nouveau périmètre (2010 - …) | 15 914 | 15 400 | 16 622 | 18 328 | 17 598 | 18 231 | 19 052 |
+| › | Ressource TVA | 4 327 | 4 441 | 4 714 | 3 630 | 3 278 | 3 883 | 3 877 |
+| › | dont correction britannique | 1420 | 1327 | 1723 | 1522 | 898 | 966 | 1000 |
+| › | Ressource RNB | 11 581 | 10 959 | 11 906 | 14 697 | 14 317 | 14 341 | 15 168 |
+| › | Autre prélèvements | 7 | 0 | 2 | 1 | 2 | 7 | 7 |
+| › | Versement exceptionnel |  |  |  |  | - | - | - |
 | › | Frais de perception | 431 | 444 | 520 | 417 | 469 | 515 | 498 |
 | Exécution (contributions) |  |  |  |  |  |  |  |  |
 | › | Contribution brute | 17 633 | 17 175 | 18 700 | 19 994 | 19 434 | 20 293 | 21 030 |

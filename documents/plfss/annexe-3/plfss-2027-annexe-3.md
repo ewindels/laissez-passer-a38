@@ -624,14 +624,28 @@ En 2027, les impôts, taxes et contributions sociales diverses (hors CSG) enregi
 <!-- tableau id=p022-t367 pages=22 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2024 | 2025 % | 2026 (p) % | 2027 (p) % |
-| Forfait social Prélèvem ents sur stock-options et attributions gratuites d'actions Contributions sur avantages de retraite et de préretraite Prélèvem ents social et de solidarité sur les revenus du capital Contribution sur les jeux et paris Contribution solidarité autonom ie (CSA et CASA) Autres cotisations et contributions sociales diverses | 6 300 1 099 1 069 3 381 3 362 383 | 6 551 4,0 1 534 39,6 1 144 7,1 5 450 18,0 3 442 2,4 418 9,2 | 6 629 1,2 1 654 7,8 1 364 19,2 - 532 18,1 3 315 - 3,7 1 485 255,2 | 6 756 1,9 1 699 2,7 1 396 2,3 - 534 0,4 3 394 2,4 1 826 23,0 |
-| Total contributions sociales | 12 597 | 13 544 7,5 | 14 978 10,6 | 15 605 4,2 |
-| Taxes alcools, boissons non alcoolisées Taxe tabacs Taxe de solidarité additionnelle (TSA) et Taxes spéciales sur les contrats d'assurance (TSCA) TVA nette C.S.S.S Taxe sur les véhicules de société (ART 1010 CGI) Taxe sur les salaires Taxes m édicam ents Autres im pôts et taxes | 4 071 13 100 2 680 49 435 5 228 990 17 445 1 174 3 414 | 4 450 9,3 13 036 - 0,5 2 790 4,1 49 588 0,3 5 337 2,1 1 028 3,8 17 772 1,9 1 032 - 12,2 3 868 13,3 | 4 427 - 0,5 11 816 - 9,4 2 897 3,8 44 218 - 10,8 5 364 0,5 1 180 14,8 18 171 2,2 1 057 2,5 3 494 - 9,7 | 4 525 2,2 11 028 - 6,7 3 009 3,9 42 111 - 4,8 5 466 1,9 1 280 8,5 18 502 1,8 1 096 3,6 3 752 7,4 |
-| Total im pôts et taxes | 97 537 | 98 900 1,4 | 92 625 - 6,3 | 90 769 - 2,0 |
-| Tot al brut | 110 134 | 112 444 2,1 | 107 603 - 4,3 | 106 374 - 1,1 |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2024 | 2025 | 2025 % | 2026 (p) | 2026 (p) % | 2027 (p) | 2027 (p) % |
+| Forfait social | 6 300 | 6 551 | 4,0 | 6 629 | 1,2 | 6 756 | 1,9 |
+| Prélèvem ents sur stock-options et attributions gratuites d'actions | 1 099 | 1 534 | 39,6 | 1 654 | 7,8 | 1 699 | 2,7 |
+| Contributions sur avantages de retraite et de préretraite | 1 069 | 1 144 | 7,1 | 1 364 | 19,2 | 1 396 | 2,3 |
+| Prélèvem ents social et de solidarité sur les revenus du capital | 3 | 5 |  | - |  | - |  |
+| Contribution sur les jeux et paris | 381 | 450 | 18,0 | 532 | 18,1 | 534 | 0,4 |
+| Contribution solidarité autonom ie (CSA et CASA) | 3 362 | 3 442 | 2,4 | 3 315 - | 3,7 | 3 394 | 2,4 |
+| Autres cotisations et contributions sociales diverses | 383 | 418 | 9,2 | 1 485 | 255,2 | 1 826 | 23,0 |
+| Total contributions sociales | 12 597 | 13 544 | 7,5 | 14 978 | 10,6 | 15 605 | 4,2 |
+| Taxes alcools, boissons non alcoolisées | 4 071 | 4 450 | 9,3 | 4 427 - | 0,5 | 4 525 | 2,2 |
+| Taxe tabacs | 13 100 | 13 036 - | 0,5 | 11 816 - | 9,4 | 11 028 - | 6,7 |
+| Taxe de solidarité additionnelle (TSA) et Taxes spéciales sur les contrats d'assurance (TSCA) | 2 680 | 2 790 | 4,1 | 2 897 | 3,8 | 3 009 | 3,9 |
+| TVA nette | 49 435 | 49 588 | 0,3 | 44 218 | - 10,8 | 42 111 - | 4,8 |
+| C.S.S.S | 5 228 | 5 337 | 2,1 | 5 364 | 0,5 | 5 466 | 1,9 |
+| Taxe sur les véhicules de société (ART 1010 CGI) | 990 | 1 028 | 3,8 | 1 180 | 14,8 | 1 280 | 8,5 |
+| Taxe sur les salaires | 17 445 | 17 772 | 1,9 | 18 171 | 2,2 | 18 502 | 1,8 |
+| Taxes m édicam ents | 1 174 | 1 032 | - 12,2 | 1 057 | 2,5 | 1 096 | 3,6 |
+| Autres im pôts et taxes | 3 414 | 3 868 | 13,3 | 3 494 - | 9,7 | 3 752 | 7,4 |
+| Total im pôts et taxes | 97 537 | 98 900 | 1,4 | 92 625 - | 6,3 | 90 769 - | 2,0 |
+| Tot al brut | 110 134 | 112 444 | 2,1 | 107 603 | - 4,3 | 106 374 - | 1,1 |
 <!-- /tableau -->
 
 Source : DSS/SD6

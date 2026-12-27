@@ -6937,11 +6937,20 @@ En moyenne430, les familles avec enfant(s) appartenant aux 60 % des ménages les
 <!-- tableau id=p269-t181 pages=269 -->
 Tableau 5 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par décile de niveau de vie
 
-|  | Variation de niveau de vie pour les gagnants | Variation de niveau de vie pour les perdants | Variation de niveau de vie pour l’ensemble des familles |
-| --- | --- | --- | --- |
-|  | en euros en % | en euros en % | en euros en % |
-| › < D1 D1 à D2 D2 à D3 D3 à D4 D4 à D5 D5 à D6 D6 à D7 D7 à D8 D8 à D9 > D9 | 690 7,0 640 4,8 460 2,9 360 2,0 320 1,6 410 1,8 400 1,6 280 1,0 440 1,3 350 0,6 | – 120 – 1,3 – 100 – 0,8 – 120 – 0,7 – 100 – 0,5 – 100 – 0,5 – 150 – 0,7 – 250 – 1,0 – 440 – 1,5 – 740 – 2,1 – 1 210 – 2,2 | 570 5,8 470 3,5 250 1,6 140 0,8 80 0,4 60 0,3 10 0,0 – 110 – 0,4 – 480 – 1,4 – 1 020 – 1,9 |
-| ›› Ensemble | 520 3,3 | – 510 – 1,7 | 30 0,1 |
+|  | Variation de niveau de vie pour les gagnants |  | Variation de niveau de vie pour les perdants |  | Variation de niveau de vie pour l’ensemble des familles |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | en euros en | en euros en % | en euros en | en euros en % | en euros en | en euros en % |
+| › < D1 | 690 | 7,0 | – 120 | – 1,3 | 570 | 5,8 |
+| › D1 à D2 | 640 | 4,8 | – 100 | – 0,8 | 470 | 3,5 |
+| › D2 à D3 | 460 | 2,9 | – 120 | – 0,7 | 250 | 1,6 |
+| › D3 à D4 | 360 | 2,0 | – 100 | – 0,5 | 140 | 0,8 |
+| › D4 à D5 | 320 | 1,6 | – 100 | – 0,5 | 80 | 0,4 |
+| › D5 à D6 | 410 | 1,8 | – 150 | – 0,7 | 60 | 0,3 |
+| › D6 à D7 | 400 | 1,6 | – 250 | – 1,0 | 10 | 0,0 |
+| › D7 à D8 | 280 | 1,0 | – 440 | – 1,5 | – 110 | – 0,4 |
+| › D8 à D9 | 440 | 1,3 | – 740 | – 2,1 | – 480 | – 1,4 |
+| › > D9 | 350 | 0,6 | – 1 210 | – 2,2 | – 1 020 | – 1,9 |
+| ›› Ensemble | 520 | 3,3 | – 510 | – 1,7 | 30 | 0,1 |
 <!-- /tableau -->
 
 Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : du fait des réformes des dépenses socio-fiscales consacrées aux enfants entre 2008 et 2018, le niveau de vie annuel des familles avec enfants appartenant aux 10 % des ménages les plus modestes a progressé de 570 € en moyenne, soit + 5,8 %. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. Les familles monoparentales sont celles qui bénéficient le plus des réformes, en particulier celles avec deux enfants ou plus (tableau 6). En moyenne, le niveau de vie des familles monoparentales avec deux enfants ou plus progresse de 2,4 % (+ 400 €) du fait des réformes. Celles qui gagnent aux réformes (près des trois quarts) voient leur niveau de vie augmenter de 4,4 % en moyenne. Celles qui perdent (en nombre limité) voient leur niveau de vie baisser de 1,6 % en moyenne. Les familles monoparentales avec un enfant bénéficient également des réformes, mais dans une moindre mesure (hausse de 1,7 % de leur niveau de vie en moyenne, soit + 310 €). Les familles monoparentales qui gagnent aux réformes bénéficient de la revalorisation des minima sociaux et des réformes des aides aux actifs à bas salaires et, dans une moindre mesure, des revalorisations de l’ASF et du CF majoré et des réformes du CMG. Les familles monoparentales qui perdent aux réformes font partie des ménages aisés, et voient leur impôt sur le revenu augmenter suite à l’abaissement du plafond du quotient familial.

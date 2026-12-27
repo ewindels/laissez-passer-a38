@@ -1736,7 +1736,13 @@ Tableau de suivi des engagements de financement de formation
 
 | Tableau de suivi du restant à financer par millésime | 2020 | 2021 | 2022 | 2023 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-| A Montant restant à financer à l'ouverture de l'exercice N B Engagements et compléments C=A+B Total I D Charges de formation réalisées au cours de l'exercice E Annulation de l'exercice F=D+E Total II G=C-F Montant restant à financer à la clôture de l'exercice | 32 920 364 - 32 920 364 9 287 192 1 203 024 10 490 216 22 430 148 | 177 158 766 - 177 158 766 101 619 950 3 777 366 105 397 316 71 761 450 | 843 857 837 - 843 857 837 669 917 965 21 245 196 691 163 161 152 694 676 | 2 251 393 057 2 251 393 057 1 241 984 326 162 921 932 1 404 906 258 846 486 799 | 1 053 936 967 2 251 393 057 3 305 330 024 2 022 809 433 189 147 518 2 211 956 951 1 093 373 073 |
+| A Montant restant à financer à l'ouverture de l'exercice N | 32 920 364 | 177 158 766 | 843 857 837 |  | 1 053 936 967 |
+| B Engagements et compléments | - | - | - | 2 251 393 057 | 2 251 393 057 |
+| C=A+B Total I | 32 920 364 | 177 158 766 | 843 857 837 | 2 251 393 057 | 3 305 330 024 |
+| D Charges de formation réalisées au cours de l'exercice | 9 287 192 | 101 619 950 | 669 917 965 | 1 241 984 326 | 2 022 809 433 |
+| E Annulation de l'exercice | 1 203 024 | 3 777 366 | 21 245 196 | 162 921 932 | 189 147 518 |
+| F=D+E Total II | 10 490 216 | 105 397 316 | 691 163 161 | 1 404 906 258 | 2 211 956 951 |
+| G=C-F Montant restant à financer à la clôture de l'exercice | 22 430 148 | 71 761 450 | 152 694 676 | 846 486 799 | 1 093 373 073 |
 <!-- /tableau -->
 
 Tableau de suivi des engagements de financement de formation

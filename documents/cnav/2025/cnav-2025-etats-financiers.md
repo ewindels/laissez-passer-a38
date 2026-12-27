@@ -1685,7 +1685,9 @@ Le tableau ci-après décrit la variation de la trésorerie de la branche retrai
 | Situation de trésorerie à l'ouverture de l'exercice (a) | - 5 668,0 |
 | Opérations d'exploitation de l'exercice N Résultat net de l'exercice N Elimination des charges et produits sans incidence sur la trésorerie Variation du besoin en fonds de roulement : des créances sur prestations dettes à l'égard des prestataires créances sur FSV autres variations Flux de trésorerie nets liés à l'exploitation (b) Opérations d'investissement de l'exercice N Acquisitions d'immobilisations corporelles et incorporelles : immobilisations incorporelles immobilisations corporelles Cessions d'immobilisations corporelles et incorporelles : immobilisations incorporelles immobilisations corporelles Acquisitions d'immobilisations financières prêts d'action immobilière autres variations Cessions immobilisations financières prêts d'action immobilière autres variations Variation dettes fournisseurs d'immobilisations Flux de trésorerie nets liés aux investissements (c) Opérations de financement de l'exercice N Opération imputée directement aux capitaux propres Flux de trésorerie nets liés au financement (d) Variation au 31/12/N de la trésorerie (e) = (b) + (c) + (d) | - 6 630,4 - 819,8 580,9 - 6,5 517,6 - 490,0 559,8 - 6 869,3 123,2 53,8 69,4 1,1 - 1,1 47,5 46,6 0,9 57,9 53,3 4,6 2,9 - 1 08,8 1 160,5 1 160,5 - 5 817,6 |
 | › Solde à la clôture de l'exercice (a) + (e) | - 11 485,6 |
-| Compte courant ACOSS au 31/12/N Disponibilités au bilan au 31/12/N Ecart solde à la cloture et dispo | - 10 903,3 - 582,3 - |
+| Compte courant ACOSS au 31/12/N | - 10 903,3 |
+| Disponibilités au bilan au 31/12/N | - 582,3 |
+| Ecart solde à la cloture et dispo | - |
 <!-- /tableau -->
 
 Au 31 décembre 2025, l’encours de la CNAV auprès de l’ACOSS s’élève à - 10 903,3 M€ (contre - 5 105 M€ au 31 décembre 2024).
@@ -1823,7 +1825,9 @@ Le tableau ci-après retrace l’évolution de la dette de la CNAV à l’égard
 |  |  |
 | --- | --- |
 | Dette nette au 31.12.2024 | 1 532,9 |
-| Précomptes 2025 déclarès à l'URSSAF Aquitaine sur 2025 Précomptes 2025 Précomptes de 2024 déclarès à l'URSSAF Aquitaine sur 2025 | -8 100,9 9 691,0 - 1 532,9 |
+| Précomptes 2025 déclarès à l'URSSAF Aquitaine sur 2025 | - 8 100,9 |
+| Précomptes 2025 | 9 691,0 |
+| Précomptes de 2024 déclarès à l'URSSAF Aquitaine sur 2025 | - 1 532,9 |
 | › Dette nette au 31.12.2025 | 1 590,1 |
 <!-- /tableau -->
 
@@ -1861,8 +1865,13 @@ Cette dette est constituée des opérations liées à la prise en charge par la 
 | Dette nette au 31.12.2024 (RG) | - 463,2 |
 | Dont dette nette au 31.12.2024 pour AVPF | - 916,1 |
 | Produits d'exploitation (Sauf produit à recevoir au titre de la validité 2025) Avances de trésorerie 2025 Régularisation trésorerie AVPF | 5 863,4 - 5 522,0 - 3 ,2 |
-| › Dette nette au 31.12.2025 pour AVPF Dont créance nette au 31.12.2024 pour ME | - 578,0 452,9 |
-| Facture ME du Régime Général Facture ME IEG Solde de trésorerie reçu au titre de 2024 Avances de trésorerie de 2025 Régularisation de la Facture ME 2024 | 5 331,6 65,4 - 434,0 - 4 950,0 - 19,0 |
+| › Dette nette au 31.12.2025 pour AVPF | - 578,0 |
+| › Dont créance nette au 31.12.2024 pour ME | 452,9 |
+| Facture ME du Régime Général | 5 331,6 |
+| Facture ME IEG | 65,4 |
+| Solde de trésorerie reçu au titre de 2024 | - 434,0 |
+| Avances de trésorerie de 2025 | - 4 950,0 |
+| Régularisation de la Facture ME 2024 | - 19,0 |
 | › Créance nette au 31.12.2025 pour ME | 447,0 |
 | › Dette nette totale au 31.12.2025 | - 131,0 |
 <!-- /tableau -->
@@ -2120,17 +2129,25 @@ Ces montants n’incluent pas les récupérations sur succession qui s’élève
 <!-- tableau id=p102-t108 pages=102 unite="(en millions d'euros)" -->
 Les charges relatives aux prestations et aux subventions d’action sanitaire et sociale recouvrent les postes suivants :
 
-|  | 2025 | 2024 | Evolution en % |
-| --- | --- | --- | --- |
-| ACTION SOCIALE INDIVIDUELLE |  |  |  |
-| › Evaluations individuelles informations | 40,0 | 36,0 | 11,1 |
-| › Aides individuelles : Plans actions personnalisés (PAP) Aides à l'habitat Offre Services Coordonnée Accompagnement Retraite Autres actions individualisées Aide aux cotisants en difficulté (TI) | 0,1 2,4 239,4 4,0 12,9 | 5,8 18,6 214,9 5,6 16,6 | - 98,3 - 87,1 11,4 - 28,6 - 22,3 |
-| Sous-total | 298,8 | 297,5 | 0,4 |
-| ACTION SOCIALE COLLECTIVE |  |  |  |
-| › Subventions de fonctionnement | 40,7 | 36,5 | 11,5 |
-| › Subventions d'investissement | 63,3 | 47,5 | 33,3 |
-| Etudes, recherches et autres actions collectives Subvention Action Sociale Subvention Silver Economy Sous-total | 1,6 0,6 0,6 106,8 | 1,7 0,3 0,7 86,7 | - 5,9 100,0 - 14,3 23,2 |
-| TOTAL DES CHARGES D'ACTION SOCIALE | 405,6 | 384,2 | 5,6 |
+|  | 2025 | 2024 | Evolution en | Evolution en % |
+| --- | --- | --- | --- | --- |
+| ACTION SOCIALE INDIVIDUELLE |  |  |  |  |
+| › Evaluations individuelles informations | 40,0 | 36,0 |  | 11,1 |
+| › Aides individuelles : |  |  |  |  |
+| › Plans actions personnalisés (PAP) | 0,1 | 5,8 | - | 98,3 |
+| › Aides à l'habitat | 2,4 | 18,6 | - | 87,1 |
+| › Offre Services Coordonnée Accompagnement Retraite | 239,4 | 214,9 |  | 11,4 |
+| › Autres actions individualisées | 4,0 | 5,6 | - | 28,6 |
+| › Aide aux cotisants en difficulté (TI) | 12,9 | 16,6 | - | 22,3 |
+| Sous-total | 298,8 | 297,5 |  | 0,4 |
+| ACTION SOCIALE COLLECTIVE |  |  |  |  |
+| › Subventions de fonctionnement | 40,7 | 36,5 |  | 11,5 |
+| › Subventions d'investissement | 63,3 | 47,5 |  | 33,3 |
+| Etudes, recherches et autres actions collectives | 1,6 | 1,7 | - | 5,9 |
+| Subvention Action Sociale | 0,6 | 0,3 |  | 100,0 |
+| Subvention Silver Economy | 0,6 | 0,7 | - | 14,3 |
+| Sous-total | 106,8 | 86,7 |  | 23,2 |
+| TOTAL DES CHARGES D'ACTION SOCIALE | 405,6 | 384,2 |  | 5,6 |
 <!-- /tableau -->
 
 Le montant total des dépenses 2025 au titre des prestations et subventions extra-légales s’élève à 405,6 M€ contre 384,2 M€ en 2024 soit une augmentation de 5,6%. En 2025, les dépenses des actions individuelles enregistrent une hausse de 1,3 M€ qui s’explique notamment par :
@@ -2534,9 +2551,17 @@ En application de la convention financière CNAF/CNAV signée le 16 décembre 20
 <!-- tableau id=p117-t106 pages=117 unite="(en millions d'euros)" -->
 total de 119,4 M€. Le tableau ci-après décompose, par nature et année de validité, les produits de cotisations d’AVPF comptabilisés en 2025 :
 
-|  | 2025 | 2024 | Evolution en % |
-| --- | --- | --- | --- |
-| Produits d'exploitation Produits relatifs à la validité de l'exercice Produit courant – validité de l'exercice Produit à recevoir – validité de l'exercice (y compris rappels) Régularisations années antérieures Régularisation - validité 2021 Régularisation - validité 2022 Régularisation - validité 2023 Régularisation - validité 2024 | 5 559,5 5 440,1 4 778,5 661,6 119,4 - 1,0 203,7 - 85,3 | 5 533,9 5 488,0 4 522,6 965,4 45,9 5,4 22,0 18,5 - | 0,5 - 0,9 5,7 - 31,5 160,1 - 100,0 - 95,4 1 001,5 - 100,0 |
+|  | 2025 | 2024 | Evolution en | Evolution en % |
+| --- | --- | --- | --- | --- |
+| Produits d'exploitation | 5 559,5 | 5 533,9 |  | 0,5 |
+| Produits relatifs à la validité de l'exercice | 5 440,1 | 5 488,0 | - | 0,9 |
+| Produit courant – validité de l'exercice | 4 778,5 | 4 522,6 |  | 5,7 |
+| Produit à recevoir – validité de l'exercice (y compris rappels) | 661,6 | 965,4 | - | 31,5 |
+| Régularisations années antérieures | 119,4 | 45,9 |  | 160,1 |
+| Régularisation - validité 2021 | - | 5,4 | - | 100,0 |
+| Régularisation - validité 2022 | 1,0 | 22,0 | - | 95,4 |
+| Régularisation - validité 2023 | 203,7 | 18,5 |  | 1 001,5 |
+| Régularisation - validité 2024 | - 85,3 | - | - | 100,0 |
 <!-- /tableau -->
 
 Les créances sur la CNAF sont retracées dans la note 12.5.3 et la dette dans la note 19.9.3.
@@ -4428,7 +4453,9 @@ Le tableau ci-après décrit la variation de la trésorerie entre le 31 décembr
 | Situation de trésorerie à l'ouverture de l'exercice (a) | - 5 105,5 |
 | Opérations d'exploitation de l'exercice N Résultat net de l'exercice N Elimination des charges et produits sans incidence sur la trésorerie Variation du besoin en fonds de roulement : variation du solde des comptes courants des organismes de la branche des créances sur prestations dettes à l'égard des prestataires créances sur FSV autres variations Flux de trésorerie nets liés à l'exploitation (b) Opérations d'investissement de l'exercice N Acquisitions d'immobilisations corporelles et incorporelles : immobilisations incorporelles immobilisations corporelles Cessions d'immobilisations corporelles et incorporelles : immobilisations incorporelles immobilisations corporelles Acquisitions d'immobilisations financières prêts d'action immobilière autres variations avances aux organismes de la branche Cessions immobilisations financières prêts d'action immobilière autres variations avances aux organismes de la branche Variation dettes fournisseurs d'immobilisations Flux de trésorerie nets liés aux investissements (c) Opérations de financement de l'exercice N Opération imputée directement aux capitaux propres Flux de trésorerie nets liés au financement (d) Variation au 31/12/N de la trésorerie (e) = (b) + (c) + (d) | - 6 629,8 - 472,6 229,4 491,8 - 7,4 117,7 - 490,0 117,3 - 6 873,0 71,8 46,1 25,7 - - - 102,4 12,2 - 90,2 86,1 5,2 0,2 80,7 3,4 - 8 4,7 1 160,5 1 160,5 - 5 797,2 |
 | › Solde à la clôture de l'exercice (a) + (e) | - 10 902,7 |
-| Compte courant ACOSS au 31/12/N Disponibilités au bilan au 31/12/N Ecart solde à la cloture et dispo | - 10 903,3 0,6 - |
+| Compte courant ACOSS au 31/12/N | - 10 903,3 |
+| Disponibilités au bilan au 31/12/N | 0,6 |
+| Ecart solde à la cloture et dispo | - |
 <!-- /tableau -->
 
 Au 31 décembre 2025, l’encours de la CNAV auprès de l’ACOSS s’élève à - 10 903,3 M€ (contre - 5 105 M€ au 31 décembre 2024).
@@ -4556,7 +4583,9 @@ Le tableau ci-après retrace l’évolution de la dette de la CNAV à l’égard
 |  |  |
 | --- | --- |
 | Dette nette au 31.12.2024 | 1 533,9 |
-| Précomptes 2025 déclarés à l'URSSAF Aquitaine sur 2025 Précomptes 2025 Précomptes de 2024 déclarés à l'URSSAF Aquitaine sur 2025 | -8 100,9 9 691,9 - 1 533,9 |
+| Précomptes 2025 déclarés à l'URSSAF Aquitaine sur 2025 | - 8 100,9 |
+| Précomptes 2025 | 9 691,9 |
+| Précomptes de 2024 déclarés à l'URSSAF Aquitaine sur 2025 | - 1 533,9 |
 | › Dette nette au 31.12.2025 | 1 591,0 |
 <!-- /tableau -->
 
@@ -4643,9 +4672,16 @@ Cette dette est constituée des opérations liées à la prise en charge par la 
 | --- | --- |
 | Dette nette au 31.12.2024 (RG) | - 463,2 |
 | Dont dette nette au 31.12.2024 pour AVPF | - 916,1 |
-| Produits d'exploitation (Sauf produit à recevoir au titre de la validité 2025) Avances de trésorerie 2025 Régularisation trésorerie AVPF | 5 863,4 - 5 522,0 - 3,2 |
-| › Dette nette au 31.12.2025 pour AVPF Dont créance nette au 31.12.2024 pour ME | - 578,0 452,9 |
-| Facture ME du Régime Général Facture ME IEG Solde de trésorerie reçu au titre de 2024 Avances de trésorerie de 2025 Régularisation de la Facture ME 2024 | 5 331,6 65,4 - 434,0 - 4 950,0 - 19,0 |
+| Produits d'exploitation (Sauf produit à recevoir au titre de la validité 2025) | 5 863,4 |
+| Avances de trésorerie 2025 | - 5 522,0 |
+| Régularisation trésorerie AVPF | - 3,2 |
+| › Dette nette au 31.12.2025 pour AVPF | - 578,0 |
+| › Dont créance nette au 31.12.2024 pour ME | 452,9 |
+| Facture ME du Régime Général | 5 331,6 |
+| Facture ME IEG | 65,4 |
+| Solde de trésorerie reçu au titre de 2024 | - 434,0 |
+| Avances de trésorerie de 2025 | - 4 950,0 |
+| Régularisation de la Facture ME 2024 | - 19,0 |
 | › Créance nette au 31.12.2025 pour ME | 447,0 |
 | › Dette nette totale au 31.12.2025 | - 131,0 |
 <!-- /tableau -->
@@ -5237,9 +5273,17 @@ En application de la convention financière CNAF/CNAV signée le 16 décembre 20
 <!-- tableau id=p239-t071 pages=239 unite="(en millions d'euros)" -->
 comptabilisés en 2025 :
 
-|  | 2025 | 2024 | Evolution en % |
-| --- | --- | --- | --- |
-| Produits d'exploitation Produits relatifs à la validité de l'exercice Produit courant – validité de l'exercice Produit à recevoir – validité de l'exercice (y compris rappels) Régularisations années antérieures Régularisation - validité 2021 Régularisation - validité 2022 Régularisation - validité 2023 Régularisation - validité 2024 | 5 559,5 5 440,1 4 778,5 661,6 119,4 - 1,0 203,7 - 85,3 | 5 533,9 5 488,0 4 522,6 965,4 45,9 5,4 22,0 18,5 - | 0,5 - 0,9 5,7 - 31,5 160,1 - 100,0 - 95,4 1 001,5 - 100,0 |
+|  | 2025 | 2024 | Evolution en | Evolution en % |
+| --- | --- | --- | --- | --- |
+| Produits d'exploitation | 5 559,5 | 5 533,9 |  | 0,5 |
+| Produits relatifs à la validité de l'exercice | 5 440,1 | 5 488,0 | - | 0,9 |
+| Produit courant – validité de l'exercice | 4 778,5 | 4 522,6 |  | 5,7 |
+| Produit à recevoir – validité de l'exercice (y compris rappels) | 661,6 | 965,4 | - | 31,5 |
+| Régularisations années antérieures | 119,4 | 45,9 |  | 160,1 |
+| Régularisation - validité 2021 | - | 5,4 | - | 100,0 |
+| Régularisation - validité 2022 | 1,0 | 22,0 | - | 95,4 |
+| Régularisation - validité 2023 | 203,7 | 18,5 |  | 1 001,5 |
+| Régularisation - validité 2024 | - 85,3 | - | - | 100,0 |
 <!-- /tableau -->
 
 Les créances sur la CNAF sont retracées dans la note 12.5.3 et la dette dans la note 19.9.4

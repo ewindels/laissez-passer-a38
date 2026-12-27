@@ -1868,14 +1868,14 @@ En millions d’euros
 Encadré 2 ● Les charges liées au non recouvrement (CLNR) En 2018, l’écart entre la progression des cotisations nettes et des cotisations brutes atteint 0,2 pt, en raison d’une forte baisse des CLNR portant sur le secteur privé et les travailleurs indépendants. Avec la généralisation de la déclaration sociale nominative, entrée en vigueur au 1er janvier 2018, les employeurs de plus de 9 salariés doivent désormais acquitter leurs cotisations et contributions selon une périodicité mensuelle, et non plus trimestrielle. Ainsi, pour les ex-cotisants trimestriels, l’échéance de janvier 2019 a été avancée pour environ 2/3 en novembre et décembre 2018. En conséquence, le calendrier des taxations d’offices se trouve également lissé, ce qui a un impact important en fin d’année puisqu’une partie des régularisations de taxations d’office est avancée avant la fin de l’exercice, diminuant les cotisations brutes.  Cela n’affecte toutefois pas le solde, la baisse des taxations d’office étant compensée par une diminution de même montant des charges liées au non recouvrement. En 2019, l’écart entre de dynamique entre les cotisations brutes et les cotisations nettes serait de 0,1 pt. Les CLNR continueraient de baisser du fait d’une nouvelle baisse des taxations d’office. Cette dernière s’expliquerait par de nouvelles modalités de calcul des taxations d’office mais aussi par la mise en œuvre de la DSN qui inciterait les entreprises à communiquer plus tôt leurs déclarations de masse salariale.
 
 <!-- tableau id=p045-t443 pages=45 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2017 | 2018 % | 2019 (p) % | 2020 (p) % |
-| Total brut | 270 249 | 268 422 - 0,7 | 254 215 - 5,3 | 259 837 2,2 |
-| Charges liées au non recouvrement | -2129 | -1515 | -1201 | -1060 |
-| dont ANV, annulations et remises | -2028 | -1881 | -1968 | -1982 |
-| dont evol. nette des provisions | -102 | 366 | 767 | 922 |
-| Total net | 268 120 | 266 908 - 0,5 | 253 014 - 5,2 | 258 777 2,3 |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2017 | 2018 | 2018 % | 2019 (p) | 2019 (p) % | 2020 (p) | 2020 (p) % |
+| Total brut | 270 249 | 268 422 | - 0,7 | 254 215 | - 5,3 | 259 837 | 2,2 |
+| Charges liées au non recouvrement | -2129 | -1515 |  | -1201 |  | -1060 |  |
+| dont ANV, annulations et remises | -2028 | -1881 |  | -1968 |  | -1982 |  |
+| dont evol. nette des provisions | -102 | 366 |  | 767 |  | 922 |  |
+| Total net | 268 120 | 266 908 | - 0,5 | 253 014 | - 5,2 | 258 777 | 2,3 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

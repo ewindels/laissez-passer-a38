@@ -2649,10 +2649,13 @@ Source: Direction de la sécurité sociale/SDEPF/6A
 <!-- tableau id=p067-t672 pages=67 -->
 CADES, par assiette de revenus
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| Impôts et taxes affectés aux régimes de base, au FSV, à la CNSA et à la CADES) | 2011 M€ | 2012 M€ % | 2013 (p) M€ % | 2014 (p) M€ % |
-| › Sur les revenus d'activité Sur les revenus du capital Sur la consommation Total des impôts et taxes affectés à la sécurité sociale | 22 552,6 835,9 25 848,0 49 236,5 | 23 099,4 2,4 832,5 -0,4 26 132,6 1,1 50 064,5 1,7 | 24 734,6 7,1 - 24 948,4 -4,5 49 683,0 -0,8 | 25 046,5 1,3 - 25 537,2 2,4 50 583,7 1,8 |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Impôts et taxes affectés aux régimes de base, au FSV, à la CNSA et à la CADES) | 2011 M€ | 2012 M€ | 2012 M€ % | 2013 (p) M€ | 2013 (p) M€ % | 2014 (p) M€ | 2014 (p) M€ % |
+| › Sur les revenus d'activité | 22 552,6 | 23 099,4 | 2,4 | 24 734,6 | 7,1 | 25 046,5 | 1,3 |
+| › Sur les revenus du capital | 835,9 | 832,5 | -0,4 | - |  | - |  |
+| › Sur la consommation | 25 848,0 | 26 132,6 | 1,1 | 24 948,4 | -4,5 | 25 537,2 | 2,4 |
+| › Total des impôts et taxes affectés à la sécurité sociale | 49 236,5 | 50 064,5 | 1,7 | 49 683,0 | -0,8 | 50 583,7 | 1,8 |
 
 Source: Direction de la sécurité sociale/SDEPF/6A
 <!-- /tableau -->
@@ -4157,18 +4160,46 @@ Le produit de la taxe sur les salaires a augmenté de 3,6% en 2012. L’évoluti
 ##### compensant les exonérations sur les heures supplémentaires)
 
 <!-- tableau id=p105-t122 pages=105 -->
-| En millions d'euros | En millions d'euros | En millions d'euros | En millions d'euros | En millions d'euros |
-| --- | --- | --- | --- | --- |
-|  | 2011 % | 2012 % | 2013 (p) % | 2014 (p) % |
-| › Recettes fiscales de la CNAM | 16 244 12,5 | 18 241 12,3 | 18 651 2,2 | 19 208 3,0 |
-| › dont : Impôts et taxes liés a la consommation Droit de consommation des tabacs (Art. 575 A du CGI) Droit de licence sur la rémunération des débitants de tabacs TVA brute collectée par les fournisseurs de tabac TVA brute collectée par les commerçants de gros en produits pharmaceutiques TVA sectorielles "santé" TVA nette* Cotisations et contributions sur les primes d’assurance automobile Taxes sur les boissons Taxes médicaments Contribution grossistes répartiteurs Contribution sur les dépenses de publicité Contribution sur la promotion des dispositifs médicaux Contribution sur le chiffre d'affaires Taxe sur les premières vente de médicaments Impôts et taxes portant sur les organismes complémentaires Contribution des OC au financement de la coordination des soins Taxe spéciale sur les contrats d'assurance maladie (TSCA) | 15 335 ++ 5 859 19,4 318 ++ 3 495 ++ 3 471 ++ 1 222 ++ 0 - 969 ++ 0 - 732 -0,5 305 -2,7 158 0,0 15 -13,8 255 2,9 0 - 176 ++ 1 --176 ++ | 16 193 5,6 6 038 3,0 325 2,1 3 268 -6,5 3 420 -1,5 1 090 -10,9 902 1 016 4,9 135 ++ 1 042 42,4 277 -9,0 232 46,4 14 -5,9 364 42,9 156 ++ 1 005 ++ 0 -43,8 1 005 ++ | 16 514 2,0 7 482 23,9 317 -2,3 0 - 0 - 0 - 8 715 ++ 0 - 0 - 1 028 -1,4 315 13,5 170 -26,5 14 4,4 364 0,0 164 5,5 1 109 10,3 64 ++ 1 045 3,9 | 16 977 2,8 7 509 0,4 317 0,0 0 - 0 - 0 - 9 150 5,0 0 - 0 - 1 028 0,0 315 0,0 170 0,0 14 0,0 364 0,0 164 0,0 1 204 8,6 128 ++ 1 076 3,0 |
-| ›› Recettes fiscales de la CNAM-AT | 174 -- | 187 7,0 | 34 -- | 34 0,4 |
-| ›› dont : Impôts et taxes liés a la consommation Droit de consommation des tabacs (Art. 575 A du CGI) Autres | 174 --173 11,5 1 -- | 187 7,0 185 6,5 2 ++ | 34 --34 --0 - | 34 0,4 34 0,4 0 - |
-| › Recettes fiscales de la CNAV | 6 979 10,1 | 7 158 2,6 | 7 435 3,9 | 7 502 0,9 |
-| ›› dont : Impôts et taxes liés a la consommation Impôts et taxes acquittés par les personnes morales Taxe sur les salaires | 3 --6 976 ++ 6 976 ++ | 7 ++ 7 151 2,5 7 151 2,5 | 0 - 7 435 4,0 7 435 4,0 | 0 - 7 502 0,9 7 502 0,9 |
-| ›› Recettes fiscales de la CNAF | 6 026 64,1 | 6 224 3,3 | 6 635 6,6 | 6 723 1,3 |
-| ›› dont : Impôts et taxes liés a la consommation Droit de consommation des tabacs (Art. 575 A du CGI) Cotisations et contributions sur les primes d’assurance automobile Impôts et taxes acquittés par les personnes morales Taxe sur les salaires Taxe exceptionnelle sur la réserve de capitalisation (exit tax) Impôts et taxes portant sur les organismes complémentaires Taxe spéciale sur les contrats d'assurance maladie (TSCA) | 1 559 -8,1 1 557 ++ 2 --3 577 ++ 2 741 38,7 836 - 890 - 890 ++ | 1 444 -7,4 1 440 -7,5 4 ++ 3 756 5,0 2 924 6,7 832 -0,4 1 023 15,0 1 023 15,0 | 2 042 41,4 1 019 -29,2 1 023 ++ 3 547 -5,6 3 547 21,3 0 - 1 045 2,1 1 045 2,1 | 2 068 1,2 1 023 0,4 1 045 2,1 3 579 0,9 3 579 0,9 0 - 1 076 3,0 1 076 3,0 |
-| › RECETTES FISCALES TOTALES DU REGIME GENERAL | 29 423 12,2 | 31 809 8,1 | 32 755 3,0 | 33 467 2,2 |
+| En millions d'euros | En millions d'euros |  | En millions d'euros |  | En millions d'euros |  | En millions d'euros |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2011 | 2011 % | 2012 | 2012 % | 2013 (p) | 2013 (p) % | 2014 (p) | 2014 (p) % |
+| › Recettes fiscales de la CNAM | 16 244 | 12,5 | 18 241 | 12,3 | 18 651 | 2,2 | 19 208 | 3,0 |
+| › dont : Impôts et taxes liés a la consommation | 15 335 | \++ | 16 193 | 5,6 | 16 514 | 2,0 | 16 977 | 2,8 |
+| › Droit de consommation des tabacs (Art. 575 A du CGI) | 5 859 | 19,4 | 6 038 | 3,0 | 7 482 | 23,9 | 7 509 | 0,4 |
+| › Droit de licence sur la rémunération des débitants de tabacs | 318 | \++ | 325 | 2,1 | 317 | -2,3 | 317 | 0,0 |
+| › TVA brute collectée par les fournisseurs de tabac | 3 495 | \++ | 3 268 | -6,5 | 0 | - | 0 | - |
+| › TVA brute collectée par les commerçants de gros en produits pharmaceutiques | 3 471 | \++ | 3 420 | -1,5 | 0 | - | 0 | - |
+| › TVA sectorielles "santé" | 1 222 | \++ | 1 090 | -10,9 | 0 | - | 0 | - |
+| › TVA nette* | 0 | - | 902 |  | 8 715 | \++ | 9 150 | 5,0 |
+| › Cotisations et contributions sur les primes d’assurance automobile | 969 | \++ | 1 016 | 4,9 | 0 | - | 0 | - |
+| › Taxes sur les boissons | 0 | - | 135 | \++ | 0 | - | 0 | - |
+| › Taxes médicaments | 732 | -0,5 | 1 042 | 42,4 | 1 028 | -1,4 | 1 028 | 0,0 |
+| › Contribution grossistes répartiteurs | 305 | -2,7 | 277 | -9,0 | 315 | 13,5 | 315 | 0,0 |
+| › Contribution sur les dépenses de publicité | 158 | 0,0 | 232 | 46,4 | 170 | -26,5 | 170 | 0,0 |
+| › Contribution sur la promotion des dispositifs médicaux | 15 | -13,8 | 14 | -5,9 | 14 | 4,4 | 14 | 0,0 |
+| › Contribution sur le chiffre d'affaires | 255 | 2,9 | 364 | 42,9 | 364 | 0,0 | 364 | 0,0 |
+| › Taxe sur les premières vente de médicaments | 0 | - | 156 | \++ | 164 | 5,5 | 164 | 0,0 |
+| › Impôts et taxes portant sur les organismes complémentaires | 176 | \++ | 1 005 | \++ | 1 109 | 10,3 | 1 204 | 8,6 |
+| › Contribution des OC au financement de la coordination des soins | 1 | -- | 0 | -43,8 | 64 | \++ | 128 | \++ |
+| › Taxe spéciale sur les contrats d'assurance maladie (TSCA) | 176 | \++ | 1 005 | \++ | 1 045 | 3,9 | 1 076 | 3,0 |
+| ›› Recettes fiscales de la CNAM-AT | 174 | -- | 187 | 7,0 | 34 | -- | 34 | 0,4 |
+| ›› dont : Impôts et taxes liés a la consommation | 174 | -- | 187 | 7,0 | 34 | -- | 34 | 0,4 |
+| ›› Droit de consommation des tabacs (Art. 575 A du CGI) | 173 | 11,5 | 185 | 6,5 | 34 | -- | 34 | 0,4 |
+| ›› Autres | 1 | -- | 2 | \++ | 0 | - | 0 | - |
+| › Recettes fiscales de la CNAV | 6 979 | 10,1 | 7 158 | 2,6 | 7 435 | 3,9 | 7 502 | 0,9 |
+| ›› dont : Impôts et taxes liés a la consommation | 3 | -- | 7 | \++ | 0 | - | 0 | - |
+| ›› Impôts et taxes acquittés par les personnes morales | 6 976 | \++ | 7 151 | 2,5 | 7 435 | 4,0 | 7 502 | 0,9 |
+| ›› Taxe sur les salaires | 6 976 | \++ | 7 151 | 2,5 | 7 435 | 4,0 | 7 502 | 0,9 |
+| ›› Recettes fiscales de la CNAF | 6 026 | 64,1 | 6 224 | 3,3 | 6 635 | 6,6 | 6 723 | 1,3 |
+| ›› dont : Impôts et taxes liés a la consommation | 1 559 | -8,1 | 1 444 | -7,4 | 2 042 | 41,4 | 2 068 | 1,2 |
+| ›› Droit de consommation des tabacs (Art. 575 A du CGI) | 1 557 | \++ | 1 440 | -7,5 | 1 019 | -29,2 | 1 023 | 0,4 |
+| ›› Cotisations et contributions sur les primes d’assurance automobile | 2 | -- | 4 | \++ | 1 023 | \++ | 1 045 | 2,1 |
+| ›› Impôts et taxes acquittés par les personnes morales | 3 577 | \++ | 3 756 | 5,0 | 3 547 | -5,6 | 3 579 | 0,9 |
+| ›› Taxe sur les salaires | 2 741 | 38,7 | 2 924 | 6,7 | 3 547 | 21,3 | 3 579 | 0,9 |
+| ›› Taxe exceptionnelle sur la réserve de capitalisation (exit tax) | 836 | - | 832 | -0,4 | 0 | - | 0 | - |
+| ›› Impôts et taxes portant sur les organismes complémentaires | 890 | - | 1 023 | 15,0 | 1 045 | 2,1 | 1 076 | 3,0 |
+| ›› Taxe spéciale sur les contrats d'assurance maladie (TSCA) | 890 | \++ | 1 023 | 15,0 | 1 045 | 2,1 | 1 076 | 3,0 |
+| › RECETTES FISCALES TOTALES DU REGIME GENERAL | 29 423 | 12,2 | 31 809 | 8,1 | 32 755 | 3,0 | 33 467 | 2,2 |
 
 Source: DSS/SDEPF/6A
 <!-- /tableau -->

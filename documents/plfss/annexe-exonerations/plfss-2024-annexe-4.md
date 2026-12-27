@@ -1192,7 +1192,10 @@ Champ AG, mesures de modulation des taux et des exonérations ciblées compensé
 |  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 2 275 | 2 075 | 2 115 |
 |  | EXONERATIONS CIBLEES COMPENSEES | 2 133 | 1 957 | 2 002 |
 |  | MISSION TRAVAIL-EMPLOI | 1 194 | 1 235 | 1 254 |
-|  | Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 48 - 0 46 222 | 60 - 58 288 | 64 - 62 296 |
+|  | Apprentissage | 48 | 60 | 64 |
+|  | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | - 0 | - | - |
+|  | Dont exonérations salariales et patronales secteur public (loi 1992) | 46 | 58 | 62 |
+|  | Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 222 | 288 | 296 |
 |  | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 112 | 83 | 93 |
 |  | Déduction forfaitaire service à la personne (métropole) | 156 | 160 | 161 |
 |  | Correspondants locaux de presse | 0 | - | - |
@@ -1259,7 +1262,10 @@ Source : CCSS et remontées des régimes
 |  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 124 | 140 | 142 |
 |  | EXONERATIONS CIBLEES COMPENSEES | 124 | 140 | 142 |
 |  | MISSION TRAVAIL-EMPLOI | 108 | 123 | 124 |
-|  | Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 0 - - 89 | 0 - - 116 | 0 - - 120 |
+|  | Apprentissage | 0 | 0 | 0 |
+|  | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | - | - | - |
+|  | Dont exonérations salariales et patronales secteur public (loi 1992) | - | - | - |
+|  | Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 89 | 116 | 120 |
 |  | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | - | - | - |
 |  | Déduction forfaitaire service à la personne (métropole) | 30 | 28 | 26 |
 |  | Correspondants locaux de presse | - | - | - |
@@ -1324,7 +1330,10 @@ Source : CCSS et remontées des régimes
 |  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 829 | 866 | 881 |
 |  | EXONERATIONS CIBLEES COMPENSEES | 777 | 823 | 840 |
 |  | MISSION TRAVAIL-EMPLOI | 475 | 505 | 509 |
-|  | Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 19 - 0 18 103 | 24 - 23 133 | 26 - 25 137 |
+|  | Apprentissage | 19 | 24 | 26 |
+|  | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | - 0 | - | - |
+|  | Dont exonérations salariales et patronales secteur public (loi 1992) | 18 | 23 | 25 |
+|  | Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 103 | 133 | 137 |
 |  | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 3 | 3 | 3 |
 |  | Déduction forfaitaire service à la personne (métropole) | 63 | 65 | 65 |
 |  | Correspondants locaux de presse | - | - | - |

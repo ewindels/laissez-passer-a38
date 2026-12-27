@@ -7283,7 +7283,7 @@ du PAP
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | OB Combustible de navigation | 48 685 000 | - | 67 810 311 | 19 125 311 |
-| OB Déplacement et transports | 17 047 468 | - | 15 062 962 | - 1 984 506 |
+| OB Déplacement et transports | 17 047 468 | - | 15 062 962 | - 1 984 506 |
 | Total | 253 027 235 | 3 800 000 | 363 963 127 | 107 135 892 |
 <!-- /tableau -->
 

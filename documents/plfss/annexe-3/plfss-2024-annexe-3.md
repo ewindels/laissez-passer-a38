@@ -1284,15 +1284,28 @@ Par ailleurs, les mesures de la LFSS pour 2023 sur la taxation sur les tabacs au
 <!-- tableau id=p038-t408 pages=38 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2021 | 2022 % | 2023 (p) % | 2024 (p) % |
-| Forfait social Prélèvements sur stock-options et attributions gratuites d'actions | 5 132 879 | 6 192 20,7 901 2,5 | 6 613 6,8 978 8,5 | 7 007 6,0 1 016 3,9 |
-| Contributions sur avantages de retraite et de préretraite Prélèvements social et de solidarité sur les revenus du capital Contribution sur les jeux et paris Contribution solidarité autonomie (CSA et CASA) Autres cotisations et contributions sociales diverses | 312 - 7 328 2 878 845 | 298 - 4,4 2 335 2,3 3 073 6,8 332 - 60,8 | 442 48,6 - 358 6,8 3 249 5,7 296 - 10,7 | 1 042 135,4 - 372 3,9 3 399 4,6 309 4,3 |
-| Total contributions sociales | 10 366 | 11 133 7,4 | 11 937 7,2 | 13 144 10,1 |
-| Taxes alcools, boissons non alcoolisées Taxe tabacs Taxe de solidarité additionnelle (TSA) et Taxes spéciales sur les contrats d'assurance (TSCA) TVA nette C.S.S.S Taxe sur les véhicules de société (ART 1010 CGI) Taxe sur les salaires Taxes médicaments Autres impôts et taxes | 4 432 14 738 3 474 44 312 3 664 756 15 380 963 1 904 | 4 201 - 5,2 13 765 - 6,6 3 675 5,8 46 443 4,8 4 278 16,8 693 - 8,4 16 159 5,1 992 2,9 1 875 - 1 ,6 | 4 351 3,6 13 701 - 0,5 3 429 - 6,7 49 232 6,0 4 800 12,2 634 - 8,6 17 386 7,6 1 030 3,9 1 966 4,9 | 4 427 1,8 13 953 1,8 3 522 2,7 51 615 4,8 5 126 6,8 834 31,6 17 993 3,5 1 056 2,5 2 048 4,1 |
-| Total impôts et taxes | 89 625 | 92 081 2,7 | 96 529 4,8 | 100 574 4,2 |
-| Total brut 99 992 103 214 3,2 108 467 5,1 113 718 4,8 |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2021 | 2022 | 2022 % | 2023 (p) | 2023 (p) % | 2024 (p) | 2024 (p) % |
+| Forfait social | 5 132 | 6 192 | 20,7 | 6 613 | 6,8 | 7 007 | 6,0 |
+| Prélèvements sur stock-options et attributions gratuites d'actions | 879 | 901 | 2,5 | 978 | 8,5 | 1 016 | 3,9 |
+| Contributions sur avantages de retraite et de préretraite | 312 | 298 - | 4,4 | 442 | 48,6 | 1 042 | 135,4 |
+| Prélèvements social et de solidarité sur les revenus du capital | - 7 | 2 |  | - |  | - |  |
+| Contribution sur les jeux et paris | 328 | 335 | 2,3 | 358 | 6,8 | 372 | 3,9 |
+| Contribution solidarité autonomie (CSA et CASA) | 2 878 | 3 073 | 6,8 | 3 249 | 5,7 | 3 399 | 4,6 |
+| Autres cotisations et contributions sociales diverses | 845 | 332 | - 60,8 | 296 | - 10,7 | 309 | 4,3 |
+| Total contributions sociales | 10 366 | 11 133 | 7,4 | 11 937 | 7,2 | 13 144 | 10,1 |
+| Taxes alcools, boissons non alcoolisées | 4 432 | 4 201 - | 5,2 | 4 351 | 3,6 | 4 427 | 1,8 |
+| Taxe tabacs | 14 738 | 13 765 - | 6,6 | 13 701 - | 0,5 | 13 953 | 1,8 |
+| Taxe de solidarité additionnelle (TSA) et Taxes spéciales sur les contrats d'assurance (TSCA) | 3 474 | 3 675 | 5,8 | 3 429 - | 6,7 | 3 522 | 2,7 |
+| TVA nette | 44 312 | 46 443 | 4,8 | 49 232 | 6,0 | 51 615 | 4,8 |
+| C.S.S.S | 3 664 | 4 278 | 16,8 | 4 800 | 12,2 | 5 126 | 6,8 |
+| Taxe sur les véhicules de société (ART 1010 CGI) | 756 | 693 - | 8,4 | 634 - | 8,6 | 834 | 31,6 |
+| Taxe sur les salaires | 15 380 | 16 159 | 5,1 | 17 386 | 7,6 | 17 993 | 3,5 |
+| Taxes médicaments | 963 | 992 | 2,9 | 1 030 | 3,9 | 1 056 | 2,5 |
+| Autres impôts et taxes | 1 904 | 1 875 - | 1,6 | 1 966 | 4,9 | 2 048 | 4,1 |
+| Total impôts et taxes | 89 625 | 92 081 | 2,7 | 96 529 | 4,8 | 100 574 | 4,2 |
+| Total brut 99 992 103 214 3,2 108 467 5,1 113 718 4,8 |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : DSS/SD6

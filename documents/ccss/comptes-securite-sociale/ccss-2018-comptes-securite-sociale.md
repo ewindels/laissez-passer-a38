@@ -1779,11 +1779,15 @@ Encadré 2 ● Les charges liées au non recouvrement ont eu un impact significa
 <!-- tableau id=p039-t425 pages=39 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2016 % | 2017 % | 2018 (p) % | 2019 (p) % |
-| Total brut Charges liées au non recouvrement | 261 434 0,8 -1578 | 269 975 3,3 -2129 | 269 892 - 0,0 -2737 | 261 474 - 3,1 -2771 |
-| › dont ANV, annulations et remises dont dotations aux provisions dont reprises sur provisions Total net | -1985 -1477 1884 259 856 1,0 | -2028 -1672 1571 267 846 3,1 | -1944 -1429 636 267 154 - 0,3 | -1934 -1487 649 258 703 - 3,2 |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2016 | 2016 % | 2017 | 2017 % | 2018 (p) | 2018 (p) % | 2019 (p) | 2019 (p) % |
+| Total brut | 261 434 | 0,8 | 269 975 | 3,3 | 269 892 | - 0,0 | 261 474 | - 3,1 |
+| Charges liées au non recouvrement | -1578 |  | -2129 |  | -2737 |  | -2771 |  |
+| › dont ANV, annulations et remises | -1985 |  | -2028 |  | -1944 |  | -1934 |  |
+| › dont dotations aux provisions | -1477 |  | -1672 |  | -1429 |  | -1487 |  |
+| › dont reprises sur provisions | 1884 |  | 1571 |  | 636 |  | 649 |  |
+| › Total net | 259 856 | 1,0 | 267 846 | 3,1 | 267 154 | - 0,3 | 258 703 | - 3,2 |
 
 Source : DSS/SDEPF/6A, Champ : Ensemble des régimes de base.
 <!-- /tableau -->
@@ -2548,7 +2552,8 @@ en millions d’euros
 | › Branche famille | 6 885 -12,2 | 7 592 10,3 | 9 453 24,5 | 9 433 -0,2 |
 | › Droit de consommation des tabacs (Art. 575 A du CGI) Autres impôts et taxes | 35 -0,7 0 -- | 0 --0 -- | 0 --0 -- | 0 - -4 - |
 | ›› CNAM-AT 35 -4,6 |  | 0 -- | 0 -- | -4 - |
-| ›› - Contribution sociales et recettes fiscales - Régime général 51 716 6,8 |  | - 53 345 3,1 | - 45 114 -15,4 | - 62 775 39,1 |
+| ›› - |  | - | - | - |
+| ›› Contribution sociales et recettes fiscales - Régime général 51 716 6,8 |  | 53 345 3,1 | 45 114 -15,4 | 62 775 39,1 |
 | ›› Forfait social Contributions sur avantages de retraite et de préretraite | - 3 --233 4,3 | - 2 -32,9 -10 -- | - 0 --0 ++ | - 0 - 0 - |
 | › Prélèvement social sur les revenus du patrimoine Prélèvement social sur les revenus des placements Prélèvement solidarité sur les revenus du patrimoine Prélèvement solidarité sur les revenus des placements | 1 978 - 2 225 - 1 181 - 1 328 - | 1 896 -4,1 2 221 -0,2 1 215 2,9 1 424 7,2 | 1 943 2,5 2 375 6,9 0 --0 -- | 1 964 1,1 2 306 -2,9 0 - 0 - |
 | ›› Sommes en déshérence (Art. L. 135-3 10° bis et ter du CSS) | 17 14,2 | 38 ++ | 0 -- | 0 - |
@@ -7163,19 +7168,30 @@ Cette tendance à une réduction des charges plus forte que celle des produits s
 <!-- tableau id=p167-t078 pages=167 -->
 effectifs en moyenne annuelle et montants en millions d'euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2016 % | 2017 % | 2018 (p) % | 2019 (p) % |
-| Bénéficiaires maladie / AT-MP | 1 407 524 -3,4 | 1 361 109 -3,3 | 1 317 073 -3,2 | 1 275 419 -3,2 |
-| › Assurés cotisants - maladie et AT Ayants droit - maladie et AT | 1 139 846 -2,7 267 678 -6,4 | 1 109 945 -2,6 251 164 -6,2 | 1 080 793 -2,6 236 280 -5,9 | 1 053 073 -2,6 222 346 -5,9 |
-| Bénéficiaires vieillesse | 1 472 688 -2,9 | 1 426 007 -3,2 | 1 384 745 -2,9 | 1 343 531 -3,0 |
-| › Vieillesse droit direct Vieillesse droit dérivé | 1 370 161 -3,1 102 527 -0,4 | 1 324 514 -3,3 101 493 -1,0 | 1 284 805 -3,0 99 940 -1,5 | 1 245 222 -3,1 98 309 -1,6 |
-| › Cotisants maladie / AT- MP Cotisants vieillesse | 444 614 -0,9 488 318 -1,7 | 438 897 -1,3 480 462 -1,6 | 433 562 -1,2 470 564 -2,1 | 427 838 -1,3 460 915 -2,1 |
-| Produits nets | 15 064 ++ | 14 869 -1,3 | 14 785 -0,6 | 14 973 1,3 |
-| › Produits Maladie Partie PUMa Partie Spécifique Produits Vieillesse Produits AT - MP | 7 265 -3,2 7 089 - 176 - 7 479 -2,9 320 16,5 | 7 245 -0,3 7 034 -0,8 211 20,0 7 306 -2,3 318 -0,7 | 7 263 0,3 7 067 0,5 197 -7,0 7 243 -0,9 279 -12,4 | 7 541 3,8 7 346 3,9 195 -0,8 7 195 -0,7 237 -15,0 |
-| Charges nettes | 15 289 ++ | 15 030 -1,7 | 14 842 -1,2 | 14 980 0,9 |
-| › Charges Maladie Partie PUMa Partie Spécifique Charges Vieillesse Charges AT - MP | 7 252 -3,2 7 088 - 164 - 7 743 -6,2 294 9,9 | 7 239 -0,2 7 034 -0,8 205 25,6 7 495 -3,2 296 0,7 | 7 256 0,2 7 067 0,5 189 -7,8 7 343 -2,0 242 -18,0 | 7 533 3,8 7 346 3,9 187 -1,2 7 236 -1,5 211 -13,1 |
-| › Résultat net | -225 | -160 | -57 | -7 |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2016 | 2016 % | 2017 | 2017 % | 2018 (p) | 2018 (p) % | 2019 (p) | 2019 (p) % |
+| Bénéficiaires maladie / AT-MP | 1 407 524 | -3,4 | 1 361 109 | -3,3 | 1 317 073 | -3,2 | 1 275 419 | -3,2 |
+| › Assurés cotisants - maladie et AT | 1 139 846 | -2,7 | 1 109 945 | -2,6 | 1 080 793 | -2,6 | 1 053 073 | -2,6 |
+| › Ayants droit - maladie et AT | 267 678 | -6,4 | 251 164 | -6,2 | 236 280 | -5,9 | 222 346 | -5,9 |
+| Bénéficiaires vieillesse | 1 472 688 | -2,9 | 1 426 007 | -3,2 | 1 384 745 | -2,9 | 1 343 531 | -3,0 |
+| › Vieillesse droit direct | 1 370 161 | -3,1 | 1 324 514 | -3,3 | 1 284 805 | -3,0 | 1 245 222 | -3,1 |
+| › Vieillesse droit dérivé | 102 527 | -0,4 | 101 493 | -1,0 | 99 940 | -1,5 | 98 309 | -1,6 |
+| › Cotisants maladie / AT- MP | 444 614 | -0,9 | 438 897 | -1,3 | 433 562 | -1,2 | 427 838 | -1,3 |
+| › Cotisants vieillesse | 488 318 | -1,7 | 480 462 | -1,6 | 470 564 | -2,1 | 460 915 | -2,1 |
+| Produits nets | 15 064 | \++ | 14 869 | -1,3 | 14 785 | -0,6 | 14 973 | 1,3 |
+| › Produits Maladie | 7 265 | -3,2 | 7 245 | -0,3 | 7 263 | 0,3 | 7 541 | 3,8 |
+| › Partie PUMa | 7 089 | - | 7 034 | -0,8 | 7 067 | 0,5 | 7 346 | 3,9 |
+| › Partie Spécifique | 176 | - | 211 | 20,0 | 197 | -7,0 | 195 | -0,8 |
+| › Produits Vieillesse | 7 479 | -2,9 | 7 306 | -2,3 | 7 243 | -0,9 | 7 195 | -0,7 |
+| › Produits AT - MP | 320 | 16,5 | 318 | -0,7 | 279 | -12,4 | 237 | -15,0 |
+| Charges nettes | 15 289 | \++ | 15 030 | -1,7 | 14 842 | -1,2 | 14 980 | 0,9 |
+| › Charges Maladie | 7 252 | -3,2 | 7 239 | -0,2 | 7 256 | 0,2 | 7 533 | 3,8 |
+| › Partie PUMa | 7 088 | - | 7 034 | -0,8 | 7 067 | 0,5 | 7 346 | 3,9 |
+| › Partie Spécifique | 164 | - | 205 | 25,6 | 189 | -7,8 | 187 | -1,2 |
+| › Charges Vieillesse | 7 743 | -6,2 | 7 495 | -3,2 | 7 343 | -2,0 | 7 236 | -1,5 |
+| › Charges AT - MP | 294 | 9,9 | 296 | 0,7 | 242 | -18,0 | 211 | -13,1 |
+| › Résultat net | -225 |  | -160 |  | -57 |  | -7 |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A - MSA
@@ -12383,27 +12399,41 @@ Globalement, l’excédent comptable des régimes invalidité-décès est stable
 <!-- tableau id=p291-t077 pages=291 -->
 En millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2016 | 2017 % | 2018 (p) % | 2019 (p) % |
-| CHARGES NETTES | 320 | 357 11,4 | 346 -3,0 | 352 1,6 |
-| CHARGES DE GESTION NETTES | 267 | 283 6,1 | 295 4,2 | 301 2,0 |
-| › Prestations légales « invalidité » | 244 | 261 7,2 | 266 1,9 | 271 1,8 |
-| › Droits propres Droits des survivants Allocation temporaire invalidité | 105 77 61 | 122 16,0 74 -3,8 65 6,1 | 127 3,7 72 -2,4 67 3,7 | 131 3,4 70 -2,7 70 3,7 |
-| › Prestations légales « décès » | 22 | 27 23,7 | 28 3,6 | 29 3,6 |
-| › Prestations extralégales Pertes sur créances irrécouvrables sur prestations Dotations nettes pour prestations sociales | 1 0 1 | 1 16,0 0 ---6 -- | 1 0,0 0 --0 -- | 1 0,0 0 - 0 - |
-| CHARGES DE GESTION COURANTE AUTRES CHARGES | 23 31 | 28 20,9 46 ++ | 28 -0,6 24 -48,7 | 28 -0,6 24 0,0 |
-| › Charges techniques Charges financières Charges exceptionnelles | 23 2 5 | 24 0,2 4 ++ 18 ++ | 24 0,0 0 --0 -- | 24 0,0 0 - 0 - |
-| › PRODUITS NETS | 354 | 423 19,5 | 362 -14,5 | 369 1,9 |
-| › COTISATIONS | 327 | 333 1,9 | 340 2,0 | 347 2,0 |
-| Cotisations sociales nettes Cotisations sociales non-salariés Majorations et pénalités | 329 328 0 | 334 1,4 332 1,2 2 ++ | 337 1,1 338 1,8 2 0,0 | 340 0,9 341 0,9 2 0,0 |
-| › Charges nettes liées au recouvrement des cotisations Cotisations prises en charge par l’État Charges nettes liées au recouvrement des autres produits | 1 0,0 -1,84 | 0 --1,6 ---1,8 0,4 | -2 --3 ++ 0 -- | -2 -0,3 7 ++ 0 - |
-| › AUTRES PRODUITS | 27 | 89 ++ | 22 -- | 22 0,7 |
-| › Produits techniques nets Produits financiers Produits exceptionnels Produits de gestion courante | 0 14 7 6 | 4,4 ++ 48 ++ 30 ++ 7 26,6 | 5 15,1 17 --0 --0 -- | 5 0,0 17 0,9 0 - 0 - |
-| › RESULTAT NET | 34 | 66 | 16 | 17 |
-| › Solde financier et exceptionnel | 14 | 55 | 17 | 17 |
-| › RESULTAT NET HORS SOLDE FINANCIER | 20 | 11 | -1 | 0 |
-| DSS/SDEPF/6A |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2016 | 2017 | 2017 % | 2018 (p) | 2018 (p) % | 2019 (p) | 2019 (p) % |
+| CHARGES NETTES | 320 | 357 | 11,4 | 346 | -3,0 | 352 | 1,6 |
+| CHARGES DE GESTION NETTES | 267 | 283 | 6,1 | 295 | 4,2 | 301 | 2,0 |
+| › Prestations légales « invalidité » | 244 | 261 | 7,2 | 266 | 1,9 | 271 | 1,8 |
+| › Droits propres | 105 | 122 | 16,0 | 127 | 3,7 | 131 | 3,4 |
+| › Droits des survivants | 77 | 74 | -3,8 | 72 | -2,4 | 70 | -2,7 |
+| › Allocation temporaire invalidité | 61 | 65 | 6,1 | 67 | 3,7 | 70 | 3,7 |
+| › Prestations légales « décès » | 22 | 27 | 23,7 | 28 | 3,6 | 29 | 3,6 |
+| › Prestations extralégales | 1 | 1 | 16,0 | 1 | 0,0 | 1 | 0,0 |
+| › Pertes sur créances irrécouvrables sur prestations | 0 | 0 | -- | 0 | -- | 0 | - |
+| › Dotations nettes pour prestations sociales | 1 | -6 | -- | 0 | -- | 0 | - |
+| CHARGES DE GESTION COURANTE | 23 | 28 | 20,9 | 28 | -0,6 | 28 | -0,6 |
+| AUTRES CHARGES | 31 | 46 | \++ | 24 | -48,7 | 24 | 0,0 |
+| › Charges techniques | 23 | 24 | 0,2 | 24 | 0,0 | 24 | 0,0 |
+| › Charges financières | 2 | 4 | \++ | 0 | -- | 0 | - |
+| › Charges exceptionnelles | 5 | 18 | \++ | 0 | -- | 0 | - |
+| › PRODUITS NETS | 354 | 423 | 19,5 | 362 | -14,5 | 369 | 1,9 |
+| › COTISATIONS | 327 | 333 | 1,9 | 340 | 2,0 | 347 | 2,0 |
+| Cotisations sociales nettes | 329 | 334 | 1,4 | 337 | 1,1 | 340 | 0,9 |
+| Cotisations sociales non-salariés | 328 | 332 | 1,2 | 338 | 1,8 | 341 | 0,9 |
+| Majorations et pénalités | 0 | 2 | \++ | 2 | 0,0 | 2 | 0,0 |
+| › Charges nettes liées au recouvrement des cotisations | 1 | 0 | -- | -2 | -- | -2 | -0,3 |
+| › Cotisations prises en charge par l’État | 0,0 | 1,6 | -- | 3 | \++ | 7 | \++ |
+| › Charges nettes liées au recouvrement des autres produits | -1,84 | -1,8 | 0,4 | 0 | -- | 0 | - |
+| › AUTRES PRODUITS | 27 | 89 | \++ | 22 | -- | 22 | 0,7 |
+| › Produits techniques nets | 0 | 4,4 | \++ | 5 | 15,1 | 5 | 0,0 |
+| › Produits financiers | 14 | 48 | \++ | 17 | -- | 17 | 0,9 |
+| › Produits exceptionnels | 7 | 30 | \++ | 0 | -- | 0 | - |
+| › Produits de gestion courante | 6 | 7 | 26,6 | 0 | -- | 0 | - |
+| › RESULTAT NET | 34 | 66 |  | 16 |  | 17 |  |
+| › Solde financier et exceptionnel | 14 | 55 |  | 17 |  | 17 |  |
+| › RESULTAT NET HORS SOLDE FINANCIER | 20 | 11 |  | -1 |  | 0 |  |
+| DSS/SDEPF/6A |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ##### 8.5 • CNAVPL complémentaire vieillesse et invalidité - décès
