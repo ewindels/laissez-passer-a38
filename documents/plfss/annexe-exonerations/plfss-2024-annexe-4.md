@@ -1527,24 +1527,24 @@ Source : CCSS et remontées des régimes
 <!-- tableau id=p056-t188 pages=56 -->
 Tableau 21 ● Evolution 2022-2024 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
 
-| Champs Hors ROBSS En M€, en droits constatés | 2022 2023 (P) 2024 (P) | 2022 2023 (P) 2024 (P) | 2022 2023 (P) 2024 (P) |
+| Champs Hors ROBSS › En M€, en droits constatés | 2022 | 2023 (P) | 2024 (P) |
 | --- | --- | --- | --- |
 | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 11 529 | 12 974 | 13 706 |
 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 11 529 | 12 974 | 13 706 |
 | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 1 413 | 1 549 | 1 593 |
 | EXONERATIONS CIBLEES COMPENSEES | 1 413 | 1 549 | 1 592 |
 | MISSION TRAVAIL-EMPLOI | 843 | 918 | 939 |
-| › Apprentissage | 574 | 609 | 623 |
+| Apprentissage | 574 | 609 | 623 |
 | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 0 | - | - |
 | Dont exonérations salariales et patronales secteur public (loi 1992) | 4 | 5 | 5 |
-| › Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 270 | 310 | 315 |
+| Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 270 | 310 | 315 |
 | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | 171 | 185 | 193 |
-| › Exonération travailleurs occasionnels demandeurs d'emploi | 171 | 185 | 193 |
+| Exonération travailleurs occasionnels demandeurs d'emploi | 171 | 185 | 193 |
 | MISSION OUTRE-MER | 387 | 431 | 445 |
-| › Entreprises implantées en outre mer | 384 | 431 | 445 |
-| › Travailleurs indépendants implantés en outre mer | 3 | - | - |
+| Entreprises implantées en outre mer | 384 | 431 | 445 |
+| Travailleurs indépendants implantés en outre mer | 3 | - | - |
 | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | 12 | 15 | 16 |
-| › Exonération de cotisations pour les entreprises maritimes | 12 | 15 | 16 |
+| Exonération de cotisations pour les entreprises maritimes | 12 | 15 | 16 |
 <!-- /tableau -->
 
 CHAMPS HORS-ROBSS, DISPOSITIFS EN MILLIONS D'EUROS ET EN DROITS CONSTATES

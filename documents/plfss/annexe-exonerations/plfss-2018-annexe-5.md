@@ -289,54 +289,88 @@ Les tableaux ci-après retracent l’évolution attendue entre 2016 et 2018 pour
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: PLFSS 2018 - Annexe 5 • 11 -->
 
-###### (1) Coût total des exonérations compensées
+######
 
 <!-- tableau id=p011-t109 pages=11 -->
-2016 2017 Evolution 2018 Evolution
+(1) Coût total des exonérations compensées
 
-|  |  |  |  |  |  |  |
+| Code |  | 2016 | 2017 | 2017 › Evolution | 2018 | 2018 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Code | ALLEGEMENTS GENERAUX | 28 974 | 30 725 | 6% | 33 559 | 9% |
-| › 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 21 489 | 22 117 | 3% | 22 362 | 1% |
-| ›› 01101 | Baisse du taux de cotisations d'allocations familiales régime général | 6 502 | 7 560 | 16% | 7 793 | 3% |
-| ›› 01102 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants (yc mesure PLFSS 2018) | 983 | 898 | -9% | 2574 | 187% |
-| ›› 01103 | Baisse du taux de cotisations maladie des travailleurs indépendants ( yc mesure PLFSS 2018) |  | 150 |  | 831 | 454% |
-| › 01105 2700 02705 03310 11100 02725 11110 05100 06100 06105 04100 04100 10100 10105 07100 07105 07120 03315 03316 05105 05110 08100 03100 03105 03100 03115 03127 03270 03275 03270 03125 | MESURE DE POUVOIR D'ACHAT EN FAVEUR DES ACTIFS |  |  |  | 14 177 |  |
-| › | Prise en charge de la baisse de cotisation d'assurance-chômage (PLFSS 2018) Baisse des cotisations maladie régime général (PLFSS 2018) |  |  |  | 9422 4755 |  |
-| › | EXONERATIONS CIBLEES | 7 882 | 7 890 | 0% | 7 009 | -11% |
-| › | EXONERATIONS COMPENSEES | 4 076 | 6 477 59% |  | 6 073 -6% |  |
-| › | DEDUCTION SUR LES HEURES SUPPLEMENTAIRES | 497 | 508 2% |  | 512 1% |  |
-| › | Déductions sur les heures supplémentaires (entreprises de moins 27 salariés) | 497 | 508 2% |  | 512 1% |  |
-| › | MESURES CIBLEES SUR CERTAINS PUBLICS | 932 | 1 245 34% |  | 1 289 4% |  |
-| › | Contrat d'apprentissage Loi 1979* Loi 1987* Loi 1992* Contrat de professionnalisation et contrats de formation agricole Structures d'aide sociale (CHRS / Emmaüs) Auto-entrepreneur / Régime micro social simplifié Volontariat pour l’insertion | 911 421 375 56 10 11 0 0 | 956 5% 424 1% 388 4% 69 24% 12 14% 12 6% 0 5% 0 5% 266 |  | 989 4% 439 4% 400 3% 74 8% 12 6% 12 0% 0 0% 0 0% 275 4% |  |
-| › | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) |  |  |  | 275 |  |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 1 467 | 3 548 142% |  | 3 096 -13% |  |
-| › | Déduction forfaitaire service à la personne | 407 445 377 174 1 6 40 14 0 3 | 428 5% 490 10% 378 0% 183 5% 1 -39% 9 47% 40 0% 14 2% 0 22% 3 2% 82 119 857 905 38 |  | 430 1% 372 -1% 191 5% 1 10% 9 -6% 41 2% 14 0% 0 -19% 3 3% 85 4% 126 6% 851 -1% 933 3% 39 2% |  |
-| › | Baisse de la cotisation maladie des exploitants agricoles |  |  |  |  |  |
-| › | Exonération travailleurs occasionnels demandeurs d'emploi Jeunes entreprises innovantes Jeunes entreprises universitaires Exonération de cotisations AF pour les entreprises maritimes Exonération en faveur des marins salariés Porteurs de presse Correspondants locaux de presse Contribution diffuseurs d'œuvre d'art |  |  |  |  |  |
-| › | Associations intermédiaires Exonération Ateliers chantiers d'insertion - ACI - Aide à domicile employée par un particulier fragile Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile Arbitres sportifs |  |  |  | 85 126 851 933 39 |  |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 180 | 1 176 0% |  | 1 177 0% |  |
-| › | Création d'emplois en zones de revitalisation rurale (ZRR) Organismes d'intérêt général et associations en ZRR Création d'emplois en zones de redynamisation urbaine (ZRU) Création d'emplois en Zones Franches Urbaines (ZFU) Bassins d'emploi à redynamiser (BER) Contrat d'accès à l'emploi en outre mer Entreprises en outre mer Travailleurs indépendants implantés en outre mer Zones de restructuration de la défense (ZRD) | 12 99 0 55 18 19 855 119 3 | 9 -23% 87 -12% 0 36 -35% 18 0% 8 -56% 923 8% 91 -23% 2 -42% |  | 8 -11% 81 -7% 0 21 -41% 16 -14% 4 -51% 960 4% 85 -7% 2 -8% |  |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 21 489 | 22 117 | 3% | 22 362 | 1% |
+| 01101 | Baisse du taux de cotisations d'allocations familiales régime général | 6 502 | 7 560 | 16% | 7 793 | 3% |
+| 01102 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants (yc mesure PLFSS 2018) | 983 | 898 | -9% | 2574 | 187% |
+| 01103 | Baisse du taux de cotisations maladie des travailleurs indépendants ( yc mesure PLFSS 2018) |  | 150 |  | 831 | 454% |
+|  | MESURE DE POUVOIR D'ACHAT EN FAVEUR DES ACTIFS |  |  |  | 14 177 |  |
+|  | Prise en charge de la baisse de cotisation d'assurance-chômage (PLFSS 2018) |  |  |  | 9422 |  |
+|  | Baisse des cotisations maladie régime général (PLFSS 2018) |  |  |  | 4755 |  |
+|  | EXONERATIONS CIBLEES | 7 882 | 7 890 | 0% | 7 009 | -11% |
+|  | EXONERATIONS COMPENSEES | 4 076 | 6 477 | 59% | 6 073 | -6% |
+|  | DEDUCTION SUR LES HEURES SUPPLEMENTAIRES | 497 | 508 | 2% | 512 | 1% |
+| 01105 | Déductions sur les heures supplémentaires (entreprises de moins 27 salariés) | 497 | 508 | 2% | 512 | 1% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 932 | 1 245 | 34% | 1 289 | 4% |
+| 2700 | Contrat d'apprentissage | 911 | 956 | 5% | 989 | 4% |
+|  | Loi 1979\* | 421 | 424 | 1% | 439 | 4% |
+|  | Loi 1987\* | 375 | 388 | 4% | 400 | 3% |
+|  | Loi 1992\* | 56 | 69 | 24% | 74 | 8% |
+| 02705 | Contrat de professionnalisation et contrats de formation agricole | 10 | 12 | 14% | 12 | 6% |
+| 03310 | Structures d'aide sociale (CHRS / Emmaüs) | 11 | 12 | 6% | 12 | 0% |
+| 11100 | Auto-entrepreneur / Régime micro social simplifié | 0 | 0 | 5% | 0 | 0% |
+| 02725 | Volontariat pour l’insertion | 0 | 0 | 5% | 0 | 0% |
+| 11110 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) |  | 266 |  | 275 | 4% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 1 467 | 3 548 | 142% | 3 096 | -13% |
+| 05100 | Déduction forfaitaire service à la personne | 407 | 428 | 5% | 430 | 1% |
+| 06100 | Baisse de la cotisation maladie des exploitants agricoles | 445 | 490 | 10% |  |  |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 377 | 378 | 0% | 372 | -1% |
+| 04100 | Jeunes entreprises innovantes | 174 | 183 | 5% | 191 | 5% |
+| 04100 | Jeunes entreprises universitaires | 1 | 1 | -39% | 1 | 10% |
+| 10100 | Exonération de cotisations AF pour les entreprises maritimes | 6 | 9 | 47% | 9 | -6% |
+| 10105 | Exonération en faveur des marins salariés | 40 | 40 | 0% | 41 | 2% |
+| 07100 | Porteurs de presse | 14 | 14 | 2% | 14 | 0% |
+| 07105 | Correspondants locaux de presse | 0 | 0 | 22% | 0 | -19% |
+| 07120 | Contribution diffuseurs d'œuvre d'art | 3 | 3 | 2% | 3 | 3% |
+| 03315 | Associations intermédiaires |  | 82 |  | 85 | 4% |
+| 03316 | Exonération Ateliers chantiers d'insertion - ACI - |  | 119 |  | 126 | 6% |
+| 05105 | Aide à domicile employée par un particulier fragile |  | 857 |  | 851 | -1% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile |  | 905 |  | 933 | 3% |
+| 08100 | Arbitres sportifs |  | 38 |  | 39 | 2% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 180 | 1 176 | 0% | 1 177 | 0% |
+| 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) | 12 | 9 | -23% | 8 | -11% |
+| 03105 | Organismes d'intérêt général et associations en ZRR | 99 | 87 | -12% | 81 | -7% |
+| 03100 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 0 | 0 |  | 0 |  |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 55 | 36 | -35% | 21 | -41% |
+| 03127 | Bassins d'emploi à redynamiser (BER) | 18 | 18 | 0% | 16 | -14% |
+| 03270 | Contrat d'accès à l'emploi en outre mer | 19 | 8 | -56% | 4 | -51% |
+| 03275 | Entreprises en outre mer | 855 | 923 | 8% | 960 | 4% |
+| 03270 | Travailleurs indépendants implantés en outre mer | 119 | 91 | -23% | 85 | -7% |
+| 03125 | Zones de restructuration de la défense (ZRD) | 3 | 2 | -42% | 2 | -8% |
 <!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: 12 • PLFSS 2018 - Annexe 5 -->
 
-###### (2) Coût total des exonérations non compensées
+######
 
 <!-- tableau id=p012-t098 pages=12 -->
-2016 2017 Evolution 2018 Evolution
+(2) Coût total des exonérations non compensées
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 02700 02710 03305 15110 11110 | EXONERATIONS NON COMPENSEES | 3 806 | 1 413 -63% | 936 -34% |
-|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 3 770 | 1 378 -63% | 902 -35% |
-|  | Contrat d'apprentissage - Part vieillesse non compensée Stagiaires en milieu professionnel Contrats d'accompagnement dans l'emploi (CAE)/Contrat unique (dont emplois d'avenir) Contrat de sécurisation professionnelle | 111 104 1 200 84 260 82 124 864 903 38 | 115 3% 108 4% 1 090 -9% 66 -22% | 118 3% 110 2% 620 -43% 54 -18% |
-|  | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) |  |  |  |
-| 03315 03316 05105 05110 08100 | Associations intermédiaires Exonération Ateliers chantiers d'insertion - ACI - Aide à domicile employée par un particulier fragile Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile Arbitres sportifs |  |  |  |
-| › 06110 | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 36 | 35 -4% | 34 -3% |
-| › | Exonération en faveur de jeunes chefs d'exploitations agricoles | 36 | 35 -4% | 34 -3% |
+| Code |  | 2016 | 2017 | 2017 › Evolution | 2018 | 2018 › Evolution |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | EXONERATIONS NON COMPENSEES | 3 806 | 1 413 | -63% | 936 | -34% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 3 770 | 1 378 | -63% | 902 | -35% |
+| 02700 | Contrat d'apprentissage - Part vieillesse non compensée | 111 | 115 | 3% | 118 | 3% |
+| 02710 | Stagiaires en milieu professionnel | 104 | 108 | 4% | 110 | 2% |
+| 03305 | Contrats d'accompagnement dans l'emploi (CAE)/Contrat unique (dont emplois d'avenir) | 1 200 | 1 090 | -9% | 620 | -43% |
+| 15110 | Contrat de sécurisation professionnelle | 84 | 66 | -22% | 54 | -18% |
+| 11110 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 260 |  |  |  |  |
+| 03315 | Associations intermédiaires | 82 |  |  |  |  |
+| 03316 | Exonération Ateliers chantiers d'insertion - ACI - | 124 |  |  |  |  |
+| 05105 | Aide à domicile employée par un particulier fragile | 864 |  |  |  |  |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile | 903 |  |  |  |  |
+| 08100 | Arbitres sportifs | 38 |  |  |  |  |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 36 | 35 | -4% | 34 | -3% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 36 | 35 | -4% | 34 | -3% |
 <!-- /tableau -->
 
 ###### (3) Coût total des exemptions d’assiette

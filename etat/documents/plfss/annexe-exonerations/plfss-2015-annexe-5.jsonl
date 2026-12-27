@@ -1,5 +1,6 @@
 {"controle": "cascade-de-niveaux", "tableau": "p038-t072"}
 {"controle": "cascade-de-niveaux", "tableau": "p046-t054"}
+{"controle": "cellules-indiscernables", "tableau": "p009-t206"}
 {"controle": "chevron-seul", "tableau": "p015-t094"}
 {"controle": "chevron-seul", "tableau": "p038-t072"}
 {"controle": "chevron-seul", "tableau": "p039-t147"}
@@ -60,6 +61,8 @@
 {"controle": "chevron-seul", "tableau": "p291-t160"}
 {"controle": "chevron-seul", "tableau": "p306-t087"}
 {"controle": "chevron-seul", "tableau": "p309-t087"}
+{"controle": "contradiction", "tableaux": ["plfss-2014-annexe-5#p273-t226", "plfss-2015-annexe-5#p009-t206"]}
+{"controle": "contradiction", "tableaux": ["plfss-2014-annexe-5#p274-t106", "plfss-2015-annexe-5#p009-t206"]}
 {"controle": "en-tete-repete", "tableau": "p038-t072"}
 {"controle": "en-tete-repete", "tableau": "p051-t212"}
 {"controle": "en-tete-repete", "tableau": "p085-t153"}
@@ -77,6 +80,9 @@
 {"controle": "en-tete-repete", "tableau": "p307-t087"}
 {"controle": "en-tete-repete", "tableau": "p308-t087"}
 {"controle": "en-tete-repete", "tableau": "p309-t087"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t206", "tag": "composante:mesures-ciblees-sur-certains-publics"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t206", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t206", "tag": "composante:mesures-ciblees-sur-certains-secteurs-geographiques"}
 {"controle": "nombres-isoles", "page": 18}
 {"controle": "nombres-isoles", "page": 22}
 {"controle": "nombres-isoles", "page": 23}

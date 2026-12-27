@@ -1,0 +1,248 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p031-t112	*	*			administration:robss grandeur:cout unite:euro
+p031-t112	*	2			etape:execution exercice:2010
+p031-t112	*	3			edition:2012 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
+p031-t112	*	5			edition:2012 exercice:2012 publication:plfss scenario:tendanciel statut:prevision
+p031-t112	0	*			categorie-exoneration:exonerations-et-exemptions-d-assiette
+p031-t112	6	*			dispositif:reduction-generale
+p031-t112	7	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p031-t112	8	*			categorie-exoneration:allegements-generaux
+p031-t112	0	2	40976000000	1000000	
+p031-t112	0	3	40612000000	1000000	
+p031-t112	0	5	39642000000	1000000	
+p031-t112	6	2	21920000000	1000000	
+p031-t112	6	3	21356000000	1000000	
+p031-t112	6	5	20078000000	1000000	
+p031-t112	7	2	30000000	1000000	
+p031-t112	7	3	26000000	1000000	
+p031-t112	7	5	26000000	1000000	
+p031-t112	8	2	21950000000	1000000	
+p031-t112	8	3	21381000000	1000000	
+p031-t112	8	5	20104000000	1000000	
+p031-t290	*	*			administration:robss grandeur:cout unite:euro
+p031-t290	*	2			etape:execution exercice:2010
+p031-t290	*	3			edition:2012 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
+p031-t290	*	5			edition:2012 exercice:2012 publication:plfss scenario:tendanciel statut:prevision
+p031-t290	1	*			dispositif:exoneration-heures-supplementaires-tepa
+p031-t290	3	*			dispositif:apprentissage
+p031-t290	4	*			dispositif:contrat-de-professionnalisation
+p031-t290	5	*			dispositif:pacte-fonction-publique
+p031-t290	6	*			dispositif:structures-d-aide-sociale-et-entreprises-d-insertion
+p031-t290	7	*			dispositif:bouclier-social
+p031-t290	8	*			dispositif:auto-entrepreneur
+p031-t290	9	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p031-t290	10	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p031-t290	11	*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p031-t290	12	*			dispositif:indemnites-de-rupture-accord-gpec
+p031-t290	13	*			dispositif:volontariat-pour-l-insertion
+p031-t290	14	*			dispositif:volontariat-associatif
+p031-t290	15	*			dispositif:service-civique
+p031-t290	16	*			dispositif:contrat-initiative-emploi
+p031-t290	18	*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
+p031-t290	19	*			dispositif:abattement-particuliers-employeurs-assiette-reelle
+p031-t290	20	*			dispositif:contrat-vendanges
+p031-t290	21	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p031-t290	22	*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
+p031-t290	23	*			dispositif:travailleurs-occasionnels-extension-119-jours
+p031-t290	24	*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
+p031-t290	25	*			dispositif:transformation-cdd-en-cdi-agricole
+p031-t290	26	*			dispositif:jeunes-travailleurs-occasionnels
+p031-t290	27	*			dispositif:hotels-cafes-restaurants-repas
+p031-t290	28	*			dispositif:jeunes-entreprises-innovantes
+p031-t290	29	*			dispositif:jeunes-entreprises-universitaires
+p031-t290	30	*			dispositif:marins-salaries
+p031-t290	31	*			dispositif:entreprises-maritimes
+p031-t290	32	*			dispositif:porteurs-de-presse
+p031-t290	33	*			dispositif:correspondants-locaux-de-presse
+p031-t290	34	*			dispositif:image-collective-du-sportif
+p031-t290	36	*			dispositif:zfrr-zrr-employeurs
+p031-t290	37	*			dispositif:zones-de-redynamisation-urbaine
+p031-t290	38	*			dispositif:zfrr-zrr-organismes-d-interet-general
+p031-t290	39	*			dispositif:zones-franches-urbaines
+p031-t290	40	*			dispositif:bassins-d-emploi-a-redynamiser
+p031-t290	41	*			dispositif:caedom
+p031-t290	42	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
+p031-t290	43	*			dispositif:zones-de-restructuration-de-la-defense
+p031-t290	45	*			categorie-exoneration:exonerations-ciblees-compensees
+p031-t290	1	2	3189000000	1000000	
+p031-t290	1	3	3361000000	1000000	
+p031-t290	1	5	3462000000	1000000	
+p031-t290	3	2	969000000	1000000	
+p031-t290	3	3	1038000000	1000000	
+p031-t290	3	5	984000000	1000000	
+p031-t290	4	2	50000000	1000000	
+p031-t290	4	3	18000000	1000000	
+p031-t290	4	5	17000000	1000000	
+p031-t290	5	2	2000000	1000000	
+p031-t290	5	3	1000000	1000000	
+p031-t290	5	5	0	1000000	
+p031-t290	6	2	10000000	1000000	
+p031-t290	6	3	12000000	1000000	
+p031-t290	6	5	10000000	1000000	
+p031-t290	7	2	300000	1000000	
+p031-t290	7	3	0	1000000	
+p031-t290	8	2	54000000	1000000	
+p031-t290	8	3	109000000	1000000	
+p031-t290	8	5	157000000	1000000	
+p031-t290	9	3	5000000	1000000	
+p031-t290	9	5	0	1000000	
+p031-t290	10	2	4000000	1000000	
+p031-t290	10	3	2000000	1000000	
+p031-t290	10	5	9000000	1000000	
+p031-t290	11	2	1000000	1000000	
+p031-t290	11	3	300000	1000000	
+p031-t290	11	5	0	1000000	
+p031-t290	12	2	10000000	1000000	
+p031-t290	12	3	0	1000000	
+p031-t290	12	5	0	1000000	
+p031-t290	13	2	200000	1000000	
+p031-t290	13	3	1000000	1000000	
+p031-t290	13	5	0	1000000	
+p031-t290	14	2	3000000	1000000	
+p031-t290	14	3	2000000	1000000	
+p031-t290	14	5	0	1000000	
+p031-t290	15	2	1000000	1000000	
+p031-t290	15	3	2000000	1000000	
+p031-t290	15	5	32000000	1000000	
+p031-t290	16	2	15000000	1000000	
+p031-t290	16	3	3000000	1000000	
+p031-t290	16	5	0	1000000	
+p031-t290	18	2	263000000	1000000	
+p031-t290	18	3	36000000	1000000	
+p031-t290	18	5	0	1000000	
+p031-t290	19	2	310000000	1000000	
+p031-t290	19	3	62000000	1000000	
+p031-t290	19	5	0	1000000	
+p031-t290	20	2	20000000	1000000	
+p031-t290	20	3	16000000	1000000	
+p031-t290	20	5	16000000	1000000	
+p031-t290	21	2	390000000	1000000	
+p031-t290	21	3	408000000	1000000	
+p031-t290	21	5	416000000	1000000	
+p031-t290	22	2	3000000	1000000	
+p031-t290	22	3	0	1000000	
+p031-t290	23	2	6000000	1000000	
+p031-t290	23	3	0	1000000	
+p031-t290	24	2	300000	1000000	
+p031-t290	24	3	-10000	1000000	
+p031-t290	24	5	0	1000000	
+p031-t290	25	2	2000000	1000000	
+p031-t290	25	3	0	1000000	
+p031-t290	25	5	0	1000000	
+p031-t290	26	2	3000000	1000000	
+p031-t290	26	3	1000000	1000000	
+p031-t290	26	5	0	1000000	
+p031-t290	27	2	167000000	1000000	
+p031-t290	27	3	24000000	1000000	
+p031-t290	27	5	0	1000000	
+p031-t290	28	2	143000000	1000000	
+p031-t290	28	3	114000000	1000000	
+p031-t290	28	5	80000000	1000000	
+p031-t290	29	2	0	1000000	
+p031-t290	29	3	100000	1000000	
+p031-t290	29	5	0	1000000	
+p031-t290	30	2	44000000	1000000	
+p031-t290	30	3	45000000	1000000	
+p031-t290	30	5	46000000	1000000	
+p031-t290	31	2	9000000	1000000	
+p031-t290	31	3	8000000	1000000	
+p031-t290	31	5	9000000	1000000	
+p031-t290	32	2	18000000	1000000	
+p031-t290	32	3	15000000	1000000	
+p031-t290	32	5	16000000	1000000	
+p031-t290	33	2	50000	1000000	
+p031-t290	33	3	50000	1000000	
+p031-t290	33	5	90000	1000000	
+p031-t290	34	2	21000000	1000000	
+p031-t290	34	3	4000000	1000000	
+p031-t290	34	5	0	1000000	
+p031-t290	36	2	18000000	1000000	
+p031-t290	36	3	18000000	1000000	
+p031-t290	36	5	18000000	1000000	
+p031-t290	37	2	3000000	1000000	
+p031-t290	37	3	3000000	1000000	
+p031-t290	37	5	3000000	1000000	
+p031-t290	38	2	179000000	1000000	
+p031-t290	38	3	172000000	1000000	
+p031-t290	38	5	151000000	1000000	
+p031-t290	39	2	178000000	1000000	
+p031-t290	39	3	149000000	1000000	
+p031-t290	39	5	107000000	1000000	
+p031-t290	40	2	9000000	1000000	
+p031-t290	40	3	15000000	1000000	
+p031-t290	40	5	6000000	1000000	
+p031-t290	41	2	14000000	1000000	
+p031-t290	41	3	13000000	1000000	
+p031-t290	41	5	13000000	1000000	
+p031-t290	42	2	1039000000	1000000	
+p031-t290	42	3	1049000000	1000000	
+p031-t290	42	5	1104000000	1000000	
+p031-t290	43	2	0	1000000	
+p031-t290	43	3	6000000	1000000	
+p031-t290	43	5	44000000	1000000	
+p031-t290	45	2	7147000000	1000000	
+p031-t290	45	3	6711000000	1000000	
+p031-t290	45	5	6701000000	1000000	
+p032-t094	*	*			administration:robss grandeur:cout unite:euro
+p032-t094	*	2			etape:execution exercice:2010
+p032-t094	*	3			edition:2012 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
+p032-t094	*	5			edition:2012 exercice:2012 publication:plfss scenario:tendanciel statut:prevision
+p032-t094	1	*			dispositif:stagiaires-en-milieu-professionnel
+p032-t094	2	*			dispositif:cui-cae-secteur-public
+p032-t094	3	*			dispositif:contrat-d-avenir
+p032-t094	4	*			dispositif:associations-intermediaires
+p032-t094	5	*			dispositif:aide-a-domicile-particulier
+p032-t094	6	*			dispositif:aide-a-domicile-association-ou-entreprise
+p032-t094	7	*			dispositif:jeunes-chefs-d-exploitation-agricole
+p032-t094	8	*			dispositif:contrat-d-insertion-par-l-activite-dom
+p032-t094	9	*			dispositif:arbitres-sportifs
+p032-t094	10	*			dispositif:accre-y-compris-part-non-compensee-du-cumul-auto-entrepreneur
+p032-t094	11	*			dispositif:contrat-emploi-consolide
+p032-t094	12	*			dispositif:convention-de-reclassement-personnalise
+p032-t094	13	*			dispositif:contrat-de-transition-professionnelle
+p032-t094	14	*			dispositif:contrat-de-securisation-professionnelle
+p032-t094	15	*			categorie-exoneration:exonerations-non-compensees
+p032-t094	1	2	94000000	1000000	
+p032-t094	1	3	96000000	1000000	
+p032-t094	1	5	99000000	1000000	
+p032-t094	2	2	896000000	1000000	
+p032-t094	2	3	836000000	1000000	
+p032-t094	2	5	896000000	1000000	
+p032-t094	3	2	28000000	1000000	
+p032-t094	3	3	3000000	1000000	
+p032-t094	3	5	3000000	1000000	
+p032-t094	4	2	79000000	1000000	
+p032-t094	4	3	81000000	1000000	
+p032-t094	4	5	82000000	1000000	
+p032-t094	5	2	856000000	1000000	
+p032-t094	5	3	877000000	1000000	
+p032-t094	5	5	913000000	1000000	
+p032-t094	6	2	718000000	1000000	
+p032-t094	6	3	739000000	1000000	
+p032-t094	6	5	780000000	1000000	
+p032-t094	7	2	45000000	1000000	
+p032-t094	7	3	40000000	1000000	
+p032-t094	7	5	38000000	1000000	
+p032-t094	8	2	3000000	1000000	
+p032-t094	8	3	3000000	1000000	
+p032-t094	8	5	2000000	1000000	
+p032-t094	9	2	33000000	1000000	
+p032-t094	9	3	34000000	1000000	
+p032-t094	9	5	34000000	1000000	
+p032-t094	10	2	219000000	1000000	
+p032-t094	10	3	245000000	1000000	
+p032-t094	10	5	255000000	1000000	
+p032-t094	11	2	400000	1000000	
+p032-t094	11	3	140000	1000000	
+p032-t094	11	5	20000	1000000	
+p032-t094	12	2	78000000	1000000	
+p032-t094	12	3	62000000	1000000	
+p032-t094	12	5	21000000	1000000	
+p032-t094	13	2	14000000	1000000	
+p032-t094	13	3	15000000	1000000	
+p032-t094	13	5	5000000	1000000	
+p032-t094	14	3	2000000	1000000	
+p032-t094	14	5	43000000	1000000	
+p032-t094	15	2	3061000000	1000000	
+p032-t094	15	3	3032000000	1000000	
+p032-t094	15	5	3171000000	1000000	

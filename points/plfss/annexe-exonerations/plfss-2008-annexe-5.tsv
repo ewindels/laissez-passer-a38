@@ -1,0 +1,256 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p179-t196	*	*			administration:robss grandeur:cout unite:euro
+p179-t196	*	2			etape:execution exercice:2006
+p179-t196	*	3			edition:2008 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
+p179-t196	*	5			edition:2008 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
+p179-t196	2	*			dispositif:reduction-generale
+p179-t196	3	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p179-t196	4	*			dispositif:aide-rtt-aubry-i
+p179-t196	5	*			dispositif:reduction-temps-de-travail-robien
+p179-t196	7	*			categorie-exoneration:exonerations-a-vocation-generale
+p179-t196	9	*			dispositif:apprentissage
+p179-t196	10	*			dispositif:contrat-de-professionnalisation
+p179-t196	11	*			dispositif:pacte-fonction-publique
+p179-t196	12	*			dispositif:structures-de-reinsertion
+p179-t196	13	*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
+p179-t196	14	*			dispositif:abattement-particuliers-employeurs-assiette-reelle
+p179-t196	16	*			dispositif:contrat-vendanges
+p179-t196	17	*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
+p179-t196	18	*			dispositif:travailleurs-occasionnels-taux-reduits
+p179-t196	19	*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
+p179-t196	20	*			dispositif:transformation-cdd-en-cdi-agricole
+p179-t196	21	*			dispositif:jeunes-travailleurs-occasionnels
+p179-t196	23	*			dispositif:image-collective-du-sportif
+p179-t196	24	*			dispositif:marins-salaries
+p179-t196	25	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p179-t196	26	*			dispositif:correspondants-locaux-de-presse
+p179-t196	27	*			dispositif:volontariat-pour-l-insertion
+p179-t196	28	*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p179-t196	29	*			dispositif:entreprises-d-insertion
+p179-t196	30	*			dispositif:contrat-de-qualification
+p179-t196	32	*			dispositif:contrat-initiative-emploi
+p179-t196	34	*			dispositif:zfrr-zrr-employeurs
+p179-t196	35	*			dispositif:zfrr-zrr-organismes-d-interet-general
+p179-t196	36	*			dispositif:zones-de-redynamisation-urbaine
+p179-t196	37	*			dispositif:zones-franches-urbaines
+p179-t196	38	*			dispositif:caedom
+p179-t196	39	*			dispositif:lodeom
+p179-t196	40	*			dispositif:hotels-cafes-restaurants-repas
+p179-t196	41	*			dispositif:jeunes-entreprises-innovantes
+p179-t196	42	*			dispositif:contrat-de-retour-a-l-emploi-dom
+p179-t196	43	*			dispositif:zone-franche-de-corse
+p179-t196	45	*			categorie-exoneration:exonerations-ciblees-compensees
+p179-t196	46	*			categorie-exoneration:mesures-compensees
+p179-t196	2	2	19422000000	1000000	
+p179-t196	2	3	21500000000	1000000	
+p179-t196	2	5	22693000000	1000000	
+p179-t196	3	2	26000000	1000000	
+p179-t196	3	3	26500000	1000000	
+p179-t196	3	5	28000000	1000000	
+p179-t196	4	2	35000000	1000000	
+p179-t196	4	3	6000000	1000000	
+p179-t196	5	2	8000000	1000000	
+p179-t196	5	3	100000	1000000	
+p179-t196	6	2	-1600000	1000000	composante:autres-dispositifs-en-voie-d-extinction
+p179-t196	7	2	19490000000	1000000	
+p179-t196	7	3	21532000000	1000000	
+p179-t196	7	5	22721000000	1000000	
+p179-t196	9	2	806000000	1000000	
+p179-t196	9	3	892000000	1000000	
+p179-t196	9	5	720000000	1000000	
+p179-t196	10	2	346000000	1000000	
+p179-t196	10	3	497000000	1000000	
+p179-t196	10	5	278000000	1000000	
+p179-t196	11	2	290000	1000000	
+p179-t196	11	3	2100000	1000000	
+p179-t196	11	5	1500000	1000000	
+p179-t196	12	2	12000000	1000000	
+p179-t196	12	3	11000000	1000000	
+p179-t196	12	5	20000000	1000000	
+p179-t196	13	2	37000000	1000000	
+p179-t196	13	3	158000000	1000000	
+p179-t196	13	5	100000000	1000000	
+p179-t196	14	2	149000000	1000000	
+p179-t196	14	3	225000000	1000000	
+p179-t196	14	5	190000000	1000000	
+p179-t196	16	2	13000000	1000000	
+p179-t196	16	3	14000000	1000000	
+p179-t196	16	5	15000000	1000000	
+p179-t196	17	3	300000	1000000	
+p179-t196	17	5	1000000	1000000	
+p179-t196	18	3	3000000	1000000	
+p179-t196	18	5	1100000	1000000	
+p179-t196	19	3	1600000	1000000	
+p179-t196	19	5	4000000	1000000	
+p179-t196	20	3	4000000	1000000	
+p179-t196	20	5	4000000	1000000	
+p179-t196	21	3	5000000	1000000	
+p179-t196	21	5	6000000	1000000	
+p179-t196	23	2	33000000	1000000	
+p179-t196	23	3	25000000	1000000	
+p179-t196	23	5	32000000	1000000	
+p179-t196	24	2	40000000	1000000	
+p179-t196	24	3	40000000	1000000	
+p179-t196	24	5	41000000	1000000	
+p179-t196	25	2	12000000	1000000	
+p179-t196	25	3	13000000	1000000	
+p179-t196	25	5	11000000	1000000	
+p179-t196	26	2	20000	1000000	
+p179-t196	26	3	20000	1000000	
+p179-t196	26	5	90000	1000000	
+p179-t196	27	2	40000	1000000	
+p179-t196	27	3	210000	1000000	
+p179-t196	28	2	8000000	1000000	
+p179-t196	28	3	6000000	1000000	
+p179-t196	28	5	4000000	1000000	
+p179-t196	29	2	5000000	1000000	
+p179-t196	29	3	3000000	1000000	
+p179-t196	29	5	1800000	1000000	
+p179-t196	30	2	109000000	1000000	
+p179-t196	30	3	1400000	1000000	
+p179-t196	31	2	1800000	1000000	dispositif:contrat-d-insertion-rma
+p179-t196	32	2	66000000	1000000	
+p179-t196	32	3	49000000	1000000	
+p179-t196	32	5	31000000	1000000	
+p179-t196	34	2	85000000	1000000	
+p179-t196	34	3	87000000	1000000	
+p179-t196	34	5	39000000	1000000	
+p179-t196	35	2	87000000	1000000	
+p179-t196	35	3	230000000	1000000	
+p179-t196	36	2	12000000	1000000	
+p179-t196	36	3	13000000	1000000	
+p179-t196	36	5	5000000	1000000	
+p179-t196	37	2	288000000	1000000	
+p179-t196	37	3	338000000	1000000	
+p179-t196	37	5	336000000	1000000	
+p179-t196	38	2	21000000	1000000	
+p179-t196	38	3	24000000	1000000	
+p179-t196	38	5	24000000	1000000	
+p179-t196	39	2	1043000000	1000000	
+p179-t196	39	3	1127000000	1000000	
+p179-t196	39	5	843000000	1000000	
+p179-t196	40	2	147000000	1000000	
+p179-t196	40	3	152000000	1000000	
+p179-t196	40	5	160000000	1000000	
+p179-t196	41	2	92000000	1000000	
+p179-t196	41	3	106000000	1000000	
+p179-t196	41	5	120000000	1000000	
+p179-t196	42	2	200000	1000000	
+p179-t196	42	3	40000	1000000	
+p179-t196	43	2	1600000	1000000	
+p179-t196	43	3	800000	1000000	
+p179-t196	43	5	700000	1000000	
+p179-t196	45	2	3415000000	1000000	
+p179-t196	45	3	4028000000	1000000	
+p179-t196	45	5	2989000000	1000000	
+p179-t196	46	2	22905000000	1000000	
+p179-t196	46	3	25560000000	1000000	
+p179-t196	46	5	25710000000	1000000	
+p180-t133	*	*			administration:robss grandeur:cout unite:euro
+p180-t133	*	2			etape:execution exercice:2006
+p180-t133	*	3			edition:2008 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
+p180-t133	*	5			edition:2008 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
+p180-t133	2	*			dispositif:exoneration-heures-supplementaires-tepa
+p180-t133	3	*			composante:mesures-nouvelles-a-vocation-generale
+p180-t133	5	*			dispositif:bassins-d-emploi-a-redynamiser
+p180-t133	6	*			dispositif:entreprises-maritimes
+p180-t133	7	*			dispositif:auto-entrepreneur
+p180-t133	8	*			dispositif:volontariat-associatif
+p180-t133	9	*			dispositif:indemnites-de-rupture-accord-gpec
+p180-t133	10	*			dispositif:cheque-transport
+p180-t133	11	*			composante:mesures-nouvelles-ciblees
+p180-t133	12	*			categorie-exoneration:mesures-nouvelles
+p180-t133	13	*			categorie-exoneration:mesures-compensees-y-compris-mesures-nouvelles
+p180-t133	16	*			dispositif:cui-cae-secteur-public
+p180-t133	17	*			dispositif:contrat-d-avenir
+p180-t133	18	*			dispositif:convention-de-reclassement-personnalise
+p180-t133	19	*			dispositif:contrat-de-transition-professionnelle
+p180-t133	20	*			dispositif:associations-intermediaires
+p180-t133	21	*			dispositif:aide-a-domicile-particulier
+p180-t133	22	*			dispositif:aide-a-domicile-association-ou-entreprise
+p180-t133	23	*			dispositif:contrat-d-insertion-par-l-activite-dom
+p180-t133	24	*			dispositif:arbitres-sportifs
+p180-t133	25	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p180-t133	26	*			dispositif:bonus-exceptionnel-1000-euros
+p180-t133	27	*			dispositif:cesu-prefinance
+p180-t133	29	*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
+p180-t133	31	*			dispositif:contrat-emploi-solidarite
+p180-t133	32	*			dispositif:contrat-emploi-consolide
+p180-t133	35	*			categorie-exoneration:exonerations-non-compensees
+p180-t133	36	*			categorie-exoneration:exonerations
+p180-t133	2	3	273000000	1000000	
+p180-t133	2	5	4125000000	1000000	
+p180-t133	3	3	273000000	1000000	
+p180-t133	3	5	4125000000	1000000	
+p180-t133	5	3	130000	1000000	
+p180-t133	5	5	500000	1000000	
+p180-t133	6	3	6000000	1000000	
+p180-t133	6	5	8000000	1000000	
+p180-t133	7	3	1400000	1000000	
+p180-t133	7	5	25000000	1000000	
+p180-t133	8	3	1900000	1000000	
+p180-t133	8	5	4000000	1000000	
+p180-t133	9	3	20000000	1000000	
+p180-t133	9	5	2000000	1000000	
+p180-t133	10	3	8000000	1000000	
+p180-t133	10	5	16100000	1000000	
+p180-t133	11	3	38000000	1000000	
+p180-t133	11	5	56000000	1000000	
+p180-t133	12	3	310000000	1000000	
+p180-t133	12	5	4181000000	1000000	
+p180-t133	13	2	22905000000	1000000	
+p180-t133	13	3	25870000000	1000000	
+p180-t133	13	5	29891000000	1000000	
+p180-t133	15	5	0	1000000	dispositif:stagiaires-en-milieu-professionnel
+p180-t133	16	2	489000000	1000000	
+p180-t133	16	3	595000000	1000000	
+p180-t133	16	5	347000000	1000000	
+p180-t133	17	2	126000000	1000000	
+p180-t133	17	3	283000000	1000000	
+p180-t133	17	5	210000000	1000000	
+p180-t133	18	2	31000000	1000000	
+p180-t133	18	3	30000000	1000000	
+p180-t133	18	5	30000000	1000000	
+p180-t133	19	2	400000	1000000	
+p180-t133	19	3	2000000	1000000	
+p180-t133	19	5	1500000	1000000	
+p180-t133	20	2	75000000	1000000	
+p180-t133	20	3	79000000	1000000	
+p180-t133	20	5	81000000	1000000	
+p180-t133	21	2	889000000	1000000	
+p180-t133	21	3	954000000	1000000	
+p180-t133	21	5	925000000	1000000	
+p180-t133	22	2	513000000	1000000	
+p180-t133	22	3	572000000	1000000	
+p180-t133	22	5	583000000	1000000	
+p180-t133	23	2	6000000	1000000	
+p180-t133	23	3	2400000	1000000	
+p180-t133	23	5	1600000	1000000	
+p180-t133	24	3	23000000	1000000	
+p180-t133	24	5	35000000	1000000	
+p180-t133	25	2	150000000	1000000	
+p180-t133	25	3	150000000	1000000	
+p180-t133	25	5	155000000	1000000	
+p180-t133	26	2	176000000	1000000	
+p180-t133	26	3	22000000	1000000	
+p180-t133	27	2	17000000	1000000	
+p180-t133	27	3	25000000	1000000	
+p180-t133	27	5	30000000	1000000	
+p180-t133	28	5	33000000	1000000	dispositif:attribution-gratuite-d-actions
+p180-t133	29	2	900000	1000000	
+p180-t133	29	3	600000	1000000	
+p180-t133	29	5	500000	1000000	
+p180-t133	30	2	20000	1000000	dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
+p180-t133	31	2	21000000	1000000	
+p180-t133	31	3	700000	1000000	
+p180-t133	32	2	184000000	1000000	
+p180-t133	32	3	71000000	1000000	
+p180-t133	32	5	33000000	1000000	
+p180-t133	33	2	19000000	1000000	dispositif:abattement-temps-partiel
+p180-t133	34	2	150000	1000000	dispositif:contrat-d-orientation
+p180-t133	35	2	2699000000	1000000	
+p180-t133	35	3	2808000000	1000000	
+p180-t133	35	5	2465000000	1000000	
+p180-t133	36	2	25604000000	1000000	
+p180-t133	36	3	28679000000	1000000	
+p180-t133	36	5	32356000000	1000000	

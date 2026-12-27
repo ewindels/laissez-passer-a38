@@ -1,0 +1,202 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p129-t226	*	*			administration:robss grandeur:cout unite:euro
+p129-t226	*	2			etape:execution exercice:2005
+p129-t226	*	3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
+p129-t226	*	5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
+p129-t226	2	*			dispositif:reduction-generale
+p129-t226	3	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p129-t226	4	*			dispositif:aide-rtt-aubry-i
+p129-t226	5	*			dispositif:reduction-temps-de-travail-robien
+p129-t226	8	*			categorie-exoneration:allegements-generaux
+p129-t226	10	*			dispositif:apprentissage
+p129-t226	11	*			dispositif:contrat-de-professionnalisation
+p129-t226	12	*			dispositif:pacte-fonction-publique
+p129-t226	13	*			dispositif:structures-de-reinsertion
+p129-t226	14	*			dispositif:contrat-vendanges
+p129-t226	15	*			dispositif:marins-salaries
+p129-t226	16	*			dispositif:image-collective-du-sportif
+p129-t226	17	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p129-t226	18	*			dispositif:correspondants-locaux-de-presse
+p129-t226	20	*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p129-t226	21	*			dispositif:entreprises-d-insertion
+p129-t226	22	*			dispositif:contrat-de-qualification
+p129-t226	23	*			dispositif:contrat-d-insertion-rma
+p129-t226	24	*			dispositif:contrat-initiative-emploi
+p129-t226	27	*			dispositif:zfrr-zrr-employeurs
+p129-t226	28	*			dispositif:zfrr-zrr-organismes-d-interet-general
+p129-t226	29	*			dispositif:zones-de-redynamisation-urbaine
+p129-t226	30	*			dispositif:zones-franches-urbaines
+p129-t226	31	*			dispositif:caedom
+p129-t226	32	*			dispositif:lodeom
+p129-t226	33	*			dispositif:hotels-cafes-restaurants-repas
+p129-t226	34	*			dispositif:jeunes-entreprises-innovantes
+p129-t226	35	*			dispositif:contrat-de-retour-a-l-emploi-dom
+p129-t226	36	*			dispositif:zone-franche-de-corse
+p129-t226	38	*			categorie-exoneration:exonerations-ciblees-compensees
+p129-t226	39	*			categorie-exoneration:mesures-compensees
+p129-t226	2	2	17147000000	1000000	
+p129-t226	2	3	19013000000	1000000	
+p129-t226	2	5	20136000000	1000000	
+p129-t226	3	2	30000000	1000000	
+p129-t226	3	3	28000000	1000000	
+p129-t226	3	5	28000000	1000000	
+p129-t226	4	2	175000000	1000000	
+p129-t226	4	3	40000000	1000000	
+p129-t226	4	5	200000	1000000	
+p129-t226	5	2	87000000	1000000	
+p129-t226	5	3	1000000	1000000	
+p129-t226	6	2	-11000000	1000000	dispositif:reduction-bas-salaires
+p129-t226	7	2	11000000	1000000	dispositif:allegement-rtt-aubry-ii
+p129-t226	8	2	17438000000	1000000	
+p129-t226	8	3	19082000000	1000000	
+p129-t226	8	5	20163000000	1000000	
+p129-t226	10	2	704000000	1000000	
+p129-t226	10	3	796000000	1000000	
+p129-t226	10	5	704000000	1000000	
+p129-t226	11	2	76000000	1000000	
+p129-t226	11	3	333000000	1000000	
+p129-t226	11	5	392000000	1000000	
+p129-t226	12	3	300000	1000000	
+p129-t226	12	5	1000000	1000000	
+p129-t226	13	2	22000000	1000000	
+p129-t226	13	3	14000000	1000000	
+p129-t226	13	5	15000000	1000000	
+p129-t226	14	2	15000000	1000000	
+p129-t226	14	3	15000000	1000000	
+p129-t226	14	5	13000000	1000000	
+p129-t226	15	3	38000000	1000000	
+p129-t226	15	5	38000000	1000000	
+p129-t226	16	2	4000000	1000000	
+p129-t226	16	3	31000000	1000000	
+p129-t226	16	5	15000000	1000000	
+p129-t226	17	2	11000000	1000000	
+p129-t226	17	3	12000000	1000000	
+p129-t226	17	5	11000000	1000000	
+p129-t226	18	2	70000	1000000	
+p129-t226	18	3	70000	1000000	
+p129-t226	18	5	100000	1000000	
+p129-t226	20	2	11000000	1000000	
+p129-t226	20	3	8000000	1000000	
+p129-t226	20	5	6000000	1000000	
+p129-t226	21	2	14000000	1000000	
+p129-t226	21	3	6000000	1000000	
+p129-t226	21	5	10000000	1000000	
+p129-t226	22	2	325000000	1000000	
+p129-t226	22	3	117000000	1000000	
+p129-t226	23	2	800000	1000000	
+p129-t226	23	3	1100000	1000000	
+p129-t226	24	2	90000000	1000000	
+p129-t226	24	3	66000000	1000000	
+p129-t226	24	5	43000000	1000000	
+p129-t226	27	2	38000000	1000000	
+p129-t226	27	3	39000000	1000000	
+p129-t226	27	5	25000000	1000000	
+p129-t226	28	3	59000000	1000000	
+p129-t226	28	5	5000000	1000000	
+p129-t226	29	2	14000000	1000000	
+p129-t226	29	3	13000000	1000000	
+p129-t226	29	5	8000000	1000000	
+p129-t226	30	2	289000000	1000000	
+p129-t226	30	3	303000000	1000000	
+p129-t226	30	5	333000000	1000000	
+p129-t226	31	2	24000000	1000000	
+p129-t226	31	3	26000000	1000000	
+p129-t226	31	5	26000000	1000000	
+p129-t226	32	2	954000000	1000000	
+p129-t226	32	3	1047000000	1000000	
+p129-t226	32	5	797000000	1000000	
+p129-t226	33	2	146000000	1000000	
+p129-t226	33	3	146000000	1000000	
+p129-t226	33	5	151000000	1000000	
+p129-t226	34	2	81000000	1000000	
+p129-t226	34	3	99000000	1000000	
+p129-t226	34	5	105000000	1000000	
+p129-t226	35	2	-220000	1000000	
+p129-t226	35	3	140000	1000000	
+p129-t226	35	5	40000	1000000	
+p129-t226	36	2	6000000	1000000	
+p129-t226	36	3	4000000	1000000	
+p129-t226	36	5	3000000	1000000	
+p129-t226	38	2	2825000000	1000000	
+p129-t226	38	3	3173000000	1000000	
+p129-t226	38	5	2701000000	1000000	
+p129-t226	39	2	20263000000	1000000	
+p129-t226	39	3	22254000000	1000000	
+p129-t226	39	5	22864000000	1000000	
+p130-t140	*	*			administration:robss grandeur:cout unite:euro
+p130-t140	*	2			etape:execution exercice:2005
+p130-t140	*	3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
+p130-t140	*	5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
+p130-t140	1	*			composante:plan-de-developpement-des-services-a-la-personne
+p130-t140	9	*			categorie-exoneration:mesures-nouvelles
+p130-t140	10	*			categorie-exoneration:mesures-compensees-y-compris-mesures-nouvelles
+p130-t140	13	*			dispositif:cui-cae-secteur-public
+p130-t140	14	*			dispositif:contrat-d-avenir
+p130-t140	17	*			dispositif:associations-intermediaires
+p130-t140	18	*			composante:exoneration-emplois-familiaux
+p130-t140	19	*			composante:aide-a-domicile-aupres-de-particuliers-fragiles
+p130-t140	20	*			dispositif:contrat-d-insertion-par-l-activite-dom
+p130-t140	21	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p130-t140	23	*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
+p130-t140	24	*			dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
+p130-t140	25	*			dispositif:contrat-emploi-solidarite
+p130-t140	26	*			dispositif:contrat-emploi-consolide
+p130-t140	27	*			dispositif:abattement-temps-partiel
+p130-t140	28	*			dispositif:contrat-d-orientation
+p130-t140	30	*			categorie-exoneration:exonerations-non-compensees
+p130-t140	31	*			categorie-exoneration:exonerations
+p130-t140	1	3	292000000	1000000	
+p130-t140	1	5	160000000	1000000	
+p130-t140	2	5	13000000	1000000	composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-agricoles-extension-de-l-exoneration-aux-entreprises-de-travaux-agricoles-ruraux-et-forestiers
+p130-t140	3	5	4000000	1000000	composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-agricoles-extension-a-119-jours-de-la-duree-d-exoneration
+p130-t140	6	5	5000000	1000000	dispositif:jeunes-travailleurs-occasionnels
+p130-t140	8	5	1200000	1000000	dispositif:volontariat-associatif
+p130-t140	9	3	292000000	1000000	
+p130-t140	9	5	183000000	1000000	
+p130-t140	10	2	20263000000	1000000	
+p130-t140	10	3	22546710000	1000000	
+p130-t140	10	5	23047000000	1000000	
+p130-t140	13	2	44000000	1000000	
+p130-t140	13	3	440000000	1000000	
+p130-t140	13	5	404000000	1000000	
+p130-t140	14	2	5000000	1000000	
+p130-t140	14	3	116000000	1000000	
+p130-t140	14	5	309000000	1000000	
+p130-t140	17	2	73000000	1000000	
+p130-t140	17	3	75000000	1000000	
+p130-t140	17	5	74000000	1000000	
+p130-t140	18	2	799000000	1000000	
+p130-t140	18	3	875000000	1000000	
+p130-t140	18	5	960000000	1000000	
+p130-t140	19	2	438000000	1000000	
+p130-t140	19	3	511000000	1000000	
+p130-t140	19	5	614000000	1000000	
+p130-t140	20	2	18000000	1000000	
+p130-t140	20	3	8000000	1000000	
+p130-t140	20	5	7000000	1000000	
+p130-t140	21	2	76000000	1000000	
+p130-t140	21	3	94000000	1000000	
+p130-t140	21	5	94000000	1000000	
+p130-t140	22	3	38000000	1000000	dispositif:bonus-exceptionnel-1000-euros
+p130-t140	23	2	1300000	1000000	
+p130-t140	23	3	900000	1000000	
+p130-t140	23	5	700000	1000000	
+p130-t140	24	2	-20000	1000000	
+p130-t140	24	3	20000	1000000	
+p130-t140	24	5	4000	1000000	
+p130-t140	25	2	234000000	1000000	
+p130-t140	25	3	22000000	1000000	
+p130-t140	26	2	307000000	1000000	
+p130-t140	26	3	194000000	1000000	
+p130-t140	26	5	105000000	1000000	
+p130-t140	27	2	150000000	1000000	
+p130-t140	27	3	19000000	1000000	
+p130-t140	28	2	1120000	1000000	
+p130-t140	28	3	150000	1000000	
+p130-t140	29	2	120000	1000000	dispositif:embauche-du-premier-salarie
+p130-t140	30	2	2146000000	1000000	
+p130-t140	30	3	2392000000	1000000	
+p130-t140	30	5	2568000000	1000000	
+p130-t140	31	2	22408000000	1000000	
+p130-t140	31	3	24939000000	1000000	
+p130-t140	31	5	25616000000	1000000	

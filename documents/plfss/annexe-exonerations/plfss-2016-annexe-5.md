@@ -9895,11 +9895,12 @@ en millions d'€
 <!-- tableau id=p307-t332 pages=307 -->
 en millions d'euros
 
-| CODE | MESURES | 2014 | 2015 (P) % | 2016 (P) % |
-| --- | --- | --- | --- | --- |
-|  | ALLEGEMENTS GENERAUX | 20 886 | 26 256 26% | 29 177 11% |
-| 01100 | Réduction générale des cotisations patronales de sécurité sociale | 20 884 | 21 680 4% | 21 340 -2% |
-|  | Baisse du taux de cotisations d'allocations familiales Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 2 0 | 3 577 ++ 1 000 ++ | 6 838 91% 999 0% |
+| CODE | MESURES | 2014 | 2015 (P) | 2015 (P) › % | 2016 (P) | 2016 (P) › % |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | ALLEGEMENTS GENERAUX | 20 886 | 26 256 | 26% | 29 177 | 11% |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale | 20 884 | 21 680 | 4% | 21 340 | -2% |
+|  | Baisse du taux de cotisations d'allocations familiales | 2 | 3 577 | ++ | 6 838 | 91% |
+|  | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 0 | 1 000 | ++ | 999 | 0% |
 <!-- /tableau -->
 
 [^32]: 32 Y compris FNAL et CNSA
@@ -9913,40 +9914,43 @@ en millions d'euros
 <!-- tableau id=p308-t098 pages=308 -->
 en millions d'euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | MESURES CIBLEES COMPENSEES | 3 694 | 3 556 | 3 412 0 |
-|  | DEDUCTIONS SUR LES HEURES SUPPLEMENTAIRES | 494 | 497 0% | 500 1% |
-| 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 494 | 497 0% | 500 1% |
-|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 915 | 972 6% | 944 -3% |
-| 02100 | Contrat d'apprentissage | 835 | 912 9% | 911 0% |
-| 02105 | Contrat de professionnalisation et contrats de formation agricole | 11 | 17 54% | 19 11% |
-| 18115 03310 | Parcours d’accès aux carrières à la fonction publique (PACTE) Structures d'aide sociale (CHRS / Emmaüs) | 0 11 | 0 -100% 12 14% | 0 13 2% |
-| › 11100 | Auto-entrepreneur / Régime micro social simplifié | 84 | 30 -64% | 0 -100% |
-| › 02125 | Salarié créateur ou repreneur d'entreprise Volontariat pour l’insertion | 0 0 | 0 0 -12% | 0 0 46% |
-| › 02115 | Service civique | -27 | 0 -100% | 0 -100% |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 864 | 753 -13% | 761 1% |
-| › 05100 | Déduction forfaitaire service à la personne (0,75 € par heure) | 169 | 151 -10% | 151 0% |
-| › 05100 | Déduction forfaitaire service à la personne (1,50 € par heure) | 0 | 27 ++ | 27 0% |
-| › 06100 | Contrat vendanges | 27 | 0 -100% | 0 |
-| › 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 450 | 354 -21% | 365 3% |
-| › 04100 | Jeunes entreprises innovantes | 147 | 154 4% | 147 -4% |
-| › 04100 | Jeunes entreprises universitaires | 1 | 2 157% | 3 66% |
-| 10105 10105 | Exonération en faveur des marins salariés Exonération de cotisations AF pour les entreprises maritimes | 43 9 | 43 0% 6 -35% | 44 1% 6 0% |
-| › 07100 | Porteurs de presse | 18 | 16 -9% | 18 10% |
-| › 07105 | Correspondants locaux de presse | 0 | 0 -17% | 0 -14% |
-| › | Cotisations des sportifs de haut niveau | 0 | 0 | 0 |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 421 | 1 334 -6% | 1 207 -10% |
-| ›› 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) | 22 | 16 -28% | 0 -100% |
-| ›› 03105 | Organismes d'intérêt général et associations en ZRR | 119 | 109 -8% | 101 -8% |
-| ›› 03100 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 1 | 0 -85% | 0 |
-| ›› 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 94 | 64 -32% | 33 -49% |
-| ›› 03120 | Bassins d'emploi à redynamiser (BER) | 21 | 21 0% | 3 -86% |
-| ›› 03200 | Contrat d'accès à l'emploi en outre mer | 22 | 24 8% | 17 -28% |
-| ›› 03205 | Entreprises en outre mer | 975 | 939 -4% | 896 -5% |
-| ›› 03210 | Travailleurs indépendants implantés en outre mer | 140 | 135 -4% | 137 2% |
-| ›› 03225 | Déduction forfaitaire service à la personne (3,70€ par heure) | 15 | 20 28% | 20 1% |
-| ›› 03125 | Zones de restructuration de la défense (ZRD) | 11 | 6 -43% | 1 -84% |
+| CODE | MESURES | 2014 | 2015 (P) | 2015 (P) › % | 2016 (P) | 2016 (P) › % |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | MESURES CIBLEES COMPENSEES | 3 694 | 3 556 |  | 3 412 | 0 |
+|  | DEDUCTIONS SUR LES HEURES SUPPLEMENTAIRES | 494 | 497 | 0% | 500 | 1% |
+| 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 494 | 497 | 0% | 500 | 1% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 915 | 972 | 6% | 944 | -3% |
+| 02100 | Contrat d'apprentissage | 835 | 912 | 9% | 911 | 0% |
+| 02105 | Contrat de professionnalisation et contrats de formation agricole | 11 | 17 | 54% | 19 | 11% |
+| 18115 | Parcours d’accès aux carrières à la fonction publique (PACTE) | 0 | 0 | -100% | 0 |  |
+| 03310 | Structures d'aide sociale (CHRS / Emmaüs) | 11 | 12 | 14% | 13 | 2% |
+| 11100 | Auto-entrepreneur / Régime micro social simplifié | 84 | 30 | -64% | 0 | -100% |
+|  | Salarié créateur ou repreneur d'entreprise | 0 | 0 |  | 0 |  |
+| 02125 | Volontariat pour l’insertion | 0 | 0 | -12% | 0 | 46% |
+| 02115 | Service civique | -27 | 0 | -100% | 0 | -100% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 864 | 753 | -13% | 761 | 1% |
+| 05100 | Déduction forfaitaire service à la personne (0,75 € par heure) | 169 | 151 | -10% | 151 | 0% |
+| 05100 | Déduction forfaitaire service à la personne (1,50 € par heure) | 0 | 27 | ++ | 27 | 0% |
+| 06100 | Contrat vendanges | 27 | 0 | -100% | 0 |  |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 450 | 354 | -21% | 365 | 3% |
+| 04100 | Jeunes entreprises innovantes | 147 | 154 | 4% | 147 | -4% |
+| 04100 | Jeunes entreprises universitaires | 1 | 2 | 157% | 3 | 66% |
+| 10105 | Exonération en faveur des marins salariés | 43 | 43 | 0% | 44 | 1% |
+| 10105 | Exonération de cotisations AF pour les entreprises maritimes | 9 | 6 | -35% | 6 | 0% |
+| 07100 | Porteurs de presse | 18 | 16 | -9% | 18 | 10% |
+| 07105 | Correspondants locaux de presse | 0 | 0 | -17% | 0 | -14% |
+|  | Cotisations des sportifs de haut niveau | 0 | 0 |  | 0 |  |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 421 | 1 334 | -6% | 1 207 | -10% |
+| 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) | 22 | 16 | -28% | 0 | -100% |
+| 03105 | Organismes d'intérêt général et associations en ZRR | 119 | 109 | -8% | 101 | -8% |
+| 03100 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 1 | 0 | -85% | 0 |  |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 94 | 64 | -32% | 33 | -49% |
+| 03120 | Bassins d'emploi à redynamiser (BER) | 21 | 21 | 0% | 3 | -86% |
+| 03200 | Contrat d'accès à l'emploi en outre mer | 22 | 24 | 8% | 17 | -28% |
+| 03205 | Entreprises en outre mer | 975 | 939 | -4% | 896 | -5% |
+| 03210 | Travailleurs indépendants implantés en outre mer | 140 | 135 | -4% | 137 | 2% |
+| 03225 | Déduction forfaitaire service à la personne (3,70€ par heure) | 15 | 20 | 28% | 20 | 1% |
+| 03125 | Zones de restructuration de la défense (ZRD) | 11 | 6 | -43% | 1 | -84% |
 <!-- /tableau -->
 
 ###### (3) Coût total des exonérations non compensées
@@ -9954,22 +9958,26 @@ en millions d'euros
 <!-- tableau id=p308-t543 pages=308 -->
 en millions d'euros
 
-| CODE | MESURES | 2014 | 2015 (P) % | 2016 (P) % |
-| --- | --- | --- | --- | --- |
-|  | MESURES CIBLEES NON COMPENSEES | 3 694 | 3 775 2% | 3 686 -2% |
-|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 1 716 | 1 662 -3% | 1 537 -8% |
-| 02110 | Stagiaires en milieu professionnel | 101 | 99 -2% | 101 2% |
-| 03305 | Apprentissage Loi de 1979 - Vieillesse non compensée Contrat d'accompagnement dans l'emploi /Contrat unique (dont emplois d'avenir) | 99 1 091 | 95 -4% 1 122 3% | 96 1% 992 -12% |
-| 18100 15110 11110 01110 | Contrat d'avenir Contrat de sécurisation professionnelle Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) travailleurs indépendants (réduction de cotisations maladie) | 0 86 257 82 | 0 -8% 87 259 1% 0 -100% | 0 -13% 88 2% 260 0% 0 |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 1 956 | 2 113 8% | 2 149 2% |
-| ›› 03315 | Associations intermédiaires | 81 | 81 0% | 81 0% |
-| ›› 03316 | Exonération Ateliers chantiers d'insertion - ACI - | 44 | 165 278% | 164 -1% |
-| ›› 05105 | Aide à domicile employée par un particulier fragile | 876 | 882 1% | 888 1% |
-| ›› 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile | 879 | 908 3% | 940 3% |
-| ›› 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 41 | 40 -3% | 39 -2% |
-| ›› 08100 | Arbitres sportifs | 35 | 36 2% | 37 2% |
-| › | MESURES CIBLEES SUR CERTAINS SECTEURS GEOPGRAPHIQUES | 22 | 0 -100% | 0 |
-| ›› 03200 | Contrat d'insertion par l'activité dans les DOM | 22 | 0 -100% | 0 |
+| CODE | MESURES | 2014 | 2015 (P) | 2015 (P) › % | 2016 (P) | 2016 (P) › % |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | MESURES CIBLEES NON COMPENSEES | 3 694 | 3 775 | 2% | 3 686 | -2% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 1 716 | 1 662 | -3% | 1 537 | -8% |
+| 02110 | Stagiaires en milieu professionnel | 101 | 99 | -2% | 101 | 2% |
+|  | Apprentissage Loi de 1979 - Vieillesse non compensée | 99 | 95 | -4% | 96 | 1% |
+| 03305 | Contrat d'accompagnement dans l'emploi /Contrat unique (dont emplois d'avenir) | 1 091 | 1 122 | 3% | 992 | -12% |
+| 18100 | Contrat d'avenir | 0 | 0 | -8% | 0 | -13% |
+| 15110 | Contrat de sécurisation professionnelle | 86 | 87 |  | 88 | 2% |
+| 11110 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 257 | 259 | 1% | 260 | 0% |
+| 01110 | travailleurs indépendants (réduction de cotisations maladie) | 82 | 0 | -100% | 0 |  |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 1 956 | 2 113 | 8% | 2 149 | 2% |
+| 03315 | Associations intermédiaires | 81 | 81 | 0% | 81 | 0% |
+| 03316 | Exonération Ateliers chantiers d'insertion - ACI - | 44 | 165 | 278% | 164 | -1% |
+| 05105 | Aide à domicile employée par un particulier fragile | 876 | 882 | 1% | 888 | 1% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile | 879 | 908 | 3% | 940 | 3% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 41 | 40 | -3% | 39 | -2% |
+| 08100 | Arbitres sportifs | 35 | 36 | 2% | 37 | 2% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS GEOPGRAPHIQUES | 22 | 0 | -100% | 0 |  |
+| 03200 | Contrat d'insertion par l'activité dans les DOM | 22 | 0 | -100% | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 309 -->

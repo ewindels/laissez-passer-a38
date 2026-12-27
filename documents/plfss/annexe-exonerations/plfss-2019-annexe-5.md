@@ -288,7 +288,9 @@ Les tableaux ci-après retracent l’évolution attendue entre 2017 et 2019 pour
 <!-- pied-page: PLFSS 2019 - Annexe 5 • 11 -->
 
 <!-- tableau id=p011-t054 pages=11 -->
-| (1) Coût total des exonérations compensées | + | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution | (1) Coût total des exonérations compensées › 2017 2018 Evolution 2019 Evolution |  |  |
+(1) Coût total des exonérations compensées
+
+| Code |  | 2017 | 2018 | 2018 › Evolution | 2019 | 2019 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Code | ALLEGEMENTS GENERAUX | 30 089 | 31 623 | 5% | 56 890 | 80% |
 | 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG (y compris mesures PLFSS 2018 et 2019) | 22 890 | 23 696 | 3,5% | 26 826 | 13,2% |
@@ -303,9 +305,9 @@ Les tableaux ci-après retracent l’évolution attendue entre 2017 et 2019 pour
 | 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 521,6 | 540,7 | 4% | 568,6 | 5% |
 | 02100 | Contrat d'apprentissage | 927,2 | 982,6 | 6% |  |  |
 | 02100 | Apprentissage - compensé | 0,2 | 13,7 | 8749% |  |  |
-| 02100 | Loi 1979* | 420,2 | 452,0 | 8% |  |  |
-| 02100 | Loi 1987* | 387,3 | 402,7 | 4% |  |  |
-| 02100 | Loi 1992* | 68,9 | 76,6 | 11% |  |  |
+| 02100 | Loi 1979\* | 420,2 | 452,0 | 8% |  |  |
+| 02100 | Loi 1987\* | 387,3 | 402,7 | 4% |  |  |
+| 02100 | Loi 1992\* | 68,9 | 76,6 | 11% |  |  |
 |  | Contrat d'apprentissage |  |  |  | 324,4 |  |
 |  | Exonération salariale secteur privé |  |  |  | 265,0 |  |
 |  | Exonération patronale secteur public |  |  |  | 59,4 |  |
@@ -359,15 +361,15 @@ Les tableaux ci-après retracent l’évolution attendue entre 2017 et 2019 pour
 <!-- tableau id=p012-t071 pages=12 -->
 (2) Coût total des exonérations non compensées
 
-|  |  | 2017 2018 Evolution 2019 Evolution | 2017 2018 Evolution 2019 Evolution | 2017 2018 Evolution 2019 Evolution | 2017 2018 Evolution 2019 Evolution |
-| --- | --- | --- | --- | --- | --- |
-| 02100 02110 03305 15110 06110 | EXONERATIONS NON COMPENSEES | 1 357,5 | 921,6 | 1116 21% |  |
-|  | Déduction sur les heures supplémentaires (part salariale) Apprentis loi de 1979 - Part Vieillesse non compensée Stagiaires en milieu professionnel Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) : à partir de 2019, secteur public uniqu Contrat de sécurisation professionnelle Exonération en faveur de jeunes chefs d'exploitations agricoles |  |  | 631 |  |
-|  |  | 101,9 | 108,1 6% |  |  |
-|  |  | 107,7 | 114,0 6% | 117,4 3% |  |
-|  |  | 1 049,9 | 612,0 -42% | 290,0 | -53% |
-|  |  | 67,9 | 58,8 -13% | 50,6 -14% |  |
-|  |  | 30,2 | 28,7 -5% | 27,2 -5% |  |
+| Code |  | 2017 | 2018 | 2018 › Evolution | 2019 | 2019 › Evolution |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | EXONERATIONS NON COMPENSEES | 1 357,5 | 921,6 |  | 1116 | 21% |
+|  | Déduction sur les heures supplémentaires (part salariale) |  |  |  | 631 |  |
+| 02100 | Apprentis loi de 1979 - Part Vieillesse non compensée | 101,9 | 108,1 | 6% |  |  |
+| 02110 | Stagiaires en milieu professionnel | 107,7 | 114,0 | 6% | 117,4 | 3% |
+| 03305 | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) : à partir de 2019, secteur public uniqu | 1 049,9 | 612,0 | -42% | 290,0 | -53% |
+| 15110 | Contrat de sécurisation professionnelle | 67,9 | 58,8 | -13% | 50,6 | -14% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 30,2 | 28,7 | -5% | 27,2 | -5% |
 <!-- /tableau -->
 
 ###### (3) Coût total des exemptions d’assiette

@@ -1,10 +1,12 @@
-{"controle": "chevron-seul", "tableau": "p179-t196"}
 {"controle": "chevron-seul", "tableau": "p181-t133"}
 {"controle": "chevron-seul", "tableau": "p185-t133"}
 {"controle": "chevron-seul", "tableau": "p192-t133"}
 {"controle": "chevron-seul", "tableau": "p194-t133"}
 {"controle": "chevron-seul", "tableau": "p196-t133"}
 {"controle": "chevron-seul", "tableau": "p197-t128"}
+{"controle": "hors-vocabulaire", "tableau": "p179-t196", "tag": "composante:autres-dispositifs-en-voie-d-extinction"}
+{"controle": "hors-vocabulaire", "tableau": "p180-t133", "tag": "composante:mesures-nouvelles-a-vocation-generale"}
+{"controle": "hors-vocabulaire", "tableau": "p180-t133", "tag": "composante:mesures-nouvelles-ciblees"}
 {"controle": "plusieurs-montants", "tableau": "p181-t133"}
 {"controle": "plusieurs-montants", "tableau": "p183-t133"}
 {"controle": "plusieurs-montants", "tableau": "p184-t133"}
