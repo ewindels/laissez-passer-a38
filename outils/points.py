@@ -4,6 +4,7 @@ Un fichier `points/<fonds>/<série ou année>/<id>.tsv` par document. Ce module 
 standard, de `outils/format.py` et de `outils/vocabulaires.py`.
 """
 
+import collections
 import hashlib
 import json
 import math
@@ -72,15 +73,51 @@ def appliquer_errata(meta, blocs):
                     b["texte"] = b["texte"].replace(imp, cor)
 
 
+def _lire_tags(tags_s, n, erreurs, obligatoire=True):
+    if not tags_s:
+        if obligatoire:
+            erreurs.append(f"ligne {n} : au moins un tag requis")
+            return None
+        return {}
+    tags, cles_lues = {}, []
+    for item in tags_s.split(" "):
+        if ":" not in item:
+            erreurs.append(f"ligne {n} : tag mal formé ({item!r}, attendu clé:valeur)")
+            return None
+        cle, sval = item.split(":", 1)
+        if not CLE.fullmatch(cle) or not sval or ":" in sval:
+            erreurs.append(f"ligne {n} : tag invalide ({item!r})")
+            return None
+        if cle in tags:
+            erreurs.append(f"ligne {n} : clé répétée ({cle})")
+            return None
+        if cle in CLES_ENTIERES:
+            try:
+                tags[cle] = int(sval)
+            except ValueError:
+                erreurs.append(f"ligne {n} : {cle} doit être un entier ({sval!r})")
+                return None
+        else:
+            tags[cle] = sval
+        cles_lues.append(cle)
+    if cles_lues != sorted(cles_lues):
+        erreurs.append(f"ligne {n} : les tags doivent être triés par clé")
+        return None
+    return tags
+
+
 def lire(texte):
-    """Lit un fichier `.tsv` de points. Rend `(points, erreurs)`."""
+    """Lit un fichier `.tsv` de points (avec ou sans lignes de portée `*`). Rend `(points, erreurs)`."""
     if "\r" in texte:
         return [], ["fins de ligne CRLF interdites (utiliser LF)"]
     lignes = texte.splitlines()
     if not lignes or lignes[0] != ENTETE:
         return [], [f"en-tête attendu : {ENTETE!r}"]
-    out, erreurs = [], []
+    bruts, erreurs = [], []
+    portee_tab, portee_col, portee_ran = {}, {}, {}
+    portees_lignes = {}
     precedent = None
+
     for n, ligne in enumerate(lignes[1:], start=2):
         if not ligne:
             erreurs.append(f"ligne {n} : ligne vide interdite")
@@ -93,13 +130,51 @@ def lire(texte):
         if not tab or any(ch.isspace() for ch in tab):
             erreurs.append(f"ligne {n} : identifiant de tableau invalide ({tab!r})")
             continue
+
+        r_star, c_star = r_s == "*", c_s == "*"
         try:
-            r, c = int(r_s), int(c_s)
-            if r < 0 or c < 0:
+            r = None if r_star else int(r_s)
+            c = None if c_star else int(c_s)
+            if (r is not None and r < 0) or (c is not None and c < 0):
                 raise ValueError
         except ValueError:
-            erreurs.append(f"ligne {n} : rangee/colonne doivent être des entiers positifs ou nuls")
+            erreurs.append(f"ligne {n} : rangee/colonne doivent être des entiers positifs ou nuls, ou `*`")
             continue
+
+        if r_star and c_star:
+            rang, pos = 0, (tab, 0, -1, -1)
+        elif r_star:
+            rang, pos = 1, (tab, 1, -1, c)
+        elif c_star:
+            rang, pos = 2, (tab, 2, r, -1)
+        else:
+            rang, pos = 3, (tab, 3, r, c)
+
+        if precedent is not None and pos <= precedent:
+            erreurs.append(
+                f"ligne {n} : ordre strict (tableau, portée, rangee, colonne) violé ou doublon ({tab} {r_s} {c_s})"
+            )
+            continue
+        precedent = pos
+
+        if rang < 3:
+            if v_s != "" or k_s != "":
+                erreurs.append(f"ligne {n} : valeur et facteur doivent être vides sur une ligne `*`")
+                continue
+            tags = _lire_tags(tags_s, n, erreurs, obligatoire=True)
+            if tags is None:
+                continue
+            if rang == 0:
+                portee_tab[tab] = tags
+                portees_lignes[(tab, "*", "*")] = n
+            elif rang == 1:
+                portee_col[(tab, c)] = tags
+                portees_lignes[(tab, "*", c)] = n
+            else:
+                portee_ran[(tab, r)] = tags
+                portees_lignes[(tab, r, "*")] = n
+            continue
+
         try:
             val = float(v_s)
             if not math.isfinite(val):
@@ -117,46 +192,39 @@ def lire(texte):
             except ValueError:
                 erreurs.append(f"ligne {n} : facteur invalide ({k_s!r}, laisser vide si 1)")
                 continue
-        if not tags_s:
+        cell_tags = _lire_tags(tags_s, n, erreurs, obligatoire=False)
+        if cell_tags is None:
+            continue
+        bruts.append((n, tab, r, c, val, fac, cell_tags))
+
+    out = []
+    utilisees = set()
+    for n, tab, r, c, val, fac, cell_tags in bruts:
+        tags = {}
+        conflit = False
+        for clef_portee, source in (
+            ((tab, "*", "*"), portee_tab.get(tab)),
+            ((tab, "*", c), portee_col.get((tab, c))),
+            ((tab, r, "*"), portee_ran.get((tab, r))),
+            (None, cell_tags),
+        ):
+            if not source:
+                continue
+            if clef_portee is not None:
+                utilisees.add(clef_portee)
+            for k, v in source.items():
+                if k in tags:
+                    erreurs.append(f"ligne {n} : clé `{k}` définie dans plusieurs portées ({tab} r{r} c{c})")
+                    conflit = True
+                    break
+                tags[k] = v
+            if conflit:
+                break
+        if conflit:
+            continue
+        if not tags:
             erreurs.append(f"ligne {n} : au moins un tag requis")
             continue
-        tags, cles_lues, ok_tags = {}, [], True
-        for item in tags_s.split(" "):
-            if ":" not in item:
-                erreurs.append(f"ligne {n} : tag mal formé ({item!r}, attendu clé:valeur)")
-                ok_tags = False
-                break
-            cle, sval = item.split(":", 1)
-            if not CLE.fullmatch(cle) or not sval or ":" in sval:
-                erreurs.append(f"ligne {n} : tag invalide ({item!r})")
-                ok_tags = False
-                break
-            if cle in tags:
-                erreurs.append(f"ligne {n} : clé répétée ({cle})")
-                ok_tags = False
-                break
-            if cle in CLES_ENTIERES:
-                try:
-                    tags[cle] = int(sval)
-                except ValueError:
-                    erreurs.append(f"ligne {n} : {cle} doit être un entier ({sval!r})")
-                    ok_tags = False
-                    break
-            else:
-                tags[cle] = sval
-            cles_lues.append(cle)
-        if not ok_tags:
-            continue
-        if cles_lues != sorted(cles_lues):
-            erreurs.append(f"ligne {n} : les tags doivent être triés par clé")
-            continue
-        pos = (tab, r, c)
-        if precedent is not None and pos <= precedent:
-            erreurs.append(
-                f"ligne {n} : ordre strict (tableau, rangee, colonne) violé ou cellule en double ({pos})"
-            )
-            continue
-        precedent = pos
         out.append(
             {
                 "tableau": tab,
@@ -164,11 +232,97 @@ def lire(texte):
                 "colonne": c,
                 "valeur": val,
                 "facteur": fac,
-                "tags": tags,
+                "tags": dict(sorted(tags.items())),
                 "ligne": n,
             }
         )
+
+    for clef_portee, n in portees_lignes.items():
+        if clef_portee not in utilisees:
+            tab, r_s, c_s = clef_portee
+            erreurs.append(f"ligne {n} : portée `{tab} {r_s} {c_s}` inutilisée")
+
     return out, erreurs
+
+
+def _fmt_nombre(v):
+    return str(int(v)) if isinstance(v, float) and v.is_integer() else str(v)
+
+
+def _fmt_tags(tags):
+    return " ".join(f"{k}:{v}" for k, v in sorted(tags.items()))
+
+
+def ecrire(points):
+    """Sérialise une liste de points (`tableau`, `rangee`, `colonne`, `valeur`, `facteur`, `tags`) en TSV
+    canonique factorisé par tableau, colonne et rangée (`docs/points.md`)."""
+    par_tab = collections.defaultdict(list)
+    vus = set()
+    for p in sorted(points, key=lambda x: (x["tableau"], x["rangee"], x["colonne"])):
+        pos = (p["tableau"], p["rangee"], p["colonne"])
+        if pos in vus:
+            continue
+        vus.add(pos)
+        par_tab[p["tableau"]].append(p)
+
+    lignes = [ENTETE]
+    for tab, tpts in sorted(par_tab.items()):
+        t_comm = (
+            dict(set.intersection(*(set(p["tags"].items()) for p in tpts)))
+            if len(tpts) >= 2
+            else {}
+        )
+        if t_comm:
+            lignes.append(f"{tab}\t*\t*\t\t\t{_fmt_tags(t_comm)}")
+
+        par_col = collections.defaultdict(list)
+        for p in tpts:
+            par_col[p["colonne"]].append(p)
+        c_comm = {}
+        for c, cpts in sorted(par_col.items()):
+            cc = (
+                {
+                    k: v
+                    for k, v in set.intersection(*(set(p["tags"].items()) for p in cpts))
+                    if k not in t_comm
+                }
+                if len(cpts) >= 2
+                else {}
+            )
+            c_comm[c] = cc
+            if cc:
+                lignes.append(f"{tab}\t*\t{c}\t\t\t{_fmt_tags(cc)}")
+
+        par_ran = collections.defaultdict(list)
+        for p in tpts:
+            par_ran[p["rangee"]].append(p)
+        r_comm = {}
+        for r, rpts in sorted(par_ran.items()):
+            cles_cols = {k for p in rpts for k in c_comm[p["colonne"]]}
+            rc = (
+                {
+                    k: v
+                    for k, v in set.intersection(*(set(p["tags"].items()) for p in rpts))
+                    if k not in t_comm and k not in cles_cols
+                }
+                if len(rpts) >= 2
+                else {}
+            )
+            r_comm[r] = rc
+            if rc:
+                lignes.append(f"{tab}\t{r}\t*\t\t\t{_fmt_tags(rc)}")
+
+        for p in tpts:
+            propres = {
+                k: v
+                for k, v in p["tags"].items()
+                if k not in t_comm and k not in c_comm[p["colonne"]] and k not in r_comm[p["rangee"]]
+            }
+            k_str = "" if p["facteur"] == 1.0 else _fmt_nombre(p["facteur"])
+            lignes.append(
+                f"{tab}\t{p['rangee']}\t{p['colonne']}\t{_fmt_nombre(p['valeur'])}\t{k_str}\t{_fmt_tags(propres)}"
+            )
+    return "\n".join(lignes) + "\n"
 
 
 def _impliques(tags, voc):

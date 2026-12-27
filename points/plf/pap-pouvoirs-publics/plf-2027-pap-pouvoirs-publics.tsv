@@ -1,61 +1,94 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t262	0	2	122563852		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	0	5	122563852		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	1	2	122563852		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	1	5	122563852		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	2	2	122563852		action:p501-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	2	5	122563852		action:p501-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	3	2	122563852		action:p501-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	3	5	122563852		action:p501-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p501 unite:euro
-p007-t262	4	2	607647569		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	4	5	607647569		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	5	2	619800520		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	5	5	619800520		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	6	2	607647569		action:p511-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	6	5	607647569		action:p511-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	7	2	619800520		action:p511-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	7	5	619800520		action:p511-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p511 unite:euro
-p007-t262	8	2	353470900		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	8	5	353470900		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	9	2	360540300		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	9	5	360540300		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	10	2	341864000		action:p521-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	10	5	341864000		action:p521-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	11	2	349100300		action:p521-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	11	5	349100300		action:p521-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	12	2	11606900		action:p521-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	12	5	11606900		action:p521-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	13	2	11440000		action:p521-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	13	5	11440000		action:p521-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p521 unite:euro
-p007-t262	14	2	35596900		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	14	5	35596900		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	15	2	35596900		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	15	5	35596900		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	16	2	17798900		action:p541-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	16	5	17798900		action:p541-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	17	2	17798900		action:p541-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	17	5	17798900		action:p541-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	18	2	17798000		action:p541-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	18	5	17798000		action:p541-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	19	2	17798000		action:p541-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	19	5	17798000		action:p541-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p541 unite:euro
-p007-t262	20	2	20000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	20	5	20000000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	21	2	20000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	21	5	20000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	22	2	20000000		action:p531-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	22	5	20000000		action:p531-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	23	2	20000000		action:p531-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	23	5	20000000		action:p531-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p531 unite:euro
-p007-t262	24	2	900000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	24	5	900000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	25	2	5480000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	25	5	880000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	26	2	900000		action:p533-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	26	5	900000		action:p533-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	27	2	5480000		action:p533-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	27	5	880000		action:p533-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics programme:p533 unite:euro
-p007-t262	28	2	1140179221		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:pouvoirs-publics unite:euro
-p007-t262	28	5	1140179221		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:pouvoirs-publics unite:euro
-p007-t262	29	2	1163981572		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:pouvoirs-publics unite:euro
-p007-t262	29	5	1159381572		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:pouvoirs-publics unite:euro
+p007-t262	*	*			budget:budget-general mission:pouvoirs-publics unite:euro
+p007-t262	*	2			grandeur:ae
+p007-t262	*	5			grandeur:cp
+p007-t262	0	*			etape:lfi exercice:2026 programme:p501
+p007-t262	1	*			etape:plf exercice:2027 programme:p501
+p007-t262	2	*			action:p501-01 etape:lfi exercice:2026 programme:p501
+p007-t262	3	*			action:p501-01 etape:plf exercice:2027 programme:p501
+p007-t262	4	*			etape:lfi exercice:2026 programme:p511
+p007-t262	5	*			etape:plf exercice:2027 programme:p511
+p007-t262	6	*			action:p511-01 etape:lfi exercice:2026 programme:p511
+p007-t262	7	*			action:p511-01 etape:plf exercice:2027 programme:p511
+p007-t262	8	*			etape:lfi exercice:2026 programme:p521
+p007-t262	9	*			etape:plf exercice:2027 programme:p521
+p007-t262	10	*			action:p521-01 etape:lfi exercice:2026 programme:p521
+p007-t262	11	*			action:p521-01 etape:plf exercice:2027 programme:p521
+p007-t262	12	*			action:p521-02 etape:lfi exercice:2026 programme:p521
+p007-t262	13	*			action:p521-02 etape:plf exercice:2027 programme:p521
+p007-t262	14	*			etape:lfi exercice:2026 programme:p541
+p007-t262	15	*			etape:plf exercice:2027 programme:p541
+p007-t262	16	*			action:p541-01 etape:lfi exercice:2026 programme:p541
+p007-t262	17	*			action:p541-01 etape:plf exercice:2027 programme:p541
+p007-t262	18	*			action:p541-02 etape:lfi exercice:2026 programme:p541
+p007-t262	19	*			action:p541-02 etape:plf exercice:2027 programme:p541
+p007-t262	20	*			etape:lfi exercice:2026 programme:p531
+p007-t262	21	*			etape:plf exercice:2027 programme:p531
+p007-t262	22	*			action:p531-01 etape:lfi exercice:2026 programme:p531
+p007-t262	23	*			action:p531-01 etape:plf exercice:2027 programme:p531
+p007-t262	24	*			etape:lfi exercice:2026 programme:p533
+p007-t262	25	*			etape:plf exercice:2027 programme:p533
+p007-t262	26	*			action:p533-01 etape:lfi exercice:2026 programme:p533
+p007-t262	27	*			action:p533-01 etape:plf exercice:2027 programme:p533
+p007-t262	28	*			etape:lfi exercice:2026
+p007-t262	29	*			etape:plf exercice:2027
+p007-t262	0	2	122563852		
+p007-t262	0	5	122563852		
+p007-t262	1	2	122563852		
+p007-t262	1	5	122563852		
+p007-t262	2	2	122563852		
+p007-t262	2	5	122563852		
+p007-t262	3	2	122563852		
+p007-t262	3	5	122563852		
+p007-t262	4	2	607647569		
+p007-t262	4	5	607647569		
+p007-t262	5	2	619800520		
+p007-t262	5	5	619800520		
+p007-t262	6	2	607647569		
+p007-t262	6	5	607647569		
+p007-t262	7	2	619800520		
+p007-t262	7	5	619800520		
+p007-t262	8	2	353470900		
+p007-t262	8	5	353470900		
+p007-t262	9	2	360540300		
+p007-t262	9	5	360540300		
+p007-t262	10	2	341864000		
+p007-t262	10	5	341864000		
+p007-t262	11	2	349100300		
+p007-t262	11	5	349100300		
+p007-t262	12	2	11606900		
+p007-t262	12	5	11606900		
+p007-t262	13	2	11440000		
+p007-t262	13	5	11440000		
+p007-t262	14	2	35596900		
+p007-t262	14	5	35596900		
+p007-t262	15	2	35596900		
+p007-t262	15	5	35596900		
+p007-t262	16	2	17798900		
+p007-t262	16	5	17798900		
+p007-t262	17	2	17798900		
+p007-t262	17	5	17798900		
+p007-t262	18	2	17798000		
+p007-t262	18	5	17798000		
+p007-t262	19	2	17798000		
+p007-t262	19	5	17798000		
+p007-t262	20	2	20000000		
+p007-t262	20	5	20000000		
+p007-t262	21	2	20000000		
+p007-t262	21	5	20000000		
+p007-t262	22	2	20000000		
+p007-t262	22	5	20000000		
+p007-t262	23	2	20000000		
+p007-t262	23	5	20000000		
+p007-t262	24	2	900000		
+p007-t262	24	5	900000		
+p007-t262	25	2	5480000		
+p007-t262	25	5	880000		
+p007-t262	26	2	900000		
+p007-t262	26	5	900000		
+p007-t262	27	2	5480000		
+p007-t262	27	5	880000		
+p007-t262	28	2	1140179221		
+p007-t262	28	5	1140179221		
+p007-t262	29	2	1163981572		
+p007-t262	29	5	1159381572		

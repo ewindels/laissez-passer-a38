@@ -96,6 +96,40 @@ class TestPoints(unittest.TestCase):
         md_modifie = MD.replace("| 1 000 |", "| 2 000 |")
         self.assertIn("désaccord", self.verifier_tmp(TSV_OK, md=md_modifie))
 
+    def test_factorisation_portees_et_refus(self):
+        bruts, es = points.lire(TSV_OK)
+        self.assertEqual(es, [])
+        factorise = points.ecrire(bruts)
+        self.assertIn("p001-t001\t*\t*\t\t\tbudget:budget-general grandeur:ae programme:p101 unite:euro\n", factorise)
+        self.assertEqual(self.verifier_tmp(factorise), "")
+        # aller-retour identique sur les points compilés
+        vocs = points.charger_vocabulaires()
+        self.assertEqual(
+            points.compiler("plf-2026-pap-test", TSV_OK, MD, vocs),
+            points.compiler("plf-2026-pap-test", factorise, MD, vocs),
+        )
+        # clé en double entre portée tableau et cellule
+        conflit = (
+            points.ENTETE
+            + "\np001-t001\t*\t*\t\t\tbudget:budget-general\n"
+            + "p001-t001\t0\t1\t1000\t\tbudget:budget-general etape:lfi\n"
+        )
+        self.assertIn("plusieurs portées", self.verifier_tmp(conflit))
+        # portée orpheline
+        orpheline = (
+            points.ENTETE
+            + "\np001-t001\t*\t9\t\t\tetape:lfi\n"
+            + "p001-t001\t0\t1\t1000\t\tetape:lfi\n"
+        )
+        self.assertIn("inutilisée", self.verifier_tmp(orpheline))
+        # portée placée après une cellule
+        mal_placee = (
+            points.ENTETE
+            + "\np001-t001\t0\t1\t1000\t\tetape:lfi\n"
+            + "p001-t001\t*\t*\t\t\tbudget:budget-general\n"
+        )
+        self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
+
 
 if __name__ == "__main__":
     unittest.main()

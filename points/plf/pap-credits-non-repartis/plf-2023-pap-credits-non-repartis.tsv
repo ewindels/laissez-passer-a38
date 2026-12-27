@@ -1,61 +1,94 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t250	0	2	423667000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	0	5	423667000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	1	2	80000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	1	5	80000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	2	2	423667000		action:p551-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	2	5	423667000		action:p551-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	3	2	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	3	5	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p008-t250	4	2	424000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	4	5	124000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	5	2	2074000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	5	5	1774000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	6	2	424000000		action:p552-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	6	5	124000000		action:p552-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	7	2	2074000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	7	5	1774000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
-p008-t250	8	2	847667000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis unite:euro
-p008-t250	8	5	547667000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis unite:euro
-p008-t250	9	2	2154000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis unite:euro
-p008-t250	9	5	1854000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis unite:euro
-p012-t263	0	2	423667000		action:p551-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t263	1	2	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t263	2	2	423667000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t263	3	2	80000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t398	0	2	423667000		action:p551-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t398	1	2	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t398	2	2	423667000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p012-t398	3	2	80000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p014-t258	0	1	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p014-t258	0	2	0		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:hors-t2 unite:euro
-p014-t258	0	3	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p014-t258	0	4	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p014-t258	0	5	0		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:hors-t2 unite:euro
-p014-t258	0	6	80000000		action:p551-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p014-t258	1	1	80000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p014-t258	1	2	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 titre:hors-t2 unite:euro
-p014-t258	1	3	80000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p551 unite:euro
-p014-t258	1	4	80000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
-p014-t258	1	5	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 titre:hors-t2 unite:euro
-p014-t258	1	6	80000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p551 unite:euro
-p018-t263	0	2	424000000		action:p552-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t263	1	2	2074000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t263	2	2	424000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t263	3	2	2074000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t398	0	2	124000000		action:p552-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t398	1	2	1774000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t398	2	2	124000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p018-t398	3	2	1774000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
-p020-t258	0	1	0		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:t2 unite:euro
-p020-t258	0	2	2074000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:hors-t2 unite:euro
-p020-t258	0	3	2074000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p020-t258	0	4	0		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:t2 unite:euro
-p020-t258	0	5	1774000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:hors-t2 unite:euro
-p020-t258	0	6	1774000000		action:p552-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
-p020-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:t2 unite:euro
-p020-t258	1	2	2074000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 titre:hors-t2 unite:euro
-p020-t258	1	3	2074000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:credits-non-repartis programme:p552 unite:euro
-p020-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:t2 unite:euro
-p020-t258	1	5	1774000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 titre:hors-t2 unite:euro
-p020-t258	1	6	1774000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:credits-non-repartis programme:p552 unite:euro
+p008-t250	*	*			budget:budget-general mission:credits-non-repartis unite:euro
+p008-t250	*	2			grandeur:ae
+p008-t250	*	5			grandeur:cp
+p008-t250	0	*			etape:lfi exercice:2022 programme:p551
+p008-t250	1	*			etape:plf exercice:2023 programme:p551
+p008-t250	2	*			action:p551-01 etape:lfi exercice:2022 programme:p551
+p008-t250	3	*			action:p551-01 etape:plf exercice:2023 programme:p551
+p008-t250	4	*			etape:lfi exercice:2022 programme:p552
+p008-t250	5	*			etape:plf exercice:2023 programme:p552
+p008-t250	6	*			action:p552-01 etape:lfi exercice:2022 programme:p552
+p008-t250	7	*			action:p552-01 etape:plf exercice:2023 programme:p552
+p008-t250	8	*			etape:lfi exercice:2022
+p008-t250	9	*			etape:plf exercice:2023
+p008-t250	0	2	423667000		
+p008-t250	0	5	423667000		
+p008-t250	1	2	80000000		
+p008-t250	1	5	80000000		
+p008-t250	2	2	423667000		
+p008-t250	2	5	423667000		
+p008-t250	3	2	80000000		
+p008-t250	3	5	80000000		
+p008-t250	4	2	424000000		
+p008-t250	4	5	124000000		
+p008-t250	5	2	2074000000		
+p008-t250	5	5	1774000000		
+p008-t250	6	2	424000000		
+p008-t250	6	5	124000000		
+p008-t250	7	2	2074000000		
+p008-t250	7	5	1774000000		
+p008-t250	8	2	847667000		
+p008-t250	8	5	547667000		
+p008-t250	9	2	2154000000		
+p008-t250	9	5	1854000000		
+p012-t263	*	*			budget:budget-general grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
+p012-t263	0	2	423667000		action:p551-01 etape:lfi exercice:2022
+p012-t263	1	2	80000000		action:p551-01 etape:plf exercice:2023
+p012-t263	2	2	423667000		etape:lfi exercice:2022
+p012-t263	3	2	80000000		etape:plf exercice:2023
+p012-t398	*	*			budget:budget-general grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
+p012-t398	0	2	423667000		action:p551-01 etape:lfi exercice:2022
+p012-t398	1	2	80000000		action:p551-01 etape:plf exercice:2023
+p012-t398	2	2	423667000		etape:lfi exercice:2022
+p012-t398	3	2	80000000		etape:plf exercice:2023
+p014-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:credits-non-repartis programme:p551 unite:euro
+p014-t258	*	1			grandeur:ae titre:t2
+p014-t258	*	2			grandeur:ae titre:hors-t2
+p014-t258	*	3			grandeur:ae
+p014-t258	*	4			grandeur:cp titre:t2
+p014-t258	*	5			grandeur:cp titre:hors-t2
+p014-t258	*	6			grandeur:cp
+p014-t258	0	*			action:p551-01
+p014-t258	0	1	80000000		
+p014-t258	0	2	0		
+p014-t258	0	3	80000000		
+p014-t258	0	4	80000000		
+p014-t258	0	5	0		
+p014-t258	0	6	80000000		
+p014-t258	1	1	80000000		
+p014-t258	1	2	0		
+p014-t258	1	3	80000000		
+p014-t258	1	4	80000000		
+p014-t258	1	5	0		
+p014-t258	1	6	80000000		
+p018-t263	*	*			budget:budget-general grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
+p018-t263	0	2	424000000		action:p552-01 etape:lfi exercice:2022
+p018-t263	1	2	2074000000		action:p552-01 etape:plf exercice:2023
+p018-t263	2	2	424000000		etape:lfi exercice:2022
+p018-t263	3	2	2074000000		etape:plf exercice:2023
+p018-t398	*	*			budget:budget-general grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
+p018-t398	0	2	124000000		action:p552-01 etape:lfi exercice:2022
+p018-t398	1	2	1774000000		action:p552-01 etape:plf exercice:2023
+p018-t398	2	2	124000000		etape:lfi exercice:2022
+p018-t398	3	2	1774000000		etape:plf exercice:2023
+p020-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:credits-non-repartis programme:p552 unite:euro
+p020-t258	*	1			grandeur:ae titre:t2
+p020-t258	*	2			grandeur:ae titre:hors-t2
+p020-t258	*	3			grandeur:ae
+p020-t258	*	4			grandeur:cp titre:t2
+p020-t258	*	5			grandeur:cp titre:hors-t2
+p020-t258	*	6			grandeur:cp
+p020-t258	0	*			action:p552-01
+p020-t258	0	1	0		
+p020-t258	0	2	2074000000		
+p020-t258	0	3	2074000000		
+p020-t258	0	4	0		
+p020-t258	0	5	1774000000		
+p020-t258	0	6	1774000000		
+p020-t258	1	1	0		
+p020-t258	1	2	2074000000		
+p020-t258	1	3	2074000000		
+p020-t258	1	4	0		
+p020-t258	1	5	1774000000		
+p020-t258	1	6	1774000000		

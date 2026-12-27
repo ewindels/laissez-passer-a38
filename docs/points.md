@@ -16,6 +16,9 @@
 - **Seulement les tags directs.** Les tags déduits du vocabulaire (`implique`, `regles`, `reciproque`), le
   partage entre `sens` et `rattachement`, l'`id` et la tolérance d'arrondi ne s'écrivent pas dans le `.tsv` :
   ils se recalculent à la lecture à partir de `referentiels/vocabulaires/` et du Markdown.
+- **Factorisation par tableau, colonne et rangée.** Dans un tableau, les tags partagés par tout le tableau,
+  par une colonne ou par une rangée s'écrivent une seule fois avec `*` ; les cellules n'ajoutent que leurs
+  tags propres.
 - **Pas de série stockée.** Une série est un filtre sur les tags. Les archives Parquet se compilent depuis
   `points/` et se publient en *releases*.
 
@@ -29,32 +32,54 @@ La première ligne est toujours l'en-tête :
 tableau	rangee	colonne	valeur	facteur	tags
 ```
 
-Chaque ligne suivante décrit un point, en six colonnes séparées par une tabulation :
+Chaque ligne suivante a six colonnes séparées par une tabulation :
 
 | Colonne | Rôle | Exemple |
 | --- | --- | --- |
-| `tableau` | L'`id` du tableau dans le document Markdown. | `p012-t243` |
-| `rangee` | Indice de la rangée dans le corps du tableau (à partir de `0`). | `0` |
-| `colonne` | Indice de la colonne dans le tableau (à partir de `0`). | `1` |
-| `valeur` | Valeur numérique dans l'unité canonique (ex. euros), point décimal si besoin. | `2767327545` |
-| `facteur` | Facteur qui ramène le nombre imprimé à `valeur`. Vide quand il vaut `1`. | `1000000` (pour `M€`) |
-| `tags` | Tags directs `clé:valeur`, séparés par un espace, triés par clé. | `budget:budget-general etape:lfi exercice:2015 grandeur:ae …` |
+| `tableau` | L'`id` du tableau dans le document Markdown. | `p008-t419` |
+| `rangee` | Indice de rangée dans le corps du tableau (à partir de `0`), ou `*` pour une ligne de portée. | `0`, `*` |
+| `colonne` | Indice de colonne dans le tableau (à partir de `0`), ou `*` pour une ligne de portée. | `1`, `*` |
+| `valeur` | Valeur numérique dans l'unité canonique (ex. euros), point décimal si besoin. Vide sur une ligne `*`. | `356400000000` |
+| `facteur` | Facteur qui ramène le nombre imprimé à `valeur`. Vide quand il vaut `1` ou sur une ligne `*`. | `1000000000` (pour `Md€`) |
+| `tags` | Tags directs `clé:valeur`, séparés par un espace, triés par clé. Peut être vide sur une cellule si tous ses tags viennent de ses lignes `*`. | `etape:lfi exercice:2026` |
+
+### Lignes de portée (`*`)
+
+Au sein d'un même tableau, quatre sortes de lignes se succèdent dans cet ordre strict :
+
+1. **Tableau** (`rangee=*`, `colonne=*`) : tags communs à tous les points du tableau.
+2. **Colonne** (`rangee=*`, `colonne=<n>`) : tags communs à tous les points de la colonne `<n>`, triées par `<n>`.
+3. **Rangée** (`rangee=<n>`, `colonne=*`) : tags communs à tous les points de la rangée `<n>`, triées par `<n>`.
+4. **Cellule** (`rangee=<n>`, `colonne=<m>`) : un point, triées par `(rangee, colonne)`.
+
+Les tags d'un point sont l'union stricte de ses quatre portées (tableau, colonne, rangée, cellule) :
+
+- **Aucune clé ne peut apparaître dans deux portées d'un même point** (pas de surcharge silencieuse).
+- Sur une ligne `*`, `valeur` et `facteur` sont vides et `tags` est non vide.
+- Chaque ligne `*` doit s'appliquer à au moins un point du tableau.
 
 ### Règles strictes
 
-- Les lignes sont triées strictement par `(tableau, rangee, colonne)`. Une même cellule ne peut apparaître
-  qu'une fois.
+- Les tableaux sont triés par `tableau` ; au sein d'un tableau, l'ordre `(portée, rangee, colonne)` est strict
+  (aucune portée ni cellule en double).
 - `valeur` est un nombre fini. `facteur`, s'il est renseigné, est un nombre strictement positif différent de `1`.
 - Dans `tags`, chaque clé respecte la forme d'un identifiant (`[a-z0-9]+(-[a-z0-9]+)*`), n'apparaît qu'une fois,
   et les paires `clé:valeur` sont triées par ordre alphabétique de clé.
-- Les clés entières (`exercice`, `edition`) s'écrivent en chiffres (`exercice:2015`).
+- Les clés entières (`exercice`, `edition`) s'écrivent en chiffres (`exercice:2026`).
+- Après union des portées, chaque point porte au moins un tag.
 
 ### Exemple
 
 ```tsv
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t243	0	1	2767327545		budget:budget-general etape:lfi exercice:2015 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t243	0	2	3567337123		budget:budget-general etape:plf exercice:2016 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
+p008-t419	*	*			budget:budget-general unite:euro
+p008-t419	*	1			etape:execution exercice:2025
+p008-t419	*	2			etape:lfi exercice:2026
+p008-t419	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
+p008-t419	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
+p008-t419	0	1	356400000000	1000000000	
+p008-t419	0	2	367200000000	1000000000	
+p008-t419	1	1	92100000000	1000000000	
 ```
 
 ## 3. Ce que vérifie la CI (`outils/verifier.py`)
@@ -62,8 +87,8 @@ p012-t243	0	2	3567337123		budget:budget-general etape:plf exercice:2016 grandeur
 Pour chaque fichier de `points/` :
 
 1. **Rangement :** extension `.tsv` et existence du document `documents/<même chemin>.md`.
-2. **Forme :** UTF-8, en-tête exact, six colonnes, types numériques, tri strict par `(tableau, rangee, colonne)`,
-   tags triés et uniques.
+2. **Forme :** UTF-8, en-tête exact, six colonnes, types numériques, ordre strict des tableaux, portées `*` et
+   cellules, tags triés et uniques, clés disjointes entre portées, aucune portée orpheline.
 3. **Accord avec le Markdown :** la cellule `(tableau, rangee, colonne)` existe dans le document Markdown (après
    application des `errata`), porte un nombre, et `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`.
 

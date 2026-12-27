@@ -1,167 +1,231 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t262	0	2	204000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	0	5	315500000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	1	2	240000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	1	5	197000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	2	2	44000000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	2	5	155500000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	3	2	65000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	3	5	15000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	4	2	7000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	4	5	16000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	5	2	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	5	5	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	6	2	54000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	6	5	64000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	7	2	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	7	5	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	8	2	99000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	8	5	80000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	9	2	63000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	9	5	70000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p015-t262	10	2	204000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p015-t262	10	5	315500000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p015-t262	11	2	240000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p015-t262	11	5	197000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p023-t254	0	1	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:t2 unite:euro
-p023-t254	0	2	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
-p023-t254	0	3	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
-p023-t254	0	4	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:t2 unite:euro
-p023-t254	0	5	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
-p023-t254	0	6	0		action:p721-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
-p023-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:t2 unite:euro
-p023-t254	1	2	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
-p023-t254	1	3	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
-p023-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:t2 unite:euro
-p023-t254	1	5	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 titre:hors-t2 unite:euro
-p023-t254	1	6	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
-p032-t266	0	2	22000000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	0	3	22000000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	0	4	0		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	0	5	0		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	0	6	44000000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	1	2	25000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	1	3	37000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	1	4	0		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	1	5	3000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	1	6	65000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	2	2	6000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	2	3	1000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	2	4	0		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	2	5	0		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	2	6	7000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	3	2	14000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	3	3	1000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	3	4	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	3	5	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	3	6	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	4	2	49000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	4	3	5000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	4	4	0		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	4	5	0		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	4	6	54000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	5	2	90000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	5	3	3000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	5	4	4000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	5	5	0		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	5	6	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	6	2	22000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	6	3	77000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	6	4	0		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	6	5	0		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	6	6	99000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	7	2	30000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	7	3	33000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	7	4	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	7	5	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	7	6	63000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	8	2	99000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	8	3	105000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	8	4	0		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	8	5	0		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	8	6	204000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t266	9	2	159000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t266	9	3	74000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t266	9	4	4000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t266	9	5	3000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t266	9	6	240000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	0	2	22000000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	0	3	133500000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	0	4	0		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	0	5	0		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	0	6	155500000		action:p723-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	1	2	7500000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	1	3	7500000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	1	4	0		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	1	5	0		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	1	6	15000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	2	2	14000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	2	3	2000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	2	4	0		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	2	5	0		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	2	6	16000000		action:p723-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	3	2	14000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	3	3	1000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	3	4	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	3	5	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	3	6	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	4	2	58000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	4	3	6000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	4	4	0		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	4	5	0		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	4	6	64000000		action:p723-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	5	2	90000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	5	3	3000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	5	4	4000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	5	5	0		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	5	6	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	6	2	24000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	6	3	56000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	6	4	0		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	6	5	0		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	6	6	80000000		action:p723-14 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	7	2	30000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	7	3	40000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	7	4	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	7	5	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	7	6	70000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	8	2	118000000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	8	3	197500000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	8	4	0		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	8	5	0		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	8	6	315500000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p032-t465	9	2	141500000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t3 unite:euro
-p032-t465	9	3	51500000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t5 unite:euro
-p032-t465	9	4	4000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t6 unite:euro
-p032-t465	9	5	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t7 unite:euro
-p032-t465	9	6	197000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	0	1	0		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	0	2	65000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	0	3	65000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	0	4	0		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	0	5	15000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	0	6	15000000		action:p723-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	1	1	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	1	2	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	1	3	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	1	4	0		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	1	5	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	1	6	15000000		action:p723-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	2	1	0		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	2	2	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	2	3	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	2	4	0		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	2	5	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	2	6	97000000		action:p723-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	3	1	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	3	2	63000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	3	3	63000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	3	4	0		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	3	5	70000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	3	6	70000000		action:p723-14 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	4	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	4	2	240000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	4	3	240000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
-p035-t254	4	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:t2 unite:euro
-p035-t254	4	5	197000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 titre:hors-t2 unite:euro
-p035-t254	4	6	197000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p015-t262	*	*			budget:budget-general mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
+p015-t262	*	2			grandeur:ae
+p015-t262	*	5			grandeur:cp
+p015-t262	0	*			etape:lfi exercice:2026 programme:p723
+p015-t262	1	*			etape:plf exercice:2027 programme:p723
+p015-t262	2	*			action:p723-11 etape:lfi exercice:2026 programme:p723
+p015-t262	3	*			action:p723-11 etape:plf exercice:2027 programme:p723
+p015-t262	4	*			action:p723-12 etape:lfi exercice:2026 programme:p723
+p015-t262	5	*			action:p723-12 etape:plf exercice:2027 programme:p723
+p015-t262	6	*			action:p723-13 etape:lfi exercice:2026 programme:p723
+p015-t262	7	*			action:p723-13 etape:plf exercice:2027 programme:p723
+p015-t262	8	*			action:p723-14 etape:lfi exercice:2026 programme:p723
+p015-t262	9	*			action:p723-14 etape:plf exercice:2027 programme:p723
+p015-t262	10	*			etape:lfi exercice:2026
+p015-t262	11	*			etape:plf exercice:2027
+p015-t262	0	2	204000000		
+p015-t262	0	5	315500000		
+p015-t262	1	2	240000000		
+p015-t262	1	5	197000000		
+p015-t262	2	2	44000000		
+p015-t262	2	5	155500000		
+p015-t262	3	2	65000000		
+p015-t262	3	5	15000000		
+p015-t262	4	2	7000000		
+p015-t262	4	5	16000000		
+p015-t262	5	2	15000000		
+p015-t262	5	5	15000000		
+p015-t262	6	2	54000000		
+p015-t262	6	5	64000000		
+p015-t262	7	2	97000000		
+p015-t262	7	5	97000000		
+p015-t262	8	2	99000000		
+p015-t262	8	5	80000000		
+p015-t262	9	2	63000000		
+p015-t262	9	5	70000000		
+p015-t262	10	2	204000000		
+p015-t262	10	5	315500000		
+p015-t262	11	2	240000000		
+p015-t262	11	5	197000000		
+p023-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
+p023-t254	*	1			grandeur:ae titre:t2
+p023-t254	*	2			grandeur:ae titre:hors-t2
+p023-t254	*	3			grandeur:ae
+p023-t254	*	4			grandeur:cp titre:t2
+p023-t254	*	5			grandeur:cp titre:hors-t2
+p023-t254	*	6			grandeur:cp
+p023-t254	0	*			action:p721-01
+p023-t254	0	1	0		
+p023-t254	0	2	0		
+p023-t254	0	3	0		
+p023-t254	0	4	0		
+p023-t254	0	5	0		
+p023-t254	0	6	0		
+p023-t254	1	1	0		
+p023-t254	1	2	0		
+p023-t254	1	3	0		
+p023-t254	1	4	0		
+p023-t254	1	5	0		
+p023-t254	1	6	0		
+p032-t266	*	*			budget:budget-general grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p032-t266	*	2			titre:t3
+p032-t266	*	3			titre:t5
+p032-t266	*	4			titre:t6
+p032-t266	*	5			titre:t7
+p032-t266	0	*			action:p723-11 etape:lfi exercice:2026
+p032-t266	1	*			action:p723-11 etape:plf exercice:2027
+p032-t266	2	*			action:p723-12 etape:lfi exercice:2026
+p032-t266	3	*			action:p723-12 etape:plf exercice:2027
+p032-t266	4	*			action:p723-13 etape:lfi exercice:2026
+p032-t266	5	*			action:p723-13 etape:plf exercice:2027
+p032-t266	6	*			action:p723-14 etape:lfi exercice:2026
+p032-t266	7	*			action:p723-14 etape:plf exercice:2027
+p032-t266	8	*			etape:lfi exercice:2026
+p032-t266	9	*			etape:plf exercice:2027
+p032-t266	0	2	22000000		
+p032-t266	0	3	22000000		
+p032-t266	0	4	0		
+p032-t266	0	5	0		
+p032-t266	0	6	44000000		
+p032-t266	1	2	25000000		
+p032-t266	1	3	37000000		
+p032-t266	1	4	0		
+p032-t266	1	5	3000000		
+p032-t266	1	6	65000000		
+p032-t266	2	2	6000000		
+p032-t266	2	3	1000000		
+p032-t266	2	4	0		
+p032-t266	2	5	0		
+p032-t266	2	6	7000000		
+p032-t266	3	2	14000000		
+p032-t266	3	3	1000000		
+p032-t266	3	4	0		
+p032-t266	3	5	0		
+p032-t266	3	6	15000000		
+p032-t266	4	2	49000000		
+p032-t266	4	3	5000000		
+p032-t266	4	4	0		
+p032-t266	4	5	0		
+p032-t266	4	6	54000000		
+p032-t266	5	2	90000000		
+p032-t266	5	3	3000000		
+p032-t266	5	4	4000000		
+p032-t266	5	5	0		
+p032-t266	5	6	97000000		
+p032-t266	6	2	22000000		
+p032-t266	6	3	77000000		
+p032-t266	6	4	0		
+p032-t266	6	5	0		
+p032-t266	6	6	99000000		
+p032-t266	7	2	30000000		
+p032-t266	7	3	33000000		
+p032-t266	7	4	0		
+p032-t266	7	5	0		
+p032-t266	7	6	63000000		
+p032-t266	8	2	99000000		
+p032-t266	8	3	105000000		
+p032-t266	8	4	0		
+p032-t266	8	5	0		
+p032-t266	8	6	204000000		
+p032-t266	9	2	159000000		
+p032-t266	9	3	74000000		
+p032-t266	9	4	4000000		
+p032-t266	9	5	3000000		
+p032-t266	9	6	240000000		
+p032-t465	*	*			budget:budget-general grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p032-t465	*	2			titre:t3
+p032-t465	*	3			titre:t5
+p032-t465	*	4			titre:t6
+p032-t465	*	5			titre:t7
+p032-t465	0	*			action:p723-11 etape:lfi exercice:2026
+p032-t465	1	*			action:p723-11 etape:plf exercice:2027
+p032-t465	2	*			action:p723-12 etape:lfi exercice:2026
+p032-t465	3	*			action:p723-12 etape:plf exercice:2027
+p032-t465	4	*			action:p723-13 etape:lfi exercice:2026
+p032-t465	5	*			action:p723-13 etape:plf exercice:2027
+p032-t465	6	*			action:p723-14 etape:lfi exercice:2026
+p032-t465	7	*			action:p723-14 etape:plf exercice:2027
+p032-t465	8	*			etape:lfi exercice:2026
+p032-t465	9	*			etape:plf exercice:2027
+p032-t465	0	2	22000000		
+p032-t465	0	3	133500000		
+p032-t465	0	4	0		
+p032-t465	0	5	0		
+p032-t465	0	6	155500000		
+p032-t465	1	2	7500000		
+p032-t465	1	3	7500000		
+p032-t465	1	4	0		
+p032-t465	1	5	0		
+p032-t465	1	6	15000000		
+p032-t465	2	2	14000000		
+p032-t465	2	3	2000000		
+p032-t465	2	4	0		
+p032-t465	2	5	0		
+p032-t465	2	6	16000000		
+p032-t465	3	2	14000000		
+p032-t465	3	3	1000000		
+p032-t465	3	4	0		
+p032-t465	3	5	0		
+p032-t465	3	6	15000000		
+p032-t465	4	2	58000000		
+p032-t465	4	3	6000000		
+p032-t465	4	4	0		
+p032-t465	4	5	0		
+p032-t465	4	6	64000000		
+p032-t465	5	2	90000000		
+p032-t465	5	3	3000000		
+p032-t465	5	4	4000000		
+p032-t465	5	5	0		
+p032-t465	5	6	97000000		
+p032-t465	6	2	24000000		
+p032-t465	6	3	56000000		
+p032-t465	6	4	0		
+p032-t465	6	5	0		
+p032-t465	6	6	80000000		
+p032-t465	7	2	30000000		
+p032-t465	7	3	40000000		
+p032-t465	7	4	0		
+p032-t465	7	5	0		
+p032-t465	7	6	70000000		
+p032-t465	8	2	118000000		
+p032-t465	8	3	197500000		
+p032-t465	8	4	0		
+p032-t465	8	5	0		
+p032-t465	8	6	315500000		
+p032-t465	9	2	141500000		
+p032-t465	9	3	51500000		
+p032-t465	9	4	4000000		
+p032-t465	9	5	0		
+p032-t465	9	6	197000000		
+p035-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p035-t254	*	1			grandeur:ae titre:t2
+p035-t254	*	2			grandeur:ae titre:hors-t2
+p035-t254	*	3			grandeur:ae
+p035-t254	*	4			grandeur:cp titre:t2
+p035-t254	*	5			grandeur:cp titre:hors-t2
+p035-t254	*	6			grandeur:cp
+p035-t254	0	*			action:p723-11
+p035-t254	1	*			action:p723-12
+p035-t254	2	*			action:p723-13
+p035-t254	3	*			action:p723-14
+p035-t254	0	1	0		
+p035-t254	0	2	65000000		
+p035-t254	0	3	65000000		
+p035-t254	0	4	0		
+p035-t254	0	5	15000000		
+p035-t254	0	6	15000000		
+p035-t254	1	1	0		
+p035-t254	1	2	15000000		
+p035-t254	1	3	15000000		
+p035-t254	1	4	0		
+p035-t254	1	5	15000000		
+p035-t254	1	6	15000000		
+p035-t254	2	1	0		
+p035-t254	2	2	97000000		
+p035-t254	2	3	97000000		
+p035-t254	2	4	0		
+p035-t254	2	5	97000000		
+p035-t254	2	6	97000000		
+p035-t254	3	1	0		
+p035-t254	3	2	63000000		
+p035-t254	3	3	63000000		
+p035-t254	3	4	0		
+p035-t254	3	5	70000000		
+p035-t254	3	6	70000000		
+p035-t254	4	1	0		
+p035-t254	4	2	240000000		
+p035-t254	4	3	240000000		
+p035-t254	4	4	0		
+p035-t254	4	5	197000000		
+p035-t254	4	6	197000000		

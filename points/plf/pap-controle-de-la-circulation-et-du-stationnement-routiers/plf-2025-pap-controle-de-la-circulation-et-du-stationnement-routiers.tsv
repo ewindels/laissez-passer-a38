@@ -1,215 +1,321 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t239	0	2	339640000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	0	5	339640000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	1	2	336340107		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	1	5	336340107		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	2	2	201451683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	2	5	201451683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	3	2	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	3	5	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	4	2	89501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	4	5	89501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	5	2	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	5	5	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	6	2	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	6	5	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	7	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	7	5	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	8	2	42600000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	8	5	42600000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	9	2	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	9	5	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p014-t239	10	2	26200000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	10	5	26200000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	11	2	26200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	11	5	26200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	12	2	26200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	12	5	26200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	13	2	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	13	5	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p014-t239	14	2	666844266		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	14	5	666844266		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	15	2	776777533		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	15	5	776777533		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	16	2	666844266		action:p754-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	16	5	666844266		action:p754-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	17	2	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	17	5	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p014-t239	18	2	627390199		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	18	5	627390199		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	19	2	724878191		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	19	5	724878191		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	20	2	627390199		action:p755-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	20	5	627390199		action:p755-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	21	2	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	21	5	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p014-t239	22	2	1660074465		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
-p014-t239	22	5	1660074465		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
-p014-t239	23	2	1864195831		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
-p014-t239	23	5	1864195831		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
-p024-t266	0	2	155151683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	0	3	46300000		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	0	4	201451683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	1	2	150238214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	1	3	46300000		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	1	4	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	2	2	74501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	2	3	15000000		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	2	4	89501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	3	2	83301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	3	3	15000000		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	3	4	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	4	2	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	4	3	0		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	4	4	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	5	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	5	3	0		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	5	4	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	6	2	29150000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	6	3	13450000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	6	4	42600000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	7	2	24250000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	7	3	13450000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	7	4	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	8	2	264890000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	8	3	74750000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	8	4	339640000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t266	9	2	261590107		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t266	9	3	74750000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t266	9	4	336340107		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	0	2	155151683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	0	3	46300000		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	0	4	201451683		action:p751-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	1	2	150238214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	1	3	46300000		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	1	4	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	2	2	74501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	2	3	15000000		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	2	4	89501893		action:p751-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	3	2	83301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	3	3	15000000		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	3	4	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	4	2	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	4	3	0		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	4	4	6086424		action:p751-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	5	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	5	3	0		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	5	4	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	6	2	29150000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	6	3	13450000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	6	4	42600000		action:p751-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	7	2	24250000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	7	3	13450000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	7	4	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	8	2	264890000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	8	3	74750000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	8	4	339640000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p024-t463	9	2	261590107		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
-p024-t463	9	3	74750000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
-p024-t463	9	4	336340107		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	0	1	0		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	0	2	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	0	3	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	0	4	0		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	0	5	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	0	6	196538214		action:p751-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	1	1	0		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	1	2	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	1	3	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	1	4	0		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	1	5	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	1	6	98301893		action:p751-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	2	1	0		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	2	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	2	3	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	2	4	0		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	2	5	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	2	6	3800000		action:p751-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	3	1	0		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	3	2	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	3	3	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	3	4	0		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	3	5	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	3	6	37700000		action:p751-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	4	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	4	2	336340107		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	4	3	336340107		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p026-t254	4	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
-p026-t254	4	5	336340107		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
-p026-t254	4	6	336340107		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
-p042-t266	0	2	25200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t266	0	3	1000000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t266	0	4	26200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t266	1	2	25200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t266	1	3	1000000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t266	1	4	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t266	2	2	25200000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t266	2	3	1000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t266	2	4	26200000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t266	3	2	25200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t266	3	3	1000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t266	3	4	26200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t398	0	2	25200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t398	0	3	1000000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t398	0	4	26200000		action:p753-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t398	1	2	25200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t398	1	3	1000000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t398	1	4	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t398	2	2	25200000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t398	2	3	1000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t398	2	4	26200000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p042-t398	3	2	25200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
-p042-t398	3	3	1000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
-p042-t398	3	4	26200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p044-t254	0	1	0		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
-p044-t254	0	2	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
-p044-t254	0	3	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p044-t254	0	4	0		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
-p044-t254	0	5	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
-p044-t254	0	6	26200000		action:p753-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p044-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
-p044-t254	1	2	26200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
-p044-t254	1	3	26200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p044-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
-p044-t254	1	5	26200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
-p044-t254	1	6	26200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
-p057-t266	0	2	666844266		action:p754-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t266	1	2	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t266	2	2	666844266		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t266	3	2	776777533		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t398	0	2	666844266		action:p754-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t398	1	2	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t398	2	2	666844266		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p057-t398	3	2	776777533		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
-p059-t254	0	1	0		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
-p059-t254	0	2	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
-p059-t254	0	3	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p059-t254	0	4	0		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
-p059-t254	0	5	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
-p059-t254	0	6	776777533		action:p754-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p059-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
-p059-t254	1	2	776777533		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
-p059-t254	1	3	776777533		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p059-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
-p059-t254	1	5	776777533		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
-p059-t254	1	6	776777533		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
-p065-t266	0	2	627390199		action:p755-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t266	1	2	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t266	2	2	627390199		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t266	3	2	724878191		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t398	0	2	627390199		action:p755-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t398	1	2	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t398	2	2	627390199		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p065-t398	3	2	724878191		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
-p067-t254	0	1	0		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
-p067-t254	0	2	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
-p067-t254	0	3	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p067-t254	0	4	0		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
-p067-t254	0	5	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
-p067-t254	0	6	724878191		action:p755-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p067-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
-p067-t254	1	2	724878191		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
-p067-t254	1	3	724878191		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
-p067-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
-p067-t254	1	5	724878191		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
-p067-t254	1	6	724878191		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p014-t239	*	*			budget:budget-general mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p014-t239	*	2			grandeur:ae
+p014-t239	*	5			grandeur:cp
+p014-t239	0	*			etape:lfi exercice:2024 programme:p751
+p014-t239	1	*			etape:plf exercice:2025 programme:p751
+p014-t239	2	*			action:p751-01 etape:lfi exercice:2024 programme:p751
+p014-t239	3	*			action:p751-01 etape:plf exercice:2025 programme:p751
+p014-t239	4	*			action:p751-02 etape:lfi exercice:2024 programme:p751
+p014-t239	5	*			action:p751-02 etape:plf exercice:2025 programme:p751
+p014-t239	6	*			action:p751-03 etape:lfi exercice:2024 programme:p751
+p014-t239	7	*			action:p751-03 etape:plf exercice:2025 programme:p751
+p014-t239	8	*			action:p751-04 etape:lfi exercice:2024 programme:p751
+p014-t239	9	*			action:p751-04 etape:plf exercice:2025 programme:p751
+p014-t239	10	*			etape:lfi exercice:2024 programme:p753
+p014-t239	11	*			etape:plf exercice:2025 programme:p753
+p014-t239	12	*			action:p753-01 etape:lfi exercice:2024 programme:p753
+p014-t239	13	*			action:p753-01 etape:plf exercice:2025 programme:p753
+p014-t239	14	*			etape:lfi exercice:2024 programme:p754
+p014-t239	15	*			etape:plf exercice:2025 programme:p754
+p014-t239	16	*			action:p754-01 etape:lfi exercice:2024 programme:p754
+p014-t239	17	*			action:p754-01 etape:plf exercice:2025 programme:p754
+p014-t239	18	*			etape:lfi exercice:2024 programme:p755
+p014-t239	19	*			etape:plf exercice:2025 programme:p755
+p014-t239	20	*			action:p755-01 etape:lfi exercice:2024 programme:p755
+p014-t239	21	*			action:p755-01 etape:plf exercice:2025 programme:p755
+p014-t239	22	*			etape:lfi exercice:2024
+p014-t239	23	*			etape:plf exercice:2025
+p014-t239	0	2	339640000		
+p014-t239	0	5	339640000		
+p014-t239	1	2	336340107		
+p014-t239	1	5	336340107		
+p014-t239	2	2	201451683		
+p014-t239	2	5	201451683		
+p014-t239	3	2	196538214		
+p014-t239	3	5	196538214		
+p014-t239	4	2	89501893		
+p014-t239	4	5	89501893		
+p014-t239	5	2	98301893		
+p014-t239	5	5	98301893		
+p014-t239	6	2	6086424		
+p014-t239	6	5	6086424		
+p014-t239	7	2	3800000		
+p014-t239	7	5	3800000		
+p014-t239	8	2	42600000		
+p014-t239	8	5	42600000		
+p014-t239	9	2	37700000		
+p014-t239	9	5	37700000		
+p014-t239	10	2	26200000		
+p014-t239	10	5	26200000		
+p014-t239	11	2	26200000		
+p014-t239	11	5	26200000		
+p014-t239	12	2	26200000		
+p014-t239	12	5	26200000		
+p014-t239	13	2	26200000		
+p014-t239	13	5	26200000		
+p014-t239	14	2	666844266		
+p014-t239	14	5	666844266		
+p014-t239	15	2	776777533		
+p014-t239	15	5	776777533		
+p014-t239	16	2	666844266		
+p014-t239	16	5	666844266		
+p014-t239	17	2	776777533		
+p014-t239	17	5	776777533		
+p014-t239	18	2	627390199		
+p014-t239	18	5	627390199		
+p014-t239	19	2	724878191		
+p014-t239	19	5	724878191		
+p014-t239	20	2	627390199		
+p014-t239	20	5	627390199		
+p014-t239	21	2	724878191		
+p014-t239	21	5	724878191		
+p014-t239	22	2	1660074465		
+p014-t239	22	5	1660074465		
+p014-t239	23	2	1864195831		
+p014-t239	23	5	1864195831		
+p024-t266	*	*			budget:budget-general grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p024-t266	*	2			titre:t3
+p024-t266	*	3			titre:t5
+p024-t266	0	*			action:p751-01 etape:lfi exercice:2024
+p024-t266	1	*			action:p751-01 etape:plf exercice:2025
+p024-t266	2	*			action:p751-02 etape:lfi exercice:2024
+p024-t266	3	*			action:p751-02 etape:plf exercice:2025
+p024-t266	4	*			action:p751-03 etape:lfi exercice:2024
+p024-t266	5	*			action:p751-03 etape:plf exercice:2025
+p024-t266	6	*			action:p751-04 etape:lfi exercice:2024
+p024-t266	7	*			action:p751-04 etape:plf exercice:2025
+p024-t266	8	*			etape:lfi exercice:2024
+p024-t266	9	*			etape:plf exercice:2025
+p024-t266	0	2	155151683		
+p024-t266	0	3	46300000		
+p024-t266	0	4	201451683		
+p024-t266	1	2	150238214		
+p024-t266	1	3	46300000		
+p024-t266	1	4	196538214		
+p024-t266	2	2	74501893		
+p024-t266	2	3	15000000		
+p024-t266	2	4	89501893		
+p024-t266	3	2	83301893		
+p024-t266	3	3	15000000		
+p024-t266	3	4	98301893		
+p024-t266	4	2	6086424		
+p024-t266	4	3	0		
+p024-t266	4	4	6086424		
+p024-t266	5	2	3800000		
+p024-t266	5	3	0		
+p024-t266	5	4	3800000		
+p024-t266	6	2	29150000		
+p024-t266	6	3	13450000		
+p024-t266	6	4	42600000		
+p024-t266	7	2	24250000		
+p024-t266	7	3	13450000		
+p024-t266	7	4	37700000		
+p024-t266	8	2	264890000		
+p024-t266	8	3	74750000		
+p024-t266	8	4	339640000		
+p024-t266	9	2	261590107		
+p024-t266	9	3	74750000		
+p024-t266	9	4	336340107		
+p024-t463	*	*			budget:budget-general grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p024-t463	*	2			titre:t3
+p024-t463	*	3			titre:t5
+p024-t463	0	*			action:p751-01 etape:lfi exercice:2024
+p024-t463	1	*			action:p751-01 etape:plf exercice:2025
+p024-t463	2	*			action:p751-02 etape:lfi exercice:2024
+p024-t463	3	*			action:p751-02 etape:plf exercice:2025
+p024-t463	4	*			action:p751-03 etape:lfi exercice:2024
+p024-t463	5	*			action:p751-03 etape:plf exercice:2025
+p024-t463	6	*			action:p751-04 etape:lfi exercice:2024
+p024-t463	7	*			action:p751-04 etape:plf exercice:2025
+p024-t463	8	*			etape:lfi exercice:2024
+p024-t463	9	*			etape:plf exercice:2025
+p024-t463	0	2	155151683		
+p024-t463	0	3	46300000		
+p024-t463	0	4	201451683		
+p024-t463	1	2	150238214		
+p024-t463	1	3	46300000		
+p024-t463	1	4	196538214		
+p024-t463	2	2	74501893		
+p024-t463	2	3	15000000		
+p024-t463	2	4	89501893		
+p024-t463	3	2	83301893		
+p024-t463	3	3	15000000		
+p024-t463	3	4	98301893		
+p024-t463	4	2	6086424		
+p024-t463	4	3	0		
+p024-t463	4	4	6086424		
+p024-t463	5	2	3800000		
+p024-t463	5	3	0		
+p024-t463	5	4	3800000		
+p024-t463	6	2	29150000		
+p024-t463	6	3	13450000		
+p024-t463	6	4	42600000		
+p024-t463	7	2	24250000		
+p024-t463	7	3	13450000		
+p024-t463	7	4	37700000		
+p024-t463	8	2	264890000		
+p024-t463	8	3	74750000		
+p024-t463	8	4	339640000		
+p024-t463	9	2	261590107		
+p024-t463	9	3	74750000		
+p024-t463	9	4	336340107		
+p026-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p026-t254	*	1			grandeur:ae titre:t2
+p026-t254	*	2			grandeur:ae titre:hors-t2
+p026-t254	*	3			grandeur:ae
+p026-t254	*	4			grandeur:cp titre:t2
+p026-t254	*	5			grandeur:cp titre:hors-t2
+p026-t254	*	6			grandeur:cp
+p026-t254	0	*			action:p751-01
+p026-t254	1	*			action:p751-02
+p026-t254	2	*			action:p751-03
+p026-t254	3	*			action:p751-04
+p026-t254	0	1	0		
+p026-t254	0	2	196538214		
+p026-t254	0	3	196538214		
+p026-t254	0	4	0		
+p026-t254	0	5	196538214		
+p026-t254	0	6	196538214		
+p026-t254	1	1	0		
+p026-t254	1	2	98301893		
+p026-t254	1	3	98301893		
+p026-t254	1	4	0		
+p026-t254	1	5	98301893		
+p026-t254	1	6	98301893		
+p026-t254	2	1	0		
+p026-t254	2	2	3800000		
+p026-t254	2	3	3800000		
+p026-t254	2	4	0		
+p026-t254	2	5	3800000		
+p026-t254	2	6	3800000		
+p026-t254	3	1	0		
+p026-t254	3	2	37700000		
+p026-t254	3	3	37700000		
+p026-t254	3	4	0		
+p026-t254	3	5	37700000		
+p026-t254	3	6	37700000		
+p026-t254	4	1	0		
+p026-t254	4	2	336340107		
+p026-t254	4	3	336340107		
+p026-t254	4	4	0		
+p026-t254	4	5	336340107		
+p026-t254	4	6	336340107		
+p042-t266	*	*			budget:budget-general grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t266	*	2			titre:t3
+p042-t266	*	3			titre:t5
+p042-t266	0	*			action:p753-01 etape:lfi exercice:2024
+p042-t266	1	*			action:p753-01 etape:plf exercice:2025
+p042-t266	2	*			etape:lfi exercice:2024
+p042-t266	3	*			etape:plf exercice:2025
+p042-t266	0	2	25200000		
+p042-t266	0	3	1000000		
+p042-t266	0	4	26200000		
+p042-t266	1	2	25200000		
+p042-t266	1	3	1000000		
+p042-t266	1	4	26200000		
+p042-t266	2	2	25200000		
+p042-t266	2	3	1000000		
+p042-t266	2	4	26200000		
+p042-t266	3	2	25200000		
+p042-t266	3	3	1000000		
+p042-t266	3	4	26200000		
+p042-t398	*	*			budget:budget-general grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t398	*	2			titre:t3
+p042-t398	*	3			titre:t5
+p042-t398	0	*			action:p753-01 etape:lfi exercice:2024
+p042-t398	1	*			action:p753-01 etape:plf exercice:2025
+p042-t398	2	*			etape:lfi exercice:2024
+p042-t398	3	*			etape:plf exercice:2025
+p042-t398	0	2	25200000		
+p042-t398	0	3	1000000		
+p042-t398	0	4	26200000		
+p042-t398	1	2	25200000		
+p042-t398	1	3	1000000		
+p042-t398	1	4	26200000		
+p042-t398	2	2	25200000		
+p042-t398	2	3	1000000		
+p042-t398	2	4	26200000		
+p042-t398	3	2	25200000		
+p042-t398	3	3	1000000		
+p042-t398	3	4	26200000		
+p044-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p044-t254	*	1			grandeur:ae titre:t2
+p044-t254	*	2			grandeur:ae titre:hors-t2
+p044-t254	*	3			grandeur:ae
+p044-t254	*	4			grandeur:cp titre:t2
+p044-t254	*	5			grandeur:cp titre:hors-t2
+p044-t254	*	6			grandeur:cp
+p044-t254	0	*			action:p753-01
+p044-t254	0	1	0		
+p044-t254	0	2	26200000		
+p044-t254	0	3	26200000		
+p044-t254	0	4	0		
+p044-t254	0	5	26200000		
+p044-t254	0	6	26200000		
+p044-t254	1	1	0		
+p044-t254	1	2	26200000		
+p044-t254	1	3	26200000		
+p044-t254	1	4	0		
+p044-t254	1	5	26200000		
+p044-t254	1	6	26200000		
+p057-t266	*	*			budget:budget-general grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p057-t266	0	2	666844266		action:p754-01 etape:lfi exercice:2024
+p057-t266	1	2	776777533		action:p754-01 etape:plf exercice:2025
+p057-t266	2	2	666844266		etape:lfi exercice:2024
+p057-t266	3	2	776777533		etape:plf exercice:2025
+p057-t398	*	*			budget:budget-general grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p057-t398	0	2	666844266		action:p754-01 etape:lfi exercice:2024
+p057-t398	1	2	776777533		action:p754-01 etape:plf exercice:2025
+p057-t398	2	2	666844266		etape:lfi exercice:2024
+p057-t398	3	2	776777533		etape:plf exercice:2025
+p059-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p059-t254	*	1			grandeur:ae titre:t2
+p059-t254	*	2			grandeur:ae titre:hors-t2
+p059-t254	*	3			grandeur:ae
+p059-t254	*	4			grandeur:cp titre:t2
+p059-t254	*	5			grandeur:cp titre:hors-t2
+p059-t254	*	6			grandeur:cp
+p059-t254	0	*			action:p754-01
+p059-t254	0	1	0		
+p059-t254	0	2	776777533		
+p059-t254	0	3	776777533		
+p059-t254	0	4	0		
+p059-t254	0	5	776777533		
+p059-t254	0	6	776777533		
+p059-t254	1	1	0		
+p059-t254	1	2	776777533		
+p059-t254	1	3	776777533		
+p059-t254	1	4	0		
+p059-t254	1	5	776777533		
+p059-t254	1	6	776777533		
+p065-t266	*	*			budget:budget-general grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p065-t266	0	2	627390199		action:p755-01 etape:lfi exercice:2024
+p065-t266	1	2	724878191		action:p755-01 etape:plf exercice:2025
+p065-t266	2	2	627390199		etape:lfi exercice:2024
+p065-t266	3	2	724878191		etape:plf exercice:2025
+p065-t398	*	*			budget:budget-general grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p065-t398	0	2	627390199		action:p755-01 etape:lfi exercice:2024
+p065-t398	1	2	724878191		action:p755-01 etape:plf exercice:2025
+p065-t398	2	2	627390199		etape:lfi exercice:2024
+p065-t398	3	2	724878191		etape:plf exercice:2025
+p067-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p067-t254	*	1			grandeur:ae titre:t2
+p067-t254	*	2			grandeur:ae titre:hors-t2
+p067-t254	*	3			grandeur:ae
+p067-t254	*	4			grandeur:cp titre:t2
+p067-t254	*	5			grandeur:cp titre:hors-t2
+p067-t254	*	6			grandeur:cp
+p067-t254	0	*			action:p755-01
+p067-t254	0	1	0		
+p067-t254	0	2	724878191		
+p067-t254	0	3	724878191		
+p067-t254	0	4	0		
+p067-t254	0	5	724878191		
+p067-t254	0	6	724878191		
+p067-t254	1	1	0		
+p067-t254	1	2	724878191		
+p067-t254	1	3	724878191		
+p067-t254	1	4	0		
+p067-t254	1	5	724878191		
+p067-t254	1	6	724878191		

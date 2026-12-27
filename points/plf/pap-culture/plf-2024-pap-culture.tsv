@@ -1,511 +1,707 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t250	0	2	1111683198		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	0	5	1100016198		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	1	2	1476217348		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	1	5	1190610999		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	2	2	490452380		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	2	5	466630740		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	3	2	523060642		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	3	5	507665178		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	4	2	36719370		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	4	5	36719370		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	5	2	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	5	5	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	6	2	387682338		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	6	5	394369498		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	7	2	655400938		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	7	5	431144683		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	8	2	29110136		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	8	5	34710136		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	9	2	82289117		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	9	5	36467007		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	10	2	9775311		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	10	5	9775311		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	11	2	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	11	5	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	12	2	157943663		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	12	5	157811143		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	13	2	167859594		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p015-t250	13	5	167727074		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p015-t250	14	2	1010988722		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	14	5	1006161609		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	15	2	1027200129		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	15	5	1036973016		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	16	2	818270511		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	16	5	801992508		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	17	2	810336645		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	17	5	814358641		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	18	2	129999051		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	18	5	141449941		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	19	2	145144324		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	19	5	150895215		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	20	2	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	20	5	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	21	2	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p015-t250	21	5	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p015-t250	22	2	802079000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	22	5	799581718		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	23	2	833262796		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	23	5	828080514		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	24	2	294088502		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	24	5	293979899		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	25	2	318475536		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	25	5	315681933		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	26	2	387074454		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	26	5	385247753		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	27	2	391074454		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	27	5	389247753		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	28	2	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	28	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	29	2	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	29	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	30	2	116691706		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	30	5	116129728		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	31	2	119488468		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p015-t250	31	5	118926490		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p015-t250	32	2	814057157		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	32	5	812130708		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	33	2	846181814		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	33	5	844255365		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	34	2	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	34	5	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	35	2	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	35	5	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	36	2	805982262		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	36	5	804055813		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	37	2	836206919		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p015-t250	37	5	834280470		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p015-t250	38	2	3738808077		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture unite:euro
-p015-t250	38	5	3717890233		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture unite:euro
-p015-t250	39	2	4182862087		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture unite:euro
-p015-t250	39	5	3899919894		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture unite:euro
-p032-t265	0	2	109822171		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	0	3	202053205		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	0	4	178577004		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	0	5	490452380		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	1	2	114541265		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	1	3	226942374		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	1	4	181577003		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	1	5	523060642		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	2	2	18332057		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	2	3	685313		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	2	4	17702000		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	2	5	36719370		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	3	2	19382195		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	3	3	747551		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	3	4	17702000		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	3	5	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	4	2	320887871		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	4	3	31214508		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	4	4	35579959		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	4	5	387682338		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	5	2	341360213		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	5	3	277440765		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	5	4	36599960		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	5	5	655400938		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	6	2	14571912		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	6	3	6058174		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	6	4	8480050		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	6	5	29110136		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	7	2	14955893		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	7	3	58853174		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	7	4	8480050		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	7	5	82289117		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	8	2	50000		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	8	3	5800193		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	8	4	3925118		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	8	5	9775311		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	9	2	50000		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	9	3	5800193		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	9	4	3925118		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	9	5	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	10	2	92235125		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	10	3	1600000		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	10	4	64108538		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	10	5	157943663		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	11	2	101028164		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	11	3	1722892		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	11	4	65108538		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	11	5	167859594		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	12	2	555899136		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	12	3	247411393		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	12	4	308372669		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	12	5	1111683198		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t265	13	2	591317730		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
-p032-t265	13	3	571506949		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
-p032-t265	13	4	313392669		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
-p032-t265	13	5	1476217348		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p032-t508	0	2	109773931		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	0	3	179419581		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	0	4	177437228		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	0	5	466630740		action:p175-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	1	2	114493024		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	1	3	212734926		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	1	4	180437228		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	1	5	507665178		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	2	2	18332057		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	2	3	685313		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	2	4	17702000		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	2	5	36719370		action:p175-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	3	2	19382195		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	3	3	747551		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	3	4	17702000		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	3	5	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	4	2	323787871		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	4	3	35001668		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	4	4	35579959		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	4	5	394369498		action:p175-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	5	2	344260213		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	5	3	50304511		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	5	4	36579959		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	5	5	431144683		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	6	2	14571912		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	6	3	11658174		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	6	4	8480050		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	6	5	34710136		action:p175-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	7	2	14955893		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	7	3	13031064		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	7	4	8480050		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	7	5	36467007		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	8	2	50000		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	8	3	5800193		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	8	4	3925118		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	8	5	9775311		action:p175-08 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	9	2	50000		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	9	3	5800193		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	9	4	3925118		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	9	5	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	10	2	92102605		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	10	3	1600000		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	10	4	64108538		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	10	5	157811143		action:p175-09 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	11	2	100895644		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	11	3	1722892		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	11	4	65108538		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	11	5	167727074		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	12	2	558618376		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	12	3	234164929		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	12	4	307232893		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	12	5	1100016198		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
-p032-t508	13	2	594036969		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
-p032-t508	13	3	284341137		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
-p032-t508	13	4	312232893		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
-p032-t508	13	5	1190610999		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	0	1	0		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	0	2	523060642		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	0	3	523060642		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	0	4	0		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	0	5	507665178		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	0	6	507665178		action:p175-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	1	1	0		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	1	2	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	1	3	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	1	4	0		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	1	5	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	1	6	37831746		action:p175-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	2	1	0		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	2	2	655400938		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	2	3	655400938		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	2	4	0		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	2	5	431144683		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	2	6	431144683		action:p175-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	3	1	0		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	3	2	82289117		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	3	3	82289117		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	3	4	0		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	3	5	36467007		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	3	6	36467007		action:p175-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	4	1	0		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	4	2	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	4	3	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	4	4	0		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	4	5	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	4	6	9775311		action:p175-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	5	1	0		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	5	2	167859594		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	5	3	167859594		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	5	4	0		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	5	5	167727074		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	5	6	167727074		action:p175-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p037-t261	6	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	6	2	1476217348		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	6	3	1476217348		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p175 unite:euro
-p037-t261	6	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
-p037-t261	6	5	1190610999		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
-p037-t261	6	6	1190610999		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p175 unite:euro
-p128-t265	0	2	265872231		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	0	3	68384000		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	0	4	484014280		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	0	5	818270511		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	1	2	275127942		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	1	3	41734001		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	1	4	493474702		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	1	5	810336645		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	2	2	47452353		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	2	3	18253891		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	2	4	64292807		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	2	5	129999051		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	3	2	49115257		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	3	3	26903891		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	3	4	69125176		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	3	5	145144324		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	4	2	0		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	4	3	0		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	4	4	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	4	5	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	5	2	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	5	3	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	5	4	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	5	5	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	6	2	313324584		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	6	3	86637891		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	6	4	611026247		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	6	5	1010988722		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t265	7	2	324243199		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
-p128-t265	7	3	68637892		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
-p128-t265	7	4	634319038		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
-p128-t265	7	5	1027200129		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p128-t444	0	2	265872231		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	0	3	54106000		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	0	4	482014277		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	0	5	801992508		action:p131-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	1	2	275127942		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	1	3	47756000		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	1	4	491474699		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	1	5	814358641		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	2	2	47452353		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	2	3	31604781		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	2	4	62392807		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	2	5	141449941		action:p131-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	3	2	49115257		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	3	3	34554781		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	3	4	67225177		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	3	5	150895215		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	4	2	0		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	4	3	0		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	4	4	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	4	5	62719160		action:p131-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	5	2	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	5	3	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	5	4	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	5	5	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	6	2	313324584		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	6	3	85710781		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	6	4	607126244		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	6	5	1006161609		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
-p128-t444	7	2	324243199		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
-p128-t444	7	3	82310781		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
-p128-t444	7	4	630419036		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
-p128-t444	7	5	1036973016		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p134-t261	0	1	0		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	0	2	810336645		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	0	3	810336645		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p134-t261	0	4	0		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	0	5	814358641		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	0	6	814358641		action:p131-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p134-t261	1	1	0		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	1	2	145144324		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	1	3	145144324		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p134-t261	1	4	0		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	1	5	150895215		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	1	6	150895215		action:p131-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p134-t261	2	1	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	2	2	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	2	3	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p134-t261	2	4	0		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	2	5	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	2	6	71719160		action:p131-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p134-t261	3	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	3	2	1027200129		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	3	3	1027200129		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p131 unite:euro
-p134-t261	3	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
-p134-t261	3	5	1036973016		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
-p134-t261	3	6	1036973016		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p131 unite:euro
-p207-t265	0	2	146452597		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	0	3	31225969		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	0	4	116409936		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	0	5	294088502		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	1	2	154006253		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	1	3	43769347		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	1	4	120699936		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	1	5	318475536		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	2	2	4000000		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	2	3	0		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	2	4	383074454		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	2	5	387074454		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	3	2	4000000		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	3	3	0		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	3	4	387074454		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	3	5	391074454		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	4	2	0		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	4	3	0		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	4	4	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	4	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	5	2	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	5	3	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	5	4	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	5	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	6	2	107874950		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	6	3	4099330		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	6	4	4717426		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	6	5	116691706		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	7	2	108671712		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	7	3	6099330		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	7	4	4717426		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	7	5	119488468		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	8	2	258327547		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	8	3	35325299		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	8	4	508426154		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	8	5	802079000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t265	9	2	266677965		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
-p207-t265	9	3	49868677		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
-p207-t265	9	4	516716154		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
-p207-t265	9	5	833262796		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p207-t465	0	2	146452597		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	0	3	35709826		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	0	4	111817476		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	0	5	293979899		action:p361-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	1	2	154006253		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	1	3	46813204		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	1	4	114862476		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	1	5	315681933		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	2	2	4000000		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	2	3	0		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	2	4	381247753		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	2	5	385247753		action:p361-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	3	2	4000000		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	3	3	0		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	3	4	385247753		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	3	5	389247753		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	4	2	0		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	4	3	0		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	4	4	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	4	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	5	2	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	5	3	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	5	4	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	5	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	6	2	107312972		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	6	3	4099330		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	6	4	4717426		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	6	5	116129728		action:p361-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	7	2	108109734		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	7	3	6099330		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	7	4	4717426		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	7	5	118926490		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	8	2	257765569		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	8	3	39809156		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	8	4	502006993		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	8	5	799581718		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
-p207-t465	9	2	266115987		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
-p207-t465	9	3	52912534		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
-p207-t465	9	4	509051993		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
-p207-t465	9	5	828080514		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p210-t261	0	1	0		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	0	2	318475536		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	0	3	318475536		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p210-t261	0	4	0		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	0	5	315681933		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	0	6	315681933		action:p361-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p210-t261	1	1	0		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	1	2	391074454		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	1	3	391074454		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p210-t261	1	4	0		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	1	5	389247753		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	1	6	389247753		action:p361-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p210-t261	2	1	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	2	2	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	2	3	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p210-t261	2	4	0		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	2	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	2	6	4224338		action:p361-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p210-t261	3	1	0		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	3	2	119488468		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	3	3	119488468		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p210-t261	3	4	0		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	3	5	118926490		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	3	6	118926490		action:p361-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p210-t261	4	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	4	2	833262796		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	4	3	833262796		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p361 unite:euro
-p210-t261	4	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
-p210-t261	4	5	828080514		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
-p210-t261	4	6	828080514		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p361 unite:euro
-p290-t265	0	2	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	0	3	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	0	4	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	0	5	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	0	6	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t265	1	2	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	1	3	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	1	4	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	1	5	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	1	6	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t265	2	2	713484098		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	2	3	81248887		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	2	4	11249277		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	2	5	0		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	2	6	805982262		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t265	3	2	733781426		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	3	3	88676216		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	3	4	13749277		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	3	5	0		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	3	6	836206919		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t265	4	2	713484098		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	4	3	81248887		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	4	4	11249277		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	4	5	8074895		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	4	6	814057157		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t265	5	2	733781426		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p290-t265	5	3	88676216		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
-p290-t265	5	4	13749277		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
-p290-t265	5	5	9974895		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
-p290-t265	5	6	846181814		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p290-t422	0	2	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	0	3	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	0	4	0		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	0	5	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	0	6	8074895		action:p224-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p290-t422	1	2	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	1	3	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	1	4	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	1	5	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	1	6	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p290-t422	2	2	713484098		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	2	3	79322438		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	2	4	11249277		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	2	5	0		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	2	6	804055813		action:p224-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p290-t422	3	2	733781426		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	3	3	86749767		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	3	4	13749277		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	3	5	0		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	3	6	834280470		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p290-t422	4	2	713484098		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	4	3	79322438		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	4	4	11249277		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	4	5	8074895		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	4	6	812130708		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
-p290-t422	5	2	733781426		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p290-t422	5	3	86749767		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
-p290-t422	5	4	13749277		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
-p290-t422	5	5	9974895		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
-p290-t422	5	6	844255365		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p293-t261	0	1	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	0	2	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	0	3	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p293-t261	0	4	0		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	0	5	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	0	6	9974895		action:p224-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p293-t261	1	1	733781426		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	1	2	102425493		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	1	3	836206919		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p293-t261	1	4	733781426		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	1	5	100499044		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	1	6	834280470		action:p224-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
-p293-t261	2	1	733781426		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	2	2	112400388		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	2	3	846181814		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:culture programme:p224 unite:euro
-p293-t261	2	4	733781426		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
-p293-t261	2	5	110473939		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
-p293-t261	2	6	844255365		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:culture programme:p224 unite:euro
+p015-t250	*	*			budget:budget-general mission:culture unite:euro
+p015-t250	*	2			grandeur:ae
+p015-t250	*	5			grandeur:cp
+p015-t250	0	*			etape:lfi exercice:2023 programme:p175
+p015-t250	1	*			etape:plf exercice:2024 programme:p175
+p015-t250	2	*			action:p175-01 etape:lfi exercice:2023 programme:p175
+p015-t250	3	*			action:p175-01 etape:plf exercice:2024 programme:p175
+p015-t250	4	*			action:p175-02 etape:lfi exercice:2023 programme:p175
+p015-t250	5	*			action:p175-02 etape:plf exercice:2024 programme:p175
+p015-t250	6	*			action:p175-03 etape:lfi exercice:2023 programme:p175
+p015-t250	7	*			action:p175-03 etape:plf exercice:2024 programme:p175
+p015-t250	8	*			action:p175-04 etape:lfi exercice:2023 programme:p175
+p015-t250	9	*			action:p175-04 etape:plf exercice:2024 programme:p175
+p015-t250	10	*			action:p175-08 etape:lfi exercice:2023 programme:p175
+p015-t250	11	*			action:p175-08 etape:plf exercice:2024 programme:p175
+p015-t250	12	*			action:p175-09 etape:lfi exercice:2023 programme:p175
+p015-t250	13	*			action:p175-09 etape:plf exercice:2024 programme:p175
+p015-t250	14	*			etape:lfi exercice:2023 programme:p131
+p015-t250	15	*			etape:plf exercice:2024 programme:p131
+p015-t250	16	*			action:p131-01 etape:lfi exercice:2023 programme:p131
+p015-t250	17	*			action:p131-01 etape:plf exercice:2024 programme:p131
+p015-t250	18	*			action:p131-02 etape:lfi exercice:2023 programme:p131
+p015-t250	19	*			action:p131-02 etape:plf exercice:2024 programme:p131
+p015-t250	20	*			action:p131-06 etape:lfi exercice:2023 programme:p131
+p015-t250	21	*			action:p131-06 etape:plf exercice:2024 programme:p131
+p015-t250	22	*			etape:lfi exercice:2023 programme:p361
+p015-t250	23	*			etape:plf exercice:2024 programme:p361
+p015-t250	24	*			action:p361-01 etape:lfi exercice:2023 programme:p361
+p015-t250	25	*			action:p361-01 etape:plf exercice:2024 programme:p361
+p015-t250	26	*			action:p361-02 etape:lfi exercice:2023 programme:p361
+p015-t250	27	*			action:p361-02 etape:plf exercice:2024 programme:p361
+p015-t250	28	*			action:p361-03 etape:lfi exercice:2023 programme:p361
+p015-t250	29	*			action:p361-03 etape:plf exercice:2024 programme:p361
+p015-t250	30	*			action:p361-04 etape:lfi exercice:2023 programme:p361
+p015-t250	31	*			action:p361-04 etape:plf exercice:2024 programme:p361
+p015-t250	32	*			etape:lfi exercice:2023 programme:p224
+p015-t250	33	*			etape:plf exercice:2024 programme:p224
+p015-t250	34	*			action:p224-06 etape:lfi exercice:2023 programme:p224
+p015-t250	35	*			action:p224-06 etape:plf exercice:2024 programme:p224
+p015-t250	36	*			action:p224-07 etape:lfi exercice:2023 programme:p224
+p015-t250	37	*			action:p224-07 etape:plf exercice:2024 programme:p224
+p015-t250	38	*			etape:lfi exercice:2023
+p015-t250	39	*			etape:plf exercice:2024
+p015-t250	0	2	1111683198		
+p015-t250	0	5	1100016198		
+p015-t250	1	2	1476217348		
+p015-t250	1	5	1190610999		
+p015-t250	2	2	490452380		
+p015-t250	2	5	466630740		
+p015-t250	3	2	523060642		
+p015-t250	3	5	507665178		
+p015-t250	4	2	36719370		
+p015-t250	4	5	36719370		
+p015-t250	5	2	37831746		
+p015-t250	5	5	37831746		
+p015-t250	6	2	387682338		
+p015-t250	6	5	394369498		
+p015-t250	7	2	655400938		
+p015-t250	7	5	431144683		
+p015-t250	8	2	29110136		
+p015-t250	8	5	34710136		
+p015-t250	9	2	82289117		
+p015-t250	9	5	36467007		
+p015-t250	10	2	9775311		
+p015-t250	10	5	9775311		
+p015-t250	11	2	9775311		
+p015-t250	11	5	9775311		
+p015-t250	12	2	157943663		
+p015-t250	12	5	157811143		
+p015-t250	13	2	167859594		
+p015-t250	13	5	167727074		
+p015-t250	14	2	1010988722		
+p015-t250	14	5	1006161609		
+p015-t250	15	2	1027200129		
+p015-t250	15	5	1036973016		
+p015-t250	16	2	818270511		
+p015-t250	16	5	801992508		
+p015-t250	17	2	810336645		
+p015-t250	17	5	814358641		
+p015-t250	18	2	129999051		
+p015-t250	18	5	141449941		
+p015-t250	19	2	145144324		
+p015-t250	19	5	150895215		
+p015-t250	20	2	62719160		
+p015-t250	20	5	62719160		
+p015-t250	21	2	71719160		
+p015-t250	21	5	71719160		
+p015-t250	22	2	802079000		
+p015-t250	22	5	799581718		
+p015-t250	23	2	833262796		
+p015-t250	23	5	828080514		
+p015-t250	24	2	294088502		
+p015-t250	24	5	293979899		
+p015-t250	25	2	318475536		
+p015-t250	25	5	315681933		
+p015-t250	26	2	387074454		
+p015-t250	26	5	385247753		
+p015-t250	27	2	391074454		
+p015-t250	27	5	389247753		
+p015-t250	28	2	4224338		
+p015-t250	28	5	4224338		
+p015-t250	29	2	4224338		
+p015-t250	29	5	4224338		
+p015-t250	30	2	116691706		
+p015-t250	30	5	116129728		
+p015-t250	31	2	119488468		
+p015-t250	31	5	118926490		
+p015-t250	32	2	814057157		
+p015-t250	32	5	812130708		
+p015-t250	33	2	846181814		
+p015-t250	33	5	844255365		
+p015-t250	34	2	8074895		
+p015-t250	34	5	8074895		
+p015-t250	35	2	9974895		
+p015-t250	35	5	9974895		
+p015-t250	36	2	805982262		
+p015-t250	36	5	804055813		
+p015-t250	37	2	836206919		
+p015-t250	37	5	834280470		
+p015-t250	38	2	3738808077		
+p015-t250	38	5	3717890233		
+p015-t250	39	2	4182862087		
+p015-t250	39	5	3899919894		
+p032-t265	*	*			budget:budget-general grandeur:ae mission:culture programme:p175 unite:euro
+p032-t265	*	2			titre:t3
+p032-t265	*	3			titre:t5
+p032-t265	*	4			titre:t6
+p032-t265	0	*			action:p175-01 etape:lfi exercice:2023
+p032-t265	1	*			action:p175-01 etape:plf exercice:2024
+p032-t265	2	*			action:p175-02 etape:lfi exercice:2023
+p032-t265	3	*			action:p175-02 etape:plf exercice:2024
+p032-t265	4	*			action:p175-03 etape:lfi exercice:2023
+p032-t265	5	*			action:p175-03 etape:plf exercice:2024
+p032-t265	6	*			action:p175-04 etape:lfi exercice:2023
+p032-t265	7	*			action:p175-04 etape:plf exercice:2024
+p032-t265	8	*			action:p175-08 etape:lfi exercice:2023
+p032-t265	9	*			action:p175-08 etape:plf exercice:2024
+p032-t265	10	*			action:p175-09 etape:lfi exercice:2023
+p032-t265	11	*			action:p175-09 etape:plf exercice:2024
+p032-t265	12	*			etape:lfi exercice:2023
+p032-t265	13	*			etape:plf exercice:2024
+p032-t265	0	2	109822171		
+p032-t265	0	3	202053205		
+p032-t265	0	4	178577004		
+p032-t265	0	5	490452380		
+p032-t265	1	2	114541265		
+p032-t265	1	3	226942374		
+p032-t265	1	4	181577003		
+p032-t265	1	5	523060642		
+p032-t265	2	2	18332057		
+p032-t265	2	3	685313		
+p032-t265	2	4	17702000		
+p032-t265	2	5	36719370		
+p032-t265	3	2	19382195		
+p032-t265	3	3	747551		
+p032-t265	3	4	17702000		
+p032-t265	3	5	37831746		
+p032-t265	4	2	320887871		
+p032-t265	4	3	31214508		
+p032-t265	4	4	35579959		
+p032-t265	4	5	387682338		
+p032-t265	5	2	341360213		
+p032-t265	5	3	277440765		
+p032-t265	5	4	36599960		
+p032-t265	5	5	655400938		
+p032-t265	6	2	14571912		
+p032-t265	6	3	6058174		
+p032-t265	6	4	8480050		
+p032-t265	6	5	29110136		
+p032-t265	7	2	14955893		
+p032-t265	7	3	58853174		
+p032-t265	7	4	8480050		
+p032-t265	7	5	82289117		
+p032-t265	8	2	50000		
+p032-t265	8	3	5800193		
+p032-t265	8	4	3925118		
+p032-t265	8	5	9775311		
+p032-t265	9	2	50000		
+p032-t265	9	3	5800193		
+p032-t265	9	4	3925118		
+p032-t265	9	5	9775311		
+p032-t265	10	2	92235125		
+p032-t265	10	3	1600000		
+p032-t265	10	4	64108538		
+p032-t265	10	5	157943663		
+p032-t265	11	2	101028164		
+p032-t265	11	3	1722892		
+p032-t265	11	4	65108538		
+p032-t265	11	5	167859594		
+p032-t265	12	2	555899136		
+p032-t265	12	3	247411393		
+p032-t265	12	4	308372669		
+p032-t265	12	5	1111683198		
+p032-t265	13	2	591317730		
+p032-t265	13	3	571506949		
+p032-t265	13	4	313392669		
+p032-t265	13	5	1476217348		
+p032-t508	*	*			budget:budget-general grandeur:cp mission:culture programme:p175 unite:euro
+p032-t508	*	2			titre:t3
+p032-t508	*	3			titre:t5
+p032-t508	*	4			titre:t6
+p032-t508	0	*			action:p175-01 etape:lfi exercice:2023
+p032-t508	1	*			action:p175-01 etape:plf exercice:2024
+p032-t508	2	*			action:p175-02 etape:lfi exercice:2023
+p032-t508	3	*			action:p175-02 etape:plf exercice:2024
+p032-t508	4	*			action:p175-03 etape:lfi exercice:2023
+p032-t508	5	*			action:p175-03 etape:plf exercice:2024
+p032-t508	6	*			action:p175-04 etape:lfi exercice:2023
+p032-t508	7	*			action:p175-04 etape:plf exercice:2024
+p032-t508	8	*			action:p175-08 etape:lfi exercice:2023
+p032-t508	9	*			action:p175-08 etape:plf exercice:2024
+p032-t508	10	*			action:p175-09 etape:lfi exercice:2023
+p032-t508	11	*			action:p175-09 etape:plf exercice:2024
+p032-t508	12	*			etape:lfi exercice:2023
+p032-t508	13	*			etape:plf exercice:2024
+p032-t508	0	2	109773931		
+p032-t508	0	3	179419581		
+p032-t508	0	4	177437228		
+p032-t508	0	5	466630740		
+p032-t508	1	2	114493024		
+p032-t508	1	3	212734926		
+p032-t508	1	4	180437228		
+p032-t508	1	5	507665178		
+p032-t508	2	2	18332057		
+p032-t508	2	3	685313		
+p032-t508	2	4	17702000		
+p032-t508	2	5	36719370		
+p032-t508	3	2	19382195		
+p032-t508	3	3	747551		
+p032-t508	3	4	17702000		
+p032-t508	3	5	37831746		
+p032-t508	4	2	323787871		
+p032-t508	4	3	35001668		
+p032-t508	4	4	35579959		
+p032-t508	4	5	394369498		
+p032-t508	5	2	344260213		
+p032-t508	5	3	50304511		
+p032-t508	5	4	36579959		
+p032-t508	5	5	431144683		
+p032-t508	6	2	14571912		
+p032-t508	6	3	11658174		
+p032-t508	6	4	8480050		
+p032-t508	6	5	34710136		
+p032-t508	7	2	14955893		
+p032-t508	7	3	13031064		
+p032-t508	7	4	8480050		
+p032-t508	7	5	36467007		
+p032-t508	8	2	50000		
+p032-t508	8	3	5800193		
+p032-t508	8	4	3925118		
+p032-t508	8	5	9775311		
+p032-t508	9	2	50000		
+p032-t508	9	3	5800193		
+p032-t508	9	4	3925118		
+p032-t508	9	5	9775311		
+p032-t508	10	2	92102605		
+p032-t508	10	3	1600000		
+p032-t508	10	4	64108538		
+p032-t508	10	5	157811143		
+p032-t508	11	2	100895644		
+p032-t508	11	3	1722892		
+p032-t508	11	4	65108538		
+p032-t508	11	5	167727074		
+p032-t508	12	2	558618376		
+p032-t508	12	3	234164929		
+p032-t508	12	4	307232893		
+p032-t508	12	5	1100016198		
+p032-t508	13	2	594036969		
+p032-t508	13	3	284341137		
+p032-t508	13	4	312232893		
+p032-t508	13	5	1190610999		
+p037-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:culture programme:p175 unite:euro
+p037-t261	*	1			grandeur:ae titre:t2
+p037-t261	*	2			grandeur:ae titre:hors-t2
+p037-t261	*	3			grandeur:ae
+p037-t261	*	4			grandeur:cp titre:t2
+p037-t261	*	5			grandeur:cp titre:hors-t2
+p037-t261	*	6			grandeur:cp
+p037-t261	0	*			action:p175-01
+p037-t261	1	*			action:p175-02
+p037-t261	2	*			action:p175-03
+p037-t261	3	*			action:p175-04
+p037-t261	4	*			action:p175-08
+p037-t261	5	*			action:p175-09
+p037-t261	0	1	0		
+p037-t261	0	2	523060642		
+p037-t261	0	3	523060642		
+p037-t261	0	4	0		
+p037-t261	0	5	507665178		
+p037-t261	0	6	507665178		
+p037-t261	1	1	0		
+p037-t261	1	2	37831746		
+p037-t261	1	3	37831746		
+p037-t261	1	4	0		
+p037-t261	1	5	37831746		
+p037-t261	1	6	37831746		
+p037-t261	2	1	0		
+p037-t261	2	2	655400938		
+p037-t261	2	3	655400938		
+p037-t261	2	4	0		
+p037-t261	2	5	431144683		
+p037-t261	2	6	431144683		
+p037-t261	3	1	0		
+p037-t261	3	2	82289117		
+p037-t261	3	3	82289117		
+p037-t261	3	4	0		
+p037-t261	3	5	36467007		
+p037-t261	3	6	36467007		
+p037-t261	4	1	0		
+p037-t261	4	2	9775311		
+p037-t261	4	3	9775311		
+p037-t261	4	4	0		
+p037-t261	4	5	9775311		
+p037-t261	4	6	9775311		
+p037-t261	5	1	0		
+p037-t261	5	2	167859594		
+p037-t261	5	3	167859594		
+p037-t261	5	4	0		
+p037-t261	5	5	167727074		
+p037-t261	5	6	167727074		
+p037-t261	6	1	0		
+p037-t261	6	2	1476217348		
+p037-t261	6	3	1476217348		
+p037-t261	6	4	0		
+p037-t261	6	5	1190610999		
+p037-t261	6	6	1190610999		
+p128-t265	*	*			budget:budget-general grandeur:ae mission:culture programme:p131 unite:euro
+p128-t265	*	2			titre:t3
+p128-t265	*	3			titre:t5
+p128-t265	*	4			titre:t6
+p128-t265	0	*			action:p131-01 etape:lfi exercice:2023
+p128-t265	1	*			action:p131-01 etape:plf exercice:2024
+p128-t265	2	*			action:p131-02 etape:lfi exercice:2023
+p128-t265	3	*			action:p131-02 etape:plf exercice:2024
+p128-t265	4	*			action:p131-06 etape:lfi exercice:2023
+p128-t265	5	*			action:p131-06 etape:plf exercice:2024
+p128-t265	6	*			etape:lfi exercice:2023
+p128-t265	7	*			etape:plf exercice:2024
+p128-t265	0	2	265872231		
+p128-t265	0	3	68384000		
+p128-t265	0	4	484014280		
+p128-t265	0	5	818270511		
+p128-t265	1	2	275127942		
+p128-t265	1	3	41734001		
+p128-t265	1	4	493474702		
+p128-t265	1	5	810336645		
+p128-t265	2	2	47452353		
+p128-t265	2	3	18253891		
+p128-t265	2	4	64292807		
+p128-t265	2	5	129999051		
+p128-t265	3	2	49115257		
+p128-t265	3	3	26903891		
+p128-t265	3	4	69125176		
+p128-t265	3	5	145144324		
+p128-t265	4	2	0		
+p128-t265	4	3	0		
+p128-t265	4	4	62719160		
+p128-t265	4	5	62719160		
+p128-t265	5	2	0		
+p128-t265	5	3	0		
+p128-t265	5	4	71719160		
+p128-t265	5	5	71719160		
+p128-t265	6	2	313324584		
+p128-t265	6	3	86637891		
+p128-t265	6	4	611026247		
+p128-t265	6	5	1010988722		
+p128-t265	7	2	324243199		
+p128-t265	7	3	68637892		
+p128-t265	7	4	634319038		
+p128-t265	7	5	1027200129		
+p128-t444	*	*			budget:budget-general grandeur:cp mission:culture programme:p131 unite:euro
+p128-t444	*	2			titre:t3
+p128-t444	*	3			titre:t5
+p128-t444	*	4			titre:t6
+p128-t444	0	*			action:p131-01 etape:lfi exercice:2023
+p128-t444	1	*			action:p131-01 etape:plf exercice:2024
+p128-t444	2	*			action:p131-02 etape:lfi exercice:2023
+p128-t444	3	*			action:p131-02 etape:plf exercice:2024
+p128-t444	4	*			action:p131-06 etape:lfi exercice:2023
+p128-t444	5	*			action:p131-06 etape:plf exercice:2024
+p128-t444	6	*			etape:lfi exercice:2023
+p128-t444	7	*			etape:plf exercice:2024
+p128-t444	0	2	265872231		
+p128-t444	0	3	54106000		
+p128-t444	0	4	482014277		
+p128-t444	0	5	801992508		
+p128-t444	1	2	275127942		
+p128-t444	1	3	47756000		
+p128-t444	1	4	491474699		
+p128-t444	1	5	814358641		
+p128-t444	2	2	47452353		
+p128-t444	2	3	31604781		
+p128-t444	2	4	62392807		
+p128-t444	2	5	141449941		
+p128-t444	3	2	49115257		
+p128-t444	3	3	34554781		
+p128-t444	3	4	67225177		
+p128-t444	3	5	150895215		
+p128-t444	4	2	0		
+p128-t444	4	3	0		
+p128-t444	4	4	62719160		
+p128-t444	4	5	62719160		
+p128-t444	5	2	0		
+p128-t444	5	3	0		
+p128-t444	5	4	71719160		
+p128-t444	5	5	71719160		
+p128-t444	6	2	313324584		
+p128-t444	6	3	85710781		
+p128-t444	6	4	607126244		
+p128-t444	6	5	1006161609		
+p128-t444	7	2	324243199		
+p128-t444	7	3	82310781		
+p128-t444	7	4	630419036		
+p128-t444	7	5	1036973016		
+p134-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:culture programme:p131 unite:euro
+p134-t261	*	1			grandeur:ae titre:t2
+p134-t261	*	2			grandeur:ae titre:hors-t2
+p134-t261	*	3			grandeur:ae
+p134-t261	*	4			grandeur:cp titre:t2
+p134-t261	*	5			grandeur:cp titre:hors-t2
+p134-t261	*	6			grandeur:cp
+p134-t261	0	*			action:p131-01
+p134-t261	1	*			action:p131-02
+p134-t261	2	*			action:p131-06
+p134-t261	0	1	0		
+p134-t261	0	2	810336645		
+p134-t261	0	3	810336645		
+p134-t261	0	4	0		
+p134-t261	0	5	814358641		
+p134-t261	0	6	814358641		
+p134-t261	1	1	0		
+p134-t261	1	2	145144324		
+p134-t261	1	3	145144324		
+p134-t261	1	4	0		
+p134-t261	1	5	150895215		
+p134-t261	1	6	150895215		
+p134-t261	2	1	0		
+p134-t261	2	2	71719160		
+p134-t261	2	3	71719160		
+p134-t261	2	4	0		
+p134-t261	2	5	71719160		
+p134-t261	2	6	71719160		
+p134-t261	3	1	0		
+p134-t261	3	2	1027200129		
+p134-t261	3	3	1027200129		
+p134-t261	3	4	0		
+p134-t261	3	5	1036973016		
+p134-t261	3	6	1036973016		
+p207-t265	*	*			budget:budget-general grandeur:ae mission:culture programme:p361 unite:euro
+p207-t265	*	2			titre:t3
+p207-t265	*	3			titre:t5
+p207-t265	*	4			titre:t6
+p207-t265	0	*			action:p361-01 etape:lfi exercice:2023
+p207-t265	1	*			action:p361-01 etape:plf exercice:2024
+p207-t265	2	*			action:p361-02 etape:lfi exercice:2023
+p207-t265	3	*			action:p361-02 etape:plf exercice:2024
+p207-t265	4	*			action:p361-03 etape:lfi exercice:2023
+p207-t265	5	*			action:p361-03 etape:plf exercice:2024
+p207-t265	6	*			action:p361-04 etape:lfi exercice:2023
+p207-t265	7	*			action:p361-04 etape:plf exercice:2024
+p207-t265	8	*			etape:lfi exercice:2023
+p207-t265	9	*			etape:plf exercice:2024
+p207-t265	0	2	146452597		
+p207-t265	0	3	31225969		
+p207-t265	0	4	116409936		
+p207-t265	0	5	294088502		
+p207-t265	1	2	154006253		
+p207-t265	1	3	43769347		
+p207-t265	1	4	120699936		
+p207-t265	1	5	318475536		
+p207-t265	2	2	4000000		
+p207-t265	2	3	0		
+p207-t265	2	4	383074454		
+p207-t265	2	5	387074454		
+p207-t265	3	2	4000000		
+p207-t265	3	3	0		
+p207-t265	3	4	387074454		
+p207-t265	3	5	391074454		
+p207-t265	4	2	0		
+p207-t265	4	3	0		
+p207-t265	4	4	4224338		
+p207-t265	4	5	4224338		
+p207-t265	5	2	0		
+p207-t265	5	3	0		
+p207-t265	5	4	4224338		
+p207-t265	5	5	4224338		
+p207-t265	6	2	107874950		
+p207-t265	6	3	4099330		
+p207-t265	6	4	4717426		
+p207-t265	6	5	116691706		
+p207-t265	7	2	108671712		
+p207-t265	7	3	6099330		
+p207-t265	7	4	4717426		
+p207-t265	7	5	119488468		
+p207-t265	8	2	258327547		
+p207-t265	8	3	35325299		
+p207-t265	8	4	508426154		
+p207-t265	8	5	802079000		
+p207-t265	9	2	266677965		
+p207-t265	9	3	49868677		
+p207-t265	9	4	516716154		
+p207-t265	9	5	833262796		
+p207-t465	*	*			budget:budget-general grandeur:cp mission:culture programme:p361 unite:euro
+p207-t465	*	2			titre:t3
+p207-t465	*	3			titre:t5
+p207-t465	*	4			titre:t6
+p207-t465	0	*			action:p361-01 etape:lfi exercice:2023
+p207-t465	1	*			action:p361-01 etape:plf exercice:2024
+p207-t465	2	*			action:p361-02 etape:lfi exercice:2023
+p207-t465	3	*			action:p361-02 etape:plf exercice:2024
+p207-t465	4	*			action:p361-03 etape:lfi exercice:2023
+p207-t465	5	*			action:p361-03 etape:plf exercice:2024
+p207-t465	6	*			action:p361-04 etape:lfi exercice:2023
+p207-t465	7	*			action:p361-04 etape:plf exercice:2024
+p207-t465	8	*			etape:lfi exercice:2023
+p207-t465	9	*			etape:plf exercice:2024
+p207-t465	0	2	146452597		
+p207-t465	0	3	35709826		
+p207-t465	0	4	111817476		
+p207-t465	0	5	293979899		
+p207-t465	1	2	154006253		
+p207-t465	1	3	46813204		
+p207-t465	1	4	114862476		
+p207-t465	1	5	315681933		
+p207-t465	2	2	4000000		
+p207-t465	2	3	0		
+p207-t465	2	4	381247753		
+p207-t465	2	5	385247753		
+p207-t465	3	2	4000000		
+p207-t465	3	3	0		
+p207-t465	3	4	385247753		
+p207-t465	3	5	389247753		
+p207-t465	4	2	0		
+p207-t465	4	3	0		
+p207-t465	4	4	4224338		
+p207-t465	4	5	4224338		
+p207-t465	5	2	0		
+p207-t465	5	3	0		
+p207-t465	5	4	4224338		
+p207-t465	5	5	4224338		
+p207-t465	6	2	107312972		
+p207-t465	6	3	4099330		
+p207-t465	6	4	4717426		
+p207-t465	6	5	116129728		
+p207-t465	7	2	108109734		
+p207-t465	7	3	6099330		
+p207-t465	7	4	4717426		
+p207-t465	7	5	118926490		
+p207-t465	8	2	257765569		
+p207-t465	8	3	39809156		
+p207-t465	8	4	502006993		
+p207-t465	8	5	799581718		
+p207-t465	9	2	266115987		
+p207-t465	9	3	52912534		
+p207-t465	9	4	509051993		
+p207-t465	9	5	828080514		
+p210-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:culture programme:p361 unite:euro
+p210-t261	*	1			grandeur:ae titre:t2
+p210-t261	*	2			grandeur:ae titre:hors-t2
+p210-t261	*	3			grandeur:ae
+p210-t261	*	4			grandeur:cp titre:t2
+p210-t261	*	5			grandeur:cp titre:hors-t2
+p210-t261	*	6			grandeur:cp
+p210-t261	0	*			action:p361-01
+p210-t261	1	*			action:p361-02
+p210-t261	2	*			action:p361-03
+p210-t261	3	*			action:p361-04
+p210-t261	0	1	0		
+p210-t261	0	2	318475536		
+p210-t261	0	3	318475536		
+p210-t261	0	4	0		
+p210-t261	0	5	315681933		
+p210-t261	0	6	315681933		
+p210-t261	1	1	0		
+p210-t261	1	2	391074454		
+p210-t261	1	3	391074454		
+p210-t261	1	4	0		
+p210-t261	1	5	389247753		
+p210-t261	1	6	389247753		
+p210-t261	2	1	0		
+p210-t261	2	2	4224338		
+p210-t261	2	3	4224338		
+p210-t261	2	4	0		
+p210-t261	2	5	4224338		
+p210-t261	2	6	4224338		
+p210-t261	3	1	0		
+p210-t261	3	2	119488468		
+p210-t261	3	3	119488468		
+p210-t261	3	4	0		
+p210-t261	3	5	118926490		
+p210-t261	3	6	118926490		
+p210-t261	4	1	0		
+p210-t261	4	2	833262796		
+p210-t261	4	3	833262796		
+p210-t261	4	4	0		
+p210-t261	4	5	828080514		
+p210-t261	4	6	828080514		
+p290-t265	*	*			budget:budget-general grandeur:ae mission:culture programme:p224 unite:euro
+p290-t265	*	2			titre:t2
+p290-t265	*	3			titre:t3
+p290-t265	*	4			titre:t5
+p290-t265	*	5			titre:t6
+p290-t265	0	*			action:p224-06 etape:lfi exercice:2023
+p290-t265	1	*			action:p224-06 etape:plf exercice:2024
+p290-t265	2	*			action:p224-07 etape:lfi exercice:2023
+p290-t265	3	*			action:p224-07 etape:plf exercice:2024
+p290-t265	4	*			etape:lfi exercice:2023
+p290-t265	5	*			etape:plf exercice:2024
+p290-t265	0	2	0		
+p290-t265	0	3	0		
+p290-t265	0	4	0		
+p290-t265	0	5	8074895		
+p290-t265	0	6	8074895		
+p290-t265	1	2	0		
+p290-t265	1	3	0		
+p290-t265	1	4	0		
+p290-t265	1	5	9974895		
+p290-t265	1	6	9974895		
+p290-t265	2	2	713484098		
+p290-t265	2	3	81248887		
+p290-t265	2	4	11249277		
+p290-t265	2	5	0		
+p290-t265	2	6	805982262		
+p290-t265	3	2	733781426		
+p290-t265	3	3	88676216		
+p290-t265	3	4	13749277		
+p290-t265	3	5	0		
+p290-t265	3	6	836206919		
+p290-t265	4	2	713484098		
+p290-t265	4	3	81248887		
+p290-t265	4	4	11249277		
+p290-t265	4	5	8074895		
+p290-t265	4	6	814057157		
+p290-t265	5	2	733781426		
+p290-t265	5	3	88676216		
+p290-t265	5	4	13749277		
+p290-t265	5	5	9974895		
+p290-t265	5	6	846181814		
+p290-t422	*	*			budget:budget-general grandeur:cp mission:culture programme:p224 unite:euro
+p290-t422	*	2			titre:t2
+p290-t422	*	3			titre:t3
+p290-t422	*	4			titre:t5
+p290-t422	*	5			titre:t6
+p290-t422	0	*			action:p224-06 etape:lfi exercice:2023
+p290-t422	1	*			action:p224-06 etape:plf exercice:2024
+p290-t422	2	*			action:p224-07 etape:lfi exercice:2023
+p290-t422	3	*			action:p224-07 etape:plf exercice:2024
+p290-t422	4	*			etape:lfi exercice:2023
+p290-t422	5	*			etape:plf exercice:2024
+p290-t422	0	2	0		
+p290-t422	0	3	0		
+p290-t422	0	4	0		
+p290-t422	0	5	8074895		
+p290-t422	0	6	8074895		
+p290-t422	1	2	0		
+p290-t422	1	3	0		
+p290-t422	1	4	0		
+p290-t422	1	5	9974895		
+p290-t422	1	6	9974895		
+p290-t422	2	2	713484098		
+p290-t422	2	3	79322438		
+p290-t422	2	4	11249277		
+p290-t422	2	5	0		
+p290-t422	2	6	804055813		
+p290-t422	3	2	733781426		
+p290-t422	3	3	86749767		
+p290-t422	3	4	13749277		
+p290-t422	3	5	0		
+p290-t422	3	6	834280470		
+p290-t422	4	2	713484098		
+p290-t422	4	3	79322438		
+p290-t422	4	4	11249277		
+p290-t422	4	5	8074895		
+p290-t422	4	6	812130708		
+p290-t422	5	2	733781426		
+p290-t422	5	3	86749767		
+p290-t422	5	4	13749277		
+p290-t422	5	5	9974895		
+p290-t422	5	6	844255365		
+p293-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:culture programme:p224 unite:euro
+p293-t261	*	1			grandeur:ae titre:t2
+p293-t261	*	2			grandeur:ae titre:hors-t2
+p293-t261	*	3			grandeur:ae
+p293-t261	*	4			grandeur:cp titre:t2
+p293-t261	*	5			grandeur:cp titre:hors-t2
+p293-t261	*	6			grandeur:cp
+p293-t261	0	*			action:p224-06
+p293-t261	1	*			action:p224-07
+p293-t261	0	1	0		
+p293-t261	0	2	9974895		
+p293-t261	0	3	9974895		
+p293-t261	0	4	0		
+p293-t261	0	5	9974895		
+p293-t261	0	6	9974895		
+p293-t261	1	1	733781426		
+p293-t261	1	2	102425493		
+p293-t261	1	3	836206919		
+p293-t261	1	4	733781426		
+p293-t261	1	5	100499044		
+p293-t261	1	6	834280470		
+p293-t261	2	1	733781426		
+p293-t261	2	2	112400388		
+p293-t261	2	3	846181814		
+p293-t261	2	4	733781426		
+p293-t261	2	5	110473939		
+p293-t261	2	6	844255365		

@@ -1,527 +1,709 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t250	0	2	1950980919		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	0	5	1953770892		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	1	2	2084769415		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	1	5	2082957594		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	2	2	98071009		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	2	5	98071009		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	3	2	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	3	5	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	4	2	143839164		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	4	5	143839164		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	5	2	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	5	5	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	6	2	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	6	5	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	7	2	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	7	5	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	8	2	110045927		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	8	5	110045927		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	9	2	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	9	5	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	10	2	257121904		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	10	5	260111877		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	11	2	271325014		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	11	5	278251029		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	12	2	689695830		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	12	5	689495830		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	13	2	749000055		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	13	5	740262219		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p014-t250	14	2	730812344		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	14	5	730812344		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	15	2	743762450		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	15	5	743762450		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	16	2	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	16	5	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	17	2	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	17	5	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	18	2	68210439		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	18	5	68210439		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	19	2	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	19	5	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	20	2	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	20	5	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	21	2	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	21	5	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	22	2	101601261		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	22	5	101601261		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	23	2	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	23	5	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	24	2	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	24	5	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	25	2	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	25	5	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	26	2	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	26	5	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	27	2	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	27	5	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	28	2	30869520		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	28	5	30869520		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	29	2	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	29	5	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p014-t250	30	2	373920293		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	30	5	374045293		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	31	2	391635832		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	31	5	391405832		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	32	2	224215227		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	32	5	224340227		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	33	2	227453663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	33	5	227223663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	34	2	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	34	5	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	35	2	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	35	5	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	36	2	54184841		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	36	5	54184841		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	37	2	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	37	5	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p014-t250	38	2	3055713556		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat unite:euro
-p014-t250	38	5	3058628529		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat unite:euro
-p014-t250	39	2	3220167697		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat unite:euro
-p014-t250	39	5	3218125876		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat unite:euro
-p040-t263	0	2	73202674		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	0	3	20526818		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	0	4	0		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	0	5	4341517		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	0	6	98071009		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	1	2	78390262		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	1	3	23827987		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	1	4	0		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	1	5	4527517		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	1	6	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	2	2	11693199		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	2	3	15000		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	2	4	0		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	2	5	132130965		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	2	6	143839164		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	3	2	12521850		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	3	3	15000		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	3	4	0		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	3	5	122280246		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	3	6	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	4	2	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	4	3	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	4	4	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	4	5	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	4	6	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	5	2	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	5	3	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	5	4	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	5	5	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	5	6	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	6	2	73748282		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	6	3	3951832		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	6	4	0		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	6	5	32345813		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	6	6	110045927		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	7	2	78974535		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	7	3	4091832		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	7	4	0		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	7	5	32345813		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	7	6	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	8	2	135708152		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	8	3	104914222		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	8	4	16499530		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	8	5	0		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	8	6	257121904		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	9	2	145325259		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	9	3	110200225		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	9	4	15799530		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	9	5	0		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	9	6	271325014		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	10	2	429091620		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	10	3	194712723		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	10	4	65891487		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	10	5	0		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	10	6	689695830		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	11	2	459499667		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	11	3	203571065		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	11	4	85929323		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	11	5	0		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	11	6	749000055		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	12	2	723443927		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	12	3	324120595		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	12	4	82391017		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	12	5	821025380		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	12	6	1950980919		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t263	13	2	774711573		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t263	13	3	341706109		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t263	13	4	101728853		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t263	13	5	866622880		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t263	13	6	2084769415		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	0	2	73202674		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	0	3	20526818		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	0	4	0		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	0	5	4341517		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	0	6	98071009		action:p105-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	1	2	78390262		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	1	3	23827987		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	1	4	0		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	1	5	4527517		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	1	6	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	2	2	11693199		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	2	3	15000		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	2	4	0		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	2	5	132130965		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	2	6	143839164		action:p105-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	3	2	12521850		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	3	3	15000		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	3	4	0		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	3	5	122280246		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	3	6	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	4	2	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	4	3	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	4	4	0		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	4	5	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	4	6	652207085		action:p105-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	5	2	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	5	3	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	5	4	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	5	5	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	5	6	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	6	2	73748282		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	6	3	3951832		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	6	4	0		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	6	5	32345813		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	6	6	110045927		action:p105-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	7	2	78974535		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	7	3	4091832		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	7	4	0		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	7	5	32345813		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	7	6	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	8	2	135708152		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	8	3	111615993		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	8	4	12787732		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	8	5	0		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	8	6	260111877		action:p105-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	9	2	145325259		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	9	3	117685770		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	9	4	15240000		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	9	5	0		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	9	6	278251029		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	10	2	429091620		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	10	3	194512723		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	10	4	65891487		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	10	5	0		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	10	6	689495830		action:p105-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	11	2	459499667		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	11	3	203371065		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	11	4	77391487		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	11	5	0		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	11	6	740262219		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	12	2	723443927		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	12	3	330622366		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	12	4	78679219		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	12	5	821025380		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	12	6	1953770892		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p040-t505	13	2	774711573		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p040-t505	13	3	348991654		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
-p040-t505	13	4	92631487		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
-p040-t505	13	5	866622880		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
-p040-t505	13	6	2082957594		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	0	1	78390262		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	0	2	28355504		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	0	3	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	0	4	78390262		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	0	5	28355504		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	0	6	106745766		action:p105-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	1	1	12521850		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	1	2	122295246		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	1	3	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	1	4	12521850		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	1	5	122295246		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	1	6	134817096		action:p105-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	2	1	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	2	2	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	2	3	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	2	4	0		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	2	5	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	2	6	707469304		action:p105-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	3	1	78974535		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	3	2	36437645		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	3	3	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	3	4	78974535		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	3	5	36437645		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	3	6	115412180		action:p105-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	4	1	145325259		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	4	2	125999755		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	4	3	271325014		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	4	4	145325259		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	4	5	132925770		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	4	6	278251029		action:p105-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	5	1	459499667		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	5	2	289500388		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	5	3	749000055		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	5	4	459499667		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	5	5	280762552		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	5	6	740262219		action:p105-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	6	1	774711573		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	6	2	1310057842		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	6	3	2084769415		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p043-t258	6	4	774711573		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
-p043-t258	6	5	1308246021		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
-p043-t258	6	6	2082957594		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
-p110-t263	0	2	0		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	0	3	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	0	4	0		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	0	5	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	1	2	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	1	3	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	1	4	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	1	5	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	2	2	0		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	2	3	28267161		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	2	4	39943278		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	2	5	68210439		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	3	2	0		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	3	3	28267161		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	3	4	40143278		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	3	5	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	4	2	0		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	4	3	0		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	4	4	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	4	5	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	5	2	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	5	3	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	5	4	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	5	5	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	6	2	0		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	6	3	8705983		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	6	4	92895278		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	6	5	101601261		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	7	2	0		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	7	3	8705983		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	7	4	92451020		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	7	5	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	8	2	0		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	8	3	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	8	4	0		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	8	5	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	9	2	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	9	3	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	9	4	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	9	5	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	10	2	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	10	3	0		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	10	4	0		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	10	5	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	11	2	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	11	3	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	11	4	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	11	5	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	12	2	0		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	12	3	28691020		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	12	4	2178500		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	12	5	30869520		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	13	2	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	13	3	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	13	4	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	13	5	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	14	2	70678650		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	14	3	522766296		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	14	4	137367398		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	14	5	730812344		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t263	15	2	72584671		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t263	15	3	524247532		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t263	15	4	146930247		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t263	15	5	743762450		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	0	2	0		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	0	3	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	0	4	0		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	0	5	40173406		action:p185-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	1	2	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	1	3	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	1	4	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	1	5	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	2	2	0		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	2	3	28267161		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	2	4	39943278		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	2	5	68210439		action:p185-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	3	2	0		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	3	3	28267161		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	3	4	40143278		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	3	5	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	4	2	0		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	4	3	0		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	4	4	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	4	5	2350342		action:p185-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	5	2	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	5	3	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	5	4	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	5	5	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	6	2	0		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	6	3	8705983		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	6	4	92895278		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	6	5	101601261		action:p185-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	7	2	0		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	7	3	8705983		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	7	4	92451020		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	7	5	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	8	2	0		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	8	3	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	8	4	0		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	8	5	416928726		action:p185-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	9	2	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	9	3	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	9	4	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	9	5	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	10	2	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	10	3	0		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	10	4	0		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	10	5	70678650		action:p185-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	11	2	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	11	3	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	11	4	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	11	5	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	12	2	0		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	12	3	28691020		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	12	4	2178500		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	12	5	30869520		action:p185-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	13	2	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	13	3	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	13	4	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	13	5	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	14	2	70678650		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	14	3	522766296		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	14	4	137367398		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	14	5	730812344		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p110-t527	15	2	72584671		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p110-t527	15	3	524247532		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
-p110-t527	15	4	146930247		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
-p110-t527	15	5	743762450		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	0	1	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	0	2	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	0	3	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	0	4	0		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	0	5	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	0	6	40345662		action:p185-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	1	1	0		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	1	2	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	1	3	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	1	4	0		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	1	5	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	1	6	68410439		action:p185-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	2	1	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	2	2	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	2	3	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	2	4	0		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	2	5	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	2	6	2350342		action:p185-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	3	1	0		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	3	2	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	3	3	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	3	4	0		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	3	5	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	3	6	101157003		action:p185-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	4	1	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	4	2	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	4	3	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	4	4	0		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	4	5	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	4	6	446928726		action:p185-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	5	1	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	5	2	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	5	3	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	5	4	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	5	5	0		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	5	6	72584671		action:p185-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	6	1	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	6	2	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	6	3	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	6	4	0		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	6	5	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	6	6	11985607		action:p185-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	7	1	72584671		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	7	2	671177779		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	7	3	743762450		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p113-t258	7	4	72584671		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
-p113-t258	7	5	671177779		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
-p113-t258	7	6	743762450		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
-p174-t263	0	2	179455072		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	0	3	23710155		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	0	4	21050000		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	0	5	224215227		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	1	2	193600663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	1	3	11803000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	1	4	22050000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	1	5	227453663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	2	2	0		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	2	3	0		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	2	4	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	2	5	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	3	2	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	3	3	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	3	4	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	3	5	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	4	2	52586986		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	4	3	1597855		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	4	4	0		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	4	5	54184841		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	5	2	56732169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	5	3	1700000		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	5	4	0		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	5	5	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	6	2	232042058		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	6	3	25308010		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	6	4	116570225		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	6	5	373920293		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t263	7	2	250332832		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t263	7	3	13503000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t263	7	4	127800000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t263	7	5	391635832		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	0	2	179455072		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	0	3	23835155		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	0	4	21050000		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	0	5	224340227		action:p151-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	1	2	193600663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	1	3	11573000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	1	4	22050000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	1	5	227223663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	2	2	0		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	2	3	0		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	2	4	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	2	5	95520225		action:p151-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	3	2	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	3	3	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	3	4	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	3	5	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	4	2	52586986		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	4	3	1597855		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	4	4	0		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	4	5	54184841		action:p151-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	5	2	56732169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	5	3	1700000		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	5	4	0		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	5	5	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	6	2	232042058		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	6	3	25433010		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	6	4	116570225		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	6	5	374045293		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p174-t441	7	2	250332832		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p174-t441	7	3	13273000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
-p174-t441	7	4	127800000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
-p174-t441	7	5	391405832		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	0	1	193600663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	0	2	33853000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	0	3	227453663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	0	4	193600663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	0	5	33623000		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	0	6	227223663		action:p151-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	1	1	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	1	2	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	1	3	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	1	4	0		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	1	5	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	1	6	105750000		action:p151-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	2	1	56732169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	2	2	1700000		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	2	3	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	2	4	56732169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	2	5	1700000		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	2	6	58432169		action:p151-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	3	1	250332832		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	3	2	141303000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	3	3	391635832		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
-p176-t258	3	4	250332832		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
-p176-t258	3	5	141073000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
-p176-t258	3	6	391405832		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p014-t250	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
+p014-t250	*	2			grandeur:ae
+p014-t250	*	5			grandeur:cp
+p014-t250	0	*			etape:lfi exercice:2022 programme:p105
+p014-t250	1	*			etape:plf exercice:2023 programme:p105
+p014-t250	2	*			action:p105-01 etape:lfi exercice:2022 programme:p105
+p014-t250	3	*			action:p105-01 etape:plf exercice:2023 programme:p105
+p014-t250	4	*			action:p105-02 etape:lfi exercice:2022 programme:p105
+p014-t250	5	*			action:p105-02 etape:plf exercice:2023 programme:p105
+p014-t250	6	*			action:p105-04 etape:lfi exercice:2022 programme:p105
+p014-t250	7	*			action:p105-04 etape:plf exercice:2023 programme:p105
+p014-t250	8	*			action:p105-05 etape:lfi exercice:2022 programme:p105
+p014-t250	9	*			action:p105-05 etape:plf exercice:2023 programme:p105
+p014-t250	10	*			action:p105-06 etape:lfi exercice:2022 programme:p105
+p014-t250	11	*			action:p105-06 etape:plf exercice:2023 programme:p105
+p014-t250	12	*			action:p105-07 etape:lfi exercice:2022 programme:p105
+p014-t250	13	*			action:p105-07 etape:plf exercice:2023 programme:p105
+p014-t250	14	*			etape:lfi exercice:2022 programme:p185
+p014-t250	15	*			etape:plf exercice:2023 programme:p185
+p014-t250	16	*			action:p185-01 etape:lfi exercice:2022 programme:p185
+p014-t250	17	*			action:p185-01 etape:plf exercice:2023 programme:p185
+p014-t250	18	*			action:p185-02 etape:lfi exercice:2022 programme:p185
+p014-t250	19	*			action:p185-02 etape:plf exercice:2023 programme:p185
+p014-t250	20	*			action:p185-03 etape:lfi exercice:2022 programme:p185
+p014-t250	21	*			action:p185-03 etape:plf exercice:2023 programme:p185
+p014-t250	22	*			action:p185-04 etape:lfi exercice:2022 programme:p185
+p014-t250	23	*			action:p185-04 etape:plf exercice:2023 programme:p185
+p014-t250	24	*			action:p185-05 etape:lfi exercice:2022 programme:p185
+p014-t250	25	*			action:p185-05 etape:plf exercice:2023 programme:p185
+p014-t250	26	*			action:p185-06 etape:lfi exercice:2022 programme:p185
+p014-t250	27	*			action:p185-06 etape:plf exercice:2023 programme:p185
+p014-t250	28	*			action:p185-07 etape:lfi exercice:2022 programme:p185
+p014-t250	29	*			action:p185-07 etape:plf exercice:2023 programme:p185
+p014-t250	30	*			etape:lfi exercice:2022 programme:p151
+p014-t250	31	*			etape:plf exercice:2023 programme:p151
+p014-t250	32	*			action:p151-01 etape:lfi exercice:2022 programme:p151
+p014-t250	33	*			action:p151-01 etape:plf exercice:2023 programme:p151
+p014-t250	34	*			action:p151-02 etape:lfi exercice:2022 programme:p151
+p014-t250	35	*			action:p151-02 etape:plf exercice:2023 programme:p151
+p014-t250	36	*			action:p151-03 etape:lfi exercice:2022 programme:p151
+p014-t250	37	*			action:p151-03 etape:plf exercice:2023 programme:p151
+p014-t250	38	*			etape:lfi exercice:2022
+p014-t250	39	*			etape:plf exercice:2023
+p014-t250	0	2	1950980919		
+p014-t250	0	5	1953770892		
+p014-t250	1	2	2084769415		
+p014-t250	1	5	2082957594		
+p014-t250	2	2	98071009		
+p014-t250	2	5	98071009		
+p014-t250	3	2	106745766		
+p014-t250	3	5	106745766		
+p014-t250	4	2	143839164		
+p014-t250	4	5	143839164		
+p014-t250	5	2	134817096		
+p014-t250	5	5	134817096		
+p014-t250	6	2	652207085		
+p014-t250	6	5	652207085		
+p014-t250	7	2	707469304		
+p014-t250	7	5	707469304		
+p014-t250	8	2	110045927		
+p014-t250	8	5	110045927		
+p014-t250	9	2	115412180		
+p014-t250	9	5	115412180		
+p014-t250	10	2	257121904		
+p014-t250	10	5	260111877		
+p014-t250	11	2	271325014		
+p014-t250	11	5	278251029		
+p014-t250	12	2	689695830		
+p014-t250	12	5	689495830		
+p014-t250	13	2	749000055		
+p014-t250	13	5	740262219		
+p014-t250	14	2	730812344		
+p014-t250	14	5	730812344		
+p014-t250	15	2	743762450		
+p014-t250	15	5	743762450		
+p014-t250	16	2	40173406		
+p014-t250	16	5	40173406		
+p014-t250	17	2	40345662		
+p014-t250	17	5	40345662		
+p014-t250	18	2	68210439		
+p014-t250	18	5	68210439		
+p014-t250	19	2	68410439		
+p014-t250	19	5	68410439		
+p014-t250	20	2	2350342		
+p014-t250	20	5	2350342		
+p014-t250	21	2	2350342		
+p014-t250	21	5	2350342		
+p014-t250	22	2	101601261		
+p014-t250	22	5	101601261		
+p014-t250	23	2	101157003		
+p014-t250	23	5	101157003		
+p014-t250	24	2	416928726		
+p014-t250	24	5	416928726		
+p014-t250	25	2	446928726		
+p014-t250	25	5	446928726		
+p014-t250	26	2	70678650		
+p014-t250	26	5	70678650		
+p014-t250	27	2	72584671		
+p014-t250	27	5	72584671		
+p014-t250	28	2	30869520		
+p014-t250	28	5	30869520		
+p014-t250	29	2	11985607		
+p014-t250	29	5	11985607		
+p014-t250	30	2	373920293		
+p014-t250	30	5	374045293		
+p014-t250	31	2	391635832		
+p014-t250	31	5	391405832		
+p014-t250	32	2	224215227		
+p014-t250	32	5	224340227		
+p014-t250	33	2	227453663		
+p014-t250	33	5	227223663		
+p014-t250	34	2	95520225		
+p014-t250	34	5	95520225		
+p014-t250	35	2	105750000		
+p014-t250	35	5	105750000		
+p014-t250	36	2	54184841		
+p014-t250	36	5	54184841		
+p014-t250	37	2	58432169		
+p014-t250	37	5	58432169		
+p014-t250	38	2	3055713556		
+p014-t250	38	5	3058628529		
+p014-t250	39	2	3220167697		
+p014-t250	39	5	3218125876		
+p040-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t263	*	2			titre:t2
+p040-t263	*	3			titre:t3
+p040-t263	*	4			titre:t5
+p040-t263	*	5			titre:t6
+p040-t263	0	*			action:p105-01 etape:lfi exercice:2022
+p040-t263	1	*			action:p105-01 etape:plf exercice:2023
+p040-t263	2	*			action:p105-02 etape:lfi exercice:2022
+p040-t263	3	*			action:p105-02 etape:plf exercice:2023
+p040-t263	4	*			action:p105-04 etape:lfi exercice:2022
+p040-t263	5	*			action:p105-04 etape:plf exercice:2023
+p040-t263	6	*			action:p105-05 etape:lfi exercice:2022
+p040-t263	7	*			action:p105-05 etape:plf exercice:2023
+p040-t263	8	*			action:p105-06 etape:lfi exercice:2022
+p040-t263	9	*			action:p105-06 etape:plf exercice:2023
+p040-t263	10	*			action:p105-07 etape:lfi exercice:2022
+p040-t263	11	*			action:p105-07 etape:plf exercice:2023
+p040-t263	12	*			etape:lfi exercice:2022
+p040-t263	13	*			etape:plf exercice:2023
+p040-t263	0	2	73202674		
+p040-t263	0	3	20526818		
+p040-t263	0	4	0		
+p040-t263	0	5	4341517		
+p040-t263	0	6	98071009		
+p040-t263	1	2	78390262		
+p040-t263	1	3	23827987		
+p040-t263	1	4	0		
+p040-t263	1	5	4527517		
+p040-t263	1	6	106745766		
+p040-t263	2	2	11693199		
+p040-t263	2	3	15000		
+p040-t263	2	4	0		
+p040-t263	2	5	132130965		
+p040-t263	2	6	143839164		
+p040-t263	3	2	12521850		
+p040-t263	3	3	15000		
+p040-t263	3	4	0		
+p040-t263	3	5	122280246		
+p040-t263	3	6	134817096		
+p040-t263	4	2	0		
+p040-t263	4	3	0		
+p040-t263	4	4	0		
+p040-t263	4	5	652207085		
+p040-t263	4	6	652207085		
+p040-t263	5	2	0		
+p040-t263	5	3	0		
+p040-t263	5	4	0		
+p040-t263	5	5	707469304		
+p040-t263	5	6	707469304		
+p040-t263	6	2	73748282		
+p040-t263	6	3	3951832		
+p040-t263	6	4	0		
+p040-t263	6	5	32345813		
+p040-t263	6	6	110045927		
+p040-t263	7	2	78974535		
+p040-t263	7	3	4091832		
+p040-t263	7	4	0		
+p040-t263	7	5	32345813		
+p040-t263	7	6	115412180		
+p040-t263	8	2	135708152		
+p040-t263	8	3	104914222		
+p040-t263	8	4	16499530		
+p040-t263	8	5	0		
+p040-t263	8	6	257121904		
+p040-t263	9	2	145325259		
+p040-t263	9	3	110200225		
+p040-t263	9	4	15799530		
+p040-t263	9	5	0		
+p040-t263	9	6	271325014		
+p040-t263	10	2	429091620		
+p040-t263	10	3	194712723		
+p040-t263	10	4	65891487		
+p040-t263	10	5	0		
+p040-t263	10	6	689695830		
+p040-t263	11	2	459499667		
+p040-t263	11	3	203571065		
+p040-t263	11	4	85929323		
+p040-t263	11	5	0		
+p040-t263	11	6	749000055		
+p040-t263	12	2	723443927		
+p040-t263	12	3	324120595		
+p040-t263	12	4	82391017		
+p040-t263	12	5	821025380		
+p040-t263	12	6	1950980919		
+p040-t263	13	2	774711573		
+p040-t263	13	3	341706109		
+p040-t263	13	4	101728853		
+p040-t263	13	5	866622880		
+p040-t263	13	6	2084769415		
+p040-t505	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t505	*	2			titre:t2
+p040-t505	*	3			titre:t3
+p040-t505	*	4			titre:t5
+p040-t505	*	5			titre:t6
+p040-t505	0	*			action:p105-01 etape:lfi exercice:2022
+p040-t505	1	*			action:p105-01 etape:plf exercice:2023
+p040-t505	2	*			action:p105-02 etape:lfi exercice:2022
+p040-t505	3	*			action:p105-02 etape:plf exercice:2023
+p040-t505	4	*			action:p105-04 etape:lfi exercice:2022
+p040-t505	5	*			action:p105-04 etape:plf exercice:2023
+p040-t505	6	*			action:p105-05 etape:lfi exercice:2022
+p040-t505	7	*			action:p105-05 etape:plf exercice:2023
+p040-t505	8	*			action:p105-06 etape:lfi exercice:2022
+p040-t505	9	*			action:p105-06 etape:plf exercice:2023
+p040-t505	10	*			action:p105-07 etape:lfi exercice:2022
+p040-t505	11	*			action:p105-07 etape:plf exercice:2023
+p040-t505	12	*			etape:lfi exercice:2022
+p040-t505	13	*			etape:plf exercice:2023
+p040-t505	0	2	73202674		
+p040-t505	0	3	20526818		
+p040-t505	0	4	0		
+p040-t505	0	5	4341517		
+p040-t505	0	6	98071009		
+p040-t505	1	2	78390262		
+p040-t505	1	3	23827987		
+p040-t505	1	4	0		
+p040-t505	1	5	4527517		
+p040-t505	1	6	106745766		
+p040-t505	2	2	11693199		
+p040-t505	2	3	15000		
+p040-t505	2	4	0		
+p040-t505	2	5	132130965		
+p040-t505	2	6	143839164		
+p040-t505	3	2	12521850		
+p040-t505	3	3	15000		
+p040-t505	3	4	0		
+p040-t505	3	5	122280246		
+p040-t505	3	6	134817096		
+p040-t505	4	2	0		
+p040-t505	4	3	0		
+p040-t505	4	4	0		
+p040-t505	4	5	652207085		
+p040-t505	4	6	652207085		
+p040-t505	5	2	0		
+p040-t505	5	3	0		
+p040-t505	5	4	0		
+p040-t505	5	5	707469304		
+p040-t505	5	6	707469304		
+p040-t505	6	2	73748282		
+p040-t505	6	3	3951832		
+p040-t505	6	4	0		
+p040-t505	6	5	32345813		
+p040-t505	6	6	110045927		
+p040-t505	7	2	78974535		
+p040-t505	7	3	4091832		
+p040-t505	7	4	0		
+p040-t505	7	5	32345813		
+p040-t505	7	6	115412180		
+p040-t505	8	2	135708152		
+p040-t505	8	3	111615993		
+p040-t505	8	4	12787732		
+p040-t505	8	5	0		
+p040-t505	8	6	260111877		
+p040-t505	9	2	145325259		
+p040-t505	9	3	117685770		
+p040-t505	9	4	15240000		
+p040-t505	9	5	0		
+p040-t505	9	6	278251029		
+p040-t505	10	2	429091620		
+p040-t505	10	3	194512723		
+p040-t505	10	4	65891487		
+p040-t505	10	5	0		
+p040-t505	10	6	689495830		
+p040-t505	11	2	459499667		
+p040-t505	11	3	203371065		
+p040-t505	11	4	77391487		
+p040-t505	11	5	0		
+p040-t505	11	6	740262219		
+p040-t505	12	2	723443927		
+p040-t505	12	3	330622366		
+p040-t505	12	4	78679219		
+p040-t505	12	5	821025380		
+p040-t505	12	6	1953770892		
+p040-t505	13	2	774711573		
+p040-t505	13	3	348991654		
+p040-t505	13	4	92631487		
+p040-t505	13	5	866622880		
+p040-t505	13	6	2082957594		
+p043-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p043-t258	*	1			grandeur:ae titre:t2
+p043-t258	*	2			grandeur:ae titre:hors-t2
+p043-t258	*	3			grandeur:ae
+p043-t258	*	4			grandeur:cp titre:t2
+p043-t258	*	5			grandeur:cp titre:hors-t2
+p043-t258	*	6			grandeur:cp
+p043-t258	0	*			action:p105-01
+p043-t258	1	*			action:p105-02
+p043-t258	2	*			action:p105-04
+p043-t258	3	*			action:p105-05
+p043-t258	4	*			action:p105-06
+p043-t258	5	*			action:p105-07
+p043-t258	0	1	78390262		
+p043-t258	0	2	28355504		
+p043-t258	0	3	106745766		
+p043-t258	0	4	78390262		
+p043-t258	0	5	28355504		
+p043-t258	0	6	106745766		
+p043-t258	1	1	12521850		
+p043-t258	1	2	122295246		
+p043-t258	1	3	134817096		
+p043-t258	1	4	12521850		
+p043-t258	1	5	122295246		
+p043-t258	1	6	134817096		
+p043-t258	2	1	0		
+p043-t258	2	2	707469304		
+p043-t258	2	3	707469304		
+p043-t258	2	4	0		
+p043-t258	2	5	707469304		
+p043-t258	2	6	707469304		
+p043-t258	3	1	78974535		
+p043-t258	3	2	36437645		
+p043-t258	3	3	115412180		
+p043-t258	3	4	78974535		
+p043-t258	3	5	36437645		
+p043-t258	3	6	115412180		
+p043-t258	4	1	145325259		
+p043-t258	4	2	125999755		
+p043-t258	4	3	271325014		
+p043-t258	4	4	145325259		
+p043-t258	4	5	132925770		
+p043-t258	4	6	278251029		
+p043-t258	5	1	459499667		
+p043-t258	5	2	289500388		
+p043-t258	5	3	749000055		
+p043-t258	5	4	459499667		
+p043-t258	5	5	280762552		
+p043-t258	5	6	740262219		
+p043-t258	6	1	774711573		
+p043-t258	6	2	1310057842		
+p043-t258	6	3	2084769415		
+p043-t258	6	4	774711573		
+p043-t258	6	5	1308246021		
+p043-t258	6	6	2082957594		
+p110-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p110-t263	*	2			titre:t2
+p110-t263	*	3			titre:t3
+p110-t263	*	4			titre:t6
+p110-t263	0	*			action:p185-01 etape:lfi exercice:2022
+p110-t263	1	*			action:p185-01 etape:plf exercice:2023
+p110-t263	2	*			action:p185-02 etape:lfi exercice:2022
+p110-t263	3	*			action:p185-02 etape:plf exercice:2023
+p110-t263	4	*			action:p185-03 etape:lfi exercice:2022
+p110-t263	5	*			action:p185-03 etape:plf exercice:2023
+p110-t263	6	*			action:p185-04 etape:lfi exercice:2022
+p110-t263	7	*			action:p185-04 etape:plf exercice:2023
+p110-t263	8	*			action:p185-05 etape:lfi exercice:2022
+p110-t263	9	*			action:p185-05 etape:plf exercice:2023
+p110-t263	10	*			action:p185-06 etape:lfi exercice:2022
+p110-t263	11	*			action:p185-06 etape:plf exercice:2023
+p110-t263	12	*			action:p185-07 etape:lfi exercice:2022
+p110-t263	13	*			action:p185-07 etape:plf exercice:2023
+p110-t263	14	*			etape:lfi exercice:2022
+p110-t263	15	*			etape:plf exercice:2023
+p110-t263	0	2	0		
+p110-t263	0	3	40173406		
+p110-t263	0	4	0		
+p110-t263	0	5	40173406		
+p110-t263	1	2	0		
+p110-t263	1	3	40345662		
+p110-t263	1	4	0		
+p110-t263	1	5	40345662		
+p110-t263	2	2	0		
+p110-t263	2	3	28267161		
+p110-t263	2	4	39943278		
+p110-t263	2	5	68210439		
+p110-t263	3	2	0		
+p110-t263	3	3	28267161		
+p110-t263	3	4	40143278		
+p110-t263	3	5	68410439		
+p110-t263	4	2	0		
+p110-t263	4	3	0		
+p110-t263	4	4	2350342		
+p110-t263	4	5	2350342		
+p110-t263	5	2	0		
+p110-t263	5	3	0		
+p110-t263	5	4	2350342		
+p110-t263	5	5	2350342		
+p110-t263	6	2	0		
+p110-t263	6	3	8705983		
+p110-t263	6	4	92895278		
+p110-t263	6	5	101601261		
+p110-t263	7	2	0		
+p110-t263	7	3	8705983		
+p110-t263	7	4	92451020		
+p110-t263	7	5	101157003		
+p110-t263	8	2	0		
+p110-t263	8	3	416928726		
+p110-t263	8	4	0		
+p110-t263	8	5	416928726		
+p110-t263	9	2	0		
+p110-t263	9	3	446928726		
+p110-t263	9	4	0		
+p110-t263	9	5	446928726		
+p110-t263	10	2	70678650		
+p110-t263	10	3	0		
+p110-t263	10	4	0		
+p110-t263	10	5	70678650		
+p110-t263	11	2	72584671		
+p110-t263	11	3	0		
+p110-t263	11	4	0		
+p110-t263	11	5	72584671		
+p110-t263	12	2	0		
+p110-t263	12	3	28691020		
+p110-t263	12	4	2178500		
+p110-t263	12	5	30869520		
+p110-t263	13	2	0		
+p110-t263	13	3	0		
+p110-t263	13	4	11985607		
+p110-t263	13	5	11985607		
+p110-t263	14	2	70678650		
+p110-t263	14	3	522766296		
+p110-t263	14	4	137367398		
+p110-t263	14	5	730812344		
+p110-t263	15	2	72584671		
+p110-t263	15	3	524247532		
+p110-t263	15	4	146930247		
+p110-t263	15	5	743762450		
+p110-t527	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p110-t527	*	2			titre:t2
+p110-t527	*	3			titre:t3
+p110-t527	*	4			titre:t6
+p110-t527	0	*			action:p185-01 etape:lfi exercice:2022
+p110-t527	1	*			action:p185-01 etape:plf exercice:2023
+p110-t527	2	*			action:p185-02 etape:lfi exercice:2022
+p110-t527	3	*			action:p185-02 etape:plf exercice:2023
+p110-t527	4	*			action:p185-03 etape:lfi exercice:2022
+p110-t527	5	*			action:p185-03 etape:plf exercice:2023
+p110-t527	6	*			action:p185-04 etape:lfi exercice:2022
+p110-t527	7	*			action:p185-04 etape:plf exercice:2023
+p110-t527	8	*			action:p185-05 etape:lfi exercice:2022
+p110-t527	9	*			action:p185-05 etape:plf exercice:2023
+p110-t527	10	*			action:p185-06 etape:lfi exercice:2022
+p110-t527	11	*			action:p185-06 etape:plf exercice:2023
+p110-t527	12	*			action:p185-07 etape:lfi exercice:2022
+p110-t527	13	*			action:p185-07 etape:plf exercice:2023
+p110-t527	14	*			etape:lfi exercice:2022
+p110-t527	15	*			etape:plf exercice:2023
+p110-t527	0	2	0		
+p110-t527	0	3	40173406		
+p110-t527	0	4	0		
+p110-t527	0	5	40173406		
+p110-t527	1	2	0		
+p110-t527	1	3	40345662		
+p110-t527	1	4	0		
+p110-t527	1	5	40345662		
+p110-t527	2	2	0		
+p110-t527	2	3	28267161		
+p110-t527	2	4	39943278		
+p110-t527	2	5	68210439		
+p110-t527	3	2	0		
+p110-t527	3	3	28267161		
+p110-t527	3	4	40143278		
+p110-t527	3	5	68410439		
+p110-t527	4	2	0		
+p110-t527	4	3	0		
+p110-t527	4	4	2350342		
+p110-t527	4	5	2350342		
+p110-t527	5	2	0		
+p110-t527	5	3	0		
+p110-t527	5	4	2350342		
+p110-t527	5	5	2350342		
+p110-t527	6	2	0		
+p110-t527	6	3	8705983		
+p110-t527	6	4	92895278		
+p110-t527	6	5	101601261		
+p110-t527	7	2	0		
+p110-t527	7	3	8705983		
+p110-t527	7	4	92451020		
+p110-t527	7	5	101157003		
+p110-t527	8	2	0		
+p110-t527	8	3	416928726		
+p110-t527	8	4	0		
+p110-t527	8	5	416928726		
+p110-t527	9	2	0		
+p110-t527	9	3	446928726		
+p110-t527	9	4	0		
+p110-t527	9	5	446928726		
+p110-t527	10	2	70678650		
+p110-t527	10	3	0		
+p110-t527	10	4	0		
+p110-t527	10	5	70678650		
+p110-t527	11	2	72584671		
+p110-t527	11	3	0		
+p110-t527	11	4	0		
+p110-t527	11	5	72584671		
+p110-t527	12	2	0		
+p110-t527	12	3	28691020		
+p110-t527	12	4	2178500		
+p110-t527	12	5	30869520		
+p110-t527	13	2	0		
+p110-t527	13	3	0		
+p110-t527	13	4	11985607		
+p110-t527	13	5	11985607		
+p110-t527	14	2	70678650		
+p110-t527	14	3	522766296		
+p110-t527	14	4	137367398		
+p110-t527	14	5	730812344		
+p110-t527	15	2	72584671		
+p110-t527	15	3	524247532		
+p110-t527	15	4	146930247		
+p110-t527	15	5	743762450		
+p113-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p113-t258	*	1			grandeur:ae titre:t2
+p113-t258	*	2			grandeur:ae titre:hors-t2
+p113-t258	*	3			grandeur:ae
+p113-t258	*	4			grandeur:cp titre:t2
+p113-t258	*	5			grandeur:cp titre:hors-t2
+p113-t258	*	6			grandeur:cp
+p113-t258	0	*			action:p185-01
+p113-t258	1	*			action:p185-02
+p113-t258	2	*			action:p185-03
+p113-t258	3	*			action:p185-04
+p113-t258	4	*			action:p185-05
+p113-t258	5	*			action:p185-06
+p113-t258	6	*			action:p185-07
+p113-t258	0	1	0		
+p113-t258	0	2	40345662		
+p113-t258	0	3	40345662		
+p113-t258	0	4	0		
+p113-t258	0	5	40345662		
+p113-t258	0	6	40345662		
+p113-t258	1	1	0		
+p113-t258	1	2	68410439		
+p113-t258	1	3	68410439		
+p113-t258	1	4	0		
+p113-t258	1	5	68410439		
+p113-t258	1	6	68410439		
+p113-t258	2	1	0		
+p113-t258	2	2	2350342		
+p113-t258	2	3	2350342		
+p113-t258	2	4	0		
+p113-t258	2	5	2350342		
+p113-t258	2	6	2350342		
+p113-t258	3	1	0		
+p113-t258	3	2	101157003		
+p113-t258	3	3	101157003		
+p113-t258	3	4	0		
+p113-t258	3	5	101157003		
+p113-t258	3	6	101157003		
+p113-t258	4	1	0		
+p113-t258	4	2	446928726		
+p113-t258	4	3	446928726		
+p113-t258	4	4	0		
+p113-t258	4	5	446928726		
+p113-t258	4	6	446928726		
+p113-t258	5	1	72584671		
+p113-t258	5	2	0		
+p113-t258	5	3	72584671		
+p113-t258	5	4	72584671		
+p113-t258	5	5	0		
+p113-t258	5	6	72584671		
+p113-t258	6	1	0		
+p113-t258	6	2	11985607		
+p113-t258	6	3	11985607		
+p113-t258	6	4	0		
+p113-t258	6	5	11985607		
+p113-t258	6	6	11985607		
+p113-t258	7	1	72584671		
+p113-t258	7	2	671177779		
+p113-t258	7	3	743762450		
+p113-t258	7	4	72584671		
+p113-t258	7	5	671177779		
+p113-t258	7	6	743762450		
+p174-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p174-t263	*	2			titre:t2
+p174-t263	*	3			titre:t3
+p174-t263	*	4			titre:t6
+p174-t263	0	*			action:p151-01 etape:lfi exercice:2022
+p174-t263	1	*			action:p151-01 etape:plf exercice:2023
+p174-t263	2	*			action:p151-02 etape:lfi exercice:2022
+p174-t263	3	*			action:p151-02 etape:plf exercice:2023
+p174-t263	4	*			action:p151-03 etape:lfi exercice:2022
+p174-t263	5	*			action:p151-03 etape:plf exercice:2023
+p174-t263	6	*			etape:lfi exercice:2022
+p174-t263	7	*			etape:plf exercice:2023
+p174-t263	0	2	179455072		
+p174-t263	0	3	23710155		
+p174-t263	0	4	21050000		
+p174-t263	0	5	224215227		
+p174-t263	1	2	193600663		
+p174-t263	1	3	11803000		
+p174-t263	1	4	22050000		
+p174-t263	1	5	227453663		
+p174-t263	2	2	0		
+p174-t263	2	3	0		
+p174-t263	2	4	95520225		
+p174-t263	2	5	95520225		
+p174-t263	3	2	0		
+p174-t263	3	3	0		
+p174-t263	3	4	105750000		
+p174-t263	3	5	105750000		
+p174-t263	4	2	52586986		
+p174-t263	4	3	1597855		
+p174-t263	4	4	0		
+p174-t263	4	5	54184841		
+p174-t263	5	2	56732169		
+p174-t263	5	3	1700000		
+p174-t263	5	4	0		
+p174-t263	5	5	58432169		
+p174-t263	6	2	232042058		
+p174-t263	6	3	25308010		
+p174-t263	6	4	116570225		
+p174-t263	6	5	373920293		
+p174-t263	7	2	250332832		
+p174-t263	7	3	13503000		
+p174-t263	7	4	127800000		
+p174-t263	7	5	391635832		
+p174-t441	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p174-t441	*	2			titre:t2
+p174-t441	*	3			titre:t3
+p174-t441	*	4			titre:t6
+p174-t441	0	*			action:p151-01 etape:lfi exercice:2022
+p174-t441	1	*			action:p151-01 etape:plf exercice:2023
+p174-t441	2	*			action:p151-02 etape:lfi exercice:2022
+p174-t441	3	*			action:p151-02 etape:plf exercice:2023
+p174-t441	4	*			action:p151-03 etape:lfi exercice:2022
+p174-t441	5	*			action:p151-03 etape:plf exercice:2023
+p174-t441	6	*			etape:lfi exercice:2022
+p174-t441	7	*			etape:plf exercice:2023
+p174-t441	0	2	179455072		
+p174-t441	0	3	23835155		
+p174-t441	0	4	21050000		
+p174-t441	0	5	224340227		
+p174-t441	1	2	193600663		
+p174-t441	1	3	11573000		
+p174-t441	1	4	22050000		
+p174-t441	1	5	227223663		
+p174-t441	2	2	0		
+p174-t441	2	3	0		
+p174-t441	2	4	95520225		
+p174-t441	2	5	95520225		
+p174-t441	3	2	0		
+p174-t441	3	3	0		
+p174-t441	3	4	105750000		
+p174-t441	3	5	105750000		
+p174-t441	4	2	52586986		
+p174-t441	4	3	1597855		
+p174-t441	4	4	0		
+p174-t441	4	5	54184841		
+p174-t441	5	2	56732169		
+p174-t441	5	3	1700000		
+p174-t441	5	4	0		
+p174-t441	5	5	58432169		
+p174-t441	6	2	232042058		
+p174-t441	6	3	25433010		
+p174-t441	6	4	116570225		
+p174-t441	6	5	374045293		
+p174-t441	7	2	250332832		
+p174-t441	7	3	13273000		
+p174-t441	7	4	127800000		
+p174-t441	7	5	391405832		
+p176-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p176-t258	*	1			grandeur:ae titre:t2
+p176-t258	*	2			grandeur:ae titre:hors-t2
+p176-t258	*	3			grandeur:ae
+p176-t258	*	4			grandeur:cp titre:t2
+p176-t258	*	5			grandeur:cp titre:hors-t2
+p176-t258	*	6			grandeur:cp
+p176-t258	0	*			action:p151-01
+p176-t258	1	*			action:p151-02
+p176-t258	2	*			action:p151-03
+p176-t258	0	1	193600663		
+p176-t258	0	2	33853000		
+p176-t258	0	3	227453663		
+p176-t258	0	4	193600663		
+p176-t258	0	5	33623000		
+p176-t258	0	6	227223663		
+p176-t258	1	1	0		
+p176-t258	1	2	105750000		
+p176-t258	1	3	105750000		
+p176-t258	1	4	0		
+p176-t258	1	5	105750000		
+p176-t258	1	6	105750000		
+p176-t258	2	1	56732169		
+p176-t258	2	2	1700000		
+p176-t258	2	3	58432169		
+p176-t258	2	4	56732169		
+p176-t258	2	5	1700000		
+p176-t258	2	6	58432169		
+p176-t258	3	1	250332832		
+p176-t258	3	2	141303000		
+p176-t258	3	3	391635832		
+p176-t258	3	4	250332832		
+p176-t258	3	5	141073000		
+p176-t258	3	6	391405832		

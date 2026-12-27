@@ -1,147 +1,218 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t419	0	1	356400000000	1000000000	budget:budget-general categorie-recette:recettes-fiscales etape:execution exercice:2025 grandeur:recette-nette unite:euro
-p008-t419	0	2	363600000000	1000000000	budget:budget-general categorie-recette:recettes-fiscales etape:lfi exercice:2026 grandeur:recette-nette unite:euro
-p008-t419	0	3	357700000000	1000000000	budget:budget-general categorie-recette:recettes-fiscales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette unite:euro
-p008-t419	0	5	375700000000	1000000000	budget:budget-general categorie-recette:recettes-fiscales etape:plf exercice:2027 grandeur:recette-nette unite:euro
-p008-t419	1	1	94900000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p008-t419	1	2	99800000000	1000000000	budget:budget-general etape:lfi exercice:2026 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p008-t419	1	3	96800000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p008-t419	1	5	102500000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p008-t419	2	1	59900000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:impot-sur-les-societes unite:euro
-p008-t419	2	2	61600000000	1000000000	budget:budget-general etape:lfi exercice:2026 grandeur:recette-nette impot:impot-sur-les-societes unite:euro
-p008-t419	2	3	60300000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:impot-sur-les-societes unite:euro
-p008-t419	2	5	58500000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:impot-sur-les-societes unite:euro
-p008-t419	3	1	25200000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:accise-sur-les-energies unite:euro
-p008-t419	3	2	23500000000	1000000000	budget:budget-general etape:lfi exercice:2026 grandeur:recette-nette impot:accise-sur-les-energies unite:euro
-p008-t419	3	3	21600000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:accise-sur-les-energies unite:euro
-p008-t419	3	5	23500000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:accise-sur-les-energies unite:euro
-p008-t419	4	1	98100000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p008-t419	4	2	99800000000	1000000000	budget:budget-general etape:lfi exercice:2026 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p008-t419	4	3	99700000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p008-t419	4	5	107000000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p008-t419	5	1	78300000000	1000000000	budget:budget-general categorie-recette:autres-recettes-fiscales etape:execution exercice:2025 grandeur:recette-nette unite:euro
-p008-t419	5	2	78900000000	1000000000	budget:budget-general categorie-recette:autres-recettes-fiscales etape:lfi exercice:2026 grandeur:recette-nette unite:euro
-p008-t419	5	3	79300000000	1000000000	budget:budget-general categorie-recette:autres-recettes-fiscales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette unite:euro
-p008-t419	5	5	84200000000	1000000000	budget:budget-general categorie-recette:autres-recettes-fiscales etape:plf exercice:2027 grandeur:recette-nette unite:euro
-p008-t419	6	1	24000000000	1000000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:execution exercice:2025 grandeur:recette unite:euro
-p008-t419	6	2	28900000000	1000000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:lfi exercice:2026 grandeur:recette unite:euro
-p008-t419	6	3	33600000000	1000000000	budget:budget-general categorie-recette:recettes-non-fiscales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette unite:euro
-p008-t419	6	5	16700000000	1000000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:plf exercice:2027 grandeur:recette unite:euro
-p008-t419	7	1	380400000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette unite:euro
-p008-t419	7	2	392500000000	1000000000	budget:budget-general etape:lfi exercice:2026 grandeur:recette unite:euro
-p008-t419	7	3	391300000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette unite:euro
-p008-t419	7	5	392400000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette unite:euro
-p018-t113	0	1	119500000000	1000000000	etape:execution exercice:2025 grandeur:recette-brute impot:impot-sur-le-revenu unite:euro
-p018-t113	0	2	122100000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-brute impot:impot-sur-le-revenu unite:euro
-p018-t113	0	3	127600000000	1000000000	etape:plf exercice:2027 grandeur:recette-brute impot:impot-sur-le-revenu unite:euro
-p018-t113	1	1	87400000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:prelevement-a-la-source unite:euro
-p018-t113	1	2	90900000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:prelevement-a-la-source unite:euro
-p018-t113	1	3	92700000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:prelevement-a-la-source unite:euro
-p018-t113	2	1	68500000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:retenue-a-la-source unite:euro
-p018-t113	2	2	71600000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:retenue-a-la-source unite:euro
-p018-t113	2	3	73200000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:retenue-a-la-source unite:euro
-p018-t113	3	1	19200000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
-p018-t113	3	2	19500000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
-p018-t113	3	3	19800000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
-p018-t113	4	1	-300000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
-p018-t113	4	2	-300000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
-p018-t113	4	3	-300000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
-p018-t113	5	1	32100000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
-p018-t113	5	2	31200000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
-p018-t113	5	3	34900000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
-p018-t113	6	1	19800000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
-p018-t113	6	2	19900000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
-p018-t113	6	3	23300000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
-p018-t113	7	1	1600000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
-p018-t113	7	2	1300000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
-p018-t113	7	3	1300000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
-p018-t113	8	1	1900000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
-p018-t113	8	2	1600000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
-p018-t113	8	3	1600000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
-p018-t113	9	1	900000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
-p018-t113	9	2	900000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
-p018-t113	9	3	1000000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
-p018-t113	10	1	7900000000	1000000000	etape:execution exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
-p018-t113	10	2	7500000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
-p018-t113	10	3	7800000000	1000000000	etape:plf exercice:2027 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
-p018-t113	11	1	24600000000	1000000000	etape:execution exercice:2025 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
-p018-t113	11	2	25300000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
-p018-t113	11	3	25100000000	1000000000	etape:plf exercice:2027 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
-p018-t113	12	1	94900000000	1000000000	etape:execution exercice:2025 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p018-t113	12	2	96800000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p018-t113	12	3	102500000000	1000000000	etape:plf exercice:2027 grandeur:recette-nette impot:impot-sur-le-revenu unite:euro
-p035-t113	0	1	31300000000	1000000000	etape:execution exercice:2025 grandeur:recette-brute impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	0	2	30200000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-brute impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	0	3	31000000000	1000000000	etape:plf exercice:2027 grandeur:recette-brute impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	1	1	-11900000000	1000000000	administration:collectivites-locales etape:execution exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	1	2	-11800000000	1000000000	administration:collectivites-locales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	1	3	-11600000000	1000000000	administration:collectivites-locales etape:plf exercice:2027 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	2	1	-1200000000	1000000000	administration:afitf etape:execution exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	2	2	-1500000000	1000000000	administration:afitf edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	2	3	-1300000000	1000000000	administration:afitf etape:plf exercice:2027 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	3	1	-200000000	1000000000	composante:fraction-zni--fraction-cspe--autres etape:execution exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	3	2	-300000000	1000000000	composante:fraction-zni--fraction-cspe--autres edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	3	3	-300000000	1000000000	composante:fraction-zni--fraction-cspe--autres etape:plf exercice:2027 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	4	1	18000000000	1000000000	etape:execution exercice:2025 ligne-recette:1501 unite:euro
-p035-t113	4	2	16600000000.000002	1000000000	edition:2027 etape:prevision-revisee exercice:2026 ligne-recette:1501 unite:euro
-p035-t113	4	3	17800000000	1000000000	etape:plf exercice:2027 ligne-recette:1501 unite:euro
-p035-t113	5	1	-1700000000	1000000000	etape:execution exercice:2025 grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	5	2	-1500000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	5	3	-1500000000	1000000000	etape:plf exercice:2027 grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	6	1	16300000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	6	2	15100000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:accise-sur-les-produits-energetiques unite:euro
-p035-t113	6	3	16300000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:accise-sur-les-produits-energetiques unite:euro
-p036-t258	0	1	3600000000	1000000000	etape:execution exercice:2025 grandeur:recette-brute impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	0	2	3200000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-brute impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	0	3	3300000000	1000000000	etape:plf exercice:2027 grandeur:recette-brute impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	1	1	0	1000000000	composante:transferts-zni-et-cea etape:execution exercice:2025 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	1	2	-1000000000	1000000000	composante:transferts-zni-et-cea edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	1	3	-1100000000	1000000000	composante:transferts-zni-et-cea etape:plf exercice:2027 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	2	1	3600000000	1000000000	etape:execution exercice:2025 ligne-recette:1502 unite:euro
-p036-t258	2	2	2200000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 ligne-recette:1502 unite:euro
-p036-t258	2	3	2200000000	1000000000	etape:plf exercice:2027 ligne-recette:1502 unite:euro
-p036-t258	3	1	-100000000	1000000000	etape:execution exercice:2025 grandeur:remboursements-et-degrevements impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	3	2	-100000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:remboursements-et-degrevements impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	3	3	-100000000	1000000000	etape:plf exercice:2027 grandeur:remboursements-et-degrevements impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	4	1	3500000000	1000000000	etape:execution exercice:2025 grandeur:recette-nette impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	4	2	2100000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:accise-sur-les-gaz-naturels unite:euro
-p036-t258	4	3	2000000000	1000000000	etape:plf exercice:2027 grandeur:recette-nette impot:accise-sur-les-gaz-naturels unite:euro
-p037-t338	0	1	8199999999.999999	1000000000	etape:execution exercice:2025 grandeur:recette-brute impot:accise-sur-l-electricite unite:euro
-p037-t338	0	2	9100000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-brute impot:accise-sur-l-electricite unite:euro
-p037-t338	0	3	10300000000	1000000000	etape:plf exercice:2027 grandeur:recette-brute impot:accise-sur-l-electricite unite:euro
-p037-t338	1	1	-2400000000	1000000000	administration:collectivites-locales etape:execution exercice:2025 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	1	2	-2400000000	1000000000	administration:collectivites-locales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	1	3	-2500000000	1000000000	administration:collectivites-locales etape:plf exercice:2027 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	2	1	-300000000	1000000000	composante:autres-transferts-zni-cas-face-cea etape:execution exercice:2025 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	2	2	-2200000000	1000000000	composante:autres-transferts-zni-cas-face-cea edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	2	3	-2500000000	1000000000	composante:autres-transferts-zni-cas-face-cea etape:plf exercice:2027 grandeur:recette impot:accise-sur-l-electricite unite:euro
-p037-t338	3	1	5500000000	1000000000	etape:execution exercice:2025 ligne-recette:1503 unite:euro
-p037-t338	3	2	4600000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 ligne-recette:1503 unite:euro
-p037-t338	3	3	5300000000	1000000000	etape:plf exercice:2027 ligne-recette:1503 unite:euro
-p037-t338	4	1	-100000000	1000000000	etape:execution exercice:2025 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
-p037-t338	4	2	-200000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
-p037-t338	4	3	-200000000	1000000000	etape:plf exercice:2027 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
-p037-t338	5	1	5400000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
-p037-t338	5	2	4400000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
-p037-t338	5	3	5100000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
-p041-t129	0	1	288900000000	1000000000	etape:execution exercice:2025 grandeur:recette-brute impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	0	2	294300000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-brute impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	0	3	300900000000	1000000000	etape:plf exercice:2027 grandeur:recette-brute impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	1	1	-77200000000	1000000000	etape:execution exercice:2025 grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	1	2	-78800000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	1	3	-80100000000	1000000000	etape:plf exercice:2027 grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	2	1	211700000000	1000000000	etape:execution exercice:2025 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	2	2	215500000000	1000000000	edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	2	3	220900000000	1000000000	etape:plf exercice:2027 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	3	1	-57000000000	1000000000	administration:securite-sociale etape:execution exercice:2025 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	3	2	-58400000000	1000000000	administration:securite-sociale edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	3	3	-56800000000	1000000000	administration:securite-sociale etape:plf exercice:2027 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	4	1	-52700000000	1000000000	administration:collectivites-locales etape:execution exercice:2025 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	4	2	-53500000000	1000000000	administration:collectivites-locales edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	4	3	-53300000000	1000000000	administration:collectivites-locales etape:plf exercice:2027 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	5	1	-4000000000	1000000000	administration:audiovisuel-public etape:execution exercice:2025 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	5	2	-3800000000	1000000000	administration:audiovisuel-public edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	5	3	-3800000000	1000000000	administration:audiovisuel-public etape:plf exercice:2027 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	6	1	98100000000	1000000000	budget:budget-general etape:execution exercice:2025 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	6	2	99700000000	1000000000	budget:budget-general edition:2027 etape:prevision-revisee exercice:2026 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p041-t129	6	3	107000000000	1000000000	budget:budget-general etape:plf exercice:2027 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p008-t419	*	*			budget:budget-general unite:euro
+p008-t419	*	1			etape:execution exercice:2025
+p008-t419	*	2			etape:lfi exercice:2026
+p008-t419	*	3			edition:2027 etape:prevision-revisee exercice:2026
+p008-t419	*	5			etape:plf exercice:2027
+p008-t419	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
+p008-t419	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
+p008-t419	2	*			grandeur:recette-nette impot:impot-sur-les-societes
+p008-t419	3	*			grandeur:recette-nette impot:accise-sur-les-energies
+p008-t419	4	*			grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p008-t419	5	*			categorie-recette:autres-recettes-fiscales grandeur:recette-nette
+p008-t419	6	*			categorie-recette:recettes-non-fiscales grandeur:recette
+p008-t419	7	*			grandeur:recette
+p008-t419	0	1	356400000000	1000000000	
+p008-t419	0	2	363600000000	1000000000	
+p008-t419	0	3	357700000000	1000000000	
+p008-t419	0	5	375700000000	1000000000	
+p008-t419	1	1	94900000000	1000000000	
+p008-t419	1	2	99800000000	1000000000	
+p008-t419	1	3	96800000000	1000000000	
+p008-t419	1	5	102500000000	1000000000	
+p008-t419	2	1	59900000000	1000000000	
+p008-t419	2	2	61600000000	1000000000	
+p008-t419	2	3	60300000000	1000000000	
+p008-t419	2	5	58500000000	1000000000	
+p008-t419	3	1	25200000000	1000000000	
+p008-t419	3	2	23500000000	1000000000	
+p008-t419	3	3	21600000000	1000000000	
+p008-t419	3	5	23500000000	1000000000	
+p008-t419	4	1	98100000000	1000000000	
+p008-t419	4	2	99800000000	1000000000	
+p008-t419	4	3	99700000000	1000000000	
+p008-t419	4	5	107000000000	1000000000	
+p008-t419	5	1	78300000000	1000000000	
+p008-t419	5	2	78900000000	1000000000	
+p008-t419	5	3	79300000000	1000000000	
+p008-t419	5	5	84200000000	1000000000	
+p008-t419	6	1	24000000000	1000000000	
+p008-t419	6	2	28900000000	1000000000	
+p008-t419	6	3	33600000000	1000000000	
+p008-t419	6	5	16700000000	1000000000	
+p008-t419	7	1	380400000000	1000000000	
+p008-t419	7	2	392500000000	1000000000	
+p008-t419	7	3	391300000000	1000000000	
+p008-t419	7	5	392400000000	1000000000	
+p018-t113	*	*			impot:impot-sur-le-revenu unite:euro
+p018-t113	*	1			etape:execution exercice:2025
+p018-t113	*	2			edition:2027 etape:prevision-revisee exercice:2026
+p018-t113	*	3			etape:plf exercice:2027
+p018-t113	0	*			grandeur:recette-brute
+p018-t113	1	*			grandeur:recette poste:prelevement-a-la-source
+p018-t113	2	*			grandeur:recette poste:retenue-a-la-source
+p018-t113	3	*			grandeur:recette poste:acomptes-contemporains
+p018-t113	4	*			grandeur:recette poste:decalage-comptable
+p018-t113	5	*			grandeur:recette poste:hors-prelevement-a-la-source
+p018-t113	6	*			grandeur:recette poste:exercice-courant
+p018-t113	7	*			grandeur:recette poste:exercice-precedent
+p018-t113	8	*			grandeur:recette poste:exercice-anterieur
+p018-t113	9	*			grandeur:recette poste:plus-values-immobilieres
+p018-t113	10	*			grandeur:recette poste:pfo-pfu
+p018-t113	11	*			grandeur:remboursements-et-degrevements
+p018-t113	12	*			grandeur:recette-nette
+p018-t113	0	1	119500000000	1000000000	
+p018-t113	0	2	122100000000	1000000000	
+p018-t113	0	3	127600000000	1000000000	
+p018-t113	1	1	87400000000	1000000000	
+p018-t113	1	2	90900000000	1000000000	
+p018-t113	1	3	92700000000	1000000000	
+p018-t113	2	1	68500000000	1000000000	
+p018-t113	2	2	71600000000	1000000000	
+p018-t113	2	3	73200000000	1000000000	
+p018-t113	3	1	19200000000	1000000000	
+p018-t113	3	2	19500000000	1000000000	
+p018-t113	3	3	19800000000	1000000000	
+p018-t113	4	1	-300000000	1000000000	
+p018-t113	4	2	-300000000	1000000000	
+p018-t113	4	3	-300000000	1000000000	
+p018-t113	5	1	32100000000	1000000000	
+p018-t113	5	2	31200000000	1000000000	
+p018-t113	5	3	34900000000	1000000000	
+p018-t113	6	1	19800000000	1000000000	
+p018-t113	6	2	19900000000	1000000000	
+p018-t113	6	3	23300000000	1000000000	
+p018-t113	7	1	1600000000	1000000000	
+p018-t113	7	2	1300000000	1000000000	
+p018-t113	7	3	1300000000	1000000000	
+p018-t113	8	1	1900000000	1000000000	
+p018-t113	8	2	1600000000	1000000000	
+p018-t113	8	3	1600000000	1000000000	
+p018-t113	9	1	900000000	1000000000	
+p018-t113	9	2	900000000	1000000000	
+p018-t113	9	3	1000000000	1000000000	
+p018-t113	10	1	7900000000	1000000000	
+p018-t113	10	2	7500000000	1000000000	
+p018-t113	10	3	7800000000	1000000000	
+p018-t113	11	1	24600000000	1000000000	
+p018-t113	11	2	25300000000	1000000000	
+p018-t113	11	3	25100000000	1000000000	
+p018-t113	12	1	94900000000	1000000000	
+p018-t113	12	2	96800000000	1000000000	
+p018-t113	12	3	102500000000	1000000000	
+p035-t113	*	*			unite:euro
+p035-t113	*	1			etape:execution exercice:2025
+p035-t113	*	2			edition:2027 etape:prevision-revisee exercice:2026
+p035-t113	*	3			etape:plf exercice:2027
+p035-t113	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
+p035-t113	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
+p035-t113	2	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
+p035-t113	3	*			composante:fraction-zni--fraction-cspe--autres grandeur:recette impot:accise-sur-les-produits-energetiques
+p035-t113	4	*			ligne-recette:1501
+p035-t113	5	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
+p035-t113	6	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p035-t113	0	1	31300000000	1000000000	
+p035-t113	0	2	30200000000	1000000000	
+p035-t113	0	3	31000000000	1000000000	
+p035-t113	1	1	-11900000000	1000000000	
+p035-t113	1	2	-11800000000	1000000000	
+p035-t113	1	3	-11600000000	1000000000	
+p035-t113	2	1	-1200000000	1000000000	
+p035-t113	2	2	-1500000000	1000000000	
+p035-t113	2	3	-1300000000	1000000000	
+p035-t113	3	1	-200000000	1000000000	
+p035-t113	3	2	-300000000	1000000000	
+p035-t113	3	3	-300000000	1000000000	
+p035-t113	4	1	18000000000	1000000000	
+p035-t113	4	2	16600000000.000002	1000000000	
+p035-t113	4	3	17800000000	1000000000	
+p035-t113	5	1	-1700000000	1000000000	
+p035-t113	5	2	-1500000000	1000000000	
+p035-t113	5	3	-1500000000	1000000000	
+p035-t113	6	1	16300000000	1000000000	
+p035-t113	6	2	15100000000	1000000000	
+p035-t113	6	3	16300000000	1000000000	
+p036-t258	*	*			unite:euro
+p036-t258	*	1			etape:execution exercice:2025
+p036-t258	*	2			edition:2027 etape:prevision-revisee exercice:2026
+p036-t258	*	3			etape:plf exercice:2027
+p036-t258	0	*			grandeur:recette-brute impot:accise-sur-les-gaz-naturels
+p036-t258	1	*			composante:transferts-zni-et-cea grandeur:recette impot:accise-sur-les-gaz-naturels
+p036-t258	2	*			ligne-recette:1502
+p036-t258	3	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-gaz-naturels
+p036-t258	4	*			grandeur:recette-nette impot:accise-sur-les-gaz-naturels
+p036-t258	0	1	3600000000	1000000000	
+p036-t258	0	2	3200000000	1000000000	
+p036-t258	0	3	3300000000	1000000000	
+p036-t258	1	1	0	1000000000	
+p036-t258	1	2	-1000000000	1000000000	
+p036-t258	1	3	-1100000000	1000000000	
+p036-t258	2	1	3600000000	1000000000	
+p036-t258	2	2	2200000000	1000000000	
+p036-t258	2	3	2200000000	1000000000	
+p036-t258	3	1	-100000000	1000000000	
+p036-t258	3	2	-100000000	1000000000	
+p036-t258	3	3	-100000000	1000000000	
+p036-t258	4	1	3500000000	1000000000	
+p036-t258	4	2	2100000000	1000000000	
+p036-t258	4	3	2000000000	1000000000	
+p037-t338	*	*			unite:euro
+p037-t338	*	1			etape:execution exercice:2025
+p037-t338	*	2			edition:2027 etape:prevision-revisee exercice:2026
+p037-t338	*	3			etape:plf exercice:2027
+p037-t338	0	*			grandeur:recette-brute impot:accise-sur-l-electricite
+p037-t338	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-l-electricite
+p037-t338	2	*			composante:autres-transferts-zni-cas-face-cea grandeur:recette impot:accise-sur-l-electricite
+p037-t338	3	*			ligne-recette:1503
+p037-t338	4	*			grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite
+p037-t338	5	*			budget:budget-general grandeur:recette-nette impot:accise-sur-l-electricite
+p037-t338	0	1	8199999999.999999	1000000000	
+p037-t338	0	2	9100000000	1000000000	
+p037-t338	0	3	10300000000	1000000000	
+p037-t338	1	1	-2400000000	1000000000	
+p037-t338	1	2	-2400000000	1000000000	
+p037-t338	1	3	-2500000000	1000000000	
+p037-t338	2	1	-300000000	1000000000	
+p037-t338	2	2	-2200000000	1000000000	
+p037-t338	2	3	-2500000000	1000000000	
+p037-t338	3	1	5500000000	1000000000	
+p037-t338	3	2	4600000000	1000000000	
+p037-t338	3	3	5300000000	1000000000	
+p037-t338	4	1	-100000000	1000000000	
+p037-t338	4	2	-200000000	1000000000	
+p037-t338	4	3	-200000000	1000000000	
+p037-t338	5	1	5400000000	1000000000	
+p037-t338	5	2	4400000000	1000000000	
+p037-t338	5	3	5100000000	1000000000	
+p041-t129	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
+p041-t129	*	1			etape:execution exercice:2025
+p041-t129	*	2			edition:2027 etape:prevision-revisee exercice:2026
+p041-t129	*	3			etape:plf exercice:2027
+p041-t129	0	*			grandeur:recette-brute
+p041-t129	1	*			grandeur:remboursements-et-degrevements
+p041-t129	2	*			grandeur:recette-nette
+p041-t129	3	*			administration:securite-sociale grandeur:recette
+p041-t129	4	*			administration:collectivites-locales grandeur:recette
+p041-t129	5	*			administration:audiovisuel-public grandeur:recette
+p041-t129	6	*			budget:budget-general grandeur:recette-nette
+p041-t129	0	1	288900000000	1000000000	
+p041-t129	0	2	294300000000	1000000000	
+p041-t129	0	3	300900000000	1000000000	
+p041-t129	1	1	-77200000000	1000000000	
+p041-t129	1	2	-78800000000	1000000000	
+p041-t129	1	3	-80100000000	1000000000	
+p041-t129	2	1	211700000000	1000000000	
+p041-t129	2	2	215500000000	1000000000	
+p041-t129	2	3	220900000000	1000000000	
+p041-t129	3	1	-57000000000	1000000000	
+p041-t129	3	2	-58400000000	1000000000	
+p041-t129	3	3	-56800000000	1000000000	
+p041-t129	4	1	-52700000000	1000000000	
+p041-t129	4	2	-53500000000	1000000000	
+p041-t129	4	3	-53300000000	1000000000	
+p041-t129	5	1	-4000000000	1000000000	
+p041-t129	5	2	-3800000000	1000000000	
+p041-t129	5	3	-3800000000	1000000000	
+p041-t129	6	1	98100000000	1000000000	
+p041-t129	6	2	99700000000	1000000000	
+p041-t129	6	3	107000000000	1000000000	
