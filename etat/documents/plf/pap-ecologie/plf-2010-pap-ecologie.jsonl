@@ -9,10 +9,6 @@
 {"controle": "chevron-seul", "tableau": "p397-t620"}
 {"controle": "chevron-seul", "tableau": "p398-t162"}
 {"controle": "chevron-seul", "tableau": "p454-t342"}
-{"controle": "contradiction", "tableaux": ["plf-2010-pap-ecologie#p015-t244", "plf-2010-pap-ecologie#p449-t255", "plr-2009-rap-ecologie#p454-t254", "plr-2010-rap-ecologie#p478-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2010-pap-ecologie#p015-t244", "plf-2010-pap-ecologie#p451-t254", "plr-2009-rap-ecologie#p456-t254", "plr-2010-rap-ecologie#p480-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2010-pap-ecologie#p449-t255", "plr-2009-rap-ecologie#p454-t254", "plr-2009-rap-ecologie#p482-t221", "plr-2010-rap-ecologie#p478-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2010-pap-ecologie#p451-t254", "plr-2009-rap-ecologie#p456-t254", "plr-2009-rap-ecologie#p482-t221", "plr-2010-rap-ecologie#p480-t254"]}
 {"controle": "en-tete-repete", "tableau": "p090-t656"}
 {"controle": "en-tete-repete", "tableau": "p091-t144"}
 {"controle": "en-tete-repete", "tableau": "p093-t576"}

@@ -2,40 +2,40 @@ tableau	rangee	colonne	valeur	facteur	tags
 p012-t193	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
 p012-t193	*	2			grandeur:ae
 p012-t193	*	5			grandeur:cp
-p012-t193	0	*			etape:lfi exercice:2026 programme:p198
+p012-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p198
 p012-t193	1	*			etape:plf exercice:2027 programme:p198
-p012-t193	2	*			action:p198-03 etape:lfi exercice:2026 programme:p198
+p012-t193	2	*			action:p198-03 etape:lfi exercice:2026 maquette:2027 programme:p198
 p012-t193	3	*			action:p198-03 etape:plf exercice:2027 programme:p198
-p012-t193	4	*			action:p198-04 etape:lfi exercice:2026 programme:p198
+p012-t193	4	*			action:p198-04 etape:lfi exercice:2026 maquette:2027 programme:p198
 p012-t193	5	*			action:p198-04 etape:plf exercice:2027 programme:p198
-p012-t193	6	*			action:p198-05 etape:lfi exercice:2026 programme:p198
+p012-t193	6	*			action:p198-05 etape:lfi exercice:2026 maquette:2027 programme:p198
 p012-t193	7	*			action:p198-05 etape:plf exercice:2027 programme:p198
-p012-t193	8	*			etape:lfi exercice:2026 programme:p197
+p012-t193	8	*			etape:lfi exercice:2026 maquette:2027 programme:p197
 p012-t193	9	*			etape:plf exercice:2027 programme:p197
-p012-t193	10	*			action:p197-01 etape:lfi exercice:2026 programme:p197
+p012-t193	10	*			action:p197-01 etape:lfi exercice:2026 maquette:2027 programme:p197
 p012-t193	11	*			action:p197-01 etape:plf exercice:2027 programme:p197
-p012-t193	12	*			etape:lfi exercice:2026 programme:p195
+p012-t193	12	*			etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	13	*			etape:plf exercice:2027 programme:p195
-p012-t193	14	*			action:p195-01 etape:lfi exercice:2026 programme:p195
+p012-t193	14	*			action:p195-01 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	15	*			action:p195-01 etape:plf exercice:2027 programme:p195
-p012-t193	16	*			action:p195-02 etape:lfi exercice:2026 programme:p195
+p012-t193	16	*			action:p195-02 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	17	*			action:p195-02 etape:plf exercice:2027 programme:p195
-p012-t193	18	*			action:p195-04 etape:lfi exercice:2026 programme:p195
+p012-t193	18	*			action:p195-04 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	19	*			action:p195-04 etape:plf exercice:2027 programme:p195
-p012-t193	20	*			action:p195-05 etape:lfi exercice:2026 programme:p195
+p012-t193	20	*			action:p195-05 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	21	*			action:p195-05 etape:plf exercice:2027 programme:p195
-p012-t193	22	*			action:p195-06 etape:lfi exercice:2026 programme:p195
+p012-t193	22	*			action:p195-06 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	23	*			action:p195-06 etape:plf exercice:2027 programme:p195
-p012-t193	24	*			action:p195-07 etape:lfi exercice:2026 programme:p195
+p012-t193	24	*			action:p195-07 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	25	*			action:p195-07 etape:plf exercice:2027 programme:p195
-p012-t193	26	*			action:p195-08 etape:lfi exercice:2026 programme:p195
+p012-t193	26	*			action:p195-08 etape:lfi exercice:2026 maquette:2027 programme:p195
 p012-t193	27	*			action:p195-08 etape:plf exercice:2027 programme:p195
 p012-t193	28	*			action:p195-12 etape:plf exercice:2027 programme:p195
 p012-t193	29	*			action:p195-13 etape:plf exercice:2027 programme:p195
 p012-t193	30	*			etape:plf exercice:2027 programme:p196
 p012-t193	31	*			action:p196-01 etape:plf exercice:2027 programme:p196
 p012-t193	32	*			action:p196-02 etape:plf exercice:2027 programme:p196
-p012-t193	33	*			etape:lfi exercice:2026
+p012-t193	33	*			etape:lfi exercice:2026 maquette:2027
 p012-t193	34	*			etape:plf exercice:2027
 p012-t193	0	2	4185882889		
 p012-t193	0	5	4185882889		
@@ -108,22 +108,22 @@ p012-t193	33	5	6067878084
 p012-t193	34	2	6273093863		
 p012-t193	34	5	6273093863		
 p022-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	0	2	3275255358		action:p198-03 etape:lfi exercice:2026
+p022-t266	0	2	3275255358		action:p198-03 etape:lfi exercice:2026 maquette:2027
 p022-t266	1	2	2959399234		action:p198-03 etape:plf exercice:2027
-p022-t266	2	2	899210955		action:p198-04 etape:lfi exercice:2026
+p022-t266	2	2	899210955		action:p198-04 etape:lfi exercice:2026 maquette:2027
 p022-t266	3	2	887253314		action:p198-04 etape:plf exercice:2027
-p022-t266	4	2	11416576		action:p198-05 etape:lfi exercice:2026
+p022-t266	4	2	11416576		action:p198-05 etape:lfi exercice:2026 maquette:2027
 p022-t266	5	2	9670562		action:p198-05 etape:plf exercice:2027
-p022-t266	6	2	4185882889		etape:lfi exercice:2026
+p022-t266	6	2	4185882889		etape:lfi exercice:2026 maquette:2027
 p022-t266	7	2	3856323110		etape:plf exercice:2027
 p022-t441	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	0	2	3275255358		action:p198-03 etape:lfi exercice:2026
+p022-t441	0	2	3275255358		action:p198-03 etape:lfi exercice:2026 maquette:2027
 p022-t441	1	2	2959399234		action:p198-03 etape:plf exercice:2027
-p022-t441	2	2	899210955		action:p198-04 etape:lfi exercice:2026
+p022-t441	2	2	899210955		action:p198-04 etape:lfi exercice:2026 maquette:2027
 p022-t441	3	2	887253314		action:p198-04 etape:plf exercice:2027
-p022-t441	4	2	11416576		action:p198-05 etape:lfi exercice:2026
+p022-t441	4	2	11416576		action:p198-05 etape:lfi exercice:2026 maquette:2027
 p022-t441	5	2	9670562		action:p198-05 etape:plf exercice:2027
-p022-t441	6	2	4185882889		etape:lfi exercice:2026
+p022-t441	6	2	4185882889		etape:lfi exercice:2026 maquette:2027
 p022-t441	7	2	3856323110		etape:plf exercice:2027
 p024-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
 p024-t254	*	1			grandeur:ae titre:t2
@@ -162,9 +162,9 @@ p024-t254	3	6	3856323110
 p039-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
 p039-t266	*	2			titre:t3
 p039-t266	*	3			titre:t6
-p039-t266	0	*			action:p197-01 etape:lfi exercice:2026
+p039-t266	0	*			action:p197-01 etape:lfi exercice:2026 maquette:2027
 p039-t266	1	*			action:p197-01 etape:plf exercice:2027
-p039-t266	2	*			etape:lfi exercice:2026
+p039-t266	2	*			etape:lfi exercice:2026 maquette:2027
 p039-t266	3	*			etape:plf exercice:2027
 p039-t266	0	2	11394716		
 p039-t266	0	3	799873275		
@@ -181,9 +181,9 @@ p039-t266	3	4	786911970
 p039-t398	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
 p039-t398	*	2			titre:t3
 p039-t398	*	3			titre:t6
-p039-t398	0	*			action:p197-01 etape:lfi exercice:2026
+p039-t398	0	*			action:p197-01 etape:lfi exercice:2026 maquette:2027
 p039-t398	1	*			action:p197-01 etape:plf exercice:2027
-p039-t398	2	*			etape:lfi exercice:2026
+p039-t398	2	*			etape:lfi exercice:2026 maquette:2027
 p039-t398	3	*			etape:plf exercice:2027
 p039-t398	0	2	11394716		
 p039-t398	0	3	799873275		
@@ -220,25 +220,25 @@ p042-t254	1	6	786911970
 p060-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
 p060-t266	*	2			titre:t3
 p060-t266	*	3			titre:t6
-p060-t266	0	*			action:p195-01 etape:lfi exercice:2026
+p060-t266	0	*			action:p195-01 etape:lfi exercice:2026 maquette:2027
 p060-t266	1	*			action:p195-01 etape:plf exercice:2027
-p060-t266	2	*			action:p195-02 etape:lfi exercice:2026
+p060-t266	2	*			action:p195-02 etape:lfi exercice:2026 maquette:2027
 p060-t266	3	*			action:p195-02 etape:plf exercice:2027
-p060-t266	4	*			action:p195-04 etape:lfi exercice:2026
+p060-t266	4	*			action:p195-04 etape:lfi exercice:2026 maquette:2027
 p060-t266	5	*			action:p195-04 etape:plf exercice:2027
-p060-t266	6	*			action:p195-05 etape:lfi exercice:2026
+p060-t266	6	*			action:p195-05 etape:lfi exercice:2026 maquette:2027
 p060-t266	7	*			action:p195-05 etape:plf exercice:2027
-p060-t266	8	*			action:p195-06 etape:lfi exercice:2026
+p060-t266	8	*			action:p195-06 etape:lfi exercice:2026 maquette:2027
 p060-t266	9	*			action:p195-06 etape:plf exercice:2027
-p060-t266	10	*			action:p195-07 etape:lfi exercice:2026
+p060-t266	10	*			action:p195-07 etape:lfi exercice:2026 maquette:2027
 p060-t266	11	*			action:p195-07 etape:plf exercice:2027
-p060-t266	12	*			action:p195-08 etape:lfi exercice:2026
+p060-t266	12	*			action:p195-08 etape:lfi exercice:2026 maquette:2027
 p060-t266	13	*			action:p195-08 etape:plf exercice:2027
-p060-t266	14	*			action:p195-12 etape:lfi exercice:2026
+p060-t266	14	*			action:p195-12 etape:lfi exercice:2026 maquette:2027
 p060-t266	15	*			action:p195-12 etape:plf exercice:2027
-p060-t266	16	*			action:p195-13 etape:lfi exercice:2026
+p060-t266	16	*			action:p195-13 etape:lfi exercice:2026 maquette:2027
 p060-t266	17	*			action:p195-13 etape:plf exercice:2027
-p060-t266	18	*			etape:lfi exercice:2026
+p060-t266	18	*			etape:lfi exercice:2026 maquette:2027
 p060-t266	19	*			etape:plf exercice:2027
 p060-t266	0	2	0		
 p060-t266	0	3	839166047		
@@ -303,25 +303,25 @@ p060-t266	19	4	998980968
 p061-t136	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
 p061-t136	*	2			titre:t3
 p061-t136	*	3			titre:t6
-p061-t136	0	*			action:p195-01 etape:lfi exercice:2026
+p061-t136	0	*			action:p195-01 etape:lfi exercice:2026 maquette:2027
 p061-t136	1	*			action:p195-01 etape:plf exercice:2027
-p061-t136	2	*			action:p195-02 etape:lfi exercice:2026
+p061-t136	2	*			action:p195-02 etape:lfi exercice:2026 maquette:2027
 p061-t136	3	*			action:p195-02 etape:plf exercice:2027
-p061-t136	4	*			action:p195-04 etape:lfi exercice:2026
+p061-t136	4	*			action:p195-04 etape:lfi exercice:2026 maquette:2027
 p061-t136	5	*			action:p195-04 etape:plf exercice:2027
-p061-t136	6	*			action:p195-05 etape:lfi exercice:2026
+p061-t136	6	*			action:p195-05 etape:lfi exercice:2026 maquette:2027
 p061-t136	7	*			action:p195-05 etape:plf exercice:2027
-p061-t136	8	*			action:p195-06 etape:lfi exercice:2026
+p061-t136	8	*			action:p195-06 etape:lfi exercice:2026 maquette:2027
 p061-t136	9	*			action:p195-06 etape:plf exercice:2027
-p061-t136	10	*			action:p195-07 etape:lfi exercice:2026
+p061-t136	10	*			action:p195-07 etape:lfi exercice:2026 maquette:2027
 p061-t136	11	*			action:p195-07 etape:plf exercice:2027
-p061-t136	12	*			action:p195-08 etape:lfi exercice:2026
+p061-t136	12	*			action:p195-08 etape:lfi exercice:2026 maquette:2027
 p061-t136	13	*			action:p195-08 etape:plf exercice:2027
-p061-t136	14	*			action:p195-12 etape:lfi exercice:2026
+p061-t136	14	*			action:p195-12 etape:lfi exercice:2026 maquette:2027
 p061-t136	15	*			action:p195-12 etape:plf exercice:2027
-p061-t136	16	*			action:p195-13 etape:lfi exercice:2026
+p061-t136	16	*			action:p195-13 etape:lfi exercice:2026 maquette:2027
 p061-t136	17	*			action:p195-13 etape:plf exercice:2027
-p061-t136	18	*			etape:lfi exercice:2026
+p061-t136	18	*			etape:lfi exercice:2026 maquette:2027
 p061-t136	19	*			etape:plf exercice:2027
 p061-t136	0	2	0		
 p061-t136	0	3	839166047		
@@ -460,18 +460,18 @@ p064-t254	9	4	0
 p064-t254	9	5	998980968		
 p064-t254	9	6	998980968		
 p079-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	0	2	0		action:p196-01 etape:lfi exercice:2026
+p079-t266	0	2	0		action:p196-01 etape:lfi exercice:2026 maquette:2027
 p079-t266	1	2	106041436		action:p196-01 etape:plf exercice:2027
-p079-t266	2	2	0		action:p196-02 etape:lfi exercice:2026
+p079-t266	2	2	0		action:p196-02 etape:lfi exercice:2026 maquette:2027
 p079-t266	3	2	524836379		action:p196-02 etape:plf exercice:2027
-p079-t266	4	2	0		etape:lfi exercice:2026
+p079-t266	4	2	0		etape:lfi exercice:2026 maquette:2027
 p079-t266	5	2	630877815		etape:plf exercice:2027
 p079-t420	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	0	2	0		action:p196-01 etape:lfi exercice:2026
+p079-t420	0	2	0		action:p196-01 etape:lfi exercice:2026 maquette:2027
 p079-t420	1	2	106041436		action:p196-01 etape:plf exercice:2027
-p079-t420	2	2	0		action:p196-02 etape:lfi exercice:2026
+p079-t420	2	2	0		action:p196-02 etape:lfi exercice:2026 maquette:2027
 p079-t420	3	2	524836379		action:p196-02 etape:plf exercice:2027
-p079-t420	4	2	0		etape:lfi exercice:2026
+p079-t420	4	2	0		etape:lfi exercice:2026 maquette:2027
 p079-t420	5	2	630877815		etape:plf exercice:2027
 p081-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
 p081-t254	*	1			grandeur:ae titre:t2

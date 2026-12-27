@@ -8,9 +8,9 @@ p011-t326	21	2	3884395712
 p011-t326	22	1	3865534517		
 p011-t326	22	2	3835021632		
 p012-t250	*	*			budget:budget-general mission:culture unite:euro
-p012-t250	*	2			exercice:2020 grandeur:ae
+p012-t250	*	2			exercice:2020 grandeur:ae maquette:2021
 p012-t250	*	3			exercice:2021 grandeur:ae
-p012-t250	*	4			exercice:2020 grandeur:cp
+p012-t250	*	4			exercice:2020 grandeur:cp maquette:2021
 p012-t250	*	5			exercice:2021 grandeur:cp
 p012-t250	0	*			etape:lfi fonds-de-concours:inclus programme:p175
 p012-t250	1	*			etape:execution programme:p175
@@ -384,7 +384,7 @@ p028-t552	16	3	102931331
 p028-t552	16	4	260543187		
 p028-t552	16	5	309826484		
 p028-t552	16	6	1395280170		
-p029-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p175 unite:euro
+p029-t262	*	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:culture programme:p175 unite:euro
 p029-t262	*	2			titre:t3
 p029-t262	*	3			titre:t5
 p029-t262	*	4			titre:t6
@@ -463,7 +463,7 @@ p029-t262	11	3	946823
 p029-t262	11	4	49331293		
 p029-t262	11	5	1472000		
 p029-t262	11	7	153783097		
-p029-t517	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p175 unite:euro
+p029-t517	*	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:culture programme:p175 unite:euro
 p029-t517	*	2			titre:t3
 p029-t517	*	3			titre:t5
 p029-t517	*	4			titre:t6
@@ -727,7 +727,7 @@ p190-t502	10	3	18423789
 p190-t502	10	4	660827965		
 p190-t502	10	5	41309320		
 p190-t502	10	6	1044459497		
-p191-t189	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p131 unite:euro
+p191-t189	*	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:culture programme:p131 unite:euro
 p191-t189	*	2			titre:t3
 p191-t189	*	3			titre:t5
 p191-t189	*	4			titre:t6
@@ -767,7 +767,7 @@ p191-t189	4	7	38019160		etape:lfi fonds-de-concours:inclus
 p191-t189	5	2	483312		
 p191-t189	5	4	49460809		
 p191-t189	5	7	49944121		
-p191-t380	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p131 unite:euro
+p191-t380	*	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:culture programme:p131 unite:euro
 p191-t380	*	2			titre:t3
 p191-t380	*	3			titre:t5
 p191-t380	*	4			titre:t6
@@ -1128,7 +1128,7 @@ p412-t488	8	4	2015178
 p412-t488	8	5	7573424		
 p412-t488	8	6	3018000		
 p412-t488	8	7	743329701		
-p413-t189	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p224 unite:euro
+p413-t189	*	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:culture programme:p224 unite:euro
 p413-t189	*	2			action:p224-07 titre:t2
 p413-t189	*	3			titre:t3
 p413-t189	*	4			action:p224-07 titre:t5
@@ -1154,7 +1154,7 @@ p413-t189	3	4	-22805173
 p413-t189	3	5	608368		action:p224-07
 p413-t189	3	6	841109		action:p224-07 titre:t7
 p413-t189	3	8	689277621		action:p224-07
-p413-t358	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p224 unite:euro
+p413-t358	*	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:culture programme:p224 unite:euro
 p413-t358	*	2			action:p224-07 titre:t2
 p413-t358	*	3			titre:t3
 p413-t358	*	4			action:p224-07 titre:t5

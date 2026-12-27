@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t249	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
-p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p012-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p012-t249	0	*			programme:p105
 p012-t249	1	*			action:p105-01 programme:p105
@@ -119,9 +119,9 @@ p012-t249	22	2	2880003381
 p012-t249	22	4	2872582017		
 p012-t249	22	5	2874885426		
 p014-t249	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
-p014-t249	18	1	2871819084		etape:lfi exercice:2019 grandeur:ae
+p014-t249	18	1	2871819084		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	18	2	2880003381		etape:plf exercice:2020 grandeur:ae
-p014-t249	18	4	2872582017		etape:lfi exercice:2019 grandeur:cp
+p014-t249	18	4	2872582017		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	18	5	2874885426		etape:plf exercice:2020 grandeur:cp
 p038-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p038-t262	*	1			titre:t2
@@ -215,7 +215,7 @@ p038-t443	6	2	305667295
 p038-t443	6	3	48931487		
 p038-t443	6	4	757977974		
 p038-t443	6	5	1783644181		
-p039-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p039-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p039-t263	*	1			titre:t2
 p039-t263	*	2			titre:t3
 p039-t263	*	3			titre:t5
@@ -261,7 +261,7 @@ p039-t263	6	2	307336507
 p039-t263	6	3	46086040		
 p039-t263	6	4	761595976		
 p039-t263	6	5	1776007595		
-p039-t444	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p039-t444	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p039-t444	*	1			titre:t2
 p039-t444	*	2			titre:t3
 p039-t444	*	3			titre:t5
@@ -448,7 +448,7 @@ p100-t497	7	1	74926548
 p100-t497	7	2	515880905		
 p100-t497	7	3	127317219		
 p100-t497	7	4	718124672		
-p101-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p101-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p101-t263	*	1			titre:t2
 p101-t263	*	2			titre:t3
 p101-t263	*	3			titre:t6
@@ -491,7 +491,7 @@ p101-t263	7	1	74235198
 p101-t263	7	2	497295556		
 p101-t263	7	3	128040367		
 p101-t263	7	4	699571121		
-p101-t497	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p101-t497	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p101-t497	*	1			titre:t2
 p101-t497	*	2			titre:t3
 p101-t497	*	3			titre:t6
@@ -642,7 +642,7 @@ p156-t429	3	1	236837673
 p156-t429	3	2	12963900		
 p156-t429	3	3	123315000		
 p156-t429	3	4	373116573		
-p157-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p157-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p157-t263	*	1			titre:t2
 p157-t263	*	2			titre:t3
 p157-t263	*	3			titre:t6
@@ -665,7 +665,7 @@ p157-t263	3	1	238294240
 p157-t263	3	2	12585128		
 p157-t263	3	3	123361000		
 p157-t263	3	4	374240368		
-p157-t419	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p157-t419	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p157-t419	*	1			titre:t2
 p157-t419	*	2			titre:t3
 p157-t419	*	3			titre:t6

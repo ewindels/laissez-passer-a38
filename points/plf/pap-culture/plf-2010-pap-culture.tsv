@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p015-t244	*	*			budget:budget-general mission:culture unite:euro
-p015-t244	*	2			etape:lfi exercice:2009 grandeur:ae
+p015-t244	*	2			etape:lfi exercice:2009 grandeur:ae maquette:2010
 p015-t244	*	3			etape:plf exercice:2010 grandeur:ae
-p015-t244	*	5			etape:lfi exercice:2009 grandeur:cp
+p015-t244	*	5			etape:lfi exercice:2009 grandeur:cp maquette:2010
 p015-t244	*	6			etape:plf exercice:2010 grandeur:cp
 p015-t244	0	*			programme:p175
 p015-t244	1	*			action:p175-01 programme:p175
@@ -110,9 +110,9 @@ p015-t244	20	3	378857000
 p015-t244	20	5	384999727		
 p015-t244	20	6	378322000		
 p016-t242	*	*			budget:budget-general mission:culture unite:euro
-p016-t242	18	1	2844421351		etape:lfi exercice:2009 grandeur:ae
+p016-t242	18	1	2844421351		etape:lfi exercice:2009 grandeur:ae maquette:2010
 p016-t242	18	2	2878284196		etape:plf exercice:2010 grandeur:ae
-p016-t242	18	4	2783903856		etape:lfi exercice:2009 grandeur:cp
+p016-t242	18	4	2783903856		etape:lfi exercice:2009 grandeur:cp maquette:2010
 p016-t242	18	5	2917762379		etape:plf exercice:2010 grandeur:cp
 p023-t254	*	*			budget:budget-general etape:plf exercice:2010 grandeur:ae mission:culture programme:p175 unite:euro
 p023-t254	*	2			titre:t2
@@ -221,7 +221,7 @@ p023-t484	8	3	663038475
 p023-t484	8	4	197033135		
 p023-t484	8	5	233556161		
 p023-t484	8	6	1249464263		
-p024-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae mission:culture programme:p175 unite:euro
+p024-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:culture programme:p175 unite:euro
 p024-t255	*	2			titre:t2
 p024-t255	*	3			titre:t3
 p024-t255	*	4			titre:t5
@@ -275,7 +275,7 @@ p024-t255	8	3	622684471
 p024-t255	8	4	117593881		
 p024-t255	8	5	153623858		
 p024-t255	8	6	1049471621		
-p024-t484	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp mission:culture programme:p175 unite:euro
+p024-t484	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:culture programme:p175 unite:euro
 p024-t484	*	2			titre:t2
 p024-t484	*	3			titre:t3
 p024-t484	*	4			titre:t5
@@ -487,7 +487,7 @@ p118-t466	4	3	318411636
 p118-t466	4	4	10897000		
 p118-t466	4	5	436449706		
 p118-t466	4	6	825148463		
-p119-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:culture programme:p131 unite:euro
 p119-t255	*	2			titre:t2
 p119-t255	*	3			titre:t3
 p119-t255	*	4			titre:t5
@@ -519,7 +519,7 @@ p119-t255	4	3	301841303
 p119-t255	4	4	150443987		
 p119-t255	4	5	438392535		
 p119-t255	4	6	949141223		
-p119-t466	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t466	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:culture programme:p131 unite:euro
 p119-t466	*	2			titre:t2
 p119-t466	*	3			titre:t3
 p119-t466	*	4			titre:t5
@@ -685,7 +685,7 @@ p199-t475	6	3	244016646
 p199-t475	6	4	22891054		
 p199-t475	6	5	197589542		
 p199-t475	6	6	843149653		
-p200-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae mission:culture programme:p224 unite:euro
+p200-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:culture programme:p224 unite:euro
 p200-t255	*	2			titre:t2
 p200-t255	*	3			titre:t3
 p200-t255	*	4			titre:t5
@@ -725,7 +725,7 @@ p200-t255	6	3	233332160
 p200-t255	6	4	19438104		
 p200-t255	6	5	202895291		
 p200-t255	6	6	845808507		
-p200-t475	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp mission:culture programme:p224 unite:euro
+p200-t475	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:culture programme:p224 unite:euro
 p200-t475	*	2			titre:t2
 p200-t475	*	3			titre:t3
 p200-t475	*	4			titre:t5

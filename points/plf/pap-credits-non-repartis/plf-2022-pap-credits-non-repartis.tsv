@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p008-t500	*	*			budget:budget-general mission:credits-non-repartis unite:euro
-p008-t500	*	1			etape:lfi exercice:2021 grandeur:ae
+p008-t500	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p008-t500	*	2			etape:plf exercice:2022 grandeur:ae
-p008-t500	*	4			etape:lfi exercice:2021 grandeur:cp
+p008-t500	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p008-t500	*	5			etape:plf exercice:2022 grandeur:cp
 p008-t500	0	*			programme:p551
 p008-t500	1	*			action:p551-01 programme:p551
@@ -29,9 +29,9 @@ p008-t500	4	2	747667000
 p008-t500	4	4	322500000		
 p008-t500	4	5	447667000		
 p009-t209	*	*			budget:budget-general mission:credits-non-repartis unite:euro
-p009-t209	4	1	622500000		etape:lfi exercice:2021 grandeur:ae
+p009-t209	4	1	622500000		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p009-t209	4	2	747667000		etape:plf exercice:2022 grandeur:ae
-p009-t209	4	4	322500000		etape:lfi exercice:2021 grandeur:cp
+p009-t209	4	4	322500000		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p009-t209	4	5	447667000		etape:plf exercice:2022 grandeur:cp
 p012-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
 p012-t262	0	1	323667000		action:p551-01
@@ -39,10 +39,10 @@ p012-t262	1	1	323667000
 p012-t376	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
 p012-t376	0	1	323667000		action:p551-01
 p012-t376	1	1	323667000		
-p012-t598	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:credits-non-repartis programme:p551 titre:t2 unite:euro
+p012-t598	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:credits-non-repartis programme:p551 titre:t2 unite:euro
 p012-t598	0	1	198500000		action:p551-01
 p012-t598	1	1	198500000		
-p012-t711	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:credits-non-repartis programme:p551 titre:t2 unite:euro
+p012-t711	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:credits-non-repartis programme:p551 titre:t2 unite:euro
 p012-t711	0	1	198500000		action:p551-01
 p012-t711	1	1	198500000		
 p014-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:credits-non-repartis programme:p551 unite:euro
@@ -71,10 +71,10 @@ p018-t262	1	1	424000000
 p018-t376	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
 p018-t376	0	1	124000000		action:p552-01
 p018-t376	1	1	124000000		
-p018-t598	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:credits-non-repartis programme:p552 titre:t3 unite:euro
+p018-t598	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:credits-non-repartis programme:p552 titre:t3 unite:euro
 p018-t598	0	1	424000000		action:p552-01
 p018-t598	1	1	424000000		
-p018-t711	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:credits-non-repartis programme:p552 titre:t3 unite:euro
+p018-t711	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:credits-non-repartis programme:p552 titre:t3 unite:euro
 p018-t711	0	1	124000000		action:p552-01
 p018-t711	1	1	124000000		
 p020-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:credits-non-repartis programme:p552 unite:euro

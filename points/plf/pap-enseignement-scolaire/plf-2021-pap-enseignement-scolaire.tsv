@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p032-t249	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
-p032-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p032-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p032-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p032-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p032-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p032-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p032-t249	0	*			programme:p140
 p032-t249	1	*			action:p140-01 programme:p140
@@ -314,9 +314,9 @@ p032-t249	61	2	76056634583
 p032-t249	61	4	74014473777		
 p032-t249	61	5	75924857854		
 p036-t249	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
-p036-t249	32	1	74152002551		etape:lfi exercice:2020 grandeur:ae
+p036-t249	32	1	74152002551		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p036-t249	32	2	76056634583		etape:plf exercice:2021 grandeur:ae
-p036-t249	32	4	74014473777		etape:lfi exercice:2020 grandeur:cp
+p036-t249	32	4	74014473777		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p036-t249	32	5	75924857854		etape:plf exercice:2021 grandeur:cp
 p050-t698	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p050-t698	*	4			edition:2020 exercice:2020 statut:prevision
@@ -440,7 +440,7 @@ p059-t457	7	1	23614574112
 p059-t457	7	2	33977089		
 p059-t457	7	3	7434338		
 p059-t457	7	4	23655985539		
-p060-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
+p060-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p140 unite:euro
 p060-t263	*	1			titre:t2
 p060-t263	*	2			titre:t3
 p060-t263	*	3			titre:t6
@@ -483,7 +483,7 @@ p060-t263	7	1	23032573364
 p060-t263	7	2	29977993		
 p060-t263	7	3	7433434		
 p060-t263	7	4	23069984791		
-p060-t457	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p140 unite:euro
+p060-t457	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p140 unite:euro
 p060-t457	*	1			titre:t2
 p060-t457	*	2			titre:t3
 p060-t457	*	3			titre:t6
@@ -734,7 +734,7 @@ p129-t262	13	1	33981445356
 p129-t262	13	2	51973158		
 p129-t262	13	3	55575510		
 p129-t262	13	4	34088994024		
-p130-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p141 unite:euro
+p130-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p141 unite:euro
 p130-t263	*	1			titre:t2
 p130-t263	*	2			titre:t3
 p130-t263	*	3			titre:t6
@@ -807,7 +807,7 @@ p130-t263	13	1	33530894316
 p130-t263	13	2	47285724		
 p130-t263	13	3	56325409		
 p130-t263	13	4	33634505449		
-p131-t262	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p141 unite:euro
+p131-t262	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p141 unite:euro
 p131-t262	*	1			titre:t2
 p131-t262	*	2			titre:t3
 p131-t262	*	3			titre:t6
@@ -1070,7 +1070,7 @@ p202-t489	7	1	2826543113
 p202-t489	7	2	53343880		
 p202-t489	7	3	3548421034		
 p202-t489	7	4	6428308027		
-p203-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p230 unite:euro
+p203-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p230 unite:euro
 p203-t263	*	1			titre:t2
 p203-t263	*	2			titre:t3
 p203-t263	*	3			titre:t6
@@ -1108,7 +1108,7 @@ p203-t263	6	1	2771647441
 p203-t263	6	2	46771117		
 p203-t263	6	3	3148067779		
 p203-t263	6	4	5966486337		
-p203-t476	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p230 unite:euro
+p203-t476	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p230 unite:euro
 p203-t476	*	1			titre:t2
 p203-t476	*	2			titre:t3
 p203-t476	*	3			titre:t6
@@ -1344,7 +1344,7 @@ p262-t548	12	1	6952160502
 p262-t548	12	2	3328937		
 p262-t548	12	3	810713982		
 p262-t548	12	4	7766203421		
-p263-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
+p263-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p139 unite:euro
 p263-t263	*	1			titre:t2
 p263-t263	*	2			titre:t3
 p263-t263	*	3			titre:t6
@@ -1412,7 +1412,7 @@ p263-t263	12	1	6834608875
 p263-t263	12	2	2843091		
 p263-t263	12	3	799323571		
 p263-t263	12	4	7636775537		
-p263-t549	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p139 unite:euro
+p263-t549	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p139 unite:euro
 p263-t549	*	1			titre:t2
 p263-t549	*	2			titre:t3
 p263-t549	*	3			titre:t6
@@ -1729,7 +1729,7 @@ p324-t551	11	2	606783824
 p324-t551	11	3	104332475		
 p324-t551	11	4	8315535		
 p324-t551	11	5	2501356361		
-p325-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p214 unite:euro
+p325-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p214 unite:euro
 p325-t263	*	1			titre:t2
 p325-t263	*	2			titre:t3
 p325-t263	*	3			titre:t5
@@ -1799,7 +1799,7 @@ p325-t263	10	2	576595389
 p325-t263	10	3	177487282		
 p325-t263	10	4	8026388		
 p325-t263	10	5	2367068852		
-p325-t522	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p214 unite:euro
+p325-t522	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p214 unite:euro
 p325-t522	*	1			titre:t2
 p325-t522	*	2			titre:t3
 p325-t522	*	3			titre:t5
@@ -2039,7 +2039,7 @@ p397-t473	5	2	7677598
 p397-t473	5	3	502175874		
 p397-t473	5	4	170000		
 p397-t473	5	5	1484010482		
-p398-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:enseignement-scolaire programme:p143 unite:euro
+p398-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:enseignement-scolaire programme:p143 unite:euro
 p398-t263	*	1			titre:t2
 p398-t263	*	2			titre:t3
 p398-t263	*	3			titre:t6
@@ -2079,7 +2079,7 @@ p398-t263	5	2	13530172
 p398-t263	5	3	489143019		
 p398-t263	5	4	170000		
 p398-t263	5	5	1477181585		
-p398-t474	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:enseignement-scolaire programme:p143 unite:euro
+p398-t474	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:enseignement-scolaire programme:p143 unite:euro
 p398-t474	*	1			titre:t2
 p398-t474	*	2			titre:t3
 p398-t474	*	3			titre:t6

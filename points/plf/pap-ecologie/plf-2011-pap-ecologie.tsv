@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p015-t244	*	*			budget:budget-general mission:ecologie-developpement-et-amenagement-durables unite:euro
-p015-t244	*	2			etape:lfi exercice:2010 grandeur:ae
+p015-t244	*	2			etape:lfi exercice:2010 grandeur:ae maquette:2011
 p015-t244	*	3			etape:plf exercice:2011 grandeur:ae
-p015-t244	*	5			etape:lfi exercice:2010 grandeur:cp
+p015-t244	*	5			etape:lfi exercice:2010 grandeur:cp maquette:2011
 p015-t244	*	6			etape:plf exercice:2011 grandeur:cp
 p015-t244	0	*			programme:p203
 p015-t244	2	*			action:p203-10 programme:p203
@@ -283,9 +283,9 @@ p015-t244	58	3	1437058
 p015-t244	58	5	1336835		
 p015-t244	58	6	1437058		
 p018-t242	*	*			budget:budget-general mission:ecologie-developpement-et-amenagement-durables unite:euro
-p018-t242	37	1	10320759216		etape:lfi exercice:2010 grandeur:ae
+p018-t242	37	1	10320759216		etape:lfi exercice:2010 grandeur:ae maquette:2011
 p018-t242	37	2	10037545729		etape:plf exercice:2011 grandeur:ae
-p018-t242	37	4	10143751037		etape:lfi exercice:2010 grandeur:cp
+p018-t242	37	4	10143751037		etape:lfi exercice:2010 grandeur:cp maquette:2011
 p018-t242	37	5	9532597507		etape:plf exercice:2011 grandeur:cp
 p025-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
 p025-t254	*	2			titre:t3
@@ -351,7 +351,7 @@ p025-t511	7	2	260246642
 p025-t511	7	3	141676231		
 p025-t511	7	4	3675580858		
 p025-t511	7	5	4077503731		
-p026-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p026-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
 p026-t255	*	2			titre:t3
 p026-t255	*	3			titre:t5
 p026-t255	*	4			titre:t6
@@ -384,7 +384,7 @@ p026-t255	7	2	1243705549
 p026-t255	7	3	246975538		
 p026-t255	7	4	2905979020		
 p026-t255	7	5	4396660107		
-p026-t512	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p026-t512	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
 p026-t512	*	2			titre:t3
 p026-t512	*	3			titre:t5
 p026-t512	*	4			titre:t6
@@ -521,7 +521,7 @@ p106-t421	3	2	40995000
 p106-t421	3	3	5000000		
 p106-t421	3	4	11665000		
 p106-t421	3	5	57660000		
-p107-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p207 unite:euro
+p107-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p207 unite:euro
 p107-t255	*	2			titre:t3
 p107-t255	*	3			titre:t5
 p107-t255	*	4			titre:t6
@@ -542,7 +542,7 @@ p107-t255	3	2	41155480
 p107-t255	3	3	5000000		
 p107-t255	3	4	14285800		
 p107-t255	3	5	60441280		
-p107-t421	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p207 unite:euro
+p107-t421	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p207 unite:euro
 p107-t421	*	2			titre:t3
 p107-t421	*	3			titre:t5
 p107-t421	*	4			titre:t6
@@ -689,7 +689,7 @@ p140-t430	5	2	28330742
 p140-t430	5	3	14473882		
 p140-t430	5	4	89338472		
 p140-t430	5	5	132143096		
-p141-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p141-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
 p141-t255	*	2			titre:t3
 p141-t255	*	3			titre:t5
 p141-t255	*	4			titre:t6
@@ -719,7 +719,7 @@ p141-t255	5	2	26065273
 p141-t255	5	3	13947776		
 p141-t255	5	4	92085397		
 p141-t255	5	5	132098446		
-p141-t430	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p141-t430	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
 p141-t430	*	2			titre:t3
 p141-t430	*	3			titre:t5
 p141-t430	*	4			titre:t6
@@ -811,11 +811,11 @@ p188-t400	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp missio
 p188-t400	0	2	176620500		action:p170-01
 p188-t400	1	2	21829500		action:p170-02
 p188-t400	2	2	198450000		
-p189-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p189-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
 p189-t255	0	2	168477000		action:p170-01
 p189-t255	1	2	20823000		action:p170-02
 p189-t255	2	2	189300000		
-p189-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p189-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
 p189-t401	0	2	168477000		action:p170-01
 p189-t401	1	2	20823000		action:p170-02
 p189-t401	2	2	189300000		
@@ -891,7 +891,7 @@ p218-t412	3	3	5462000
 p218-t412	3	4	138964118		
 p218-t412	3	5	1150000		
 p218-t412	3	6	345192300		
-p219-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p219-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
 p219-t255	*	2			titre:t3
 p219-t255	*	3			titre:t5
 p219-t255	*	4			titre:t6
@@ -912,7 +912,7 @@ p219-t255	3	3	8640013
 p219-t255	3	4	140220980		
 p219-t255	3	5	0		
 p219-t255	3	6	353024230		
-p219-t412	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p219-t412	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
 p219-t412	*	2			titre:t3
 p219-t412	*	3			titre:t5
 p219-t412	*	4			titre:t6
@@ -995,7 +995,7 @@ p310-t429	2	4	600000
 p310-t429	4	2	81984117		
 p310-t429	4	3	25000		
 p310-t429	4	4	82009117		
-p311-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p311-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
 p311-t255	*	2			titre:t3
 p311-t255	*	3			titre:t6
 p311-t255	0	*			action:p159-01
@@ -1008,7 +1008,7 @@ p311-t255	1	4	14600000
 p311-t255	2	2	73625000		
 p311-t255	2	3	25000		
 p311-t255	2	4	73650000		
-p311-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p311-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
 p311-t401	*	2			titre:t3
 p311-t401	*	3			titre:t6
 p311-t401	0	*			action:p159-01
@@ -1119,7 +1119,7 @@ p338-t458	4	3	204154106
 p338-t458	4	4	14370000		
 p338-t458	4	5	46241000		
 p338-t458	4	6	303565106		
-p339-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p339-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
 p339-t255	*	2			titre:t2
 p339-t255	*	3			titre:t3
 p339-t255	*	4			titre:t5
@@ -1149,7 +1149,7 @@ p339-t255	4	3	212100223
 p339-t255	4	4	20500000		
 p339-t255	4	5	74834365		
 p339-t255	4	6	346497807		
-p339-t458	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p339-t458	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
 p339-t458	*	2			titre:t2
 p339-t458	*	3			titre:t3
 p339-t458	*	4			titre:t5
@@ -1265,7 +1265,7 @@ p416-t413	2	4	36872640
 p416-t413	3	2	57861640		
 p416-t413	3	3	694311000		
 p416-t413	3	4	752172640		
-p417-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p417-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
 p417-t255	*	2			titre:t3
 p417-t255	*	3			titre:t6
 p417-t255	0	*			action:p174-01
@@ -1283,7 +1283,7 @@ p417-t255	2	4	25831802
 p417-t255	3	2	158868802		
 p417-t255	3	3	733512109		
 p417-t255	3	4	892380911		
-p417-t413	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p417-t413	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
 p417-t413	*	2			titre:t3
 p417-t413	*	3			titre:t6
 p417-t413	0	*			action:p174-01
@@ -1491,7 +1491,7 @@ p474-t254	26	3	324827844
 p474-t254	26	4	18533500		
 p474-t254	26	5	18905930		
 p474-t254	26	6	3583901517		
-p476-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p476-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
 p476-t255	*	2			titre:t2
 p476-t255	*	3			titre:t3
 p476-t255	*	4			titre:t5
@@ -1569,7 +1569,7 @@ p476-t255	25	3	569948777
 p476-t255	25	4	3801909		
 p476-t255	25	5	19497453		
 p476-t255	25	6	3876706435		
-p478-t254	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p478-t254	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
 p478-t254	*	2			titre:t2
 p478-t254	*	3			titre:t3
 p478-t254	*	4			titre:t5

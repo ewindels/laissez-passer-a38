@@ -1,14 +1,10 @@
 {"controle": "chevron-seul", "tableau": "p044-t214"}
 {"controle": "chevron-seul", "tableau": "p131-t211"}
 {"controle": "chevron-seul", "tableau": "p210-t214"}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p033-t263", "plr-2019-rap-culture#p036-t262", "plr-2020-rap-culture#p030-t262"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p033-t471", "plr-2019-rap-culture#p036-t558", "plr-2020-rap-culture#p030-t518"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t263", "plr-2019-rap-culture#p276-t262", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p283-t347"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t495", "plr-2019-rap-culture#p277-t164", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p283-t598"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p033-t263", "plr-2019-rap-culture#p036-t262", "plr-2020-rap-culture#p030-t262"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p033-t471", "plr-2019-rap-culture#p036-t558", "plr-2020-rap-culture#p030-t518"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t263", "plr-2019-rap-culture#p276-t262", "plr-2020-rap-culture#p283-t347"]}
-{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t495", "plr-2019-rap-culture#p277-t164", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t263", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t495", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t263", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t495", "plr-2020-rap-culture#p283-t598"]}
 {"controle": "en-tete-repete", "tableau": "p007-t327"}
 {"controle": "en-tete-repete", "tableau": "p158-t485"}
 {"controle": "masse-salariale-en-texte", "page": 204}

@@ -2,25 +2,25 @@ tableau	rangee	colonne	valeur	facteur	tags
 p013-t239	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p013-t239	*	2			grandeur:ae
 p013-t239	*	5			grandeur:cp
-p013-t239	0	*			etape:lfi exercice:2024 programme:p180
+p013-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	1	*			etape:plf exercice:2025 programme:p180
-p013-t239	2	*			action:p180-01 etape:lfi exercice:2024 programme:p180
+p013-t239	2	*			action:p180-01 etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	3	*			action:p180-01 etape:plf exercice:2025 programme:p180
-p013-t239	4	*			action:p180-02 etape:lfi exercice:2024 programme:p180
+p013-t239	4	*			action:p180-02 etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	5	*			action:p180-02 etape:plf exercice:2025 programme:p180
-p013-t239	6	*			action:p180-05 etape:lfi exercice:2024 programme:p180
+p013-t239	6	*			action:p180-05 etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	7	*			action:p180-05 etape:plf exercice:2025 programme:p180
-p013-t239	8	*			action:p180-06 etape:lfi exercice:2024 programme:p180
+p013-t239	8	*			action:p180-06 etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	9	*			action:p180-06 etape:plf exercice:2025 programme:p180
-p013-t239	10	*			action:p180-07 etape:lfi exercice:2024 programme:p180
+p013-t239	10	*			action:p180-07 etape:lfi exercice:2024 maquette:2025 programme:p180
 p013-t239	11	*			action:p180-07 etape:plf exercice:2025 programme:p180
-p013-t239	12	*			etape:lfi exercice:2024 programme:p334
+p013-t239	12	*			etape:lfi exercice:2024 maquette:2025 programme:p334
 p013-t239	13	*			etape:plf exercice:2025 programme:p334
-p013-t239	14	*			action:p334-01 etape:lfi exercice:2024 programme:p334
+p013-t239	14	*			action:p334-01 etape:lfi exercice:2024 maquette:2025 programme:p334
 p013-t239	15	*			action:p334-01 etape:plf exercice:2025 programme:p334
-p013-t239	16	*			action:p334-02 etape:lfi exercice:2024 programme:p334
+p013-t239	16	*			action:p334-02 etape:lfi exercice:2024 maquette:2025 programme:p334
 p013-t239	17	*			action:p334-02 etape:plf exercice:2025 programme:p334
-p013-t239	18	*			etape:lfi exercice:2024
+p013-t239	18	*			etape:lfi exercice:2024 maquette:2025
 p013-t239	19	*			etape:plf exercice:2025
 p013-t239	0	2	377705399		
 p013-t239	0	5	376665279		
@@ -65,17 +65,17 @@ p013-t239	19	5	723659374
 p027-t266	*	*			budget:budget-general grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
 p027-t266	*	2			titre:t3
 p027-t266	*	3			titre:t6
-p027-t266	0	*			action:p180-01 etape:lfi exercice:2024
+p027-t266	0	*			action:p180-01 etape:lfi exercice:2024 maquette:2025
 p027-t266	1	*			action:p180-01 etape:plf exercice:2025
-p027-t266	2	*			action:p180-02 etape:lfi exercice:2024
+p027-t266	2	*			action:p180-02 etape:lfi exercice:2024 maquette:2025
 p027-t266	3	*			action:p180-02 etape:plf exercice:2025
-p027-t266	4	*			action:p180-05 etape:lfi exercice:2024
+p027-t266	4	*			action:p180-05 etape:lfi exercice:2024 maquette:2025
 p027-t266	5	*			action:p180-05 etape:plf exercice:2025
-p027-t266	6	*			action:p180-06 etape:lfi exercice:2024
+p027-t266	6	*			action:p180-06 etape:lfi exercice:2024 maquette:2025
 p027-t266	7	*			action:p180-06 etape:plf exercice:2025
-p027-t266	8	*			action:p180-07 etape:lfi exercice:2024
+p027-t266	8	*			action:p180-07 etape:lfi exercice:2024 maquette:2025
 p027-t266	9	*			action:p180-07 etape:plf exercice:2025
-p027-t266	10	*			etape:lfi exercice:2024
+p027-t266	10	*			etape:lfi exercice:2024 maquette:2025
 p027-t266	11	*			etape:plf exercice:2025
 p027-t266	0	2	22738149		
 p027-t266	0	3	118954068		
@@ -116,17 +116,17 @@ p027-t266	11	4	366704756
 p027-t485	*	*			budget:budget-general grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
 p027-t485	*	2			titre:t3
 p027-t485	*	3			titre:t6
-p027-t485	0	*			action:p180-01 etape:lfi exercice:2024
+p027-t485	0	*			action:p180-01 etape:lfi exercice:2024 maquette:2025
 p027-t485	1	*			action:p180-01 etape:plf exercice:2025
-p027-t485	2	*			action:p180-02 etape:lfi exercice:2024
+p027-t485	2	*			action:p180-02 etape:lfi exercice:2024 maquette:2025
 p027-t485	3	*			action:p180-02 etape:plf exercice:2025
-p027-t485	4	*			action:p180-05 etape:lfi exercice:2024
+p027-t485	4	*			action:p180-05 etape:lfi exercice:2024 maquette:2025
 p027-t485	5	*			action:p180-05 etape:plf exercice:2025
-p027-t485	6	*			action:p180-06 etape:lfi exercice:2024
+p027-t485	6	*			action:p180-06 etape:lfi exercice:2024 maquette:2025
 p027-t485	7	*			action:p180-06 etape:plf exercice:2025
-p027-t485	8	*			action:p180-07 etape:lfi exercice:2024
+p027-t485	8	*			action:p180-07 etape:lfi exercice:2024 maquette:2025
 p027-t485	9	*			action:p180-07 etape:plf exercice:2025
-p027-t485	10	*			etape:lfi exercice:2024
+p027-t485	10	*			etape:lfi exercice:2024 maquette:2025
 p027-t485	11	*			etape:plf exercice:2025
 p027-t485	0	2	22738149		
 p027-t485	0	3	118954068		
@@ -216,11 +216,11 @@ p054-t266	*	*			budget:budget-general grandeur:ae mission:medias-livre-et-indust
 p054-t266	*	2			titre:t3
 p054-t266	*	3			titre:t5
 p054-t266	*	4			titre:t6
-p054-t266	0	*			action:p334-01 etape:lfi exercice:2024
+p054-t266	0	*			action:p334-01 etape:lfi exercice:2024 maquette:2025
 p054-t266	1	*			action:p334-01 etape:plf exercice:2025
-p054-t266	2	*			action:p334-02 etape:lfi exercice:2024
+p054-t266	2	*			action:p334-02 etape:lfi exercice:2024 maquette:2025
 p054-t266	3	*			action:p334-02 etape:plf exercice:2025
-p054-t266	4	*			etape:lfi exercice:2024
+p054-t266	4	*			etape:lfi exercice:2024 maquette:2025
 p054-t266	5	*			etape:plf exercice:2025
 p054-t266	0	2	258310930		
 p054-t266	0	3	46139035		
@@ -250,11 +250,11 @@ p054-t420	*	*			budget:budget-general grandeur:cp mission:medias-livre-et-indust
 p054-t420	*	2			titre:t3
 p054-t420	*	3			titre:t5
 p054-t420	*	4			titre:t6
-p054-t420	0	*			action:p334-01 etape:lfi exercice:2024
+p054-t420	0	*			action:p334-01 etape:lfi exercice:2024 maquette:2025
 p054-t420	1	*			action:p334-01 etape:plf exercice:2025
-p054-t420	2	*			action:p334-02 etape:lfi exercice:2024
+p054-t420	2	*			action:p334-02 etape:lfi exercice:2024 maquette:2025
 p054-t420	3	*			action:p334-02 etape:plf exercice:2025
-p054-t420	4	*			etape:lfi exercice:2024
+p054-t420	4	*			etape:lfi exercice:2024 maquette:2025
 p054-t420	5	*			etape:plf exercice:2025
 p054-t420	0	2	258310930		
 p054-t420	0	3	40481702		

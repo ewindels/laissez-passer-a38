@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t244	*	*			budget:budget-general mission:ville-et-logement unite:euro
-p012-t244	*	2			etape:lfi exercice:2010 grandeur:ae
+p012-t244	*	2			etape:lfi exercice:2010 grandeur:ae maquette:2011
 p012-t244	*	3			etape:plf exercice:2011 grandeur:ae
-p012-t244	*	5			etape:lfi exercice:2010 grandeur:cp
+p012-t244	*	5			etape:lfi exercice:2010 grandeur:cp maquette:2011
 p012-t244	*	6			etape:plf exercice:2011 grandeur:cp
 p012-t244	0	*			programme:p177
 p012-t244	1	*			action:p177-01 programme:p177
@@ -108,9 +108,9 @@ p012-t244	24	3	6600000
 p012-t244	24	5	15677340		
 p012-t244	24	6	7800000		
 p013-t242	*	*			budget:budget-general mission:ville-et-logement unite:euro
-p013-t242	12	1	7696599400		etape:lfi exercice:2010 grandeur:ae
+p013-t242	12	1	7696599400		etape:lfi exercice:2010 grandeur:ae maquette:2011
 p013-t242	12	2	7646894582		etape:plf exercice:2011 grandeur:ae
-p013-t242	12	4	7803626665		etape:lfi exercice:2010 grandeur:cp
+p013-t242	12	4	7803626665		etape:lfi exercice:2010 grandeur:cp maquette:2011
 p013-t242	12	5	7606994582		etape:plf exercice:2011 grandeur:cp
 p018-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae mission:ville-et-logement programme:p177 unite:euro
 p018-t254	*	2			titre:t3
@@ -156,7 +156,7 @@ p018-t446	4	4	14300000
 p018-t446	5	2	939810		
 p018-t446	5	3	1183940487		
 p018-t446	5	4	1184880297		
-p019-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ville-et-logement programme:p177 unite:euro
+p019-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ville-et-logement programme:p177 unite:euro
 p019-t255	*	2			titre:t3
 p019-t255	*	3			titre:t6
 p019-t255	0	*			action:p177-01
@@ -175,7 +175,7 @@ p019-t255	3	4	20000000
 p019-t255	4	2	1681620		
 p019-t255	4	3	1100057130		
 p019-t255	4	4	1101738750		
-p019-t426	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ville-et-logement programme:p177 unite:euro
+p019-t426	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ville-et-logement programme:p177 unite:euro
 p019-t426	*	2			titre:t3
 p019-t426	*	3			titre:t6
 p019-t426	0	*			action:p177-01
@@ -256,11 +256,11 @@ p056-t400	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp missio
 p056-t400	0	2	5277000000		action:p109-01
 p056-t400	1	2	8354585		action:p109-02
 p056-t400	2	2	5285354585		
-p057-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p057-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ville-et-logement programme:p109 titre:t6 unite:euro
 p057-t255	0	2	5361009000		action:p109-01
 p057-t255	1	2	8785300		action:p109-02
 p057-t255	2	2	5369794300		
-p057-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p057-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ville-et-logement programme:p109 titre:t6 unite:euro
 p057-t401	0	2	5361009000		action:p109-01
 p057-t401	1	2	8785300		action:p109-02
 p057-t401	2	2	5369794300		
@@ -340,7 +340,7 @@ p083-t467	5	4	16000000
 p083-t467	6	2	30579016		
 p083-t467	6	3	487820984		
 p083-t467	6	4	518400000		
-p084-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ville-et-logement programme:p135 unite:euro
+p084-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ville-et-logement programme:p135 unite:euro
 p084-t255	*	2			titre:t3
 p084-t255	*	3			titre:t6
 p084-t255	0	*			action:p135-01
@@ -363,7 +363,7 @@ p084-t255	4	4	12910000
 p084-t255	5	2	22525300		
 p084-t255	5	3	488290953		
 p084-t255	5	4	510816253		
-p084-t446	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ville-et-logement programme:p135 unite:euro
+p084-t446	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ville-et-logement programme:p135 unite:euro
 p084-t446	*	2			titre:t3
 p084-t446	*	3			titre:t6
 p084-t446	0	*			action:p135-01
@@ -486,7 +486,7 @@ p151-t442	3	4	7800000
 p151-t442	4	2	38100000		
 p151-t442	4	3	580259700		
 p151-t442	4	4	618359700		
-p152-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae mission:ville-et-logement programme:p147 unite:euro
+p152-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 mission:ville-et-logement programme:p147 unite:euro
 p152-t255	*	2			titre:t3
 p152-t255	*	3			titre:t5
 p152-t255	*	4			titre:t6
@@ -511,7 +511,7 @@ p152-t255	4	2	47130760
 p152-t255	4	3	191385		
 p152-t255	4	4	666927952		
 p152-t255	4	5	714250097		
-p152-t442	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp mission:ville-et-logement programme:p147 unite:euro
+p152-t442	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 mission:ville-et-logement programme:p147 unite:euro
 p152-t442	*	2			titre:t3
 p152-t442	*	3			titre:t5
 p152-t442	*	4			titre:t6

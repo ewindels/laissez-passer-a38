@@ -14,9 +14,9 @@ p018-t328	32	2	19534748051
 p018-t328	33	1	18695933206		
 p018-t328	33	2	18497110727		
 p020-t239	*	*			budget:budget-general mission:cohesion-des-territoires unite:euro
-p020-t239	*	2			exercice:2023 grandeur:ae
+p020-t239	*	2			exercice:2023 grandeur:ae maquette:2024
 p020-t239	*	3			exercice:2024 grandeur:ae
-p020-t239	*	4			exercice:2023 grandeur:cp
+p020-t239	*	4			exercice:2023 grandeur:cp maquette:2024
 p020-t239	*	5			exercice:2024 grandeur:cp
 p020-t239	0	*			etape:lfi fonds-de-concours:inclus programme:p177
 p020-t239	1	*			etape:execution programme:p177
@@ -428,7 +428,7 @@ p032-t473	5	2	3483038
 p032-t473	5	3	779065		titre:t5
 p032-t473	5	4	10295775		
 p032-t473	5	5	14557878		
-p033-t175	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
+p033-t175	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p177 unite:euro
 p033-t175	*	2			titre:t3
 p033-t175	*	3			titre:t6
 p033-t175	*	4			etape:lfi
@@ -457,7 +457,7 @@ p033-t175	4	5	8372700		etape:lfi fonds-de-concours:inclus
 p033-t175	5	2	5659050		
 p033-t175	5	3	14337394		
 p033-t175	5	5	19996444		
-p033-t349	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
+p033-t349	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p177 unite:euro
 p033-t349	*	2			titre:t3
 p033-t349	*	3			titre:t6
 p033-t349	*	4			etape:lfi
@@ -577,7 +577,7 @@ p064-t451	2	3	9400000		etape:lfi
 p064-t451	2	4	9400000		
 p064-t451	3	2	9211733		
 p064-t451	3	3	9211733		
-p065-t175	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
+p065-t175	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p109 unite:euro
 p065-t175	*	2			titre:t6
 p065-t175	*	3			etape:lfi
 p065-t175	0	*			action:p109-01
@@ -594,7 +594,7 @@ p065-t175	2	3	9300000
 p065-t175	2	4	9300000		etape:lfi fonds-de-concours:inclus
 p065-t175	3	2	8998601		
 p065-t175	3	4	8998601		
-p065-t340	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
+p065-t340	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p109 unite:euro
 p065-t340	*	2			titre:t6
 p065-t340	*	3			etape:lfi
 p065-t340	0	*			action:p109-01
@@ -808,7 +808,7 @@ p098-t582	14	5	0		etape:lfi
 p098-t582	14	6	0		
 p098-t582	15	4	101176050		
 p098-t582	15	5	101176050		
-p099-t384	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
+p099-t384	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p135 unite:euro
 p099-t384	*	2			titre:t3
 p099-t384	*	3			action:p135-05 titre:t5
 p099-t384	*	4			titre:t6
@@ -877,7 +877,7 @@ p099-t384	14	5	0
 p099-t384	14	6	0		etape:lfi fonds-de-concours:inclus
 p099-t384	15	4	-4257815		
 p099-t384	15	6	-4257815		
-p099-t681	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
+p099-t681	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p135 unite:euro
 p099-t681	*	2			titre:t3
 p099-t681	*	3			action:p135-05 titre:t5
 p099-t681	*	4			titre:t6
@@ -1124,7 +1124,7 @@ p179-t511	6	6	7297312		etape:lfi
 p179-t511	6	7	7297312		
 p179-t511	7	5	3716285		
 p179-t511	7	6	3716285		
-p180-t175	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
+p180-t175	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p112 unite:euro
 p180-t175	*	2			titre:t3
 p180-t175	*	4			titre:t6
 p180-t175	*	6			etape:lfi
@@ -1160,7 +1160,7 @@ p180-t175	6	6	0
 p180-t175	6	7	0		etape:lfi fonds-de-concours:inclus
 p180-t175	7	4	-2062346		
 p180-t175	7	7	-2062346		
-p180-t392	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
+p180-t392	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p112 unite:euro
 p180-t392	*	2			titre:t3
 p180-t392	*	4			titre:t6
 p180-t392	*	6			etape:lfi
@@ -1337,7 +1337,7 @@ p228-t495	6	4	50000000		etape:lfi
 p228-t495	6	5	50000000		etape:lfi
 p228-t495	6	6	50000000		
 p228-t495	7	5	0		action:p147-04 etape:execution
-p229-t175	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
+p229-t175	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p147 unite:euro
 p229-t175	*	2			action:p147-03 titre:t2
 p229-t175	*	3			titre:t3
 p229-t175	*	4			titre:t6
@@ -1374,7 +1374,7 @@ p229-t175	6	5	15000000
 p229-t175	6	6	15000000		etape:lfi fonds-de-concours:inclus
 p229-t175	7	4	14250000		
 p229-t175	7	6	14250000		
-p229-t384	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
+p229-t384	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p147 unite:euro
 p229-t384	*	2			action:p147-03 titre:t2
 p229-t384	*	3			titre:t3
 p229-t384	*	4			titre:t6
@@ -1617,7 +1617,7 @@ p267-t582	14	6	4816500
 p267-t582	15	2	1735357		
 p267-t582	15	4	2758333		
 p267-t582	15	5	4493690		
-p268-t384	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
+p268-t384	*	*			budget:budget-general exercice:2023 grandeur:ae maquette:2024 mission:cohesion-des-territoires programme:p162 unite:euro
 p268-t384	*	2			titre:t3
 p268-t384	*	3			action:p162-10 titre:t5
 p268-t384	*	4			titre:t6
@@ -1688,7 +1688,7 @@ p268-t384	14	6	5070000		etape:lfi fonds-de-concours:inclus
 p268-t384	15	2	2722856		
 p268-t384	15	4	2787635		
 p268-t384	15	6	5510490		
-p268-t681	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p268-t681	*	*			budget:budget-general exercice:2023 grandeur:cp maquette:2024 mission:cohesion-des-territoires programme:p162 unite:euro
 p268-t681	*	2			titre:t3
 p268-t681	*	3			action:p162-10 titre:t5
 p268-t681	*	4			titre:t6

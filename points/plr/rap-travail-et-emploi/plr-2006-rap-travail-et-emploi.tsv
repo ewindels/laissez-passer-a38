@@ -9,7 +9,7 @@ p009-t392	26	2	14779354703
 p009-t392	26	3	14190330661		
 p011-t227	*	*			budget:budget-general etape:execution mission:travail-et-emploi unite:euro
 p011-t227	*	2			exercice:2006 grandeur:ae
-p011-t227	*	3			exercice:2005 grandeur:cp
+p011-t227	*	3			exercice:2005 grandeur:cp maquette:2006
 p011-t227	*	4			exercice:2006 grandeur:cp
 p011-t227	0	*			programme:p133
 p011-t227	1	*			action:p133-01 programme:p133
@@ -168,7 +168,7 @@ p019-t410	3	4	245839365
 p019-t410	4	2	40609441		
 p019-t410	4	3	797017349		
 p019-t410	4	4	837626790		
-p021-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp mission:travail-et-emploi programme:p133 unite:euro
+p021-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp maquette:2006 mission:travail-et-emploi programme:p133 unite:euro
 p021-t335	*	2			titre:t3
 p021-t335	*	3			titre:t6
 p021-t335	0	*			action:p133-01
@@ -369,7 +369,7 @@ p058-t491	5	4	865831039
 p058-t491	6	2	1592923037		
 p058-t491	6	3	6053258494		
 p058-t491	6	4	7646181531		
-p060-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p060-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp maquette:2006 mission:travail-et-emploi programme:p102 unite:euro
 p060-t335	*	2			titre:t3
 p060-t335	*	3			titre:t6
 p060-t335	0	*			action:p102-01
@@ -612,7 +612,7 @@ p137-t254	6	5	64791906
 p137-t254	7	2	531737645		
 p137-t254	7	4	4029875480		
 p137-t254	7	5	4561613125		
-p139-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p139-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp maquette:2006 mission:travail-et-emploi programme:p103 unite:euro
 p139-t335	*	2			titre:t3
 p139-t335	*	3			titre:t6
 p139-t335	0	*			action:p103-01
@@ -794,7 +794,7 @@ p203-t418	2	4	28436663
 p203-t418	4	2	30041850		
 p203-t418	4	3	43403197		
 p203-t418	4	4	73445047		
-p205-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p205-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp maquette:2006 mission:travail-et-emploi programme:p111 unite:euro
 p205-t335	*	2			titre:t3
 p205-t335	*	3			titre:t6
 p205-t335	0	*			action:p111-01
@@ -1004,7 +1004,7 @@ p238-t499	6	3	185448364
 p238-t499	6	4	21234498		
 p238-t499	6	5	2189154		
 p238-t499	6	6	716266136		
-p240-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p240-t335	*	*			budget:budget-general etape:execution exercice:2005 grandeur:cp maquette:2006 mission:travail-et-emploi programme:p155 unite:euro
 p240-t335	*	2			titre:t2
 p240-t335	*	3			titre:t3
 p240-t335	*	4			titre:t5

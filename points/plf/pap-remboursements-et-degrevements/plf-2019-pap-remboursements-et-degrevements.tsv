@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p009-t243	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
-p009-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p009-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p009-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p009-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p009-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p009-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p009-t243	0	*			programme:p200
 p009-t243	1	*			action:p200-11 programme:p200
@@ -50,9 +50,9 @@ p009-t243	8	2	513000000
 p009-t243	8	4	531000000		
 p009-t243	8	5	513000000		
 p010-t243	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
-p010-t243	5	1	119967474000		etape:lfi exercice:2018 grandeur:ae
+p010-t243	5	1	119967474000		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p010-t243	5	2	135687650000		etape:plf exercice:2019 grandeur:ae
-p010-t243	5	4	119967474000		etape:lfi exercice:2018 grandeur:cp
+p010-t243	5	4	119967474000		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p010-t243	5	5	135687650000		etape:plf exercice:2019 grandeur:cp
 p017-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
 p017-t255	*	1			titre:t3
@@ -130,7 +130,7 @@ p017-t255	23	3	100000000
 p017-t255	24	1	3376000000		
 p017-t255	24	2	112453650000		
 p017-t255	24	3	115829650000		
-p018-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p018-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:remboursements-et-degrevements programme:p200 unite:euro
 p018-t255	*	1			titre:t3
 p018-t255	*	2			titre:t6
 p018-t255	0	*			action:p200-11
@@ -330,7 +330,7 @@ p036-t248	1	1	1594000000		action:p201-02
 p036-t248	2	1	11454000000		action:p201-03
 p036-t248	3	1	513000000		action:p201-04
 p036-t248	4	1	19858000000		
-p036-t483	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p036-t483	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
 p036-t483	0	1	6490000000		action:p201-01
 p036-t483	1	1	1161000000		action:p201-02
 p036-t483	2	1	7030000000		action:p201-03

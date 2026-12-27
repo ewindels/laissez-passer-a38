@@ -10,32 +10,6 @@
 {"controle": "chevron-seul", "tableau": "p488-t342"}
 {"controle": "chevron-seul", "tableau": "p496-t420"}
 {"controle": "chevron-seul", "tableau": "p501-t137"}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p102-t255", "plr-2012-rap-ecologie#p144-t254", "plr-2013-rap-ecologie#p110-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p102-t451", "plr-2012-rap-ecologie#p144-t525", "plr-2013-rap-ecologie#p110-t511"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p181-t255", "plr-2012-rap-ecologie#p221-t254", "plr-2013-rap-ecologie#p191-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p181-t442", "plr-2012-rap-ecologie#p221-t524", "plr-2013-rap-ecologie#p191-t487"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p409-t255", "plr-2012-rap-ecologie#p474-t254", "plr-2013-rap-ecologie#p446-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p409-t255", "plr-2012-rap-ecologie#p474-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p411-t254", "plr-2012-rap-ecologie#p476-t254", "plr-2013-rap-ecologie#p448-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p013-t244", "plf-2013-pap-ecologie#p411-t254", "plr-2012-rap-ecologie#p476-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p102-t255", "plr-2012-rap-ecologie#p144-t254", "plr-2013-rap-ecologie#p110-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p102-t451", "plr-2012-rap-ecologie#p144-t525", "plr-2013-rap-ecologie#p110-t511"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p181-t255", "plr-2012-rap-ecologie#p221-t254", "plr-2013-rap-ecologie#p191-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p181-t442", "plr-2012-rap-ecologie#p221-t524", "plr-2013-rap-ecologie#p191-t487"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p409-t255", "plr-2012-rap-ecologie#p474-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p446-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p409-t255", "plr-2012-rap-ecologie#p474-t254", "plr-2012-rap-ecologie#p489-t221"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p411-t254", "plr-2012-rap-ecologie#p476-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p448-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2013-pap-ecologie#p411-t254", "plr-2012-rap-ecologie#p476-t254", "plr-2012-rap-ecologie#p489-t221"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p144-t254", "plr-2012-rap-ecologie#p151-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p110-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p144-t525", "plr-2012-rap-ecologie#p151-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p110-t511"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p221-t254", "plr-2012-rap-ecologie#p230-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p191-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p221-t524", "plr-2012-rap-ecologie#p230-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p191-t487"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p474-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p446-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p474-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p013-t242"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p476-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p013-t242", "plr-2013-rap-ecologie#p448-t254"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p013-t242", "plr-2012-rap-ecologie#p476-t254", "plr-2012-rap-ecologie#p489-t221", "plr-2013-rap-ecologie#p013-t242"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p144-t254", "plr-2013-rap-ecologie#p110-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2012-rap-ecologie#p144-t525", "plr-2013-rap-ecologie#p110-t511"]}
 {"controle": "en-tete-repete", "tableau": "p007-t275"}
 {"controle": "en-tete-repete", "tableau": "p084-t621"}
 {"controle": "en-tete-repete", "tableau": "p085-t131"}

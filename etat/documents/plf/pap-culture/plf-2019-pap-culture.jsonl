@@ -1,7 +1,7 @@
-{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t255", "plr-2018-rap-culture#p036-t255", "plr-2019-rap-culture#p037-t262"]}
-{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t481", "plr-2018-rap-culture#p037-t256", "plr-2019-rap-culture#p037-t517"]}
-{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t255", "plr-2018-rap-culture#p036-t255", "plr-2019-rap-culture#p037-t262"]}
-{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t481", "plr-2018-rap-culture#p037-t256", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t255", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t481", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t255", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t481", "plr-2019-rap-culture#p037-t517"]}
 {"controle": "en-tete-repete", "tableau": "p007-t275"}
 {"controle": "en-tete-repete", "tableau": "p178-t166"}
 {"controle": "montant-en-double", "tableau": "p179-t323"}

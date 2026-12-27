@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p014-t249	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p014-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p014-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p014-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p014-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p014-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p014-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p014-t249	0	*			programme:p102
 p014-t249	1	*			action:p102-01 programme:p102
@@ -159,9 +159,9 @@ p014-t249	30	2	14741884192
 p014-t249	30	4	13542589919		
 p014-t249	30	5	13402923174		
 p016-t249	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p016-t249	15	1	14302096471		etape:lfi exercice:2021 grandeur:ae
+p016-t249	15	1	14302096471		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p016-t249	15	2	14741884192		etape:plf exercice:2022 grandeur:ae
-p016-t249	15	4	13542589919		etape:lfi exercice:2021 grandeur:cp
+p016-t249	15	4	13542589919		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p016-t249	15	5	13402923174		etape:plf exercice:2022 grandeur:cp
 p035-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
 p035-t262	*	1			titre:t3
@@ -259,7 +259,7 @@ p035-t490	8	1	1186187771
 p035-t490	8	2	6077824874		
 p035-t490	8	3	14000000		
 p035-t490	8	4	7278012645		
-p036-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:travail-et-emploi programme:p102 unite:euro
 p036-t263	*	1			titre:t3
 p036-t263	*	2			titre:t6
 p036-t263	*	3			titre:t7
@@ -287,7 +287,7 @@ p036-t263	11	1	1266615641
 p036-t263	11	2	5549497039		
 p036-t263	11	3	3152928		
 p036-t263	11	4	6819265608		
-p036-t529	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t529	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:travail-et-emploi programme:p102 unite:euro
 p036-t529	*	1			titre:t3
 p036-t529	*	2			titre:t6
 p036-t529	*	3			titre:t7
@@ -509,7 +509,7 @@ p094-t543	11	3	0
 p094-t543	12	1	113826125		
 p094-t543	12	2	5275407552		
 p094-t543	12	3	5389233677		
-p095-t233	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p095-t233	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:travail-et-emploi programme:p103 unite:euro
 p095-t233	*	1			titre:t3
 p095-t233	*	2			titre:t6
 p095-t233	0	*			action:p103-01
@@ -551,7 +551,7 @@ p095-t233	10	3	911167863
 p095-t233	11	1	113898468		
 p095-t233	11	2	6585549288		
 p095-t233	11	3	6699447756		
-p095-t537	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p095-t537	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:travail-et-emploi programme:p103 unite:euro
 p095-t537	*	1			titre:t3
 p095-t537	*	2			titre:t6
 p095-t537	0	*			action:p103-01
@@ -742,7 +742,7 @@ p150-t430	4	3	11790000
 p150-t430	5	1	28416304		
 p150-t430	5	2	64009192		
 p150-t430	5	3	92425496		
-p151-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p151-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:travail-et-emploi programme:p111 unite:euro
 p151-t263	*	1			titre:t3
 p151-t263	*	2			titre:t6
 p151-t263	0	*			action:p111-01
@@ -760,7 +760,7 @@ p151-t263	2	3	107712794
 p151-t263	3	1	23013873		
 p151-t263	3	2	126138942		
 p151-t263	3	3	149152815		
-p151-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p151-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:travail-et-emploi programme:p111 unite:euro
 p151-t403	*	1			titre:t3
 p151-t403	*	2			titre:t6
 p151-t403	0	*			action:p111-01
@@ -962,7 +962,7 @@ p182-t550	12	1	570166311
 p182-t550	12	2	72891765		
 p182-t550	12	3	193280		
 p182-t550	12	4	643251356		
-p183-t253	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p183-t253	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:travail-et-emploi programme:p155 unite:euro
 p183-t253	*	1			titre:t2
 p183-t253	*	2			titre:t3
 p183-t253	*	3			titre:t6
@@ -1030,7 +1030,7 @@ p183-t253	12	1	558636812
 p183-t253	12	2	75400174		
 p183-t253	12	3	193306		
 p183-t253	12	4	634230292		
-p183-t547	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p183-t547	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:travail-et-emploi programme:p155 unite:euro
 p183-t547	*	1			titre:t2
 p183-t547	*	2			titre:t3
 p183-t547	*	3			titre:t6

@@ -2,27 +2,27 @@ tableau	rangee	colonne	valeur	facteur	tags
 p016-t292	*	*			budget:budget-general mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
 p016-t292	*	2			grandeur:ae
 p016-t292	*	5			grandeur:cp
-p016-t292	0	*			etape:lfi exercice:2025 programme:p821
+p016-t292	0	*			etape:lfi exercice:2025 maquette:2026 programme:p821
 p016-t292	1	*			etape:plf exercice:2026 programme:p821
-p016-t292	2	*			action:p821-01 etape:lfi exercice:2025 programme:p821
+p016-t292	2	*			action:p821-01 etape:lfi exercice:2025 maquette:2026 programme:p821
 p016-t292	3	*			action:p821-01 etape:plf exercice:2026 programme:p821
-p016-t292	4	*			etape:lfi exercice:2025 programme:p823
+p016-t292	4	*			etape:lfi exercice:2025 maquette:2026 programme:p823
 p016-t292	5	*			etape:plf exercice:2026 programme:p823
-p016-t292	6	*			action:p823-01 etape:lfi exercice:2025 programme:p823
+p016-t292	6	*			action:p823-01 etape:lfi exercice:2025 maquette:2026 programme:p823
 p016-t292	7	*			action:p823-01 etape:plf exercice:2026 programme:p823
-p016-t292	8	*			etape:lfi exercice:2025 programme:p824
+p016-t292	8	*			etape:lfi exercice:2025 maquette:2026 programme:p824
 p016-t292	9	*			etape:plf exercice:2026 programme:p824
-p016-t292	10	*			action:p824-01 etape:lfi exercice:2025 programme:p824
+p016-t292	10	*			action:p824-01 etape:lfi exercice:2025 maquette:2026 programme:p824
 p016-t292	11	*			action:p824-01 etape:plf exercice:2026 programme:p824
-p016-t292	12	*			etape:lfi exercice:2025 programme:p825
+p016-t292	12	*			etape:lfi exercice:2025 maquette:2026 programme:p825
 p016-t292	13	*			etape:plf exercice:2026 programme:p825
-p016-t292	14	*			action:p825-01 etape:lfi exercice:2025 programme:p825
+p016-t292	14	*			action:p825-01 etape:lfi exercice:2025 maquette:2026 programme:p825
 p016-t292	15	*			action:p825-01 etape:plf exercice:2026 programme:p825
-p016-t292	16	*			etape:lfi exercice:2025 programme:p830
+p016-t292	16	*			etape:lfi exercice:2025 maquette:2026 programme:p830
 p016-t292	17	*			etape:plf exercice:2026 programme:p830
-p016-t292	18	*			action:p830-01 etape:lfi exercice:2025 programme:p830
+p016-t292	18	*			action:p830-01 etape:lfi exercice:2025 maquette:2026 programme:p830
 p016-t292	19	*			action:p830-01 etape:plf exercice:2026 programme:p830
-p016-t292	20	*			etape:lfi exercice:2025
+p016-t292	20	*			etape:lfi exercice:2025 maquette:2026
 p016-t292	21	*			etape:plf exercice:2026
 p016-t292	0	2	10000000000		
 p016-t292	0	5	10000000000		
@@ -69,14 +69,14 @@ p016-t292	20	5	10418164171
 p016-t292	21	2	9295000000		
 p016-t292	21	5	9295000000		
 p021-t267	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p021-t267	0	2	10000000000		action:p821-01 etape:lfi exercice:2025
+p021-t267	0	2	10000000000		action:p821-01 etape:lfi exercice:2025 maquette:2026
 p021-t267	1	2	9000000000		action:p821-01 etape:plf exercice:2026
-p021-t267	2	2	10000000000		etape:lfi exercice:2025
+p021-t267	2	2	10000000000		etape:lfi exercice:2025 maquette:2026
 p021-t267	3	2	9000000000		etape:plf exercice:2026
 p021-t398	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p021-t398	0	2	10000000000		action:p821-01 etape:lfi exercice:2025
+p021-t398	0	2	10000000000		action:p821-01 etape:lfi exercice:2025 maquette:2026
 p021-t398	1	2	9000000000		action:p821-01 etape:plf exercice:2026
-p021-t398	2	2	10000000000		etape:lfi exercice:2025
+p021-t398	2	2	10000000000		etape:lfi exercice:2025 maquette:2026
 p021-t398	3	2	9000000000		etape:plf exercice:2026
 p022-t411	*	*			budget:budget-general etape:plf exercice:2026 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
 p022-t411	*	1			grandeur:ae titre:t2
@@ -99,14 +99,14 @@ p022-t411	1	4	0
 p022-t411	1	5	9000000000		
 p022-t411	1	6	9000000000		
 p027-t267	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p027-t267	0	2	260000000		action:p823-01 etape:lfi exercice:2025
+p027-t267	0	2	260000000		action:p823-01 etape:lfi exercice:2025 maquette:2026
 p027-t267	1	2	210000000		action:p823-01 etape:plf exercice:2026
-p027-t267	2	2	260000000		etape:lfi exercice:2025
+p027-t267	2	2	260000000		etape:lfi exercice:2025 maquette:2026
 p027-t267	3	2	210000000		etape:plf exercice:2026
 p027-t398	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p027-t398	0	2	260000000		action:p823-01 etape:lfi exercice:2025
+p027-t398	0	2	260000000		action:p823-01 etape:lfi exercice:2025 maquette:2026
 p027-t398	1	2	210000000		action:p823-01 etape:plf exercice:2026
-p027-t398	2	2	260000000		etape:lfi exercice:2025
+p027-t398	2	2	260000000		etape:lfi exercice:2025 maquette:2026
 p027-t398	3	2	210000000		etape:plf exercice:2026
 p029-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
 p029-t254	*	1			grandeur:ae titre:t2
@@ -129,14 +129,14 @@ p029-t254	1	4	0
 p029-t254	1	5	210000000		
 p029-t254	1	6	210000000		
 p035-t267	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p035-t267	0	2	73164171		action:p824-01 etape:lfi exercice:2025
+p035-t267	0	2	73164171		action:p824-01 etape:lfi exercice:2025 maquette:2026
 p035-t267	1	2	30000000		action:p824-01 etape:plf exercice:2026
-p035-t267	2	2	73164171		etape:lfi exercice:2025
+p035-t267	2	2	73164171		etape:lfi exercice:2025 maquette:2026
 p035-t267	3	2	30000000		etape:plf exercice:2026
 p035-t398	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p035-t398	0	2	73164171		action:p824-01 etape:lfi exercice:2025
+p035-t398	0	2	73164171		action:p824-01 etape:lfi exercice:2025 maquette:2026
 p035-t398	1	2	30000000		action:p824-01 etape:plf exercice:2026
-p035-t398	2	2	73164171		etape:lfi exercice:2025
+p035-t398	2	2	73164171		etape:lfi exercice:2025 maquette:2026
 p035-t398	3	2	30000000		etape:plf exercice:2026
 p036-t436	*	*			budget:budget-general etape:plf exercice:2026 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
 p036-t436	*	1			grandeur:ae titre:t2
@@ -159,14 +159,14 @@ p036-t436	1	4	0
 p036-t436	1	5	30000000		
 p036-t436	1	6	30000000		
 p041-t267	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p041-t267	0	2	15000000		action:p825-01 etape:lfi exercice:2025
+p041-t267	0	2	15000000		action:p825-01 etape:lfi exercice:2025 maquette:2026
 p041-t267	1	2	15000000		action:p825-01 etape:plf exercice:2026
-p041-t267	2	2	15000000		etape:lfi exercice:2025
+p041-t267	2	2	15000000		etape:lfi exercice:2025 maquette:2026
 p041-t267	3	2	15000000		etape:plf exercice:2026
 p041-t398	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p041-t398	0	2	15000000		action:p825-01 etape:lfi exercice:2025
+p041-t398	0	2	15000000		action:p825-01 etape:lfi exercice:2025 maquette:2026
 p041-t398	1	2	15000000		action:p825-01 etape:plf exercice:2026
-p041-t398	2	2	15000000		etape:lfi exercice:2025
+p041-t398	2	2	15000000		etape:lfi exercice:2025 maquette:2026
 p041-t398	3	2	15000000		etape:plf exercice:2026
 p042-t436	*	*			budget:budget-general etape:plf exercice:2026 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
 p042-t436	*	1			grandeur:ae titre:t2
@@ -249,14 +249,14 @@ p067-t254	1	4	0
 p067-t254	1	5	0		
 p067-t254	1	6	0		
 p073-t267	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p073-t267	0	2	70000000		action:p830-01 etape:lfi exercice:2025
+p073-t267	0	2	70000000		action:p830-01 etape:lfi exercice:2025 maquette:2026
 p073-t267	1	2	40000000		action:p830-01 etape:plf exercice:2026
-p073-t267	2	2	70000000		etape:lfi exercice:2025
+p073-t267	2	2	70000000		etape:lfi exercice:2025 maquette:2026
 p073-t267	3	2	40000000		etape:plf exercice:2026
 p073-t398	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p073-t398	0	2	70000000		action:p830-01 etape:lfi exercice:2025
+p073-t398	0	2	70000000		action:p830-01 etape:lfi exercice:2025 maquette:2026
 p073-t398	1	2	40000000		action:p830-01 etape:plf exercice:2026
-p073-t398	2	2	70000000		etape:lfi exercice:2025
+p073-t398	2	2	70000000		etape:lfi exercice:2025 maquette:2026
 p073-t398	3	2	40000000		etape:plf exercice:2026
 p074-t436	*	*			budget:budget-general etape:plf exercice:2026 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
 p074-t436	*	1			grandeur:ae titre:t2

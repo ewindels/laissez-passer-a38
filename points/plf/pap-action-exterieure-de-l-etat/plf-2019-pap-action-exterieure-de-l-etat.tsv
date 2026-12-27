@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t243	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
-p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p012-t243	0	*			programme:p105
 p012-t243	1	*			action:p105-01 programme:p105
@@ -118,9 +118,9 @@ p012-t243	22	2	1372000
 p012-t243	22	4	220000		
 p012-t243	22	5	1392000		
 p013-t243	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
-p013-t243	18	1	3000291880		etape:lfi exercice:2018 grandeur:ae
+p013-t243	18	1	3000291880		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	18	2	2871819084		etape:plf exercice:2019 grandeur:ae
-p013-t243	18	4	3000856771		etape:lfi exercice:2018 grandeur:cp
+p013-t243	18	4	3000856771		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p013-t243	18	5	2872582017		etape:plf exercice:2019 grandeur:cp
 p032-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p032-t255	*	1			titre:t2
@@ -198,7 +198,7 @@ p032-t438	6	2	304699440
 p032-t438	6	3	46086040		
 p032-t438	6	4	762595976		
 p032-t438	6	5	1774370528		
-p033-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p033-t255	*	1			titre:t2
 p033-t255	*	2			titre:t3
 p033-t255	*	3			titre:t5
@@ -236,7 +236,7 @@ p033-t255	6	2	365089212
 p033-t255	6	3	77008143		
 p033-t255	6	4	834474471		
 p033-t255	6	5	1898735804		
-p033-t438	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t438	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:action-exterieure-de-l-etat programme:p105 unite:euro
 p033-t438	*	1			titre:t2
 p033-t438	*	2			titre:t3
 p033-t438	*	3			titre:t5
@@ -391,7 +391,7 @@ p091-t493	7	1	74235198
 p091-t493	7	2	497295556		
 p091-t493	7	3	128040367		
 p091-t493	7	4	699571121		
-p092-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p092-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p092-t255	*	1			titre:t2
 p092-t255	*	2			titre:t3
 p092-t255	*	3			titre:t6
@@ -423,7 +423,7 @@ p092-t255	7	1	73470171
 p092-t255	7	2	511545556		
 p092-t255	7	3	133445367		
 p092-t255	7	4	718461094		
-p092-t492	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p092-t492	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p092-t492	*	1			titre:t2
 p092-t492	*	2			titre:t3
 p092-t492	*	3			titre:t6
@@ -543,7 +543,7 @@ p140-t418	3	1	238294240
 p140-t418	3	2	12585128		
 p140-t418	3	3	123361000		
 p140-t418	3	4	374240368		
-p141-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p141-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p141-t255	*	1			titre:t2
 p141-t255	*	2			titre:t3
 p141-t255	*	3			titre:t6
@@ -562,7 +562,7 @@ p141-t255	3	1	229157256
 p141-t255	3	2	12407873		
 p141-t255	3	3	127129853		
 p141-t255	3	4	368694982		
-p141-t418	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p141-t418	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p141-t418	*	1			titre:t2
 p141-t418	*	2			titre:t3
 p141-t418	*	3			titre:t6
@@ -621,12 +621,12 @@ p163-t408	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp missio
 p163-t408	0	1	23008000		action:p347-01
 p163-t408	1	1	1392000		action:p347-03
 p163-t408	2	1	24400000		
-p164-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:action-exterieure-de-l-etat programme:p347 titre:t3 unite:euro
+p164-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:action-exterieure-de-l-etat programme:p347 titre:t3 unite:euro
 p164-t259	0	1	9430000		action:p347-01
 p164-t259	1	1	4750000		action:p347-02
 p164-t259	2	1	220000		action:p347-03
 p164-t259	3	1	14400000		
-p164-t420	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:action-exterieure-de-l-etat programme:p347 titre:t3 unite:euro
+p164-t420	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:action-exterieure-de-l-etat programme:p347 titre:t3 unite:euro
 p164-t420	0	1	9430000		action:p347-01
 p164-t420	1	1	2350000		action:p347-02
 p164-t420	2	1	220000		action:p347-03

@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p017-t249	*	*			budget:budget-general mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p017-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p017-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p017-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p017-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p017-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p017-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p017-t249	0	*			programme:p721
 p017-t249	1	*			action:p721-01 programme:p721
@@ -44,9 +44,9 @@ p017-t249	7	2	370000000
 p017-t249	7	4	275000000		
 p017-t249	7	5	420000000		
 p018-t249	*	*			budget:budget-general mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
-p018-t249	6	1	285000000		etape:lfi exercice:2021 grandeur:ae
+p018-t249	6	1	285000000		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p018-t249	6	2	370000000		etape:plf exercice:2022 grandeur:ae
-p018-t249	6	4	275000000		etape:lfi exercice:2021 grandeur:cp
+p018-t249	6	4	275000000		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p018-t249	6	5	420000000		etape:plf exercice:2022 grandeur:cp
 p023-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
 p023-t286	*	1			grandeur:ae titre:t2
@@ -136,7 +136,7 @@ p032-t444	4	2	257000000
 p032-t444	4	3	0		
 p032-t444	4	4	30000000		
 p032-t444	4	5	420000000		
-p033-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p033-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p033-t263	*	1			titre:t3
 p033-t263	*	2			titre:t5
 p033-t263	*	3			titre:t6
@@ -164,7 +164,7 @@ p033-t263	4	1	91000000
 p033-t263	4	2	180700000		
 p033-t263	4	3	13300000		
 p033-t263	4	4	285000000		
-p033-t433	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p033-t433	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p033-t433	*	1			titre:t3
 p033-t433	*	2			titre:t5
 p033-t433	*	3			titre:t6

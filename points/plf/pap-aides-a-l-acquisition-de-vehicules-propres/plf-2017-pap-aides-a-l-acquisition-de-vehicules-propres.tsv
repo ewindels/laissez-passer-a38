@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t243	*	*			budget:budget-general mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
-p011-t243	*	1			etape:lfi exercice:2016 grandeur:ae
+p011-t243	*	1			etape:lfi exercice:2016 grandeur:ae maquette:2017
 p011-t243	*	2			etape:plf exercice:2017 grandeur:ae
-p011-t243	*	4			etape:lfi exercice:2016 grandeur:cp
+p011-t243	*	4			etape:lfi exercice:2016 grandeur:cp maquette:2017
 p011-t243	*	5			etape:plf exercice:2017 grandeur:cp
 p011-t243	0	*			programme:p791
 p011-t243	1	*			action:p791-01 programme:p791

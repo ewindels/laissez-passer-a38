@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t249	*	*			budget:budget-general mission:administration-generale-et-territoriale-de-l-etat unite:euro
-p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p012-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p012-t249	0	*			programme:p354
 p012-t249	1	*			action:p354-01 programme:p354
@@ -124,9 +124,9 @@ p012-t249	24	2	4052719090
 p012-t249	24	4	3373446996		
 p012-t249	24	5	3977086317		
 p014-t249	*	*			budget:budget-general mission:administration-generale-et-territoriale-de-l-etat unite:euro
-p014-t249	19	1	3435339435		etape:lfi exercice:2019 grandeur:ae
+p014-t249	19	1	3435339435		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	19	2	4052719090		etape:plf exercice:2020 grandeur:ae
-p014-t249	19	4	3373446996		etape:lfi exercice:2019 grandeur:cp
+p014-t249	19	4	3373446996		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	19	5	3977086317		etape:plf exercice:2020 grandeur:cp
 p034-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
 p034-t262	*	1			titre:t2
@@ -220,7 +220,7 @@ p034-t499	6	2	485143942
 p034-t499	6	3	65489731		
 p034-t499	6	4	0		
 p034-t499	6	5	2327881626		
-p035-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p035-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
 p035-t263	*	1			titre:t2
 p035-t263	*	2			titre:t3
 p035-t263	*	3			titre:t5
@@ -258,7 +258,7 @@ p035-t263	6	1	1664007464
 p035-t263	6	2	575591501		
 p035-t263	6	3	68048223		
 p035-t263	6	4	2307647188		
-p035-t500	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p035-t500	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
 p035-t500	*	1			titre:t2
 p035-t500	*	2			titre:t3
 p035-t500	*	3			titre:t5
@@ -431,7 +431,7 @@ p076-t446	5	2	133794767
 p076-t446	5	3	700000		
 p076-t446	5	4	81728709		
 p076-t446	5	5	237005715		
-p077-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p077-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
 p077-t263	*	1			titre:t2
 p077-t263	*	2			titre:t3
 p077-t263	*	3			titre:t5
@@ -471,7 +471,7 @@ p077-t263	5	2	107550331
 p077-t263	5	3	1969000		
 p077-t263	5	4	78980709		
 p077-t263	5	5	206691242		
-p077-t446	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p077-t446	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
 p077-t446	*	1			titre:t2
 p077-t446	*	2			titre:t3
 p077-t446	*	3			titre:t5
@@ -675,7 +675,7 @@ p106-t496	8	2	457030818
 p106-t496	8	3	127111840		
 p106-t496	8	4	69118869		
 p106-t496	8	5	1412198976		
-p107-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p107-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
 p107-t263	*	1			titre:t2
 p107-t263	*	2			titre:t3
 p107-t263	*	3			titre:t5
@@ -733,7 +733,7 @@ p107-t263	8	2	262162426
 p107-t263	8	3	69513142		
 p107-t263	8	4	70218869		
 p107-t263	8	5	921001005		
-p107-t487	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p107-t487	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
 p107-t487	*	1			titre:t2
 p107-t487	*	2			titre:t3
 p107-t487	*	3			titre:t5

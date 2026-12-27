@@ -2,28 +2,28 @@ tableau	rangee	colonne	valeur	facteur	tags
 p014-t262	*	*			budget:budget-general mission:avances-aux-collectivites-territoriales unite:euro
 p014-t262	*	2			grandeur:ae
 p014-t262	*	5			grandeur:cp
-p014-t262	0	*			etape:lfi exercice:2026 programme:p832
+p014-t262	0	*			etape:lfi exercice:2026 maquette:2027 programme:p832
 p014-t262	1	*			etape:plf exercice:2027 programme:p832
-p014-t262	2	*			action:p832-01 etape:lfi exercice:2026 programme:p832
+p014-t262	2	*			action:p832-01 etape:lfi exercice:2026 maquette:2027 programme:p832
 p014-t262	3	*			action:p832-01 etape:plf exercice:2027 programme:p832
-p014-t262	4	*			action:p832-05 etape:lfi exercice:2026 programme:p832
+p014-t262	4	*			action:p832-05 etape:lfi exercice:2026 maquette:2027 programme:p832
 p014-t262	5	*			action:p832-05 etape:plf exercice:2027 programme:p832
-p014-t262	6	*			etape:lfi exercice:2026 programme:p833
+p014-t262	6	*			etape:lfi exercice:2026 maquette:2027 programme:p833
 p014-t262	7	*			etape:plf exercice:2027 programme:p833
-p014-t262	8	*			action:p833-01 etape:lfi exercice:2026 programme:p833
+p014-t262	8	*			action:p833-01 etape:lfi exercice:2026 maquette:2027 programme:p833
 p014-t262	9	*			action:p833-01 etape:plf exercice:2027 programme:p833
-p014-t262	10	*			action:p833-02 etape:lfi exercice:2026 programme:p833
+p014-t262	10	*			action:p833-02 etape:lfi exercice:2026 maquette:2027 programme:p833
 p014-t262	11	*			action:p833-02 etape:plf exercice:2027 programme:p833
-p014-t262	12	*			action:p833-03 etape:lfi exercice:2026 programme:p833
+p014-t262	12	*			action:p833-03 etape:lfi exercice:2026 maquette:2027 programme:p833
 p014-t262	13	*			action:p833-03 etape:plf exercice:2027 programme:p833
-p014-t262	14	*			action:p833-04 etape:lfi exercice:2026 programme:p833
+p014-t262	14	*			action:p833-04 etape:lfi exercice:2026 maquette:2027 programme:p833
 p014-t262	15	*			action:p833-04 etape:plf exercice:2027 programme:p833
 p014-t262	16	*			etape:plf exercice:2027 programme:p835
 p014-t262	17	*			action:p835-01 etape:plf exercice:2027 programme:p835
 p014-t262	18	*			action:p835-02 etape:plf exercice:2027 programme:p835
 p014-t262	19	*			action:p835-03 etape:plf exercice:2027 programme:p835
 p014-t262	20	*			action:p835-04 etape:plf exercice:2027 programme:p835
-p014-t262	21	*			etape:lfi exercice:2026
+p014-t262	21	*			etape:lfi exercice:2026 maquette:2027
 p014-t262	22	*			etape:plf exercice:2027
 p014-t262	0	2	206000000		
 p014-t262	0	5	206000000		
@@ -72,18 +72,18 @@ p014-t262	21	5	135901446995
 p014-t262	22	2	147482318220		
 p014-t262	22	5	147482318220		
 p019-t267	*	*			budget:budget-general grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
-p019-t267	0	2	6000000		action:p832-01 etape:lfi exercice:2026
+p019-t267	0	2	6000000		action:p832-01 etape:lfi exercice:2026 maquette:2027
 p019-t267	1	2	6000000		action:p832-01 etape:plf exercice:2027
-p019-t267	2	2	200000000		action:p832-05 etape:lfi exercice:2026
+p019-t267	2	2	200000000		action:p832-05 etape:lfi exercice:2026 maquette:2027
 p019-t267	3	2	200000000		action:p832-05 etape:plf exercice:2027
-p019-t267	4	2	206000000		etape:lfi exercice:2026
+p019-t267	4	2	206000000		etape:lfi exercice:2026 maquette:2027
 p019-t267	5	2	206000000		etape:plf exercice:2027
 p019-t420	*	*			budget:budget-general grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
-p019-t420	0	2	6000000		action:p832-01 etape:lfi exercice:2026
+p019-t420	0	2	6000000		action:p832-01 etape:lfi exercice:2026 maquette:2027
 p019-t420	1	2	6000000		action:p832-01 etape:plf exercice:2027
-p019-t420	2	2	200000000		action:p832-05 etape:lfi exercice:2026
+p019-t420	2	2	200000000		action:p832-05 etape:lfi exercice:2026 maquette:2027
 p019-t420	3	2	200000000		action:p832-05 etape:plf exercice:2027
-p019-t420	4	2	206000000		etape:lfi exercice:2026
+p019-t420	4	2	206000000		etape:lfi exercice:2026 maquette:2027
 p019-t420	5	2	206000000		etape:plf exercice:2027
 p021-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
 p021-t254	*	1			grandeur:ae titre:t2
@@ -134,26 +134,26 @@ p021-t254	5	4	0
 p021-t254	5	5	206000000		
 p021-t254	5	6	206000000		
 p032-t267	*	*			budget:budget-general grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
-p032-t267	0	2	128258708802		action:p833-01 etape:lfi exercice:2026
+p032-t267	0	2	128258708802		action:p833-01 etape:lfi exercice:2026 maquette:2027
 p032-t267	1	2	132642323787		action:p833-01 etape:plf exercice:2027
-p032-t267	2	2	5083000000		action:p833-02 etape:lfi exercice:2026
+p032-t267	2	2	5083000000		action:p833-02 etape:lfi exercice:2026 maquette:2027
 p032-t267	3	2	5083593265		action:p833-02 etape:plf exercice:2027
-p032-t267	4	2	1240072045		action:p833-03 etape:lfi exercice:2026
+p032-t267	4	2	1240072045		action:p833-03 etape:lfi exercice:2026 maquette:2027
 p032-t267	5	2	1303028558		action:p833-03 etape:plf exercice:2027
-p032-t267	6	2	1113666148		action:p833-04 etape:lfi exercice:2026
+p032-t267	6	2	1113666148		action:p833-04 etape:lfi exercice:2026 maquette:2027
 p032-t267	7	2	1197116376		action:p833-04 etape:plf exercice:2027
-p032-t267	8	2	135695446995		etape:lfi exercice:2026
+p032-t267	8	2	135695446995		etape:lfi exercice:2026 maquette:2027
 p032-t267	9	2	140226061986		etape:plf exercice:2027
 p032-t471	*	*			budget:budget-general grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
-p032-t471	0	2	128258708802		action:p833-01 etape:lfi exercice:2026
+p032-t471	0	2	128258708802		action:p833-01 etape:lfi exercice:2026 maquette:2027
 p032-t471	1	2	132642323787		action:p833-01 etape:plf exercice:2027
-p032-t471	2	2	5083000000		action:p833-02 etape:lfi exercice:2026
+p032-t471	2	2	5083000000		action:p833-02 etape:lfi exercice:2026 maquette:2027
 p032-t471	3	2	5083593265		action:p833-02 etape:plf exercice:2027
-p032-t471	4	2	1240072045		action:p833-03 etape:lfi exercice:2026
+p032-t471	4	2	1240072045		action:p833-03 etape:lfi exercice:2026 maquette:2027
 p032-t471	5	2	1303028558		action:p833-03 etape:plf exercice:2027
-p032-t471	6	2	1113666148		action:p833-04 etape:lfi exercice:2026
+p032-t471	6	2	1113666148		action:p833-04 etape:lfi exercice:2026 maquette:2027
 p032-t471	7	2	1197116376		action:p833-04 etape:plf exercice:2027
-p032-t471	8	2	135695446995		etape:lfi exercice:2026
+p032-t471	8	2	135695446995		etape:lfi exercice:2026 maquette:2027
 p032-t471	9	2	140226061986		etape:plf exercice:2027
 p034-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
 p034-t254	*	1			grandeur:ae titre:t2
@@ -217,26 +217,26 @@ p047-t254	1	4	0
 p047-t254	1	5	0		
 p047-t254	1	6	0		
 p053-t267	*	*			budget:budget-general grandeur:ae mission:avances-aux-collectivites-territoriales programme:p835 titre:t7 unite:euro
-p053-t267	0	2	0		action:p835-01 etape:lfi exercice:2026
+p053-t267	0	2	0		action:p835-01 etape:lfi exercice:2026 maquette:2027
 p053-t267	1	2	739276912		action:p835-01 etape:plf exercice:2027
-p053-t267	2	2	0		action:p835-02 etape:lfi exercice:2026
+p053-t267	2	2	0		action:p835-02 etape:lfi exercice:2026 maquette:2027
 p053-t267	3	2	4864721269		action:p835-02 etape:plf exercice:2027
-p053-t267	4	2	0		action:p835-03 etape:lfi exercice:2026
+p053-t267	4	2	0		action:p835-03 etape:lfi exercice:2026 maquette:2027
 p053-t267	5	2	162235305		action:p835-03 etape:plf exercice:2027
-p053-t267	6	2	0		action:p835-04 etape:lfi exercice:2026
+p053-t267	6	2	0		action:p835-04 etape:lfi exercice:2026 maquette:2027
 p053-t267	7	2	1284022748		action:p835-04 etape:plf exercice:2027
-p053-t267	8	2	0		etape:lfi exercice:2026
+p053-t267	8	2	0		etape:lfi exercice:2026 maquette:2027
 p053-t267	9	2	7050256234		etape:plf exercice:2027
 p053-t463	*	*			budget:budget-general grandeur:cp mission:avances-aux-collectivites-territoriales programme:p835 titre:t7 unite:euro
-p053-t463	0	2	0		action:p835-01 etape:lfi exercice:2026
+p053-t463	0	2	0		action:p835-01 etape:lfi exercice:2026 maquette:2027
 p053-t463	1	2	739276912		action:p835-01 etape:plf exercice:2027
-p053-t463	2	2	0		action:p835-02 etape:lfi exercice:2026
+p053-t463	2	2	0		action:p835-02 etape:lfi exercice:2026 maquette:2027
 p053-t463	3	2	4864721269		action:p835-02 etape:plf exercice:2027
-p053-t463	4	2	0		action:p835-03 etape:lfi exercice:2026
+p053-t463	4	2	0		action:p835-03 etape:lfi exercice:2026 maquette:2027
 p053-t463	5	2	162235305		action:p835-03 etape:plf exercice:2027
-p053-t463	6	2	0		action:p835-04 etape:lfi exercice:2026
+p053-t463	6	2	0		action:p835-04 etape:lfi exercice:2026 maquette:2027
 p053-t463	7	2	1284022748		action:p835-04 etape:plf exercice:2027
-p053-t463	8	2	0		etape:lfi exercice:2026
+p053-t463	8	2	0		etape:lfi exercice:2026 maquette:2027
 p053-t463	9	2	7050256234		etape:plf exercice:2027
 p055-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-aux-collectivites-territoriales programme:p835 unite:euro
 p055-t254	*	1			grandeur:ae titre:t2

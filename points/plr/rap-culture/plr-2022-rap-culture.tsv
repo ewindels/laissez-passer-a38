@@ -8,9 +8,9 @@ p014-t326	21	2	3711957975
 p014-t326	22	1	3630834130		
 p014-t326	22	2	3611022027		
 p015-t250	*	*			budget:budget-general mission:culture unite:euro
-p015-t250	*	2			exercice:2021 grandeur:ae
+p015-t250	*	2			exercice:2021 grandeur:ae maquette:2022
 p015-t250	*	3			exercice:2022 grandeur:ae
-p015-t250	*	4			exercice:2021 grandeur:cp
+p015-t250	*	4			exercice:2021 grandeur:cp maquette:2022
 p015-t250	*	5			exercice:2022 grandeur:cp
 p015-t250	0	*			etape:lfi fonds-de-concours:inclus programme:p175
 p015-t250	1	*			etape:execution programme:p175
@@ -384,7 +384,7 @@ p031-t574	16	4	92208027
 p031-t574	16	5	263751006		
 p031-t574	16	6	162161455		
 p031-t574	16	7	1096811700		
-p032-t368	*	*			budget:budget-general exercice:2021 grandeur:ae mission:culture programme:p175 unite:euro
+p032-t368	*	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p175 unite:euro
 p032-t368	*	2			titre:t3
 p032-t368	*	3			titre:t5
 p032-t368	*	4			titre:t6
@@ -463,7 +463,7 @@ p032-t368	11	3	1339111
 p032-t368	11	4	52658417		
 p032-t368	11	5	1472000		
 p032-t368	11	7	146533254		
-p032-t623	*	*			budget:budget-general exercice:2021 grandeur:cp mission:culture programme:p175 unite:euro
+p032-t623	*	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p175 unite:euro
 p032-t623	*	2			titre:t3
 p032-t623	*	3			titre:t5
 p032-t623	*	4			titre:t6
@@ -739,7 +739,7 @@ p199-t502	10	3	5541149
 p199-t502	10	4	625729978		
 p199-t502	10	5	42979232		
 p199-t502	10	6	960283304		
-p200-t189	*	*			budget:budget-general exercice:2021 grandeur:ae mission:culture programme:p131 unite:euro
+p200-t189	*	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p131 unite:euro
 p200-t189	*	2			titre:t3
 p200-t189	*	3			titre:t5
 p200-t189	*	4			titre:t6
@@ -779,7 +779,7 @@ p200-t189	4	7	45019160		etape:lfi fonds-de-concours:inclus
 p200-t189	5	2	448448		
 p200-t189	5	4	85354982		
 p200-t189	5	7	85803430		
-p200-t380	*	*			budget:budget-general exercice:2021 grandeur:cp mission:culture programme:p131 unite:euro
+p200-t380	*	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p131 unite:euro
 p200-t380	*	2			titre:t3
 p200-t380	*	3			titre:t5
 p200-t380	*	4			titre:t6
@@ -1000,7 +1000,7 @@ p330-t531	12	3	17505099
 p330-t531	12	4	475548815		
 p330-t531	12	5	21809564		
 p330-t531	12	6	769748130		
-p331-t189	*	*			budget:budget-general exercice:2021 grandeur:ae mission:culture programme:p361 unite:euro
+p331-t189	*	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p361 unite:euro
 p331-t189	*	2			titre:t3
 p331-t189	*	3			titre:t5
 p331-t189	*	4			titre:t6
@@ -1051,7 +1051,7 @@ p331-t189	7	3	728705
 p331-t189	7	4	4426381		
 p331-t189	7	5	27938714		
 p331-t189	7	7	134531210		
-p331-t409	*	*			budget:budget-general exercice:2021 grandeur:cp mission:culture programme:p361 unite:euro
+p331-t409	*	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p361 unite:euro
 p331-t409	*	2			titre:t3
 p331-t409	*	3			titre:t5
 p331-t409	*	4			titre:t6
@@ -1246,7 +1246,7 @@ p450-t488	8	4	2961038
 p450-t488	8	5	10400533		
 p450-t488	8	6	897150		
 p450-t488	8	7	784178894		
-p451-t189	*	*			budget:budget-general exercice:2021 grandeur:ae mission:culture programme:p224 unite:euro
+p451-t189	*	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p224 unite:euro
 p451-t189	*	2			action:p224-07 titre:t2
 p451-t189	*	3			titre:t3
 p451-t189	*	4			action:p224-07 titre:t5
@@ -1272,7 +1272,7 @@ p451-t189	3	4	801992
 p451-t189	3	5	859985		action:p224-07
 p451-t189	3	6	3018000		action:p224-07 titre:t7
 p451-t189	3	8	739371957		action:p224-07
-p451-t358	*	*			budget:budget-general exercice:2021 grandeur:cp mission:culture programme:p224 unite:euro
+p451-t358	*	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p224 unite:euro
 p451-t358	*	2			action:p224-07 titre:t2
 p451-t358	*	3			titre:t3
 p451-t358	*	4			action:p224-07 titre:t5

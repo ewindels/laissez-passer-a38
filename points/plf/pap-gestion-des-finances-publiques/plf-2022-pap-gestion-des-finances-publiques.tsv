@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p018-t249	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
-p018-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p018-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p018-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p018-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p018-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p018-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p018-t249	0	*			programme:p156
 p018-t249	1	*			action:p156-01 programme:p156
@@ -124,9 +124,9 @@ p018-t249	23	2	10024277758
 p018-t249	23	4	10095257208		
 p018-t249	23	5	10003148113		
 p020-t249	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
-p020-t249	19	1	10167176859		etape:lfi exercice:2021 grandeur:ae
+p020-t249	19	1	10167176859		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p020-t249	19	2	10024277758		etape:plf exercice:2022 grandeur:ae
-p020-t249	19	4	10095257208		etape:lfi exercice:2021 grandeur:cp
+p020-t249	19	4	10095257208		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p020-t249	19	5	10003148113		etape:plf exercice:2022 grandeur:cp
 p044-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:gestion-des-finances-publiques programme:p156 unite:euro
 p044-t262	*	1			titre:t2
@@ -256,7 +256,7 @@ p044-t508	9	2	878893197
 p044-t508	9	3	60580323		
 p044-t508	9	4	460000		
 p044-t508	9	5	7548625666		
-p045-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p156 unite:euro
+p045-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:gestion-des-finances-publiques programme:p156 unite:euro
 p045-t263	*	1			titre:t2
 p045-t263	*	2			titre:t3
 p045-t263	*	3			titre:t5
@@ -320,7 +320,7 @@ p045-t263	9	2	900753868
 p045-t263	9	3	62333811		
 p045-t263	9	4	320000		
 p045-t263	9	5	7651852481		
-p045-t508	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p156 unite:euro
+p045-t508	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:gestion-des-finances-publiques programme:p156 unite:euro
 p045-t508	*	1			titre:t2
 p045-t508	*	2			titre:t3
 p045-t508	*	3			titre:t5
@@ -554,7 +554,7 @@ p103-t457	5	3	54515800
 p103-t457	5	4	296000		
 p103-t457	5	5	330000		
 p103-t457	5	6	887923249		
-p104-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p218 unite:euro
+p104-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:gestion-des-finances-publiques programme:p218 unite:euro
 p104-t263	*	1			titre:t2
 p104-t263	*	2			titre:t3
 p104-t263	*	3			titre:t5
@@ -601,7 +601,7 @@ p104-t263	5	3	74269910
 p104-t263	5	4	410053		
 p104-t263	5	5	327284		
 p104-t263	5	6	942700387		
-p104-t458	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p218 unite:euro
+p104-t458	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:gestion-des-finances-publiques programme:p218 unite:euro
 p104-t458	*	1			titre:t2
 p104-t458	*	2			titre:t3
 p104-t458	*	3			titre:t5
@@ -788,7 +788,7 @@ p153-t499	6	2	184434137
 p153-t499	6	3	62263910		
 p153-t499	6	4	87180300		
 p153-t499	6	5	1566599198		
-p154-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p302 unite:euro
+p154-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:gestion-des-finances-publiques programme:p302 unite:euro
 p154-t263	*	1			titre:t2
 p154-t263	*	2			titre:t3
 p154-t263	*	3			titre:t5
@@ -834,7 +834,7 @@ p154-t263	6	2	165537579
 p154-t263	6	3	50439721		
 p154-t263	6	4	94608000		
 p154-t263	6	5	1572623991		
-p154-t500	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p302 unite:euro
+p154-t500	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:gestion-des-finances-publiques programme:p302 unite:euro
 p154-t500	*	1			titre:t2
 p154-t500	*	2			titre:t3
 p154-t500	*	3			titre:t5

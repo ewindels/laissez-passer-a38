@@ -28,6 +28,26 @@ Trois clés disent de quelle valeur il s'agit dans le temps, chacune pour une se
 Jamais `etape` avec `edition` ou `publication`, et toujours `edition` et `publication` ensemble. Une prévision ou
 un objectif sans `etape` a toujours une `edition` et une `publication`.
 
+## La maquette budgétaire
+
+La **maquette** est le découpage du budget de l'État en missions, programmes et actions. Elle change d'une année à
+l'autre : des programmes fusionnent, des actions changent de numéro. Un PAP ou un RAP redonne aussi les crédits de
+l'année d'avant, pour comparer, en général dans sa propre maquette. La même loi de finances a alors deux valeurs,
+justes toutes les deux :
+
+| Document | Crédits du programme 203, LFI 2008 (AE) | Tags |
+| --- | --- | --- |
+| RAP 2008 | 469 279 253 € | `etape:lfi exercice:2008` |
+| PAP 2009 | 3 298 256 092 € | `etape:lfi exercice:2008 maquette:2009` |
+
+- **Pour suivre une année telle qu'elle a été votée ou exécutée**, prends les points sans `maquette`.
+- **Pour comparer deux années qui se suivent**, prends N dans le document de l'année N et N-1 avec `maquette:N`.
+  Vérifie les actions : une action supprimée peut manquer dans la colonne N-1, et le total aussi.
+- Le PAP et le RAP d'une même année n'ont pas toujours la même maquette, si elle a changé entre le projet et
+  l'exécution. Le tag ne les sépare pas : l'écart reste une contradiction dans `etat/`.
+- Le tag vient de l'année du document. Il est là même quand rien n'a changé, et n'explique pas un écart :
+  `etat/maquettes.md` liste les programmes dont le total diffère.
+
 ## Un fichier par clé
 
 ```yaml

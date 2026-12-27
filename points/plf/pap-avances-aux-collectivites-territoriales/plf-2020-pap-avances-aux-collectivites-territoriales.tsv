@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p013-t249	*	*			budget:budget-general mission:avances-aux-collectivites-territoriales unite:euro
-p013-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p013-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p013-t249	0	*			programme:p832
 p013-t249	1	*			action:p832-01 programme:p832
@@ -59,9 +59,9 @@ p013-t249	10	2	112995601014
 p013-t249	10	4	110610910447		
 p013-t249	10	5	112995601014		
 p015-t249	*	*			budget:budget-general mission:avances-aux-collectivites-territoriales unite:euro
-p015-t249	4	1	110610910447		etape:lfi exercice:2019 grandeur:ae
+p015-t249	4	1	110610910447		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p015-t249	4	2	112995601014		etape:plf exercice:2020 grandeur:ae
-p015-t249	4	4	110610910447		etape:lfi exercice:2019 grandeur:cp
+p015-t249	4	4	110610910447		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p015-t249	4	5	112995601014		etape:plf exercice:2020 grandeur:cp
 p019-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p019-t262	0	1	6000000		action:p832-01
@@ -75,10 +75,10 @@ p019-t476	1	1	0		action:p832-02
 p019-t476	2	1	0		action:p832-03
 p019-t476	3	1	0		action:p832-04
 p019-t476	4	1	6000000		
-p020-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p020-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p020-t263	0	1	6000000		action:p832-01
 p020-t263	1	1	6000000		
-p020-t388	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p020-t388	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p020-t388	0	1	6000000		action:p832-01
 p020-t388	1	1	6000000		
 p022-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
@@ -134,13 +134,13 @@ p031-t540	1	1	5403304188		action:p833-02
 p031-t540	2	1	1016831356		action:p833-03
 p031-t540	3	1	1024220383		action:p833-04
 p031-t540	4	1	112989601014		
-p032-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
 p032-t263	0	1	102727800351		action:p833-01
 p032-t263	1	1	5902690811		action:p833-02
 p032-t263	2	1	970009914		action:p833-03
 p032-t263	3	1	1004409371		action:p833-04
 p032-t263	4	1	110604910447		
-p032-t541	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t541	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
 p032-t541	0	1	102727800351		action:p833-01
 p032-t541	1	1	5902690811		action:p833-02
 p032-t541	2	1	970009914		action:p833-03

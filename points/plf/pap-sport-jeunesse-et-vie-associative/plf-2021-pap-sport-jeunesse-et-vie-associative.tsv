@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p018-t249	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
-p018-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p018-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p018-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p018-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p018-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p018-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p018-t249	0	*			programme:p219
 p018-t249	1	*			action:p219-01 programme:p219
@@ -89,9 +89,9 @@ p018-t249	16	2	1490930055
 p018-t249	16	4	1217185999		
 p018-t249	16	5	1369424616		
 p020-t249	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
-p020-t249	15	1	1412598554		etape:lfi exercice:2020 grandeur:ae
+p020-t249	15	1	1412598554		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p020-t249	15	2	1490930055		etape:plf exercice:2021 grandeur:ae
-p020-t249	15	4	1217185999		etape:lfi exercice:2020 grandeur:cp
+p020-t249	15	4	1217185999		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p020-t249	15	5	1369424616		etape:plf exercice:2021 grandeur:cp
 p050-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
 p050-t262	*	1			titre:t2
@@ -173,7 +173,7 @@ p050-t452	4	3	1929192
 p050-t452	4	4	243171640		
 p050-t452	4	5	2000000		
 p050-t452	4	6	435605276		
-p051-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p051-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
 p051-t263	*	1			titre:t2
 p051-t263	*	2			titre:t3
 p051-t263	*	3			titre:t5
@@ -213,7 +213,7 @@ p051-t263	4	3	500000
 p051-t263	4	4	243177138		
 p051-t263	4	5	2200000		
 p051-t263	4	6	430693090		
-p051-t452	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p051-t452	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
 p051-t452	*	1			titre:t2
 p051-t452	*	2			titre:t3
 p051-t452	*	3			titre:t5
@@ -350,7 +350,7 @@ p103-t424	4	1	12623876
 p103-t424	4	2	507357633		
 p103-t424	4	3	179747831		
 p103-t424	4	4	699729340		
-p104-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p104-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
 p104-t263	*	1			titre:t3
 p104-t263	*	2			titre:t6
 p104-t263	0	*			action:p163-01
@@ -372,7 +372,7 @@ p104-t263	3	3	29831484
 p104-t263	4	1	507357633		
 p104-t263	4	2	152847831		
 p104-t263	4	3	660205464		
-p104-t425	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p104-t425	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
 p104-t425	*	1			titre:t3
 p104-t425	*	2			titre:t6
 p104-t425	0	*			action:p163-01
@@ -479,7 +479,7 @@ p137-t448	3	3	3343242
 p137-t448	4	1	10000000		
 p137-t448	4	2	224090000		
 p137-t448	4	3	234090000		
-p138-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p138-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
 p138-t263	*	1			titre:t3
 p138-t263	*	2			titre:t6
 p138-t263	0	*			action:p350-01
@@ -493,7 +493,7 @@ p138-t263	1	3	1700000
 p138-t263	2	1	8000000		
 p138-t263	2	2	313700000		
 p138-t263	2	3	321700000		
-p138-t406	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p138-t406	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
 p138-t406	*	1			titre:t3
 p138-t406	*	2			titre:t6
 p138-t406	0	*			action:p350-01

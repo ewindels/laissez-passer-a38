@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t526	*	*			budget:budget-general mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
-p012-t526	*	1			etape:lfi exercice:2020 grandeur:ae
+p012-t526	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t526	*	2			etape:plf exercice:2021 grandeur:ae
-p012-t526	*	4			etape:lfi exercice:2020 grandeur:cp
+p012-t526	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p012-t526	*	5			etape:plf exercice:2021 grandeur:cp
 p012-t526	0	*			programme:p795
 p012-t526	1	*			action:p795-01 programme:p795
@@ -34,9 +34,9 @@ p012-t526	5	2	0
 p012-t526	5	4	263710000		
 p012-t526	5	5	117950000		
 p013-t249	*	*			budget:budget-general mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
-p013-t249	3	1	480560000		etape:lfi exercice:2020 grandeur:ae
+p013-t249	3	1	480560000		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p013-t249	3	2	0		etape:plf exercice:2021 grandeur:ae
-p013-t249	3	4	263710000		etape:lfi exercice:2020 grandeur:cp
+p013-t249	3	4	263710000		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p013-t249	3	5	117950000		etape:plf exercice:2021 grandeur:cp
 p017-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
 p017-t262	0	1	0		action:p795-01
@@ -46,10 +46,10 @@ p017-t454	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp missio
 p017-t454	0	1	0		action:p795-01
 p017-t454	1	1	117950000		action:p795-02
 p017-t454	2	1	117950000		
-p018-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
 p018-t263	0	1	480560000		action:p795-02
 p018-t263	1	1	480560000		
-p018-t408	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t408	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
 p018-t408	0	1	263710000		action:p795-02
 p018-t408	1	1	263710000		
 p019-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 unite:euro

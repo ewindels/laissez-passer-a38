@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t242	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p011-t242	*	2			etape:lfi exercice:2008 grandeur:ae
+p011-t242	*	2			etape:lfi exercice:2008 grandeur:ae maquette:2009
 p011-t242	*	3			etape:plf exercice:2009 grandeur:ae
-p011-t242	*	5			etape:lfi exercice:2008 grandeur:cp
+p011-t242	*	5			etape:lfi exercice:2008 grandeur:cp maquette:2009
 p011-t242	*	6			etape:plf exercice:2009 grandeur:cp
 p011-t242	0	*			programme:p102
 p011-t242	1	*			action:p102-01 programme:p102
@@ -93,9 +93,9 @@ p011-t242	17	6	38372207
 p011-t242	18	2	0		
 p011-t242	18	5	0		
 p012-t242	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p012-t242	17	1	12516908368		etape:lfi exercice:2008 grandeur:ae
+p012-t242	17	1	12516908368		etape:lfi exercice:2008 grandeur:ae maquette:2009
 p012-t242	17	2	11734784289		etape:plf exercice:2009 grandeur:ae
-p012-t242	17	4	12480106368		etape:lfi exercice:2008 grandeur:cp
+p012-t242	17	4	12480106368		etape:lfi exercice:2008 grandeur:cp maquette:2009
 p012-t242	17	5	11821145649		etape:plf exercice:2009 grandeur:cp
 p018-t254	*	*			budget:budget-general etape:plf exercice:2009 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
 p018-t254	*	2			titre:t3
@@ -157,7 +157,7 @@ p018-t507	5	4	939756000
 p018-t507	6	2	1660330346		
 p018-t507	6	3	4150662038		
 p018-t507	6	4	5810992384		
-p019-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p019-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae maquette:2009 mission:travail-et-emploi programme:p102 unite:euro
 p019-t255	*	2			titre:t3
 p019-t255	*	3			titre:t6
 p019-t255	0	*			action:p102-01
@@ -187,7 +187,7 @@ p019-t255	5	4	896793373
 p019-t255	6	2	1673785750		
 p019-t255	6	3	4661323550		
 p019-t255	6	4	6335109300		
-p019-t507	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p019-t507	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp maquette:2009 mission:travail-et-emploi programme:p102 unite:euro
 p019-t507	*	2			titre:t3
 p019-t507	*	3			titre:t6
 p019-t507	0	*			action:p102-01
@@ -347,7 +347,7 @@ p085-t254	8	4	261500000
 p085-t254	9	2	38235184		
 p085-t254	9	3	5092499730		
 p085-t254	9	4	5130734914		
-p086-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p086-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae maquette:2009 mission:travail-et-emploi programme:p103 unite:euro
 p086-t255	*	2			titre:t3
 p086-t255	*	3			titre:t6
 p086-t255	0	*			action:p103-01
@@ -388,7 +388,7 @@ p086-t255	8	4	144288605
 p086-t255	9	2	202775689		
 p086-t255	9	3	5052418498		
 p086-t255	9	4	5255194187		
-p087-t254	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p087-t254	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp maquette:2009 mission:travail-et-emploi programme:p103 unite:euro
 p087-t254	*	2			titre:t3
 p087-t254	*	3			titre:t6
 p087-t254	0	*			action:p103-01
@@ -538,7 +538,7 @@ p148-t417	4	2	1998000
 p148-t417	4	3	36810586		
 p148-t417	4	4	48084823		
 p148-t417	4	5	86893409		
-p149-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p149-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae maquette:2009 mission:travail-et-emploi programme:p111 unite:euro
 p149-t255	*	2			titre:t2
 p149-t255	*	3			titre:t3
 p149-t255	*	4			titre:t6
@@ -558,7 +558,7 @@ p149-t255	4	2	4000000
 p149-t255	4	3	58047994		
 p149-t255	4	4	105208672		
 p149-t255	4	5	167256666		
-p149-t418	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p149-t418	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp maquette:2009 mission:travail-et-emploi programme:p111 unite:euro
 p149-t418	*	2			titre:t2
 p149-t418	*	3			titre:t3
 p149-t418	*	4			titre:t6
@@ -680,7 +680,7 @@ p192-t499	7	3	186366165
 p192-t499	7	4	13913742		
 p192-t499	7	5	4000000		
 p192-t499	7	6	792524942		
-p193-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p193-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae maquette:2009 mission:travail-et-emploi programme:p155 unite:euro
 p193-t255	*	2			titre:t2
 p193-t255	*	3			titre:t3
 p193-t255	*	4			titre:t5
@@ -712,7 +712,7 @@ p193-t255	7	3	208004733
 p193-t255	7	4	18108902		
 p193-t255	7	5	4008273		
 p193-t255	7	6	759348215		
-p193-t499	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p193-t499	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp maquette:2009 mission:travail-et-emploi programme:p155 unite:euro
 p193-t499	*	2			titre:t2
 p193-t499	*	3			titre:t3
 p193-t499	*	4			titre:t5

@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t249	*	*			budget:budget-general mission:culture unite:euro
-p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p012-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p012-t249	0	*			programme:p175
 p012-t249	1	*			action:p175-01 programme:p175
@@ -99,9 +99,9 @@ p012-t249	18	2	2992669886
 p012-t249	18	4	2930086869		
 p012-t249	18	5	2959135743		
 p014-t249	*	*			budget:budget-general mission:culture unite:euro
-p014-t249	17	1	3096811223		etape:lfi exercice:2019 grandeur:ae
+p014-t249	17	1	3096811223		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	17	2	2992669886		etape:plf exercice:2020 grandeur:ae
-p014-t249	17	4	2930086869		etape:lfi exercice:2019 grandeur:cp
+p014-t249	17	4	2930086869		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	17	5	2959135743		etape:plf exercice:2020 grandeur:cp
 p032-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:culture programme:p175 unite:euro
 p032-t262	*	1			titre:t3
@@ -195,7 +195,7 @@ p032-t471	6	2	101816833
 p032-t471	6	3	274925693		
 p032-t471	6	4	85631939		
 p032-t471	6	5	971894210		
-p033-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p175 unite:euro
 p033-t263	*	1			titre:t3
 p033-t263	*	2			titre:t5
 p033-t263	*	3			titre:t6
@@ -241,7 +241,7 @@ p033-t263	6	2	174252301
 p033-t263	6	3	285310468		
 p033-t263	6	4	130331939		
 p033-t263	6	5	1046290130		
-p033-t471	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t471	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p175 unite:euro
 p033-t471	*	1			titre:t3
 p033-t471	*	2			titre:t5
 p033-t471	*	3			titre:t6
@@ -398,7 +398,7 @@ p121-t430	3	2	23357000
 p121-t430	3	3	490597028		
 p121-t430	3	4	13126000		
 p121-t430	3	5	817438775		
-p122-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:culture programme:p131 unite:euro
+p122-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p131 unite:euro
 p122-t263	*	1			titre:t3
 p122-t263	*	2			titre:t5
 p122-t263	*	3			titre:t6
@@ -420,7 +420,7 @@ p122-t263	2	2	33647000
 p122-t263	2	3	443940228		
 p122-t263	2	4	13126000		
 p122-t263	2	5	782462290		
-p122-t409	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:culture programme:p131 unite:euro
+p122-t409	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p131 unite:euro
 p122-t409	*	1			titre:t3
 p122-t409	*	2			titre:t5
 p122-t409	*	3			titre:t6
@@ -570,7 +570,7 @@ p194-t473	5	3	12428675
 p194-t473	5	4	292166895		
 p194-t473	5	5	9396581		
 p194-t473	5	6	1169802758		
-p195-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:culture programme:p224 unite:euro
+p195-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p224 unite:euro
 p195-t263	*	1			titre:t2
 p195-t263	*	2			titre:t3
 p195-t263	*	3			titre:t5
@@ -624,7 +624,7 @@ p195-t263	6	3	21719843
 p195-t263	6	4	331242208		
 p195-t263	6	5	8896581		
 p195-t263	6	6	1268058803		
-p195-t495	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:culture programme:p224 unite:euro
+p195-t495	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p224 unite:euro
 p195-t495	*	1			titre:t2
 p195-t495	*	2			titre:t3
 p195-t495	*	3			titre:t5

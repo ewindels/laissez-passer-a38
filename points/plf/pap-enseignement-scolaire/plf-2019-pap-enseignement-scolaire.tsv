@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p023-t243	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
-p023-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p023-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p023-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p023-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p023-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p023-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p023-t243	0	*			programme:p140
 p023-t243	1	*			action:p140-01 programme:p140
@@ -300,9 +300,9 @@ p023-t243	58	2	5521995
 p023-t243	58	4	5521995		
 p023-t243	58	5	5521995		
 p025-t205	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
-p025-t205	32	1	71628765914		etape:lfi exercice:2018 grandeur:ae
+p025-t205	32	1	71628765914		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p025-t205	32	2	72793092764		etape:plf exercice:2019 grandeur:ae
-p025-t205	32	4	71558288634		etape:lfi exercice:2018 grandeur:cp
+p025-t205	32	4	71558288634		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p025-t205	32	5	72762473772		etape:plf exercice:2019 grandeur:cp
 p037-t331	*	*			edition:2019 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p037-t331	*	3			exercice:2017 statut:realisation
@@ -401,7 +401,7 @@ p044-t452	7	1	22501332725
 p044-t452	7	2	32673959		
 p044-t452	7	3	7433160		
 p044-t452	7	4	22541439844		
-p045-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
+p045-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p140 unite:euro
 p045-t255	*	1			titre:t2
 p045-t255	*	2			titre:t3
 p045-t255	*	3			titre:t6
@@ -436,7 +436,7 @@ p045-t255	7	1	21995818496
 p045-t255	7	2	33140626		
 p045-t255	7	3	7399631		
 p045-t255	7	4	22036358753		
-p045-t452	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p140 unite:euro
+p045-t452	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p140 unite:euro
 p045-t452	*	1			titre:t2
 p045-t452	*	2			titre:t3
 p045-t452	*	3			titre:t6
@@ -655,7 +655,7 @@ p109-t256	13	1	33060031272
 p109-t256	13	2	53401397		
 p109-t256	13	3	79427706		
 p109-t256	13	4	33192860375		
-p110-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p141 unite:euro
+p110-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p141 unite:euro
 p110-t255	*	1			titre:t2
 p110-t255	*	2			titre:t3
 p110-t255	*	3			titre:t6
@@ -716,7 +716,7 @@ p110-t255	13	1	32618377979
 p110-t255	13	2	57562573		
 p110-t255	13	3	75721873		
 p110-t255	13	4	32751662425		
-p110-t576	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p141 unite:euro
+p110-t576	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p141 unite:euro
 p110-t576	*	1			titre:t2
 p110-t576	*	2			titre:t3
 p110-t576	*	3			titre:t6
@@ -951,7 +951,7 @@ p175-t472	6	1	2694239983
 p175-t472	6	2	51199408		
 p175-t472	6	3	2937442927		
 p175-t472	6	4	5682882318		
-p176-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p230 unite:euro
+p176-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p230 unite:euro
 p176-t255	*	1			titre:t2
 p176-t255	*	2			titre:t3
 p176-t255	*	3			titre:t6
@@ -987,7 +987,7 @@ p176-t255	6	1	2502827132
 p176-t255	6	2	54841006		
 p176-t255	6	3	2854596822		
 p176-t255	6	4	5412264960		
-p176-t472	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p230 unite:euro
+p176-t472	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p230 unite:euro
 p176-t472	*	1			titre:t2
 p176-t472	*	2			titre:t3
 p176-t472	*	3			titre:t6
@@ -1168,7 +1168,7 @@ p231-t256	12	1	6806107381
 p231-t256	12	2	4281961		
 p231-t256	12	3	790936814		
 p231-t256	12	4	7601326156		
-p232-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
+p232-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p139 unite:euro
 p232-t255	*	1			titre:t2
 p232-t255	*	2			titre:t3
 p232-t255	*	3			titre:t6
@@ -1214,7 +1214,7 @@ p232-t255	12	1	6758861074
 p232-t255	12	2	5081961		
 p232-t255	12	3	788877456		
 p232-t255	12	4	7552820491		
-p232-t547	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p139 unite:euro
+p232-t547	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p139 unite:euro
 p232-t547	*	1			titre:t2
 p232-t547	*	2			titre:t3
 p232-t547	*	3			titre:t6
@@ -1455,7 +1455,7 @@ p289-t512	10	2	571541344
 p289-t512	10	3	80663365		
 p289-t512	10	4	8026388		
 p289-t512	10	5	2275722838		
-p290-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p214 unite:euro
+p290-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p214 unite:euro
 p290-t255	*	1			titre:t2
 p290-t255	*	2			titre:t3
 p290-t255	*	3			titre:t5
@@ -1505,7 +1505,7 @@ p290-t255	10	2	672119390
 p290-t255	10	3	129606047		
 p290-t255	10	4	8026388		
 p290-t255	10	5	2427311718		
-p290-t512	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p214 unite:euro
+p290-t512	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p214 unite:euro
 p290-t512	*	1			titre:t2
 p290-t512	*	2			titre:t3
 p290-t512	*	3			titre:t5
@@ -1692,7 +1692,7 @@ p356-t472	5	2	9392041
 p356-t472	5	3	486546621		
 p356-t472	5	4	170000		
 p356-t472	5	5	1468242241		
-p357-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:enseignement-scolaire programme:p143 unite:euro
+p357-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:enseignement-scolaire programme:p143 unite:euro
 p357-t255	*	1			titre:t2
 p357-t255	*	2			titre:t3
 p357-t255	*	3			titre:t6
@@ -1721,7 +1721,7 @@ p357-t255	5	2	9456495
 p357-t255	5	3	487226996		
 p357-t255	5	4	170000		
 p357-t255	5	5	1448347567		
-p357-t472	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:enseignement-scolaire programme:p143 unite:euro
+p357-t472	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:enseignement-scolaire programme:p143 unite:euro
 p357-t472	*	1			titre:t2
 p357-t472	*	2			titre:t3
 p357-t472	*	3			titre:t6

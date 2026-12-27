@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p010-t249	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
-p010-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p010-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p010-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p010-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p010-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p010-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p010-t249	0	*			programme:p110
 p010-t249	1	*			action:p110-01 programme:p110
@@ -59,9 +59,9 @@ p010-t249	10	2	7315622045
 p010-t249	10	4	3078496602		
 p010-t249	10	5	3284772819		
 p011-t249	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
-p011-t249	9	1	4500118914		etape:lfi exercice:2019 grandeur:ae
+p011-t249	9	1	4500118914		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p011-t249	9	2	7315622045		etape:plf exercice:2020 grandeur:ae
-p011-t249	9	4	3078496602		etape:lfi exercice:2019 grandeur:cp
+p011-t249	9	4	3078496602		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t249	9	5	3284772819		etape:plf exercice:2020 grandeur:cp
 p024-t273	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
 p024-t273	*	1			titre:t3
@@ -109,7 +109,7 @@ p024-t440	3	1	11320000
 p024-t440	3	2	508660295		
 p024-t440	3	3	624807421		
 p024-t440	3	4	1144787716		
-p025-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:aide-publique-au-developpement programme:p110 unite:euro
 p025-t263	*	1			titre:t3
 p025-t263	*	2			titre:t6
 p025-t263	*	3			titre:t7
@@ -132,7 +132,7 @@ p025-t263	3	1	8180000
 p025-t263	3	2	1297585394		
 p025-t263	3	3	0		
 p025-t263	3	4	1305765394		
-p025-t431	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t431	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:aide-publique-au-developpement programme:p110 unite:euro
 p025-t431	*	1			titre:t3
 p025-t431	*	2			titre:t6
 p025-t431	*	3			titre:t7
@@ -255,7 +255,7 @@ p072-t446	5	1	161448923
 p072-t446	5	2	7389585		
 p072-t446	5	3	1971146595		
 p072-t446	5	4	2139985103		
-p073-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:aide-publique-au-developpement programme:p209 unite:euro
 p073-t263	*	1			titre:t2
 p073-t263	*	2			titre:t3
 p073-t263	*	3			titre:t6
@@ -283,7 +283,7 @@ p073-t263	4	1	153150588
 p073-t263	4	2	853872		
 p073-t263	4	3	3040349060		
 p073-t263	4	4	3194353520		
-p073-t433	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t433	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:aide-publique-au-developpement programme:p209 unite:euro
 p073-t433	*	1			titre:t2
 p073-t433	*	2			titre:t3
 p073-t433	*	3			titre:t6

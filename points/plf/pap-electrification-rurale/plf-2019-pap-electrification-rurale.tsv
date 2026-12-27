@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p010-t243	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p010-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p010-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p010-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p010-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p010-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p010-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p010-t243	0	*			programme:p793
 p010-t243	1	*			action:p793-03 programme:p793
@@ -129,7 +129,7 @@ p018-t487	7	3	5000000
 p018-t487	8	1	200000		
 p018-t487	8	2	355000000		
 p018-t487	8	3	355200000		
-p019-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p019-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
 p019-t255	*	1			titre:t3
 p019-t255	*	2			titre:t6
 p019-t255	0	*			action:p793-03
@@ -159,7 +159,7 @@ p019-t255	7	3	2400000
 p019-t255	8	1	1200000		
 p019-t255	8	2	351600000		
 p019-t255	8	3	352800000		
-p019-t487	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p019-t487	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
 p019-t487	*	1			titre:t3
 p019-t487	*	2			titre:t6
 p019-t487	0	*			action:p793-03
@@ -248,12 +248,12 @@ p033-t462	0	1	1000000		action:p794-02
 p033-t462	1	1	3000000		action:p794-03
 p033-t462	2	1	800000		action:p794-04
 p033-t462	5	1	4800000		
-p034-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p034-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
 p034-t259	0	1	1900000		action:p794-02
 p034-t259	1	1	4000000		action:p794-03
 p034-t259	2	1	1300000		action:p794-04
 p034-t259	5	1	7200000		
-p034-t462	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p034-t462	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
 p034-t462	0	1	1900000		action:p794-02
 p034-t462	1	1	4000000		action:p794-03
 p034-t462	2	1	1300000		action:p794-04

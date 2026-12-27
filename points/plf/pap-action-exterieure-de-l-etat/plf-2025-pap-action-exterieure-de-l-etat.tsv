@@ -2,51 +2,51 @@ tableau	rangee	colonne	valeur	facteur	tags
 p012-t239	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
 p012-t239	*	2			grandeur:ae
 p012-t239	*	5			grandeur:cp
-p012-t239	0	*			etape:lfi exercice:2024 programme:p105
+p012-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	1	*			etape:plf exercice:2025 programme:p105
-p012-t239	2	*			action:p105-01 etape:lfi exercice:2024 programme:p105
+p012-t239	2	*			action:p105-01 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	3	*			action:p105-01 etape:plf exercice:2025 programme:p105
-p012-t239	4	*			action:p105-02 etape:lfi exercice:2024 programme:p105
+p012-t239	4	*			action:p105-02 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	5	*			action:p105-02 etape:plf exercice:2025 programme:p105
-p012-t239	6	*			action:p105-03 etape:lfi exercice:2024 programme:p105
+p012-t239	6	*			action:p105-03 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	7	*			action:p105-03 etape:plf exercice:2025 programme:p105
-p012-t239	8	*			action:p105-04 etape:lfi exercice:2024 programme:p105
+p012-t239	8	*			action:p105-04 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	9	*			action:p105-04 etape:plf exercice:2025 programme:p105
-p012-t239	10	*			action:p105-05 etape:lfi exercice:2024 programme:p105
+p012-t239	10	*			action:p105-05 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	11	*			action:p105-05 etape:plf exercice:2025 programme:p105
-p012-t239	12	*			action:p105-06 etape:lfi exercice:2024 programme:p105
+p012-t239	12	*			action:p105-06 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	13	*			action:p105-06 etape:plf exercice:2025 programme:p105
-p012-t239	14	*			action:p105-07 etape:lfi exercice:2024 programme:p105
+p012-t239	14	*			action:p105-07 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	15	*			action:p105-07 etape:plf exercice:2025 programme:p105
-p012-t239	16	*			action:p105-08 etape:lfi exercice:2024 programme:p105
+p012-t239	16	*			action:p105-08 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	17	*			action:p105-08 etape:plf exercice:2025 programme:p105
-p012-t239	18	*			action:p105-09 etape:lfi exercice:2024 programme:p105
+p012-t239	18	*			action:p105-09 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	19	*			action:p105-09 etape:plf exercice:2025 programme:p105
-p012-t239	20	*			action:p105-10 etape:lfi exercice:2024 programme:p105
+p012-t239	20	*			action:p105-10 etape:lfi exercice:2024 maquette:2025 programme:p105
 p012-t239	21	*			action:p105-10 etape:plf exercice:2025 programme:p105
-p012-t239	22	*			etape:lfi exercice:2024 programme:p185
+p012-t239	22	*			etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	23	*			etape:plf exercice:2025 programme:p185
-p012-t239	24	*			action:p185-01 etape:lfi exercice:2024 programme:p185
+p012-t239	24	*			action:p185-01 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	25	*			action:p185-01 etape:plf exercice:2025 programme:p185
-p012-t239	26	*			action:p185-02 etape:lfi exercice:2024 programme:p185
+p012-t239	26	*			action:p185-02 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	27	*			action:p185-02 etape:plf exercice:2025 programme:p185
-p012-t239	28	*			action:p185-03 etape:lfi exercice:2024 programme:p185
+p012-t239	28	*			action:p185-03 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	29	*			action:p185-03 etape:plf exercice:2025 programme:p185
-p012-t239	30	*			action:p185-04 etape:lfi exercice:2024 programme:p185
+p012-t239	30	*			action:p185-04 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	31	*			action:p185-04 etape:plf exercice:2025 programme:p185
-p012-t239	32	*			action:p185-05 etape:lfi exercice:2024 programme:p185
+p012-t239	32	*			action:p185-05 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	33	*			action:p185-05 etape:plf exercice:2025 programme:p185
-p012-t239	34	*			action:p185-07 etape:lfi exercice:2024 programme:p185
+p012-t239	34	*			action:p185-07 etape:lfi exercice:2024 maquette:2025 programme:p185
 p012-t239	35	*			action:p185-07 etape:plf exercice:2025 programme:p185
-p012-t239	36	*			etape:lfi exercice:2024 programme:p151
+p012-t239	36	*			etape:lfi exercice:2024 maquette:2025 programme:p151
 p012-t239	37	*			etape:plf exercice:2025 programme:p151
-p012-t239	38	*			action:p151-01 etape:lfi exercice:2024 programme:p151
+p012-t239	38	*			action:p151-01 etape:lfi exercice:2024 maquette:2025 programme:p151
 p012-t239	39	*			action:p151-01 etape:plf exercice:2025 programme:p151
-p012-t239	40	*			action:p151-02 etape:lfi exercice:2024 programme:p151
+p012-t239	40	*			action:p151-02 etape:lfi exercice:2024 maquette:2025 programme:p151
 p012-t239	41	*			action:p151-02 etape:plf exercice:2025 programme:p151
-p012-t239	42	*			action:p151-03 etape:lfi exercice:2024 programme:p151
+p012-t239	42	*			action:p151-03 etape:lfi exercice:2024 maquette:2025 programme:p151
 p012-t239	43	*			action:p151-03 etape:plf exercice:2025 programme:p151
-p012-t239	44	*			etape:lfi exercice:2024
+p012-t239	44	*			etape:lfi exercice:2024 maquette:2025
 p012-t239	45	*			etape:plf exercice:2025
 p012-t239	0	2	2791478363		
 p012-t239	0	5	2789672576		
@@ -145,27 +145,27 @@ p031-t266	*	2			titre:t2
 p031-t266	*	3			titre:t3
 p031-t266	*	4			titre:t6
 p031-t266	*	5			titre:t5
-p031-t266	0	*			action:p105-01 etape:lfi exercice:2024
+p031-t266	0	*			action:p105-01 etape:lfi exercice:2024 maquette:2025
 p031-t266	1	*			action:p105-01 etape:plf exercice:2025
-p031-t266	2	*			action:p105-02 etape:lfi exercice:2024
+p031-t266	2	*			action:p105-02 etape:lfi exercice:2024 maquette:2025
 p031-t266	3	*			action:p105-02 etape:plf exercice:2025
-p031-t266	4	*			action:p105-03 etape:lfi exercice:2024
+p031-t266	4	*			action:p105-03 etape:lfi exercice:2024 maquette:2025
 p031-t266	5	*			action:p105-03 etape:plf exercice:2025
-p031-t266	6	*			action:p105-04 etape:lfi exercice:2024
+p031-t266	6	*			action:p105-04 etape:lfi exercice:2024 maquette:2025
 p031-t266	7	*			action:p105-04 etape:plf exercice:2025
-p031-t266	8	*			action:p105-05 etape:lfi exercice:2024
+p031-t266	8	*			action:p105-05 etape:lfi exercice:2024 maquette:2025
 p031-t266	9	*			action:p105-05 etape:plf exercice:2025
-p031-t266	10	*			action:p105-06 etape:lfi exercice:2024
+p031-t266	10	*			action:p105-06 etape:lfi exercice:2024 maquette:2025
 p031-t266	11	*			action:p105-06 etape:plf exercice:2025
-p031-t266	12	*			action:p105-07 etape:lfi exercice:2024
+p031-t266	12	*			action:p105-07 etape:lfi exercice:2024 maquette:2025
 p031-t266	13	*			action:p105-07 etape:plf exercice:2025
-p031-t266	14	*			action:p105-08 etape:lfi exercice:2024
+p031-t266	14	*			action:p105-08 etape:lfi exercice:2024 maquette:2025
 p031-t266	15	*			action:p105-08 etape:plf exercice:2025
-p031-t266	16	*			action:p105-09 etape:lfi exercice:2024
+p031-t266	16	*			action:p105-09 etape:lfi exercice:2024 maquette:2025
 p031-t266	17	*			action:p105-09 etape:plf exercice:2025
-p031-t266	18	*			action:p105-10 etape:lfi exercice:2024
+p031-t266	18	*			action:p105-10 etape:lfi exercice:2024 maquette:2025
 p031-t266	19	*			action:p105-10 etape:plf exercice:2025
-p031-t266	20	*			etape:lfi exercice:2024
+p031-t266	20	*			etape:lfi exercice:2024 maquette:2025
 p031-t266	21	*			etape:plf exercice:2025
 p031-t266	0	2	80005426		
 p031-t266	0	3	38065772		
@@ -282,27 +282,27 @@ p031-t618	*	2			titre:t2
 p031-t618	*	3			titre:t3
 p031-t618	*	4			titre:t6
 p031-t618	*	5			titre:t5
-p031-t618	0	*			action:p105-01 etape:lfi exercice:2024
+p031-t618	0	*			action:p105-01 etape:lfi exercice:2024 maquette:2025
 p031-t618	1	*			action:p105-01 etape:plf exercice:2025
-p031-t618	2	*			action:p105-02 etape:lfi exercice:2024
+p031-t618	2	*			action:p105-02 etape:lfi exercice:2024 maquette:2025
 p031-t618	3	*			action:p105-02 etape:plf exercice:2025
-p031-t618	4	*			action:p105-03 etape:lfi exercice:2024
+p031-t618	4	*			action:p105-03 etape:lfi exercice:2024 maquette:2025
 p031-t618	5	*			action:p105-03 etape:plf exercice:2025
-p031-t618	6	*			action:p105-04 etape:lfi exercice:2024
+p031-t618	6	*			action:p105-04 etape:lfi exercice:2024 maquette:2025
 p031-t618	7	*			action:p105-04 etape:plf exercice:2025
-p031-t618	8	*			action:p105-05 etape:lfi exercice:2024
+p031-t618	8	*			action:p105-05 etape:lfi exercice:2024 maquette:2025
 p031-t618	9	*			action:p105-05 etape:plf exercice:2025
-p031-t618	10	*			action:p105-06 etape:lfi exercice:2024
+p031-t618	10	*			action:p105-06 etape:lfi exercice:2024 maquette:2025
 p031-t618	11	*			action:p105-06 etape:plf exercice:2025
-p031-t618	12	*			action:p105-07 etape:lfi exercice:2024
+p031-t618	12	*			action:p105-07 etape:lfi exercice:2024 maquette:2025
 p031-t618	13	*			action:p105-07 etape:plf exercice:2025
-p031-t618	14	*			action:p105-08 etape:lfi exercice:2024
+p031-t618	14	*			action:p105-08 etape:lfi exercice:2024 maquette:2025
 p031-t618	15	*			action:p105-08 etape:plf exercice:2025
-p031-t618	16	*			action:p105-09 etape:lfi exercice:2024
+p031-t618	16	*			action:p105-09 etape:lfi exercice:2024 maquette:2025
 p031-t618	17	*			action:p105-09 etape:plf exercice:2025
-p031-t618	18	*			action:p105-10 etape:lfi exercice:2024
+p031-t618	18	*			action:p105-10 etape:lfi exercice:2024 maquette:2025
 p031-t618	19	*			action:p105-10 etape:plf exercice:2025
-p031-t618	20	*			etape:lfi exercice:2024
+p031-t618	20	*			etape:lfi exercice:2024 maquette:2025
 p031-t618	21	*			etape:plf exercice:2025
 p031-t618	0	2	80005426		
 p031-t618	0	3	38065772		
@@ -507,19 +507,19 @@ p034-t254	11	6	2699644119
 p095-t266	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p095-t266	*	2			titre:t3
 p095-t266	*	3			titre:t6
-p095-t266	0	*			action:p185-01 etape:lfi exercice:2024
+p095-t266	0	*			action:p185-01 etape:lfi exercice:2024 maquette:2025
 p095-t266	1	*			action:p185-01 etape:plf exercice:2025
-p095-t266	2	*			action:p185-02 etape:lfi exercice:2024
+p095-t266	2	*			action:p185-02 etape:lfi exercice:2024 maquette:2025
 p095-t266	3	*			action:p185-02 etape:plf exercice:2025
-p095-t266	4	*			action:p185-03 etape:lfi exercice:2024
+p095-t266	4	*			action:p185-03 etape:lfi exercice:2024 maquette:2025
 p095-t266	5	*			action:p185-03 etape:plf exercice:2025
-p095-t266	6	*			action:p185-04 etape:lfi exercice:2024
+p095-t266	6	*			action:p185-04 etape:lfi exercice:2024 maquette:2025
 p095-t266	7	*			action:p185-04 etape:plf exercice:2025
-p095-t266	8	*			action:p185-05 etape:lfi exercice:2024
+p095-t266	8	*			action:p185-05 etape:lfi exercice:2024 maquette:2025
 p095-t266	9	*			action:p185-05 etape:plf exercice:2025
-p095-t266	10	*			action:p185-07 etape:lfi exercice:2024
+p095-t266	10	*			action:p185-07 etape:lfi exercice:2024 maquette:2025
 p095-t266	11	*			action:p185-07 etape:plf exercice:2025
-p095-t266	12	*			etape:lfi exercice:2024
+p095-t266	12	*			etape:lfi exercice:2024 maquette:2025
 p095-t266	13	*			etape:plf exercice:2025
 p095-t266	0	2	44095662		
 p095-t266	0	3	0		
@@ -566,19 +566,19 @@ p095-t266	13	4	675935494
 p095-t507	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
 p095-t507	*	2			titre:t3
 p095-t507	*	3			titre:t6
-p095-t507	0	*			action:p185-01 etape:lfi exercice:2024
+p095-t507	0	*			action:p185-01 etape:lfi exercice:2024 maquette:2025
 p095-t507	1	*			action:p185-01 etape:plf exercice:2025
-p095-t507	2	*			action:p185-02 etape:lfi exercice:2024
+p095-t507	2	*			action:p185-02 etape:lfi exercice:2024 maquette:2025
 p095-t507	3	*			action:p185-02 etape:plf exercice:2025
-p095-t507	4	*			action:p185-03 etape:lfi exercice:2024
+p095-t507	4	*			action:p185-03 etape:lfi exercice:2024 maquette:2025
 p095-t507	5	*			action:p185-03 etape:plf exercice:2025
-p095-t507	6	*			action:p185-04 etape:lfi exercice:2024
+p095-t507	6	*			action:p185-04 etape:lfi exercice:2024 maquette:2025
 p095-t507	7	*			action:p185-04 etape:plf exercice:2025
-p095-t507	8	*			action:p185-05 etape:lfi exercice:2024
+p095-t507	8	*			action:p185-05 etape:lfi exercice:2024 maquette:2025
 p095-t507	9	*			action:p185-05 etape:plf exercice:2025
-p095-t507	10	*			action:p185-07 etape:lfi exercice:2024
+p095-t507	10	*			action:p185-07 etape:lfi exercice:2024 maquette:2025
 p095-t507	11	*			action:p185-07 etape:plf exercice:2025
-p095-t507	12	*			etape:lfi exercice:2024
+p095-t507	12	*			etape:lfi exercice:2024 maquette:2025
 p095-t507	13	*			etape:plf exercice:2025
 p095-t507	0	2	44095662		
 p095-t507	0	3	0		
@@ -680,13 +680,13 @@ p097-t254	6	6	675935494
 p149-t266	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p149-t266	*	2			titre:t3
 p149-t266	*	3			titre:t6
-p149-t266	0	*			action:p151-01 etape:lfi exercice:2024
+p149-t266	0	*			action:p151-01 etape:lfi exercice:2024 maquette:2025
 p149-t266	1	*			action:p151-01 etape:plf exercice:2025
-p149-t266	2	*			action:p151-02 etape:lfi exercice:2024
+p149-t266	2	*			action:p151-02 etape:lfi exercice:2024 maquette:2025
 p149-t266	3	*			action:p151-02 etape:plf exercice:2025
-p149-t266	4	*			action:p151-03 etape:lfi exercice:2024
+p149-t266	4	*			action:p151-03 etape:lfi exercice:2024 maquette:2025
 p149-t266	5	*			action:p151-03 etape:plf exercice:2025
-p149-t266	6	*			etape:lfi exercice:2024
+p149-t266	6	*			etape:lfi exercice:2024 maquette:2025
 p149-t266	7	*			etape:plf exercice:2025
 p149-t266	0	2	20526747		
 p149-t266	0	3	22020000		
@@ -715,13 +715,13 @@ p149-t266	7	4	156527100
 p149-t441	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
 p149-t441	*	2			titre:t3
 p149-t441	*	3			titre:t6
-p149-t441	0	*			action:p151-01 etape:lfi exercice:2024
+p149-t441	0	*			action:p151-01 etape:lfi exercice:2024 maquette:2025
 p149-t441	1	*			action:p151-01 etape:plf exercice:2025
-p149-t441	2	*			action:p151-02 etape:lfi exercice:2024
+p149-t441	2	*			action:p151-02 etape:lfi exercice:2024 maquette:2025
 p149-t441	3	*			action:p151-02 etape:plf exercice:2025
-p149-t441	4	*			action:p151-03 etape:lfi exercice:2024
+p149-t441	4	*			action:p151-03 etape:lfi exercice:2024 maquette:2025
 p149-t441	5	*			action:p151-03 etape:plf exercice:2025
-p149-t441	6	*			etape:lfi exercice:2024
+p149-t441	6	*			etape:lfi exercice:2024 maquette:2025
 p149-t441	7	*			etape:plf exercice:2025
 p149-t441	0	2	20126747		
 p149-t441	0	3	22020000		

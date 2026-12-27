@@ -8,9 +8,9 @@ p014-t407	16	4	2903342161
 p014-t407	17	3	3286997932		
 p014-t407	17	4	2931922618		
 p015-t242	*	*			budget:budget-general mission:culture unite:euro
-p015-t242	*	2			exercice:2008 grandeur:ae
+p015-t242	*	2			exercice:2008 grandeur:ae maquette:2009
 p015-t242	*	3			exercice:2009 grandeur:ae
-p015-t242	*	4			exercice:2008 grandeur:cp
+p015-t242	*	4			exercice:2008 grandeur:cp maquette:2009
 p015-t242	*	5			exercice:2009 grandeur:cp
 p015-t242	0	*			etape:lfi fonds-de-concours:inclus programme:p175
 p015-t242	1	*			etape:execution programme:p175
@@ -452,7 +452,7 @@ p025-t254	20	4	710347491
 p025-t254	20	5	200372576		
 p025-t254	20	6	200716124		
 p025-t254	20	7	1260747095		
-p026-t255	*	*			budget:budget-general exercice:2008 grandeur:ae mission:culture programme:p175 unite:euro
+p026-t255	*	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 mission:culture programme:p175 unite:euro
 p026-t255	*	3			titre:t2
 p026-t255	*	4			titre:t3
 p026-t255	*	5			titre:t5
@@ -565,7 +565,7 @@ p026-t255	17	4	685737089
 p026-t255	17	5	216313324		
 p026-t255	17	6	145079324		
 p026-t255	17	8	1194068198		
-p027-t254	*	*			budget:budget-general exercice:2008 grandeur:cp mission:culture programme:p175 unite:euro
+p027-t254	*	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 mission:culture programme:p175 unite:euro
 p027-t254	*	3			titre:t2
 p027-t254	*	4			titre:t3
 p027-t254	*	5			titre:t5
@@ -937,7 +937,7 @@ p116-t518	12	4	322624447
 p116-t518	12	5	6885011		
 p116-t518	12	6	434868756		
 p116-t518	12	7	821762263		
-p117-t255	*	*			budget:budget-general exercice:2008 grandeur:ae mission:culture programme:p131 unite:euro
+p117-t255	*	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 mission:culture programme:p131 unite:euro
 p117-t255	*	3			titre:t2
 p117-t255	*	4			titre:t3
 p117-t255	*	5			titre:t5
@@ -1003,7 +1003,7 @@ p117-t255	9	4	314021800
 p117-t255	9	5	5754175		
 p117-t255	9	6	428964401		
 p117-t255	9	8	804425462		
-p117-t481	*	*			budget:budget-general exercice:2008 grandeur:cp mission:culture programme:p131 unite:euro
+p117-t481	*	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 mission:culture programme:p131 unite:euro
 p117-t481	*	3			titre:t2
 p117-t481	*	4			titre:t3
 p117-t481	*	5			titre:t5
@@ -1316,7 +1316,7 @@ p196-t530	16	4	245858180
 p196-t530	16	5	17556554		
 p196-t530	16	6	194304826		
 p196-t530	16	7	820832803		
-p197-t255	*	*			budget:budget-general exercice:2008 grandeur:ae mission:culture programme:p224 unite:euro
+p197-t255	*	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 mission:culture programme:p224 unite:euro
 p197-t255	*	3			titre:t2
 p197-t255	*	4			titre:t3
 p197-t255	*	5			titre:t5
@@ -1401,7 +1401,7 @@ p197-t255	13	4	240704985
 p197-t255	13	5	26923201		
 p197-t255	13	6	186888008		
 p197-t255	13	8	810176680		
-p197-t516	*	*			budget:budget-general exercice:2008 grandeur:cp mission:culture programme:p224 unite:euro
+p197-t516	*	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 mission:culture programme:p224 unite:euro
 p197-t516	*	3			titre:t2
 p197-t516	*	4			titre:t3
 p197-t516	*	5			titre:t5

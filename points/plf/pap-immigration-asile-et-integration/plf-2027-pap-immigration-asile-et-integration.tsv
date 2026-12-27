@@ -2,27 +2,27 @@ tableau	rangee	colonne	valeur	facteur	tags
 p016-t193	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
 p016-t193	*	2			grandeur:ae
 p016-t193	*	5			grandeur:cp
-p016-t193	0	*			etape:lfi exercice:2026 programme:p303
+p016-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p303
 p016-t193	1	*			etape:plf exercice:2027 programme:p303
-p016-t193	2	*			action:p303-01 etape:lfi exercice:2026 programme:p303
+p016-t193	2	*			action:p303-01 etape:lfi exercice:2026 maquette:2027 programme:p303
 p016-t193	3	*			action:p303-01 etape:plf exercice:2027 programme:p303
-p016-t193	4	*			action:p303-02 etape:lfi exercice:2026 programme:p303
+p016-t193	4	*			action:p303-02 etape:lfi exercice:2026 maquette:2027 programme:p303
 p016-t193	5	*			action:p303-02 etape:plf exercice:2027 programme:p303
-p016-t193	6	*			action:p303-03 etape:lfi exercice:2026 programme:p303
+p016-t193	6	*			action:p303-03 etape:lfi exercice:2026 maquette:2027 programme:p303
 p016-t193	7	*			action:p303-03 etape:plf exercice:2027 programme:p303
-p016-t193	8	*			action:p303-04 etape:lfi exercice:2026 programme:p303
+p016-t193	8	*			action:p303-04 etape:lfi exercice:2026 maquette:2027 programme:p303
 p016-t193	9	*			action:p303-04 etape:plf exercice:2027 programme:p303
-p016-t193	10	*			etape:lfi exercice:2026 programme:p104
+p016-t193	10	*			etape:lfi exercice:2026 maquette:2027 programme:p104
 p016-t193	11	*			etape:plf exercice:2027 programme:p104
-p016-t193	12	*			action:p104-11 etape:lfi exercice:2026 programme:p104
+p016-t193	12	*			action:p104-11 etape:lfi exercice:2026 maquette:2027 programme:p104
 p016-t193	13	*			action:p104-11 etape:plf exercice:2027 programme:p104
-p016-t193	14	*			action:p104-12 etape:lfi exercice:2026 programme:p104
+p016-t193	14	*			action:p104-12 etape:lfi exercice:2026 maquette:2027 programme:p104
 p016-t193	15	*			action:p104-12 etape:plf exercice:2027 programme:p104
-p016-t193	16	*			action:p104-14 etape:lfi exercice:2026 programme:p104
+p016-t193	16	*			action:p104-14 etape:lfi exercice:2026 maquette:2027 programme:p104
 p016-t193	17	*			action:p104-14 etape:plf exercice:2027 programme:p104
-p016-t193	18	*			action:p104-16 etape:lfi exercice:2026 programme:p104
+p016-t193	18	*			action:p104-16 etape:lfi exercice:2026 maquette:2027 programme:p104
 p016-t193	19	*			action:p104-16 etape:plf exercice:2027 programme:p104
-p016-t193	20	*			etape:lfi exercice:2026
+p016-t193	20	*			etape:lfi exercice:2026 maquette:2027
 p016-t193	21	*			etape:plf exercice:2027
 p016-t193	0	2	1845004221		
 p016-t193	0	5	1766727085		
@@ -72,15 +72,15 @@ p034-t267	*	*			budget:budget-general grandeur:ae mission:immigration-asile-et-i
 p034-t267	*	2			titre:t3
 p034-t267	*	3			titre:t5
 p034-t267	*	4			titre:t6
-p034-t267	0	*			action:p303-01 etape:lfi exercice:2026
+p034-t267	0	*			action:p303-01 etape:lfi exercice:2026 maquette:2027
 p034-t267	1	*			action:p303-01 etape:plf exercice:2027
-p034-t267	2	*			action:p303-02 etape:lfi exercice:2026
+p034-t267	2	*			action:p303-02 etape:lfi exercice:2026 maquette:2027
 p034-t267	3	*			action:p303-02 etape:plf exercice:2027
-p034-t267	4	*			action:p303-03 etape:lfi exercice:2026
+p034-t267	4	*			action:p303-03 etape:lfi exercice:2026 maquette:2027
 p034-t267	5	*			action:p303-03 etape:plf exercice:2027
-p034-t267	6	*			action:p303-04 etape:lfi exercice:2026
+p034-t267	6	*			action:p303-04 etape:lfi exercice:2026 maquette:2027
 p034-t267	7	*			action:p303-04 etape:plf exercice:2027
-p034-t267	8	*			etape:lfi exercice:2026
+p034-t267	8	*			etape:lfi exercice:2026 maquette:2027
 p034-t267	9	*			etape:plf exercice:2027
 p034-t267	0	2	520000		
 p034-t267	0	3	0		
@@ -126,15 +126,15 @@ p034-t463	*	*			budget:budget-general grandeur:cp mission:immigration-asile-et-i
 p034-t463	*	2			titre:t3
 p034-t463	*	3			titre:t5
 p034-t463	*	4			titre:t6
-p034-t463	0	*			action:p303-01 etape:lfi exercice:2026
+p034-t463	0	*			action:p303-01 etape:lfi exercice:2026 maquette:2027
 p034-t463	1	*			action:p303-01 etape:plf exercice:2027
-p034-t463	2	*			action:p303-02 etape:lfi exercice:2026
+p034-t463	2	*			action:p303-02 etape:lfi exercice:2026 maquette:2027
 p034-t463	3	*			action:p303-02 etape:plf exercice:2027
-p034-t463	4	*			action:p303-03 etape:lfi exercice:2026
+p034-t463	4	*			action:p303-03 etape:lfi exercice:2026 maquette:2027
 p034-t463	5	*			action:p303-03 etape:plf exercice:2027
-p034-t463	6	*			action:p303-04 etape:lfi exercice:2026
+p034-t463	6	*			action:p303-04 etape:lfi exercice:2026 maquette:2027
 p034-t463	7	*			action:p303-04 etape:plf exercice:2027
-p034-t463	8	*			etape:lfi exercice:2026
+p034-t463	8	*			etape:lfi exercice:2026 maquette:2027
 p034-t463	9	*			etape:plf exercice:2027
 p034-t463	0	2	520000		
 p034-t463	0	3	0		
@@ -221,15 +221,15 @@ p071-t267	*	*			budget:budget-general grandeur:ae mission:immigration-asile-et-i
 p071-t267	*	2			titre:t3
 p071-t267	*	3			titre:t5
 p071-t267	*	4			titre:t6
-p071-t267	0	*			action:p104-11 etape:lfi exercice:2026
+p071-t267	0	*			action:p104-11 etape:lfi exercice:2026 maquette:2027
 p071-t267	1	*			action:p104-11 etape:plf exercice:2027
-p071-t267	2	*			action:p104-12 etape:lfi exercice:2026
+p071-t267	2	*			action:p104-12 etape:lfi exercice:2026 maquette:2027
 p071-t267	3	*			action:p104-12 etape:plf exercice:2027
-p071-t267	4	*			action:p104-14 etape:lfi exercice:2026
+p071-t267	4	*			action:p104-14 etape:lfi exercice:2026 maquette:2027
 p071-t267	5	*			action:p104-14 etape:plf exercice:2027
-p071-t267	6	*			action:p104-16 etape:lfi exercice:2026
+p071-t267	6	*			action:p104-16 etape:lfi exercice:2026 maquette:2027
 p071-t267	7	*			action:p104-16 etape:plf exercice:2027
-p071-t267	8	*			etape:lfi exercice:2026
+p071-t267	8	*			etape:lfi exercice:2026 maquette:2027
 p071-t267	9	*			etape:plf exercice:2027
 p071-t267	0	2	239045384		
 p071-t267	0	3	9355883		
@@ -275,15 +275,15 @@ p071-t463	*	*			budget:budget-general grandeur:cp mission:immigration-asile-et-i
 p071-t463	*	2			titre:t3
 p071-t463	*	3			titre:t5
 p071-t463	*	4			titre:t6
-p071-t463	0	*			action:p104-11 etape:lfi exercice:2026
+p071-t463	0	*			action:p104-11 etape:lfi exercice:2026 maquette:2027
 p071-t463	1	*			action:p104-11 etape:plf exercice:2027
-p071-t463	2	*			action:p104-12 etape:lfi exercice:2026
+p071-t463	2	*			action:p104-12 etape:lfi exercice:2026 maquette:2027
 p071-t463	3	*			action:p104-12 etape:plf exercice:2027
-p071-t463	4	*			action:p104-14 etape:lfi exercice:2026
+p071-t463	4	*			action:p104-14 etape:lfi exercice:2026 maquette:2027
 p071-t463	5	*			action:p104-14 etape:plf exercice:2027
-p071-t463	6	*			action:p104-16 etape:lfi exercice:2026
+p071-t463	6	*			action:p104-16 etape:lfi exercice:2026 maquette:2027
 p071-t463	7	*			action:p104-16 etape:plf exercice:2027
-p071-t463	8	*			etape:lfi exercice:2026
+p071-t463	8	*			etape:lfi exercice:2026 maquette:2027
 p071-t463	9	*			etape:plf exercice:2027
 p071-t463	0	2	239045384		
 p071-t463	0	3	9355883		
