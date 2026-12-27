@@ -42,27 +42,27 @@ p017-t577	2	3	68099999999.99999	1000000000	etape:plf exercice:2025 grandeur:rece
 p017-t577	3	1	19400000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
 p017-t577	3	2	19000000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
 p017-t577	3	3	19200000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:acomptes-contemporains unite:euro
-p017-t577	4	1	-300000000	1000000000	composante:decalage-comptable etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	4	2	-200000000	1000000000	composante:decalage-comptable edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	4	3	-200000000	1000000000	composante:decalage-comptable etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	5	1	27900000000	1000000000	composante:hors-prelevement-a-la-source etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	5	2	28000000000	1000000000	composante:hors-prelevement-a-la-source edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	5	3	33100000000	1000000000	composante:hors-prelevement-a-la-source etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	6	1	17600000000	1000000000	composante:exercice-courant etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	6	2	16800000000	1000000000	composante:exercice-courant edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	6	3	21700000000	1000000000	composante:exercice-courant etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	7	1	1300000000	1000000000	composante:exercice-precedent etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	7	2	1600000000	1000000000	composante:exercice-precedent edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	7	3	1500000000	1000000000	composante:exercice-precedent etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	8	1	1500000000	1000000000	composante:exercice-anterieur etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	8	2	1500000000	1000000000	composante:exercice-anterieur edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	8	3	1500000000	1000000000	composante:exercice-anterieur etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	9	1	1200000000	1000000000	composante:plus-values-immobilieres etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	9	2	1000000000	1000000000	composante:plus-values-immobilieres edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	9	3	1100000000	1000000000	composante:plus-values-immobilieres etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	10	1	6300000000	1000000000	composante:pfo-pfu etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	10	2	7100000000	1000000000	composante:pfo-pfu edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu unite:euro
-p017-t577	10	3	7300000000	1000000000	composante:pfo-pfu etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu unite:euro
+p017-t577	4	1	-300000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
+p017-t577	4	2	-200000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
+p017-t577	4	3	-200000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:decalage-comptable unite:euro
+p017-t577	5	1	27900000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
+p017-t577	5	2	28000000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
+p017-t577	5	3	33100000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:hors-prelevement-a-la-source unite:euro
+p017-t577	6	1	17600000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
+p017-t577	6	2	16800000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
+p017-t577	6	3	21700000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-courant unite:euro
+p017-t577	7	1	1300000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
+p017-t577	7	2	1600000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
+p017-t577	7	3	1500000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-precedent unite:euro
+p017-t577	8	1	1500000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
+p017-t577	8	2	1500000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
+p017-t577	8	3	1500000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:exercice-anterieur unite:euro
+p017-t577	9	1	1200000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
+p017-t577	9	2	1000000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
+p017-t577	9	3	1100000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:plus-values-immobilieres unite:euro
+p017-t577	10	1	6300000000	1000000000	etape:execution exercice:2023 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
+p017-t577	10	2	7100000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
+p017-t577	10	3	7300000000	1000000000	etape:plf exercice:2025 grandeur:recette impot:impot-sur-le-revenu poste:pfo-pfu unite:euro
 p017-t577	11	1	-23500000000	1000000000	etape:execution exercice:2023 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
 p017-t577	11	2	-25600000000	1000000000	edition:2025 etape:prevision-revisee exercice:2024 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
 p017-t577	11	3	-26400000000	1000000000	etape:plf exercice:2025 grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu unite:euro
@@ -75,12 +75,12 @@ p027-t614	0	3	31200000000	1000000000	etape:plf exercice:2025 grandeur:recette-br
 p027-t614	1	1	-11200000000	1000000000	administration:collectivites-locales etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
 p027-t614	1	2	-12200000000	1000000000	administration:collectivites-locales edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
 p027-t614	1	3	-12200000000	1000000000	administration:collectivites-locales etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	2	1	-1900000000	1000000000	composante:transfert-a-l-afitf etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	2	2	-2000000000	1000000000	composante:transfert-a-l-afitf edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	2	3	-1300000000	1000000000	composante:transfert-a-l-afitf etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	3	1	-100000000	1000000000	composante:transfert-ile-de-france-mobilites-ex-stif etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	3	2	-100000000	1000000000	composante:transfert-ile-de-france-mobilites-ex-stif edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
-p027-t614	3	3	-100000000	1000000000	composante:transfert-ile-de-france-mobilites-ex-stif etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	2	1	-1900000000	1000000000	administration:afitf etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	2	2	-2000000000	1000000000	administration:afitf edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	2	3	-1300000000	1000000000	administration:afitf etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	3	1	-100000000	1000000000	administration:ile-de-france-mobilites etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	3	2	-100000000	1000000000	administration:ile-de-france-mobilites edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
+p027-t614	3	3	-100000000	1000000000	administration:ile-de-france-mobilites etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
 p027-t614	4	1	200000000	1000000000	composante:autres etape:execution exercice:2023 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
 p027-t614	4	2	400000000	1000000000	composante:autres edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
 p027-t614	4	3	400000000	1000000000	composante:autres etape:plf exercice:2025 grandeur:recette impot:accise-sur-les-produits-energetiques unite:euro
@@ -108,8 +108,8 @@ p030-t388	3	3	-57500000000	1000000000	administration:securite-sociale etape:plf 
 p030-t388	4	1	-52100000000	1000000000	administration:collectivites-locales etape:execution exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	4	2	-52500000000	1000000000	administration:collectivites-locales edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	4	3	-52500000000	1000000000	administration:collectivites-locales etape:plf exercice:2025 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p030-t388	5	1	-3800000000	1000000000	composante:compensation-audiovisuel-public etape:execution exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p030-t388	5	2	-4000000000	1000000000	composante:compensation-audiovisuel-public edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p030-t388	5	1	-3800000000	1000000000	administration:audiovisuel-public etape:execution exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p030-t388	5	2	-4000000000	1000000000	administration:audiovisuel-public edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	6	1	95200000000	1000000000	budget:budget-general etape:execution exercice:2023 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	6	2	96100000000	1000000000	budget:budget-general edition:2025 etape:prevision-revisee exercice:2024 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	6	3	106200000000	1000000000	budget:budget-general etape:plf exercice:2025 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro

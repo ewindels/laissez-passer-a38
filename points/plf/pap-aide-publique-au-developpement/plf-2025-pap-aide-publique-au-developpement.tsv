@@ -87,8 +87,14 @@ p026-t254	3	3	2519229419		budget:budget-general etape:plf exercice:2025 grandeur
 p026-t254	3	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
 p026-t254	3	5	1720674817		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
 p026-t254	3	6	1720674817		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
-p055-t266	3	1	150000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
-p055-t398	3	1	150000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t266	0	2	150000000		action:p365-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t266	1	2	145000000		action:p365-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t266	2	2	150000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t266	3	2	145000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	0	2	150000000		action:p365-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	1	2	145000000		action:p365-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	2	2	150000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	3	2	145000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
 p057-t254	0	1	0		action:p365-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t2 unite:euro
 p057-t254	0	2	145000000		action:p365-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:hors-t2 unite:euro
 p057-t254	0	3	145000000		action:p365-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
@@ -173,6 +179,14 @@ p077-t254	3	3	2131148051		budget:budget-general etape:plf exercice:2025 grandeur
 p077-t254	3	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
 p077-t254	3	5	2409963376		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
 p077-t254	3	6	2409963376		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p108-t266	0	2	6100806		action:p370-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t266	1	2	140327750		action:p370-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t266	2	2	6100806		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t266	3	2	140327750		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t398	0	2	6100806		action:p370-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t398	1	2	140327750		action:p370-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t398	2	2	6100806		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t398	3	2	140327750		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
 p110-t254	0	1	0		action:p370-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
 p110-t254	0	2	140327750		action:p370-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
 p110-t254	0	3	140327750		action:p370-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
@@ -191,6 +205,14 @@ p110-t254	2	3	140327750		budget:budget-general etape:plf exercice:2025 grandeur:
 p110-t254	2	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
 p110-t254	2	5	140327750		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
 p110-t254	2	6	140327750		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p370 unite:euro
+p115-t266	0	2	0		action:p384-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t266	1	2	738000000		action:p384-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t266	2	2	0		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t266	3	2	738000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t398	0	2	0		action:p384-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t398	1	2	738000000		action:p384-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t398	2	2	0		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p115-t398	3	2	738000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
 p117-t254	0	1	0		action:p384-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t2 unite:euro
 p117-t254	0	2	738000000		action:p384-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:hors-t2 unite:euro
 p117-t254	0	3	738000000		action:p384-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro

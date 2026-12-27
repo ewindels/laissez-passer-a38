@@ -71,8 +71,14 @@ p037-t254	5	3	4415500000		budget:budget-general etape:plf exercice:2025 grandeur
 p037-t254	5	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
 p037-t254	5	5	4415500000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
 p037-t254	5	6	4415500000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
-p053-t266	2	1	6474951599		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
-p053-t398	2	1	6474951599		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t266	0	2	6474951599		action:p732-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t266	1	2	5153480084		action:p732-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t266	2	2	6474951599		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t266	3	2	5153480084		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t398	0	2	6474951599		action:p732-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t398	1	2	5153480084		action:p732-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t398	2	2	6474951599		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p053-t398	3	2	5153480084		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p055-t254	0	1	0		action:p732-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
 p055-t254	0	2	5153480084		action:p732-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
 p055-t254	0	3	5153480084		action:p732-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 unite:euro

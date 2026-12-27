@@ -31,8 +31,14 @@ p013-t239	14	2	132900352566		budget:budget-general etape:lfi exercice:2024 grand
 p013-t239	14	5	132900352566		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:avances-aux-collectivites-territoriales unite:euro
 p013-t239	15	2	134093586081		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales unite:euro
 p013-t239	15	5	134093586081		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:avances-aux-collectivites-territoriales unite:euro
-p017-t266	2	1	6000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
-p017-t398	2	1	6000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t266	0	2	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t266	1	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t266	2	2	6000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t266	3	2	6000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t398	0	2	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t398	1	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t398	2	2	6000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t398	3	2	6000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p019-t254	0	1	0		action:p832-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
 p019-t254	0	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
 p019-t254	0	3	6000000		action:p832-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro

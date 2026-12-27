@@ -701,6 +701,14 @@ p168-t254	4	3	647230656		budget:budget-general etape:plf exercice:2026 grandeur:
 p168-t254	4	4	571180877		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 titre:t2 unite:euro
 p168-t254	4	5	90589908		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 titre:hors-t2 unite:euro
 p168-t254	4	6	661770785		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p205-t266	0	2	448500000		action:p381-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t266	1	2	449000000		action:p381-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t266	2	2	448500000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t266	3	2	449000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t398	0	2	448500000		action:p381-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t398	1	2	449000000		action:p381-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t398	2	2	448500000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p205-t398	3	2	449000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
 p207-t254	0	1	0		action:p381-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t2 unite:euro
 p207-t254	0	2	449000000		action:p381-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:hors-t2 unite:euro
 p207-t254	0	3	449000000		action:p381-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 unite:euro

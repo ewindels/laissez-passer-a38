@@ -145,100 +145,100 @@ p028-t225	71	2	1477776585		budget:budget-general etape:plf exercice:2026 grandeu
 p028-t225	71	5	1485846635		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
 p028-t225	72	2	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
 p028-t225	72	5	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	73	2	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-11-01 unite:euro
-p028-t225	73	5	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-11-01 unite:euro
-p028-t225	75	2	97932561		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	75	5	97932561		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	77	2	83110054		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-01 unite:euro
-p028-t225	77	5	83110054		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-01 unite:euro
-p028-t225	78	2	14822507		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-03 unite:euro
-p028-t225	78	5	14822507		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-03 unite:euro
-p028-t225	80	2	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	80	5	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	82	2	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-13-01 unite:euro
-p028-t225	82	5	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-13-01 unite:euro
-p028-t225	84	2	61700000		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	84	5	51289738		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	85	2	50000000		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	85	5	58070050		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	86	2	45181481		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
-p028-t225	86	5	32126227		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
-p028-t225	87	2	50000000		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
-p028-t225	87	5	58070050		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
-p028-t225	88	2	16518519		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-03 unite:euro
-p028-t225	88	5	19163511		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-03 unite:euro
-p028-t225	89	2	589676114		action:p190-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	89	5	589676114		action:p190-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	90	2	780000000		action:p190-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	90	5	780000000		action:p190-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	91	2	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	91	5	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	92	2	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	92	5	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	93	2	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
-p028-t225	93	5	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
-p028-t225	94	2	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
-p028-t225	94	5	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
-p028-t225	95	2	181438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	95	5	181438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	96	2	181956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	96	5	181956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
-p028-t225	97	2	61000000		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
-p028-t225	97	5	61000000		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
-p028-t225	98	2	61000000		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
-p028-t225	98	5	61000000		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
-p028-t225	99	2	120438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
-p028-t225	99	5	120438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
-p028-t225	100	2	120956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
-p028-t225	100	5	120956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
-p028-t225	101	2	346806987		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	101	5	350806987		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	102	2	538162635		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	102	5	542162635		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	103	2	323687343		action:p192-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	103	5	327687343		action:p192-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	104	2	321350962		action:p192-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	104	5	325350962		action:p192-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	105	2	23019253		action:p192-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	105	5	23019253		action:p192-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	106	2	216771673		action:p192-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	106	5	216771673		action:p192-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	107	2	100391		action:p192-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	107	5	100391		action:p192-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	108	2	40000		action:p192-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	108	5	40000		action:p192-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
-p028-t225	109	2	72656092		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	109	5	72656092		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	110	2	150019167		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	110	5	150019167		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	111	2	4308000		action:p191-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	111	5	4308000		action:p191-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	112	2	12000000		action:p191-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	112	5	12000000		action:p191-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	113	2	64643920		action:p191-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	113	5	64643920		action:p191-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	114	2	127701136		action:p191-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	114	5	127701136		action:p191-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	115	2	3704172		action:p191-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	115	5	3704172		action:p191-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	116	2	10318031		action:p191-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	116	5	10318031		action:p191-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
-p028-t225	117	2	424137610		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	117	5	421859182		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	118	2	469408586		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	118	5	428039194		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	119	2	388483720		action:p142-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	119	5	386205292		action:p142-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	120	2	435084230		action:p142-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	120	5	393714838		action:p142-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	121	2	35653890		action:p142-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	121	5	35653890		action:p142-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	122	2	34324356		action:p142-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	122	5	34324356		action:p142-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
-p028-t225	123	2	31327336571		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur unite:euro
-p028-t225	123	5	30909249677		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur unite:euro
-p028-t225	124	2	31913970038		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur unite:euro
-p028-t225	124	5	31475272492		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur unite:euro
+p028-t225	74	2	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-11-01 unite:euro
+p028-t225	74	5	6204801		action:p190-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-11-01 unite:euro
+p028-t225	76	2	97932561		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	76	5	97932561		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	78	2	83110054		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-01 unite:euro
+p028-t225	78	5	83110054		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-01 unite:euro
+p028-t225	80	2	14822507		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-03 unite:euro
+p028-t225	80	5	14822507		action:p190-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-12-03 unite:euro
+p028-t225	82	2	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	82	5	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	84	2	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-13-01 unite:euro
+p028-t225	84	5	1509222		action:p190-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-13-01 unite:euro
+p028-t225	86	2	61700000		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	86	5	51289738		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	87	2	50000000		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	87	5	58070050		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	88	2	45181481		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
+p028-t225	88	5	32126227		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
+p028-t225	89	2	50000000		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
+p028-t225	89	5	58070050		action:p190-14 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-01 unite:euro
+p028-t225	90	2	16518519		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-03 unite:euro
+p028-t225	90	5	19163511		action:p190-14 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-14-03 unite:euro
+p028-t225	92	2	589676114		action:p190-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	92	5	589676114		action:p190-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	93	2	780000000		action:p190-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	93	5	780000000		action:p190-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	94	2	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	94	5	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	95	2	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	95	5	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	96	2	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
+p028-t225	96	5	480819909		action:p190-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
+p028-t225	97	2	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
+p028-t225	97	5	465819909		action:p190-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-16-01 unite:euro
+p028-t225	98	2	181438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	98	5	181438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	99	2	181956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	99	5	181956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p028-t225	100	2	61000000		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
+p028-t225	100	5	61000000		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
+p028-t225	101	2	61000000		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
+p028-t225	101	5	61000000		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-01 unite:euro
+p028-t225	102	2	120438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
+p028-t225	102	5	120438926		action:p190-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
+p028-t225	103	2	120956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
+p028-t225	103	5	120956676		action:p190-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 sous-action:p190-17-02 unite:euro
+p028-t225	104	2	346806987		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	104	5	350806987		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	105	2	538162635		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	105	5	542162635		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	106	2	323687343		action:p192-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	106	5	327687343		action:p192-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	107	2	321350962		action:p192-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	107	5	325350962		action:p192-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	108	2	23019253		action:p192-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	108	5	23019253		action:p192-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	109	2	216771673		action:p192-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	109	5	216771673		action:p192-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	110	2	100391		action:p192-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	110	5	100391		action:p192-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	111	2	40000		action:p192-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	111	5	40000		action:p192-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p028-t225	112	2	72656092		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	112	5	72656092		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	113	2	150019167		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	113	5	150019167		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	114	2	4308000		action:p191-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	114	5	4308000		action:p191-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	115	2	12000000		action:p191-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	115	5	12000000		action:p191-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	116	2	64643920		action:p191-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	116	5	64643920		action:p191-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	117	2	127701136		action:p191-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	117	5	127701136		action:p191-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	118	2	3704172		action:p191-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	118	5	3704172		action:p191-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	119	2	10318031		action:p191-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	119	5	10318031		action:p191-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p028-t225	120	2	424137610		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	120	5	421859182		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	121	2	469408586		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	121	5	428039194		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	122	2	388483720		action:p142-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	122	5	386205292		action:p142-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	123	2	435084230		action:p142-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	123	5	393714838		action:p142-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	124	2	35653890		action:p142-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	124	5	35653890		action:p142-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	125	2	34324356		action:p142-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	125	5	34324356		action:p142-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p028-t225	126	2	31327336571		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur unite:euro
+p028-t225	126	5	30909249677		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:recherche-et-enseignement-superieur unite:euro
+p028-t225	127	2	31913970038		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:recherche-et-enseignement-superieur unite:euro
+p028-t225	127	5	31475272492		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:recherche-et-enseignement-superieur unite:euro
 p061-t251	0	2	63256583		action:p150-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 titre:t2 unite:euro
 p061-t251	0	3	3940044576		action:p150-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 titre:t3 unite:euro
 p061-t251	0	4	0		action:p150-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 titre:t5 unite:euro
