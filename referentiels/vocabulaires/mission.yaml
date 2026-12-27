@@ -40,6 +40,10 @@ valeurs:
     nom: Aide publique au développement
     motifs:
     - ^aide publique au developpement$
+  aides-a-l-acquisition-de-vehicules-propres:
+    nom: Aides à l'acquisition de véhicules propres
+    motifs:
+    - ^aides a l acquisition de vehicules propres$
   anciens-combattants-memoire-et-liens-avec-la-nation:
     nom: Anciens combattants, mémoire et liens avec la Nation
     motifs:
