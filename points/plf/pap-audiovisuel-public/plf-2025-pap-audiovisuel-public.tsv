@@ -1,0 +1,213 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p010-t239	0	2	2523106868		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	0	5	2523106868		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	1	2	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	1	5	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	2	2	2523106868		action:p372-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	2	5	2523106868		action:p372-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	3	2	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	3	5	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p010-t239	4	2	295102353		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	4	5	295102353		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	5	2	298114886		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	5	5	298114886		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	6	2	295102353		action:p373-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	6	5	295102353		action:p373-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	7	2	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	7	5	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p010-t239	8	2	652954400		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	8	5	652954400		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	9	2	660133908		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	9	5	660133908		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	10	2	652954400		action:p374-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	10	5	652954400		action:p374-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	11	2	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	11	5	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p010-t239	12	2	299202200		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	12	5	299202200		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	13	2	302883551		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	13	5	302883551		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	14	2	299202200		action:p375-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	14	5	299202200		action:p375-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	15	2	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	15	5	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p010-t239	16	2	103913354		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	16	5	103913354		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	17	2	104961144		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	17	5	104961144		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	18	2	103913354		action:p376-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	18	5	103913354		action:p376-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	19	2	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	19	5	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p010-t239	20	2	83449220		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	20	5	83449220		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	21	2	84242456		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	21	5	84242456		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	22	2	83449220		action:p377-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	22	5	83449220		action:p377-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	23	2	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	23	5	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p010-t239	24	2	69000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	24	5	69000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	25	2	30000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	25	5	30000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	26	2	45000000		action:p383-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	26	5	45000000		action:p383-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	27	2	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	27	5	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	28	2	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	28	5	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	29	2	15000000		action:p383-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	29	5	15000000		action:p383-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	30	2	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	30	5	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	31	2	5000000		action:p383-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	31	5	5000000		action:p383-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	32	2	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	32	5	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	33	2	4000000		action:p383-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	33	5	4000000		action:p383-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	34	2	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	34	5	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p010-t239	35	2	4026728395		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public unite:euro
+p010-t239	35	5	4026728395		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public unite:euro
+p010-t239	36	2	4029162945		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public unite:euro
+p010-t239	36	5	4029162945		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public unite:euro
+p027-t254	0	1	0		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 titre:t2 unite:euro
+p027-t254	0	2	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 titre:hors-t2 unite:euro
+p027-t254	0	3	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p027-t254	0	4	0		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 titre:t2 unite:euro
+p027-t254	0	5	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 titre:hors-t2 unite:euro
+p027-t254	0	6	2548827000		action:p372-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p027-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 titre:t2 unite:euro
+p027-t254	1	2	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 titre:hors-t2 unite:euro
+p027-t254	1	3	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p372 unite:euro
+p027-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 titre:t2 unite:euro
+p027-t254	1	5	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 titre:hors-t2 unite:euro
+p027-t254	1	6	2548827000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p372 unite:euro
+p040-t254	0	1	0		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 titre:t2 unite:euro
+p040-t254	0	2	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 titre:hors-t2 unite:euro
+p040-t254	0	3	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p040-t254	0	4	0		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 titre:t2 unite:euro
+p040-t254	0	5	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 titre:hors-t2 unite:euro
+p040-t254	0	6	298114886		action:p373-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p040-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 titre:t2 unite:euro
+p040-t254	1	2	298114886		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 titre:hors-t2 unite:euro
+p040-t254	1	3	298114886		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p373 unite:euro
+p040-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 titre:t2 unite:euro
+p040-t254	1	5	298114886		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 titre:hors-t2 unite:euro
+p040-t254	1	6	298114886		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p373 unite:euro
+p055-t254	0	1	0		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 titre:t2 unite:euro
+p055-t254	0	2	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 titre:hors-t2 unite:euro
+p055-t254	0	3	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p055-t254	0	4	0		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 titre:t2 unite:euro
+p055-t254	0	5	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 titre:hors-t2 unite:euro
+p055-t254	0	6	660133908		action:p374-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p055-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 titre:t2 unite:euro
+p055-t254	1	2	660133908		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 titre:hors-t2 unite:euro
+p055-t254	1	3	660133908		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p374 unite:euro
+p055-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 titre:t2 unite:euro
+p055-t254	1	5	660133908		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 titre:hors-t2 unite:euro
+p055-t254	1	6	660133908		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p374 unite:euro
+p073-t254	0	1	0		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 titre:t2 unite:euro
+p073-t254	0	2	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 titre:hors-t2 unite:euro
+p073-t254	0	3	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p073-t254	0	4	0		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 titre:t2 unite:euro
+p073-t254	0	5	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 titre:hors-t2 unite:euro
+p073-t254	0	6	302883551		action:p375-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p073-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 titre:t2 unite:euro
+p073-t254	1	2	302883551		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 titre:hors-t2 unite:euro
+p073-t254	1	3	302883551		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p375 unite:euro
+p073-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 titre:t2 unite:euro
+p073-t254	1	5	302883551		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 titre:hors-t2 unite:euro
+p073-t254	1	6	302883551		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p375 unite:euro
+p090-t254	0	1	0		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 titre:t2 unite:euro
+p090-t254	0	2	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 titre:hors-t2 unite:euro
+p090-t254	0	3	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p090-t254	0	4	0		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 titre:t2 unite:euro
+p090-t254	0	5	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 titre:hors-t2 unite:euro
+p090-t254	0	6	104961144		action:p376-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p090-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 titre:t2 unite:euro
+p090-t254	1	2	104961144		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 titre:hors-t2 unite:euro
+p090-t254	1	3	104961144		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p376 unite:euro
+p090-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 titre:t2 unite:euro
+p090-t254	1	5	104961144		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 titre:hors-t2 unite:euro
+p090-t254	1	6	104961144		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p376 unite:euro
+p104-t254	0	1	0		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 titre:t2 unite:euro
+p104-t254	0	2	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 titre:hors-t2 unite:euro
+p104-t254	0	3	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p104-t254	0	4	0		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 titre:t2 unite:euro
+p104-t254	0	5	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 titre:hors-t2 unite:euro
+p104-t254	0	6	84242456		action:p377-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p104-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 titre:t2 unite:euro
+p104-t254	1	2	84242456		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 titre:hors-t2 unite:euro
+p104-t254	1	3	84242456		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p377 unite:euro
+p104-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 titre:t2 unite:euro
+p104-t254	1	5	84242456		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 titre:hors-t2 unite:euro
+p104-t254	1	6	84242456		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p377 unite:euro
+p111-t267	0	2	45000000		action:p383-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	1	2	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	2	2	0		action:p383-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	3	2	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	4	2	15000000		action:p383-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	5	2	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	6	2	5000000		action:p383-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	7	2	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	8	2	4000000		action:p383-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	9	2	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	10	2	69000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t267	11	2	30000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	0	2	45000000		action:p383-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	1	2	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	2	2	0		action:p383-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	3	2	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	4	2	15000000		action:p383-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	5	2	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	6	2	5000000		action:p383-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	7	2	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	8	2	4000000		action:p383-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	9	2	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	10	2	69000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p111-t485	11	2	30000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t6 unite:euro
+p113-t254	0	1	0		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	0	2	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	0	3	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	0	4	0		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	0	5	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	0	6	18243243		action:p383-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	1	1	0		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	1	2	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	1	3	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	1	4	0		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	1	5	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	1	6	2837838		action:p383-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	2	1	0		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	2	2	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	2	3	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	2	4	0		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	2	5	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	2	6	6081081		action:p383-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	3	1	0		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	3	2	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	3	3	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	3	4	0		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	3	5	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	3	6	2027027		action:p383-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	4	1	0		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	4	2	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	4	3	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	4	4	0		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	4	5	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	4	6	810811		action:p383-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	5	1	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	5	2	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	5	3	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	5	4	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	5	5	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	5	6	0		action:p383-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	6	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	6	2	30000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	6	3	30000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:audiovisuel-public programme:p383 unite:euro
+p113-t254	6	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:t2 unite:euro
+p113-t254	6	5	30000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 titre:hors-t2 unite:euro
+p113-t254	6	6	30000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:audiovisuel-public programme:p383 unite:euro

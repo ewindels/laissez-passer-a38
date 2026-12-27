@@ -1,0 +1,79 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t225	0	2	1000000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	0	5	758302551		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	1	2	600000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	1	5	828640452		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	2	2	1000000000		action:p851-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	2	5	758302551		action:p851-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	3	2	600000000		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	3	5	828640452		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p012-t225	4	2	64884785		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	4	5	64884785		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	5	2	211793211		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	5	5	211793211		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	6	2	64884785		action:p852-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	6	5	64884785		action:p852-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	7	2	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	7	5	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p012-t225	8	5	145000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p012-t225	9	5	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p012-t225	10	5	145000000		action:p853-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p012-t225	11	5	100000000		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p012-t225	12	2	1064884785		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:prets-a-des-etats-etrangers unite:euro
+p012-t225	12	5	968187336		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:prets-a-des-etats-etrangers unite:euro
+p012-t225	13	2	811793211		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers unite:euro
+p012-t225	13	5	1140433663		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers unite:euro
+p019-t251	2	1	1000000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t374	2	1	758302551		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p021-t238	0	1	0		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p021-t238	0	2	600000000		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p021-t238	0	3	600000000		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p021-t238	0	4	0		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p021-t238	0	5	828640452		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p021-t238	0	6	828640452		action:p851-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p021-t238	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p021-t238	1	2	600000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p021-t238	1	3	600000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p021-t238	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p021-t238	1	5	828640452		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p021-t238	1	6	828640452		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p032-t251	2	1	64884785		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t374	2	1	64884785		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p034-t238	0	1	0		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p034-t238	0	2	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p034-t238	0	3	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p034-t238	0	4	0		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p034-t238	0	5	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p034-t238	0	6	211793211		action:p852-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p034-t238	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p034-t238	1	2	211793211		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p034-t238	1	3	211793211		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p034-t238	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p034-t238	1	5	211793211		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p034-t238	1	6	211793211		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p039-t251	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t374	2	1	145000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p041-t238	0	1	0		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t238	0	2	0		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t238	0	3	0		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t238	0	4	0		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t238	0	5	100000000		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t238	0	6	100000000		action:p853-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t238	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t238	1	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t238	1	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t238	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t238	1	5	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t238	1	6	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p049-t238	0	1	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t238	0	2	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t238	0	3	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t238	0	4	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t238	0	5	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t238	0	6	0		action:p854-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t238	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t238	1	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t238	1	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t238	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t238	1	5	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t238	1	6	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 unite:euro

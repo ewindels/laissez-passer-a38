@@ -1,0 +1,815 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p015-t239	0	2	872527877		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	0	5	886959056		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	1	2	888184418		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	1	5	918455523		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	2	2	111608602		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	2	5	111608602		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	3	2	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	3	5	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	4	2	405474977		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	4	5	406175209		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	5	2	430383070		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	5	5	431083302		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	6	2	18250360		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	6	5	18250360		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	7	2	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	7	5	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	8	2	137258344		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	8	5	150396068		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	9	2	129169621		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	9	5	158147271		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	10	2	22856517		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	10	5	22856517		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	11	2	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	11	5	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	12	2	30810819		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	12	5	30810819		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	13	2	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	13	5	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	14	2	15743744		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	14	5	15743744		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	15	2	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	15	5	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	16	2	81743076		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	16	5	82336299		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	17	2	81679108		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	17	5	82272331		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	18	2	32509996		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p015-t239	18	5	33209913		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p015-t239	19	2	45375707		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p015-t239	19	5	45952934		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p015-t239	20	2	3726074		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p015-t239	20	5	3731451		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p015-t239	21	2	3267261		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p015-t239	21	5	3299877		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p015-t239	22	2	1863037		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p015-t239	22	5	1865591		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p015-t239	23	2	1227675		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p015-t239	23	5	1221640		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p015-t239	24	2	13972778		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p015-t239	24	5	13992134		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p015-t239	25	2	4871759		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p015-t239	25	5	4862885		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p015-t239	26	2	29671191		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p015-t239	26	5	29537210		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p015-t239	27	2	26936706		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p015-t239	27	5	26934995		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p015-t239	28	2	48781438		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	28	5	48781438		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	29	2	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	29	5	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p015-t239	30	2	150855982		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	30	5	138828327		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	31	2	140123333		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	31	5	141564227		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	32	2	30287188		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	32	5	30287188		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	33	2	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	33	5	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	34	2	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	34	5	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	35	2	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	35	5	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	36	2	5773296		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	36	5	6214519		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	37	2	5705901		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	37	5	6146795		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	38	2	4977758		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	38	5	4977758		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	39	2	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	39	5	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	40	2	2037292		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p015-t239	40	5	2037292		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p015-t239	41	2	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p015-t239	41	5	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p015-t239	42	2	1500486		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p015-t239	42	5	1500486		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p015-t239	43	2	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p015-t239	43	5	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p015-t239	44	2	1439980		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p015-t239	44	5	1439980		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p015-t239	45	2	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p015-t239	45	5	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p015-t239	46	2	30935772		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	46	5	30935772		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	47	2	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	47	5	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	48	2	24738843		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	48	5	12269965		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	49	2	10531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	49	5	11531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	50	2	3502643		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	50	5	3502643		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	51	2	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	51	5	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	52	2	741595		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	52	5	741595		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	53	2	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	53	5	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p015-t239	54	2	1023383859		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement unite:euro
+p015-t239	54	5	1025787383		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement unite:euro
+p015-t239	55	2	1028307751		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement unite:euro
+p015-t239	55	5	1060019750		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement unite:euro
+p043-t267	0	2	75751248		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	0	3	15883213		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	0	4	0		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	0	5	19974141		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	0	6	111608602		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	1	2	75672258		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	1	3	15050124		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	1	4	0		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	1	5	19555893		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	1	6	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	2	2	110118471		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	2	3	166783571		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	2	4	124366212		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	2	5	4206723		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	2	6	405474977		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	3	2	124786564		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	3	3	160418119		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	3	4	140650887		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	3	5	4527500		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	3	6	430383070		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	4	2	14612265		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	4	3	3038095		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	4	4	0		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	4	5	600000		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	4	6	18250360		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	5	2	15763575		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	5	3	3038095		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	5	4	0		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	5	5	600000		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	5	6	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	6	2	51349351		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	6	3	63735173		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	6	4	7858812		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	6	5	14315008		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	6	6	137258344		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	7	2	55894944		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	7	3	53484066		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	7	4	7072129		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	7	5	12718482		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	7	6	129169621		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	8	2	15393758		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	8	3	4477655		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	8	4	0		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	8	5	2985104		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	8	6	22856517		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	9	2	16197423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	9	3	4272000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	9	4	0		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	9	5	2848000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	9	6	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	10	2	0		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	10	3	28018527		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	10	4	2792292		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	10	5	0		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	10	6	30810819		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	11	2	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	11	3	28167024		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	11	4	2792292		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	11	5	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	11	6	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	12	2	2424049		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	12	3	3141141		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	12	4	0		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	12	5	10178554		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	12	6	15743744		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	13	2	3057277		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	13	3	3111198		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	13	4	0		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	13	5	9169840		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	13	6	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	14	2	26000545		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	14	3	54997316		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	14	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	14	5	745215		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	14	6	81743076		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	15	2	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	15	3	56748584		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	15	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	15	5	300000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	15	6	81679108		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	16	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p043-t267	16	3	32509996		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t3 unite:euro
+p043-t267	16	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t5 unite:euro
+p043-t267	16	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t6 unite:euro
+p043-t267	16	6	32509996		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p043-t267	17	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p043-t267	17	3	45375707		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t3 unite:euro
+p043-t267	17	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t5 unite:euro
+p043-t267	17	5	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t6 unite:euro
+p043-t267	17	6	45375707		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p043-t267	18	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p043-t267	18	3	3726074		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t3 unite:euro
+p043-t267	18	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t5 unite:euro
+p043-t267	18	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t6 unite:euro
+p043-t267	18	6	3726074		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p043-t267	19	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p043-t267	19	3	3267261		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t3 unite:euro
+p043-t267	19	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t5 unite:euro
+p043-t267	19	5	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t6 unite:euro
+p043-t267	19	6	3267261		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p043-t267	20	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p043-t267	20	3	1769885		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t3 unite:euro
+p043-t267	20	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t5 unite:euro
+p043-t267	20	5	93152		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t6 unite:euro
+p043-t267	20	6	1863037		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p043-t267	21	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p043-t267	21	3	1177675		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t3 unite:euro
+p043-t267	21	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t5 unite:euro
+p043-t267	21	5	50000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t6 unite:euro
+p043-t267	21	6	1227675		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p043-t267	22	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p043-t267	22	3	13413867		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t3 unite:euro
+p043-t267	22	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t5 unite:euro
+p043-t267	22	5	558911		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t6 unite:euro
+p043-t267	22	6	13972778		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p043-t267	23	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p043-t267	23	3	4671759		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t3 unite:euro
+p043-t267	23	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t5 unite:euro
+p043-t267	23	5	200000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t6 unite:euro
+p043-t267	23	6	4871759		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p043-t267	24	2	26000545		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p043-t267	24	3	3577494		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t3 unite:euro
+p043-t267	24	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t5 unite:euro
+p043-t267	24	5	93152		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t6 unite:euro
+p043-t267	24	6	29671191		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p043-t267	25	2	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p043-t267	25	3	2256182		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t3 unite:euro
+p043-t267	25	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t5 unite:euro
+p043-t267	25	5	50000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t6 unite:euro
+p043-t267	25	6	26936706		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p043-t267	26	2	3362022		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	26	3	45419416		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	26	4	0		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	26	5	0		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	26	6	48781438		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	27	2	3887228		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	27	3	43770392		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	27	4	0		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	27	5	0		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	27	6	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	28	2	299011709		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	28	3	385494107		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	28	4	135017316		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	28	5	53004745		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	28	6	872527877		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t267	29	2	319889793		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p043-t267	29	3	368059602		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p043-t267	29	4	150515308		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p043-t267	29	5	49719715		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p043-t267	29	6	888184418		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	0	2	75751248		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	0	3	15883213		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	0	4	0		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	0	5	19974141		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	0	6	111608602		action:p129-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	1	2	75672258		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	1	3	15050124		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	1	4	0		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	1	5	19555893		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	1	6	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	2	2	110118471		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	2	3	173374520		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	2	4	118351314		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	2	5	4330904		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	2	6	406175209		action:p129-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	3	2	124786564		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	3	3	167058930		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	3	4	134710308		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	3	5	4527500		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	3	6	431083302		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	4	2	14612265		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	4	3	3038095		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	4	4	0		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	4	5	600000		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	4	6	18250360		action:p129-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	5	2	15763575		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	5	3	3038095		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	5	4	0		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	5	5	600000		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	5	6	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	6	2	51349351		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	6	3	78182593		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	6	4	6547074		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	6	5	14317050		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	6	6	150396068		action:p129-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	7	2	55894944		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	7	3	83597841		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	7	4	5933962		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	7	5	12720524		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	7	6	158147271		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	8	2	15393758		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	8	3	4477655		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	8	4	0		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	8	5	2985104		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	8	6	22856517		action:p129-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	9	2	16197423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	9	3	4272000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	9	4	0		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	9	5	2848000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	9	6	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	10	2	0		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	10	3	28018527		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	10	4	2792292		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	10	5	0		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	10	6	30810819		action:p129-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	11	2	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	11	3	28167024		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	11	4	2792292		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	11	5	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	11	6	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	12	2	2424049		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	12	3	3141141		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	12	4	0		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	12	5	10178554		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	12	6	15743744		action:p129-15 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	13	2	3057277		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	13	3	3111198		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	13	4	0		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	13	5	9169840		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	13	6	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	14	2	26000545		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	14	3	55590539		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	14	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	14	5	745215		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	14	6	82336299		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	15	2	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	15	3	57341807		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	15	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	15	5	300000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	15	6	82272331		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	16	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p044-t164	16	3	33209913		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t3 unite:euro
+p044-t164	16	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t5 unite:euro
+p044-t164	16	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t6 unite:euro
+p044-t164	16	6	33209913		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p044-t164	17	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p044-t164	17	3	45952934		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t3 unite:euro
+p044-t164	17	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t5 unite:euro
+p044-t164	17	5	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t6 unite:euro
+p044-t164	17	6	45952934		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p044-t164	18	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p044-t164	18	3	3731451		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t3 unite:euro
+p044-t164	18	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t5 unite:euro
+p044-t164	18	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t6 unite:euro
+p044-t164	18	6	3731451		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p044-t164	19	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p044-t164	19	3	3299877		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t3 unite:euro
+p044-t164	19	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t5 unite:euro
+p044-t164	19	5	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t6 unite:euro
+p044-t164	19	6	3299877		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p044-t164	20	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p044-t164	20	3	1772439		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t3 unite:euro
+p044-t164	20	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t5 unite:euro
+p044-t164	20	5	93152		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t6 unite:euro
+p044-t164	20	6	1865591		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p044-t164	21	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p044-t164	21	3	1171640		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t3 unite:euro
+p044-t164	21	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t5 unite:euro
+p044-t164	21	5	50000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t6 unite:euro
+p044-t164	21	6	1221640		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p044-t164	22	2	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p044-t164	22	3	13433223		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t3 unite:euro
+p044-t164	22	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t5 unite:euro
+p044-t164	22	5	558911		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t6 unite:euro
+p044-t164	22	6	13992134		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p044-t164	23	2	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p044-t164	23	3	4662885		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t3 unite:euro
+p044-t164	23	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t5 unite:euro
+p044-t164	23	5	200000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t6 unite:euro
+p044-t164	23	6	4862885		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p044-t164	24	2	26000545		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p044-t164	24	3	3443513		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t3 unite:euro
+p044-t164	24	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t5 unite:euro
+p044-t164	24	5	93152		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t6 unite:euro
+p044-t164	24	6	29537210		action:p129-16 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p044-t164	25	2	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p044-t164	25	3	2254471		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t3 unite:euro
+p044-t164	25	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t5 unite:euro
+p044-t164	25	5	50000		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t6 unite:euro
+p044-t164	25	6	26934995		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p044-t164	26	2	3362022		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	26	3	45419416		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	26	4	0		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	26	5	0		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	26	6	48781438		action:p129-17 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	27	2	3887228		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	27	3	43770392		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	27	4	0		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	27	5	0		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	27	6	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	28	2	299011709		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	28	3	407125699		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	28	4	127690680		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	28	5	53130968		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	28	6	886959056		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t164	29	2	319889793		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t164	29	3	405407411		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p044-t164	29	4	143436562		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p044-t164	29	5	49721757		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p044-t164	29	6	918455523		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	0	1	75672258		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	0	2	34606017		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	0	3	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	0	4	75672258		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	0	5	34606017		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	0	6	110278275		action:p129-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	1	1	124786564		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	1	2	305596506		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	1	3	430383070		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	1	4	124786564		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	1	5	306296738		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	1	6	431083302		action:p129-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	2	1	15763575		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	2	2	3638095		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	2	3	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	2	4	15763575		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	2	5	3638095		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	2	6	19401670		action:p129-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	3	1	55894944		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	3	2	73274677		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	3	3	129169621		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	3	4	55894944		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	3	5	102252327		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	3	6	158147271		action:p129-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	4	1	16197423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	4	2	7120000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	4	3	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	4	4	16197423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	4	5	7120000		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	4	6	23317423		action:p129-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	5	1	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	5	2	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	5	3	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	5	4	0		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	5	5	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	5	6	30959316		action:p129-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	6	1	3057277		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	6	2	12281038		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	6	3	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	6	4	3057277		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	6	5	12281038		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	6	6	15338315		action:p129-15 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	7	1	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	7	2	57048584		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	7	3	81679108		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	7	4	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	7	5	57641807		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	7	6	82272331		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	8	1	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p048-t254	8	2	45375707		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:hors-t2 unite:euro
+p048-t254	8	3	45375707		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p048-t254	8	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:t2 unite:euro
+p048-t254	8	5	45952934		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 titre:hors-t2 unite:euro
+p048-t254	8	6	45952934		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-01 unite:euro
+p048-t254	9	1	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p048-t254	9	2	3267261		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:hors-t2 unite:euro
+p048-t254	9	3	3267261		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p048-t254	9	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:t2 unite:euro
+p048-t254	9	5	3299877		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 titre:hors-t2 unite:euro
+p048-t254	9	6	3299877		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-02 unite:euro
+p048-t254	10	1	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p048-t254	10	2	1227675		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:hors-t2 unite:euro
+p048-t254	10	3	1227675		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p048-t254	10	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:t2 unite:euro
+p048-t254	10	5	1221640		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 titre:hors-t2 unite:euro
+p048-t254	10	6	1221640		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-03 unite:euro
+p048-t254	11	1	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p048-t254	11	2	4871759		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:hors-t2 unite:euro
+p048-t254	11	3	4871759		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p048-t254	11	4	0		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:t2 unite:euro
+p048-t254	11	5	4862885		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 titre:hors-t2 unite:euro
+p048-t254	11	6	4862885		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-04 unite:euro
+p048-t254	12	1	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p048-t254	12	2	2306182		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:hors-t2 unite:euro
+p048-t254	12	3	26936706		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p048-t254	12	4	24630524		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:t2 unite:euro
+p048-t254	12	5	2304471		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 titre:hors-t2 unite:euro
+p048-t254	12	6	26934995		action:p129-16 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 sous-action:p129-16-05 unite:euro
+p048-t254	13	1	3887228		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	13	2	43770392		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	13	3	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	13	4	3887228		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	13	5	43770392		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	13	6	47657620		action:p129-17 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	14	1	319889793		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	14	2	568294625		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	14	3	888184418		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p048-t254	14	4	319889793		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p048-t254	14	5	598565730		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p048-t254	14	6	918455523		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p128-t267	0	2	26093141		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	0	3	4159047		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	0	4	20000		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	0	5	15000		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	0	6	30287188		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	1	2	27039177		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	1	3	4154196		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	1	4	20000		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	1	5	15000		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	1	6	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	2	2	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	2	3	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	2	4	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	2	5	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	2	6	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	3	2	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	3	3	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	3	4	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	3	5	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	3	6	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	4	2	5058354		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	4	3	714942		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	4	4	0		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	4	5	0		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	4	6	5773296		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	5	2	5008833		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	5	3	697068		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	5	4	0		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	5	5	0		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	5	6	5705901		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	6	2	3621434		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	6	3	1286324		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	6	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	6	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	6	6	4977758		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	7	2	4337089		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	7	3	1917416		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	7	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	7	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	7	6	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	8	2	1795700		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p128-t267	8	3	241592		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t3 unite:euro
+p128-t267	8	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t5 unite:euro
+p128-t267	8	5	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t6 unite:euro
+p128-t267	8	6	2037292		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p128-t267	9	2	1894274		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p128-t267	9	3	300552		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t3 unite:euro
+p128-t267	9	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t5 unite:euro
+p128-t267	9	5	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t6 unite:euro
+p128-t267	9	6	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p128-t267	10	2	774162		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p128-t267	10	3	726324		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t3 unite:euro
+p128-t267	10	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t5 unite:euro
+p128-t267	10	5	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t6 unite:euro
+p128-t267	10	6	1500486		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p128-t267	11	2	774087		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p128-t267	11	3	1308166		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t3 unite:euro
+p128-t267	11	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t5 unite:euro
+p128-t267	11	5	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t6 unite:euro
+p128-t267	11	6	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p128-t267	12	2	1051572		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p128-t267	12	3	318408		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t3 unite:euro
+p128-t267	12	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t5 unite:euro
+p128-t267	12	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t6 unite:euro
+p128-t267	12	6	1439980		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p128-t267	13	2	1668728		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p128-t267	13	3	308698		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t3 unite:euro
+p128-t267	13	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t5 unite:euro
+p128-t267	13	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t6 unite:euro
+p128-t267	13	6	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p128-t267	14	2	22033530		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	14	3	8902242		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	14	4	0		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	14	5	0		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	14	6	30935772		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	15	2	22432993		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	15	3	8773429		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	15	4	0		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	15	5	0		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	15	6	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	16	2	7182506		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	16	3	17556337		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	16	4	0		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	16	5	0		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	16	6	24738843		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	17	2	7531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	17	3	3000000		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	17	4	0		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	17	5	0		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	17	6	10531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	18	2	3151262		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	18	3	351381		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	18	4	0		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	18	5	0		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	18	6	3502643		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	19	2	3407739		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	19	3	391215		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	19	4	0		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	19	5	0		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	19	6	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	20	2	673292		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	20	3	68303		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	20	4	0		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	20	5	0		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	20	6	741595		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	21	2	739493		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	21	3	66595		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	21	4	0		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	21	5	0		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	21	6	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	22	2	67813519		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	22	3	33038576		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	22	4	20000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	22	5	49983887		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	22	6	150855982		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	23	2	70496998		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t267	23	3	18999919		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t267	23	4	20000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t267	23	5	50606416		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t267	23	6	140123333		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	0	2	26093141		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	0	3	4159047		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	0	4	20000		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	0	5	15000		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	0	6	30287188		action:p308-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	1	2	27039177		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	1	3	4154196		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	1	4	20000		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	1	5	15000		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	1	6	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	2	2	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	2	3	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	2	4	0		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	2	5	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	2	6	49898887		action:p308-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	3	2	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	3	3	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	3	4	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	3	5	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	3	6	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	4	2	5058354		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	4	3	1156165		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	4	4	0		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	4	5	0		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	4	6	6214519		action:p308-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	5	2	5008833		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	5	3	1137962		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	5	4	0		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	5	5	0		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	5	6	6146795		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	6	2	3621434		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	6	3	1286324		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	6	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	6	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	6	6	4977758		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	7	2	4337089		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	7	3	1917416		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	7	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	7	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	7	6	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	8	2	1795700		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p128-t624	8	3	241592		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t3 unite:euro
+p128-t624	8	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t5 unite:euro
+p128-t624	8	5	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t6 unite:euro
+p128-t624	8	6	2037292		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p128-t624	9	2	1894274		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p128-t624	9	3	300552		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t3 unite:euro
+p128-t624	9	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t5 unite:euro
+p128-t624	9	5	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t6 unite:euro
+p128-t624	9	6	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p128-t624	10	2	774162		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p128-t624	10	3	726324		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t3 unite:euro
+p128-t624	10	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t5 unite:euro
+p128-t624	10	5	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t6 unite:euro
+p128-t624	10	6	1500486		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p128-t624	11	2	774087		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p128-t624	11	3	1308166		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t3 unite:euro
+p128-t624	11	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t5 unite:euro
+p128-t624	11	5	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t6 unite:euro
+p128-t624	11	6	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p128-t624	12	2	1051572		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p128-t624	12	3	318408		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t3 unite:euro
+p128-t624	12	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t5 unite:euro
+p128-t624	12	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t6 unite:euro
+p128-t624	12	6	1439980		action:p308-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p128-t624	13	2	1668728		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p128-t624	13	3	308698		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t3 unite:euro
+p128-t624	13	4	0		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t5 unite:euro
+p128-t624	13	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t6 unite:euro
+p128-t624	13	6	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p128-t624	14	2	22033530		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	14	3	8902242		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	14	4	0		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	14	5	0		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	14	6	30935772		action:p308-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	15	2	22432993		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	15	3	8773429		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	15	4	0		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	15	5	0		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	15	6	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	16	2	7182506		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	16	3	5087459		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	16	4	0		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	16	5	0		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	16	6	12269965		action:p308-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	17	2	7531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	17	3	4000000		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	17	4	0		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	17	5	0		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	17	6	11531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	18	2	3151262		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	18	3	351381		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	18	4	0		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	18	5	0		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	18	6	3502643		action:p308-12 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	19	2	3407739		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	19	3	391215		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	19	4	0		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	19	5	0		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	19	6	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	20	2	673292		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	20	3	68303		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	20	4	0		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	20	5	0		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	20	6	741595		action:p308-13 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	21	2	739493		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	21	3	66595		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	21	4	0		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	21	5	0		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	21	6	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	22	2	67813519		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	22	3	21010921		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	22	4	20000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	22	5	49983887		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	22	6	138828327		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t624	23	2	70496998		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p128-t624	23	3	20440813		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p128-t624	23	4	20000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p128-t624	23	5	50606416		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p128-t624	23	6	141564227		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	0	1	27039177		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	0	2	4189196		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	0	3	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	0	4	27039177		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	0	5	4189196		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	0	6	31228373		action:p308-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	1	1	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	1	2	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	1	3	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	1	4	0		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	1	5	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	1	6	50521416		action:p308-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	2	1	5008833		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	2	2	697068		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	2	3	5705901		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	2	4	5008833		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	2	5	1137962		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	2	6	6146795		action:p308-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	3	1	4337089		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	3	2	1987416		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	3	3	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	3	4	4337089		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	3	5	1987416		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	3	6	6324505		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	4	1	1894274		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p131-t254	4	2	300552		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:hors-t2 unite:euro
+p131-t254	4	3	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p131-t254	4	4	1894274		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:t2 unite:euro
+p131-t254	4	5	300552		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 titre:hors-t2 unite:euro
+p131-t254	4	6	2194826		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-01 unite:euro
+p131-t254	5	1	774087		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p131-t254	5	2	1308166		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:hors-t2 unite:euro
+p131-t254	5	3	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p131-t254	5	4	774087		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:t2 unite:euro
+p131-t254	5	5	1308166		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 titre:hors-t2 unite:euro
+p131-t254	5	6	2082253		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-02 unite:euro
+p131-t254	6	1	1668728		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p131-t254	6	2	378698		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:hors-t2 unite:euro
+p131-t254	6	3	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p131-t254	6	4	1668728		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:t2 unite:euro
+p131-t254	6	5	378698		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 titre:hors-t2 unite:euro
+p131-t254	6	6	2047426		action:p308-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 sous-action:p308-06-03 unite:euro
+p131-t254	7	1	22432993		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	7	2	8773429		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	7	3	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	7	4	22432993		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	7	5	8773429		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	7	6	31206422		action:p308-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	8	1	7531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	8	2	3000000		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	8	3	10531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	8	4	7531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	8	5	4000000		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	8	6	11531674		action:p308-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	9	1	3407739		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	9	2	391215		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	9	3	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	9	4	3407739		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	9	5	391215		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	9	6	3798954		action:p308-12 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	10	1	739493		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	10	2	66595		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	10	3	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	10	4	739493		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	10	5	66595		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	10	6	806088		action:p308-13 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	11	1	70496998		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	11	2	69626335		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	11	3	140123333		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p131-t254	11	4	70496998		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p131-t254	11	5	71067229		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p131-t254	11	6	141564227		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro

@@ -1,0 +1,197 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p019-t239	0	2	40283915		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	0	5	42052388		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	1	2	42463468		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	1	5	43728845		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	2	2	26453530		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	2	5	29682000		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	3	2	27232739		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	3	5	28073152		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	4	2	13830385		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	4	5	12370388		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	5	2	15230729		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	5	5	15655693		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p019-t239	6	2	105182509		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	6	5	106975059		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	7	2	103230826		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	7	5	103684826		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	8	2	10144688		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	8	5	11937238		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	9	2	10117075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	9	5	10571075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	10	2	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	10	5	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	11	2	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	11	5	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	12	2	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	12	5	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	13	2	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	13	5	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p019-t239	14	2	145466424		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative unite:euro
+p019-t239	14	5	149027447		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative unite:euro
+p019-t239	15	2	145694294		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative unite:euro
+p019-t239	15	5	147413671		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative unite:euro
+p029-t266	0	2	22298530		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	0	3	4155000		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	0	4	26453530		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t266	1	2	22039711		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	1	3	5193028		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	1	4	27232739		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t266	2	2	9330385		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	2	3	4500000		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	2	4	13830385		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t266	3	2	8833757		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	3	3	6396972		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	3	4	15230729		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t266	4	2	31628915		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	4	3	8655000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	4	4	40283915		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t266	5	2	30873468		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t266	5	3	11590000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t266	5	4	42463468		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	0	2	22582409		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	0	3	7099591		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	0	4	29682000		action:p623-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	1	2	21699088		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	1	3	6374064		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	1	4	28073152		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	2	2	9370388		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	2	3	3000000		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	2	4	12370388		action:p623-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	3	2	8909757		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	3	3	6745936		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	3	4	15655693		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	4	2	31952797		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	4	3	10099591		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	4	4	42052388		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t420	5	2	30608845		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t3 unite:euro
+p029-t420	5	3	13120000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t5 unite:euro
+p029-t420	5	4	43728845		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	0	1	0		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	0	2	27232739		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	0	3	27232739		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	0	4	0		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	0	5	28073152		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	0	6	28073152		action:p623-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	1	1	0		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	1	2	15230729		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	1	3	15230729		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	1	4	0		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	1	5	15655693		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	1	6	15655693		action:p623-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	2	2	42463468		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	2	3	42463468		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:t2 unite:euro
+p031-t254	2	5	43728845		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 titre:hors-t2 unite:euro
+p031-t254	2	6	43728845		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p052-t266	0	2	0		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	0	3	8022318		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	0	4	2122370		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	0	5	0		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	0	6	10144688		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	1	2	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	1	3	6477075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	1	4	3640000		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	1	5	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	1	6	10117075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	2	2	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	2	3	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	2	4	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	2	5	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	2	6	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	3	2	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	3	3	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	3	4	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	3	5	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	3	6	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	4	2	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	4	3	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	4	4	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	4	5	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	4	6	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	5	2	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	5	3	17683000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	5	4	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	5	5	24516000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	5	6	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	6	2	66537821		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	6	3	36522318		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	6	4	2122370		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	6	5	0		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	6	6	105182509		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	7	2	50914751		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t266	7	3	24160075		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t266	7	4	3640000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t266	7	5	24516000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t266	7	6	103230826		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	0	2	0		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	0	3	7311618		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	0	4	4625620		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	0	5	0		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	0	6	11937238		action:p624-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	1	2	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	1	3	6771075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	1	4	3800000		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	1	5	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	1	6	10571075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	2	2	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	2	3	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	2	4	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	2	5	0		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	2	6	66537821		action:p624-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	3	2	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	3	3	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	3	4	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	3	5	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	3	6	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	4	2	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	4	3	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	4	4	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	4	5	0		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	4	6	28500000		action:p624-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	5	2	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	5	3	17683000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	5	4	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	5	5	24516000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	5	6	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	6	2	66537821		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	6	3	35811618		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	6	4	4625620		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	6	5	0		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	6	6	106975059		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t449	7	2	50914751		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p052-t449	7	3	24454075		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t3 unite:euro
+p052-t449	7	4	3800000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t5 unite:euro
+p052-t449	7	5	24516000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t6 unite:euro
+p052-t449	7	6	103684826		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	0	1	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	0	2	10117075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	0	3	10117075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	0	4	0		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	0	5	10571075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	0	6	10571075		action:p624-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	1	1	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	1	2	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	1	3	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	1	4	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	1	5	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	1	6	0		action:p624-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	2	1	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	2	2	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	2	3	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	2	4	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	2	5	0		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	2	6	50914751		action:p624-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	3	1	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	3	2	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	3	3	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	3	4	0		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	3	5	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	3	6	42199000		action:p624-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	4	1	50914751		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	4	2	52316075		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	4	3	103230826		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	4	4	50914751		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:t2 unite:euro
+p055-t254	4	5	52770075		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 titre:hors-t2 unite:euro
+p055-t254	4	6	103684826		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro

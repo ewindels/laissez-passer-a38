@@ -1,0 +1,610 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p014-t239	0	2	2946947565		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	0	5	2656729661		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	1	2	2427573916		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	1	5	2457738414		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	2	2	765511840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	2	5	763293840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	3	2	735724561		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	3	5	737540248		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	4	2	429217322		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	4	5	185117758		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	5	2	94198904		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	5	5	175398759		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	6	2	15917825		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	6	5	15917825		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	7	2	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	7	5	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	8	2	22751331		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	8	5	24788884		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	9	2	22926257		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	9	5	25357944		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	10	2	41473716		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	10	5	25183646		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	11	2	24356758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	11	5	25666688		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	12	2	1414754237		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	12	5	1384769237		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	13	2	1259606444		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	13	5	1209620445		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	14	2	257321294		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	14	5	257658471		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	15	2	269364905		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	15	5	262758243		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	16	2	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p014-t239	16	5	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p014-t239	17	2	96935000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	17	5	464470090		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	18	2	47684965		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	18	5	247829602		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	19	2	50500000		action:p343-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	19	5	418035090		action:p343-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	20	5	200145100		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	21	2	4635000		action:p343-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	21	5	4635000		action:p343-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	22	2	19818298		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	22	5	19817835		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	23	2	41800000		action:p343-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	23	5	41800000		action:p343-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	24	2	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p014-t239	24	5	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p014-t239	25	2	485760309		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	25	5	473471923		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	26	2	472449316		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	26	5	473331347		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	27	2	148991537		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	27	5	149891538		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	28	2	149512600		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	28	5	148334089		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	29	2	43120497		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	29	5	43120497		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	30	2	43872698		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	30	5	43908389		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	31	2	130589146		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	31	5	131189146		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	32	2	131608590		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	32	5	131810838		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	33	2	163059129		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	33	5	149270742		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	34	2	147455428		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p014-t239	34	5	149278031		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p014-t239	35	2	703733373		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	35	5	698576373		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	36	2	702781543		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	36	5	705919543		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	37	2	610629414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	37	5	602312414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	38	2	612310603		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	38	5	614255761		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	39	2	73883959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	39	5	73883959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	40	2	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	40	5	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	41	2	19220000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	41	5	22380000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	42	2	15635316		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p014-t239	42	5	16828158		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p014-t239	43	2	4233376247		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie unite:euro
+p014-t239	43	5	4293248047		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie unite:euro
+p014-t239	44	2	3650489740		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie unite:euro
+p014-t239	44	5	3884818906		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie unite:euro
+p032-t266	0	2	0		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	0	3	54100000		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	0	4	708211840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	0	5	3200000		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	0	6	0		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	0	7	765511840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	1	2	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	1	3	44320000		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	1	4	691404561		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	1	5	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	1	6	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	1	7	735724561		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	2	2	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	2	3	425417322		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	2	4	3800000		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	2	5	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	2	6	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	2	7	429217322		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	3	2	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	3	3	91458904		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	3	4	2740000		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	3	5	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	3	6	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	3	7	94198904		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	4	2	15828416		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	4	3	89409		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	4	4	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	4	5	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	4	6	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	4	7	15917825		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	5	2	16306678		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	5	3	89409		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	5	4	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	5	5	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	5	6	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	5	7	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	6	2	17025817		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	6	3	5501514		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	6	4	0		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	6	5	200000		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	6	6	24000		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	6	7	22751331		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	7	2	17024877		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	7	3	5682380		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	7	4	0		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	7	5	200000		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	7	6	19000		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	7	7	22926257		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	8	2	19573716		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	8	3	21350000		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	8	4	0		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	8	5	550000		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	8	6	0		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	8	7	41473716		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	9	2	20056758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	9	3	4300000		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	9	4	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	9	5	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	9	6	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	9	7	24356758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	10	2	119321500		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	10	3	36941176		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	10	4	1258491561		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	10	5	0		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	10	6	0		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	10	7	1414754237		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	11	2	117561452		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	11	3	30766554		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	11	4	1111278438		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	11	5	0		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	11	6	0		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	11	7	1259606444		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	12	2	241979163		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	12	3	9456762		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	12	4	5885369		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	12	5	0		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	12	6	0		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	12	7	257321294		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	13	2	243107037		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	13	3	19525033		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	13	4	6732835		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	13	5	0		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	13	6	0		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	13	7	269364905		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	14	2	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	14	3	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	14	4	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	14	5	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	14	6	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	14	7	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	15	2	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	15	3	100000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	15	4	4900000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	15	5	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	15	6	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	15	7	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	16	2	413728612		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	16	3	552856183		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	16	4	1976388770		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	16	5	3950000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	16	6	24000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	16	7	2946947565		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t266	17	2	414056802		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p032-t266	17	3	196242280		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t3 unite:euro
+p032-t266	17	4	1817055834		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t6 unite:euro
+p032-t266	17	5	200000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t5 unite:euro
+p032-t266	17	6	19000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t7 unite:euro
+p032-t266	17	7	2427573916		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p032-t600	0	2	0		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	0	3	54082000		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	0	4	706011840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	0	5	3200000		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	0	6	0		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	0	7	763293840		action:p134-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	1	2	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	1	3	46436858		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	1	4	691103390		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	1	5	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	1	6	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	1	7	737540248		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	2	2	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	2	3	181317758		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	2	4	3800000		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	2	5	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	2	6	0		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	2	7	185117758		action:p134-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	3	2	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	3	3	172658759		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	3	4	2740000		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	3	5	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	3	6	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	3	7	175398759		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	4	2	15828416		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	4	3	89409		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	4	4	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	4	5	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	4	6	0		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	4	7	15917825		action:p134-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	5	2	16306678		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	5	3	89409		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	5	4	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	5	5	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	5	6	0		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	5	7	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	6	2	17025817		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	6	3	7539067		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	6	4	0		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	6	5	200000		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	6	6	24000		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	6	7	24788884		action:p134-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	7	2	17024877		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	7	3	8114067		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	7	4	0		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	7	5	200000		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	7	6	19000		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	7	7	25357944		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	8	2	19573716		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	8	3	5059930		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	8	4	0		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	8	5	550000		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	8	6	0		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	8	7	25183646		action:p134-15 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	9	2	20056758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	9	3	5609930		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	9	4	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	9	5	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	9	6	0		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	9	7	25666688		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	10	2	119321500		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	10	3	36941176		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	10	4	1228506561		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	10	5	0		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	10	6	0		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	10	7	1384769237		action:p134-23 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	11	2	117561452		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	11	3	30780655		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	11	4	1061278338		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	11	5	0		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	11	6	0		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	11	7	1209620445		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	12	2	241979163		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	12	3	9793939		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	12	4	5885369		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	12	5	0		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	12	6	0		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	12	7	257658471		action:p134-24 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	13	2	243107037		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	13	3	12918371		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	13	4	6732835		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	13	5	0		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	13	6	0		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	13	7	262758243		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	14	2	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	14	3	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	14	4	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	14	5	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	14	6	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	14	7	0		action:p134-25 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	15	2	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	15	3	100000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	15	4	4900000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	15	5	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	15	6	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	15	7	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	16	2	413728612		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	16	3	294823279		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	16	4	1944203770		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	16	5	3950000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	16	6	24000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	16	7	2656729661		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p134 unite:euro
+p032-t600	17	2	414056802		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p032-t600	17	3	276708049		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t3 unite:euro
+p032-t600	17	4	1766754563		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t6 unite:euro
+p032-t600	17	5	200000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t5 unite:euro
+p032-t600	17	6	19000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t7 unite:euro
+p032-t600	17	7	2457738414		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	0	1	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	0	2	735724561		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	0	3	735724561		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	0	4	0		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	0	5	737540248		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	0	6	737540248		action:p134-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	1	1	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	1	2	94198904		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	1	3	94198904		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	1	4	0		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	1	5	175398759		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	1	6	175398759		action:p134-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	2	1	16306678		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	2	2	89409		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	2	3	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	2	4	16306678		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	2	5	89409		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	2	6	16396087		action:p134-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	3	1	17024877		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	3	2	5901380		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	3	3	22926257		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	3	4	17024877		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	3	5	8333067		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	3	6	25357944		action:p134-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	4	1	20056758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	4	2	4300000		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	4	3	24356758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	4	4	20056758		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	4	5	5609930		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	4	6	25666688		action:p134-15 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	5	1	117561452		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	5	2	1142044992		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	5	3	1259606444		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	5	4	117561452		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	5	5	1092058993		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	5	6	1209620445		action:p134-23 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	6	1	243107037		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	6	2	26257868		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	6	3	269364905		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	6	4	243107037		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	6	5	19651206		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	6	6	262758243		action:p134-24 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	7	1	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	7	2	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	7	3	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	7	4	0		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	7	5	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	7	6	5000000		action:p134-25 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p054-t254	8	1	414056802		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	8	2	2013517114		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	8	3	2427573916		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p134 unite:euro
+p054-t254	8	4	414056802		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:t2 unite:euro
+p054-t254	8	5	2043681612		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 titre:hors-t2 unite:euro
+p054-t254	8	6	2457738414		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p134 unite:euro
+p095-t266	0	2	50500000		action:p343-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	1	2	0		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	2	2	4635000		action:p343-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	3	2	19818298		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	4	2	41800000		action:p343-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	5	2	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	6	2	96935000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t266	7	2	47684965		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	0	2	418035090		action:p343-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	1	2	200145100		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	2	2	4635000		action:p343-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	3	2	19817835		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	4	2	41800000		action:p343-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	5	2	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	6	2	464470090		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p095-t441	7	2	247829602		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p098-t254	0	1	0		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	0	2	0		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	0	3	0		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p098-t254	0	4	0		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	0	5	200145100		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	0	6	200145100		action:p343-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p098-t254	1	1	0		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	1	2	19818298		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	1	3	19818298		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p098-t254	1	4	0		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	1	5	19817835		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	1	6	19817835		action:p343-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p098-t254	2	1	0		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	2	2	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	2	3	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p098-t254	2	4	0		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	2	5	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	2	6	27866667		action:p343-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p098-t254	3	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	3	2	47684965		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	3	3	47684965		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p343 unite:euro
+p098-t254	3	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:t2 unite:euro
+p098-t254	3	5	247829602		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 titre:hors-t2 unite:euro
+p098-t254	3	6	247829602		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p343 unite:euro
+p112-t266	0	2	118669620		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	0	3	8358233		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	0	4	21963684		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	0	5	148991537		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	1	2	120401643		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	1	3	9110957		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	1	4	20000000		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	1	5	149512600		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	2	2	42486472		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	2	3	634025		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	2	4	0		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	2	5	43120497		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	3	2	43106576		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	3	3	766122		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	3	4	0		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	3	5	43872698		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	4	2	125436444		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	4	3	5152702		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	4	4	0		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	4	5	130589146		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	5	2	127267231		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	5	3	4341359		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	5	4	0		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	5	5	131608590		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	6	2	109334045		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	6	3	53725084		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	6	4	0		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	6	5	163059129		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	7	2	110925480		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	7	3	36529948		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	7	4	0		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	7	5	147455428		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	8	2	395926581		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	8	3	67870044		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	8	4	21963684		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	8	5	485760309		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t266	9	2	401700930		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p112-t266	9	3	50748386		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t3 unite:euro
+p112-t266	9	4	20000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t6 unite:euro
+p112-t266	9	5	472449316		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p112-t463	0	2	118669620		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	0	3	9358234		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	0	4	21863684		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	0	5	149891538		action:p220-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	1	2	120401643		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	1	3	7832446		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	1	4	20100000		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	1	5	148334089		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	2	2	42486472		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	2	3	634025		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	2	4	0		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	2	5	43120497		action:p220-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	3	2	43106576		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	3	3	801813		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	3	4	0		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	3	5	43908389		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	4	2	125436444		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	4	3	5752702		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	4	4	0		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	4	5	131189146		action:p220-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	5	2	127267231		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	5	3	4543607		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	5	4	0		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	5	5	131810838		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	6	2	109334045		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	6	3	39936697		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	6	4	0		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	6	5	149270742		action:p220-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	7	2	110925480		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	7	3	38352551		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	7	4	0		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	7	5	149278031		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	8	2	395926581		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	8	3	55681658		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	8	4	21863684		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	8	5	473471923		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p220 unite:euro
+p112-t463	9	2	401700930		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p112-t463	9	3	51530417		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t3 unite:euro
+p112-t463	9	4	20100000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t6 unite:euro
+p112-t463	9	5	473331347		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p114-t254	0	1	120401643		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	0	2	29110957		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	0	3	149512600		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p114-t254	0	4	120401643		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	0	5	27932446		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	0	6	148334089		action:p220-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p114-t254	1	1	43106576		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	1	2	766122		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	1	3	43872698		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p114-t254	1	4	43106576		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	1	5	801813		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	1	6	43908389		action:p220-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p114-t254	2	1	127267231		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	2	2	4341359		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	2	3	131608590		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p114-t254	2	4	127267231		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	2	5	4543607		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	2	6	131810838		action:p220-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p114-t254	3	1	110925480		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	3	2	36529948		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	3	3	147455428		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p114-t254	3	4	110925480		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	3	5	38352551		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	3	6	149278031		action:p220-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p114-t254	4	1	401700930		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	4	2	70748386		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	4	3	472449316		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p220 unite:euro
+p114-t254	4	4	401700930		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:t2 unite:euro
+p114-t254	4	5	71630417		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 titre:hors-t2 unite:euro
+p114-t254	4	6	473331347		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p220 unite:euro
+p137-t266	0	2	81609414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	0	3	512800000		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	0	4	16220000		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	0	5	610629414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	1	2	80026919		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	1	3	262133684		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	1	4	270150000		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	1	5	612310603		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	2	2	68663959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	2	3	5220000		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	2	4	0		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	2	5	73883959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	3	2	69235624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	3	3	5600000		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	3	4	0		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	3	5	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	4	2	0		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	4	3	0		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	4	4	19220000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	4	5	19220000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	5	2	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	5	3	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	5	4	15635316		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	5	5	15635316		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	6	2	150273373		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	6	3	518020000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	6	4	35440000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	6	5	703733373		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t266	7	2	149262543		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p137-t266	7	3	267733684		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t3 unite:euro
+p137-t266	7	4	285785316		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t6 unite:euro
+p137-t266	7	5	702781543		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p137-t449	0	2	81609414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	0	3	513903000		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	0	4	6800000		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	0	5	602312414		action:p305-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	1	2	80026919		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	1	3	263518842		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	1	4	270710000		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	1	5	614255761		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	2	2	68663959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	2	3	5220000		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	2	4	0		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	2	5	73883959		action:p305-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	3	2	69235624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	3	3	5600000		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	3	4	0		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	3	5	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	4	2	0		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	4	3	0		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	4	4	22380000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	4	5	22380000		action:p305-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	5	2	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	5	3	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	5	4	16828158		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	5	5	16828158		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	6	2	150273373		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	6	3	519123000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	6	4	29180000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	6	5	698576373		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:economie programme:p305 unite:euro
+p137-t449	7	2	149262543		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p137-t449	7	3	269118842		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t3 unite:euro
+p137-t449	7	4	287538158		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t6 unite:euro
+p137-t449	7	5	705919543		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p141-t254	0	1	80026919		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	0	2	532283684		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	0	3	612310603		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p141-t254	0	4	80026919		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	0	5	534228842		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	0	6	614255761		action:p305-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p141-t254	1	1	69235624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	1	2	5600000		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	1	3	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p141-t254	1	4	69235624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	1	5	5600000		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	1	6	74835624		action:p305-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p141-t254	2	1	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	2	2	15635316		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	2	3	15635316		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p141-t254	2	4	0		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	2	5	16828158		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	2	6	16828158		action:p305-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p141-t254	3	1	149262543		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	3	2	553519000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	3	3	702781543		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p305 unite:euro
+p141-t254	3	4	149262543		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:t2 unite:euro
+p141-t254	3	5	556657000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 titre:hors-t2 unite:euro
+p141-t254	3	6	705919543		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p305 unite:euro
+p163-t254	0	1	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 titre:t2 unite:euro
+p163-t254	0	2	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 titre:hors-t2 unite:euro
+p163-t254	0	3	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 unite:euro
+p163-t254	0	4	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 titre:t2 unite:euro
+p163-t254	0	5	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 titre:hors-t2 unite:euro
+p163-t254	0	6	0		action:p367-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 unite:euro
+p163-t254	1	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 titre:t2 unite:euro
+p163-t254	1	2	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 titre:hors-t2 unite:euro
+p163-t254	1	3	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:economie programme:p367 unite:euro
+p163-t254	1	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 titre:t2 unite:euro
+p163-t254	1	5	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 titre:hors-t2 unite:euro
+p163-t254	1	6	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:economie programme:p367 unite:euro
