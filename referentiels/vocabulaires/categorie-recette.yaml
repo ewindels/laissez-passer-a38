@@ -16,3 +16,41 @@ valeurs:
     # reste du tableau : son périmètre dépend des impôts que l'édition détaille
     motifs:
     - ^autres recettes fiscales\b
+  autres-impots-directs-par-voie-de-roles:
+    nom: Autres impôts directs perçus par voie d'émission de rôles
+    motifs:
+    - ^autres impots directs percus par voie d emission de roles\b
+  autres-impots-directs-et-taxes-assimilees:
+    nom: Autres impôts directs et taxes assimilées
+    motifs:
+    - ^autres impots directs et taxes assimilees\b
+  enregistrement-timbre-et-taxes-indirectes:
+    nom: Enregistrement, timbre, autres contributions et taxes indirectes
+    motifs:
+    - ^enregistrement timbre autres contributions et taxes indirectes\b
+  prelevements-sur-recettes:
+    nom: Prélèvements sur les recettes de l'État
+    motifs:
+    - ^prelevements? sur les recettes de l etat\b(?! au profit)
+  prelevements-sur-recettes-collectivites:
+    nom: Prélèvements sur les recettes de l'État au profit des collectivités territoriales
+    motifs:
+    - ^prelevements? sur les recettes de l etat au profit des collectivites\b
+  prelevement-sur-recettes-union-europeenne:
+    nom: Prélèvement sur les recettes de l'État au profit de l'Union européenne
+    motifs:
+    - ^prelevements? sur les recettes de l etat au profit de l union europeenne\b
+  fonds-de-concours:
+    nom: Fonds de concours et attributions de produits
+    motifs:
+    - ^fonds de concours\b
+  remboursements-d-impots-locaux:
+    nom: Remboursements et dégrèvements d'impôts locaux
+    # programme 201
+    motifs:
+    - ^remboursements et degrevements d impots locaux\b
+  autres-remboursements-d-impots-d-etat:
+    nom: Autres remboursements et dégrèvements d'impôts d'État
+    # reste du programme 200 : son périmètre dépend des impôts que l'édition détaille
+    motifs:
+    - ^autres remboursements et degrevements (d )?impots d etat\b

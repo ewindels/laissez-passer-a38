@@ -1,0 +1,101 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t249	*	*			budget:budget-general mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
+p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
+p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p013-t249	*	5			etape:plf exercice:2022 grandeur:cp
+p013-t249	0	*			programme:p795
+p013-t249	1	*			action:p795-01 programme:p795
+p013-t249	2	*			action:p795-02 programme:p795
+p013-t249	3	*			programme:p796
+p013-t249	4	*			action:p796-01 programme:p796
+p013-t249	0	1	0		
+p013-t249	0	2	0		
+p013-t249	0	4	117950000		
+p013-t249	0	5	98900000		
+p013-t249	1	1	0		
+p013-t249	1	2	0		
+p013-t249	1	4	0		
+p013-t249	1	5	0		
+p013-t249	2	1	0		
+p013-t249	2	2	0		
+p013-t249	2	4	117950000		
+p013-t249	2	5	98900000		
+p013-t249	3	1	0		
+p013-t249	3	2	0		
+p013-t249	3	4	0		
+p013-t249	3	5	0		
+p013-t249	4	1	0		
+p013-t249	4	2	0		
+p013-t249	4	4	0		
+p013-t249	4	5	0		
+p013-t249	5	1	0		
+p013-t249	5	2	0		
+p013-t249	5	4	117950000		
+p013-t249	5	5	98900000		
+p014-t249	*	*			budget:budget-general mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
+p014-t249	3	1	0		etape:lfi exercice:2021 grandeur:ae
+p014-t249	3	2	0		etape:plf exercice:2022 grandeur:ae
+p014-t249	3	4	117950000		etape:lfi exercice:2021 grandeur:cp
+p014-t249	3	5	98900000		etape:plf exercice:2022 grandeur:cp
+p017-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p017-t262	0	1	0		action:p795-01
+p017-t262	1	1	0		action:p795-02
+p017-t262	2	1	0		
+p017-t421	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p017-t421	0	1	0		action:p795-01
+p017-t421	1	1	98900000		action:p795-02
+p017-t421	2	1	98900000		
+p018-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t263	0	1	0		action:p795-02
+p018-t263	1	1	0		
+p018-t392	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t392	0	1	117950000		action:p795-02
+p018-t392	1	1	117950000		
+p020-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 unite:euro
+p020-t286	*	1			grandeur:ae titre:t2
+p020-t286	*	2			grandeur:ae titre:hors-t2
+p020-t286	*	3			grandeur:ae
+p020-t286	*	4			grandeur:cp titre:t2
+p020-t286	*	5			grandeur:cp titre:hors-t2
+p020-t286	*	6			grandeur:cp
+p020-t286	0	*			action:p795-01
+p020-t286	1	*			action:p795-02
+p020-t286	0	1	0		
+p020-t286	0	2	0		
+p020-t286	0	3	0		
+p020-t286	0	4	0		
+p020-t286	0	5	0		
+p020-t286	0	6	0		
+p020-t286	1	1	0		
+p020-t286	1	2	0		
+p020-t286	1	3	0		
+p020-t286	1	4	0		
+p020-t286	1	5	98900000		
+p020-t286	1	6	98900000		
+p020-t286	2	1	0		
+p020-t286	2	2	0		
+p020-t286	2	3	0		
+p020-t286	2	4	0		
+p020-t286	2	5	98900000		
+p020-t286	2	6	98900000		
+p029-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 unite:euro
+p029-t286	*	1			grandeur:ae titre:t2
+p029-t286	*	2			grandeur:ae titre:hors-t2
+p029-t286	*	3			grandeur:ae
+p029-t286	*	4			grandeur:cp titre:t2
+p029-t286	*	5			grandeur:cp titre:hors-t2
+p029-t286	*	6			grandeur:cp
+p029-t286	0	*			action:p796-01
+p029-t286	0	1	0		
+p029-t286	0	2	0		
+p029-t286	0	3	0		
+p029-t286	0	4	0		
+p029-t286	0	5	0		
+p029-t286	0	6	0		
+p029-t286	1	1	0		
+p029-t286	1	2	0		
+p029-t286	1	3	0		
+p029-t286	1	4	0		
+p029-t286	1	5	0		
+p029-t286	1	6	0		

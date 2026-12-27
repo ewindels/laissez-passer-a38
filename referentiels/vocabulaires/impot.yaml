@@ -16,7 +16,7 @@ valeurs:
   taxe-sur-la-valeur-ajoutee:
     nom: Taxe sur la valeur ajoutée
     motifs:
-    - ^taxe sur la valeur ajoutee\b
+    - ^taxe (brute |nette )?sur la valeur ajoutee\b
     - ^tva\b
   accise-sur-les-energies:
     nom: Accise sur les énergies
@@ -45,3 +45,42 @@ valeurs:
     - ^accise (brute |nette )?sur le gaz\b
     - ^fraction percue sur les gaz naturels\b
     - ^gaz\b
+    - ^taxe interieure de consommation sur le gaz naturel\b
+    - ^ticgn\b
+  accise-sur-les-charbons:
+    nom: Accise sur les charbons
+    motifs:
+    - ^accise (brute |nette )?sur les charbons\b
+    - ^taxe interieure (de|sur la) consommation (sur le |de )charbon\b
+    - ^ticc\b
+  contribution-sociale-sur-les-benefices:
+    nom: Contribution sociale sur les bénéfices des sociétés
+    motifs:
+    - ^contribution sociale (nette )?sur les benefices\b
+    - ^csb\b
+  contribution-de-la-caisse-des-depots-et-consignations:
+    nom: Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés
+    motifs:
+    - ^contribution de la caisse des depots et consignations\b
+  contribution-additionnelle-sur-les-dividendes:
+    nom: Contribution additionnelle à l'impôt sur les sociétés sur les montants distribués
+    motifs:
+    - ^contribution additionnelle a l (impot sur les societes|is) sur les montants (de dividendes )?distribues\b
+  contribution-sur-les-revenus-locatifs:
+    nom: Contribution sur les revenus locatifs
+    motifs:
+    - ^contribution sur les revenus locatifs\b
+  taxe-sur-les-transactions-financieres:
+    nom: Taxe sur les transactions financières
+    motifs:
+    - ^taxe sur les transactions financieres\b
+    - ^ttf\b
+  taxe-de-risque-systemique:
+    nom: Taxe de risque systémique sur les banques
+    motifs:
+    - ^taxe (de|sur les) risques? systemiques?\b
+  taxe-sur-les-operateurs-de-communications-electroniques:
+    nom: Taxe sur les services fournis par les opérateurs de communications électroniques
+    motifs:
+    - ^taxe due par les operateurs de communications electroniques\b
+    - ^toce\b

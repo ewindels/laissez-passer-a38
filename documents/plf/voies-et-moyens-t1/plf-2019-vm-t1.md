@@ -2075,14 +2075,18 @@ L’année 2017 a été marquée par d’importantes opérations exceptionnelles
 <!-- tableau id=p056-t537 pages=56 -->
 La prévision s’établit à 2,35 Md€ en 2019. À noter qu’aucun encaissement n’est prévu en 2019 au titre du Service de traitement des déclarations rectificatives qui a fermé le 31 décembre 2017.
 
-| en M€ | Exécution 2017 | Prévision 2018 | Prévision 2019 |  |
-| --- | --- | --- | --- | --- |
-| Donations (hors STDR) | 2 367 | 2 296 | 2 350 |  |
-| Retard de comptabilisation | -200 | 200 | 0 |  |
-| STDR | 106 | 77 | 0 |  |
-| 1705 – Donations | 2 273 | 2 573 | 2 350 |  |
-| (en milliers d'euros) |  |  |  |  |
-| Effet de l'évolution spontanée |  |  |  | -222 871 |
+| en M€ | Exécution 2017 | Prévision 2018 | Prévision 2019 |
+| --- | --- | --- | --- |
+| Donations (hors STDR) | 2 367 | 2 296 | 2 350 |
+| Retard de comptabilisation | -200 | 200 | 0 |
+| STDR | 106 | 77 | 0 |
+| 1705 – Donations | 2 273 | 2 573 | 2 350 |
+<!-- /tableau -->
+
+<!-- tableau id=p056-t655 pages=56 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | -222 871 |
 <!-- /tableau -->
 
 ### Mutations à titre gratuit par décès (ligne 1706)
@@ -2724,20 +2728,25 @@ La prévision s’établit à 1 122 M€ en 2019 en tenant compte des deux effet
 
 - la rebudgétisation de la TTF affectée à l’Agence française de développement (AFD) prévue par l’article 29 du présent projet de loi de finances pour un montant de 270 M€, dans le cadre de la rationalisation de l’architecture budgétaire de l’aide publique au développement.
 
-<!-- tableau id=p066-t675 pages=66-67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t675 pages=66 -->
 | en M€ | Exécution 2017 | Prévision 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
 | État (ligne 1797) | 661 | 802 | 1 122 |
 | Agence française pour le développement (AFD) | 270 | 270 | 0 |
 | Fonds de solidarité pour le développement (FSD) | 528 | 528 | 528 |
 | Taxe sur les transactions financières | 1 459 | 1 600 | 1 650 |
-| Effet de l'évolution spontanée |  |  | 50 000 |
-|  |  | Mesures nouvelles, de périmètre ou de transfert | 270 000 |
-|  | Rebudgétisation de la fraction de la taxe sur les transactions financières (TTF) affectée à l'Agence française de développement (AFD). |  | 270 000 |
 <!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2019 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 67 -->
+
+<!-- tableau id=p067-t116 pages=67 unite="(en milliers d'euros)" -->
+|  |  |
+| --- | --- |
+| Effet de l'évolution spontanée | 50 000 |
+| Mesures nouvelles, de périmètre ou de transfert | 270 000 |
+| › Rebudgétisation de la fraction de la taxe sur les transactions financières (TTF) affectée à l'Agence française de développement (AFD). | 270 000 |
+<!-- /tableau -->
 
 ### Impositions forfaitaires sur les entreprises de réseaux (affectation temporaire à l'Etat en 2010) (ligne 1798)
 

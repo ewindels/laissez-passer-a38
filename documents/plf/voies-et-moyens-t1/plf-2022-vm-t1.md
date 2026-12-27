@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 8
+    tableau: p008-t464
+    imprime: "Taxe intérieure de consommation sur les produis énergétiques nette"
+    correct: "Taxe intérieure de consommation sur les produits énergétiques nette"
+    motif: coquille
 ---
 
 <!-- p. 1 -->
@@ -276,7 +281,9 @@ En 2022, ces mesures concernent notamment :
 | 3bis Contribution sociale nette sur les bénéfices des sociétés |  | 1 360 |  |  |  |  |  |  |
 | + | 1 369 |  | 1 184 | 201 |  |  |  | 1 385 |
 | + |  | 1 356 |  |  |  |  |  |  |
-| 3ter Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  | 60 142 | 371 | -71 |  |  |  | 300 |
+| 3ter Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  | 60 |  |  |  |  |  |  |
+| + |  |  | 371 | -71 |  |  |  | 300 |
+| + |  | 142 |  |  |  |  |  |  |
 | 4 Autres impôts directs et taxes assimilées |  | 24 887 |  |  |  |  |  |  |
 | + | 18 475 |  | 27 535 | -698 | -2 952 |  | 50 | 23 934 |
 | + |  | 24 527 |  |  |  |  |  |  |

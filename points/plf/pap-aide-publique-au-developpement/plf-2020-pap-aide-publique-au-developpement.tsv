@@ -1,0 +1,361 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p010-t249	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
+p010-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p010-t249	*	2			etape:plf exercice:2020 grandeur:ae
+p010-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p010-t249	*	5			etape:plf exercice:2020 grandeur:cp
+p010-t249	0	*			programme:p110
+p010-t249	1	*			action:p110-01 programme:p110
+p010-t249	2	*			action:p110-02 programme:p110
+p010-t249	3	*			action:p110-03 programme:p110
+p010-t249	4	*			programme:p209
+p010-t249	5	*			action:p209-02 programme:p209
+p010-t249	6	*			action:p209-05 programme:p209
+p010-t249	7	*			action:p209-07 programme:p209
+p010-t249	8	*			action:p209-08 programme:p209
+p010-t249	9	*			action:p209-09 programme:p209
+p010-t249	0	1	1305765394		
+p010-t249	0	2	4472278784		
+p010-t249	0	4	1074752833		
+p010-t249	0	5	1144787716		
+p010-t249	1	1	71515000		
+p010-t249	1	2	2836330000		
+p010-t249	1	4	648391535		
+p010-t249	1	5	711733804		
+p010-t249	2	1	1234250394		
+p010-t249	2	2	1310355000		
+p010-t249	2	4	334314945		
+p010-t249	2	5	339671357		
+p010-t249	3	1	0		
+p010-t249	3	2	325593784		
+p010-t249	3	4	92046353		
+p010-t249	3	5	93382555		
+p010-t249	4	1	3194353520		
+p010-t249	4	2	2843343261		
+p010-t249	4	4	2003743769		
+p010-t249	4	5	2139985103		
+p010-t249	5	1	1989773453		
+p010-t249	5	2	1470232917		
+p010-t249	5	4	793450441		
+p010-t249	5	5	844482917		
+p010-t249	6	1	188395739		
+p010-t249	6	2	369253061		
+p010-t249	6	4	194109000		
+p010-t249	6	5	291644903		
+p010-t249	7	1	863033740		
+p010-t249	7	2	842408360		
+p010-t249	7	4	863033740		
+p010-t249	7	5	842408360		
+p010-t249	8	1	153150588		
+p010-t249	8	2	161448923		
+p010-t249	8	4	153150588		
+p010-t249	8	5	161448923		
+p010-t249	9	1	0		
+p010-t249	9	2	0		
+p010-t249	9	4	0		
+p010-t249	9	5	0		
+p010-t249	10	1	4500118914		
+p010-t249	10	2	7315622045		
+p010-t249	10	4	3078496602		
+p010-t249	10	5	3284772819		
+p011-t249	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
+p011-t249	9	1	4500118914		etape:lfi exercice:2019 grandeur:ae
+p011-t249	9	2	7315622045		etape:plf exercice:2020 grandeur:ae
+p011-t249	9	4	3078496602		etape:lfi exercice:2019 grandeur:cp
+p011-t249	9	5	3284772819		etape:plf exercice:2020 grandeur:cp
+p024-t273	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t273	*	1			titre:t3
+p024-t273	*	2			titre:t6
+p024-t273	*	3			titre:t7
+p024-t273	0	*			action:p110-01
+p024-t273	1	*			action:p110-02
+p024-t273	2	*			action:p110-03
+p024-t273	0	1	0		
+p024-t273	0	2	885330000		
+p024-t273	0	3	1951000000		
+p024-t273	0	4	2836330000		
+p024-t273	1	1	11320000		
+p024-t273	1	2	1299035000		
+p024-t273	1	3	0		
+p024-t273	1	4	1310355000		
+p024-t273	2	1	0		
+p024-t273	2	2	0		
+p024-t273	2	3	325593784		
+p024-t273	2	4	325593784		
+p024-t273	3	1	11320000		
+p024-t273	3	2	2184365000		
+p024-t273	3	3	2276593784		
+p024-t273	3	4	4472278784		
+p024-t440	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t440	*	1			titre:t3
+p024-t440	*	2			titre:t6
+p024-t440	*	3			titre:t7
+p024-t440	0	*			action:p110-01
+p024-t440	1	*			action:p110-02
+p024-t440	2	*			action:p110-03
+p024-t440	0	1	0		
+p024-t440	0	2	173728372		
+p024-t440	0	3	538005432		
+p024-t440	0	4	711733804		
+p024-t440	1	1	11320000		
+p024-t440	1	2	328351357		
+p024-t440	1	3	0		
+p024-t440	1	4	339671357		
+p024-t440	2	1	0		
+p024-t440	2	2	6580566		
+p024-t440	2	3	86801989		
+p024-t440	2	4	93382555		
+p024-t440	3	1	11320000		
+p024-t440	3	2	508660295		
+p024-t440	3	3	624807421		
+p024-t440	3	4	1144787716		
+p025-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t263	*	1			titre:t3
+p025-t263	*	2			titre:t6
+p025-t263	*	3			titre:t7
+p025-t263	0	*			action:p110-01
+p025-t263	1	*			action:p110-02
+p025-t263	2	*			action:p110-03
+p025-t263	0	1	0		
+p025-t263	0	2	71515000		
+p025-t263	0	3	0		
+p025-t263	0	4	71515000		
+p025-t263	1	1	8180000		
+p025-t263	1	2	1226070394		
+p025-t263	1	3	0		
+p025-t263	1	4	1234250394		
+p025-t263	2	1	0		
+p025-t263	2	2	0		
+p025-t263	2	3	0		
+p025-t263	2	4	0		
+p025-t263	3	1	8180000		
+p025-t263	3	2	1297585394		
+p025-t263	3	3	0		
+p025-t263	3	4	1305765394		
+p025-t431	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t431	*	1			titre:t3
+p025-t431	*	2			titre:t6
+p025-t431	*	3			titre:t7
+p025-t431	0	*			action:p110-01
+p025-t431	1	*			action:p110-02
+p025-t431	2	*			action:p110-03
+p025-t431	0	1	0		
+p025-t431	0	2	154860093		
+p025-t431	0	3	493531442		
+p025-t431	0	4	648391535		
+p025-t431	1	1	8180000		
+p025-t431	1	2	326134945		
+p025-t431	1	3	0		
+p025-t431	1	4	334314945		
+p025-t431	2	1	0		
+p025-t431	2	2	18896017		
+p025-t431	2	3	73150336		
+p025-t431	2	4	92046353		
+p025-t431	3	1	8180000		
+p025-t431	3	2	499891055		
+p025-t431	3	3	566681778		
+p025-t431	3	4	1074752833		
+p028-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:aide-publique-au-developpement programme:p110 unite:euro
+p028-t232	*	1			grandeur:ae titre:t2
+p028-t232	*	2			grandeur:ae titre:hors-t2
+p028-t232	*	3			grandeur:ae
+p028-t232	*	4			grandeur:cp titre:t2
+p028-t232	*	5			grandeur:cp titre:hors-t2
+p028-t232	*	6			grandeur:cp
+p028-t232	0	*			action:p110-01
+p028-t232	1	*			action:p110-02
+p028-t232	2	*			action:p110-03
+p028-t232	0	1	0		
+p028-t232	0	2	2836330000		
+p028-t232	0	3	2836330000		
+p028-t232	0	4	0		
+p028-t232	0	5	711733804		
+p028-t232	0	6	711733804		
+p028-t232	1	1	0		
+p028-t232	1	2	1310355000		
+p028-t232	1	3	1310355000		
+p028-t232	1	4	0		
+p028-t232	1	5	339671357		
+p028-t232	1	6	339671357		
+p028-t232	2	1	0		
+p028-t232	2	2	325593784		
+p028-t232	2	3	325593784		
+p028-t232	2	4	0		
+p028-t232	2	5	93382555		
+p028-t232	2	6	93382555		
+p028-t232	3	1	0		
+p028-t232	3	2	4472278784		
+p028-t232	3	3	4472278784		
+p028-t232	3	4	0		
+p028-t232	3	5	1144787716		
+p028-t232	3	6	1144787716		
+p072-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p072-t262	*	1			titre:t2
+p072-t262	*	2			titre:t3
+p072-t262	*	3			titre:t6
+p072-t262	0	*			action:p209-02
+p072-t262	1	*			action:p209-05
+p072-t262	2	*			action:p209-07
+p072-t262	3	*			action:p209-08
+p072-t262	4	*			action:p209-09
+p072-t262	0	1	0		
+p072-t262	0	2	317133		
+p072-t262	0	3	1469915784		
+p072-t262	0	4	1470232917		
+p072-t262	1	1	0		
+p072-t262	1	2	84680610		
+p072-t262	1	3	284572451		
+p072-t262	1	4	369253061		
+p072-t262	2	1	0		
+p072-t262	2	2	0		
+p072-t262	2	3	842408360		
+p072-t262	2	4	842408360		
+p072-t262	3	1	161448923		
+p072-t262	3	2	0		
+p072-t262	3	3	0		
+p072-t262	3	4	161448923		
+p072-t262	4	1	0		
+p072-t262	4	2	0		
+p072-t262	4	3	0		
+p072-t262	4	4	0		
+p072-t262	5	1	161448923		
+p072-t262	5	2	84997743		
+p072-t262	5	3	2596896595		
+p072-t262	5	4	2843343261		
+p072-t446	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p072-t446	*	1			titre:t2
+p072-t446	*	2			titre:t3
+p072-t446	*	3			titre:t6
+p072-t446	0	*			action:p209-02
+p072-t446	1	*			action:p209-05
+p072-t446	2	*			action:p209-07
+p072-t446	3	*			action:p209-08
+p072-t446	4	*			action:p209-09
+p072-t446	0	1	0		
+p072-t446	0	2	317133		
+p072-t446	0	3	844165784		
+p072-t446	0	4	844482917		
+p072-t446	1	1	0		
+p072-t446	1	2	7072452		
+p072-t446	1	3	284572451		
+p072-t446	1	4	291644903		
+p072-t446	2	1	0		
+p072-t446	2	2	0		
+p072-t446	2	3	842408360		
+p072-t446	2	4	842408360		
+p072-t446	3	1	161448923		
+p072-t446	3	2	0		
+p072-t446	3	3	0		
+p072-t446	3	4	161448923		
+p072-t446	4	1	0		
+p072-t446	4	2	0		
+p072-t446	4	3	0		
+p072-t446	4	4	0		
+p072-t446	5	1	161448923		
+p072-t446	5	2	7389585		
+p072-t446	5	3	1971146595		
+p072-t446	5	4	2139985103		
+p073-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t263	*	1			titre:t2
+p073-t263	*	2			titre:t3
+p073-t263	*	3			titre:t6
+p073-t263	0	*			action:p209-02
+p073-t263	1	*			action:p209-05
+p073-t263	2	*			action:p209-07
+p073-t263	3	*			action:p209-08
+p073-t263	0	1	0		
+p073-t263	0	2	317133		
+p073-t263	0	3	1989456320		
+p073-t263	0	4	1989773453		
+p073-t263	1	1	0		
+p073-t263	1	2	536739		
+p073-t263	1	3	187859000		
+p073-t263	1	4	188395739		
+p073-t263	2	1	0		
+p073-t263	2	2	0		
+p073-t263	2	3	863033740		
+p073-t263	2	4	863033740		
+p073-t263	3	1	153150588		
+p073-t263	3	2	0		
+p073-t263	3	3	0		
+p073-t263	3	4	153150588		
+p073-t263	4	1	153150588		
+p073-t263	4	2	853872		
+p073-t263	4	3	3040349060		
+p073-t263	4	4	3194353520		
+p073-t433	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t433	*	1			titre:t2
+p073-t433	*	2			titre:t3
+p073-t433	*	3			titre:t6
+p073-t433	0	*			action:p209-02
+p073-t433	1	*			action:p209-05
+p073-t433	2	*			action:p209-07
+p073-t433	3	*			action:p209-08
+p073-t433	0	1	0		
+p073-t433	0	2	317133		
+p073-t433	0	3	793133308		
+p073-t433	0	4	793450441		
+p073-t433	1	1	0		
+p073-t433	1	2	6250000		
+p073-t433	1	3	187859000		
+p073-t433	1	4	194109000		
+p073-t433	2	1	0		
+p073-t433	2	2	0		
+p073-t433	2	3	863033740		
+p073-t433	2	4	863033740		
+p073-t433	3	1	153150588		
+p073-t433	3	2	0		
+p073-t433	3	3	0		
+p073-t433	3	4	153150588		
+p073-t433	4	1	153150588		
+p073-t433	4	2	6567133		
+p073-t433	4	3	1844026048		
+p073-t433	4	4	2003743769		
+p075-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:aide-publique-au-developpement programme:p209 unite:euro
+p075-t232	*	1			grandeur:ae titre:t2
+p075-t232	*	2			grandeur:ae titre:hors-t2
+p075-t232	*	3			grandeur:ae
+p075-t232	*	4			grandeur:cp titre:t2
+p075-t232	*	5			grandeur:cp titre:hors-t2
+p075-t232	*	6			grandeur:cp
+p075-t232	0	*			action:p209-02
+p075-t232	1	*			action:p209-05
+p075-t232	2	*			action:p209-07
+p075-t232	3	*			action:p209-08
+p075-t232	4	*			action:p209-09
+p075-t232	0	1	0		
+p075-t232	0	2	1470232917		
+p075-t232	0	3	1470232917		
+p075-t232	0	4	0		
+p075-t232	0	5	844482917		
+p075-t232	0	6	844482917		
+p075-t232	1	1	0		
+p075-t232	1	2	369253061		
+p075-t232	1	3	369253061		
+p075-t232	1	4	0		
+p075-t232	1	5	291644903		
+p075-t232	1	6	291644903		
+p075-t232	2	1	0		
+p075-t232	2	2	842408360		
+p075-t232	2	3	842408360		
+p075-t232	2	4	0		
+p075-t232	2	5	842408360		
+p075-t232	2	6	842408360		
+p075-t232	3	1	161448923		
+p075-t232	3	2	0		
+p075-t232	3	3	161448923		
+p075-t232	3	4	161448923		
+p075-t232	3	5	0		
+p075-t232	3	6	161448923		
+p075-t232	4	1	0		
+p075-t232	4	2	0		
+p075-t232	4	3	0		
+p075-t232	4	4	0		
+p075-t232	4	5	0		
+p075-t232	4	6	0		
+p075-t232	5	1	161448923		
+p075-t232	5	2	2681894338		
+p075-t232	5	3	2843343261		
+p075-t232	5	4	161448923		
+p075-t232	5	5	1978536180		
+p075-t232	5	6	2139985103		

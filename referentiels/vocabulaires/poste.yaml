@@ -44,3 +44,27 @@ valeurs:
     nom: Prélèvement forfaitaire obligatoire et prélèvement forfaitaire unique (PFO/PFU)
     motifs:
     - ^pfo pfu\b
+  acomptes:
+    nom: Acomptes
+    motifs:
+    - ^acomptes\b(?! contemporains)
+  solde:
+    nom: Solde
+    motifs:
+    - ^solde\b
+  recouvrements-sur-titre:
+    nom: Recouvrements sur titre
+    motifs:
+    - ^recouvrements sur titres?\b
+  stdr:
+    nom: Service de traitement des déclarations rectificatives (STDR)
+    motifs:
+    - ^stdr\b
+  retard-de-comptabilisation:
+    nom: Retard de comptabilisation
+    motifs:
+    - ^retard de comptabilisation\b
+  operations-exceptionnelles:
+    nom: Opérations exceptionnelles
+    motifs:
+    - ^operations exceptionnelles\b

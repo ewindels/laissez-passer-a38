@@ -13,6 +13,10 @@ valeurs:
     nom: Loi de finances initiale
     implique:
       statut: prevision
+  lfi-lfr:
+    nom: Loi de finances initiale modifiée par les lois de finances rectificatives (LFI+LFR)
+    implique:
+      statut: prevision
   prevision-revisee:
     nom: Prévision révisée
     par-edition: true

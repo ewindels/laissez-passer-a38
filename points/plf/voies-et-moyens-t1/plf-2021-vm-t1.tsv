@@ -1,0 +1,733 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p008-t441	*	*			budget:budget-general unite:euro
+p008-t441	*	1			etape:execution exercice:2019
+p008-t441	*	2			etape:lfi exercice:2020
+p008-t441	*	3			exercice:2020
+p008-t441	*	4			edition:2021 etape:prevision-revisee exercice:2020
+p008-t441	*	6			etape:plf exercice:2021
+p008-t441	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
+p008-t441	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
+p008-t441	2	*			grandeur:recette-nette impot:impot-sur-les-societes
+p008-t441	3	*			grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p008-t441	4	*			grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p008-t441	5	*			categorie-recette:autres-recettes-fiscales grandeur:recette-nette
+p008-t441	6	*			categorie-recette:recettes-non-fiscales grandeur:recette
+p008-t441	7	*			grandeur:recette
+p008-t441	0	1	281300000000	1000000000	
+p008-t441	0	2	293000000000	1000000000	
+p008-t441	0	3	227200000000	1000000000	
+p008-t441	0	4	246800000000	1000000000	
+p008-t441	0	6	271200000000	1000000000	
+p008-t441	1	1	71700000000	1000000000	
+p008-t441	1	2	75500000000	1000000000	
+p008-t441	1	3	69500000000	1000000000	
+p008-t441	1	4	72700000000	1000000000	
+p008-t441	1	6	74900000000	1000000000	
+p008-t441	2	1	33500000000	1000000000	
+p008-t441	2	2	48200000000	1000000000	
+p008-t441	2	3	15700000000	1000000000	
+p008-t441	2	4	29900000000	1000000000	
+p008-t441	2	6	37800000000	1000000000	
+p008-t441	3	1	11300000000	1000000000	
+p008-t441	3	2	12500000000	1000000000	
+p008-t441	3	3	10600000000	1000000000	
+p008-t441	3	4	7800000000	1000000000	
+p008-t441	3	6	18300000000	1000000000	
+p008-t441	4	1	129000000000	1000000000	
+p008-t441	4	2	126000000000	1000000000	
+p008-t441	4	3	106200000000	1000000000	
+p008-t441	4	4	111300000000	1000000000	
+p008-t441	4	6	89000000000	1000000000	
+p008-t441	5	1	35800000000	1000000000	
+p008-t441	5	2	30800000000	1000000000	
+p008-t441	5	3	25100000000	1000000000	
+p008-t441	5	4	25100000000	1000000000	
+p008-t441	5	6	51200000000	1000000000	
+p008-t441	6	1	14000000000	1000000000	
+p008-t441	6	2	14400000000	1000000000	
+p008-t441	6	3	15400000000	1000000000	
+p008-t441	6	4	16300000000	1000000000	
+p008-t441	6	6	24900000000	1000000000	
+p008-t441	7	1	295300000000	1000000000	
+p008-t441	7	2	307400000000	1000000000	
+p008-t441	7	3	242600000000	1000000000	
+p008-t441	7	4	263100000000.00003	1000000000	
+p008-t441	7	6	296100000000	1000000000	
+p014-t198	*	*			unite:euro
+p014-t198	*	1			etape:execution exercice:2019
+p014-t198	*	2			exercice:2020
+p014-t198	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p014-t198	*	8			etape:plf exercice:2021
+p014-t198	1	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-brute
+p014-t198	4	*			ligne-recette:1101
+p014-t198	7	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
+p014-t198	10	*			ligne-recette:1301
+p014-t198	13	*			budget:budget-general grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p014-t198	17	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p014-t198	20	*			ligne-recette:1501
+p014-t198	23	*			ligne-recette:1601
+p014-t198	26	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p014-t198	29	*			budget:budget-general grandeur:remboursements-et-degrevements
+p014-t198	31	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
+p014-t198	32	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p014-t198	33	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
+p014-t198	34	*			budget:budget-general grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
+p014-t198	35	*			budget:budget-general categorie-recette:autres-remboursements-d-impots-d-etat grandeur:remboursements-et-degrevements
+p014-t198	37	*			budget:budget-general categorie-recette:remboursements-d-impots-locaux grandeur:remboursements-et-degrevements
+p014-t198	40	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
+p014-t198	42	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
+p014-t198	43	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p014-t198	44	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p014-t198	45	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p014-t198	46	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
+p014-t198	48	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
+p014-t198	51	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
+p014-t198	54	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
+p014-t198	57	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
+p014-t198	60	*			budget:budget-general grandeur:recette-nette
+p014-t198	62	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
+p014-t198	64	*			budget:budget-general grandeur:recette-nette
+p014-t198	0	2	433832000000	1000000	budget:budget-general categorie-recette:recettes-fiscales etape:lfi grandeur:recette-brute
+p014-t198	1	1	421353000000	1000000	
+p014-t198	1	3	398872000000	1000000	
+p014-t198	1	8	397296000000	1000000	
+p014-t198	2	2	369404000000	1000000	budget:budget-general categorie-recette:recettes-fiscales etape:lfi-lfr grandeur:recette-brute
+p014-t198	3	2	94550000000	1000000	etape:lfi ligne-recette:1101
+p014-t198	4	1	87954000000	1000000	
+p014-t198	4	3	95243000000	1000000	
+p014-t198	4	8	93836000000	1000000	
+p014-t198	5	2	89440000000	1000000	etape:lfi-lfr ligne-recette:1101
+p014-t198	6	2	3381000000	1000000	budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles etape:lfi grandeur:recette-brute
+p014-t198	7	1	3201000000	1000000	
+p014-t198	7	3	3245000000	1000000	
+p014-t198	7	8	2944000000	1000000	
+p014-t198	8	2	2878000000	1000000	budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles etape:lfi-lfr grandeur:recette-brute
+p014-t198	9	2	74431000000	1000000	etape:lfi ligne-recette:1301
+p014-t198	10	1	69047000000	1000000	
+p014-t198	10	3	59593000000	1000000	
+p014-t198	10	8	68278000000	1000000	
+p014-t198	11	2	45735000000	1000000	etape:lfi-lfr ligne-recette:1301
+p014-t198	12	2	1445000000	1000000	budget:budget-general etape:lfi grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p014-t198	13	1	1457000000	1000000	
+p014-t198	13	3	1608000000	1000000	
+p014-t198	13	8	1360000000	1000000	
+p014-t198	14	2	1519000000	1000000	budget:budget-general etape:lfi-lfr grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p014-t198	15	8	60000000	1000000	budget:budget-general grandeur:recette-brute impot:contribution-de-la-caisse-des-depots-et-consignations
+p014-t198	16	2	20361000000	1000000	budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees etape:lfi grandeur:recette-brute
+p014-t198	17	1	20104000000	1000000	
+p014-t198	17	3	18369000000	1000000	
+p014-t198	17	8	24987000000	1000000	
+p014-t198	18	2	18564000000	1000000	budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees etape:lfi-lfr grandeur:recette-brute
+p014-t198	19	2	14530000000	1000000	etape:lfi ligne-recette:1501
+p014-t198	20	1	13378000000	1000000	
+p014-t198	20	3	10201000000	1000000	
+p014-t198	20	8	20414000000	1000000	
+p014-t198	21	2	12721000000	1000000	etape:lfi-lfr ligne-recette:1501
+p014-t198	22	2	187103000000	1000000	etape:lfi ligne-recette:1601
+p014-t198	23	1	188574000000	1000000	
+p014-t198	23	3	175077000000	1000000	
+p014-t198	23	8	147958000000	1000000	
+p014-t198	24	2	163920000000	1000000	etape:lfi-lfr ligne-recette:1601
+p014-t198	25	2	38031000000	1000000	budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes etape:lfi grandeur:recette-brute
+p014-t198	26	1	37638000000	1000000	
+p014-t198	26	3	35535000000	1000000	
+p014-t198	26	8	37458000000	1000000	
+p014-t198	27	2	34628000000	1000000	budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes etape:lfi-lfr grandeur:recette-brute
+p014-t198	28	2	140830000000	1000000	budget:budget-general etape:lfi grandeur:remboursements-et-degrevements
+p014-t198	29	1	140064000000	1000000	
+p014-t198	29	3	152061000000	1000000	
+p014-t198	29	8	126122000000	1000000	
+p014-t198	30	2	142228000000	1000000	budget:budget-general etape:lfi-lfr grandeur:remboursements-et-degrevements
+p014-t198	31	1	16210000000	1000000	
+p014-t198	31	2	19051000000	1000000	etape:lfi
+p014-t198	31	3	22588000000	1000000	
+p014-t198	31	8	18900000000	1000000	
+p014-t198	32	1	35581000000	1000000	
+p014-t198	32	2	26251000000	1000000	etape:lfi
+p014-t198	32	3	29666000000	1000000	
+p014-t198	32	8	30488000000	1000000	
+p014-t198	33	1	59598000000	1000000	
+p014-t198	33	2	61111000000	1000000	etape:lfi
+p014-t198	33	3	63765000000	1000000	
+p014-t198	33	8	59001000000	1000000	
+p014-t198	34	1	2041000000	1000000	
+p014-t198	34	2	1998000000	1000000	etape:lfi
+p014-t198	34	3	2426000000	1000000	
+p014-t198	34	8	2118000000	1000000	
+p014-t198	35	1	7746000000	1000000	
+p014-t198	35	2	9257000000	1000000	etape:lfi
+p014-t198	35	3	10619000000	1000000	
+p014-t198	35	8	8724000000	1000000	
+p014-t198	36	2	23162000000	1000000	budget:budget-general categorie-recette:remboursements-d-impots-locaux etape:lfi grandeur:remboursements-et-degrevements
+p014-t198	37	1	18887000000	1000000	
+p014-t198	37	3	22998000000	1000000	
+p014-t198	37	8	6891000000	1000000	
+p014-t198	38	2	22494000000	1000000	budget:budget-general categorie-recette:remboursements-d-impots-locaux etape:lfi-lfr grandeur:remboursements-et-degrevements
+p014-t198	39	2	293001000000	1000000	budget:budget-general categorie-recette:recettes-fiscales etape:lfi grandeur:recette-nette
+p014-t198	40	1	281289000000	1000000	
+p014-t198	40	3	246810000000	1000000	
+p014-t198	40	8	271174000000	1000000	
+p014-t198	41	2	227176000000	1000000	budget:budget-general categorie-recette:recettes-fiscales etape:lfi-lfr grandeur:recette-nette
+p014-t198	42	1	71743000000	1000000	
+p014-t198	42	2	75499000000	1000000	etape:lfi
+p014-t198	42	3	72655000000	1000000	
+p014-t198	42	8	74936000000	1000000	
+p014-t198	43	1	33466000000	1000000	
+p014-t198	43	2	48180000000	1000000	etape:lfi
+p014-t198	43	3	29927000000	1000000	
+p014-t198	43	8	37790000000	1000000	
+p014-t198	44	1	11336000000	1000000	
+p014-t198	44	2	12532000000	1000000	etape:lfi
+p014-t198	44	3	7775000000	1000000	
+p014-t198	44	8	18296000000	1000000	
+p014-t198	45	1	128977000000	1000000	
+p014-t198	45	2	125991000000	1000000	etape:lfi
+p014-t198	45	3	111313000000	1000000	
+p014-t198	45	8	88957000000	1000000	
+p014-t198	46	1	35767000000	1000000	
+p014-t198	46	2	30799000000	1000000	etape:lfi
+p014-t198	46	3	25141000000	1000000	
+p014-t198	46	8	51195000000	1000000	
+p014-t198	47	2	13915000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:lfi grandeur:recette
+p014-t198	48	1	13913000000	1000000	
+p014-t198	48	3	16211000000	1000000	
+p014-t198	48	8	24948000000	1000000	
+p014-t198	49	2	15097000000	1000000	budget:budget-general categorie-recette:recettes-non-fiscales etape:lfi-lfr grandeur:recette
+p014-t198	50	2	62727000000	1000000	budget:budget-general categorie-recette:prelevements-sur-recettes etape:lfi grandeur:recette
+p014-t198	51	1	61915000000	1000000	
+p014-t198	51	3	65544000000	1000000	
+p014-t198	51	8	70112000000	1000000	
+p014-t198	52	2	65747000000	1000000	budget:budget-general categorie-recette:prelevements-sur-recettes etape:lfi-lfr grandeur:recette
+p014-t198	53	2	41247000000	1000000	budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites etape:lfi grandeur:recette
+p014-t198	54	1	40890000000	1000000	
+p014-t198	54	3	42191000000	1000000	
+p014-t198	54	8	43248000000	1000000	
+p014-t198	55	2	42323000000	1000000	budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites etape:lfi-lfr grandeur:recette
+p014-t198	56	2	21480000000	1000000	budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne etape:lfi grandeur:recette
+p014-t198	57	1	21025000000	1000000	
+p014-t198	57	3	23353000000	1000000	
+p014-t198	57	8	26864000000	1000000	
+p014-t198	58	2	23424000000	1000000	budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne etape:lfi-lfr grandeur:recette
+p014-t198	59	2	244190000000	1000000	budget:budget-general etape:lfi grandeur:recette-nette
+p014-t198	60	1	233288000000	1000000	
+p014-t198	60	3	197478000000	1000000	
+p014-t198	60	8	226010000000	1000000	
+p014-t198	61	2	176527000000	1000000	budget:budget-general etape:lfi-lfr grandeur:recette-nette
+p014-t198	62	2	6020000000	1000000	etape:lfi
+p014-t198	62	8	5674000000	1000000	
+p014-t198	63	2	250210000000	1000000	budget:budget-general etape:lfi grandeur:recette-nette
+p014-t198	64	1	233288000000	1000000	
+p014-t198	64	3	197478000000	1000000	
+p014-t198	64	8	231684000000	1000000	
+p014-t198	65	2	182547000000	1000000	budget:budget-general etape:lfi-lfr grandeur:recette-nette
+p016-t201	*	*			unite:euro
+p016-t201	*	1			etape:execution exercice:2019
+p016-t201	*	2			exercice:2020
+p016-t201	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p016-t201	*	8			etape:plf exercice:2021
+p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
+p016-t201	2	*			ligne-recette:1101
+p016-t201	5	*			budget:budget-general composante:autres grandeur:recette-brute
+p016-t201	0	1	71743305000	1000	
+p016-t201	0	2	75499000000	1000	etape:lfi
+p016-t201	0	3	72654603000	1000	
+p016-t201	0	8	74936326000	1000	
+p016-t201	1	2	70389405000	1000	budget:budget-general etape:lfi-lfr grandeur:recette-nette impot:impot-sur-le-revenu
+p016-t201	2	1	87953920000	1000	
+p016-t201	2	2	94550000000	1000	etape:lfi
+p016-t201	2	3	95242649000	1000	
+p016-t201	2	8	93836326000	1000	
+p016-t201	3	2	89440405000	1000	etape:lfi-lfr ligne-recette:1101
+p016-t201	4	1	193000	1000	budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
+p016-t201	5	1	16210421000	1000	
+p016-t201	5	2	19051000000	1000	etape:lfi
+p016-t201	5	3	22588046000	1000	
+p016-t201	5	8	18900000000	1000	
+p020-t341	*	*			impot:impot-sur-le-revenu unite:euro
+p020-t341	*	1			etape:execution exercice:2019
+p020-t341	*	2			edition:2021 etape:prevision-revisee exercice:2020
+p020-t341	*	3			etape:plf exercice:2021
+p020-t341	0	*			grandeur:recette-brute
+p020-t341	1	*			grandeur:recette poste:prelevement-a-la-source
+p020-t341	2	*			grandeur:recette poste:retenue-a-la-source
+p020-t341	3	*			grandeur:recette poste:acomptes-contemporains
+p020-t341	4	*			grandeur:recette poste:decalage-comptable
+p020-t341	5	*			grandeur:recette poste:hors-prelevement-a-la-source
+p020-t341	6	*			grandeur:recette poste:exercice-courant
+p020-t341	7	*			grandeur:recette poste:exercice-precedent
+p020-t341	8	*			grandeur:recette poste:exercice-anterieur
+p020-t341	9	*			grandeur:recette poste:plus-values-immobilieres
+p020-t341	10	*			grandeur:recette poste:pfo-pfu
+p020-t341	11	*			grandeur:remboursements-et-degrevements
+p020-t341	12	*			grandeur:recette-nette
+p020-t341	0	1	87900000000	1000000000	
+p020-t341	0	2	95200000000	1000000000	
+p020-t341	0	3	93900000000	1000000000	
+p020-t341	1	1	72800000000	1000000000	
+p020-t341	1	2	72500000000	1000000000	
+p020-t341	1	3	73600000000	1000000000	
+p020-t341	2	1	54500000000	1000000000	
+p020-t341	2	2	54600000000	1000000000	
+p020-t341	2	3	55600000000	1000000000	
+p020-t341	3	1	18300000000	1000000000	
+p020-t341	3	2	17600000000	1000000000	
+p020-t341	3	3	18300000000	1000000000	
+p020-t341	4	2	300000000	1000000000	
+p020-t341	4	3	-300000000	1000000000	
+p020-t341	5	1	15200000000	1000000000	
+p020-t341	5	2	22700000000	1000000000	
+p020-t341	5	3	20200000000	1000000000	
+p020-t341	6	1	6900000000	1000000000	
+p020-t341	6	2	16000000000	1000000000	
+p020-t341	6	3	13200000000	1000000000	
+p020-t341	7	1	2100000000	1000000000	
+p020-t341	7	2	1300000000	1000000000	
+p020-t341	7	3	1200000000	1000000000	
+p020-t341	8	1	1600000000	1000000000	
+p020-t341	8	2	1500000000	1000000000	
+p020-t341	8	3	1500000000	1000000000	
+p020-t341	9	1	1100000000	1000000000	
+p020-t341	9	2	1000000000	1000000000	
+p020-t341	9	3	1100000000	1000000000	
+p020-t341	10	1	3500000000	1000000000	
+p020-t341	10	2	2900000000	1000000000	
+p020-t341	10	3	3300000000	1000000000	
+p020-t341	11	1	16200000000	1000000000	
+p020-t341	11	2	22600000000	1000000000	
+p020-t341	11	3	18900000000	1000000000	
+p020-t341	12	1	71700000000	1000000000	
+p020-t341	12	2	72700000000	1000000000	
+p020-t341	12	3	74900000000	1000000000	
+p023-t215	*	*			unite:euro
+p023-t215	*	1			etape:execution exercice:2019
+p023-t215	*	2			exercice:2020
+p023-t215	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p023-t215	*	8			etape:plf exercice:2021
+p023-t215	0	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
+p023-t215	2	*			ligne-recette:1201
+p023-t215	0	1	3201308000	1000	
+p023-t215	0	2	3381000000	1000	etape:lfi
+p023-t215	0	3	3245000000	1000	
+p023-t215	0	8	2944000000	1000	
+p023-t215	1	2	2878052000	1000	budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles etape:lfi-lfr grandeur:recette-brute
+p023-t215	2	1	3201308000	1000	
+p023-t215	2	2	3381000000	1000	etape:lfi
+p023-t215	2	3	3245000000	1000	
+p023-t215	2	8	2944000000	1000	
+p023-t215	3	2	2878052000	1000	etape:lfi-lfr ligne-recette:1201
+p024-t201	*	*			unite:euro
+p024-t201	*	1			etape:execution exercice:2019
+p024-t201	*	2			exercice:2020
+p024-t201	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p024-t201	*	8			etape:plf exercice:2021
+p024-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p024-t201	2	*			ligne-recette:1301
+p024-t201	4	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p024-t201	0	1	33465562000	1000	
+p024-t201	0	2	48179902000	1000	etape:lfi
+p024-t201	0	3	29927203000	1000	
+p024-t201	0	8	37790065000	1000	
+p024-t201	1	2	19484008000	1000	budget:budget-general etape:lfi-lfr grandeur:recette-nette impot:impot-sur-les-societes
+p024-t201	2	1	69046784000	1000	
+p024-t201	2	2	74430768000	1000	etape:lfi
+p024-t201	2	3	59593014000	1000	
+p024-t201	2	8	68278081000	1000	
+p024-t201	3	2	45734875000	1000	etape:lfi-lfr ligne-recette:1301
+p024-t201	4	1	35581222000	1000	
+p024-t201	4	2	26250867000	1000	etape:lfi
+p024-t201	4	3	29665811000	1000	
+p024-t201	4	8	30488017000	1000	
+p031-t215	*	*			unite:euro
+p031-t215	*	1			etape:execution exercice:2019
+p031-t215	*	2			exercice:2020
+p031-t215	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p031-t215	*	8			etape:plf exercice:2021
+p031-t215	0	*			budget:budget-general grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
+p031-t215	2	*			ligne-recette:1302
+p031-t215	4	*			budget:budget-general grandeur:remboursements-et-degrevements impot:contribution-sociale-sur-les-benefices
+p031-t215	0	1	1240060000	1000	
+p031-t215	0	2	1224000000	1000	etape:lfi
+p031-t215	0	3	1412734000	1000	
+p031-t215	0	8	1148735000	1000	
+p031-t215	1	2	1297733000	1000	budget:budget-general etape:lfi-lfr grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
+p031-t215	2	1	1456522000	1000	
+p031-t215	2	2	1445000000	1000	etape:lfi
+p031-t215	2	3	1608199000	1000	
+p031-t215	2	8	1360424000	1000	
+p031-t215	3	2	1518733000	1000	etape:lfi-lfr ligne-recette:1302
+p031-t215	4	1	216462000	1000	
+p031-t215	4	2	221000000	1000	etape:lfi
+p031-t215	4	3	195466000	1000	
+p031-t215	4	8	211689000	1000	
+p032-t215	*	*			etape:plf exercice:2021 unite:euro
+p032-t215	0	8	60300000	1000	budget:budget-general grandeur:recette-brute impot:contribution-de-la-caisse-des-depots-et-consignations
+p032-t215	1	8	60300000	1000	ligne-recette:1303
+p033-t201	*	*			unite:euro
+p033-t201	*	1			etape:execution exercice:2019
+p033-t201	*	2			exercice:2020
+p033-t201	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p033-t201	*	8			etape:plf exercice:2021
+p033-t201	0	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p033-t201	2	*			ligne-recette:1401
+p033-t201	5	*			ligne-recette:1402
+p033-t201	10	*			ligne-recette:1405
+p033-t201	11	*			ligne-recette:1406
+p033-t201	14	*			ligne-recette:1408
+p033-t201	17	*			ligne-recette:1410
+p033-t201	19	*			ligne-recette:1411
+p033-t201	22	*			ligne-recette:1412
+p033-t201	25	*			ligne-recette:1413
+p033-t201	28	*			ligne-recette:1416
+p033-t201	30	*			ligne-recette:1421
+p033-t201	31	*			ligne-recette:1427
+p033-t201	33	*			ligne-recette:1430
+p033-t201	37	*			ligne-recette:1498
+p033-t201	39	*			ligne-recette:1499
+p033-t201	0	1	20104264000	1000	
+p033-t201	0	2	20361246000	1000	etape:lfi
+p033-t201	0	3	18369170000	1000	
+p033-t201	0	8	24986801000	1000	
+p033-t201	1	2	18563545000	1000	budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees etape:lfi-lfr grandeur:recette-brute
+p033-t201	2	1	1042925000	1000	
+p033-t201	2	2	1010000000	1000	etape:lfi
+p033-t201	2	3	897000000	1000	
+p033-t201	2	8	996000000	1000	
+p033-t201	3	2	937614000	1000	etape:lfi-lfr ligne-recette:1401
+p033-t201	5	1	4683123000	1000	
+p033-t201	5	2	4920000000	1000	etape:lfi
+p033-t201	5	3	3500000000	1000	
+p033-t201	5	8	3986000000	1000	
+p033-t201	6	2	4210240000	1000	etape:lfi-lfr ligne-recette:1402
+p033-t201	9	1	323000	1000	ligne-recette:1404
+p033-t201	10	1	67000	1000	
+p033-t201	10	2	1000000	1000	etape:lfi
+p033-t201	11	1	2104519000	1000	
+p033-t201	11	2	2105000000	1000	etape:lfi
+p033-t201	11	3	2031000000	1000	
+p033-t201	11	8	2146000000	1000	
+p033-t201	12	2	2036605000	1000	etape:lfi-lfr ligne-recette:1406
+p033-t201	13	1	0	1000	ligne-recette:1407
+p033-t201	14	1	161421000	1000	
+p033-t201	14	2	154000000	1000	etape:lfi
+p033-t201	14	3	165000000	1000	
+p033-t201	14	8	177000000	1000	
+p033-t201	15	2	150102000	1000	etape:lfi-lfr ligne-recette:1408
+p033-t201	17	1	17960000	1000	
+p033-t201	17	2	13000000	1000	etape:lfi
+p033-t201	17	3	4000000	1000	
+p033-t201	17	8	4000000	1000	
+p033-t201	18	2	18000000	1000	etape:lfi-lfr ligne-recette:1410
+p033-t201	19	1	31796000	1000	
+p033-t201	19	2	30000000	1000	etape:lfi
+p033-t201	19	3	16000000	1000	
+p033-t201	19	8	17000000	1000	
+p033-t201	20	2	29834000	1000	etape:lfi-lfr ligne-recette:1411
+p033-t201	22	1	34042000	1000	
+p033-t201	22	2	29000000	1000	etape:lfi
+p033-t201	22	3	100740000	1000	
+p033-t201	22	8	39000000	1000	
+p033-t201	23	2	95377000	1000	etape:lfi-lfr ligne-recette:1412
+p033-t201	25	1	107323000	1000	
+p033-t201	25	2	105000000	1000	etape:lfi
+p033-t201	25	3	90000000	1000	
+p033-t201	25	8	97000000	1000	
+p033-t201	26	2	115000000	1000	etape:lfi-lfr ligne-recette:1413
+p033-t201	27	1	77000	1000	ligne-recette:1415
+p033-t201	28	1	196343000	1000	
+p033-t201	28	2	208000000	1000	etape:lfi
+p033-t201	28	3	194000000	1000	
+p033-t201	28	8	210000000	1000	
+p033-t201	29	2	196000000	1000	etape:lfi-lfr ligne-recette:1416
+p033-t201	30	1	3158000	1000	
+p033-t201	30	2	4000000	1000	etape:lfi
+p033-t201	30	3	3000000	1000	
+p033-t201	30	8	3000000	1000	
+p033-t201	31	1	10643571000	1000	
+p033-t201	31	2	10493000000	1000	etape:lfi
+p033-t201	31	3	10254876000	1000	
+p033-t201	31	8	10203407000	1000	
+p033-t201	32	2	9688715000	1000	etape:lfi-lfr ligne-recette:1427
+p033-t201	33	1	276656000	1000	
+p033-t201	33	2	459000000	1000	etape:lfi
+p033-t201	33	3	405000000	1000	
+p033-t201	33	8	358300000	1000	
+p033-t201	34	2	384000000	1000	etape:lfi-lfr ligne-recette:1430
+p033-t201	35	8	5617000000	1000	ligne-recette:1431
+p033-t201	37	1	2777000	1000	
+p033-t201	37	2	4000000	1000	etape:lfi
+p033-t201	37	3	2770000	1000	
+p033-t201	37	8	2770000	1000	
+p033-t201	38	2	3000000	1000	etape:lfi-lfr ligne-recette:1498
+p033-t201	39	1	798183000	1000	
+p033-t201	39	2	826246000	1000	etape:lfi
+p033-t201	39	3	705784000	1000	
+p033-t201	39	8	1130324000	1000	
+p033-t201	40	2	694058000	1000	etape:lfi-lfr ligne-recette:1499
+p043-t215	*	*			unite:euro
+p043-t215	*	1			etape:execution exercice:2019
+p043-t215	*	2			exercice:2020
+p043-t215	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p043-t215	*	8			etape:plf exercice:2021
+p043-t215	0	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p043-t215	2	*			ligne-recette:1501
+p043-t215	4	*			budget:budget-general grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
+p043-t215	0	1	11336494000	1000	
+p043-t215	0	2	12532255000	1000	etape:lfi
+p043-t215	0	3	7775016000	1000	
+p043-t215	0	8	18295916000	1000	
+p043-t215	1	2	10722700000	1000	budget:budget-general etape:lfi-lfr grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p043-t215	2	1	13377873000	1000	
+p043-t215	2	2	14530255000	1000	etape:lfi
+p043-t215	2	3	10201200000	1000	
+p043-t215	2	8	20414100000	1000	
+p043-t215	3	2	12720700000	1000	etape:lfi-lfr ligne-recette:1501
+p043-t215	4	1	2041378000	1000	
+p043-t215	4	2	1998000000	1000	etape:lfi
+p043-t215	4	3	2426184000	1000	
+p043-t215	4	8	2118184000	1000	
+p047-t201	*	*			unite:euro
+p047-t201	*	1			etape:execution exercice:2019
+p047-t201	*	2			exercice:2020
+p047-t201	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p047-t201	*	8			etape:plf exercice:2021
+p047-t201	0	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p047-t201	2	*			ligne-recette:1601
+p047-t201	4	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
+p047-t201	0	1	128976633000	1000	
+p047-t201	0	2	125991376000	1000	etape:lfi
+p047-t201	0	3	111312741000	1000	
+p047-t201	0	8	88957118000	1000	
+p047-t201	1	2	102808541000	1000	budget:budget-general etape:lfi-lfr grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p047-t201	2	1	188574310000	1000	
+p047-t201	2	2	187102835000	1000	etape:lfi
+p047-t201	2	3	175077389000	1000	
+p047-t201	2	8	147958209000	1000	
+p047-t201	3	2	163920000000	1000	etape:lfi-lfr ligne-recette:1601
+p047-t201	4	1	59597677000	1000	
+p047-t201	4	2	61111459000	1000	etape:lfi
+p047-t201	4	3	63764648000	1000	
+p047-t201	4	8	59001091000	1000	
+p051-t215	*	*			unite:euro
+p051-t215	*	1			etape:execution exercice:2019
+p051-t215	*	2			exercice:2020
+p051-t215	*	3			edition:2021 etape:prevision-revisee exercice:2020
+p051-t215	*	8			etape:plf exercice:2021
+p051-t215	0	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p051-t215	2	*			ligne-recette:1701
+p051-t215	4	*			ligne-recette:1702
+p051-t215	6	*			ligne-recette:1703
+p051-t215	7	*			ligne-recette:1704
+p051-t215	9	*			ligne-recette:1705
+p051-t215	11	*			ligne-recette:1706
+p051-t215	13	*			ligne-recette:1707
+p051-t215	15	*			ligne-recette:1711
+p051-t215	18	*			ligne-recette:1713
+p051-t215	20	*			ligne-recette:1714
+p051-t215	24	*			ligne-recette:1716
+p051-t215	26	*			ligne-recette:1721
+p051-t215	31	*			ligne-recette:1726
+p051-t215	34	*			ligne-recette:1753
+p051-t215	36	*			ligne-recette:1754
+p051-t215	38	*			ligne-recette:1755
+p051-t215	39	*			ligne-recette:1756
+p051-t215	43	*			ligne-recette:1761
+p051-t215	46	*			ligne-recette:1768
+p051-t215	48	*			ligne-recette:1769
+p051-t215	51	*			ligne-recette:1774
+p051-t215	52	*			ligne-recette:1776
+p051-t215	54	*			ligne-recette:1777
+p051-t215	57	*			ligne-recette:1781
+p051-t215	58	*			ligne-recette:1782
+p051-t215	60	*			ligne-recette:1785
+p051-t215	62	*			ligne-recette:1786
+p051-t215	64	*			ligne-recette:1787
+p051-t215	66	*			ligne-recette:1788
+p051-t215	68	*			ligne-recette:1789
+p051-t215	71	*			ligne-recette:1797
+p051-t215	74	*			ligne-recette:1799
+p051-t215	0	1	37638251000	1000	
+p051-t215	0	2	38030607000	1000	etape:lfi
+p051-t215	0	3	35535207000	1000	
+p051-t215	0	8	37457861000	1000	
+p051-t215	1	2	34628165000	1000	budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes etape:lfi-lfr grandeur:recette-brute
+p051-t215	2	1	589794000	1000	
+p051-t215	2	2	565000000	1000	etape:lfi
+p051-t215	2	3	514000000	1000	
+p051-t215	2	8	566000000	1000	
+p051-t215	3	2	549868000	1000	etape:lfi-lfr ligne-recette:1701
+p051-t215	4	1	175840000	1000	
+p051-t215	4	2	170000000	1000	etape:lfi
+p051-t215	4	3	171000000	1000	
+p051-t215	4	8	188000000	1000	
+p051-t215	5	2	163928000	1000	etape:lfi-lfr ligne-recette:1702
+p051-t215	6	1	262000	1000	
+p051-t215	6	2	1000000	1000	etape:lfi
+p051-t215	6	3	262000	1000	
+p051-t215	6	8	262000	1000	
+p051-t215	7	1	16913000	1000	
+p051-t215	7	2	10000000	1000	etape:lfi
+p051-t215	7	3	18000000	1000	
+p051-t215	7	8	19000000	1000	
+p051-t215	8	2	17000000	1000	etape:lfi-lfr ligne-recette:1704
+p051-t215	9	1	2997639000	1000	
+p051-t215	9	2	2958000000	1000	etape:lfi
+p051-t215	9	3	2674000000	1000	
+p051-t215	9	8	2995000000	1000	
+p051-t215	10	2	2813817000	1000	etape:lfi-lfr ligne-recette:1705
+p051-t215	11	1	12314351000	1000	
+p051-t215	11	2	12348760000	1000	etape:lfi
+p051-t215	11	3	12287000000	1000	
+p051-t215	11	8	12260000000	1000	
+p051-t215	12	2	11194195000	1000	etape:lfi-lfr ligne-recette:1706
+p051-t215	13	1	789629000	1000	
+p051-t215	13	2	758000000	1000	etape:lfi
+p051-t215	13	3	732000000	1000	
+p051-t215	13	8	784000000	1000	
+p051-t215	14	2	611742000	1000	etape:lfi-lfr ligne-recette:1707
+p051-t215	15	1	449243000	1000	
+p051-t215	15	2	455000000	1000	etape:lfi
+p051-t215	15	3	381857000	1000	
+p051-t215	15	8	431498000	1000	
+p051-t215	16	2	450000000	1000	etape:lfi-lfr ligne-recette:1711
+p051-t215	18	1	542089000	1000	
+p051-t215	18	2	512000000	1000	etape:lfi
+p051-t215	18	3	487000000	1000	
+p051-t215	18	8	536000000	1000	
+p051-t215	19	2	419968000	1000	etape:lfi-lfr ligne-recette:1713
+p051-t215	20	1	221805000	1000	
+p051-t215	20	2	298000000	1000	etape:lfi
+p051-t215	20	3	289000000	1000	
+p051-t215	20	8	292000000	1000	
+p051-t215	21	2	266000000	1000	etape:lfi-lfr ligne-recette:1714
+p051-t215	24	1	211679000	1000	
+p051-t215	24	2	217000000	1000	etape:lfi
+p051-t215	24	3	143909000	1000	
+p051-t215	24	8	187082000	1000	
+p051-t215	25	2	206000000	1000	etape:lfi-lfr ligne-recette:1716
+p051-t215	26	1	414901000	1000	
+p051-t215	26	2	375000000	1000	etape:lfi
+p051-t215	26	3	290000000	1000	
+p051-t215	26	8	378000000	1000	
+p051-t215	27	2	415000000	1000	etape:lfi-lfr ligne-recette:1721
+p051-t215	29	1	6000	1000	ligne-recette:1723
+p051-t215	31	2	761000000	1000	etape:lfi
+p051-t215	31	3	740000000	1000	
+p051-t215	31	8	933000000	1000	
+p051-t215	32	2	743000000	1000	etape:lfi-lfr ligne-recette:1726
+p051-t215	34	1	10323526000	1000	
+p051-t215	34	2	10499000000	1000	etape:lfi
+p051-t215	34	3	9493000000	1000	
+p051-t215	34	8	10158000000	1000	
+p051-t215	35	2	9492512000	1000	etape:lfi-lfr ligne-recette:1753
+p051-t215	36	1	4569000	1000	
+p051-t215	36	2	14000000	1000	etape:lfi
+p051-t215	36	3	4673000	1000	
+p051-t215	36	8	4785000	1000	
+p051-t215	37	2	5000000	1000	etape:lfi-lfr ligne-recette:1754
+p051-t215	38	1	46906000	1000	
+p051-t215	38	2	47000000	1000	etape:lfi
+p051-t215	38	3	47066000	1000	
+p051-t215	38	8	47211000	1000	
+p051-t215	39	1	1768941000	1000	
+p051-t215	39	2	780000000	1000	etape:lfi
+p051-t215	39	3	715618000	1000	
+p051-t215	39	8	901334000	1000	
+p051-t215	40	2	738865000	1000	etape:lfi-lfr ligne-recette:1756
+p051-t215	43	2	50347000	1000	etape:lfi
+p051-t215	43	3	48000000	1000	
+p051-t215	43	8	48000000	1000	
+p051-t215	44	2	48347000	1000	etape:lfi-lfr ligne-recette:1761
+p051-t215	46	1	182406000	1000	
+p051-t215	46	2	189000000	1000	etape:lfi
+p051-t215	46	3	164652000	1000	
+p051-t215	47	2	183000000	1000	etape:lfi-lfr ligne-recette:1768
+p051-t215	48	1	10786000	1000	
+p051-t215	48	2	76000000	1000	etape:lfi
+p051-t215	48	3	11048000	1000	
+p051-t215	48	8	11311000	1000	
+p051-t215	49	2	11000000	1000	etape:lfi-lfr ligne-recette:1769
+p051-t215	50	1	2000	1000	ligne-recette:1773
+p051-t215	51	1	47460000	1000	
+p051-t215	51	2	12000000	1000	etape:lfi
+p051-t215	51	3	10000000	1000	
+p051-t215	52	1	52364000	1000	
+p051-t215	52	2	55000000	1000	etape:lfi
+p051-t215	52	3	51000000	1000	
+p051-t215	52	8	52000000	1000	
+p051-t215	53	2	52000000	1000	etape:lfi-lfr ligne-recette:1776
+p051-t215	54	1	23111000	1000	
+p051-t215	54	2	25000000	1000	etape:lfi
+p051-t215	54	3	20700000	1000	
+p051-t215	54	8	22602000	1000	
+p051-t215	55	2	23000000	1000	etape:lfi-lfr ligne-recette:1777
+p051-t215	56	1	25000	1000	ligne-recette:1780
+p051-t215	57	1	574982000	1000	
+p051-t215	57	2	575000000	1000	etape:lfi
+p051-t215	57	3	575000000	1000	
+p051-t215	57	8	568000000	1000	
+p051-t215	58	1	25537000	1000	
+p051-t215	58	2	28000000	1000	etape:lfi
+p051-t215	58	3	25000000	1000	
+p051-t215	58	8	25000000	1000	
+p051-t215	59	2	26000000	1000	etape:lfi-lfr ligne-recette:1782
+p051-t215	60	1	2560567000	1000	
+p051-t215	60	2	2488000000	1000	etape:lfi
+p051-t215	60	3	2471263000	1000	
+p051-t215	60	8	2560567000	1000	
+p051-t215	61	2	2471263000	1000	etape:lfi-lfr ligne-recette:1785
+p051-t215	62	1	803232000	1000	
+p051-t215	62	2	787000000	1000	etape:lfi
+p051-t215	62	3	599428000	1000	
+p051-t215	62	8	803232000	1000	
+p051-t215	63	2	599428000	1000	etape:lfi-lfr ligne-recette:1786
+p051-t215	64	1	421500000	1000	
+p051-t215	64	2	420000000	1000	etape:lfi
+p051-t215	64	3	303024000	1000	
+p051-t215	64	8	421500000	1000	
+p051-t215	65	2	303024000	1000	etape:lfi-lfr ligne-recette:1787
+p051-t215	66	1	568354000	1000	
+p051-t215	66	2	586000000	1000	etape:lfi
+p051-t215	66	3	518524000	1000	
+p051-t215	66	8	568354000	1000	
+p051-t215	67	2	518524000	1000	etape:lfi-lfr ligne-recette:1788
+p051-t215	68	1	65527000	1000	
+p051-t215	68	2	66000000	1000	etape:lfi
+p051-t215	68	3	92182000	1000	
+p051-t215	68	8	65527000	1000	
+p051-t215	69	2	92182000	1000	etape:lfi-lfr ligne-recette:1789
+p051-t215	70	1	1000	1000	ligne-recette:1790
+p051-t215	71	1	914926000	1000	
+p051-t215	71	2	1130000000	1000	etape:lfi
+p051-t215	71	3	1217000000	1000	
+p051-t215	71	8	1044000000	1000	
+p051-t215	72	2	998000000	1000	etape:lfi-lfr ligne-recette:1797
+p051-t215	73	1	41000	1000	ligne-recette:1798
+p051-t215	74	1	519338000	1000	
+p051-t215	74	2	774500000	1000	etape:lfi
+p051-t215	74	3	440000000	1000	
+p051-t215	74	8	586597000	1000	
+p051-t215	75	2	580500000	1000	etape:lfi-lfr ligne-recette:1799
+p058-t408	*	*			grandeur:recette unite:euro
+p058-t408	*	1			etape:execution exercice:2019
+p058-t408	*	2			edition:2021 etape:prevision-revisee exercice:2020
+p058-t408	*	3			etape:plf exercice:2021
+p058-t408	0	*			impot:accise-sur-l-electricite
+p058-t408	1	*			impot:accise-sur-les-gaz-naturels
+p058-t408	2	*			impot:accise-sur-les-charbons
+p058-t408	3	*			composante:autres-taxes impot:accise-sur-l-electricite
+p058-t408	4	*			composante:total-autres-taxes-interieures impot:accise-sur-l-electricite
+p058-t408	0	1	7837000000	1000000	
+p058-t408	0	2	7220000000	1000000	
+p058-t408	0	3	7754000000	1000000	
+p058-t408	1	1	2411000000	1000000	
+p058-t408	1	2	2200000000	1000000	
+p058-t408	1	3	2330000000	1000000	
+p058-t408	2	1	13000000	1000000	
+p058-t408	2	2	12000000	1000000	
+p058-t408	2	3	12000000	1000000	
+p058-t408	3	1	62000000	1000000	
+p058-t408	3	2	61000000	1000000	
+p058-t408	3	3	62000000	1000000	
+p058-t408	4	1	10324000000	1000000	
+p058-t408	4	2	9493000000	1000000	
+p058-t408	4	3	10158000000	1000000	

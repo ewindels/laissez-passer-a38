@@ -1,0 +1,231 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t243	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
+p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
+p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p011-t243	*	5			etape:plf exercice:2019 grandeur:cp
+p011-t243	0	*			programme:p198
+p011-t243	1	*			action:p198-03 programme:p198
+p011-t243	2	*			action:p198-04 programme:p198
+p011-t243	3	*			action:p198-05 programme:p198
+p011-t243	4	*			programme:p197
+p011-t243	5	*			action:p197-01 programme:p197
+p011-t243	6	*			programme:p195
+p011-t243	7	*			action:p195-01 programme:p195
+p011-t243	8	*			action:p195-02 programme:p195
+p011-t243	9	*			action:p195-04 programme:p195
+p011-t243	10	*			action:p195-07 programme:p195
+p011-t243	11	*			action:p195-11 programme:p195
+p011-t243	0	1	4119817163		
+p011-t243	0	2	4163492800		
+p011-t243	0	4	4119817163		
+p011-t243	0	5	4163492800		
+p011-t243	1	1	3283495491		
+p011-t243	1	2	3303048089		
+p011-t243	1	4	3283495491		
+p011-t243	1	5	3303048089		
+p011-t243	2	1	709304659		
+p011-t243	2	2	736202666		
+p011-t243	2	4	709304659		
+p011-t243	2	5	736202666		
+p011-t243	3	1	127017013		
+p011-t243	3	2	124242045		
+p011-t243	3	4	127017013		
+p011-t243	3	5	124242045		
+p011-t243	4	1	824315764		
+p011-t243	4	2	815697600		
+p011-t243	4	4	824315764		
+p011-t243	4	5	815697600		
+p011-t243	5	1	824315764		
+p011-t243	5	2	815697600		
+p011-t243	5	4	824315764		
+p011-t243	5	5	815697600		
+p011-t243	6	1	1388087516		
+p011-t243	6	2	1305149953		
+p011-t243	6	4	1388087516		
+p011-t243	6	5	1305149953		
+p011-t243	7	1	1177431263		
+p011-t243	7	2	1101475046		
+p011-t243	7	4	1177431263		
+p011-t243	7	5	1101475046		
+p011-t243	8	1	153348211		
+p011-t243	8	2	146914555		
+p011-t243	8	4	153348211		
+p011-t243	8	5	146914555		
+p011-t243	9	1	2138042		
+p011-t243	9	2	1620352		
+p011-t243	9	4	2138042		
+p011-t243	9	5	1620352		
+p011-t243	10	1	170000		
+p011-t243	10	2	140000		
+p011-t243	10	4	170000		
+p011-t243	10	5	140000		
+p011-t243	11	1	55000000		
+p011-t243	11	2	55000000		
+p011-t243	11	4	55000000		
+p011-t243	11	5	55000000		
+p012-t243	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
+p012-t243	7	1	6332220443		etape:lfi exercice:2018 grandeur:ae
+p012-t243	7	2	6284340353		etape:plf exercice:2019 grandeur:ae
+p012-t243	7	4	6332220443		etape:lfi exercice:2018 grandeur:cp
+p012-t243	7	5	6284340353		etape:plf exercice:2019 grandeur:cp
+p025-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p025-t260	0	1	3303048089		action:p198-03
+p025-t260	1	1	736202666		action:p198-04
+p025-t260	2	1	124242045		action:p198-05
+p025-t260	3	1	4163492800		
+p025-t421	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p025-t421	0	1	3303048089		action:p198-03
+p025-t421	1	1	736202666		action:p198-04
+p025-t421	2	1	124242045		action:p198-05
+p025-t421	3	1	4163492800		
+p026-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p026-t259	0	1	3283495491		action:p198-03
+p026-t259	1	1	709304659		action:p198-04
+p026-t259	2	1	127017013		action:p198-05
+p026-t259	3	1	4119817163		
+p026-t420	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p026-t420	0	1	3283495491		action:p198-03
+p026-t420	1	1	709304659		action:p198-04
+p026-t420	2	1	127017013		action:p198-05
+p026-t420	3	1	4119817163		
+p028-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p028-t224	*	2			grandeur:ae titre:hors-t2
+p028-t224	*	3			grandeur:ae
+p028-t224	*	5			grandeur:cp titre:hors-t2
+p028-t224	*	6			grandeur:cp
+p028-t224	0	*			action:p198-03
+p028-t224	1	*			action:p198-04
+p028-t224	2	*			action:p198-05
+p028-t224	0	2	3303048089		
+p028-t224	0	3	3303048089		
+p028-t224	0	5	3303048089		
+p028-t224	0	6	3303048089		
+p028-t224	1	2	736202666		
+p028-t224	1	3	736202666		
+p028-t224	1	5	736202666		
+p028-t224	1	6	736202666		
+p028-t224	2	2	124242045		
+p028-t224	2	3	124242045		
+p028-t224	2	5	124242045		
+p028-t224	2	6	124242045		
+p028-t224	3	2	4163492800		
+p028-t224	3	3	4163492800		
+p028-t224	3	5	4163492800		
+p028-t224	3	6	4163492800		
+p045-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p045-t255	*	1			titre:t3
+p045-t255	*	2			titre:t6
+p045-t255	0	*			action:p197-01
+p045-t255	0	1	10674026		
+p045-t255	0	2	805023574		
+p045-t255	0	3	815697600		
+p045-t255	1	1	10674026		
+p045-t255	1	2	805023574		
+p045-t255	1	3	815697600		
+p045-t383	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p045-t383	*	1			titre:t3
+p045-t383	*	2			titre:t6
+p045-t383	0	*			action:p197-01
+p045-t383	0	1	10674026		
+p045-t383	0	2	805023574		
+p045-t383	0	3	815697600		
+p045-t383	1	1	10674026		
+p045-t383	1	2	805023574		
+p045-t383	1	3	815697600		
+p046-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p046-t255	*	1			titre:t3
+p046-t255	*	2			titre:t6
+p046-t255	0	*			action:p197-01
+p046-t255	0	1	11142241		
+p046-t255	0	2	813173523		
+p046-t255	0	3	824315764		
+p046-t255	1	1	11142241		
+p046-t255	1	2	813173523		
+p046-t255	1	3	824315764		
+p046-t383	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p046-t383	*	1			titre:t3
+p046-t383	*	2			titre:t6
+p046-t383	0	*			action:p197-01
+p046-t383	0	1	11142241		
+p046-t383	0	2	813173523		
+p046-t383	0	3	824315764		
+p046-t383	1	1	11142241		
+p046-t383	1	2	813173523		
+p046-t383	1	3	824315764		
+p048-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p048-t224	*	2			grandeur:ae titre:hors-t2
+p048-t224	*	3			grandeur:ae
+p048-t224	*	5			grandeur:cp titre:hors-t2
+p048-t224	*	6			grandeur:cp
+p048-t224	0	*			action:p197-01
+p048-t224	0	2	815697600		
+p048-t224	0	3	815697600		
+p048-t224	0	5	815697600		
+p048-t224	0	6	815697600		
+p048-t224	1	2	815697600		
+p048-t224	1	3	815697600		
+p048-t224	1	5	815697600		
+p048-t224	1	6	815697600		
+p063-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p063-t260	0	1	1101475046		action:p195-01
+p063-t260	1	1	146914555		action:p195-02
+p063-t260	2	1	1620352		action:p195-04
+p063-t260	3	1	140000		action:p195-07
+p063-t260	4	1	55000000		action:p195-11
+p063-t260	5	1	1305149953		
+p063-t470	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p063-t470	0	1	1101475046		action:p195-01
+p063-t470	1	1	146914555		action:p195-02
+p063-t470	2	1	1620352		action:p195-04
+p063-t470	3	1	140000		action:p195-07
+p063-t470	4	1	55000000		action:p195-11
+p063-t470	5	1	1305149953		
+p064-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p064-t259	0	1	1177431263		action:p195-01
+p064-t259	1	1	153348211		action:p195-02
+p064-t259	2	1	2138042		action:p195-04
+p064-t259	3	1	170000		action:p195-07
+p064-t259	4	1	55000000		action:p195-11
+p064-t259	5	1	1388087516		
+p064-t470	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p064-t470	0	1	1177431263		action:p195-01
+p064-t470	1	1	153348211		action:p195-02
+p064-t470	2	1	2138042		action:p195-04
+p064-t470	3	1	170000		action:p195-07
+p064-t470	4	1	55000000		action:p195-11
+p064-t470	5	1	1388087516		
+p066-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p066-t224	*	2			grandeur:ae titre:hors-t2
+p066-t224	*	3			grandeur:ae
+p066-t224	*	5			grandeur:cp titre:hors-t2
+p066-t224	*	6			grandeur:cp
+p066-t224	0	*			action:p195-01
+p066-t224	1	*			action:p195-02
+p066-t224	2	*			action:p195-04
+p066-t224	3	*			action:p195-07
+p066-t224	4	*			action:p195-11
+p066-t224	0	2	1101475046		
+p066-t224	0	3	1101475046		
+p066-t224	0	5	1101475046		
+p066-t224	0	6	1101475046		
+p066-t224	1	2	146914555		
+p066-t224	1	3	146914555		
+p066-t224	1	5	146914555		
+p066-t224	1	6	146914555		
+p066-t224	2	2	1620352		
+p066-t224	2	3	1620352		
+p066-t224	2	5	1620352		
+p066-t224	2	6	1620352		
+p066-t224	3	2	140000		
+p066-t224	3	3	140000		
+p066-t224	3	5	140000		
+p066-t224	3	6	140000		
+p066-t224	4	2	55000000		
+p066-t224	4	3	55000000		
+p066-t224	4	5	55000000		
+p066-t224	4	6	55000000		
+p066-t224	5	2	1305149953		
+p066-t224	5	3	1305149953		
+p066-t224	5	5	1305149953		
+p066-t224	5	6	1305149953		

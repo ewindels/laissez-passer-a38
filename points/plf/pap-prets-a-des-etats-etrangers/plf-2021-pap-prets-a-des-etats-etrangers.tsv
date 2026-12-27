@@ -1,0 +1,151 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
+p012-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p012-t249	*	2			etape:plf exercice:2021 grandeur:ae
+p012-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p012-t249	*	5			etape:plf exercice:2021 grandeur:cp
+p012-t249	0	*			programme:p851
+p012-t249	1	*			action:p851-01 programme:p851
+p012-t249	2	*			programme:p852
+p012-t249	3	*			action:p852-01 programme:p852
+p012-t249	4	*			programme:p853
+p012-t249	5	*			action:p853-01 programme:p853
+p012-t249	6	*			programme:p854
+p012-t249	7	*			action:p854-01 programme:p854
+p012-t249	0	1	1000000000		
+p012-t249	0	2	1000000000		
+p012-t249	0	4	367073330		
+p012-t249	0	5	461558150		
+p012-t249	1	1	1000000000		
+p012-t249	1	2	1000000000		
+p012-t249	1	4	367073330		
+p012-t249	1	5	461558150		
+p012-t249	2	1	250296650		
+p012-t249	2	2	554744526		
+p012-t249	2	4	250296650		
+p012-t249	2	5	554744526		
+p012-t249	3	1	250296650		
+p012-t249	3	2	554744526		
+p012-t249	3	4	250296650		
+p012-t249	3	5	554744526		
+p012-t249	4	1	0		
+p012-t249	4	2	0		
+p012-t249	4	4	424300000		
+p012-t249	4	5	258000000		
+p012-t249	5	1	0		
+p012-t249	5	2	0		
+p012-t249	5	4	424300000		
+p012-t249	5	5	258000000		
+p012-t249	6	1	0		
+p012-t249	6	2	0		
+p012-t249	6	4	0		
+p012-t249	6	5	0		
+p012-t249	7	1	0		
+p012-t249	7	2	0		
+p012-t249	7	4	0		
+p012-t249	7	5	0		
+p012-t249	8	1	1250296650		
+p012-t249	8	2	1554744526		
+p012-t249	8	4	1041669980		
+p012-t249	8	5	1274302676		
+p013-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
+p013-t249	7	1	1250296650		etape:lfi exercice:2020 grandeur:ae
+p013-t249	7	2	1554744526		etape:plf exercice:2021 grandeur:ae
+p013-t249	7	4	1041669980		etape:lfi exercice:2020 grandeur:cp
+p013-t249	7	5	1274302676		etape:plf exercice:2021 grandeur:cp
+p018-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p018-t262	0	1	1000000000		action:p851-01
+p018-t262	1	1	1000000000		
+p018-t403	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p018-t403	0	1	461558150		action:p851-01
+p018-t403	1	1	461558150		
+p019-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t263	0	1	1000000000		action:p851-01
+p019-t263	1	1	1000000000		
+p019-t404	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t404	0	1	367073330		action:p851-01
+p019-t404	1	1	367073330		
+p020-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p020-t286	*	1			grandeur:ae titre:t2
+p020-t286	*	2			grandeur:ae titre:hors-t2
+p020-t286	*	3			grandeur:ae
+p020-t286	*	4			grandeur:cp titre:t2
+p020-t286	*	5			grandeur:cp titre:hors-t2
+p020-t286	*	6			grandeur:cp
+p020-t286	0	*			action:p851-01
+p020-t286	0	1	0		
+p020-t286	0	2	1000000000		
+p020-t286	0	3	1000000000		
+p020-t286	0	4	0		
+p020-t286	0	5	461558150		
+p020-t286	0	6	461558150		
+p020-t286	1	1	0		
+p020-t286	1	2	1000000000		
+p020-t286	1	3	1000000000		
+p020-t286	1	4	0		
+p020-t286	1	5	461558150		
+p020-t286	1	6	461558150		
+p029-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p029-t262	0	1	554744526		action:p852-01
+p029-t262	1	1	554744526		
+p029-t403	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p029-t403	0	1	554744526		action:p852-01
+p029-t403	1	1	554744526		
+p030-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p030-t263	0	1	250296650		action:p852-01
+p030-t263	1	1	250296650		
+p030-t404	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p030-t404	0	1	250296650		action:p852-01
+p030-t404	1	1	250296650		
+p031-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p031-t286	*	1			grandeur:ae titre:t2
+p031-t286	*	2			grandeur:ae titre:hors-t2
+p031-t286	*	3			grandeur:ae
+p031-t286	*	4			grandeur:cp titre:t2
+p031-t286	*	5			grandeur:cp titre:hors-t2
+p031-t286	*	6			grandeur:cp
+p031-t286	0	*			action:p852-01
+p031-t286	0	1	0		
+p031-t286	0	2	554744526		
+p031-t286	0	3	554744526		
+p031-t286	0	4	0		
+p031-t286	0	5	554744526		
+p031-t286	0	6	554744526		
+p031-t286	1	1	0		
+p031-t286	1	2	554744526		
+p031-t286	1	3	554744526		
+p031-t286	1	4	0		
+p031-t286	1	5	554744526		
+p031-t286	1	6	554744526		
+p037-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p037-t262	0	1	0		action:p853-01
+p037-t262	1	1	0		
+p037-t403	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p037-t403	0	1	258000000		action:p853-01
+p037-t403	1	1	258000000		
+p038-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p038-t263	0	1	0		action:p853-01
+p038-t263	1	1	0		
+p038-t404	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p038-t404	0	1	424300000		action:p853-01
+p038-t404	1	1	424300000		
+p039-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p039-t286	*	1			grandeur:ae titre:t2
+p039-t286	*	2			grandeur:ae titre:hors-t2
+p039-t286	*	3			grandeur:ae
+p039-t286	*	4			grandeur:cp titre:t2
+p039-t286	*	5			grandeur:cp titre:hors-t2
+p039-t286	*	6			grandeur:cp
+p039-t286	0	*			action:p853-01
+p039-t286	0	1	0		
+p039-t286	0	2	0		
+p039-t286	0	3	0		
+p039-t286	0	4	0		
+p039-t286	0	5	258000000		
+p039-t286	0	6	258000000		
+p039-t286	1	1	0		
+p039-t286	1	2	0		
+p039-t286	1	3	0		
+p039-t286	1	4	0		
+p039-t286	1	5	258000000		
+p039-t286	1	6	258000000		

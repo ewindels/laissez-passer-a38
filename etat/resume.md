@@ -4,22 +4,23 @@
 
 ## Points
 
-- 148286 points dans 237 documents ; 117682 valeurs distinctes, dont 23598 imprimées plus d'une fois.
+- 250777 points dans 424 documents ; 195872 valeurs distinctes, dont 42196 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-60489 anomalies dans 3119 documents.
+60547 anomalies dans 3119 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
-| `caractere-prive` | 161 | 69 |
+| `caractere-prive` | 160 | 68 |
 | `cascade-de-niveaux` | 473 | 260 |
+| `cellules-indiscernables` | 6 | 4 |
 | `chevron-seul` | 15908 | 2147 |
-| `contradiction` | 5 | 3 |
+| `contradiction` | 8 | 6 |
 | `donnee-en-tete` | 208 | 35 |
 | `en-tete-repete` | 26037 | 2371 |
-| `hors-vocabulaire` | 10 | 5 |
+| `hors-vocabulaire` | 60 | 9 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1166 | 549 |
 | `nombres-isoles` | 9328 | 1382 |
@@ -32,4 +33,4 @@
 | `titre-courant-en-texte` | 227 | 227 |
 | `titre-numero` | 638 | 10 |
 
-Clés des tags hors vocabulaire : `composante` (10)
+Clés des tags hors vocabulaire : `composante` (60)

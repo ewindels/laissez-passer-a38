@@ -1,0 +1,375 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p015-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
+p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
+p015-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p015-t249	*	5			etape:plf exercice:2022 grandeur:cp
+p015-t249	0	*			programme:p303
+p015-t249	1	*			action:p303-01 programme:p303
+p015-t249	2	*			action:p303-02 programme:p303
+p015-t249	3	*			action:p303-03 programme:p303
+p015-t249	4	*			action:p303-04 programme:p303
+p015-t249	5	*			programme:p104
+p015-t249	6	*			action:p104-11 programme:p104
+p015-t249	7	*			action:p104-12 programme:p104
+p015-t249	8	*			action:p104-14 programme:p104
+p015-t249	9	*			action:p104-15 programme:p104
+p015-t249	10	*			action:p104-16 programme:p104
+p015-t249	0	1	1319832079		
+p015-t249	0	2	1558528486		
+p015-t249	0	4	1410934418		
+p015-t249	0	5	1461546851		
+p015-t249	1	1	520000		
+p015-t249	1	2	520000		
+p015-t249	1	4	520000		
+p015-t249	1	5	520000		
+p015-t249	2	1	1182410419		
+p015-t249	2	2	1396240476		
+p015-t249	2	4	1276845532		
+p015-t249	2	5	1311485037		
+p015-t249	3	1	131196955		
+p015-t249	3	2	156085005		
+p015-t249	3	4	127864181		
+p015-t249	3	5	143858809		
+p015-t249	4	1	5704705		
+p015-t249	4	2	5683005		
+p015-t249	4	4	5704705		
+p015-t249	4	5	5683005		
+p015-t249	5	1	430899578		
+p015-t249	5	2	438660818		
+p015-t249	5	4	430960909		
+p015-t249	5	5	438722149		
+p015-t249	6	1	249071730		
+p015-t249	6	2	256832970		
+p015-t249	6	4	249071730		
+p015-t249	6	5	256832970		
+p015-t249	7	1	58003001		
+p015-t249	7	2	79486070		
+p015-t249	7	4	58003001		
+p015-t249	7	5	79486070		
+p015-t249	8	1	992022		
+p015-t249	8	2	992022		
+p015-t249	8	4	1053353		
+p015-t249	8	5	1053353		
+p015-t249	9	1	114694825		
+p015-t249	9	2	93211756		
+p015-t249	9	4	114694825		
+p015-t249	9	5	93211756		
+p015-t249	10	1	8138000		
+p015-t249	10	2	8138000		
+p015-t249	10	4	8138000		
+p015-t249	10	5	8138000		
+p015-t249	11	1	1750731657		
+p015-t249	11	2	1997189304		
+p015-t249	11	4	1841895327		
+p015-t249	11	5	1900269000		
+p016-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
+p016-t249	7	1	1750731657		etape:lfi exercice:2021 grandeur:ae
+p016-t249	7	2	1997189304		etape:plf exercice:2022 grandeur:ae
+p016-t249	7	4	1841895327		etape:lfi exercice:2021 grandeur:cp
+p016-t249	7	5	1900269000		etape:plf exercice:2022 grandeur:cp
+p030-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p030-t262	*	1			titre:t3
+p030-t262	*	2			titre:t5
+p030-t262	*	3			titre:t6
+p030-t262	0	*			action:p303-01
+p030-t262	1	*			action:p303-02
+p030-t262	2	*			action:p303-03
+p030-t262	3	*			action:p303-04
+p030-t262	0	1	520000		
+p030-t262	0	2	0		
+p030-t262	0	3	0		
+p030-t262	0	4	520000		
+p030-t262	1	1	93242967		
+p030-t262	1	2	0		
+p030-t262	1	3	1302997509		
+p030-t262	1	4	1396240476		
+p030-t262	2	1	90488031		
+p030-t262	2	2	39400000		
+p030-t262	2	3	26196974		
+p030-t262	2	4	156085005		
+p030-t262	3	1	2598010		
+p030-t262	3	2	3054995		
+p030-t262	3	3	30000		
+p030-t262	3	4	5683005		
+p030-t262	4	1	186849008		
+p030-t262	4	2	42454995		
+p030-t262	4	3	1329224483		
+p030-t262	4	4	1558528486		
+p030-t416	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p030-t416	*	1			titre:t3
+p030-t416	*	2			titre:t5
+p030-t416	*	3			titre:t6
+p030-t416	0	*			action:p303-01
+p030-t416	1	*			action:p303-02
+p030-t416	2	*			action:p303-03
+p030-t416	3	*			action:p303-04
+p030-t416	0	1	520000		
+p030-t416	0	2	0		
+p030-t416	0	3	0		
+p030-t416	0	4	520000		
+p030-t416	1	1	93242967		
+p030-t416	1	2	0		
+p030-t416	1	3	1218242070		
+p030-t416	1	4	1311485037		
+p030-t416	2	1	85671835		
+p030-t416	2	2	31990000		
+p030-t416	2	3	26196974		
+p030-t416	2	4	143858809		
+p030-t416	3	1	2598010		
+p030-t416	3	2	3054995		
+p030-t416	3	3	30000		
+p030-t416	3	4	5683005		
+p030-t416	4	1	182032812		
+p030-t416	4	2	35044995		
+p030-t416	4	3	1244469044		
+p030-t416	4	4	1461546851		
+p031-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t263	*	1			titre:t3
+p031-t263	*	2			titre:t5
+p031-t263	*	3			titre:t6
+p031-t263	0	*			action:p303-01
+p031-t263	1	*			action:p303-02
+p031-t263	2	*			action:p303-03
+p031-t263	3	*			action:p303-04
+p031-t263	0	1	520000		
+p031-t263	0	2	0		
+p031-t263	0	3	0		
+p031-t263	0	4	520000		
+p031-t263	1	1	100217607		
+p031-t263	1	2	0		
+p031-t263	1	3	1082192812		
+p031-t263	1	4	1182410419		
+p031-t263	2	1	83719675		
+p031-t263	2	2	22470000		
+p031-t263	2	3	25007280		
+p031-t263	2	4	131196955		
+p031-t263	3	1	2619710		
+p031-t263	3	2	3054995		
+p031-t263	3	3	30000		
+p031-t263	3	4	5704705		
+p031-t263	4	1	187076992		
+p031-t263	4	2	25524995		
+p031-t263	4	3	1107230092		
+p031-t263	4	4	1319832079		
+p031-t417	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t417	*	1			titre:t3
+p031-t417	*	2			titre:t5
+p031-t417	*	3			titre:t6
+p031-t417	0	*			action:p303-01
+p031-t417	1	*			action:p303-02
+p031-t417	2	*			action:p303-03
+p031-t417	3	*			action:p303-04
+p031-t417	0	1	520000		
+p031-t417	0	2	0		
+p031-t417	0	3	0		
+p031-t417	0	4	520000		
+p031-t417	1	1	100217607		
+p031-t417	1	2	0		
+p031-t417	1	3	1176627925		
+p031-t417	1	4	1276845532		
+p031-t417	2	1	81446901		
+p031-t417	2	2	21410000		
+p031-t417	2	3	25007280		
+p031-t417	2	4	127864181		
+p031-t417	3	1	2619710		
+p031-t417	3	2	3054995		
+p031-t417	3	3	30000		
+p031-t417	3	4	5704705		
+p031-t417	4	1	184804218		
+p031-t417	4	2	24464995		
+p031-t417	4	3	1201665205		
+p031-t417	4	4	1410934418		
+p033-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:immigration-asile-et-integration programme:p303 unite:euro
+p033-t286	*	1			grandeur:ae titre:t2
+p033-t286	*	2			grandeur:ae titre:hors-t2
+p033-t286	*	3			grandeur:ae
+p033-t286	*	4			grandeur:cp titre:t2
+p033-t286	*	5			grandeur:cp titre:hors-t2
+p033-t286	*	6			grandeur:cp
+p033-t286	0	*			action:p303-01
+p033-t286	1	*			action:p303-02
+p033-t286	2	*			action:p303-03
+p033-t286	3	*			action:p303-04
+p033-t286	0	1	0		
+p033-t286	0	2	520000		
+p033-t286	0	3	520000		
+p033-t286	0	4	0		
+p033-t286	0	5	520000		
+p033-t286	0	6	520000		
+p033-t286	1	1	0		
+p033-t286	1	2	1396240476		
+p033-t286	1	3	1396240476		
+p033-t286	1	4	0		
+p033-t286	1	5	1311485037		
+p033-t286	1	6	1311485037		
+p033-t286	2	1	0		
+p033-t286	2	2	156085005		
+p033-t286	2	3	156085005		
+p033-t286	2	4	0		
+p033-t286	2	5	143858809		
+p033-t286	2	6	143858809		
+p033-t286	3	1	0		
+p033-t286	3	2	5683005		
+p033-t286	3	3	5683005		
+p033-t286	3	4	0		
+p033-t286	3	5	5683005		
+p033-t286	3	6	5683005		
+p033-t286	4	1	0		
+p033-t286	4	2	1558528486		
+p033-t286	4	3	1558528486		
+p033-t286	4	4	0		
+p033-t286	4	5	1461546851		
+p033-t286	4	6	1461546851		
+p062-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t262	*	1			titre:t3
+p062-t262	*	2			titre:t6
+p062-t262	0	*			action:p104-11
+p062-t262	1	*			action:p104-12
+p062-t262	2	*			action:p104-14
+p062-t262	3	*			action:p104-15
+p062-t262	4	*			action:p104-16
+p062-t262	0	1	245832970		
+p062-t262	0	2	11000000		
+p062-t262	0	3	256832970		
+p062-t262	1	1	3000000		
+p062-t262	1	2	76486070		
+p062-t262	1	3	79486070		
+p062-t262	2	1	992022		
+p062-t262	2	2	0		
+p062-t262	2	3	992022		
+p062-t262	3	1	0		
+p062-t262	3	2	93211756		
+p062-t262	3	3	93211756		
+p062-t262	4	1	0		
+p062-t262	4	2	8138000		
+p062-t262	4	3	8138000		
+p062-t262	5	1	249824992		
+p062-t262	5	2	188835826		
+p062-t262	5	3	438660818		
+p062-t430	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t430	*	1			titre:t3
+p062-t430	*	2			titre:t6
+p062-t430	0	*			action:p104-11
+p062-t430	1	*			action:p104-12
+p062-t430	2	*			action:p104-14
+p062-t430	3	*			action:p104-15
+p062-t430	4	*			action:p104-16
+p062-t430	0	1	245832970		
+p062-t430	0	2	11000000		
+p062-t430	0	3	256832970		
+p062-t430	1	1	3000000		
+p062-t430	1	2	76486070		
+p062-t430	1	3	79486070		
+p062-t430	2	1	1053353		
+p062-t430	2	2	0		
+p062-t430	2	3	1053353		
+p062-t430	3	1	0		
+p062-t430	3	2	93211756		
+p062-t430	3	3	93211756		
+p062-t430	4	1	0		
+p062-t430	4	2	8138000		
+p062-t430	4	3	8138000		
+p062-t430	5	1	249886323		
+p062-t430	5	2	188835826		
+p062-t430	5	3	438722149		
+p063-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p063-t263	*	1			titre:t3
+p063-t263	*	2			titre:t6
+p063-t263	0	*			action:p104-11
+p063-t263	1	*			action:p104-12
+p063-t263	2	*			action:p104-14
+p063-t263	3	*			action:p104-15
+p063-t263	4	*			action:p104-16
+p063-t263	0	1	238071730		
+p063-t263	0	2	11000000		
+p063-t263	0	3	249071730		
+p063-t263	1	1	3000000		
+p063-t263	1	2	55003001		
+p063-t263	1	3	58003001		
+p063-t263	2	1	992022		
+p063-t263	2	2	0		
+p063-t263	2	3	992022		
+p063-t263	3	1	0		
+p063-t263	3	2	114694825		
+p063-t263	3	3	114694825		
+p063-t263	4	1	0		
+p063-t263	4	2	8138000		
+p063-t263	4	3	8138000		
+p063-t263	5	1	242063752		
+p063-t263	5	2	188835826		
+p063-t263	5	3	430899578		
+p063-t430	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p063-t430	*	1			titre:t3
+p063-t430	*	2			titre:t6
+p063-t430	0	*			action:p104-11
+p063-t430	1	*			action:p104-12
+p063-t430	2	*			action:p104-14
+p063-t430	3	*			action:p104-15
+p063-t430	4	*			action:p104-16
+p063-t430	0	1	238071730		
+p063-t430	0	2	11000000		
+p063-t430	0	3	249071730		
+p063-t430	1	1	3000000		
+p063-t430	1	2	55003001		
+p063-t430	1	3	58003001		
+p063-t430	2	1	1053353		
+p063-t430	2	2	0		
+p063-t430	2	3	1053353		
+p063-t430	3	1	0		
+p063-t430	3	2	114694825		
+p063-t430	3	3	114694825		
+p063-t430	4	1	0		
+p063-t430	4	2	8138000		
+p063-t430	4	3	8138000		
+p063-t430	5	1	242125083		
+p063-t430	5	2	188835826		
+p063-t430	5	3	430960909		
+p065-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:immigration-asile-et-integration programme:p104 unite:euro
+p065-t286	*	1			grandeur:ae titre:t2
+p065-t286	*	2			grandeur:ae titre:hors-t2
+p065-t286	*	3			grandeur:ae
+p065-t286	*	4			grandeur:cp titre:t2
+p065-t286	*	5			grandeur:cp titre:hors-t2
+p065-t286	*	6			grandeur:cp
+p065-t286	0	*			action:p104-11
+p065-t286	1	*			action:p104-12
+p065-t286	2	*			action:p104-14
+p065-t286	3	*			action:p104-15
+p065-t286	4	*			action:p104-16
+p065-t286	0	1	0		
+p065-t286	0	2	256832970		
+p065-t286	0	3	256832970		
+p065-t286	0	4	0		
+p065-t286	0	5	256832970		
+p065-t286	0	6	256832970		
+p065-t286	1	1	0		
+p065-t286	1	2	79486070		
+p065-t286	1	3	79486070		
+p065-t286	1	4	0		
+p065-t286	1	5	79486070		
+p065-t286	1	6	79486070		
+p065-t286	2	1	0		
+p065-t286	2	2	992022		
+p065-t286	2	3	992022		
+p065-t286	2	4	0		
+p065-t286	2	5	1053353		
+p065-t286	2	6	1053353		
+p065-t286	3	1	0		
+p065-t286	3	2	93211756		
+p065-t286	3	3	93211756		
+p065-t286	3	4	0		
+p065-t286	3	5	93211756		
+p065-t286	3	6	93211756		
+p065-t286	4	1	0		
+p065-t286	4	2	8138000		
+p065-t286	4	3	8138000		
+p065-t286	4	4	0		
+p065-t286	4	5	8138000		
+p065-t286	4	6	8138000		
+p065-t286	5	1	0		
+p065-t286	5	2	438660818		
+p065-t286	5	3	438660818		
+p065-t286	5	4	0		
+p065-t286	5	5	438722149		
+p065-t286	5	6	438722149		

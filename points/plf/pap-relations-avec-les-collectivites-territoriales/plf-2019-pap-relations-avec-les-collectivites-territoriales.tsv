@@ -1,0 +1,238 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t243	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
+p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
+p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p011-t243	*	5			etape:plf exercice:2019 grandeur:cp
+p011-t243	0	*			programme:p119
+p011-t243	1	*			action:p119-01 programme:p119
+p011-t243	2	*			action:p119-02 programme:p119
+p011-t243	3	*			action:p119-03 programme:p119
+p011-t243	4	*			action:p119-04 programme:p119
+p011-t243	5	*			action:p119-05 programme:p119
+p011-t243	6	*			action:p119-06 programme:p119
+p011-t243	7	*			action:p119-07 programme:p119
+p011-t243	8	*			programme:p122
+p011-t243	9	*			action:p122-01 programme:p122
+p011-t243	10	*			action:p122-02 programme:p122
+p011-t243	11	*			action:p122-04 programme:p122
+p011-t243	0	1	3607912667		
+p011-t243	0	2	3651683864		
+p011-t243	0	4	3412359830		
+p011-t243	0	5	3160524426		
+p011-t243	1	1	1855279990		
+p011-t243	1	2	1810279990		
+p011-t243	1	4	1417727153		
+p011-t243	1	5	1465798687		
+p011-t243	2	1	130308258		
+p011-t243	2	2	130308258		
+p011-t243	2	4	130308258		
+p011-t243	2	5	130308258		
+p011-t243	3	1	211855969		
+p011-t243	3	2	295855969		
+p011-t243	3	4	461855969		
+p011-t243	3	5	149177834		
+p011-t243	4	1	265431439		
+p011-t243	4	2	265431439		
+p011-t243	4	4	265431439		
+p011-t243	4	5	265431439		
+p011-t243	5	1	908959424		
+p011-t243	5	2	913730621		
+p011-t243	5	4	908959424		
+p011-t243	5	5	913730621		
+p011-t243	6	1	236077587		
+p011-t243	6	2	236077587		
+p011-t243	6	4	228077587		
+p011-t243	6	5	236077587		
+p011-t243	7	1	0		
+p011-t243	7	4	0		
+p011-t243	8	1	184671872		
+p011-t243	8	2	238079635		
+p011-t243	8	4	249391164		
+p011-t243	8	5	272834619		
+p011-t243	9	1	42000000		
+p011-t243	9	2	94000000		
+p011-t243	9	4	106665967		
+p011-t243	9	5	128701659		
+p011-t243	10	1	2463826		
+p011-t243	10	2	2863826		
+p011-t243	10	4	2517151		
+p011-t243	10	5	2917151		
+p011-t243	11	1	140208046		
+p011-t243	11	2	141215809		
+p011-t243	11	4	140208046		
+p011-t243	11	5	141215809		
+p012-t243	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
+p012-t243	6	1	3792584539		etape:lfi exercice:2018 grandeur:ae
+p012-t243	6	2	3889763499		etape:plf exercice:2019 grandeur:ae
+p012-t243	6	4	3661750994		etape:lfi exercice:2018 grandeur:cp
+p012-t243	6	5	3433359045		etape:plf exercice:2019 grandeur:cp
+p018-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p018-t260	0	1	1810279990		action:p119-01
+p018-t260	1	1	130308258		action:p119-02
+p018-t260	2	1	295855969		action:p119-03
+p018-t260	3	1	265431439		action:p119-04
+p018-t260	4	1	913730621		action:p119-05
+p018-t260	5	1	236077587		action:p119-06
+p018-t260	7	1	3651683864		
+p018-t511	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p018-t511	0	1	1465798687		action:p119-01
+p018-t511	1	1	130308258		action:p119-02
+p018-t511	2	1	149177834		action:p119-03
+p018-t511	3	1	265431439		action:p119-04
+p018-t511	4	1	913730621		action:p119-05
+p018-t511	5	1	236077587		action:p119-06
+p018-t511	7	1	3160524426		
+p019-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p019-t259	0	1	1855279990		action:p119-01
+p019-t259	1	1	130308258		action:p119-02
+p019-t259	2	1	211855969		action:p119-03
+p019-t259	3	1	265431439		action:p119-04
+p019-t259	4	1	908959424		action:p119-05
+p019-t259	5	1	236077587		action:p119-06
+p019-t259	6	1	0		action:p119-07
+p019-t259	7	1	3607912667		
+p019-t511	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p019-t511	0	1	1417727153		action:p119-01
+p019-t511	1	1	130308258		action:p119-02
+p019-t511	2	1	461855969		action:p119-03
+p019-t511	3	1	265431439		action:p119-04
+p019-t511	4	1	908959424		action:p119-05
+p019-t511	5	1	228077587		action:p119-06
+p019-t511	6	1	0		action:p119-07
+p019-t511	7	1	3412359830		
+p022-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
+p022-t224	*	2			grandeur:ae titre:hors-t2
+p022-t224	*	3			grandeur:ae
+p022-t224	*	5			grandeur:cp titre:hors-t2
+p022-t224	*	6			grandeur:cp
+p022-t224	0	*			action:p119-01
+p022-t224	1	*			action:p119-02
+p022-t224	2	*			action:p119-03
+p022-t224	3	*			action:p119-04
+p022-t224	4	*			action:p119-05
+p022-t224	5	*			action:p119-06
+p022-t224	0	2	1810279990		
+p022-t224	0	3	1810279990		
+p022-t224	0	5	1465798687		
+p022-t224	0	6	1465798687		
+p022-t224	1	2	130308258		
+p022-t224	1	3	130308258		
+p022-t224	1	5	130308258		
+p022-t224	1	6	130308258		
+p022-t224	2	2	295855969		
+p022-t224	2	3	295855969		
+p022-t224	2	5	149177834		
+p022-t224	2	6	149177834		
+p022-t224	3	2	265431439		
+p022-t224	3	3	265431439		
+p022-t224	3	5	265431439		
+p022-t224	3	6	265431439		
+p022-t224	4	2	913730621		
+p022-t224	4	3	913730621		
+p022-t224	4	5	913730621		
+p022-t224	4	6	913730621		
+p022-t224	5	2	236077587		
+p022-t224	5	3	236077587		
+p022-t224	5	5	236077587		
+p022-t224	5	6	236077587		
+p022-t224	7	2	3651683864		
+p022-t224	7	3	3651683864		
+p022-t224	7	5	3160524426		
+p022-t224	7	6	3160524426		
+p038-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p038-t255	*	1			titre:t3
+p038-t255	*	2			titre:t5
+p038-t255	*	3			titre:t6
+p038-t255	0	*			action:p122-01
+p038-t255	1	*			action:p122-02
+p038-t255	2	*			action:p122-04
+p038-t255	0	3	94000000		
+p038-t255	0	4	94000000		
+p038-t255	1	1	551826		
+p038-t255	1	2	2312000		
+p038-t255	1	4	2863826		
+p038-t255	2	3	141215809		
+p038-t255	2	4	141215809		
+p038-t255	3	1	551826		
+p038-t255	3	2	2312000		
+p038-t255	3	3	235215809		
+p038-t255	3	4	238079635		
+p038-t418	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p038-t418	*	1			titre:t3
+p038-t418	*	2			titre:t5
+p038-t418	*	3			titre:t6
+p038-t418	0	*			action:p122-01
+p038-t418	1	*			action:p122-02
+p038-t418	2	*			action:p122-04
+p038-t418	0	3	128701659		
+p038-t418	0	4	128701659		
+p038-t418	1	1	514951		
+p038-t418	1	2	2402200		
+p038-t418	1	4	2917151		
+p038-t418	2	3	141215809		
+p038-t418	2	4	141215809		
+p038-t418	3	1	514951		
+p038-t418	3	2	2402200		
+p038-t418	3	3	269917468		
+p038-t418	3	4	272834619		
+p039-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t255	*	1			titre:t3
+p039-t255	*	2			titre:t5
+p039-t255	*	3			titre:t6
+p039-t255	0	*			action:p122-01
+p039-t255	1	*			action:p122-02
+p039-t255	2	*			action:p122-04
+p039-t255	0	3	42000000		
+p039-t255	0	4	42000000		
+p039-t255	1	1	551826		
+p039-t255	1	2	1912000		
+p039-t255	1	4	2463826		
+p039-t255	2	3	140208046		
+p039-t255	2	4	140208046		
+p039-t255	3	1	551826		
+p039-t255	3	2	1912000		
+p039-t255	3	3	182208046		
+p039-t255	3	4	184671872		
+p039-t418	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t418	*	1			titre:t3
+p039-t418	*	2			titre:t5
+p039-t418	*	3			titre:t6
+p039-t418	0	*			action:p122-01
+p039-t418	1	*			action:p122-02
+p039-t418	2	*			action:p122-04
+p039-t418	0	3	106665967		
+p039-t418	0	4	106665967		
+p039-t418	1	1	514951		
+p039-t418	1	2	2002200		
+p039-t418	1	4	2517151		
+p039-t418	2	3	140208046		
+p039-t418	2	4	140208046		
+p039-t418	3	1	514951		
+p039-t418	3	2	2002200		
+p039-t418	3	3	246874013		
+p039-t418	3	4	249391164		
+p041-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p041-t224	*	2			grandeur:ae titre:hors-t2
+p041-t224	*	3			grandeur:ae
+p041-t224	*	5			grandeur:cp titre:hors-t2
+p041-t224	*	6			grandeur:cp
+p041-t224	0	*			action:p122-01
+p041-t224	1	*			action:p122-02
+p041-t224	2	*			action:p122-04
+p041-t224	0	2	94000000		
+p041-t224	0	3	94000000		
+p041-t224	0	5	128701659		
+p041-t224	0	6	128701659		
+p041-t224	1	2	2863826		
+p041-t224	1	3	2863826		
+p041-t224	1	5	2917151		
+p041-t224	1	6	2917151		
+p041-t224	2	2	141215809		
+p041-t224	2	3	141215809		
+p041-t224	2	5	141215809		
+p041-t224	2	6	141215809		
+p041-t224	3	2	238079635		
+p041-t224	3	3	238079635		
+p041-t224	3	5	272834619		
+p041-t224	3	6	272834619		
