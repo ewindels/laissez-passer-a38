@@ -89,3 +89,7 @@ valeurs:
     motifs:
     - ^taxe due par les operateurs de communications electroniques\b
     - ^toce\b
+  impot-sur-la-fortune-immobiliere:
+    nom: Impôt sur la fortune immobilière
+  droits-de-mutation-a-titre-gratuit-par-deces:
+    nom: Droits de mutation à titre gratuit par décès

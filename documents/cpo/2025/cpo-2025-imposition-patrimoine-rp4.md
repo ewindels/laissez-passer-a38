@@ -2916,14 +2916,18 @@ Les demandes de paiements fractionnés et/ou différés acceptées par l’admin
 <!-- pied-page: - 129 - -->
 
 <!-- tableau id=p129-t058 pages=129 -->
-|  |
-| --- |
-| Tableau n° 30 : Données sur le recouvrement des impôts sur le patrimoine |
-| › 2015 2016 2017 2018 2019 2020 2021 2022 2023 |
-| Nombre de demandes de paiements fractionnés acceptées pour le règlement des DMTG à la suite de mutations par décès intervenues au cours du 3801 3554 3387 3236 3055 3167 3151 3536 3565 millésime (le millésime correspond à l'année du décès) Nombre de demandes de paiements différés-fractionnés acceptées pour le règlement des DMTG dans le cadre d'une transmission d'entreprises (le 37 32 41 28 27 24 32 33 38 millésime correspond à l'année de survenue de l'événement au titre duquel la demande de paiement différé-fractionné est déposée) |
-| › Nombre de successions ayant donné lieu au paiement de DMTG durant l'année (toutes n.c. n.c. n.c. 124 163 137 868 137 021 165 644 171 146 183 837 successions confondues) |
-| Note : Données arrêtées au 31 décembre 2024. Compte tenu notamment du délai général de 6 mois pour déposer une déclaration de succession et de l’enregistrement dans l’application GOLD des dossiers une fois leur recevabilité acquise, les données complètes au titre de l’année 2024 n’ont pas pu être transmises au moment de l’écriture du rapport. De même, le nombre de successions avec droits pour les années 2015 à 2017 n’a pas pu être transmis aux rapporteurs. Source : DGFiP, d’après les données de l’application GOLD et du bureau GF-3B. |
+Tableau n° 30 : Données sur le recouvrement des impôts sur le patrimoine
+
+|  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de demandes de paiements fractionnés acceptées pour le règlement des DMTG à la suite de mutations par décès intervenues au cours du millésime (le millésime correspond à l'année du décès) | 3801 | 3554 | 3387 | 3236 | 3055 | 3167 | 3151 | 3536 | 3565 |
+| Nombre de demandes de paiements différés-fractionnés acceptées pour le règlement des DMTG dans le cadre d'une transmission d'entreprises (le millésime correspond à l'année de survenue de l'événement au titre duquel la demande de paiement différé-fractionné est déposée) | 37 | 32 | 41 | 28 | 27 | 24 | 32 | 33 | 38 |
+| Nombre de successions ayant donné lieu au paiement de DMTG durant l'année (toutes successions confondues) | n.c. | n.c. | n.c. | 124 163 | 137 868 | 137 021 | 165 644 | 171 146 | 183 837 |
 <!-- /tableau -->
+
+Note : Données arrêtées au 31 décembre 2024. Compte tenu notamment du délai général de 6 mois pour déposer une déclaration de succession et de l’enregistrement dans l’application GOLD des dossiers une fois leur recevabilité acquise, les données complètes au titre de l’année 2024 n’ont pas pu être transmises au moment de l’écriture du rapport. De même, le nombre de successions avec droits pour les années 2015 à 2017 n’a pas pu être transmis aux rapporteurs.
+
+Source : DGFiP, d’après les données de l’application GOLD et du bureau GF-3B.
 
 Ce faible recours aux solutions de paiements fractionnés ou différés-fractionnés de ses DMTG résulte de plusieurs circonstances.
 
