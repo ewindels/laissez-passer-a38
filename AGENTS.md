@@ -15,7 +15,7 @@ outils de vérification (`outils/`).
 1. **Ne jamais modifier le texte d'un document pour corriger la source** : une erreur avérée de la source va dans
    `errata` (en-tête YAML), pas dans le corps Markdown.
 2. **Ne jamais écarter ni retirer un point parce qu'il provoque une anomalie** (`docs/points.md`, § 4).
-3. **Ne pas modifier `etat/` à la main** : il est généré par `a38md.etat`.
+3. **Ne pas modifier `etat/` à la main** : le recalculer via `python3 -m outils.etat --depuis origin/main`.
 4. **Combiner avant de créer** : avant d'ajouter une valeur au vocabulaire (et plus encore une clé), suivre
    l'ordre de `referentiels/vocabulaires/README.md` (utiliser `calcul`, `repartition`, les axes démographiques
    dédiés `sexe`/`age`/`diplome`/`categorie-sociale`/`composition-familiale`/`revenu`, `territoire`, `regime`,
@@ -32,9 +32,12 @@ python3 -m outils.verifier --depuis origin/main
 # 2. Lancer les tests unitaires
 python3 -m unittest discover -s tests
 
-# 3. Contrôle arithmétique sur les .tsv modifiés (sommes, parts à 100 %, évolutions, sauts de facteur)
+# 3. Mettre à jour l'état du corpus (incrémental sur les documents modifiés + tous les .tsv)
+python3 -m outils.etat --depuis origin/main
+
+# 4. Contrôle arithmétique sur les .tsv modifiés (sommes, parts à 100 %, évolutions, sauts de facteur)
 python3 -m outils.verifier_arithmetique --depuis origin/main
 
-# 4. Si `referentiels/vocabulaires/` a été modifié : vérifier l'absence de collisions et quasi-doublons
+# 5. Si `referentiels/vocabulaires/` a été modifié : vérifier l'absence de collisions et quasi-doublons
 python3 -m outils.audit_vocabulaire --sans-git
 ```

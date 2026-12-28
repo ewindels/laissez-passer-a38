@@ -38,6 +38,28 @@ class TestEtat(unittest.TestCase):
         self.assertIn("illisible", self.erreurs("{\n"))
         self.assertIn("répond à un document", self.erreurs(a, chemin="plf/pap-culture/plf-2099-pap-culture"))
 
+    def test_detecteurs_points_sur_tsv(self):
+        from outils import points as op
+
+        vocs = op.charger_vocabulaires()
+        tsv_a = (
+            op.ENTETE
+            + "\nt1\t0\t1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+            + "t1\t1\t1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+        )
+        tsv_b = (
+            op.ENTETE
+            + "\nt2\t0\t1\t1200\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+        )
+        pts_a, errs_a = etat.compiler_tsv("doc-a", tsv_a, vocs)
+        pts_b, errs_b = etat.compiler_tsv("doc-b", tsv_b, vocs)
+        self.assertEqual(errs_a, [])
+        self.assertEqual(errs_b, [])
+        anoms = etat.controler(pts_a + pts_b, vocs)
+        controles = {a["controle"] for a in anoms}
+        self.assertIn("cellules-indiscernables", controles)
+        self.assertIn("contradiction", controles)
+
 
 if __name__ == "__main__":
     unittest.main()
