@@ -74,3 +74,15 @@ valeurs:
     nom: Actes et consultations des sages-femmes
   pharmaciens-d-officine:
     nom: Actes des pharmaciens d'officine
+  actes-infirmiers:
+    nom: "Actes infirmiers"
+  actes-de-masso-kinesitherapie:
+    nom: "Actes de masso-kinésithérapie"
+  autres-actes-paramedicaux:
+    nom: "Autres actes paramédicaux"
+  consultations-de-medecins-generalistes:
+    nom: "Consultations de médecins généralistes"
+  consultations-de-medecins-specialistes:
+    nom: "Consultations de médecins spécialistes"
+  consultations-externes-et-aux-urgences:
+    nom: "Consultations externes et aux urgences à l'hôpital"

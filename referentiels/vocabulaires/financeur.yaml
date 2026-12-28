@@ -15,3 +15,7 @@ valeurs:
     nom: Organismes complémentaires
   menages:
     nom: Ménages
+  france-travail:
+    nom: France Travail
+  conseils-regionaux:
+    nom: Conseils régionaux

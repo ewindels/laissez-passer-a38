@@ -24,3 +24,5 @@ valeurs:
     nom: "250 à 499 salariés"
   500-salaries-ou-plus:
     nom: "500 salariés ou plus"
+  50-a-499-salaries:
+    nom: "50 à 499 salariés"

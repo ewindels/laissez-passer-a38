@@ -1,0 +1,8 @@
+cle: temps-de-travail
+sens: le régime de temps de travail des personnes que compte la valeur
+absent: tous les temps de travail
+valeurs:
+  temps-complet:
+    nom: Temps complet
+  temps-partiel:
+    nom: Temps partiel

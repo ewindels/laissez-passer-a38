@@ -1,0 +1,14 @@
+cle: employeur
+sens: l'employeur des personnes que compte la valeur
+absent: tous les employeurs
+valeurs:
+  fonction-publique-hors-enseignants:
+    nom: Fonction publique, hors enseignants
+  fonction-publique-de-l-etat-hors-enseignants:
+    nom: Fonction publique de l'État, hors enseignants
+  fonction-publique-territoriale:
+    nom: Fonction publique territoriale
+  fonction-publique-hospitaliere:
+    nom: Fonction publique hospitalière
+  secteur-prive:
+    nom: Secteur privé

@@ -715,3 +715,27 @@ valeurs:
     nom: Réductions d'impôt des médecins
   aides-demographiques-et-reductions-d-impot:
     nom: Aides démographiques et réductions d'impôt
+  cpf-avant-mon-compte-formation:
+    nom: "CPF avant Mon compte formation"
+    # « première version du CPF », gérée par les Opca puis les Opco
+  mon-compte-formation:
+    nom: "Mon compte formation"
+    # seulement là où la source le sépare de la première version du CPF
+  catalogue-mon-compte-formation:
+    nom: "Catalogue de Mon compte formation"
+    # les formations proposées, pas les formations suivies
+  cpf-autonome:
+    nom: "CPF autonome"
+    # CPF mobilisé sans autre financeur
+  formations-hors-cpf-autonome:
+    nom: "Formations hors CPF autonome"
+  plan-de-developpement-des-competences:
+    nom: "Plan de développement des compétences"
+  contrat-d-apprentissage:
+    nom: "Contrat d'apprentissage"
+  projet-de-transition-professionnelle:
+    nom: "Projet de transition professionnelle"
+  formation-des-personnes-en-recherche-d-emploi:
+    nom: "Formation des personnes en recherche d'emploi"
+  conseil-en-evolution-professionnelle:
+    nom: "Conseil en évolution professionnelle"
