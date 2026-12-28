@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p004-t233	*	*			dispositif:heures-supplementaires exercice:2023 statut:realisation
 p004-t233	*	1			grandeur:taux-de-recours unite:pourcentage
-p004-t233	*	2			calcul:moyenne grandeur:nombre-d-heures unite:heure
+p004-t233	*	2			calcul:moyenne grandeur:duree unite:heure
 p004-t233	*	3			calcul:moyenne grandeur:montant unite:euro
 p004-t233	2	*			sexe:hommes
 p004-t233	3	*			sexe:femmes

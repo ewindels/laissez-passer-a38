@@ -101,11 +101,16 @@ Avant d'ajouter une valeur — et plus encore une clé — suivre cet ordre stri
      `scenario` porte les hypothèses et bornes (`tendanciel`, `estimation-basse`, `estimation-haute`).
    - `dispositif` vs `categorie-exoneration` : un total de catégorie d'exonérations va dans
      `categorie-exoneration`, un dispositif précis dans `dispositif` (jamais les deux ensemble).
-4. **Clés structurelles vs catalogues.** Les clés structurelles (`grandeur`, `calcul`, `repartition`, `unite`,
-   `statut`, `etape`, `publication`, `methode`, `scenario`, `serie`, `portee`) sont stables : on n'y ajoute une
-   valeur ou une nouvelle clé que lorsque l'axe est général (réutilisable sur plusieurs documents) et ne peut pas
-   s'exprimer par combinaison. Les catalogues (`dispositif`, `impot`, `prestation`, `soin`, `formation`,
-   `indicateur`, `territoire`) s'étendent au fil des documents.
+4. **Clés structurelles vs catalogues, et grandeurs génériques.**
+   - Préférer une grandeur générique (`duree`, `montant`, `depense`, `beneficiaires`) dès que l'objet mesuré est
+     déjà porté par un autre tag (`dispositif`, `prestation`, `impot`, `soin`). Garder des grandeurs distinctes
+     quand plusieurs mesures de même unité coexistent sur un même contexte ou sur des bases de temps différentes
+     (`duree-annuelle-du-travail`, `duree-hebdomadaire-habituelle-du-travail`, `jours-de-conges`).
+   - Ne créer une nouvelle clé que si elle a un seul rôle par point (pas de conflit de portée), apporte un gain
+     multiplicatif net, et a une valeur `absent` univoque partout.
+   - Les clés structurelles (`grandeur`, `calcul`, `repartition`, `unite`, `statut`, `etape`, `publication`,
+     `methode`, `scenario`, `serie`, `portee`) sont stables ; les catalogues (`dispositif`, `impot`, `prestation`,
+     `soin`, `formation`, `indicateur`, `territoire`) s'étendent au fil des documents.
 5. **Diagnostic.** `python -m outils.audit_vocabulaire` mesure la réutilisation, la compression d'axes, les
    collisions inter-clés et les quasi-doublons.
 
