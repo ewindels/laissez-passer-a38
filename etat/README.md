@@ -47,3 +47,10 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `suivi-cp-en-grille` | le formulaire « Suivi des crédits de paiement » des PAP et RAP lu en grille |
 | `suivi-cp-bandeau-fondu` | le bandeau « AUTORISATIONS D'ENGAGEMENT » de ce formulaire fondu dans un libellé |
 | `masse-salariale-en-texte` | le haut du tableau de la masse salariale des PAP lu en paragraphe |
+| `tableau-texte-non-type` | du texte libre hors champ connu (`Titre`, `Unité`, `Champ`, `Lecture`, `Note`, `Source`) dans une région `tableau` |
+| `tableau-attribut-obsolete` | un attribut v1 obsolète (`unite=` ou `titre=`) sur la balise `<!-- tableau … -->` |
+| `pied-de-tableau-hors-bloc` | un paragraphe `Source :`, `Champ :`, `Lecture :` ou `Note :` flottant juste après `<!-- /tableau -->` |
+| `note-en-double-page` | deux définitions `[^n]:` de même numéro sur une même page |
+| `pied-page-obsolete` | un commentaire `<!-- pied-page: … -->` (obsolète en v2) |
+| `saut-niveau-titre` | un titre `#` qui saute un niveau par rapport au précédent (`#` → `###`) |
+| `champs-sans-deux-points` | une ligne de `<!-- champs -->` sans la forme v2 `- **Libellé** : valeur` |
